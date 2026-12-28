@@ -1,31 +1,24 @@
 ---
 title: Social Media Content Calendar: Free Template and How to Fill It (2027)
-description: Copy our free social media content calendar template, with four weeks filled in for an example shop. Then plan your own month of posts in about an hour.
+description: A free social media content calendar to copy into Google Sheets or Excel, a full month filled in for an example shop, and how to plan yours in an hour.
 category: Social
 kind: social
 date: 2027-06-28
 ---
 
-A social media content calendar is a table that shows what you'll post, where and when you'll post it, and who is responsible. It lets you plan a month of posts in one sitting, instead of deciding on each one the day it's due.
+"Thursday: something about board games."
 
-Most small businesses post when they remember to. Every time, someone has to choose a topic, write a caption and find a photo, usually between two customers. On a quiet day that works. On a busy day there isn't time for all three, so the post doesn't go out, and busy days tend to follow each other. After a few weeks the account looks inactive, and a new visitor may wonder whether the business is still open.
+If you've ever made a social media calendar, there's probably a row like that in it. It feels good to write. There's a day, there's a topic, on to Friday. Then Thursday comes, and you still have to think of what about board games, write it, and find a picture, between two customers. That's exactly what you'd have had to do without a calendar.
 
-A calendar doesn't reduce the amount of work very much. What it changes is when the work happens. You make the decisions once, at a time you choose, and on the day itself only the publishing is left.
+So the template below has one rule. A row is finished when somebody else could post it on a day you're at home with a cold.
 
-This guide includes a free template to copy and four steps to fill it in. It then shows a full month of posts for a sample fabric shop and explains how the shop finds out which of them worked. The first month takes about an hour to plan.
+You'll find the empty version first, so you can copy it and go if that's all you came for. After that we fill it in together for a small shop, four weeks, all sixteen posts, and look at which ones worked.
 
-## Key takeaways
+A social media content calendar is a table with one row for each post: the date, the time, the network, the caption, the picture, the link and who's posting it. To fill one in, pick a goal you can count, choose three or four posting days a week, write the captions that have a fixed date first, and list the photos you still need. The first month takes about an hour.
 
-- Set one goal for the month that you can count, such as bookings or quote requests.
-- Plan three or four posts a week, and give each posting day a purpose.
-- Write the invitations first, because their dates can't move.
-- Write the full caption in the calendar, not a short note.
-- List the photos you still need. A missing photo is a common reason for a late post.
-- Measure posts by the goal, not by the number of likes.
+## The Free Template
 
-## Free social media content calendar template
-
-Copy this table and paste it into the first cell of a new sheet in Google Sheets or Excel. Each row is one post, and these four rows are enough for one week.
+Select the table, copy it, and paste it into the first cell of an empty sheet in Google Sheets or Excel. This is one week. Paste it four times and you've got a month.
 
 | Date | Time | Network | Type | Caption | Picture | Link | Who |
 |---|---|---|---|---|---|---|---|
@@ -34,270 +27,209 @@ Copy this table and paste it into the first cell of a new sheet in Google Sheets
 | | | | Invite | | | | |
 | | | | Chat | | | | |
 
-The date, the time and the link need no explanation. The other columns are where a calendar usually succeeds or fails, so it helps to know what each one is for.
+Most of it explains itself. A few columns are worth a word.
 
-- **Network:** use one row for each network. It's tempting to write "Facebook and Instagram" in one cell and save a row, but the wording is usually different, and so is the result. Two rows remind you to write two versions.
-- **Type:** what the post does for the reader. It can teach something, show something, invite people to something or start a conversation. When you've filled in a month, read this column by itself. If it says "Invite" eight times in a row, you'll see the problem before your followers do.
-- **Caption:** the complete text, ready to publish.
-- **Picture:** the photo you need, and whether you already have it.
-- **Who:** the name of one person. If two people share a row, each may expect the other to do it.
+**Network.** One row for each. You'll want to write "Facebook and Instagram" in one box to save space, but you'd say it differently on each, and it'll do differently on each.
 
-The caption column is the one people most often leave half done. A note such as "something about hems" makes sense on the day you write it. Two weeks later, you still have to decide what to say about hems, write it and find a picture, which is the same work you'd have had without a calendar. Compare the two versions:
+**Type.** What the post is for. *Teach* people something, *show* them something, *invite* them to something, or just *chat*. When the month's full, read down this column by itself. If it says Invite, Invite, Invite, Invite, you've found the problem before your followers have.
 
-:::compare
-left: A row that isn't ready
-right: A row that's ready to post
-Caption: something about hems | Caption: "Is your hem coming down? Here is how to fix it with three stitches and a safety pin."
-Picture: find one | Picture: close-up of a hem, taken on Saturday
-Who: anyone | Who: Ines
-:::
+**Caption.** The whole thing, as it'll appear. "Something about board games" doesn't count.
 
-Anyone in the shop could publish the row on the right, even on a day when Ines is ill. That is a good test for every row you write.
+**Picture.** Which photo, and whether it exists yet.
 
-You can add a column for results after the first month. Until then, keep the sheet short so it's quick to fill in.
+**Who.** One name. Two names means each of them thinks it's the other one.
 
-## How to create a social media content calendar
+Leave out anything about hashtags, campaigns, colors or approval stages for now. You can always add a column. The calendars that get used are the ones that are quick to fill in.
 
-The steps below follow a sample fabric shop that also runs sewing classes. Ines owns the shop, Bo works there part-time, and they post on Instagram and Facebook. They have little time for social media, which is why the order of the steps matters: each decision makes the next one smaller.
+## Fill It In, in This Order
 
-:::steps
-title: How to plan a month of posts
-flag | Set one goal | A number you can count
-cal | Assign a purpose to each day | Three or four days a week
-pen | Write the captions | Invitations first
-grid | List missing photos | Take them before the month starts
-:::
+Our example is a made-up board game shop with one big table in the back. Nell owns it. Raj works Saturdays and an odd afternoon. They're on Facebook and Instagram, and neither of them has much time for either.
 
-### Step 1: Set one goal you can count
+### 1. Pick one thing you can count
 
-Choose a result that matters to the business and that you can count at the end of the month, such as 20 quote requests. The sample shop wants 12 people in its beginners' sewing class on Saturday, July 24.
+Nell wants 12 people at the beginners' game night on Saturday, July 24. There are twelve chairs.
 
-Many businesses choose more followers as their goal, because the number is always visible. The problem is that it doesn't show whether anyone bought or booked. The fabric shop could gain 200 followers in July and still teach a class with three people in it. A goal like "12 people in the class" also helps with the writing. When Ines isn't sure what to post, she can ask what a beginner would need to know before booking.
+A lot of people would write "more followers" here, because it's the number the app keeps showing you. But she could pick up 200 followers in July and still be sitting at that table with three people and a bowl of chips. "12 people on the 24th" also makes the writing easier. Whenever she's stuck, she can ask herself what someone who's never done this would want to know before saying yes.
 
-Next, add the dates that can't change: the class, public holidays, and any day you're closed. They come before everything else because the rest of the month has to fit around them. An invitation is only useful before the event, and a post that asks people to visit is a mistake on a day when the door is locked.
+Now put in the dates that won't move. The game night. Holidays. Days you're closed.
 
-### Step 2: Give each posting day a purpose
+### 2. Give each day a job
 
-Three or four posting days a week are enough. The sample shop has four, and in most weeks each one has a regular job:
+Three or four posts a week is plenty. In most weeks, the shop's look like this:
 
-:::week
-title: A weekly posting pattern
-Tue | facebook | Teach | 7:00 p.m.
-Wed | instagram | Show or invite | 6:00 p.m.
-Thu | facebook | Chat or invite | 12:30 p.m.
-Sat | instagram | Show or chat | 10:00 a.m.
-:::
+| Day | Where | What | When |
+|---|---|---|---|
+| Tuesday | Facebook | Teach | 7:00 pm |
+| Wednesday | Instagram | Show or invite | 6:00 pm |
+| Thursday | Facebook | Chat or invite | 12:30 pm |
+| Saturday | Instagram | Show or chat | 10:00 am |
 
-The purpose is there to make ideas easier to find. "What should we post?" is a hard question, because anything could be the answer. "What can we teach on Tuesday?" is much narrower, and somebody who works in a fabric shop can answer it by thinking about the last thing a customer asked.
+"What should we post?" is a horrible question, because the answer could be anything. "What could we teach somebody on Tuesday?" is easy. Think of the last thing a customer asked you.
 
-The pattern also keeps the month balanced. A business that wants to fill a class will naturally think of invitations first, and could end up posting nothing else. Here, Tuesday always teaches something, so there's at least one post a week that helps people who have no plans to join a class. Those people stay interested, and some of them will book later.
+It also stops you from only ever inviting. When you've got chairs to fill, that's all you can think about, and a page with nothing on it but invitations is one that people scroll past. Tuesday always teaches, whatever happens.
 
-Treat the pattern as a starting point and change it when you have a reason. You'll see below that the shop moves one post in the third week, because the class is close.
+### 3. Write the invitations first
 
-### Step 3: Write the captions, starting with invitations
+They depend on a date, so they've only got a few places they can go. Once they're in, you can see which days are left.
 
-Write the posts in order from the least flexible to the most flexible:
+Then do the teaching ones. Open your messages from last week and look at what you explained to people. You've already written half of these. The chatty ones come last, because they're one line long and can go anywhere.
 
-1. **Invitations.** They depend on the date of the event, so they have to go in particular places. Once they're in the calendar, you can see which days are left.
-2. **Teaching posts.** Look through the messages you sent to customers last week. If one person asked a question, others probably have it too, and you've already written the answer once.
-3. **Chat posts.** These are usually one line long and quick to write, so they can fill whatever space remains.
+Write the way you talk at the counter. Nell has never told anybody to "elevate their game night." She says, "Do you read the rules, or do you wait for someone to explain them?" That's a caption.
 
-Posts that show something, such as a new fabric or a finished bag, begin with a picture. Write those captions once you know which photos you have, or plan them together with the next step.
+### 4. Make a list of photos
 
-Use the same words you'd use with a customer in the shop. If a phrase would sound strange in person, change it. Ines would never tell someone at the counter to "elevate your wardrobe". She'd say, "Is your hem coming down? Here is how to fix it." The second sentence makes a better caption, and it takes less time to write.
+This one's easy to skip, since the sheet looks finished by now. Go down the Picture column and write out everything you haven't got. For July, the shop needs the table set for twelve, three game boxes, one open rulebook, and Gloria, who came in March.
 
-### Step 4: List the photos you need
+Then take them all in one go, on a quiet morning, with the same light. Otherwise it's eight separate little emergencies.
 
-Read the Picture column and write down every photo you don't have yet. This step is easy to forget, because the calendar looks finished once the captions are in. But most of these captions describe something that people are meant to see, and they make little sense without the picture.
+Ask Gloria now, too. She may say no, and you'd like to know that before the afternoon it's due.
 
-For July, the sample shop needs these:
+## A Whole Month, Filled In
 
-- A close-up of a hem
-- The sewing machine, with its threading steps numbered 1 to 5
-- The table set up for the class
-- Margaret, a past student, with her cushions
+Here's July. The columns are the same as in the template, so you can paste all four weeks under one another and write over them.
 
-With the list in front of them, Ines and Bo can take most of the photos in one session, with the same light and the table cleared once. Without it, each photo would be a separate interruption on the day it's needed.
-
-If a post shows a customer, ask for permission before you add it to the calendar. Margaret might say no, and it's better to learn that now than on the afternoon the post is due. Have another photo ready in case she declines.
-
-## Social media content calendar example
-
-This is the sample shop's full calendar for July. The columns match the template, so you can paste the four tables one below the other and replace the details with your own.
-
-Each week has a different role in filling the class on July 24. Someone who has never heard of the class won't book a seat the first time they see it. They need to notice the shop, then believe that the class is for people like them, and then decide. The four weeks follow that order.
-
-### Week 1: build interest
-
-The first week doesn't mention the class. It gives people a few useful or interesting posts before the shop asks them for anything.
+### Week 1: say nothing about the game night
 
 | Date | Time | Network | Type | Caption | Picture | Link | Who |
 |---|---|---|---|---|---|---|---|
-| Tue, July 6 | 7:00 p.m. | Facebook | Teach | Is your hem coming down? Here is how to fix it with three stitches and a safety pin. | Close-up of a hem | | Ines |
-| Wed, July 7 | 6:00 p.m. | Instagram | Show | New this week: blue linen, for shirts, dresses and curtains. | Blue linen by the window | | Bo |
-| Thu, July 8 | 12:30 p.m. | Facebook | Chat | What is the oldest piece of clothing you still wear? | Ines's 1994 denim jacket | | Ines |
-| Sat, July 10 | 10:00 a.m. | Instagram | Show | Bo's first tote bag next to the tenth, made about six months later. | Two bags side by side | | Bo |
+| Tue, July 6 | 7:00 pm | Facebook | Teach | Stuck indoors with the kids? Here are three games you can explain in under two minutes. | Three boxes on the counter | | Nell |
+| Wed, July 7 | 6:00 pm | Instagram | Show | New on the shelf: a game about running a lighthouse. It's for two people and it takes 40 minutes. | The box, by the window | | Raj |
+| Thu, July 8 | 12:30 pm | Facebook | Chat | Which board game started the biggest argument in your family? | A very battered box | | Nell |
+| Sat, July 10 | 10:00 am | Instagram | Show | The oldest game in the shop is from 1968. One of the horses is missing, so we use a button. | The board, with the button | | Raj |
 
-There's a practical reason for this. If the first post a new follower sees is an invitation, they have to judge the class without knowing anything about the shop. After a week, they've seen that Ines explains things clearly and that Bo needed about six months to get from his first bag to his tenth. The tote bag post doesn't advertise the class, but it prepares for it by showing that everyone starts somewhere.
+If the first thing somebody sees from you is an invitation, they have to decide about an evening with strangers in a shop they know nothing about. Give them a week. By Saturday they know that Nell explains things quickly and that nobody here minds playing with a button.
 
-### Week 2: show that beginners can do it
-
-Many people don't book a beginners' class because they think they need experience. They rarely say so, which means the shop has to answer the concern without being asked. This week's posts do that and open the booking.
+### Week 2: show that beginners do come
 
 | Date | Time | Network | Type | Caption | Picture | Link | Who |
 |---|---|---|---|---|---|---|---|
-| Tue, July 13 | 7:00 p.m. | Facebook | Teach | How to thread a sewing machine in five steps, including the one that beginners often miss. | The machine, numbered 1 to 5 | | Ines |
-| Wed, July 14 | 6:00 p.m. | Instagram | Invite | Make your first cushion cover in one afternoon. Our beginners' class is on July 24, with 12 seats. | A finished cover | Class form | Ines |
-| Thu, July 15 | 12:30 p.m. | Facebook | Invite | Margaret had never used a sewing machine before our March class. She has made four cushions since. The next class is on July 24. | Margaret, with her permission | Class form | Ines |
-| Sat, July 17 | 10:00 a.m. | Instagram | Chat | Buttons or zips for a cushion cover? Tell us which you prefer and why. | The button wall | | Bo |
+| Tue, July 13 | 7:00 pm | Facebook | Teach | How we learn a new game without reading all 24 pages: set it up, read only what you do on your turn, and start. | The open rulebook | | Nell |
+| Wed, July 14 | 6:00 pm | Instagram | Invite | Haven't played anything since you were nine? Our beginners' night is on Saturday, July 24, at 6. We explain, you play. There are 12 seats. | The table, set for twelve | Sign-up form | Nell |
+| Thu, July 15 | 12:30 pm | Facebook | Invite | Gloria came to our March beginners' night with her arms folded. She's been back four times since. The next one is July 24. | Gloria, with her permission | Sign-up form | Nell |
+| Sat, July 17 | 10:00 am | Instagram | Chat | Do you read the rules, or do you wait for someone to explain them? | A rulebook and a coffee | | Raj |
 
-Wednesday's post gives the facts: what you'll make, when the class is and how many seats there are. Thursday's post gives the proof. Margaret had never used a sewing machine, and she has since made four cushions. A reader who thinks "I couldn't do that" can see somebody who thought the same thing. The two invitations sit next to each other in the calendar, but they do different jobs, so the second one doesn't feel like a repeat.
+What keeps people away from a beginners' night? They think everybody else will be good at it. They won't say so. They'll say they're busy. So one post gives the facts, and the next one gives them Gloria.
 
-### Week 3: fill the last seats
+You've got a Gloria. She's the customer who wasn't sure and then was. Ask her this week.
 
-The usual pattern changes this week. The first invitation goes out on Monday, because the class is on Saturday and people need time to arrange their weekend. An invitation on Wednesday evening would leave them two days.
-
-| Date | Time | Network | Type | Caption | Picture | Link | Who |
-|---|---|---|---|---|---|---|---|
-| Mon, July 19 | 7:00 p.m. | Facebook | Invite | Five seats are left for Saturday's class. We provide the machine, the scissors and an apron. | The table set up for the class | Class form | Ines |
-| Tue, July 20 | 7:00 p.m. | Instagram | Teach | What to bring to your first sewing class: reading glasses if you wear them, and a snack. We provide the rest. | Scissors and a paper pattern | Class form | Bo |
-| Thu, July 22 | 12:30 p.m. | Facebook | Invite | Two seats are left for Saturday's class. You'll finish a cushion cover in one afternoon. | Two empty chairs | Class form | Ines |
-| Sat, July 24 | 4:30 p.m. | Instagram | Show | Twelve beginners finished twelve cushion covers today. Thank you all for coming. | Group photo, with everyone's permission | | Bo |
-
-The posts are now for people who are interested and haven't decided. What stops them at this point is usually something small. They don't know whether they need to bring a machine, or whether they'd finish anything in one afternoon. Each post before the class answers one of those questions. The two invitations also give the number of seats left, which is the reason to decide this week.
-
-The seat numbers are estimates when the calendar is written. Check the bookings on the day and use the real number before you publish. If five people have booked by Monday and the post says that five seats are left, somebody who asks will find out that it wasn't true.
-
-### Week 4: share the results
-
-When the event is over, it's natural to relax and post nothing for a week. This is a missed opportunity, because the shop now has its best material: twelve finished cushion covers, made by people who had never done it before.
+### Week 3: fill the last chairs
 
 | Date | Time | Network | Type | Caption | Picture | Link | Who |
 |---|---|---|---|---|---|---|---|
-| Tue, July 27 | 7:00 p.m. | Facebook | Teach | How to stop thread from tangling: cut it to about the length of your arm. | A thread measured against an arm | | Ines |
-| Wed, July 28 | 6:00 p.m. | Instagram | Show | Here are some of the cushion covers from Saturday's class. | Six covers in a row | | Bo |
-| Thu, July 29 | 12:30 p.m. | Facebook | Invite | July's class was full, so we've added another on August 21. People on the waiting list can book first, until Sunday. | The August poster | Waiting list form | Ines |
-| Sat, July 31 | 10:00 a.m. | Instagram | Chat | We're choosing autumn fabrics today. Checks or florals? Tell us in the comments. | Two swatches | | Bo |
+| Mon, July 19 | 7:00 pm | Facebook | Invite | [Five] seats left for Saturday. Come by yourself if you like, and we'll find you a good table. | The table again, from the door | Sign-up form | Nell |
+| Tue, July 20 | 6:00 pm | Instagram | Teach | What to bring to a beginners' game night: your reading glasses, if you wear them. That's the whole list. | Glasses on a game box | Sign-up form | Raj |
+| Thu, July 22 | 12:30 pm | Facebook | Invite | [Two] seats left for Saturday. You'll know three new games by nine o'clock. | Two empty chairs | Sign-up form | Nell |
+| Sun, July 25 | 10:00 am | Instagram | Show | Twelve people, three games and one very close finish last night. Thank you for coming! | Everyone at the table, with permission | | Raj |
 
-Wednesday's photo is the proof for the next class, in the same way that Margaret's story was the proof for this one. Thursday's post then announces the August date. It gives the people on the waiting list the first chance to book, because they wanted to come in July and couldn't.
+The first one moves up to Monday, because people need a few days to rearrange a weekend. And look at what these posts answer: can I come alone, do I have to bring anything, how long does it go on? By now the people who are still thinking about it are stuck on something small.
 
-### What the whole month looks like
+The seat numbers are in brackets because Nell doesn't know them yet. She checks the form and puts the real one in on the day. If you write "two seats left" three weeks ahead and there turn out to be seven, someone will notice.
 
-The month has 16 posts: 4 that teach, 4 that show, 3 that chat and 5 that invite. Four of the five invitations fall in the ten days before the class. A follower who saw every post would have received useful or interesting things about two thirds of the time, and requests about one third, mostly when a decision was needed.
+### Week 4: don't disappear
 
-All the class links go to one short form that asks for a name, an email address and whether the person has used a sewing machine. It would be possible to take bookings in comments and messages instead. But then Ines would have to search four places to find out how many seats are left, and the captions in week 3 depend on that number. One form gives her one list.
+| Date | Time | Network | Type | Caption | Picture | Link | Who |
+|---|---|---|---|---|---|---|---|
+| Tue, July 27 | 7:00 pm | Facebook | Teach | How to keep all the little pieces together: sandwich bags, one for each color. | A box, opened and tidy | | Nell |
+| Wed, July 28 | 6:00 pm | Instagram | Show | The three games we played on Saturday, and who each one is good for. | The three boxes | | Raj |
+| Thu, July 29 | 12:30 pm | Facebook | Invite | July was full, so there's another beginners' night on August 21. If you were on the waiting list, you can book first, until Sunday. | The table, empty again | Waiting list form | Nell |
+| Sat, July 31 | 10:00 am | Instagram | Chat | We've got room for one more game on the try-it table. Short and silly, or long and serious? | Two boxes side by side | | Raj |
 
-## When to post
+After an event you're tired and you'd like to post nothing for a week. But this is when you have the best pictures of the whole month, so use them.
 
-Tuesday at 7 p.m. and early Wednesday evening are good times to start with. For Facebook, all three studies we compared place Tuesday from 7 to 8 p.m. in or right beside their best hours. For Instagram, three of four studies support Wednesday evening. That is why the sample shop teaches on Facebook on Tuesdays and uses Instagram on Wednesdays.
+That makes sixteen posts: four that teach, four that show, three that chat and five that invite. Somebody who saw them all got something useful or funny about two times out of three.
 
-Those studies describe other businesses, however, and your own followers may be online at different hours. Our guides to the [best time to post on Facebook](/blog/best-time-to-post-on-facebook) and [on Instagram](/blog/best-time-to-post-on-instagram) compare the results by day and industry, and explain how to test times with your own followers.
+### What if you don't run a shop?
 
-Leave the testing for later and keep the same times for the first month. Suppose a teaching post at 7 p.m. does badly, and the next week you publish a question at noon and it does well. You've changed the time and the type of post together, so you can't tell which one made the difference. A month of fixed times shows you which types of post people like, and after that you can test the hours.
+The four types work for nearly anyone. Here's a first week for three others.
 
-## How to measure your posts
+| | A hair salon | An accountant | A café |
+|---|---|---|---|
+| Teach | How to make a cut last two weeks longer | Three receipts people forget to keep | Why your coffee at home tastes bitter |
+| Show | A color, before and after | The desk in the last week of tax season | The first tray out of the oven |
+| Invite | Two free slots on Thursday | A 15-minute call before the deadline | Soup is back on Monday |
+| Chat | Bangs: brave or a mistake? | What's in your shoebox of receipts? | What do you order when nobody's looking? |
 
-At the end of the month, go back to the goal you set in step 1 and compare each post with it. For the sample shop, the question is how many seats each post filled. The booking form gives Ines the total. To find out which post each person came from, she can simply ask them at the start of the class. These are the results for July, with the likes next to them:
+## What Time Should You Post?
 
-:::board
-title: Which July posts filled the class?
-columns: Post | Seats booked | Likes
-Margaret's cushions, July 15 | 4 of 12 | 26
-Your first cushion cover, July 14 | 3 of 12 | 41
-Five seats left, July 19 | 3 of 12 | 12
-Two seats left, July 22 | 2 of 12 | 9
-Oldest piece of clothing, July 8 | 0 of 12 | 63
-pop: heart | Most likes, no seats | Good for conversation
-:::
+Start with Tuesday at 7 pm on Facebook and Wednesday around 6 pm on Instagram. All three Facebook studies we compared have Tuesday from 7 to 8 pm in or right beside their best hours, and three of the four Instagram ones back Wednesday evening. The details are in our guides to the best time to post [on Facebook](/blog/best-time-to-post-on-facebook) and [on Instagram](/blog/best-time-to-post-on-instagram).
 
-Look at the last row first. The question about old clothes had 63 likes, more than any other post in the table, and it didn't fill a single seat. If Ines had judged the month by likes, she'd have planned August around questions like that one. The post about Margaret had 26 likes, fewer than half as many, and it filled a third of the class.
+Then keep the same times all month. If you change the hour and the kind of post at once, and something does well, you won't know which of the two did it. Find out what people like first. You can play with the clock in August.
 
-The two numbers are so different because they measure different things. People like a post when they enjoy it, and it takes one tap. They book when a post answers something they needed to know. A clear answer isn't always entertaining, so the most useful posts in a month can look unsuccessful if you only count the likes.
+## Which Posts Worked?
 
-This doesn't mean that the chat posts should go. They keep followers interested between invitations, and somebody who commented on July 8 may be the person who booked on July 15. They need to be judged by the comments they start, while the invitations are judged by the bookings.
+Go back to the thing you said you'd count. The form tells Nell that twelve people signed up. To find out where they came from, she asks them when they arrive, over the chips.
 
-For August, the shop should look at what the top three posts have in common. Each one shows a beginner what they'll make or what the shop provides. That is a specific instruction for the next calendar, and it's more helpful than "post more often".
-
-## Spreadsheet or publishing tool?
-
-Start with a spreadsheet. It's free, and a month of using one shows you what you actually need. You'll find out whether your difficulty is publishing on time, agreeing on the wording or collecting results, and each of those points to a different kind of tool.
-
-| | Spreadsheet | Publishing calendar |
+| Post | Seats | Likes |
 |---|---|---|
-| Cost | Free | From free to about $50 a month for a small business |
-| Works well for | Up to three or four posts a week | More posts, more networks or more people |
-| Publishing | You copy, paste and post | Posts are published automatically |
-| If a date changes | You edit each row | You move the post to a new day |
-| Results | You type them in | They're collected for you |
+| Gloria with her arms folded, July 15 | 4 | 26 |
+| Haven't played since you were nine, July 14 | 3 | 41 |
+| Five seats left, July 19 | 3 | 12 |
+| Two seats left, July 22 | 2 | 9 |
+| The biggest argument, July 8 | 0 | 63 |
 
-The main limit of a spreadsheet is in the third row. It can remind you of a post, but someone has to be there at 7 p.m. to copy the caption, attach the photo and publish it. For a shop that closes at six, that means doing it from home. A missed post now and then does no harm. If you miss two in one week because nobody was free to publish them, it's time to add a tool.
+The post about family arguments was the hit of the month. Sixty-three likes, and some of the comments were wonderful. It didn't fill a chair.
 
-You don't have to give up the spreadsheet to do that. Two free options work well next to one:
+If Nell went by likes, August would be sixteen questions about arguments. Gloria got fewer than half as many likes, and a third of the table came because of her. People tap a heart when something makes them smile. They sign up when something answers the question they were too shy to ask.
 
-- **[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite):** schedules Facebook and Instagram posts for free.
-- **[Buffer's free plan](https://buffer.com/pricing):** holds ten scheduled posts on each of three accounts, as of December 22, 2026. The July example has eight posts for each network, so the whole month fits.
+She should keep the arguments, though. Those posts are why people are still around when the invitation comes. Just don't ask a chat post to do an invitation's job, or the other way round.
 
-You plan the month in the sheet, as described above, and then schedule the posts in one of these tools in a single session. For a shop that only posts on Facebook and Instagram, that is enough.
+For August she might write down: "Another Gloria. And say what they don't need to bring." That's a better plan than "post more."
 
-### When to use Claritia
+## Do You Need a Tool for This?
 
-[Claritia](/platform/social) is our agentic marketing platform. It's useful when social posts are one part of a larger campaign. The sample shop is an example of this. Its posts lead to a booking form, and an email to past customers would probably fill a few seats as well. With separate tools, the form, the email and the posts each have to be created in a different place, and all of them have to show the same date.
+Not in the first month. A sheet is free, and after four weeks you'll know what bothers you about it. Usually it's that somebody has to be holding a phone at 7 pm on a Tuesday, when the shop closed at six.
 
-Here is how the class would be planned in Claritia:
+If you're on Facebook and Instagram, two free things will fix that:
 
-1. **Enter the goal.** For example: "Fill 12 seats in our beginners' sewing class on July 24."
-2. **Review the plan.** Claritia drafts the posts for both networks, the emails and the form, each with a date.
-3. **Edit and approve.** Each piece goes out at its scheduled time once you've approved it.
-4. **Check the results.** You can see how many people signed up from each post.
+- **[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite)** schedules posts for both, and it's free.
+- **[Buffer's free plan](https://buffer.com/pricing)** holds ten scheduled posts for each of three accounts, as of December 22, 2026. July has eight for each network, so the whole month fits.
+
+Plan in the sheet, then sit down once and load everything in. For this shop, that's all it needs.
+
+Do look through next week's posts every Friday, once they're going out by themselves. Ten minutes will do. The lighthouse game may have sold out. And if something sad has happened in town, you'll want to hold back the one about family arguments.
+
+### When Claritia makes sense
+
+[Claritia](/platform/social) is ours, and it's for when the posts are only one part of it. Nell's posts all lead to a form. An email to people who came in March would probably fill a few chairs as well. In separate tools that's three places to write the same date, and three to change it when the date moves.
+
+In Claritia she'd type "Fill 12 seats at our beginners' game night on July 24," and it would draft the posts, the emails and the form, each with a day. She'd rewrite the ones that don't sound like her, approve them, and they'd go out on time. Afterward she can see how many sign-ups came from each post, without asking anyone over the chips.
 
 ![A March calendar in Claritia with 16 posts planned across four networks](/assets/blog/ui/ui-social-calendar.webp)
 
-You still need to know your customers. Claritia can draft a post about a past student, but Ines has to supply the story and ask Margaret for permission. The fourth step then gives you the comparison from the previous section, because sign-ups are counted for each post.
+It doesn't know Gloria, so you'd have to tell it about her. It posts to Instagram, Facebook, LinkedIn and X, so if you're on TikTok or Pinterest, use Buffer. Growth is [$49 a month](/pricing), or $39 billed yearly, with five social accounts and 10,000 emails. For social posts alone, a free tool is the better buy. If you're somewhere in between, we've compared [marketing calendar software](/blog/marketing-calendar-software) of all sizes.
 
-Growth costs [$49 a month](/pricing), or $39 with yearly billing, and includes five social accounts and 10,000 emails. If you only need to schedule social posts, a free tool is a better choice. Claritia covers Instagram, Facebook, LinkedIn and X, so choose Buffer if you need TikTok or Pinterest.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with whatever you'd like to fill next month, and see the calendar it drafts.
 
-If you want to plan all your marketing in one place, see our comparison of [marketing calendar software](/blog/marketing-calendar-software).
+## Month Two
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** by entering your goal for next month. You'll get a first calendar of posts to review and edit.
+The second month is the one people don't finish. The first was new, and now it's an empty sheet again and you're busy.
 
-## How to keep your calendar going
-
-The second month is often harder than the first. In the first month the calendar is new and gets your attention. In the second it has to compete with everything else, and starting again from an empty sheet feels like too much. These habits reduce the work:
-
-- **Copy last month's sheet.** Keep the weekly pattern and replace the captions. The dates, the times and the names are already in place, so only the writing is left.
-- **Reuse two good posts.** New followers haven't seen them, and most others won't remember them. A tip about threading a machine is as useful in September as it was in July.
-- **Leave one slot open each week.** Use it for customer photos, new stock or news. If nothing comes up, a one-line question will fill it.
-- **Review next week's posts every Friday.** Ten minutes is enough to find anything that has changed, such as a fabric that has sold out or a class that is already full.
-- **Pause posts when needed.** Scheduled posts go out whatever is happening around them. If something serious happens in your community, hold any post that would seem out of place.
+So don't start with an empty sheet. Copy July, keep the days, the times and the names, and write over the captions. Use two of the good ones again. Hardly anybody saw them all, and a tip about sandwich bags doesn't go off. And leave one slot free each week for whatever turns up. If nothing does, ask people a question.
 
 ## Conclusion
 
-A social media content calendar moves the decisions to a time when you can think about them. The goal tells you what the month is for, the weekly pattern tells you what kind of post each day needs, and a complete row means that anyone can publish it. At the end of the month, the goal also tells you which posts to repeat.
+If a month feels like too much tonight, do one week. Four rows. Start with Teach, and answer the last thing a customer asked you.
 
-If a full month is too much to start with, plan one week. Begin with a teaching post that answers the last question a customer asked you. For more caption examples, read our [guide to social media for small businesses](/blog/social-media-marketing-for-small-business).
+Then check it against the rule from the beginning. Could Raj post this without phoning you? If so, that row's done. For more ideas about what to say, try our [guide to social media for small businesses](/blog/social-media-marketing-for-small-business).
 
-## FAQs about social media content calendars
+## FAQ
 
 ### What should a social media content calendar include?
 
-At a minimum, include the date, the network, the caption, the picture and the person responsible. The time, the type of post and the link make it easier to plan and check.
+The date, the network, the full caption, the picture and one person's name. The time, the type of post and the link are useful too, and that's all eight columns in our template.
 
-### How far ahead should you plan social media content?
+### How far ahead should you plan?
 
-One month works for most small businesses. Write the first two weeks in full and keep the last two as short notes, because some details will change. Turn those notes into complete captions before their week begins.
+A month is good for most small businesses. Finish the first two weeks and leave the last two rougher, because something will change. Just get them finished before their week begins.
 
-### Is there a free social media calendar template?
+### How many posts a week?
 
-Yes, the tables on this page are free to copy. The blank template works for any business, and the July example shows how to fill it in.
+Three or four. If you're doing it alone and it's a busy season, two that always go out are better than seven in one week and then silence.
 
-### How many posts a week should a content calendar have?
+### Can you put emails in it too?
 
-Three or four is a good target. If you manage social media on your own and have little time, plan two and post them consistently. A pace you can keep is more useful than a busy first week followed by nothing.
+You can write "Email" under Network. If you send them regularly, though, you'll want to note who gets each one and what came of it, and this template hasn't got room for that.
 
-### Can you use a social media content calendar for email?
+### What's the difference between a content plan and a content calendar?
 
-Yes. Enter "Email" in the network column, and you'll see everything your customers receive that week. If you send emails regularly, use a template with columns for the audience and the result, so you can see who has received what.
-
-### What is the difference between a content calendar and a content plan?
-
-A content plan explains why you're posting and who the posts are for. A content calendar lists what goes out on each date. One or two sentences of planning are enough before you fill in the calendar.
+The plan says who you're talking to and why. The calendar says what goes out on Thursday. For a small business, two sentences of plan is enough to start on the calendar.

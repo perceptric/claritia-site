@@ -1,487 +1,264 @@
 ---
 title: Marketing Automation for Ecommerce: 8 Flows to Set Up (2027)
-description: Eight marketing automation flows for ecommerce with the waits, forks and stop rules for each, plus which ones need Klaviyo or Omnisend and what they cost.
+description: Eight ecommerce flows with when each one starts, how long it waits and what stops it, plus how to time a reorder email and what the tools cost.
 category: Workflows
 kind: workflow
 date: 2027-02-01
 ---
 
-Marketing automation for ecommerce is software that sends a message when a shopper does something, such as joining your list, leaving a checkout or placing an order. You set the rules once, and the software applies them to every shopper.
+Four days after somebody buys an aquarium from you, your store emails to ask how she's enjoying it.
 
-For a small store, the benefit is timing. A new customer has questions on the day the package arrives, and someone who buys coffee or tea needs more of it a few weeks later. You know this, but you can't check every order every morning and write to the right people by hand. Automation does the checking for you.
+There are no fish in it. There won't be any for about a month, because that's how long you tell everyone to run a new tank before anything moves in. It says so on the box. You put it on the box! And there's your email, five gold stars across the top, asking about an empty glass cube full of water.
 
-The difficulty is knowing what to set up. The tools advertise dozens of automations, and store owners often choose one before they've decided what they need from it. Some pay for a large tool and use a small part of it. Others choose a small tool, and later find that it can't see the one thing their most important message depends on.
+The email itself was probably fine. It was just sent by something that knows an order came in and doesn't know what an aquarium is. That's marketing automation for ecommerce in a nutshell: the software is very good at noticing and has no common sense at all, so the common sense has to come from you. You put it in once, as a waiting time, a question or a reason to stop.
 
-This guide covers eight automations that suit most online stores. For each one, it explains when the message should go out, who should get a different version and when it should stop. It then shows how to work out the timing from your own past orders, which ones to set up first, how to test them, and what the tools cost.
+This guide goes through the eight flows most online stores want, with those three things worked out for each. The words inside the emails are a different job, and our guide to [ecommerce email marketing](/blog/email-marketing-for-ecommerce) has seven of those written out.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have your welcome flow and first-order email drafted this week.
+Marketing automation for ecommerce means your store sends a message by itself when a shopper does something, like leaving a checkout or placing a first order. Start with the unfinished checkout, then add the first order and the days after delivery. Set the waits from your own order dates, and check whether somebody has bought again right before each email leaves.
 
-## Key takeaways
+- Six of the eight flows work with what any store knows: sign-ups, checkouts and orders.
+- The other two need a tool that sees product pages or stock, such as Klaviyo.
+- For a list of 5,000, expect to pay between about $7 and $100 a month.
 
-- Most tools can run automations based on sign-ups, checkouts and orders. In Claritia the checkout flow needs a Shopify store, and order flows can start from Shopify or a Stripe payment.
-- Choose Klaviyo if you want to write to people who looked at a product and left, or to send automatic back-in-stock alerts.
-- Look at Omnisend first if your store runs on WooCommerce, BigCommerce or Wix.
-- Base your waiting times on your own order dates. Ten past customers are enough for a first estimate.
-- Check Shopify's built-in tool before you shop around. It handles several of these automations for very little money.
+## The 8 Flows on One Page
 
-## The 8 best marketing automation flows for ecommerce
+A flow is a short set of messages that starts when something happens and ends when it should. Our example is a made-up store on Shopify that sells aquariums, filters, food and plants to about 5,000 people. A few of them buy a tank. Most of them buy filter cartridges, forever.
 
-Most email tools call an automation a **flow**. A flow is a short set of messages that starts when something happens, waits, sends an email, and ends. You can only run it if your tool can see the thing that starts it. A tool that isn't connected to your checkout, for example, has no way of knowing that someone just left without paying.
-
-This is why the column "Your tool has to see" matters more than any other in this table:
-
-| | Flow | Your tool has to see | Claritia with Shopify | When you need a store tool |
+| | Flow | Starts when | Waits | Stops when |
 |---|---|---|---|---|
-| 1 | New subscriber | A sign-up form | Yes | No need |
-| 2 | Looked and left | Product pages people view | No | Klaviyo |
-| 3 | Left at checkout | A checkout without an order | Yes | Omnisend or Klaviyo, if you aren't on Shopify |
-| 4 | First order | A new customer | Yes | Same as above |
-| 5 | After delivery | An order, plus your shipping time | Yes | Same as above |
-| 6 | Time to reorder | An order, plus how long it lasts | Yes, with one wait for everyone | Klaviyo, if each product runs out at its own speed |
-| 7 | Back in stock | Your stock levels | Only by hand | Klaviyo |
-| 8 | Gone silent | Past orders | Yes, as a group | No need |
+| 1 | New subscriber | They join your list | Now, day 2, day 6 | They order |
+| 2 | Looked and left | They view a product twice | 4 hours | They start a checkout |
+| 3 | Left at checkout | A checkout sits unfinished | 1 hour, then 22 more | They order |
+| 4 | First order | A new customer pays | 2 hours | It's sent |
+| 5 | After delivery | An order | Shipping time plus a day, then until they've used it | Both are sent |
+| 6 | Time to reorder | An order | Your usual gap, less a week | They order |
+| 7 | Back in stock | The delivery arrives | None | It sells out again |
+| 8 | Gone quiet | Nothing for twice your usual gap | None, then 10 days | They order or say goodbye |
 
-Six of the eight use information that every store already has: who signed up, who started a checkout and who ordered. The other two, numbers 2 and 7, need a tool that also follows which products people view or how many you have in stock. If you don't need those two, you have many more tools to choose from.
+The "Starts when" column is where a tool can let you down. It can only react to something it can see. If your email tool isn't connected to your checkout, nobody has told it that a man just walked away from a $140 filter, and no setting will fix that. So before you pay for anything, look at the flows you want and ask whether the tool can see where they start.
 
-Klaviyo's help pages explain how it [tracks the products people view](https://help.klaviyo.com/hc/en-us/articles/115005080407) on a Shopify store. Omnisend's pricing page mentions ready-made flows for welcome, cart and after-purchase, and groups based on shopping behavior. It doesn't mention product views or stock alerts, so ask before you sign up for either.
+## Build This One First: Left at Checkout
 
-### The three settings every flow needs
+We'll take them out of order, because this is the one to build this week. These people chose something, typed in their address and stopped. Nobody on your list is closer to buying.
 
-We'll use one example through this guide. Fernlea Tea is an illustrative store on Shopify that sells loose-leaf tea and tea bags to about 5,000 people. Tea works well as an example because customers finish it and buy again.
+An hour is a good first wait. It's long enough for somebody who's still looking for their card, and short enough that they remember. A second email about 22 hours later catches the ones who were on the bus.
 
-Every flow in this guide has the same three settings. The **wait** is how long the flow pauses before it sends something. The **fork** is a question that divides people, so that each group gets a message that fits. The **end** is what makes the flow stop. Here they are for the flow that reminds Fernlea's customers to order more tea:
+Then there's one question that makes a big difference: have they bought from you before?
 
-:::board
-title: Three settings for the reorder flow
-columns: Setting | The question it answers | Fernlea's setting
-Wait | How long before the message goes out? | #34 days after an order
-Fork | What sends people down different paths? | #Ordered since then?
-End | When does the flow stop? | #When the customer orders
-pop: flag | The end protects your customers | Nobody gets a message that no longer fits
+If they have, they know you. The doorbell rang, or the baby woke up. Send a link and get out of the way:
+
+> Hi Tomas, your filter cartridges are still in the cart. You can finish the order here.
+
+If they haven't, a link won't do much, because they may have stopped for a reason. They're about to have a glass tank mailed to them by a store they've never used. What are they wondering?
+
+:::copy Checkout reminder for a new customer
+**Subject:** Your tank is still in the cart
+
+Hi Ayla,
+
+You left the 10-gallon tank at the checkout, and if you're wondering whether it'll arrive in one piece, that's the question we'd have too.
+
+It's packed in a double box. If there's so much as a crack, send us a photo and we'll send another one. You don't have to mail the broken one back.
+
+[Finish my order]
+
+And if it's something else, reply to this. A person reads it.
 :::
 
-Decide on these three before you write any emails. A customer who ordered tea yesterday doesn't want a reminder to buy tea, and it makes no difference how well the reminder is written. The settings decide whether a message is welcome, and the words can only improve one that already is.
+Put your own worry in there. For clothes it's the size, for food it's the delivery day, and for anything over $100 it's usually whether they can return it. If you don't know, look at which question comes up most in your messages.
 
-## Flows to send before the first order
+The clothing brand minnow splits its shoppers like this, according to [a Klaviyo customer story](https://klaviyo.com/au/customers/case-studies/minnow). Regulars get a plain reminder, and new people are shown the welcome discount they already had. There's another good idea in the same story. Someone who joined your list this morning and left a checkout this afternoon is in two flows at once, so minnow pauses the welcome until the checkout emails are done. If your tool can't pause, have the welcome skip anyone who started a checkout in the last two days.
 
-The first three flows are for people who are interested but haven't paid yet. These are the easiest to overdo. Someone who has looked at a product or left an address hasn't agreed to much, and a long series of emails can put them off before they've bought anything. So each of these flows ends early:
+In Claritia, this one starts when a Shopify checkout has been unfinished for an hour, and only if the shopper got as far as typing an email address. If you're using Shopify's own free reminder, switch one of the two off, or Ayla hears about her tank twice.
 
-| Flow | Waits | The fork | It ends when |
-|---|---|---|---|
-| 1. New subscriber | Now, day 2, day 6 | Did they say loose leaf or bags? | They order |
-| 2. Looked and left | 4 hours, then nothing for 14 days | Have they ordered before? | They open a checkout |
-| 3. Left at checkout | 1 hour, then 22 hours | New customer or regular? | They order, or it's been two days |
+## After They Buy
 
-### 1. Welcome new subscribers
+Plenty of stores go silent here. They send a receipt, and the next thing the customer hears is Black Friday. But somebody who's waiting for a package reads everything you send, so be useful while you have them.
 
-A welcome flow introduces your store to someone who has just joined your list. The usual problem is that you know nothing about that person except an email address, so everyone gets the same introduction. Fernlea would end up sending advice about teapots to someone who drops a tea bag in a mug at work.
+### First order
 
-One question on the sign-up form solves this. It should be easy to answer, and the answer should change what you send:
+**Starts:** a new customer pays. **Waits:** two hours. **Stops:** when it's sent.
 
-:::form
-title: Get tea notes from Fernlea
-text: Three emails a month, chosen by how you make your tea.
-Your email | hazel@example.com
-How do you make your tea? | *Loose leaf, in a pot* / Bags, in a mug / A bit of both
-button: Sign me up
+The receipt has the products and the total. This is for what the receipt leaves out: when it'll come, what to do when it does, and who to write to if it's wrong. One short email.
+
+Watch what you choose as the start. Most tools offer both "new customer" and "order," and they sound like the same thing. Pick "order" and a man who's bought filters from you for three years gets a warm welcome to the family.
+
+### After delivery
+
+**Starts:** an order. **Waits:** your shipping time plus a day for the first, and as long as it takes to use the thing for the second. **Stops:** when both are sent.
+
+Two emails. The first helps them get it right, and the second asks for a review.
+
+For the first, count from the doorstep and not from the payment. If your packages take three days, day four is good. That's when Ayla has the tank on the table and is about to do something hasty:
+
+:::copy The day after it arrives
+**Subject:** Before you put any fish in
+
+Hi Ayla,
+
+Your tank should be with you by now. The hardest part comes first, and it's waiting.
+
+Fill it, switch the filter on, and leave it running for about a month before you add fish. It'll look like nothing is happening. A lot is happening, and your fish will be much happier for it.
+
+If the water goes cloudy in the first week, don't worry. That's common, and it clears.
+
+[See what to do each week]
 :::
 
-The welcome itself can be three emails, each with one job. The first says hello, the second helps the reader choose, and the third deals with the last practical worry before an order, which is usually shipping or returns. The answer on the form changes the first two:
+It sounds like a small kindness, and it's also the store looking after itself. Somebody who puts fish in on the first evening and loses them blames the tank, and tells people so in a review.
 
-:::board
-title: One answer, two paths
-columns: When | Loose leaf, in a pot | Bags, in a mug
-Now | Hello, and three loose teas to try first | Hello, and three boxes of bags to try first
-Day 2 | Which loose teas are mild or strong | Which bags are mild or strong
-Day 6 | Shipping and returns | The same email
-pop: flow | Hazel takes the first path | People who chose both do too
-:::
+Now the review. When will they have an opinion? For a bag of fish food, a couple of weeks. For the tank, six. If your tool can only give you one wait for every order, choose the longer one. Nobody minds being asked late. Being asked early is how you end up with three stars and "no fish yet."
 
-Fernlea writes five emails in total and every subscriber receives three. The last one is the same for everyone, because shipping doesn't depend on how you make tea.
+Your tool also can't see that Ayla's box arrived in pieces and that she's been writing to you about it since Tuesday. Someone has to take her out of the flow. Tell whoever answers your messages that it's part of the job.
 
-If someone orders on the first day, this flow should end. That person no longer needs help choosing, and the first-order flow takes over from there.
+### Time to reorder
 
-### 2. Follow up on a product someone viewed
+**Starts:** an order. **Waits:** your usual gap, less a week. **Stops:** when they order.
 
-This flow writes to someone who looked at a product and left without starting a checkout. It can bring people back, but it needs the most care of the eight. The shopper didn't give you anything or ask you for anything. They only looked, and an email that arrives a few minutes later tells them that they were being watched.
+If what you sell runs out, this may turn out to be your favorite. The customer doesn't have to remember, and you get the second order.
 
-Three rules keep it acceptable:
+People often stock up early, though, and "Running low?" two days after they've bought six looks careless. So ask "have they ordered since?" and ask it right before the email goes out. Some stores put that check at the beginning of the wait, when the answer is always no.
 
-- **Wait until the visit is clearly over.** Four hours is a reasonable start.
-- **Look for repeated interest.** Someone who has viewed the same product twice is probably considering it. A single view may have been an accident.
-- **Leave a long gap.** Don't send another for at least two weeks.
+As for how long to wait, you've got the answer in your order list already.
 
-The wording matters too. The email should be about the product, and it should tell the reader something that would help them decide. Compare two versions of the same reminder:
+## How to Time the Reorder Email
 
-:::compare
-left: Feels intrusive
-right: Feels helpful
-"We saw you looking at our smoked tea" | "What our smoked tea tastes like, and how to brew it"
-Ten minutes after the visit | Four hours after the visit
-After every visit | Once in two weeks at most
-:::
+Find ten people who've ordered at least twice. Count the days between their first and second order, and write the numbers from smallest to biggest. Here are the aquarium store's:
 
-The version on the right would be worth reading even if the shopper had never visited the product page. That's a good test for this flow. If the email only makes sense because you were watching, rewrite it.
+**19, 25, 28, 30, 33, 35, 38, 44, 57, 101**
 
-### 3. Bring people back to an unfinished checkout
+With ten numbers, the middle is between the fifth and the sixth. That's 33 and 35, so 34 days. Take off a week, to leave time for ordering and shipping, and the reminder goes out on day 27.
 
-Someone who started a checkout is much closer to buying than someone who only looked, so most stores get this flow running first. The timing is simple: one message after an hour, for people who were interrupted, and another about 22 hours later. What makes the difference is the fork, because two kinds of people leave a checkout.
+By day 27, two of the ten have already reordered. The check catches them. The other eight get an email at about the moment they look at the filter and think, hm.
 
-The first kind has bought from you before. They know what your tea is like and how your shipping works. Something interrupted them, and all they need is a way back:
+Why not take the average? Because of the last one. Somebody went 101 days, and who knows why. Perhaps the fish had a quiet spring. That one person drags the average up to 41, and you'd be writing a week later to everybody, when some of them have already bought their cartridges somewhere else. The middle number doesn't care about him.
 
-> Hi Omar, your breakfast tea is still in your cart. You can finish the order here.
+Leave out orders from November and December, because gifts muddle everything. And if you sell some things that last three weeks and others that last four months, do the sum for each. That's about the point where Klaviyo starts earning its price, since it can give each product its own timing.
 
-The second kind has never ordered. They may have stopped because they weren't sure about something, and a link alone won't change that. Their version should answer the likely question before it asks them to finish:
+## Before They've Bought Anything
 
-:::email
-from: Fernlea Tea
-subject: Your smoked tea is still in your cart
-Hi Hazel, you left a tin of our smoked tea at the checkout. It has a strong flavor, so it's reasonable to wonder whether you'll like it.
-If you don't, you can send it back. Reply to this email if you have a question before you order.
-button: Finish my order
-pop: shield | The return policy comes first | It answers a new shopper's main worry
-:::
+These people haven't agreed to much. They looked at something, or gave you an address. It's easy to overdo.
 
-The clothing brand minnow divides its shoppers this way, according to [a Klaviyo customer story](https://klaviyo.com/au/customers/case-studies/minnow). Returning customers get a plain reminder, and new ones are shown the welcome discount they already had.
+### New subscriber
 
-The same story describes another useful rule. A new subscriber who leaves a checkout is in two flows at once, and could receive a welcome email and a checkout reminder on the same day. When this happens, minnow pauses the welcome until the checkout emails are done. If your tool can't pause a flow, let the welcome skip anyone who started a checkout in the last two days.
+**Starts:** someone joins your list. **Waits:** now, day 2, day 6. **Stops:** when they order.
 
-In Claritia, this flow starts when a Shopify checkout has been unfinished for an hour. There are three conditions. The shopper must have typed an email address by then, or there's nobody to write to. It works for Shopify stores only. And if you already use Shopify's own free reminder, switch one of the two off, so that shoppers don't get both.
+The trouble with welcome emails is that you know nothing about the person except an address, so everybody gets the same hello. One question on the form fixes that, as long as the answer changes what you send. For the aquarium store it's obvious:
 
-## Flows to send after the first order
+*Do you have a tank already? Yes / Not yet / I'm still thinking about it*
 
-The next three flows are for people who have already paid. Many stores stop writing at this point, or send only a receipt. But a new customer is waiting for a package and pays attention to your emails, so this is a good time to be useful to them. Most of the work here is getting the wait right:
+Someone with three tanks at home doesn't need "Your first aquarium in five steps." Someone who's still thinking doesn't need a deal on cartridges. So the first two emails come in two versions, and the third, about shipping and returns, is the same for all. That's five emails to write, and nobody gets more than three.
 
-| Flow | Waits | The fork | It ends when |
-|---|---|---|---|
-| 4. First order | 2 hours | None | It's sent |
-| 5. After delivery | Shipping time plus 1 day, then 12 more days | Has a problem been reported? A person checks this | Both emails are sent, or you take the customer out |
-| 6. Time to reorder | Your usual gap, minus a week | Have they ordered since? | They order |
+### Looked and left
 
-### 4. Thank first-time customers
+**Starts:** someone views the same product twice. **Waits:** four hours. **Stops:** when they start a checkout.
 
-One short email is enough here. The order confirmation already lists the products and the price, so this note should cover what the confirmation leaves out: what happens next, when the package should arrive, and who to contact if something goes wrong.
+This needs more care than any of the others, because the shopper didn't ask you for anything. "We saw you looking at the 30-gallon tank" ten minutes later is how a shop assistant gets avoided.
 
-Pay attention to what starts the flow. Most tools let you choose between "new customer" and "order", and the two sound alike. If you choose "order", the flow starts every time anyone buys. A customer who has been ordering for three years gets an email that welcomes them to the store, and it tells them that you haven't noticed them. Choose "new customer".
+Wait until the visit is well over, go by a second look at the same thing and not a first one, and don't send another for two weeks. Then write something they'd be glad of even if you'd never been watching. "Will a 30-gallon tank fit on a normal shelf?" is a good email to anyone. (It weighs more than 250 pounds when it's full, so no.)
 
-### 5. Help customers use what they bought
+Claritia can't do this one, since it doesn't see which products people view. Klaviyo can, and its help pages explain how it [tracks product views](https://help.klaviyo.com/hc/en-us/articles/115005080407) on a Shopify store. Omnisend's pricing page doesn't mention it, so ask before you sign up there.
 
-This flow has two emails. The first explains how to use the product, and the second asks for a review. Both depend on the customer having the product in their hands, so count the days from delivery and not from the order. Fernlea's orders take three days to arrive, which gives this timeline:
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your checkout and reorder emails drafted this week.
 
-:::week
-title: Hazel's first order, day by day
-Day 0 | check | She pays for a tin of smoked tea | Flow 4 sends its note
-Day 3 | home | The package arrives | No email
-Day 4 | page | How to brew it | Flow 5, first email
-Day 16 | star | How do you like it? | Flow 5, second email
-:::
+## The Two You Can Leave for Later
 
-The brewing tips arrive the day after the tin does, when Hazel is most likely to need them. The review request waits almost two weeks, so she has time to form an opinion. If Fernlea had counted from the order and chosen two days, Hazel would have received brewing tips for tea she didn't have yet.
+### Back in stock
 
-Keep the first email practical. It should help the customer get a good result the first time:
+**Starts:** the delivery arrives. **Waits:** not a minute. **Stops:** when it's gone again.
 
-:::email
-from: Fernlea Tea
-subject: How to brew your smoked tea
-Hi Hazel, your tin should be with you by now. This tea is easy to brew too strong, so here is what we recommend.
-Use one spoon for each cup and water just off the boil. Take the leaves out after three minutes, because by five it turns bitter.
-It goes well with anything buttery.
-button: See more ways to brew it
-:::
+The little cube tank sells out, and 200 people leave an address. Then the truck comes, and there are 40 on it.
 
-This also protects the store. Someone who brews the tea for too long and finds it bitter will probably blame the tea, and the review will say so.
+If you write to all 200, 40 get a tank and 160 click through to "sold out" for the second time in a month. So write to the first 60 who asked. Not all of them will still want it, which is why it's a few more than 40. If there are any left the next morning, write to the next group.
 
-Two situations need extra care. Orders abroad take longer, so if you ship overseas, give those customers a separate path with an extra week in it. The other is a customer whose jar arrived broken, who shouldn't be asked for five stars. Most email tools can't see that a complaint came in, so someone has to take that customer out of the flow. Write this step down for whoever answers your mail.
+To do it automatically, your tool has to see your stock. You can also do it by hand. Put a [back-in-stock form](/templates/ecommerce-back-in-stock) on the sold-out page, count the boxes when they come, and send the email yourself, oldest requests first. If that happens three times a year, it's no reason to buy bigger software.
 
-### 6. Remind customers to reorder
+### Gone quiet
 
-If you sell something that runs out, this flow writes to customers shortly before they need more. It's helpful to them, because they don't have to remember, and it brings a second order to the store.
+**Starts:** nothing for twice your usual gap. **Waits:** 10 days between the two emails. **Stops:** when they order or say goodbye.
 
-It has one common fault. People often restock early, and a reminder that arrives two days after a new order makes the store look careless. The way to avoid it is to ask "Has this customer ordered since?" at the right moment. Some stores check at the beginning of the wait, when the answer is always no. Place the check immediately before the email goes out, and it will catch everyone who bought in between.
+Most stores pick 90 days for this because it's a round number. It depends what you sell. Somebody who hasn't bought a mattress in 90 days is a normal person. The aquarium store's usual gap is 34 days, so after 68 a regular has skipped one, and that's a good moment to ask.
 
-The other question is how long the wait should be, and you can answer that from your own orders.
+Write to people according to how well you know them. Someone with five orders gets a real letter that mentions what they used to buy. Someone who came once for a sale gets two lines. And leave the door open for an honest answer: "If you've stopped keeping fish, reply and tell us, and we'll stop writing to you about them." (You might get offered some secondhand tanks.)
 
-### How to work out when to send a reorder email
+In Claritia you describe the group in a sentence, like "ordered twice or more, nothing in 68 days," and people join it by themselves.
 
-The email should arrive about a week before most people run out. That gives them time to order and receive the package. You can't see how much tea is left in someone's tin, but you can see how long people usually take to order again. Ten past customers are enough for a first estimate:
+## Test It by Shopping
 
-1. Pick ten people who have ordered at least twice.
-2. Count the days between their first and second order.
-3. Write the numbers from shortest to longest, and find the middle.
+A preview shows you a nice email. It can't tell you whether that email arrives twice. So buy something from yourself, with an address your store has never seen, and refund it afterward.
 
-These are Fernlea's ten customers:
+1. Sign up through your form. The welcome should come within a few minutes.
+2. Start a checkout, type your email, close the tab. An hour later, one reminder comes, and the welcome holds back.
+3. Click the link in it and pay. The second reminder should never arrive.
+4. Wait two hours for the first-order email.
+5. Order again the next day. You shouldn't be welcomed again as a new customer.
+6. Unsubscribe. The marketing stops, and the shipping email still comes.
 
-:::chart
-title: Days before each of the ten bought tea again
-unit:
-Hazel: 24
-Omar: 31
-Priya: 33
-Luke: 38
-Mei: 40
-Tom: 42
-Ana: 45
-Joel: 52
-Ruth: 61
-Bea: 90
-:::
+Three and five find the most mistakes, because both are about an email that *shouldn't* come. If you've only got time for two, do those.
 
-With ten numbers, the middle falls between the fifth and the sixth, which are 40 and 42. So the usual gap is about 41 days. Take off a week, and the reminder goes out on day 34. By then, three of the ten have already ordered again, and the check removes them:
+Then keep one page with every flow on it: what starts it, how long it waits, when you last looked. Go through it twice a year. Products get discontinued, codes end up on coupon sites, and the mail slows down in December, when you'll want to add a few days to the review request.
 
-:::board
-title: The reorder flow on day 34
-columns: Customer | Ordered again? | What the flow does
-Hazel | Yes, on day 24 | #Ends
-Omar | Yes, on day 31 | #Ends
-Priya | Yes, on day 33 | #Ends
-Luke | Not yet | +Sends the reminder
-Mei | Not yet | +Sends the reminder
-pop: users | Seven of ten get the email | Three don't need it
-:::
+## What Do the Tools Cost?
 
-You may be tempted to use the average, since it's easier to calculate. The trouble is that one slow customer can change it. Bea took 90 days, and she alone pulls Fernlea's average up to about 46. A wait based on that number would be five days longer, and more people would have run out or bought tea somewhere else by the time the email arrived. The middle value isn't affected by one unusual customer.
+It depends on what they count. Shopify and Claritia charge by the emails you send. Omnisend and Klaviyo charge by the number of people on your list.
 
-Leave November and December orders out of your ten as well. Gifts are often bought close together, which can make the usual gap look shorter than it is for the rest of the year.
+The aquarium store sends three newsletters a month to 5,000 people, which is 15,000 emails. The flows add about 1,650 on top, for something like 150 new subscribers, 90 unfinished checkouts and 260 orders a month. So all those clever flows together are about a tenth of what you send, and the newsletters are the rest.
 
-This method gives you one wait for everyone, which is fine when your products last about the same time. If you sell both a small tin that lasts three weeks and a large bag that lasts four months, repeat the calculation for each. A tool like Klaviyo becomes more useful at that point, because it can give each product its own timing.
+Here's what 16,650 emails to 5,000 people costs, billed monthly. We read the prices on December 22, 2026.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your reorder email written before your next customer runs out.
-
-## Flows that bring customers back
-
-The last two flows are for people who couldn't get what they wanted and people who have stopped buying. In a small store neither one runs often, so they can wait until the first six are working.
-
-| Flow | Waits | The fork | It ends when |
-|---|---|---|---|
-| 7. Back in stock | None, send it at once | How many are left? | It's sold out again |
-| 8. Gone silent | Twice your usual gap, then 10 days | One past order, or several? | They click, order or say goodbye |
-
-### 7. Tell people when a product is back
-
-When a product sells out, some shoppers will leave an address and ask to hear when it returns. These are some of the easiest sales a store can make, because the person has already decided. The risk is in writing to too many people at once. Suppose Fernlea's smoked tea sold out, and 200 people asked to be told. When the delivery comes, it holds only 40 tins:
-
-:::stats
-title: The day the smoked tea returns
-200 | people are waiting
-40 | tins arrived
-60 | people get the first email
-:::
-
-If all 200 people hear at the same moment, 40 of them can buy a tin, and the other 160 may click through to a page that says "sold out" for the second time. That is worse than no email. So Fernlea writes to the first 60 people who asked. Not all of them will still want the tea, which is why the number is a little higher than the stock. If any tins are left the next day, it writes to the next group.
-
-To do this automatically, your tool has to see your stock levels. Without one, you can run it by hand:
-
-1. Put a [back-in-stock form](/templates/ecommerce-back-in-stock) on the sold-out page to collect addresses.
-2. Count your stock when the delivery arrives.
-3. Send the email yourself, starting with the oldest requests.
-
-For a small store that sells out a few times a year, this is often enough, and it's not a reason to pay for a larger tool.
-
-### 8. Write to customers who have gone silent
-
-This flow contacts people who used to buy and have stopped. Many stores choose a round number for it, such as 90 days, but the right number depends on what you sell. Someone who hasn't bought tea for three months has probably found another shop. Someone who bought a mattress three months ago won't need another one for years.
-
-So define "silent" by how often your own customers normally buy. Fernlea's usual gap is 41 days. A customer who has been away for twice as long, 82 days, has missed an order they would normally have made, and it makes sense to write.
-
-What you say depends on how well you know the person:
-
-- **Several orders:** write warmly and mention what they used to buy.
-- **One order in a sale:** keep it short, and give one reason to look again. This person may have come for the price alone.
-
-Omar has ordered five times, so his email can refer to that:
-
-:::email
-from: Fernlea Tea
-subject: A spring blend for breakfast tea drinkers
-Hi Omar, you've ordered our breakfast tea five times, so we thought you'd like to know about our spring blend. It's just as strong, with a little more citrus.
-If you've changed what you drink in the morning, reply and tell us. We read every answer.
-button: See the spring blend
-:::
-
-The email gives him a reason to come back that fits what he likes, and it also asks what changed. If several regulars reply with the same answer, Fernlea has learned something it couldn't see in its orders.
-
-In Claritia you describe each group in a sentence, such as "ordered twice or more, nothing in 82 days," and new people join it automatically. Make a second group for people with one order, so each gets the right version.
-
-## Which flows should you set up first?
-
-Start with the flows closest to a purchase, because they reach people who have already shown that they want to buy. Setting up all eight at once takes a long time, and it also makes mistakes hard to trace. If a customer receives two emails on the same day, and eight new flows are running, you'll have to look through all of them to find the cause.
-
-This order suits most stores:
-
-1. **Left at checkout,** because those shoppers are closest to buying.
-2. **First order and after delivery,** because every buyer passes through them.
-3. **New subscriber,** once you're working on growing your list.
-4. **Time to reorder,** if what you sell runs out.
-5. **Gone silent,** after you have a year of orders to look at.
-6. **Looked and left** and **back in stock** last, when the first flows are paying their way.
-
-Adjust it to what you sell. A store with one large product, such as cribs, can leave out the reorder flow, since few people buy a second one. Fernlea does the opposite and moves that flow up a place, because its sales depend on the second tin:
-
-:::steps
-title: Fernlea's setup order
-form | Left at checkout | Shopify can see it
-heart | First order and after delivery | Every buyer gets these
-cal | Time to reorder | Moved up, because tea runs out
-mail | New subscriber | When list growth starts
-users | Gone silent | After a year of orders
-search | Looked and left, back in stock | Last, with a store tool
-:::
-
-One flow a week is a good pace. Build it, watch a few real customers go through it, and start the next one when you're satisfied.
-
-This guide is about when to send and who to send to. For the words inside each email, our guide to [ecommerce email marketing](/blog/email-marketing-for-ecommerce) has seven of them written out in full.
-
-## How to test your flows
-
-The best way to test a flow is to go through it as a customer. A preview shows you what an email looks like, but it can't show you whether the email arrives at the right time, or stops when it should. Use an email address your store has never seen, buy something small, and refund it afterward.
-
-| Step | What you do | What should happen |
+| Tool | A month | What you get of the eight |
 |---|---|---|
-| 1 | Sign up through your form | The welcome arrives within a few minutes |
-| 2 | Start a checkout, type your email and close the tab | A reminder after about an hour, and the welcome holds back |
-| 3 | Use the link in the reminder and pay | The second reminder never comes |
-| 4 | Wait a few hours | One first-order note |
-| 5 | Order again the next day | No second "welcome, new customer" |
-| 6 | Unsubscribe | Marketing stops, and the shipping email still arrives |
+| [Shopify Messaging](https://www.shopify.com/email-marketing) | About $7 | Welcome, upsell and win-back templates, your own workflows, free checkout emails |
+| [Claritia](/pricing) | $59 | Six of them on Shopify, plus posts, forms and landing pages |
+| [Omnisend](https://www.omnisend.com/pricing/) Standard | $81 | Checkout and order flows, on Shopify and other store builders. Texts are on Pro, at $90 |
+| [Klaviyo](https://www.klaviyo.com/pricing) Email | $100 | All eight. Texts are extra |
 
-Steps 3 and 5 find the most problems, because both check that something *doesn't* arrive. It's easy to notice a missing email and much harder to notice one that shouldn't be there. If you only have time for part of the test, do those two.
+**On Shopify and watching every dollar?** Use Shopify's own. You get 10,000 emails a month for nothing and pay $1 for each 1,000 after that. Nothing else gets near it, and it's already in your admin.
 
-Write the results down as you go. A failure then points to its own cause:
+**On WooCommerce, BigCommerce or Wix?** Omnisend. Our checkout flow only works with Shopify.
 
-:::board
-title: Results of Fernlea's test order
-columns: Test | What arrived | Result
-Sign up | Welcome, after two minutes | +Pass
-Leave a checkout | Reminder, after an hour | +Pass
-Pay from the reminder | No second reminder | +Pass
-Order again | Another new-customer note | -Fix
-Unsubscribe | Shipping email only | +Pass
-pop: bolt | Flow 4 starts from "order" | Change it to "new customer"
-:::
-
-This is the fault described under the first-order flow. Fernlea chose the wrong starting point, and one test order was enough to find it before any regular customer did.
-
-While you test, open each message on your phone and check three more things:
-
-- Links go to the right product.
-- The first name is filled in, and the greeting still works when it's missing.
-- Replies go to an address that someone reads.
-
-## What can go wrong later
-
-A flow that passes its test can still fail months later. The flow itself hasn't changed, but the store around it has: products are discontinued, the mail slows down, someone turns on another app. These are the problems to watch for:
-
-- **Two tools send the same reminder.** Shopify's email and your new one both go out. Step 2 of the test catches it.
-- **The review request arrives before the package.** One slow week in the mail is enough. Add three days to flow 5 in December, and remove them in January.
-- **A code gets shared.** If your welcome code appears on a coupon site, orders with it rise while sign-ups stay flat. An end date on each code limits the damage.
-- **A flow links to something you no longer sell.** Check every link twice a year. The day the clocks change is an easy date to remember.
-- **Refunds count as orders.** Someone who returned everything gets a reorder email. Ask your tool how it treats refunded orders, because tools differ.
-
-You don't need to watch the flows every day. Look at them once a month, and compare the orders each one brought with the month before. If a number has risen or fallen sharply, open that flow first, because something in the store has probably changed.
-
-It also helps to keep one page that lists every flow with its start, its waits and the date you last checked it. When a customer forwards an odd email and asks why they got it, you can find the flow behind it in a minute. Fernlea's page could look like this:
-
-:::board
-title: Fernlea's list of flows
-columns: Flow | Starts with | Waits | Last checked
-Left at checkout | Unfinished checkout | 1 hour, then 22 hours | +May
-First order | New customer | 2 hours | +May
-Time to reorder | Order | 34 days | +May
-New subscriber | Sign-up form | Now, day 2, day 6 | -October
-pop: link | Check this one next | Its links may be out of date
-:::
-
-## How much does marketing automation for ecommerce cost?
-
-A store of Fernlea's size pays between about $7 and $100 a month. The range is wide because the tools charge for different things. Shopify and Claritia charge for the emails you send, while Omnisend and Klaviyo charge for the number of people on your list. To compare them, you need both numbers.
-
-Fernlea has 5,000 people on its list and sends them three newsletters a month, which makes 15,000 emails. The flows add these, using illustrative numbers:
-
-| Flow | People a month | Emails each | Total |
-|---|---|---|---|
-| New subscriber | 150 | 3 | 450 |
-| Left at checkout | 90 | 1 or 2 | 150 |
-| First order | 110 | 1 | 110 |
-| After delivery | 260 | 2 | 520 |
-| Time to reorder | 180 | 1 | 180 |
-| Gone silent | 120 | 2 | 240 |
-| **All flows** | | | **1,650** |
-
-All six flows together send 1,650 emails, about a tenth of what the newsletters send. This is worth knowing before you hesitate over adding another flow. Flows reach a few people at a time, so they add little to the bill, and the newsletters decide most of it.
-
-The total is 16,650 emails a month. This is what each tool charges for that, billed monthly and read on December 22, 2026:
-
-| Tool | Monthly cost | How many of the 8 |
-|---|---|---|
-| [Shopify Messaging](https://www.shopify.com/email-marketing) | About $7 | It has welcome, upsell and win-back templates, custom workflows and free checkout emails |
-| [Claritia](/pricing) | $59 | Six on Shopify, plus posts, forms and pages |
-| [Omnisend](https://www.omnisend.com/pricing/) Standard | $81 | The order and checkout flows on many store builders; texts are on Pro at $90 |
-| [Klaviyo](https://www.klaviyo.com/pricing) Email | $100 | All eight, with texts billed on top |
-
-:::chart
-title: Fernlea's monthly bill with each tool
-pick: Claritia Growth
-Shopify Messaging: 7
-Claritia Growth: 59
-Omnisend Standard: 81
-Klaviyo Email: 100
-:::
-
-### Which tool should you choose?
-
-The cheapest tool isn't always the best value, because a flow that brings in orders can pay for a higher price. It depends on what flows do for your store:
-
-- **You run Shopify on a tight budget:** choose Shopify Messaging. It's the store builder's own email tool, so it's already in your admin, and nothing here comes close to $7.
-- **Your store isn't on Shopify:** choose Omnisend. It's an email, text and web push tool for online stores, and it covers the checkout and order flows.
-- **Flows bring in a large share of your sales:** choose Klaviyo, an email and text marketing platform built around customer data. It costs $41 a month more than Claritia here, and that pays for flows 2 and 7 and much finer control.
-- **Flows are only part of your work:** consider Claritia, an agentic marketing platform that also handles launches and social posts.
+**Do your flows bring in a big share of your sales?** Klaviyo. It's $41 a month more than we are at this size, and for that you get numbers 2 and 7 and much finer timing. Its price follows your list, though, so read about [Klaviyo's pricing](/blog/klaviyo-pricing) before you grow into it.
 
 [![Klaviyo's homepage for online stores and consumer brands](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-If you choose Klaviyo, watch its contact count as you grow, because the price follows it. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) shows where the bill tends to rise.
+**Are the flows only half of what you never get around to?** Then have a look at us.
 
-## How to set up ecommerce flows with Claritia
+## Setting Up a Flow in Claritia
 
-[Claritia](/solutions/ecommerce) is our own product. It runs email flows, social posts, forms and campaigns from one place, and it suits small teams that pack the orders and write the emails too.
-
-In most tools you build a flow by placing each step on a diagram, and then you write each email. In Claritia, after you connect [Shopify](/integrations/shopify), you describe the flow in a sentence. It drafts the steps and the emails, and an owner approves them before anything goes live. This one starts with a new customer:
+[Claritia](/solutions/ecommerce) is our own product, and it's for small teams where the person writing the emails also packs the boxes. You connect [Shopify](/integrations/shopify), which you can do in the trial, and describe what you want: "When someone orders for the first time, thank them after two hours. The day after delivery, tell them how to start the tank." It lays out the steps and writes the emails, and an owner approves them before the first one leaves.
 
 ![A Claritia workflow that begins with a new Shopify customer and sends three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-You still make the decisions from this guide, such as the wait, the fork and the end. Claritia does the building and the first draft. The same tool can then write the launch email, the Instagram posts and the page for Fernlea's spring blend.
+You still bring the month without fish and the 27 days. When the spring plants come in, the same place writes the announcement, the Instagram post and the page.
 
-It has limits that matter to a store. It can't see product views or stock levels, so flow 2 isn't possible and flow 7 has to be sent by hand. You can connect the store during the trial and test the other flows with real orders. Texts work through your own Twilio account.
+It can't see product views or stock, so number 2 is out and number 7 is by hand. The reorder flow has one wait for everyone. Texts go through your own Twilio account.
 
-## FAQs about marketing automation for ecommerce
+## Conclusion
+
+Get your order list out tonight and find ten people who bought twice. That gives you the middle number, and the middle number gives you the wait for the reorder flow and for the people who've gone quiet.
+
+Then build the checkout reminder, place a test order, and leave it alone for a week before you start the next. One flow a week is plenty. If two emails land on the same customer in the same hour, you want to be able to guess why.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days with your own store connected. No card needed.
+
+## FAQ
 
 ### What is marketing automation for ecommerce?
 
-It's software that reacts to what shoppers do. Someone joins your list, leaves a checkout or places an order, and the right message follows without anyone sending it by hand.
+It's software that reacts to what shoppers do. Somebody leaves a checkout or places an order, and the right message goes out without anyone pressing send.
 
-### Which ecommerce flow makes the most money?
+### Which flow makes the most money?
 
-It varies by store. The checkout reminder is a sensible first choice, because those shoppers had already picked something. Compare the orders from each flow after two months, and give your time to the one that is ahead.
-
-### Can Claritia send browse abandonment emails?
-
-No. Claritia has no trigger for people who only viewed a product. Klaviyo does, so choose it if browsing emails are important to you.
+It's different for every store. The checkout reminder is the safest place to start, because those people had already chosen something. After two months, compare the orders from each flow and spend your time on the one that's ahead.
 
 ### Does Claritia work with WooCommerce or Wix?
 
-Only in part. Its forms work on many kinds of websites, so you can run flow 1, and a Stripe payment can start an order flow. The checkout trigger is for Shopify only. For cart reminders on WooCommerce, BigCommerce or Wix, look at Omnisend.
+Only partly. Our forms work on most websites, so you can run the welcome flow, and a Stripe payment can start an order flow. Reminders about an unfinished checkout need Shopify.
 
-### How many ecommerce flows should a small store have?
+### Do flows replace newsletters?
 
-Three complete flows are worth more than eight unfinished ones. Checkout, first order and after delivery are a strong set for the first few months.
+No. A flow answers something one person did, and a newsletter tells everyone your news. If someone's in the middle of a checkout flow, they can skip that week's newsletter.
 
-### Do ecommerce flows replace newsletters?
+### How many flows does a small store need?
 
-No, you need both. Flows respond to something one person did, and a newsletter shares your news with everyone. Someone in the middle of a checkout flow can skip that week's newsletter.
-
-## Get started with Claritia
-
-A few flows with the right timing will do more for your store than a long list of half-tested ones, and the timing comes from your own orders. So begin there. Find ten customers who have ordered twice, write down the days between their orders, and circle the middle of the list. That number sets the wait for flows 6 and 8.
-
-Then set up the checkout reminder, and place a test order before you build the next one. The test shows you exactly what your next customer will receive.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days, and start by drafting the emails for your two order flows.
+Three good ones will do for a few months: checkout, first order and after delivery. Add the reorder one if what you sell runs out.

@@ -1,456 +1,260 @@
 ---
 title: Marketing Automation for SaaS: Workflows, Setup and Tools (2027)
-description: Set up marketing automation for SaaS: the signals your app must send, a signup-to-paid workflow with every wait and check, and an afternoon test plan.
+description: Set up marketing automation for SaaS: what your app has to report, a 14-day trial workflow with every check, a test plan, and four tools with prices.
 category: Workflows
 kind: workflow
 date: 2027-01-18
 ---
 
-Marketing automation for SaaS is software that emails people based on what they do in your product. A new signup gets a welcome, someone who is stuck gets help, and a customer who has paid stops hearing about the trial.
+Karl paid for your app on the second day of his trial. He tried it, he liked it, he got his card out.
 
-Most teams begin with something simpler: a fixed series of trial emails that goes to everyone on the same days. It is quick to set up, but it treats every signup as the same person. By the second week of a trial, one person has finished the setup and uses the product daily, another closed the tab on the first evening and never came back, and a third has already paid. The fixed series sends all three the same price email. The first may find it useful, the second is asked to pay for something that never worked for them, and the third wonders whether the payment went through.
+On day eleven he got an email from you: "Your trial is ending soon! Here are our plans."
 
-To treat these people differently, your email tool has to know which one is which. That information is inside your app, so your app has to send it. Once it does, one workflow of about five emails can look after most of your trials.
+So now Karl is writing to support to ask whether his payment went through. The same email went to Ines, who gave up on her first evening and hasn't been back. She's being asked for money for something she never got to work.
 
-This guide is for small software teams with a developer who can spare an hour or two. It explains which signals your app should send, walks through a complete trial workflow, and covers what to send after someone pays. It then shows how to test everything in an afternoon and which tools can run it.
+Nearly every trial starts out this way, with a list of emails and a day next to each one. It's quick to set up, and it treats everybody who signed up on a Tuesday as the same person. The fix is to let the emails look at what each person has done before they go out. This guide shows you how to do that for one trial, from the signals your app sends to the afternoon you spend testing it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your trial in a sentence and see the workflow laid out, step by step.
+To set up marketing automation for SaaS, have your app tell your email tool about a handful of things: a trial started, the person finished setup, the person paid. Then build one trial workflow of about six emails, and put a check in front of each one so it only goes to people it fits. Stop the whole thing the moment someone pays.
 
-## Key takeaways
+- Start with the trial. Emails for paying customers can come later.
+- Expect an hour or two of a developer's time, and then none.
+- Test it with four pretend people before a real one goes through.
 
-- Set up your signals first. If your app doesn't report "this person is set up," no tool can treat that person differently.
-- Split people by what they have done. Someone stuck on day four needs help, and someone who is set up and active is ready to hear the price.
-- Check for a payment right before every email. This is the easiest way to avoid sending trial emails to a paying customer.
-- Test the whole workflow with four pretend people, each on a different path.
-- Expect to send about five emails for each signup.
+## Your Email Tool Can't See Your App
 
-## Data you need for SaaS marketing automation
+This is the part that surprises people. You bought a tool that promises to send the right email at the right time, you connected your list, and it knows an address, a first name and the day they joined. Whether Ines ever finished setup is written down in your app's database, and that's where it stays until your app passes it on.
 
-An email tool can't see inside your product. It knows an address, and perhaps a name and a signup date, because those are what you gave it. Whether that person finished the setup, invited a colleague or hasn't logged in since Monday is recorded in your app's own database, and it stays there until your app passes it on.
+It does that by sending little messages, which developers call events. "ines@example.com started a trial." "karl@example.com paid."
 
-Your app does this by sending signals. Developers often call them **events**: short messages that say who did what, such as "ines@example.com created an account." A trial workflow needs about six of them, from your app and your payment tool, and they do two different jobs:
+We'll use one made-up app from here on. It's for small marinas. It shows which berths are free and who has booked them, and a trial lasts 14 days. The first thing a new customer does is draw their harbor by adding berths to a map. After that they can take bookings.
 
-- **Starters** begin a workflow. "A trial began" is a starter, because the welcome email goes out as soon as it arrives.
-- **Facts** are stored until the workflow needs them. "The map is ready" doesn't send anything by itself. The workflow looks it up a day later, when it has to decide what to say.
+Here's everything its trial emails need to know:
 
-The difference matters because teams tend to plan the starters and forget the facts. A starter is hard to overlook, since nothing gets sent without it. A missing fact causes no error at all. The emails go out on time, and everyone gets the same ones, because the workflow has nothing to tell people apart.
+| What happened | What it's for |
+|---|---|
+| A trial started, and when it ends | Sets off the welcome email |
+| Someone joined by invitation | Keeps the sales emails away from staff, and shows a colleague is on board |
+| The map is ready (five berths added) | Tells you who's stuck |
+| The first real booking came in | Tells you who's getting something out of it |
+| They paid | Stops the trial emails |
+| They closed the account | Stops everything except receipts |
 
-### An example: six signals for one trial
+Only the first two send anything by themselves. The rest are facts that sit there until the workflow needs to look something up. Those are the ones teams forget to ask for, because nothing breaks without them. The emails still go out on time. Everybody just gets the same ones.
 
-We'll use one example through the rest of this guide, with illustrative details. Berthside is an app for small marinas. It shows which berths are free and who has booked them, and its trial lasts 14 days. A new customer first draws the harbor by adding berths to a map, and can then take bookings for them. These are the six signals its trial workflow uses:
+You may be tempted to track every click while you have a developer's attention. Don't. Each signal is something that can quietly stop working when a button moves. If you wouldn't send a different email because of it, leave it out.
 
-| Signal | Kind | Where it comes from | What can go wrong |
+:::copy Message to your developer
+Hi [name],
+
+I'm setting up our trial emails, and I need the app to tell our email tool when a few things happen. Each time, please send the person's email address, what happened and when.
+
+1. A trial started. Include the date it ends.
+2. Someone was invited and joined. Include whose account it is.
+3. They finished setup. For us that's [five berths added].
+4. They did the main thing for the first time: [a booking, not a demo one].
+5. They paid.
+6. They closed the account.
+
+Which of these do we already record somewhere?
+
+Two things that would help: send "trial started" only after the email address is saved, and only once, even if the connection drops and the app tries again.
+
+Thanks,
+[your name]
+:::
+
+Those last two lines come from things that go wrong in real life. When people sign up through Google, the address can be saved a moment after the account, and then the message arrives with nobody to write to. And apps like to try again when a connection drops, so your tool hears about one trial twice and says welcome twice.
+
+## Find the Step That Matters
+
+Number 3 on that list is the important one. It's the point where your app starts being useful to somebody, and people in software call it activation. For the marina app, it's the map. Before the berths are in, you're looking at an empty screen. Afterward you're looking at your own harbor.
+
+You probably have a guess about yours. Check it, it only takes an hour. Open the accounts of your last 20 paying customers and write down what each had done by the end of their second day. Then do the same for 20 people who left.
+
+| By the end of day two | Of 20 who paid | Of 20 who left |
+|---|---|---|
+| Confirmed their email | 20 | 18 |
+| Added five berths | 17 | 4 |
+| Invited a colleague | 8 | 2 |
+
+If you'd only looked at the first column, you'd have picked "confirmed their email." All 20 did it! But so did nearly everyone who left. The map is where the two groups split.
+
+Twenty people isn't many, so treat the answer as a good guess and look again in six months. And make sure it's something a person can finish in one sitting. If the step needs a data export from their old supplier, your first email will be asking for something they can't do yet.
+
+## Build the Trial Workflow
+
+Now the emails. In the old version you had a list of days. In this one there's a question next to nearly every day, and sometimes the answer is to send nothing.
+
+| When | The question | If yes | If no |
 |---|---|---|---|
-| Trial began | Starter | Your app, once the account is saved | It fires again when someone refreshes the page |
-| Trial end date | Fact | Sent along with the first signal | You extend a trial and nobody updates it |
-| Map is ready (five berths added) | Fact | Your app | Someone deletes their test berths later |
-| First boat booked | Fact | Your app | A demo booking gets counted as a real one |
-| How they joined (new account or invited) | Fact | Your app | It's missing, so staff get the sales emails |
-| Payment went through | Starter and fact | Stripe | The card uses a different email address |
+| Right away | None | Welcome, with one job: add your first five berths | |
+| 24 hours later | Is the map ready? | Nothing | An offer to build it for them |
+| Day 4 | Have they had a booking? | How to take bookings by phone and online | "What got in the way?" |
+| Day 8 | Has a colleague joined? | Nothing | Why the dock staff will want a login |
+| Day 11 | None | Price, plan and what happens on day 14 | |
+| Day 15 | None | "What was missing?" | |
 
-Four of the six are plain facts, and only one does nothing except start a workflow. The payment does both jobs. It starts the welcome for new customers, and it is also stored, so that the trial workflow can look it up and stop.
+And in front of every single one after the welcome: have they paid? If so, stop.
 
-Here is what those facts make possible. Four people signed up for Berthside on the same day, and it is now day four of their trials:
+The welcome only asks for one thing. It's hard to hold back here, because you've built eight good features and you'd like to mention them. But somebody who adds five berths will find the other seven. Somebody who gets a tour of eight things has to work out for themselves which one comes first.
 
-:::board
-title: Berthside trials on day 4
-columns: Person | Map ready | First booking | Next email
-Ines | -No map yet | -No booking | What got in the way?
-Omar | +Map ready | -No booking | What got in the way?
-Beth | +Map ready | +Booked | How to take bookings
-Karl | +Map ready | +Booked | None, he has paid
-pop: flow | Same day, different emails | The stored facts decide
+The "nothing" boxes matter too. A person whose map is finished and who then gets an email about how to make a map learns that your emails aren't really about them. You need them to open the one on day 11.
+
+### The email for people who are stuck
+
+Ines runs a marina with 40 berths and closed the tab about a third of the way through. A reminder to finish won't help her much. She knows it isn't finished. It's 40 berths, it's dull work, and the phone was ringing.
+
+So offer to do the dull part.
+
+:::copy Setup help, after 24 hours
+**Subject:** Send me a photo and I'll set up your map
+
+Hi Ines,
+
+Adding the berths is the slowest bit of getting started, so I'm happy to do it for you.
+
+There's probably a plan of the harbor on your office wall. Take a photo of it and reply to this email. A pencil sketch is fine too. I'll put your berths in and write back when it's ready.
+
+[Your name]
 :::
 
-Ines and Omar haven't taken a booking, so both are asked what stopped them. Beth has, so she is shown how to take more. Karl has already paid, and the right email for him is none. Without the stored facts, the workflow would know only that all four signed up on the same day, and it would have to send them the same thing.
+Yes, that costs you half an hour each time someone says yes. When you're small, it's worth it. You see with your own eyes where new people get stuck, and anybody who bothers to photograph a wall for you wants the product to work.
 
-Six signals are enough for the trial. The workflows for paying customers add two more, a failed payment and a cancellation, which we cover further down.
+What would the dull part be in your app? Importing a spreadsheet, perhaps, or connecting a bank account, or typing in the price list. That's your day-one email.
 
-It can be tempting to track every click while a developer is working on this. We'd avoid it, because each signal is something to maintain. When a button moves or a page is rebuilt, someone has to remember that a signal depended on it. Before you add one, answer two questions:
+### The email that asks
 
-- Would we send a different email because of it?
-- Who will notice if it stops arriving?
+If there's still no booking on day 4, the map wasn't the whole story, and you can't tell from the data what the rest of it is. So ask, and keep it short enough to answer from a phone.
 
-If you can't answer both, leave it out for now. You can add it later, when an email needs it.
+:::copy Check-in, day 4
+**Subject:** No bookings yet?
 
-### How to choose an activation event for a SaaS product
+Hi Ines,
 
-The most important fact in Berthside's table is "map is ready." It tells the workflow whether someone has reached the point where the product starts to be useful, which is called **activation**. Your product has a step like this too, and the trial workflow is built around it, so it's worth choosing with evidence.
+I noticed nothing has been booked in the app yet. Was it a busy week, or did something get in the way?
 
-The step you're looking for is one that most paying customers took early and most people who left never reached. You can find it in about an hour from your own accounts:
+One line is plenty. I read these myself.
 
-1. Open the accounts of your last 20 paying customers, and note what each had done by the end of day two.
-2. Do the same for 20 people who left.
-3. Look for the step that appears often in the first group and rarely in the second.
-
-The second group is the one that people skip, and the comparison doesn't work without it. A step that every paying customer took looks important until you see that everyone who left took it as well. Berthside's comparison shows this:
-
-:::board
-title: What people had done by the end of day two
-columns: Step | People who did it
-group: The 20 paying customers
-Confirmed their email | 20 of 20
-Added five berths to the map | 17 of 20
-Invited a teammate | 8 of 20
-group: The 20 who left
-Confirmed their email | 18 of 20
-Added five berths to the map | 4 of 20
-Invited a teammate | 2 of 20
-pop: flag | The map is the activation event | It has the widest gap
+[Your name]
 :::
 
-All 20 paying customers confirmed their email, but so did 18 of the 20 who left, so that step says almost nothing about who will stay. Inviting a teammate separates the groups a little better. However, most paying customers hadn't done it by day two either, so it can't be what the product depends on. The map has the widest gap by far, with 17 people in one group and 4 in the other.
+She might write back that her dock manager keeps everything in a paper diary and won't look at a screen. You'd never have guessed that. From the outside she looked like someone who'd lost interest, and what she needs is a page he can print each morning.
 
-The result also makes sense for this product. Before the berths are in, Berthside is an empty screen. Afterward, it shows the whole harbor. If your numbers point to a step and you can't explain why it would matter to a customer, look at a few of those accounts again before you build on it.
+### Why these days?
 
-Twenty accounts is a small sample, so treat the answer as a first guess and change it when you have more data.
+On the first evening people still have the app open, so leave them alone. A day later, anyone who hasn't finished has stopped. By day 4 they've had a chance to try it on a working day.
 
-***Pro tip:** Choose something a person can finish in one sitting. If the step needs a data import or a colleague's approval, look for a smaller one before it. Otherwise your first emails will ask for something people can't do yet.*
+Day 11 is for the company card. The person who likes your app often isn't the person who can pay for it, and three days is about enough to ask the boss, get a yes and find the card. Send the price on day 14 and you'll lose people who wanted to stay.
 
-## Example of a SaaS trial workflow
+If your trial is seven days, try hour 3, day 2, day 5 and day 8. If it's 30, keep the first two emails where they are and spread out the others. People get stuck in the first week however long you give them.
 
-With the signals in place, you can plan the workflow itself. A simple series is a list of emails with a day next to each. A workflow adds a question before nearly every email, and the answer decides what goes out, or whether anything does.
+## Decide When It Stops
 
-This is Berthside's. The table shows the main question at each step. Before every email after the welcome, the workflow also checks whether the person has paid, and stops if they have.
+A workflow keeps going until something tells it not to. These four things should:
 
-| When | It checks | If yes | If no |
-|---|---|---|---|
-| Right away | Nothing | Welcome, with one task: add five berths | |
-| 24 hours later | Is the map ready? | Send nothing | Offer to build the map from a photo or a sketch |
-| Day 4 | Is there a booking? | Show how to take bookings by phone and web | Ask what got in the way, in two plain lines |
-| Day 8 | Has a teammate joined? | Send nothing | Explain why the dock staff will want a login |
-| Day 11 | Have they paid? | Leave the workflow | Price, plan and what happens on day 14 |
-| Day 15 | Have they paid? | Leave the workflow | One question: what was missing? |
+- **They paid.** Check before every email. The usual mistake is checking only before the last one, on the idea that nobody pays early. Karl paid early.
+- **They replied.** If you're chatting with Ines about her dock manager in the morning, she shouldn't get a robot in the afternoon. Not every tool notices replies, so find out if yours does. If it doesn't, somebody has to take her out by hand.
+- **They unsubscribed.** They still get receipts and password resets, so send those separately.
+- **They closed the account.** Asking somebody how their trial is going a week after they left is a bad look.
 
-The welcome has a single task because everything else depends on it. Someone who adds five berths has reached the activation event, and the rest of the product becomes easier to explain. A welcome that lists eight features leaves the reader to work out which one comes first.
+There's one more thing that can go wrong with time. If you give a customer an extra week, and the emails count 14 days from the signup, they'll keep saying "three days left." That's why the end date is in the message to your developer. When you extend a trial, change the date.
 
-Two of the results say "send nothing," and they matter as much as the emails. Someone whose map is ready doesn't need another email about maps. If they receive one anyway, they learn that your emails aren't about them, and they're less likely to open the one on day 11, which is the one you need them to read.
+And colleagues need a rule of their own. Ines invites her dock manager and four summer staff. If each new login counts as a new trial, five people who can't buy anything get your prices on day 11. Send the trial emails to whoever made the account, and give everyone they invite one short hello with no prices in it.
 
-### What to send people who are stuck
+## Test It With Four Pretend People
 
-The people in the "if no" column are the ones a workflow helps most, and the first of those emails goes out after 24 hours. Take Ines, who runs a 40-berth marina and closed the tab halfway through setup. A reminder to finish wouldn't help her much, because she knows it isn't finished. What stopped her is that adding 40 berths is slow work, so the most useful thing to offer is to do that work for her:
+You can't find the holes in a workflow by reading it. It always looks right. You have to be Karl for an afternoon.
 
-:::email
-from: You at Berthside
-subject: Send me a sketch and I'll set up your map
-Hi Ines, adding the berths is the slowest part of setup, so I can do it for you.
-Send me a photo of the plan on your office wall. A hand-drawn sketch works too. I'll add your berths and tell you when the map is ready.
-button: Send my plan
-:::
+Make four accounts with email addresses of your own, cut every wait down to a few minutes, and act out the parts. Whoever answers your support email is good at this, because they know what people really do.
 
-An offer like this takes some of your time for each person who accepts it. For a small product that is usually a good trade, because you see exactly where new customers get stuck, and someone who sends you a plan is showing that they still want the product to work.
-
-If there is still no booking on day 4, the map was probably not the only problem. You can't know what the other one is, so the next email asks, and it can be very short:
-
-> Hi Ines,
->
-> I noticed there's no booking in Berthside yet. Was it a busy week, or did something get in the way?
->
-> Reply with one line and I'll sort it out with you.
-
-It has no button and no list of features, because the only thing it wants is an answer. A short question is easy to answer, and the answers often reveal problems that aren't visible in your data:
-
-:::chat
-Ines: My dock manager still writes everything in a paper diary. I can't switch without him.
-You: That makes sense. Would it help if Berthside printed the day's bookings each morning?
-Ines: It would. Can it do that?
-You: Yes. I'll show you both how it works. It takes ten minutes.
-:::
-
-Nothing in Ines's account would have shown this. From the outside she looks like someone who lost interest, when in fact she wants to switch and has to bring a colleague with her. The signals tell you that a person is stuck, and only the person can tell you why.
-
-### Match the gaps to when people need help
-
-The waits in the table aren't arbitrary. Each email is timed for a moment when the person can act on it.
-
-On the first day, people still have your app open and remember why they signed up, so there's no reason to interrupt them with offers of help. After 24 hours, someone who hasn't finished has probably stopped, and that's when help is useful. By day four they have had a chance to use the product in real work, so they can give you a proper answer about what got in the way. Day 11 leaves three days to talk to a manager or find the company card. If the price arrives on the last day, a person who would like to pay may simply not have enough time to arrange it.
-
-If your trial isn't 14 days, keep the reasoning and change the days:
-
-- **A seven-day trial:** send at hour 3, day 2, day 5 and day 8.
-- **A 30-day trial:** keep the first two steps where they are, and spread out the rest. People get stuck in the first few days however long the trial is.
-
-### Decide what makes the workflow stop
-
-A workflow keeps running until something tells it to end. If you plan only the emails, it will continue to write to people whose situation has changed, and those are the messages that customers complain about. Four events should end it:
-
-1. **They pay.** Run this check before every email after the welcome, because some people buy early. A common mistake is to check only at the end, on the assumption that nobody pays before the price email arrives.
-2. **They reply.** A person from your team takes over, and the workflow waits or ends. It would be odd for Ines to discuss her dock manager with you in the morning and receive an automatic email in the afternoon. If your tool can't detect replies, agree on who removes people by hand.
-3. **They unsubscribe** from marketing. They should still get receipts and password resets, so send those separately.
-4. **They cancel or delete the account.** Your app needs to report this too. Nobody should be asked how the trial is going after closing the account.
-
-## Workflows to set up after a customer pays
-
-The trial workflow ends when someone pays, and in many small companies the emails end there too. The customer goes from several helpful messages in two weeks to nothing except receipts, at the moment when they've just committed to your product.
-
-Three short workflows cover this period: a welcome, a reminder when a card fails, and a goodbye. They start from payments and cancellations, so they need less from your app than the trial does.
-
-### 1. Welcome a new customer with one useful step
-
-Wait an hour after the payment, then send one email with the next useful step and the name of a person to ask. The hour keeps it apart from the receipt, which Stripe or your app usually sends right away. For the same reason, leave the receipt details out of it.
-
-The step should make the product part of the customer's normal week. A customer who has only set things up could still go back to the old way of working. For Berthside, the next step is printing a sign for the dock with the booking link on it:
-
-:::email
-from: You at Berthside
-subject: Your next step: print your dock sign
-Hi Ines, thank you for choosing Berthside. Here is the one thing to do this week.
-This sign carries your booking link. Visiting boats can scan it and book their own berth, even when your office is closed.
-button: Print my dock sign
-:::
-
-Printing a sign is a small task, but its effect lasts. Once the sign is up, bookings arrive through Berthside without anyone at the marina having to remember to use it.
-
-### 2. Treat a failed payment as a small chore
-
-Cards expire all the time. A failed payment is therefore usually a customer who wants to keep paying and hasn't noticed that the card ran out. If you write to them as though they were avoiding the bill, you worry someone who did nothing wrong. Keep the tone calm and the action clear. Three emails are enough:
-
-- **The same day:** a short note with a link to update the card.
-- **Day three:** the same link, and what happens if nothing changes.
-- **Day seven:** the date the account will pause, and a person to write to.
-
-Each email adds one piece of information, and the consequence appears only when it becomes relevant. The wording should match. Both versions below are about the same expired card:
-
-:::compare
-left: Causes alarm
-right: Explains what to do
-"URGENT: payment failed" | "Your card has probably expired"
-"Your account is at risk" | "Nothing changes until next Friday"
-Comes from a no-reply address | Comes from a person who will answer
-:::
-
-The version on the right tells the customer what probably happened, how long they have and who to ask. The version on the left tells them only that something is wrong.
-
-Before each of the three emails, check whether a payment has gone through since the last one. A customer who updated the card on day one shouldn't get a warning on day three about a bill they have already settled.
-
-### 3. Make it easy to leave
-
-When a customer cancels, send one email. It has three jobs:
-
-- Confirm the end date
-- Explain how to export their data
-- Ask one question about why they are leaving
-
-The first two are what the customer needs, and they come first because the third is a favor to you. Avoid adding an offer to win them back. They've made a decision, and an email that argues with it makes them less likely to answer your question.
-
-After that, send nothing for at least 60 days. A marina that closes for the winter may cancel in October and need the same software in spring, and it will remember how you handled the goodbye.
-
-## How to handle SaaS accounts with several users
-
-So far we've treated one signup as one person. In business software, one account often includes several people, and they don't all have the same questions. This is how it looks at Ines's marina:
-
-:::board
-title: One marina account, three people
-columns: Person | Their question | What Berthside sends
-Ines, office manager | Does it work for us? | #Trial workflow
-Her dock manager | What do I click? | #Invited welcome
-The marina's owner | What does it cost? | #Price note, forwarded by Ines
-pop: users | One trial, one workflow | Only Ines created the account
-:::
-
-Problems start when a workflow treats each new login as a new trial. Ines invites her dock manager and four seasonal staff, and all of them enter the trial workflow. On day 11, five people who have no say in the purchase receive the price, and Ines may have to explain to them why the marina is being asked for money.
-
-A simple rule avoids this in most small products: send trial emails to the person who created the account, and give invited people one short welcome without prices. The signal that makes it work is "how they joined." It sends the two groups down different paths, and it has a second use, because it tells the day-8 check whether a teammate has joined.
-
-The marina's owner doesn't have a login, so your workflow can't reach that person at all. Ines will forward the price note, which is a good reason to write it so that someone who has never seen the product can understand it.
-
-If most of your customers are teams of ten or more, choose a tool that understands companies as well as people. With that many users in one account, you'll want to ask questions about the company as a whole, such as whether anyone there has taken a booking. Userlist, covered below, is built around that idea.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and have a welcome for each of those people drafted this afternoon.
-
-## How to test a SaaS marketing automation workflow
-
-You can't judge a workflow by reading it. The steps look correct on the screen, and the mistakes appear only when a person takes a path you didn't think about. The way to find them is to be that person before your customers are.
-
-Create four accounts with addresses you own, shorten every wait to a few minutes, and act out each role. It usually takes an afternoon. Ask the person who answers support messages to help, because they know how customers really behave.
-
-| Pretend person | What you do | What should arrive |
+| Who you are | What you do | What should arrive |
 |---|---|---|
-| The keen one | Set up the map, take a booking, invite someone, pay on day 5 | Welcome, the bookings tip, then the first-payment note |
-| The stuck one | Sign up and close the tab | Every "no" email, five in all after the welcome |
-| The early buyer | Pay within an hour | Welcome and the first-payment note only |
-| The invited one | Join from an invitation | One short welcome, no prices |
+| The keen one | Finish the map, take a booking, invite somebody, pay before the price email | Welcome, then the booking tips |
+| The stuck one | Sign up, close the tab | All six |
+| Karl | Pay straight away | The welcome and nothing else |
+| The dock manager | Join from an invitation | One short hello |
 
-Write down the third column before you start, then compare it with what arrived. It's much harder to notice a missing email if you decide afterward what you were expecting.
+Write down the last column before you start. It's easy to spot an email that didn't come and surprisingly hard to spot one that shouldn't have.
 
-The early buyer is the most important of the four, because this test finds a very common mistake. Suppose your result looks like this:
+If Karl gets the offer to build his map, you know what's missing: the payment check is only at the end. Better that you find it than he does.
 
-:::board
-title: Test 3, the early buyer
-columns: Email received | In the plan | Result
-Welcome | Expected | +Correct
-First-payment note | Expected | +Correct
-Offer to build the map | Not expected | -Sent by mistake
-What got in the way? | Not expected | -Sent by mistake
-pop: flag | Fix this first | Check for a payment before every email
-:::
+Two small tips. Many inboxes ignore whatever comes after a plus sign, so you+karl@yourcompany.com and you+ines@yourcompany.com can both land in yours. And if you're importing old users, switch the workflow on *after* the import. Otherwise 2,000 people who've been with you for years get a cheerful welcome.
 
-The two correct emails show that the payment signal arrived. The two mistakes show that the trial workflow never looked at it, because it checks for a payment only at the end. The solution is to add the same check before each email. If you hadn't tested this path, the first people to find the problem would have been the customers who liked your product enough to pay on the first day.
+When it's live, look up the first 20 real people and check that what they got matches what they'd done. Then you can stop looking every morning. Run the four accounts again whenever you change the price, the trial length or the signup page.
 
-Keep the four accounts, because a workflow that works today can break when something around it changes. Run the tests again whenever you:
+## What to Add After the Trial
 
-- Rename a plan or change a price
-- Change the trial length
-- Move something in the signup
+Once the trial works, there are three short ones worth having. They're easier, because they mostly start from a payment.
 
-***Pro tip:** Many inboxes ignore anything after a plus sign, so you+keen@yourcompany.com and you+stuck@yourcompany.com can both arrive in your own mailbox. Test one first, because some signup forms refuse the plus.*
+**A welcome for new customers.** Wait an hour, so it doesn't arrive on top of the receipt, and give them one thing that makes the app part of a normal week. For the marina it's a sign for the dock with the booking link on it. Once that's screwed to a post, bookings come in without anybody having to remember the app exists.
 
-## Common problems with SaaS marketing automation
+**A failed payment.** Usually it's an expired card and a customer who has no idea. So write as if that's what happened. "Your card has probably expired. Here's the link to update it, and nothing changes until next Friday." Send one that day, one on day three with what happens next, and one on day seven with the date the account will pause. Check for a payment before each.
 
-A test with four accounts covers the paths that people take. It won't show every problem with the signals themselves, because those often appear only with real traffic. Most of them happen where two systems exchange data, and a signal goes missing or arrives twice:
+**A goodbye.** Confirm the end date, explain how to take their data with them, and ask one question about why. Then leave them alone for a couple of months. A marina that cancels in October may only be closing for the winter.
 
-- **The same signal arrives twice.** Apps often retry when a connection drops, so your email tool may hear about one trial two times. Make sure a second "trial began" for the same person doesn't restart the welcome.
-- **The signal has no email address.** When people sign up through Google or a company login, the address may be saved a second later than the account. If the signal leaves too early, the workflow has nobody to write to. Send it once the address is there.
-- **A trial is extended.** You add a week for a customer who asked, and the workflow still says "three days left." If the emails count days from the signup, they can't know about the change. Pass the trial end date as a detail, so you can update it.
-- **Existing users get the welcome.** Importing 2,000 old users can look like 2,000 new signups. Switch the workflow on after the import, or limit it to accounts created from today.
-- **A plan is renamed.** Emails with the old price keep going out for months, because nobody remembers that the price was written in them. Link to your pricing page, so there is only one place to change.
+## Which Tool Should You Use?
 
-To catch most of these, review the first 20 people who go through the workflow. Open each person's history and check that the emails match what they had done. When all 20 look right, you can stop checking every morning.
+All four of these can run the trial above. What you need besides trial emails is what decides it. We read the prices on December 22, 2026.
 
-## How many emails SaaS marketing automation sends
-
-Plan for about five emails for each signup. You need this number if your tool charges by volume, and it's also a check on yourself: if your own total is much higher, you may be writing to people more often than they want.
-
-Here is how the figure comes about. Suppose Berthside gets 120 signups in a month. Everyone gets the welcome. Each later email goes to fewer people, because its check leaves out those who have already paid or don't need it:
-
-| Step | Who gets it | Emails |
+| Tool | Pick it if | Price a month |
 |---|---|---|
-| Welcome | Everyone | 120 |
-| Map help, after 24 hours | 70 who aren't set up | 70 |
-| Day 4, either version | 118 who haven't paid | 118 |
-| Teammate note, day 8 | 80 working alone | 80 |
-| Price note, day 11 | 105 who haven't paid | 105 |
-| Last question, day 15 | 92 who haven't paid | 92 |
-| First-payment note | 28 new customers | 28 |
-| **Total** | | **613** |
+| [Loops](https://loops.so/pricing) | You want product, marketing and receipt emails and nothing more | Free up to 1,000 contacts and 4,000 emails, then from $49 |
+| [Customer.io](https://customer.io/pricing) | You also want push, texts or messages inside the app | Pay as you go. Their own example, with 50,000 emails, comes to $163 |
+| [Userlist](https://userlist.com/pricing/) | You sell to companies with lots of users each | $149 for up to 10,000 users, as we read the page |
+| [Claritia](/pricing) | The same people also launch features, post and make landing pages | $49 for 10,000 emails, with no contact limit |
 
-Divided by 120 signups, 613 emails is just over five each. A person who is stuck throughout gets more than that, and one who buys in the first hour gets two.
-
-The workflow is rarely what fills your sending limit, though. If Berthside also sends a product update to 1,500 people twice a month, that adds 3,000 emails, and the total becomes 3,613:
-
-:::chart
-title: Where Berthside's 3,613 emails go in a month
-unit:
-Trial and payment emails: 613
-Two product updates: 3,000
-:::
-
-More than four fifths of the volume comes from two ordinary newsletters. This is useful to know when you compare prices, because the size of your update list will affect the bill more than the number of steps in your workflow. Berthside's total fits within the 10,000 emails on Claritia's smallest plan. To calculate your own, you need four numbers:
-
-- Your signups in a normal month
-- The share who are stuck after a day
-- The number who pay, and roughly when
-- How many people get your product updates
-
-## The best marketing automation tools for SaaS
-
-Any of the four tools below can run a workflow like Berthside's. They differ in what else they do, so the choice depends on what you need besides trial emails. If the answer is nothing, Loops is the easiest place to start. The others earn their price when you need more channels, company accounts or launch marketing.
-
-We read these pricing pages on December 22, 2026:
-
-| Tool | Best when | Price a month |
-|---|---|---|
-| [Loops](https://loops.so/pricing) | You want one tool for product, marketing and receipt emails, and nothing else | Free to 1,000 contacts and 4,000 emails; from $49 for up to 5,000 contacts |
-| [Customer.io](https://customer.io/pricing) | You also need push, texts or messages inside the app | Pay as you go; its own example with 50,000 emails comes to $163 |
-| [Userlist](https://userlist.com/pricing/) | You sell to companies with many users each | $149 for up to 10,000 users, as we read the page |
-| [Claritia](/pricing) | You also need launch posts, forms and landing pages | $49 for 10,000 emails, with no contact limit |
-
-[Loops](https://loops.so/) is an email platform for software companies, with marketing, product and receipt emails in one place. It's free while your list is small, and Berthside's 3,613 emails would stay under its free limit of 4,000. The 1,500 people who receive the updates wouldn't fit, however, because the free plan stops at 1,000 contacts.
-
-It also has a feature that suits trial emails well. You can set a rule on a workflow, such as "still on trial," and Loops removes anyone who stops matching it. That does the work of the payment checks described above, without adding one before each email.
+[Loops](https://loops.so/) is where we'd send most small software teams first. It's made for exactly this. You can put a rule on a whole workflow, such as "still on trial," and it takes out anyone who stops matching, which saves you adding a payment check in front of every email.
 
 [![The Loops homepage, an email tool made for software companies](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-The other three each do something Loops doesn't, and each has a drawback to weigh:
+[Customer.io](https://customer.io/) makes sense when an email is the wrong place for the message, because the person is on a phone or already in the app. You buy credits first, and sending pauses when they run out, so somebody has to keep an eye on the balance. [Userlist](https://userlist.com/) groups people by company, so you could ask whether *anyone* at the marina has taken a booking. That's worth $149 if your customers are teams of ten. It's a lot if you have 50 accounts.
 
-- **Customer.io** is a messaging platform that adds push, texts and in-app messages to email. It's a good fit when people use your product on a phone, or when a message is more useful inside the app than in an inbox. You buy credits first, and sending pauses if they run out, so someone has to watch the balance.
-- **Userlist** is an email automation tool for software companies that groups users by company. That helps with accounts like the marina's, where three people share one trial. It costs $149 from the first user, which is a lot for a product with 50 accounts.
-- **Claritia** is an agentic marketing platform that covers launches as well as trials. It's useful when the people who write the trial emails also announce new features. It has no in-app messages, so you would need another tool for those.
+The emails themselves won't cost you much. Nobody in our workflow gets more than six, so 120 signups a month is 720 emails at the very most. A product update to 1,500 people twice a month is 3,000. When you compare prices, it's your update list you should be looking at.
 
-If you would rather build the logic yourself and only need delivery, a sending API costs less. Your own code then decides who gets what, and the API delivers it.
+## Set It Up in Claritia
 
-## How to set up SaaS marketing automation in Claritia
+[Claritia](/solutions/saas) is ours. You write the workflow as a sentence or two, and it lays out the steps and drafts the emails. For the marina, the first part could be:
 
-[Claritia](/solutions/saas) is an agentic marketing platform for email, social posts, forms and campaigns, and it's our product. It suits teams where the same few people handle trial emails and launches. You describe a workflow in plain words, and it lays out the steps and drafts each email for an owner to approve.
+> When a trial starts, welcome them and ask them to add five berths. After a day, offer to build the map if it isn't ready. Stop when they pay.
 
-Berthside's request could be:
+The start can be an event your app sends through our API, which is on every plan. It can also come from Segment, from a filled-in form, from someone being added to a list, or from [Stripe](/integrations/stripe), which starts on the Growth plan. Nothing goes to a customer until an owner has read it and approved it.
 
-> When an account is created, welcome them. After a day, offer to build the map if it isn't ready. Stop when they pay.
-
-That sentence contains a starter, a wait, a fact to check and a reason to stop, which is everything the first part of the workflow needs. The starter still has to come from somewhere. A workflow in Claritia can start from:
-
-- An event your app sends through the API, which is on every plan
-- An event that comes through Segment
-- A [Stripe](/integrations/stripe) event
-- A filled-in form, or a name added to a list
-
-For most teams the first option is enough to begin with, and all four work during the trial. Your developer can use the same API to send single emails, such as a receipt or a sign-in code. The log shows what happened to each one:
+Your developer can use the same API for receipts and sign-in codes, and there's a log of what happened to each one.
 
 ![A receipt designed in Claritia, the API call that sends it and a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
 
-There are a few points to know before you start:
+Build the "is the map ready?" step in the first week of your trial and test it, since everything else hangs on it. The failed-payment emails come ready to edit, three of them over a week. Our Stripe connection only tells Claritia about new customers and payments that worked, though, so your app has to send the "payment failed" event itself. Put it on the list for your developer. And there are no messages inside your app. For those you'd need Customer.io or Userlist.
 
-- **Payment checks are branches.** Add a check for a Stripe payment ahead of an email, and anyone who has paid skips the rest.
-- **Test the "is the map ready?" step early.** The workflow in this guide depends on it, so build it in the first week of your trial and confirm that it works with a test account.
-- **Clerk and Auth0 aren't on our integrations page.** If you use one of them for logins, your own app can send the event after it creates the account.
-- **Ask about failed payments first.** Ask us whether the Stripe event you want can start a workflow. You can also connect Stripe during the trial and check it yourself.
-- **In-app messages aren't included.** Claritia sends email, plus texts through your own Twilio account. For pop-ups inside your product, look at Customer.io or Userlist.
+If trial emails are all you're after, Loops is free to begin with, and you'll be happy there. We're a better fit when the person writing them is also the one announcing the new waiting list feature on LinkedIn, sending it to customers and putting up a page for it. Claritia drafts all of that from one request too, and our guide to [agentic marketing](/blog/agentic-marketing) shows how it goes.
 
-If trial emails are all you need, Loops costs less to begin with. The advantage of Claritia shows when you launch something, because a launch needs more than an email. People have to hear about the feature, read what it does and have somewhere to sign up. In Claritia, one plan covers the email, the posts and the page. When Berthside releases a waiting list for full weekends, the week could look like this:
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your trial in two sentences and see the emails drafted.
 
-:::week
-title: One feature launch, planned from one request
-Tue | linkedin | Why full weekends lose bookings | 9:00
-Thu | mail | The waiting list is live | 10:00
-Thu | page | Waiting list landing page | Same day
-Fri | x | How a canceled berth gets filled | 12:00
-pop: check | You approve every piece | Nothing goes out before that
-:::
+## Conclusion
 
-The first post explains the problem two days before the feature is announced, and the last one shows the feature in use. Our guide to [agentic marketing](/blog/agentic-marketing) explains this way of working.
+Send the message to your developer today. It's the only part of this that depends on somebody else, and you may well hear that half of it is recorded already.
 
-It also helps to learn what each new user wants before the first email goes out. Your signals show what people do, and a short survey right after signup can tell you what they came to do:
+While you wait, open those 40 accounts and find your step. After that the emails almost write themselves, because you know who you're writing to: someone who's stuck on the map, someone who's doing fine, or Karl, who'd like to be left alone now.
 
-:::banner picture
-title: Would you like to ask new users what they came for?
-text: You can change the questions to fit your own product.
-button: Open the onboarding survey
-link: /templates/saas-onboarding-survey
-show: /assets/blog/ui/tpl-saas-onboarding-survey-cover.webp
-:::
+If you've never sent email from your own domain before, sort that out first. Our [beginner's guide to email](/blog/email-marketing-for-small-business) covers it.
 
-## FAQs about marketing automation for SaaS
+## FAQ
 
 ### What is marketing automation in SaaS?
 
-It's software that sends messages based on what people do in your product. Signing up, reaching a setup step and paying can each start, change or stop a series of emails.
+It's software that sends messages based on what people do in your product. Signing up starts a series, finishing setup changes it, and paying ends it.
 
-### Which SaaS workflow should I build first?
+### Which SaaS workflow should you build first?
 
-Build the signup-to-paid workflow first, with three steps: a welcome, a check after 24 hours, and a price note three days before the trial ends. Add the others once you have watched people go through it.
+The trial, and you can begin with three emails: a welcome, an offer of help after 24 hours, and the price three days before the trial ends. Add the rest when you've watched some people go through it.
 
-### Do I need a developer for SaaS marketing automation?
+### Can you start without any events from your app?
 
-Usually yes, for an hour or two. Someone has to send the events from your app. After that, whoever writes your emails can change the waits and the wording alone.
+Yes. Use the signup as the start and the payment as the stop, with timed emails in between. You won't know who's stuck, so offer your help to everyone on day two.
 
-### Can I start SaaS marketing automation without app events?
+### Do you need a developer?
 
-Yes. Use the signup as the start and Stripe as the finish, with timed emails in between. You won't know who is stuck, so offer help to everyone on day two.
+For an hour or two, usually. Somebody has to make the app send the events. After that, whoever writes the emails can change them alone.
 
-### How long should a SaaS trial workflow be?
+### What should you measure?
 
-It should last as long as your trial, plus one or two days for a final question. Anything after that belongs in a separate, slower series for people who weren't ready.
-
-### What should I measure in SaaS marketing automation?
-
-Start with two numbers: the share of signups who reach your activation event, and the share who pay. If the first is low, people aren't getting far enough to judge the product, so improve the early help. If the first is high and few people pay, review your price note.
-
-## Get started with Claritia
-
-A SaaS workflow is only as good as its signals. Once your app can report "they're set up" and "they've paid," the emails and the waits are straightforward to add, and you can change them later without a developer.
-
-Start with the signals table. Copy it, replace Berthside's six signals with your own, and ask whoever looks after your app: "Which of these do we already record?" Some of them may already be there, and the rest are a short, clear list for your developer.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 30 days and draft the three-step version while you wait for the rest.
-
-If you haven't sent much email before, read our [beginner's guide to email](/blog/email-marketing-for-small-business) first. It covers domains and lists, which need to be in place before any workflow goes live.
+Two things: how many signups reach your key step, and how many pay. If few reach it, work on the first two emails. If lots reach it and few pay, look at the price email, or the price.
