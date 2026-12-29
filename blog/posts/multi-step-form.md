@@ -361,7 +361,7 @@ If partial answers are the main thing you need, Gravity Forms and Tally cost the
 
 [Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It's our product. You start from a sentence or from one of 1,000 templates, and Claritia drafts follow-up emails that wait for your approval.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 What each plan gives a multi-step form:
 

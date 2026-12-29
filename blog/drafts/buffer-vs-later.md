@@ -176,6 +176,8 @@ Use your real posts for the test. In the first week, plan them in Buffer on the 
 
 ## Claritia as an alternative to Buffer and Later
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Buffer and Later both stop at social media. For some businesses, a post is only half of the announcement. The vintage seller's pieces are one of a kind, so her best customers may want to hear about new ones before everyone else, and the usual way to do that is an email list. Neither pricing page lists newsletters, so she'd write everything a second time in an email tool.
 
 [Claritia](/) is our own product, and it's made for this situation. It's an agentic marketing platform, which means that you describe what you want to announce and it drafts the pieces. She could type "twelve new coats, on sale Sunday at 10." Claritia would write a post for each network, an email for her list and a page where people can ask to see the coats first. She reads them, changes what she doesn't like and approves them. Nothing is sent before that.

@@ -133,6 +133,8 @@ By this point, one or two of the differences probably matter to you and the othe
 
 ## Claritia as an alternative to Mailchimp and AWeber
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Some people compare these two tools because the way they work takes too long, and changing from one to the other won't help with that. When Ruth opens her winter course, the email is only one of the jobs. She also needs a page where people can sign up, a form, a few social posts and a reminder before the places run out. In a normal email tool, each of them starts from an empty screen.
 
 [Claritia](/) is our own product, and it starts from a request instead. Ruth could type "Fill 20 seats in my winter knitting course", and it would draft the page, the form, the emails and the posts, in the style of her website.

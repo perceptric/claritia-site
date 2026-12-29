@@ -147,7 +147,7 @@ If your meetings start from a form on your own site, there's one more option.
 
 [Claritia](/) joins forms and meetings in one tool for small teams. A visitor fills in a form and picks a time inside it, and the booking goes to the right person based on their answers. There's nothing to host. See [Claritia Routing](/products/routing).
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 What it offers next to Cal.com and Calendly:
 

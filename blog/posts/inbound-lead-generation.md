@@ -307,6 +307,8 @@ The best choice depends on where your leads get stuck. HubSpot and OptinMonster 
 
 [Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It's our product. It suits small teams that want the form and its follow-up emails in one place.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts the follow-up emails in your brand's voice, and they wait for your approval. What you get depends on the plan:
 
 - **Every plan, the Free one included:** hidden fields, spam protection and a follow-up email after each submission. Slack gets an alert with the answers.

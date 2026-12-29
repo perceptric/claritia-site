@@ -47,7 +47,7 @@ To compare prices, we gave everybody the same customer: three people who run kay
 
 ### 1. Claritia
 
-![Claritia turning a one-line request into a tasting night page with a sign-up box](/assets/blog/ui/ui-forms-landing-page.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams with something new to fill every month
 

@@ -147,6 +147,8 @@ If you're between the two, Hootsuite has an inbox on a plan that costs $99 for e
 
 ## Claritia as an alternative to Sprout Social and Buffer
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 For some teams, the count shows something else: customers aren't asking many questions, but too few of them hear what is going on. A larger social media tool doesn't help with that. When an author visits the bookshop, posts are only one part of the work. The shop also has to email its regular customers and give people a way to reserve a seat.
 
 [Claritia](/) is our own product, and this is what we built it for. It's an agentic marketing platform for email, social posts, forms and campaigns. The events manager could type "author evening on the 14th, 40 seats" and get drafts of the posts, the invitation email and a page where people save a seat. They're planned together on one calendar, and the owner approves each one before it goes out.

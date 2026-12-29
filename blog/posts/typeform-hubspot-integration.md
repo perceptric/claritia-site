@@ -267,7 +267,7 @@ Answers from before you connected may not be in HubSpot yet. Typeform's HubSpot 
 
 You describe the form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before they're switched on.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 There are two ways to use it with Typeform and HubSpot, and you can try both during the free trial.
 

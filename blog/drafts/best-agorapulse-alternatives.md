@@ -58,7 +58,7 @@ We've priced each one for the ferry company. It's an invented one, with four peo
 
 ### 1. Claritia
 
-![Claritia's inbox with four comments waiting and one answered](/assets/blog/ui/ui-social-inbox.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams who spend more time promoting things than answering messages
 

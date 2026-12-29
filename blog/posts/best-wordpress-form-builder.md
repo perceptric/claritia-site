@@ -126,7 +126,7 @@ The order changes once you add up three years. Formidable Forms is the cheapest 
 
 [Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns, and its forms work on any WordPress site. It's our product, and it suits you if leads go cold because nobody has time to write back.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Describe the form in a sentence or start from one of 1,000 templates, then paste the embed code into a Custom HTML block. The form can sit in the page or open as a popup:
 

@@ -34,7 +34,7 @@ If it was the recruiter or the data analyst, keep it as well. Nothing below does
 
 ### 1. Claritia AI
 
-![Claritia's confirm card for an email, with the audience, the send time and an approve button](/assets/blog/ui/ui-ai-approval.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** owners whose emails and posts should be about the same thing
 

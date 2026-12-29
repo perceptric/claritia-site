@@ -189,7 +189,7 @@ What happens next can depend on what the lead told you. This workflow starts fro
 
 The sign company could split by "What do you need?" and wait two days before asking whether the quote raised any questions. Setting your own wording and wait times needs Growth.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 ### Key features
 

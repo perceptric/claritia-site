@@ -173,6 +173,8 @@ It becomes less attractive as you add brands, since each one raises the bill. If
 
 ## Claritia vs Zoho Social pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, an agentic marketing platform for social posts, email, forms and campaigns. If you only need social media, Zoho Social is cheaper for nearly every team:
 
 | Team, yearly rates | Zoho Social | Claritia |

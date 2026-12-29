@@ -54,7 +54,7 @@ About that museum. It's a history museum in a small town, and we made it up. It 
 
 ### 1. Claritia
 
-![A campaign's task list in Claritia, with some jobs done by Claritia and others by teammates](/assets/blog/ui/ui-campaigns-team.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where the email is only a third of the job
 

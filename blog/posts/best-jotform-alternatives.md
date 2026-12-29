@@ -130,7 +130,7 @@ Moving a form from Jotform takes three steps:
 
 From Growth, each lead can go to your CRM as well, and you can write the follow-up in your own words.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Forms can also calculate a price and take a deposit, which starts on Growth. This example is for a caterer. The gym's party form would work the same way, with climbers in place of guests:
 

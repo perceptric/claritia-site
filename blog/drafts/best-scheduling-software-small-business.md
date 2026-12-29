@@ -66,7 +66,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 A client fills in your form and books a time inside it, so you get their details and the meeting in one step.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and test the full flow on your own site with 100 form submissions a month.
 

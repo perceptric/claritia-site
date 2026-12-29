@@ -299,7 +299,7 @@ If your form brings in customers, plan the reply before you pay for a better for
 
 [Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. We make it, so weigh this section accordingly. It fits when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Claritia drafts the emails, and they wait until you approve them. For the language school, the first one could reach Amara while the teachers are still in class:
 

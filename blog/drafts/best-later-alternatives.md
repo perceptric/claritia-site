@@ -66,7 +66,7 @@ And here's where each one can post:
 
 ### 1. Claritia
 
-![A month of posts across four networks in Claritia](/assets/blog/ui/ui-social-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small brands that have outgrown "photo, caption, done"
 

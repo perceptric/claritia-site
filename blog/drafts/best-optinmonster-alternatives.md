@@ -57,7 +57,7 @@ To compare them, picture a tea shop. It has a website, 2,500 people on its list,
 
 ### 1. Claritia
 
-![The share panel of a form, with a link, a code snippet, and choices to show it in the page or as a popup, slide-in, corner button or side tab](/assets/blog/ui/ui-forms-share.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams who need the popup, the emails after it and the posts that bring people to it
 

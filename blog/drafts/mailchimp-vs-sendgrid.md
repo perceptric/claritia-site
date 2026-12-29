@@ -131,6 +131,8 @@ If you do run two tools, these four habits prevent most of the problems:
 
 ## Claritia as an alternative to Mailchimp and SendGrid
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 With two email tools, you have two designs to keep the same, two sets of contacts and two bills. A company with a marketing team and a development team can divide that work. For a small team that does both, it's extra work for the same few people.
 
 [Claritia](/) puts the two jobs in one place. You make the newsletter and the receipt in the same tool with the same design, and your website sends the receipt through the API. You can ask for a draft in a sentence and edit the result, and nothing in a campaign is sent until you approve it.

@@ -66,6 +66,8 @@ If that's your situation, compare everything below with $99.
 
 ### 1. Claritia
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 **Best for:** two or three people who do all the marketing between them
 
 [Claritia](/) is an AI marketing platform that plans and drafts emails, social posts and forms together. It's our own product. It reads your website first, so the drafts come back in your fonts and colors.

@@ -154,7 +154,7 @@ This table shows what's free, who can log in and what the first paid plan costs:
 
 [Claritia](/) is an agentic marketing platform that combines forms with email, social posts and campaigns. It's ours. Its Free plan is one of the smaller ones here, and a 14-day trial of the Pro plan comes first. It suits you if every sign-up should get an email.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 You describe the form in one sentence or start from a template. This is a sign-up form for a coffee tasting, built from a short request. The HubSpot link in the picture works during the free trial too:
 

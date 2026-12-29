@@ -59,7 +59,7 @@ To have something to measure with, here's a made-up farm. It grows oyster mushro
 
 ### 1. Claritia
 
-![A one-line request in Claritia turned into a tasting night page with a sign-up box](/assets/blog/ui/ui-forms-landing-page.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small businesses that also have to tell people the page exists
 

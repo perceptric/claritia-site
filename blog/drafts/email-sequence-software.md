@@ -67,7 +67,7 @@ Finish this sentence: "The first email goes out when somebody..."
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** sequences that have been "nearly finished" since spring
 

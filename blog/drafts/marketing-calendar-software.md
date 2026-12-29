@@ -55,7 +55,7 @@ The first two send things. The other five show you the plan, and then a person d
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams whose week is mostly emails and posts
 

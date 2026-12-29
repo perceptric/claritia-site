@@ -73,7 +73,7 @@ Two things jump out. For most small businesses, running out of AI isn't the prob
 
 ### 1. Claritia
 
-[![Claritia's homepage, where you type what you want to launch](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage, where you type what you want to launch](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that need the same news in an email, on social media and on a form
 

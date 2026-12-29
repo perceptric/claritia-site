@@ -46,7 +46,7 @@ We've worked out the cost for a beekeeper called Rosa who sells honey and candle
 
 ### 1. Claritia
 
-[![Claritia's homepage in December 2026](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage in December 2026](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** good photos, and more than one place to tell people about them
 

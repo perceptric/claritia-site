@@ -148,7 +148,7 @@ The workflow doesn't always come with the price beside it. For approvals, Cognit
 
 [Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns, and it's our own product. It suits businesses that want each form to begin a series of emails instead of ending with a thank-you page.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 You can describe the form in one sentence, let Claritia read your website, or start from one of 1,000 templates. It writes the follow-up emails in your brand's voice, and nothing is sent without your approval.
 

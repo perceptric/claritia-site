@@ -70,7 +70,7 @@ If the first one says $132, the form took half before it took off the discount. 
 
 ### 1. Claritia
 
-![A sign-up form being built from a typed request, with a phone number field being added](/assets/blog/ui/ui-forms-build.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** sign-ups that need a few emails after them
 

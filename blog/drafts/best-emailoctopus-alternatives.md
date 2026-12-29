@@ -72,7 +72,7 @@ We'll use a community garden as our example. It has 2,900 people on its list, on
 
 ### 1. Claritia
 
-![A results panel in Claritia, with bars for the two emails and two posts that brought sign-ups](/assets/blog/ui/ui-campaigns-results.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** the volunteer who also does the posts, the form and the reminder
 

@@ -142,7 +142,7 @@ Fillout's free plan is large enough, while Typeform's $28 plan stops at 100 resp
 
 [Claritia](/) is our own agentic marketing platform, which puts forms, email, social posts and campaigns in one workspace. It suits small teams that use HubSpot as their CRM and want new leads to hear back while everyone is busy.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 When Ines submits the quote form, two things happen on the Growth plan. She becomes a HubSpot contact, and a workflow sends her the first email. You can add another for a few days later:
 

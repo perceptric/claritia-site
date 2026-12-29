@@ -53,11 +53,11 @@ Prices look very different depending on the month, so every tool below gets the 
 
 ### 1. Claritia
 
-![A catering quote for 40 guests that adds up to $2,560 and asks for a 20% deposit of $512](/assets/blog/ui/ui-forms-catering-quote.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** bookings where the payment is the start of the conversation
 
-[Claritia](/platform/forms) is a marketing platform for small teams that builds forms and sends the emails that come after them. It's our own product. A form can work out a price from the answers and charge all of it or part of it. In the picture, a caterer's form adds up dinner for 40 and a bar, and asks for 20% today.
+[Claritia](/platform/forms) is a marketing platform for small teams that builds forms and sends the emails that come after them. It's our own product. A form can work out a price from the answers and charge all of it or part of it. For example, a caterer's form can add up dinner for 40 and a bar, and ask for 20% today.
 
 Then the payment can start an email series. Think about what the florist sends to everyone who books a workshop: a thank-you, where to park, wear something you don't mind getting sap on. She writes those once, reads them over, and they go out after every order. There's a [deposit request](/templates/general-deposit-request) and an [event registration](/templates/events-registration) form to start from.
 

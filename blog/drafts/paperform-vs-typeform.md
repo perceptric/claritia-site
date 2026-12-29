@@ -131,6 +131,8 @@ The other thing people expect after they send a form is an email that confirms i
 
 ## Claritia as an alternative to Paperform and Typeform
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 A form can only collect orders from people who come to it. In January, when fewer customers think about cake, the bakery has a different task. It needs to write to last year's customers, publish a few posts with photos, and give people a page where they can order. The order page is the only part of this that a form tool does.
 
 [Claritia](/) is our own product, and it's made for the whole task. The owner types one line, such as "Valentine's cakes for past customers," and it prepares a small campaign with a few emails, some posts and an order form. She reads each piece and changes what she doesn't like, and nothing goes out until she approves it. When someone orders, a confirmation is sent, and a reminder can follow later.

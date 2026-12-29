@@ -164,7 +164,7 @@ This table shows the free plan and the first paid plan. The seats column tells y
 
 You can describe a form in one sentence, let Claritia read your website, pick a template, or build the form question by question.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 When someone submits the form, an email workflow can start. Claritia drafts the emails in your brand's voice, and you approve them before anything is sent. At the bookkeeping firm, Marcus would get this within minutes on Sunday evening:
 

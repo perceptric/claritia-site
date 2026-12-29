@@ -127,6 +127,8 @@ None of this is difficult, but someone has to be responsible for it. If you can'
 
 ## Claritia as an alternative to Mailgun and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, and it's made for the third question in this guide: the same person looks after the app's emails and the newsletter. For the owner of the bike rental shop, two tools mean two logins, two sets of templates and two places to change a phone number.
 
 In Claritia, the booking confirmation, the welcome email and the spring offer share one design library, so a change to the design reaches all of them. The app sends its part through an API, as it would with Mailgun. A person writes the rest, or describes it and lets Claritia make the first draft.

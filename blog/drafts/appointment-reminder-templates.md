@@ -255,7 +255,7 @@ Sending each reminder by hand works for a few clients a week. Past that, some ge
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 For reminders, here's what each plan includes:
 

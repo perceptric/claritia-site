@@ -50,7 +50,7 @@ Our example is an app that helps small bakeries plan what to bake each night. Ev
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** the only marketer at a startup
 

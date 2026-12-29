@@ -53,7 +53,7 @@ To make it real, we'll take a driving school through the list. Three instructors
 
 ### 1. Claritia
 
-![A four-email follow-up in Claritia, marked as waiting for approval](/assets/blog/ui/ui-app-email.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** owners who have news and never get around to telling anyone
 

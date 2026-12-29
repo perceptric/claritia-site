@@ -70,6 +70,8 @@ Still not convinced? Maybe $55 is just more than you want to pay for 2,500 peopl
 
 ### 1. Claritia
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 **Best for:** small teams who have enough room and not enough hours
 
 [Claritia](/) is an AI marketing platform that plans your campaigns and drafts what goes in them. It's our own product. You can count AWeber's limits. What's harder to count is the evening that goes into every new class: the page, three emails, two Instagram posts, and the reminder you think of on the morning itself.

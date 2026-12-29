@@ -250,7 +250,7 @@ The analytics are included in Pro. Below that they cost at least €54 more, so 
 
 ### 8. Claritia
 
-![An agency's tasks in Claritia, shared between Claritia and three people](/assets/blog/ui/ui-campaigns-team.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** agencies that also run their clients' emails
 

@@ -146,7 +146,7 @@ A planner takes over in the morning, with the couple's answers in hand.
 - **Strong fit:** you want each answer to start a follow-up email, and to reach your CRM.
 - **Look elsewhere if:** you only need the form and reply to every message by hand. Fillout and Tally cost less for that job.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Rebuilding a form is quick. You describe it in one sentence, or choose from 1,000 templates. Claritia can also read your website and style the form to match, as it did here for a sample company:
 

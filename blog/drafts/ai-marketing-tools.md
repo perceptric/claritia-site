@@ -239,6 +239,8 @@ Solo costs $29 a month and includes five social accounts and 1,250 credits for i
 
 [Claritia](/platform/ai) is our own agentic marketing platform, so weigh this review with that in mind. The other tools in this list each do one job. Claritia starts from the goal. You tell it what you want to achieve, and it plans and drafts the emails, social posts and forms that lead there. It suits businesses that have the ideas and the tools, but whose campaigns stall somewhere between them.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 The framing shop could type, "Tell past customers about our October framing week." Claritia plans the pieces by day, and then drafts each one with the same dates:
 
 :::week

@@ -60,7 +60,7 @@ At three channels, the flat price is a bad deal. At eight, you're giving Buffer 
 
 ### 1. Claritia
 
-![A holiday coffee post in Claritia, written differently for each network](/assets/blog/ui/ui-social-posts.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where one person does the posts, the emails and the sign-up form
 

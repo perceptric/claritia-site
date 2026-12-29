@@ -43,7 +43,7 @@ If you heard two of those, you may need two tools, and that's fine. A free one f
 
 ### 1. Claritia
 
-![A five-day launch in Claritia, with the emails, posts and form for each day](/assets/blog/ui/ui-campaigns-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams whose year is a row of launches
 

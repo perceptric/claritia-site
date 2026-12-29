@@ -167,7 +167,7 @@ The [Google Sheets integration](/integrations/google-sheets) adds the row, and t
 
 The free trial includes the sync, so you can test the form, the emails and the rows in your own sheet. After 14 days, the sync keeps working on the Free plan, for up to 100 submissions a month.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 ### Key features
 

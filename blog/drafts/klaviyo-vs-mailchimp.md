@@ -218,6 +218,8 @@ The roastery should lean toward Klaviyo. Coffee runs out on a predictable schedu
 
 [Claritia](/) is an agentic marketing platform for shops and small teams. You say what you're launching, and it plans the campaign and writes the emails, posts and forms. It's our product, and it suits you if email is only one part of your marketing.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Klaviyo and Mailchimp are both built around messages, with some social features added. That's fine when messages are most of your work. But a small shop often spends as much time on Instagram posts, event sign-ups and seasonal launches. The email goes out from one app, the posts are written in another, the sign-up form is made in a third, and the plan that connects them is in somebody's head.
 
 In Claritia, you type one line, such as "Launch our holiday blend to past customers." It plans the campaign and puts every piece on one calendar. It then writes the emails and the posts, builds the sign-up form, and waits for you to approve each piece.

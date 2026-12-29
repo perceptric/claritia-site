@@ -189,6 +189,8 @@ It suits you less when most of the work starts after the form is sent. Suppose y
 
 ## Claritia as an alternative to Cognito Forms
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our marketing platform for email, social posts and forms. The Growth plan costs $59 a month, or $47 billed yearly, and includes 2,500 form answers, 10,000 emails and unlimited teammates. Its [forms](/platform/forms) have conditional questions, price calculations, and save and finish later on every plan. They take payments through Stripe, PayPal or Square from Growth, which is the first paid plan.
 
 The main difference is what happens after someone presses the button. In Claritia, a form answer can start a series of emails. For the camp, it could look like this:

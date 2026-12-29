@@ -379,6 +379,8 @@ Claritia fills a HubSpot score with data. Zoho CRM and Freshsales can score lead
 
 [Claritia](/) is our agentic marketing platform, and it helps when your HubSpot fit rules have nothing to score. It builds the form that asks for company size or role, sends each answer to the HubSpot contact property you choose, and follows up with the lead by email. It has no lead scoring of its own.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Hidden fields can carry UTM tags, the page and the referrer, so you can score by source too. The [HubSpot integration](/integrations/hubspot) works both ways, so a change in one place appears in the other:
 
 ![A contact in HubSpot and the same contact in Claritia, with the job title and company matching on both sides](/assets/blog/ui/ui-email-crm-sync.webp)

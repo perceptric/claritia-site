@@ -170,6 +170,8 @@ If you're moving from another tool, AWeber will transfer your account at no char
 
 ## Claritia vs AWeber pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/platform/email) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. The main difference in price is what you're charged for. AWeber charges for the people on your list, and Claritia charges for the emails you send, so your list can be any size.
 
 This makes a direct comparison depend on how often you write. The table assumes that everyone hears from you four times a month, which is about once a week. All prices are billed monthly, and Claritia's are from December 29, 2026.

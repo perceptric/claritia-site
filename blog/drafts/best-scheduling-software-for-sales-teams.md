@@ -66,7 +66,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 A lead fills in your demo form and picks a time on the same page. Workflows then send the reminders and follow-ups.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect HubSpot, Pipedrive, Attio, Close and more CRMs on Growth.
 

@@ -90,7 +90,7 @@ There's one thing we couldn't work out. The page says 1,000 entries and 5,000 en
 
 ### 1. Claritia
 
-![A panel listing what was read from a website: four colors, a font, the button style and the field corners](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** getting the form to look like it belongs on your site, without finding the color codes
 

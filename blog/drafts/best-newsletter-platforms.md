@@ -55,7 +55,7 @@ For the six business tools we've used our bookshop. It has 2,500 readers and sen
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** businesses that want one idea to become the newsletter and that week's posts
 

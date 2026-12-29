@@ -65,7 +65,7 @@ Popups shown is the cheap way, as long as you don't show one on every page. If t
 
 ### 1. Claritia
 
-![The share options for a Claritia form: link, embed code, popup, slide in, corner button and side tab](/assets/blog/ui/ui-forms-share.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** people who want a new name to hear from them the same day
 

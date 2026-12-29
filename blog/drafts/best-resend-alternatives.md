@@ -55,7 +55,7 @@ For the prices, picture an app that dog walkers use to plan their week. It has 5
 
 ### 1. Claritia
 
-![A launch laid out over five days in Claritia, with emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** the marketer who's also the social media person, the form person and the launch person
 

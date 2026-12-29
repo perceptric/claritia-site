@@ -50,7 +50,7 @@ One thing people also say is that it's complicated. That's partly true and partl
 
 ### 1. Claritia
 
-![A four-email follow-up in Claritia that splits on whether the first email was opened](/assets/blog/ui/ui-app-email.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where the person who knows the customer isn't the person who builds the automations
 

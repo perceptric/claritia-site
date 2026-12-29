@@ -40,7 +40,7 @@ And if the week goes by and the page is empty, there's your answer. Stay with Zo
 
 ### 1. Claritia
 
-![One contact shown side by side in HubSpot and in Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** owners whose newsletter is always going out next week
 

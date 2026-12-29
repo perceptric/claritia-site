@@ -71,7 +71,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 Its free plan puts the booking inside a form, so a visitor answers your questions and picks a time on the same page. Workflows then send reminders and follow-ups.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with no card, and add booking to your first form today.
 

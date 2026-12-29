@@ -276,7 +276,7 @@ All four of these tools work on a Webflow site. They differ in how they get onto
 
 [Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns, and it's the one we make. It suits you if the form and its follow-up emails should live in one place.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Describe the form in a sentence, or start from a template. Claritia then drafts follow-up emails in your brand's voice, and they wait for your approval before anything goes out.
 

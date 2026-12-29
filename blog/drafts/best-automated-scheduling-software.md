@@ -67,7 +67,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 Its workflows send the confirmation with the invite, then reminders a day and an hour before, and they stop on their own if the meeting moves or is canceled. Paid plans add follow-ups for leads who didn't book or didn't show.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn on reminders for your first meeting type in a minute.
 

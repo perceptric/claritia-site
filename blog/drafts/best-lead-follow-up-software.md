@@ -65,7 +65,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 When someone fills your form but doesn't book, Starter follows up the next day until they book. Pro adds a thank-you after a held meeting and a no-show follow-up with the reschedule link.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and send reminders before every meeting from day one.
 

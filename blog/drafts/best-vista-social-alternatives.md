@@ -51,7 +51,7 @@ On Vista Social they'd need Advanced, because that's where approvals start. With
 
 ### 1. Claritia
 
-![Claritia showing one idea written four ways, for LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-posts.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** agencies who get asked "could you do our newsletter as well?"
 

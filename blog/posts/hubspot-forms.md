@@ -378,7 +378,7 @@ Growth also lets you write follow-up emails in your own words and set their timi
 
 HubSpot still decides who owns each lead, because Claritia doesn't assign owners. It's also a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It doesn't book meetings, so add your HubSpot meeting link to the thank-you screen.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 ### 2. Fillout
 

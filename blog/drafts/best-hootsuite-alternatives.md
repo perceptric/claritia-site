@@ -47,7 +47,7 @@ To compare them fairly, picture a small aquarium in a seaside town. Three people
 
 ### 1. Claritia
 
-![A week of posts in Claritia next to a chat where they were planned](/assets/blog/ui/ui-app-social.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams who write the post, then the email, then the form, about the same thing
 

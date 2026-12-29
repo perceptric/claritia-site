@@ -69,7 +69,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 It connects Google Calendar in one click on every plan. Google tells Claritia as soon as your calendar changes, so a taken time never shows, and each booking lands on your calendar with its own Google Meet link.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with no card, and connect Google Calendar from Meetings in a minute.
 

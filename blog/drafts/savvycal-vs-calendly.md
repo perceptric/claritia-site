@@ -161,7 +161,7 @@ If your meetings start from a form on your own site, there's one more option to 
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve. See [Claritia Meetings](/products/meetings).
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 What it adds next to SavvyCal and Calendly:
 

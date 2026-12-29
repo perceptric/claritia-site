@@ -120,6 +120,8 @@ The sections above come down to how often you publish and what stops you when yo
 
 ## Claritia as an alternative to Sintra AI and ChatGPT
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 ChatGPT gives you text and leaves the rest to you. Sintra helps with a little of everything, from social posts to your calendar. [Claritia AI](/) is our own product, and it sits between the two. It does only marketing, but it does the whole of a campaign.
 
 The baker would type something like "Book three spring weddings from the open day." Claritia plans the pieces, drafts the emails and the posts, and builds the form that couples fill in. They share one calendar, and each piece waits until an owner approves it. This also covers the newsletter that the other two leave open, because Claritia keeps the list and sends the emails.

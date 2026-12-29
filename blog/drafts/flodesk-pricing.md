@@ -131,6 +131,8 @@ Everything looks expensive next to Email, but the comparison changes if you alre
 
 ## Claritia vs Flodesk pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/pricing) is an agentic marketing platform for email, social posts, forms and campaigns. It has a Free plan with 500 emails a month. Its Growth plan costs $59 a month with 10,000 emails, and extra emails come in packs.
 
 If you work alone and only send email, Flodesk is cheaper than Claritia at every list size in the chart, and you don't need to compare them any further.

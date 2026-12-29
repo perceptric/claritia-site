@@ -184,7 +184,7 @@ The last column shows how you spend your time in each editor:
 
 You might type "a sign-up form for a kids' summer camp, with allergies, pickup contacts and a permission box", and Claritia writes the questions and pages. You then change any question by hand, ask Claritia to add or fix one, or start from one of 1,000 templates instead.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Claritia also drafts the emails that follow a form, and you approve them before anything is sent. Elena could receive a packing list without anyone in the camp office having to remember it:
 

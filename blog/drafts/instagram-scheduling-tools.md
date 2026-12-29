@@ -62,7 +62,7 @@ We've priced each one for the salon from the top of the page. It's one owner, an
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** businesses with places to fill and an email list to help
 

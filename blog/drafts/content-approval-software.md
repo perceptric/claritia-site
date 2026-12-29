@@ -48,7 +48,7 @@ We'll use one job to compare them. A small brewery with 5 people is bringing out
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where one person has the last word on emails and posts
 

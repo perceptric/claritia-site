@@ -67,7 +67,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 Its free plan puts booking inside a form, with reminders and reschedule links included.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with no card, and get unlimited forms with booking inside them.
 

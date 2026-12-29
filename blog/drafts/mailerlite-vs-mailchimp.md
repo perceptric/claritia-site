@@ -221,6 +221,8 @@ For most of the year, the pottery studio belongs in the first group. Its five-em
 
 ## Claritia as an alternative to MailerLite and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform: you type what you want to promote, and it drafts the emails, social posts and forms. It's our product, so weigh this section accordingly. It suits teams for whom the newsletter is only one part of the work.
 
 A new course shows the difference. An email to the studio's list will fill some of the places. Others will go to people who don't know the studio yet, so it also needs posts, and a form where people can sign up. When the email is written in one tool and the posts in another, someone has to keep the dates and details the same in both. In Claritia, the studio could type "Fill our spring wheel-throwing course" and get the drafts together:

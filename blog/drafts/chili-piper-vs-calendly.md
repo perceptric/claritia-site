@@ -147,7 +147,7 @@ If you're a small team that wants form routing without a yearly contract, there'
 
 [Claritia](/) gives small teams forms that turn visitors into leads, plus meetings that book them with the right person. The form picks the meeting, and the meeting picks the person. You can pay month to month and start on a free plan.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 What it offers next to Chili Piper and Calendly:
 

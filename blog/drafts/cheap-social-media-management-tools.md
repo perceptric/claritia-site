@@ -66,7 +66,7 @@ If you work alone and get three comments a week, you'll miss none of this. Take 
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small businesses with three marketing bills
 

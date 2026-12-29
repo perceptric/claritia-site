@@ -53,7 +53,7 @@ Read it along the row and not down the column. At three clients, Sendible is fin
 
 ### 1. Claritia
 
-![A form follow-up in Claritia that splits big and small leads, then sends emails or a Slack message](/assets/blog/ui/ui-forms-follow-up.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** agencies whose invoices say "social media and email"
 

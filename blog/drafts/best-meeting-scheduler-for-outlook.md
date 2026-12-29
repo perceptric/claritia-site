@@ -72,7 +72,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 It connects to Outlook or Microsoft 365 in one click on every plan, the free one included, and its workflows send reminders and follow-ups. A visitor picks a time inside your form, and the meeting lands in Outlook with a Teams link.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect Outlook in a few minutes, no card needed.
 

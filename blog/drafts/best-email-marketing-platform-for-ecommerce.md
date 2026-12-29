@@ -54,7 +54,7 @@ For the prices we needed a store, so picture a tea shop. It has 5,000 people on 
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** stores that live from one launch to the next
 

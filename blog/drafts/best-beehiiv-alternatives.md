@@ -45,6 +45,8 @@ You may be wondering why anybody pays $109 when $46 is right there. Each of thes
 
 ### 1. Claritia
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 **Best for:** businesses that would like each issue to do more than land in an inbox
 
 [Claritia](/) is an AI marketing platform that plans and drafts your emails, social posts and forms together. It's our own product.

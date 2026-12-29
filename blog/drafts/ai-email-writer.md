@@ -54,7 +54,7 @@ The first two carry the email all the way. The other six help with the words, an
 
 ### 1. Claritia
 
-[![The homepage of Claritia](/assets/blog/tools/claritia.webp)](/)
+[![The homepage of Claritia](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams where the draft is quick and everything after it is slow
 

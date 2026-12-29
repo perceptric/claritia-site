@@ -56,7 +56,7 @@ With the nonprofit's 30% off, the society's $110 becomes $77. Keep that number i
 
 ### 1. Claritia
 
-![A campaign planned in Claritia, with a sign-up form, emails and posts on a five-day calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where the event is one job and telling everyone about it is five
 

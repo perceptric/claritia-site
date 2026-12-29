@@ -54,7 +54,7 @@ A platform fixes the first two by itself. The third it only makes easier.
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** groups that run events with a lot of helping hands
 

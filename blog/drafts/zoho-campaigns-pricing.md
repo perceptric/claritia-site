@@ -133,6 +133,8 @@ It's a harder fit for a business that finds the work around the email difficult.
 
 ## Claritia vs Zoho Campaigns pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/platform/campaigns) is our own product, and it costs more than Zoho Campaigns. It charges by the number of emails you send, with no limit on contacts. This is what both cost when each person on the list receives four emails a month, billed monthly:
 
 | Contacts | Zoho Campaigns Standard | Claritia |

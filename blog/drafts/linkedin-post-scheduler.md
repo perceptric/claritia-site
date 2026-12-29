@@ -53,7 +53,7 @@ We'll use one person to compare prices. Freya is made up, but you may know someo
 
 ### 1. Claritia
 
-![One idea in Claritia, written as separate posts for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small businesses whose LinkedIn posts are usually announcing something
 

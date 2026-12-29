@@ -71,7 +71,7 @@ It's the same fish each time, but each post is for different people. On Instagra
 
 ### 1. Claritia
 
-![Posts for different networks, written by Claritia from one idea](/assets/blog/ui/ui-social-posts.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** people who tell the same news on social media and by email
 

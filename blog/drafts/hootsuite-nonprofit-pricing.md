@@ -151,6 +151,8 @@ The three logins are the limit to consider. A fourth person means moving to a mu
 
 [Claritia](/) is our own product, an agentic marketing platform for email, social posts and forms. We don't list a nonprofit discount, so the regular price applies. Growth costs $47 a month billed yearly, or $59 paid monthly, and includes five social accounts, 10,000 emails a month, forms, and as many teammates as you want to invite.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 It suits a charity whose posts and emails are about the same things. For a winter coat drive, the food bank could describe the campaign in one line, and Claritia would draft a sign-up form for volunteers, a post for each network and a thank-you email. Everything waits on one calendar until an owner approves it, so a new volunteer can help without publishing something by mistake.
 
 ![Claritia's week view, with posts for LinkedIn, Instagram and X placed on different days](/assets/blog/ui/ui-app-social.webp)

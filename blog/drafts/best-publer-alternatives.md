@@ -54,7 +54,7 @@ Here's our team of four. It's a made-up cinema with one screen: the owner, two p
 
 ### 1. Claritia
 
-![A landing page written by Claritia for a spring tasting night, with an email box and a sign-up button](/assets/blog/ui/ui-forms-landing-page.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams whose best customers are on an email list
 

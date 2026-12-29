@@ -337,6 +337,8 @@ Many CRMs include lead scoring, often on their higher plans, so check the one yo
 
 [Claritia](/) is our own agentic marketing platform, and it covers forms, email, social posts and campaigns. It has no built-in lead scoring, so it doesn't replace the tools below. It collects the answers a score needs and passes them to your CRM.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 What it adds before the score:
 
 - **Questions with set choices:** ask about company size, role and budget in a form.

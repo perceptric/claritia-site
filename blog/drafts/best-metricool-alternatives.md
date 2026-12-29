@@ -55,7 +55,7 @@ There's also a rule that catches shops with branches. Every Google Business loca
 
 ### 1. Claritia
 
-![A five-day launch in Claritia with nine pieces planned](/assets/blog/ui/ui-campaigns-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where the posts are only part of the job
 

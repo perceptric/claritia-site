@@ -83,7 +83,7 @@ If you're at 9,800, there's something you can do this week. Take out everyone wh
 
 ### 1. Claritia
 
-![A month of social posts laid out on a calendar in Claritia, with a mark for each network](/assets/blog/ui/ui-social-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small shops that need the writing done, and the sending as well
 

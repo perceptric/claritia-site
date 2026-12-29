@@ -54,7 +54,7 @@ The fourth column is the one we'd read twice. An AI that posts by itself saves y
 
 ### 1. Claritia
 
-![Claritia asking an owner to approve before it sends anything](/assets/blog/ui/ui-ai-approval.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** businesses that want one plan for their posts and their emails
 

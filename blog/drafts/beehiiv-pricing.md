@@ -158,6 +158,8 @@ Lite includes three publications and Pro includes ten. If you run two newsletter
 
 ## Claritia vs beehiiv: which should you choose?
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Choose by what the newsletter is for. If the newsletter is the business, choose beehiiv. It gives you a website, a recommendation network, paid subscriptions and an ad network in one place, and each of those exists to help a publication grow and earn. We'd recommend it over our own tool for that. The local news writer in our example should stay where she is.
 
 The answer changes when you sell something else and the newsletter helps you sell it. A cooking school, for instance, sends a letter so that people book classes. Its week also includes a launch post on Instagram, a booking request form, and a reminder to the people who didn't respond. beehiiv's tools for ads and paid readers don't help with any of that, so the school would pay for them and still do the other work somewhere else.

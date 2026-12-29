@@ -70,7 +70,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 For a service business, that means your intake questions and your calendar sit on one page. A client answers, picks a time and gets a confirmation with a calendar invite. All of this works on the free plan.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with no card, and add booking to your first intake form today.
 

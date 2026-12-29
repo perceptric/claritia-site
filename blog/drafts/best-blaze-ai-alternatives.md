@@ -48,7 +48,7 @@ So whatever you pick, keep half an hour a week for the right-hand column. That's
 
 ### 1. Claritia AI
 
-![A month of social posts laid out on Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** people sitting on a list of old customers
 

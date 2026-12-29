@@ -51,7 +51,7 @@ To keep the prices honest, we gave every tool the same customer: a company that 
 
 ### 1. Claritia
 
-![A launch in Claritia with emails, posts and a form across one week](/assets/blog/ui/ui-campaigns-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams who can never get the email, the posts and the form finished in the same week
 

@@ -172,7 +172,7 @@ Last, add an **Edit record** action and pick the contact property to update.
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 It fits when your bookings start on a form and you'd rather not pay for a scheduler on top of your form tool. Here is how it works with HubSpot:
 

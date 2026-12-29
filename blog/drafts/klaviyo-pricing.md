@@ -258,6 +258,8 @@ To judge it fairly, find out how much of last month's sales came from automated 
 
 ## Claritia vs Klaviyo pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. It's our product, so check these numbers against both pricing pages.
 
 The two tools charge for different things. Klaviyo charges for the people you could email, and Claritia charges for the emails you send. Your contact list in Claritia can be any size. This means that neither tool is cheaper for everyone, and the answer depends on how many people you have and how often you write to them.

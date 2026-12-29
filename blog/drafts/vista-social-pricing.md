@@ -160,6 +160,8 @@ If you only schedule posts, it's harder to justify. You'd pay for an inbox and a
 
 ## Claritia vs Vista Social pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our agentic marketing platform for email, social posts, forms and campaigns, so read this comparison with that in mind. X is one of its four standard networks and doesn't cost extra, and the number of people is unlimited on paid plans. This means that the two things that raise a Vista Social bill for a small team have no effect on ours. What raises it is the number of accounts, brands and emails.
 
 These are the three teams again, at yearly rates:

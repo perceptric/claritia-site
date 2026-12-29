@@ -214,6 +214,8 @@ It suits some businesses less well. If you need a lasting free plan for a small 
 
 ## Claritia vs SendGrid pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform that covers email, social posts, forms and whole campaigns, and it's made by us. It suits teams that want both kinds of email on one plan, along with the marketing around them. If you only need email, SendGrid costs less.
 
 The main difference is that Claritia doesn't separate the two kinds of email. App emails and newsletters come from one monthly number, and contacts aren't charged. Growth costs $59 a month with 10,000 emails, and Pro costs $199 with 50,000. You can add more in packs of 10,000, at $15 each on Growth (up to three) and $10 each on Pro (up to five). For the same work, the two compare like this:

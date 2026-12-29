@@ -316,7 +316,7 @@ The last row is about design, since Jotform's free plan also covers 100 submissi
 
 [Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It's our product, so compare it as critically as the others. It fits when each answer is a person you want to write back to, because an answer can set off a series of follow-up emails.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 Suppose Leila asks the camp about week two late one evening. The office is closed, and she still gets a reply:
 

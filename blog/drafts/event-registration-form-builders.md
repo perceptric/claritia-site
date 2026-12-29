@@ -65,7 +65,7 @@ There's one more question behind these numbers: who pays them? Eventbrite and Hu
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** businesses that run events and have to fill them
 

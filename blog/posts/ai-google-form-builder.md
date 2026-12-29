@@ -288,6 +288,8 @@ Beyond the AI draft, you can show questions based on earlier answers, share the 
 
 [Claritia](/) is an agentic marketing platform that covers email, social posts, forms and campaigns. It's our product. It builds a form from a sentence or from one of 1,000 templates, and each answer can start a follow-up email workflow. Emails are drafted in your brand's voice, and nothing is sent until you approve it.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 This is the builder at work on a sign-up form for a coffee tasting:
 
 ![Claritia building a coffee tasting sign-up form from a one-sentence request, with a follow-up request to add a phone number](/assets/blog/ui/ui-forms-build.webp)

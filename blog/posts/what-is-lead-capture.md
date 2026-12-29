@@ -281,6 +281,8 @@ These five each suit a different job. We read the plans for OptinMonster and Typ
 
 [Claritia](/) is an agentic marketing platform for forms, emails, social posts and campaigns. It's our product, so weigh this section accordingly. It suits small teams that want the form and the follow-up in one place.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 You can describe a form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It also drafts the follow-up emails in your brand's voice, and nothing goes out until you approve it.
 
 For lead capture, you get:

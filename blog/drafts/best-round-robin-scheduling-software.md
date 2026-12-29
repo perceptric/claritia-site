@@ -69,7 +69,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 The visitor picks a time inside the form, and the meeting goes to the next right person in the rotation. Round robin sits on the Pro plan with weights and priority, so you can send more meetings to the people who should get them.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and add round robin with weights and priority on Pro.
 

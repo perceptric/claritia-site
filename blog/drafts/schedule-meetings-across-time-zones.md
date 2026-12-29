@@ -136,7 +136,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 Its booking pages show each visitor's time zone and language on every plan, with working hours, buffers, notice and daily caps. It connects [Google Calendar](/integrations/google-calendar) or [Outlook](/integrations/outlook), and Starter adds meeting polls. Its marketplace is smaller than the big names'.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 ### 2. Cal.com
 

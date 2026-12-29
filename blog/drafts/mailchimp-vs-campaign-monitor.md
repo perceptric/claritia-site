@@ -137,6 +137,8 @@ If you're still deciding what to send, you don't need either of the paid plans y
 
 For the museum, the newsletter is only one part of each exhibition. There's a members' evening to fill, posts to write for social media, and a page for school groups. All nine people can have a login to the email tool and still not know who is writing the Instagram post or when it's due, because that work happens somewhere else.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, and it puts those pieces on one calendar, with a name beside each task. It also helps with the problem of many writers. It learns how you sound from your website and keeps that as notes you can edit, so a draft for a curator and a draft for the shop manager follow the same style.
 
 ![Notes in Claritia about a brand's voice, its readers and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)

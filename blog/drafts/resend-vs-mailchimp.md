@@ -129,6 +129,8 @@ There's only one link, so nobody has to decide where to click. The request for r
 
 ## Claritia as an alternative to Resend and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Look again at the "Growing" and "Taking off" stages in the first table. Between them, a startup can spend a long time with too much marketing to ignore and not enough to hire someone for. The founders write the newsletter in the evening, forget about the social posts, and still have to look after the app's emails.
 
 [Claritia](/solutions/founders) is our own product, and it's meant for that period. You type a request like "Tell our waitlist we're open", and it drafts the email, a few social posts and a sign-up page in your brand. You read the drafts and approve the ones you like. The same account can send your app's receipts and sign-in codes.

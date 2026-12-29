@@ -167,6 +167,8 @@ Because you pay for a whole size, a small number of contacts can decide the pric
 
 ## Claritia vs Campaign Monitor pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/platform/campaigns) is our own product, an agentic marketing platform that plans campaigns and drafts the emails, posts and forms for them. It also limits how many emails you can send, so the comparison with Lite is a direct one.
 
 The difference is in what the limit is attached to. In Campaign Monitor, it's tied to your contacts: to send more on Lite, you buy a larger contact size or change plans. In Claritia, the number of contacts has no limit and you buy emails. The Growth plan costs $59 a month and includes 10,000 emails. Another 10,000 cost $15, up to three times, and after that you need the Pro plan.

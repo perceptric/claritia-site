@@ -52,7 +52,7 @@ A second brand is another matter. Accelerate has one workspace, and Pro has five
 
 ### 1. Claritia
 
-![Three saved notes in Claritia about a brand's voice, its readers and its goal](/assets/blog/ui/ui-ai-notes.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small businesses that are bored of their own posts
 

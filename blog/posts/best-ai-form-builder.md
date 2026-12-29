@@ -142,7 +142,7 @@ pop: cal | A clear deadline | Nora knows when to expect a price
 
 Nora knows what happens next, and nobody had to stop work to tell her. Using your own wording and timing takes the Growth plan.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 ### Key features
 

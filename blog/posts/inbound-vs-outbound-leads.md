@@ -264,6 +264,8 @@ A shared spreadsheet and your normal inbox are enough until leads arrive faster 
 
 ### 1. Claritia
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform that keeps your forms, email, social posts and campaigns together. It's our product, and it only covers the inbound side. It suits teams that want every inquiry to get an answer, even when nobody is at a desk:
 
 - **Forms:** build one from a sentence, from your website, or from one of 1,000 templates.

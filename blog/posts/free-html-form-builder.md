@@ -175,7 +175,7 @@ Tally asks only for fair use. Google Forms allows 500,000 responses per form.
 
 [Claritia](/) is an agentic marketing platform that keeps your forms, emails, social posts and campaigns in one place. It is our own product, and it has a 14-day free trial, then a Free plan with 100 submissions a month for one person. If you need a free form that takes more answers, choose Tally or Fillout.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 It suits small businesses that want the form and the email after it to come from the same tool. You describe the form in a sentence or start from one of 1,000 templates. Then you paste one script tag into your page and choose how the form appears:
 

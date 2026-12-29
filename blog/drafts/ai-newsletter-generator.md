@@ -60,7 +60,7 @@ The one worth reading is number 4, and it's one line long. Keep that in mind whe
 
 ### 1. Claritia
 
-[![Claritia's homepage, with its request box](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage, with its request box](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** the person who does the newsletter, and the Facebook page, and everything else
 

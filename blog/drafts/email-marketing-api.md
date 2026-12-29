@@ -53,7 +53,7 @@ It does cost more than sending alone, several times more in some cases. It's sti
 
 ### 1. Claritia
 
-![The send call, the finished receipt and a delivery log in Claritia](/assets/blog/ui/ui-email-transactional.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams where the person with the words and the person with the code aren't the same person
 

@@ -46,7 +46,7 @@ To see the difference, we gave every tool the same goal. A town has a 10K race e
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams where one person plans it and then has to write it
 

@@ -149,6 +149,8 @@ For more options, see our guide to the [best newsletter platforms](/blog/best-ne
 
 ## Claritia as an alternative to beehiiv and MailerLite
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 For many businesses, the newsletter is the easy part of the week. Say the tour company has a spring trip with six empty places. The newsletter reaches some of the people who might come. Others follow the company on Instagram or Facebook, so it also needs posts for both, and a form where people can ask for a place. Each piece has to give the same dates and the same price.
 
 [Claritia](/solutions/small-business) is our agentic marketing platform for businesses in this position. You could ask it to "Fill the last six places on our May warbler trip," and it plans the email, the posts and the booking request form around one date. You edit what you want to change, and each piece waits until you approve it.

@@ -149,6 +149,8 @@ If you still can't decide, start with Jotform's free plan. You can build one of 
 
 Both tools are good at collecting information. For some forms, though, collecting it is only the first half. When someone fills in a form to ask for a quote, they're waiting for an answer, and the form tool has already finished its work.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our marketing platform for email, social posts and forms, and it's made for this second half. A visitor asks for a quote, a reply that you've approved goes out, and the lead is added to HubSpot or another CRM. If the visitor doesn't answer, a second email can follow a few days later. The same plan covers your newsletter and your social posts, so the person who asked for a quote in March can hear about your summer offer in June.
 
 ![Building a sign-up form in Claritia by describing it in a sentence](/assets/blog/ui/ui-forms-build.webp)

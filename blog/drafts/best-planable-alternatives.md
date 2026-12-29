@@ -52,7 +52,7 @@ Read it from left to right. Some prices climb with every client and some just si
 
 ### 1. Claritia
 
-![A spring menu campaign in Claritia, with 214 sign-ups split by email and post](/assets/blog/ui/ui-campaigns-results.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** agencies whose clients keep asking "could you do our newsletter as well?"
 

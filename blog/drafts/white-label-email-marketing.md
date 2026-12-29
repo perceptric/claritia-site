@@ -81,7 +81,7 @@ Emails, texts and AI cost extra by use, and the page doesn't say what one email 
 
 ### 2. Claritia
 
-![Colors, a font, buttons and fields that Claritia picked up from a company's website](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** agencies whose clients want the marketing and have no interest in the software
 

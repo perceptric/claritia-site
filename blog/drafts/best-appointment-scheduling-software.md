@@ -66,7 +66,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 For an appointment business, the client answers your intake questions and picks a time in the same short form.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and send reminders a day and an hour before every appointment, free plan included.
 

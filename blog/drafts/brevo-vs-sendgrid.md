@@ -131,6 +131,8 @@ SendGrid includes one in its Pro plan, from $89.95 with 100,000 emails. Brevo of
 
 Claritia is our own agentic marketing platform. It works the way Brevo does, with [one allowance of emails](/pricing) for receipts and newsletters. What differs is what surrounds the email, and how the price rises.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Consider what a tasting night at the wine bar needs. The newsletter announces it, but the bar also needs a sign-up form, an Instagram post or two, and a reminder before the evening. With Brevo or SendGrid, someone still has to plan the evening's promotion and write each piece. With Claritia, you describe the night, and it plans and writes all of them for you to check. The ticket email goes out through the API, with the same logo and colors.
 
 ![A tasting night campaign in Claritia, from the sign-up form to the last reminder](/assets/blog/ui/ui-campaigns-calendar.webp)

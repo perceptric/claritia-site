@@ -50,7 +50,7 @@ The agency in our example has four people and five clients: a cheese shop, a swi
 
 ### 1. Claritia
 
-![A task list in Claritia, with drafts done by Claritia and the rest assigned to three teammates](/assets/blog/ui/ui-campaigns-team.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small agencies that say the same thing in several places for every client
 

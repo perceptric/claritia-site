@@ -116,7 +116,7 @@ Articles are slow, though. They have to be found before anyone can read them, an
 
 ### 3. Claritia
 
-![The notes Claritia keeps on a brand's voice, its readers and its goals for spring](/assets/blog/ui/ui-ai-notes.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams with a perfectly good plan that's been sitting in a document since February
 
@@ -124,7 +124,7 @@ Articles are slow, though. They have to be found before anyone can read them, an
 
 Priya would type "Get 40 cafés to book a free water test by June 30." She'd get the form first, because the email needs somewhere to send people. Then an email to the cafés she already knows, a few Instagram posts, and a second email for whoever didn't sign up. She'd rewrite a line or two so it sounds like her, then approve them one at a time. Nothing leaves before she does.
 
-[Claritia's AI](/platform/ai) keeps notes on how you write, who you write to and what you're trying to do this season, and you can open them and correct them. The ones in the picture belong to a coffee brand.
+[Claritia's AI](/platform/ai) keeps notes on how you write, who you write to and what you're trying to do this season, and you can open them and correct them.
 
 If you haven't worked out who you're for, we're the wrong first stop. Claritia won't write your positioning, run your ads or fix your search rankings.
 

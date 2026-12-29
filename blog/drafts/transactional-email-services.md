@@ -52,7 +52,7 @@ What it won't do is write the email. A confusing receipt gets delivered just as 
 
 ### 1. Claritia
 
-![A coffee shop's order receipt in Claritia, with the API call above a live log](/assets/blog/ui/ui-email-transactional.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small companies that want the receipt to look like it's from them
 

@@ -162,7 +162,7 @@ pop: send | Sent at 9 pm | Both partners had gone home
 
 Claritia can write the form from one sentence or from your website, or you can start from one of 1,000 templates. It drafts the emails in your brand's voice, and they wait for your approval. Landing pages come with every plan, for offers that have no good place on your website.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 ### Key features
 

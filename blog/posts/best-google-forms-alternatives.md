@@ -153,7 +153,7 @@ pop: mail | Sent after the form | Leo's name and subject come from the answers
 
 Later emails can wait a few days, or change with the child's age.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 The finished form has its own link, and one script tag puts it on your site as part of the page, a popup or a side tab:
 

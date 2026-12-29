@@ -56,7 +56,7 @@ For the prices, imagine a kitchen fitter who works on her own. About 40 people a
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that can sort their leads with one good question
 

@@ -52,7 +52,7 @@ We've used one small company for the sums. It runs ghost tours in an old town. E
 
 ### 1. Claritia AI
 
-![Claritia writing two versions of an email, with the finished design beside the chat](/assets/blog/ui/ui-email-write.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams whose drafts are fine and whose customers never see them
 

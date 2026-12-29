@@ -173,6 +173,8 @@ It becomes harder to justify when your list grows faster than your sending. Take
 
 ## Claritia vs Mailchimp pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/compare/mailchimp) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. It charges for the emails you send and doesn't limit contacts. Unsubscribed people, old customers and trade show leads can all stay in your account without changing the price.
 
 Because the two tools count different things, a fair comparison has to assume how often you write. The chart below assumes four emails a month to everyone. Mailchimp's prices are from December 22, 2026. Claritia's are from December 29, and they're the cheapest mix of plan and extra email packs that covers the list: Growth up to 10,000 contacts, Pro at 25,000 and Scale at 50,000. Everything is billed monthly.

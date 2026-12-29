@@ -128,6 +128,8 @@ A saving isn't always worth the move. We'd stay with Mailchimp in these situatio
 
 Many people look for a cheaper email tool because their marketing as a whole costs too much, and the email tool is the easiest part to replace. The tea shop is an example. It pays for Mailchimp, a scheduler for Instagram, a form builder and a design app. Moving to Moosend lowers one of those four bills.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, and it can replace the first three. You ask for something like "a summer iced-tea launch to past customers", and it drafts the emails, the posts and the form together for you to approve. It can also try two versions of an email on part of your list, and send the better one to everyone else.
 
 ![An A/B test in Claritia where version B won and went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)

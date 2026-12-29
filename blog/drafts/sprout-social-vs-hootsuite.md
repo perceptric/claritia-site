@@ -231,6 +231,8 @@ Both plans cover what the office needs, so the extra $600 a month would pay for 
 
 ## Claritia as an alternative to Sprout Social and Hootsuite
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform that plans and writes social posts, emails, forms and campaigns together. It's our product, and it solves a different problem from the two tools above.
 
 Sprout and Hootsuite help most when the work is answering people. For many small teams, the harder part comes earlier: the posts and emails don't get written in the first place, or the posts are in one tool and the newsletter is in another. A larger social tool won't solve that.

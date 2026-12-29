@@ -81,7 +81,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 For groups, Starter adds meeting polls and group meetings with a guest limit, next to your one-on-one meeting types. Pro adds meetings with everyone free, for calls where every host must attend. Times show in each visitor's own time zone and language on every plan.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and set up your first group meeting on Starter.
 

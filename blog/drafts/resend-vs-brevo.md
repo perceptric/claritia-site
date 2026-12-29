@@ -149,6 +149,8 @@ The arrangement becomes less comfortable when the jobs begin to overlap. The day
 
 [Claritia](/platform/email) is our own agentic marketing platform, and it's meant for teams where that overlap is common. Priya connects the API once. After that, Tom can edit the receipt, the welcome series and the newsletter in the same place, and he can ask Claritia to draft any of them. Nothing he drafts goes out until it's approved.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 ![An email being drafted in Claritia, with two versions to choose from](/assets/blog/ui/ui-email-write.webp)
 
 It also gives Tom forms, and a calendar for posts to LinkedIn, Instagram, X and Facebook. The price is $59 a month for 10,000 emails. App emails and newsletters share that number, as they do on Brevo, and you can add 10,000 more for $15 a month.

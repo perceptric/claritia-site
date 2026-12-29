@@ -43,7 +43,7 @@ We'll use a small sailing school to compare them. It has 2,500 contacts and send
 
 ### 1. Claritia
 
-![An automation in Claritia: a new Shopify customer gets a welcome email, then two more over the following days](/assets/blog/ui/ui-email-workflow.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams whose follow-up is one piece of something bigger
 

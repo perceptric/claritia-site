@@ -45,7 +45,7 @@ We made the orchard up. Yours will have other numbers, but the shape of the year
 
 ### 1. Claritia
 
-![An approval card in Claritia, listing what an email says, who gets it and when it leaves](/assets/blog/ui/ui-ai-approval.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams where somebody writes, somebody checks and somebody says yes
 

@@ -43,7 +43,7 @@ You'll probably end up using all three. The agent plans the class, the automatio
 
 ### 1. Claritia
 
-![A week in Claritia's calendar, with the emails, posts and form for one launch](/assets/blog/ui/ui-campaigns-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams with an event, a launch or a sale that needs more than one email
 

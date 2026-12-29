@@ -224,6 +224,8 @@ You pay $12 a month for each account, so two are $24 and five are $60. Nonprofit
 
 ### Claritia
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/solutions/nonprofits) is our product, so read this one with that in mind. It makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Nothing is sent or posted until an owner in your workspace approves it. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
 
 Growth is $59 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.

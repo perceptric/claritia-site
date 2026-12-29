@@ -232,6 +232,8 @@ If two options look equal, take the smaller commitment. You can add a CRM to an 
 
 ## Claritia as an alternative to HubSpot and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform: you describe a campaign in one line, and it plans and drafts the emails, social posts and forms, then waits for your approval. It is our own product. It suits companies where sales is under control and campaigns are the work that doesn't get finished.
 
 Claritia has no CRM, so it takes Mailchimp's place in the setup above and works next to HubSpot. It keeps contacts matched with HubSpot in both directions. A new job title in one appears in the other:

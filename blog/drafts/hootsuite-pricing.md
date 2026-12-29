@@ -174,6 +174,8 @@ To decide, look back at the last month and write down what you did on social med
 
 ## Claritia vs Hootsuite pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, so please check these numbers against both pricing pages. It's an agentic marketing platform: you describe a goal in one line, and it drafts the emails, posts and forms for it and puts them on one calendar.
 
 The two tools charge for different things. Hootsuite charges for people. Claritia's price depends on how many emails you send, each plan includes a number of social accounts, and you can add as many teammates as you like on any paid plan. This is what the teams from earlier would pay each month at yearly rates:

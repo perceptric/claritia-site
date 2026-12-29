@@ -47,7 +47,7 @@ One company goes through all seven. It makes hiking socks. 9,700 people have bou
 
 ### 1. Claritia
 
-[![The Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![The Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that launch things and currently make each piece in a different app
 

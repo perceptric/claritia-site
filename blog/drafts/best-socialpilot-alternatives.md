@@ -40,7 +40,7 @@ We'll stay with the climbing gym, which we made up. It has three people and five
 
 ### 1. Claritia
 
-![Claritia waiting for a yes before an email is sent, with a button to approve and schedule it](/assets/blog/ui/ui-ai-approval.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams who are also behind on their emails
 

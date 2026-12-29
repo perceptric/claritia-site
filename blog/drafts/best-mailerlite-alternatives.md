@@ -51,7 +51,7 @@ That's the number to compare with, next summer's and not today's. We've put it u
 
 ### 1. Claritia
 
-![Two versions of an April newsletter in Claritia, with version B marked as the winner](/assets/blog/ui/ui-email-ab-test.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** people whose newsletter turned into a marketing department
 

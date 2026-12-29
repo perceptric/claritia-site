@@ -154,6 +154,8 @@ Both have a 14-day trial, but they end differently. Later's site says that you d
 
 A good feed makes people interested, but a follower who likes a photo hasn't bought anything yet. When the swimwear label launches a new print, it also needs an email to past customers, and perhaps a form where people can ask for early access. Neither the photo planner nor the inbox does that part. [Claritia](/), our own product, was built for it.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 You describe the launch in one sentence. Claritia then writes a version of the post for each network, drafts the email and makes the form, and all of it waits for your approval:
 
 ![A coffee brand's announcement, rewritten by Claritia for four networks](/assets/blog/ui/ui-social-posts.webp)

@@ -48,7 +48,7 @@ We needed one busy form to compare prices with, so picture a swimming school wit
 
 ### 1. Claritia
 
-![A HubSpot contact and a Claritia contact with the same details](/assets/blog/ui/ui-email-crm-sync.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** people who get plenty of answers and are slow to reply to them
 

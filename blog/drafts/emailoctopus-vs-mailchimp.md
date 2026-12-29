@@ -162,6 +162,8 @@ The choice depends on the size of your list and on whether everyone gets the sam
 
 ## Claritia as an alternative to EmailOctopus and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Both tools share one limit: a newsletter only reaches people who are already on your list. The rowing club's regatta needs spectators, and most of them have never given the club their address. So Helen, the secretary in our example, also has to put the news on Facebook and Instagram, and collect the names of the volunteers somewhere.
 
 [Claritia](/) is our own product, and it does this work from the same words. You ask it for posts about the boat naming, and it writes one for each network, in the form that suits it. It can make the volunteer form as well. Each piece waits for your approval before it goes out.

@@ -50,7 +50,7 @@ It also makes sense when it's all on one person's shoulders. A coordinator who c
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/solutions/nonprofits)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/solutions/nonprofits)
 
 **Best for:** small teams where the same person writes the posts, the emails and the sign-up form
 

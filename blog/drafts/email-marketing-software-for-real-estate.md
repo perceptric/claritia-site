@@ -43,7 +43,7 @@ Both of our examples have 2,000 people on their list and send two emails a month
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** agents who know what they should do for each listing and run out of evening
 

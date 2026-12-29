@@ -178,7 +178,7 @@ We read the prices for Zoho CRM's yearly plans, ActiveCampaign and HubSpot's Mar
 
 [Claritia](/) is our own agentic marketing platform, with forms, email, social posts and campaigns in one place. It doesn't score leads. It belongs next to a CRM that does, because it collects the answers your scoring rules run on.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 You describe a form in a sentence, or start from one of 1,000 templates. Calculations can add up points while someone answers. When the form is sent, the lead gets a follow-up email, and the answers go to your CRM.
 

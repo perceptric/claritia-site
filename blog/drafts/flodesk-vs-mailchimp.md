@@ -215,6 +215,8 @@ If the prices come out close, choose the tool you find easier to use. You'll ope
 
 ## Claritia as an alternative to Flodesk and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform that writes your emails, social posts and forms as one campaign, then waits for your approval. It is our product. It suits you if email is only the first part of the job.
 
 The florist's open studio is a good example. The invitation email is one piece of it. She also needs a post for the week before, another for the day itself, and a form for people who'd like a quote. In most email tools, she would make the email and then create the rest somewhere else. That means describing the same event several times, and changing it in several places if the date moves.

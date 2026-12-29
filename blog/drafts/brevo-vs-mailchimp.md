@@ -216,6 +216,8 @@ For the garden center, we would choose Brevo. It has a long list, writes about o
 
 ## Claritia as an alternative to Brevo and Mailchimp
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. AI drafts the work, and you approve it before anything goes out. We make it, so read this section with that in mind.
 
 Like Brevo, it charges for what you send, and it has no limit on contacts. Its paid plans start higher, at $59 a month for 10,000 emails, and its Free plan covers 500. If email is all you need, Brevo costs less, and you should choose it. The price makes sense when email is only part of the work, because it also includes:

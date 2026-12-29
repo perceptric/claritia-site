@@ -126,6 +126,8 @@ If you aren't sure, there's a way to find out without paying. Put one location o
 
 ## Claritia as an alternative to Metricool and Hootsuite
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Neither Metricool nor Hootsuite lists email among its features. For the climbing gyms that leaves a gap, because they depend on members who come back every month, and a member who has stopped looking at Instagram can still be reached by email. With either tool, the gyms would need another service for newsletters and another for sign-up forms.
 
 [Claritia](/) is our product, and it covers social posts, email and forms together. A manager types "beginner night at the north gym, 30 places" and gets posts, an email to members and a sign-up form to review. Each piece waits for an owner to approve it, and everyone can see what's finished and what isn't:

@@ -149,6 +149,8 @@ For the plans in full, see our guides to [Klaviyo's pricing](/blog/klaviyo-prici
 
 ## Claritia as an alternative to Klaviyo and Flodesk
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Both tools assume that someone has time to run them. In many small shops nobody does. The same person packs the orders, answers the messages and tries to post on Instagram before lunch, and the emails wait until there's a quiet day.
 
 [Claritia](/solutions/ecommerce), our own product, is made for that situation. It writes the first version, and you review it. You could connect Shopify and ask for a warm welcome for first-time customers. Claritia then prepares a short series of emails in your shop's style, and you change what you don't like and approve the rest. After that, the series starts by itself when a new customer orders:

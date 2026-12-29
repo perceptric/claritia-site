@@ -44,7 +44,7 @@ The bookshop is our example the whole way down. After its cleanup it has 2,200 s
 
 ### 1. Claritia
 
-![One idea written by Claritia as four posts, for LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-posts.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that announce the same thing in five places
 

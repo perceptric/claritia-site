@@ -66,7 +66,7 @@ Look at beehiiv, too. It costs as much as Kit or more. People go there for a dif
 
 ### 1. Claritia
 
-![An automation in Claritia that sends a welcome email, waits two days and sends two more](/assets/blog/ui/ui-email-workflow.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** creators whose launches have started to look like a second job
 

@@ -59,7 +59,7 @@ Nobody has a yes in every column except Klaviyo, more or less. That's what you'r
 
 ### 1. Claritia
 
-![A Claritia segment of people who bought twice and haven't ordered for 90 days](/assets/blog/ui/ui-email-segment.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** stores that make most of their money around a few dates
 

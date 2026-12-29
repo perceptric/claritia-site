@@ -56,7 +56,7 @@ The calendars all look alike on a pricing page. These four things are where they
 
 ### 1. Claritia
 
-![A month of scheduled posts on Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that send emails about the same things they post about
 

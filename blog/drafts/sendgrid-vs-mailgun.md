@@ -273,6 +273,8 @@ If you want long logs on a small budget, Resend beats both tools in this article
 
 ## Claritia as an alternative to SendGrid and Mailgun
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/platform/email) is an agentic marketing platform, and it can send your app's receipts and codes as well as your newsletters. We build it ourselves. It makes sense when the person who wants to change an email isn't the person who can.
 
 SendGrid and Mailgun are built for developers first. Both have template tools, but in many teams the receipt still belongs to a developer. If a marketer wants to add one sentence about the refund policy, that sentence becomes a request in the developer's queue, behind work that seems more important. So small improvements wait, and many are never made. Claritia lets the marketer make that change:

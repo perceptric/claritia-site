@@ -53,7 +53,7 @@ The store in the prices sells kites. It isn't real, though it should be. It has 
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** owners who run the shop, the newsletter and the Instagram
 

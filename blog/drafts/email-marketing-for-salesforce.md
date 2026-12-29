@@ -54,7 +54,7 @@ We'll use one company to compare prices. It sells bread ovens to bakeries, which
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that want form answers and emails on the Salesforce record
 

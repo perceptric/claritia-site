@@ -302,7 +302,7 @@ Jotform's free plan covers registrations until deposits pass 10 a month, with Da
 
 You describe a form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and they wait for your approval. The [Claritia Forms](/products/forms) page shows everything the forms can do.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 At the daycare, an owner who asks for a price on Sunday night could get this email while the front desk is closed:
 

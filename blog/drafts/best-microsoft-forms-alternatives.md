@@ -64,7 +64,7 @@ The first price on a pricing page is usually for one person, with the tool's own
 
 ### 1. Claritia
 
-![A form connected to a CRM, a chat channel and a spreadsheet, with a note that a new person has filled it in](/assets/blog/ui/ui-forms-integrations.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** forms where being first to reply gets you the job
 

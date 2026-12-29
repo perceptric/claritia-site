@@ -60,7 +60,7 @@ That's the whole story of Zoho's pricing. It's lovely for one business and it ad
 
 ### 1. Claritia
 
-![Claritia keeping contacts in step with other business tools](/assets/blog/ui/ui-email-crm-sync.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** businesses that like Zoho CRM and would happily replace the rest
 

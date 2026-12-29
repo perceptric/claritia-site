@@ -67,7 +67,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 Its Free plan is for one person, with unlimited forms, 100 form submissions and 500 emails a month. The pricing page doesn't list meeting polls or group meetings on any plan.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with no card, and share your first booking link today.
 

@@ -60,7 +60,7 @@ So ask yourself which half you use. Plenty of Mailjet accounts belong to a devel
 
 ### 1. Claritia
 
-![Claritia holding a coffee brand's email until someone approves it](/assets/blog/ui/ui-ai-approval.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams whose newsletter is only one of the things due this week
 

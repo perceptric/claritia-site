@@ -37,13 +37,13 @@ Contact us, get a quote, sign up. These are the easy ones. You can rebuild one b
 
 ### 1. Claritia
 
-![A path that starts with a form and checks the size of the team, then sends one email and a Slack message, or two emails two days apart](/assets/blog/ui/ui-forms-follow-up.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** forms that are supposed to turn into customers
 
 [Claritia](/platform/forms) is a marketing platform for small teams, with forms and the emails that follow them, and it's our own product. A form tool's job ends when the answer comes in. Yours starts there. Somebody has to read it, write back, and copy the details into wherever you keep your leads, and if that somebody is on a roof today, the customer calls the next company.
 
-So the reply goes out by itself, in your words, and the details go to HubSpot, Pipedrive or [another CRM](/integrations). You can have it do different things depending on the answer, like in the picture: a big team gets a promise of a call and your salespeople get a message in Slack, and everybody else gets two emails.
+So the reply goes out by itself, in your words, and the details go to HubSpot, Pipedrive or [another CRM](/integrations). You can have it do different things depending on the answer. For example, a big team gets a promise of a call and your salespeople get a message in Slack, and everybody else gets two emails.
 
 It can also fill in a [Google Docs](/integrations/google-docs), [DocuSign](/integrations/docusign) or [PandaDoc](/integrations/pandadoc) template with the answers. You'd need your own account with those last two, so add that to the bill.
 

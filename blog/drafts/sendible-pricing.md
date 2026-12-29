@@ -172,6 +172,8 @@ If you'd like to compare prices, [Metricool](/blog/metricool-pricing) is a good 
 
 ## Claritia vs Sendible pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. Neither tool charges for people on its paid plans, so the difference in price comes from what each one counts and what it includes.
 
 Sendible counts workspaces and covers social media. Claritia has a plan for each brand, and that plan covers email and forms as well. These are the monthly prices for the three teams from earlier:

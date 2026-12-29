@@ -53,7 +53,7 @@ To compare the prices we'll stay with the theater: three people who all need to 
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** two or three people who share the emails, the posts and the forms
 

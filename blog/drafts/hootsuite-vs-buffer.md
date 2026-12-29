@@ -213,6 +213,8 @@ Your needs can change, so keep a short list of whatever slows you down in the fi
 
 [Claritia](/) is an agentic marketing platform that writes social posts, emails and forms as one campaign. It's our product, and it's worth a look if a post is only one of the things you have to write each time.
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Hootsuite and Buffer both start from the post. For many small teams, though, a piece of news needs more than that. When the toy shop holds a late opening, it wants a post on Instagram, an email to its regular customers, and perhaps a form for people who want to reserve something. The post is planned in one app, the email is written in a second, and the form is built in a third, so the same details are typed three times.
 
 With Claritia, you describe the campaign in one line. It plans the posts, the emails and the form on one calendar, writes the drafts in your brand's voice, and suggests the best hour to post. Then it waits for your approval. The social posts also have a calendar of their own:

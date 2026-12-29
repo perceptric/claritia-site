@@ -62,7 +62,7 @@ Our example is a website that sells tickets for a handful of small theaters. It 
 
 ### 1. Claritia
 
-![An order receipt in Claritia next to the call that sends it and a log of recent emails](/assets/blog/ui/ui-email-transactional.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams who want the receipt and the newsletter to look like they came from the same place
 

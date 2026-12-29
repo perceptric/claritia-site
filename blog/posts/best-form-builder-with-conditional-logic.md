@@ -193,7 +193,7 @@ Fillout: 1,000
 
 [Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns, and it is made by us. Choose it if someone's answers should decide which email goes out next.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 One sentence is enough to start a form, or you can begin with one of 1,000 templates. You then add rules, page skips and totals. The same answers do a second job after the form is sent. At the boarding business, a first-time customer gets an email about visiting, and a returning one gets a short confirmation of the dates.
 

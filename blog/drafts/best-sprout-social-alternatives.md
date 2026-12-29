@@ -48,7 +48,7 @@ If two answers fit, go with the one that hurts most when it breaks. A late repor
 
 ### 1. Claritia
 
-![Reach, engagement and sign-ups from social in Claritia](/assets/blog/ui/ui-social-analytics.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small teams that post to get people to sign up, book or show up
 

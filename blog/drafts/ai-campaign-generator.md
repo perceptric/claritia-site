@@ -66,7 +66,7 @@ The orchard has 450 people on its email list, and 70 of them came last year. We'
 
 ### 1. Claritia
 
-[![Claritia's own homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's own homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** getting the whole thing from one sentence
 

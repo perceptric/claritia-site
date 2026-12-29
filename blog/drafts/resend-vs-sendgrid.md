@@ -244,6 +244,8 @@ At 50,000 emails, that is more than Resend or SendGrid. In return, the $35 plan 
 
 ## Claritia as an alternative to Resend and SendGrid
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is an agentic marketing platform that writes and sends your emails, social posts and forms, and it can send your app's receipts and codes too. It's ours. It suits companies where a developer and a marketer both send email from the same brand.
 
 Resend and SendGrid are made for developers first. That works well until someone who doesn't write code has to use them. A marketer who wants to announce a feature also needs posts to go with the email and a form where people sign up, so you add more tools around the first one, and the brand has to be set up again in each. Claritia covers both sides:

@@ -154,6 +154,8 @@ There is also a middle group: small teams that do need an inbox, but not everyth
 
 ## Claritia vs Sprout Social pricing
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 [Claritia](/) is our own product, so compare these numbers with both pricing pages before you rely on them. It's an agentic marketing platform for email, social posts, forms and campaigns, and its price works in the opposite way. You pay for the plan, and on any paid plan you can invite as many people as you like.
 
 The chart shows what happens to both prices as a team grows, with eight social accounts connected. Both are yearly rates. For Claritia we used the Pro plan, which includes 15 social accounts and 50,000 emails a month, at its price on December 29, 2026:

@@ -148,6 +148,8 @@ The first question is the most serious, because an invented fact can reach a cus
 
 ## Claritia as an alternative to Copy.ai and Jasper
 
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
 Both tools end with a draft, so there is a third option for teams that want to go further than that. [Claritia AI](/platform/ai) is our own product, and it's made for the second half of the work as well as the first.
 
 The olive oil brand would describe the announcement in one line. Claritia then plans what is needed and writes the emails, the posts and a form where people can say that they're interested in ordering. The pieces share one calendar, so November 9 is a date in the plan and not something to remember. An owner reads and approves each one, and Claritia sends or publishes it at the time you chose. One announcement can become a separate post for each network:

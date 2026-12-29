@@ -173,7 +173,7 @@ The rep has to exist in Salesforce and be able to own the records you look up. I
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 It fits when your Salesforce leads start on a web form. Here is how it works with Salesforce:
 

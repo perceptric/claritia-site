@@ -55,7 +55,7 @@ If posting on time is all you want help with, we compared [social media schedule
 
 ### 1. Claritia
 
-![Claritia's inbox, with comments from four networks waiting for an answer](/assets/blog/ui/ui-social-inbox.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** small businesses where the same person writes the posts and the emails
 

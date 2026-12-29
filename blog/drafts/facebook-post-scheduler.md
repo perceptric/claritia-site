@@ -55,7 +55,7 @@ If none of them happen, you've got the right tool already. It's a nice feeling. 
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** Pages whose posts are meant to get somebody through a door
 

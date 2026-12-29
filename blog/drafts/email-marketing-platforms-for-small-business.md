@@ -53,7 +53,7 @@ You'll have to write the emails, or at least know what they should say. No platf
 
 ### 1. Claritia
 
-[![Claritia's homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** owners who are the marketing department
 

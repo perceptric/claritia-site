@@ -68,7 +68,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 The visitor books inside the form. Their answers decide which meeting they see and who on your team they meet.
 
-[![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first form while you switch.
 

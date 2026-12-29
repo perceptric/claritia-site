@@ -50,7 +50,7 @@ One warning before you start. If you pay Loomly by the year, you can't end the p
 
 ### 1. Claritia
 
-![A campaign task list in Claritia with drafts done and one form in review](/assets/blog/ui/ui-campaigns-team.webp)
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 **Best for:** teams that approve emails and forms as well as posts
 
