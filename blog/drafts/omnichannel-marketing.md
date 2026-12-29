@@ -197,9 +197,9 @@ Don't try to work out which channel "made" each sale. A sale like the green ligh
 
 ## Where Claritia Fits
 
-[Claritia](/solutions/small-business) covers part of this. Emails, forms and posts for Instagram, Facebook, LinkedIn and X are made in one place, on one calendar and from one set of notes about your business, so they at least agree with each other. If your store is on Shopify, orders come in too, so an order can start an email. And you can ask for a group in plain words, such as people who've bought twice but not in the last 90 days.
+[Claritia](/solutions/small-business) covers part of this. Emails, forms and posts for Instagram, Facebook, LinkedIn and X are made in one place, on one calendar and from one set of notes about your business, so they at least agree with each other. If your store is on Shopify, orders come in too, so an order can start an email. And you can ask for a group in plain words, such as customers who haven't clicked an email in 90 days.
 
-![A group of customers in Claritia made from one sentence, people who bought twice but nothing in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
+![A group of customers in Claritia made from one sentence, customers who haven't clicked in 90 days](/assets/blog/ui/ui-email-segment.webp)
 
 For a booth, you can make a form and put its link in a code. What it doesn't do is take payments on a card reader, send texts or keep your stock. If your card reader is a separate system, don't count on Claritia seeing what you sell at events. After the 14-day trial, you'd pay $59 a month, or nothing if one person, one social account and 500 emails a month are enough. If email's the only thing you want to tidy up, Shopify's or Square's own email tools may be enough, and they're already sitting next to your sales.
 

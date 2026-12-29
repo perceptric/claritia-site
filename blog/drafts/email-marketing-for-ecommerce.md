@@ -304,7 +304,7 @@ A new product works the same way. Type "the new no-tangle spools are out on June
 
 You can also describe a group in plain words, which is what the win-back runs on. People join it by themselves when they fit.
 
-![A group in Claritia of people with two or more orders and none in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
+![A group in Claritia of customers who haven't clicked an email in 90 days](/assets/blog/ui/ui-email-segment.webp)
 
 Some things it won't do. Checkout reminders only work with Shopify, so on WooCommerce you're better off with Omnisend. There's no trigger for someone who only looked at a product. And texts go through your own Twilio account.
 

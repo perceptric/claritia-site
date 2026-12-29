@@ -64,7 +64,7 @@ Prices come from each company's pricing page, read on December 22, 2026, and on 
 
 [Claritia](/) is an AI marketing platform that plans a launch as one campaign. Suppose you sell mechanical keyboards and have a limited run coming out in October. You describe it, and Claritia drafts an early email for your regular customers, posts for the days around the launch, a sign-up form for people who want first pick, and the main announcement. Everything has a date on a shared calendar, and you approve each piece before it goes out.
 
-It connects to Shopify, where a new customer, an order, or a checkout left unfinished for an hour can start an automatic email or a series. You can also describe the group you want in plain words, such as "people who bought twice and haven't ordered in three months," and it builds the segment.
+It connects to Shopify, where a new customer, an order, or a checkout left unfinished for an hour can start an automatic email or a series. You can also describe the group you want in plain words, such as "Shopify customers who haven't clicked an email in three months," and it builds the segment.
 
 The pricing works differently from Klaviyo's. Contacts are unlimited on paid plans, and you pay for sends. That's good news if you have a big file of one-time buyers, and less so if you email everybody several times a week.
 

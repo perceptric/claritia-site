@@ -352,7 +352,7 @@ def pay_page(n, t):
             ("Who holds the money?", f"You do. People pay your own {n} account directly."),
             (f"Can I use {n} and Stripe?", f"Yes. Stripe is the default, and you pick {n} where you want it."),
         ],
-        "tpls": ["general-invoice-payment", "food-custom-cake-order", "food-catering-calculator"],
+        "tpls": ["general-invoice-payment", "saas-custom-integration-quote", "saas-annual-billing-savings-calculator"],
         "short": "Payments in forms",
     }
 

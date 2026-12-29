@@ -195,7 +195,7 @@ The small schedule fits inside that on every day. The large one doesn't. Its fou
 
 You can also pick "opened in the last 30 days" as a ready-made group. On the Pro plan, at $199 a month, you see bounces and complaints for each mailbox provider as well. The limit only controls how much you send. Who gets it first is up to you, and you can describe the group in a sentence.
 
-![A group in Claritia made from one sentence, showing people who bought twice but not in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
+![A group in Claritia made from one sentence, showing customers who haven't clicked in 90 days](/assets/blog/ui/ui-email-segment.webp)
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to set up your new domain and send the first slices. The trial runs for 14 days and includes 1,000 emails, and no card is needed.
 

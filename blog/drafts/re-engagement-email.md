@@ -286,9 +286,9 @@ Archive or suppress, but don't delete. If you wipe out the record that somebody 
 
 Two parts of the job take time, finding the right people and writing to them, and [Claritia](/solutions/win-back) does a first draft of both.
 
-You describe the group the way you'd say it: "bought twice, but nothing in the last 90 days." It finds them, and new people join the group on their own when they reach day 90, so you don't have to remember to do this again next year. Then you ask for the emails, and they come back written in your tone with the waits in between. An owner has to approve them before anything goes out.
+You describe the group the way you'd say it: "customers who haven't clicked anything in 90 days." It finds them, and new people join the group on their own when they reach day 90, so you don't have to remember to do this again next year. Then you ask for the emails, and they come back written in your tone with the waits in between. An owner has to approve them before anything goes out.
 
-![A group in Claritia made from the sentence bought twice, but nothing in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
+![A group in Claritia made from the sentence Stripe customers who haven't clicked in 90 days](/assets/blog/ui/ui-email-segment.webp)
 
 Three things to know before you count on it:
 

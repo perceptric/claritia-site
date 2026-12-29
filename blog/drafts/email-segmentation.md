@@ -242,9 +242,9 @@ The first one made $192 more, so was it better? For that day, yes. But it went t
 
 ## Segments in Claritia
 
-In Claritia you [describe the group in plain words](/platform/email), for example "bought twice, but nothing in the last 90 days," and it writes the rules, shows them to you, and tells you how many people fit. New people join the group when they match. Then you can ask for an email for them, and it'll wait for your approval before anything's sent.
+In Claritia you [describe the group in plain words](/platform/email), for example "Stripe customers who haven't clicked in 90 days," and it writes the rules, shows them to you, and tells you how many people fit. New people join the group when they match. Then you can ask for an email for them, and it'll wait for your approval before anything's sent.
 
-![The group "Bought twice, but nothing in the last 90 days" in Claritia, with its two rules and 312 people who fit](/assets/blog/ui/ui-email-segment.webp)
+![A group in Claritia of Stripe customers who haven't clicked in 90 days, with its two rules and 312 people who fit](/assets/blog/ui/ui-email-segment.webp)
 
 It can only use what it knows. Orders come from Shopify, payments from Stripe, and otherwise it's the answers on your forms, your imported list, and what people do with your emails. It doesn't follow people around your website or inside your app, so "looked at the pricing page twice" isn't possible, and segments 4 and 5 need numbers from your own product. If you need rules about what shoppers look at in a big online store, look at Klaviyo. The Free plan is small too: it's for one person and stops at 500 emails a month. After that it's $59 a month.
 

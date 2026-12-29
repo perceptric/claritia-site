@@ -273,7 +273,7 @@ USES["stripe"] = dict(
          "Your best audience for something new is the list of people who bought before, and it’s sitting in Stripe. Bring those customers into Claritia and send them a proper announcement. You don’t have to export anything or guess who has paid.",
          scene(win("stripe.svg", "Customers", rows([(face("man-laugh"), "Kai Lund", "Team plan, since January", "$290"), (face("woman-studio"), "Gwen Adler", "Team plan, since March", "$870"), (face("man-red"), "Arjun Mehta", "Basic plan, since June", "$96")], gap=.25), right="1,120 customers"), wire(1.1), mail(1.4, "Northwind", "To 1,120 paying customers", "Yearly plans are here", "Two months free if you switch before April. Your settings stay as they are.", "Switch to yearly"))),
     ],
-    band=("Get paid in the same minute they decide", "Tell Claritia what you sell and how you price it. It makes the form with the payment in it.", ["A catering quote with a 20% deposit", "A welcome series after the first payment", "Tell paying customers about yearly plans"]))
+    band=("Get paid in the same minute they decide", "Tell Claritia what you sell and how you price it. It makes the form with the payment in it.", ["A plan quote with a 20% deposit", "A welcome series after the first payment", "Tell paying customers about yearly plans"]))
 
 USES["paypal"] = dict(
     color="#003087",

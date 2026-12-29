@@ -166,7 +166,7 @@ The number of emails can change this result. Moosend's price stays the same howe
 
 Price isn't the only difference. Moosend gives you a capable email tool, and you bring the plan and the words. Claritia also helps with those. The tree farm could write "Tree tagging opens on Saturday", and it would draft the emails, the social posts and a form to reserve a tree. The owner reads them, makes changes and approves what goes out. You can also describe the people you want to reach in plain words, such as past customers who have gone quiet:
 
-![A group of past customers found in Claritia from the words "bought twice, but nothing in the last 90 days"](/assets/blog/ui/ui-email-segment.webp)
+![A group of quiet customers found in Claritia from the words "customers who haven't clicked in 90 days"](/assets/blog/ui/ui-email-segment.webp)
 
 Moosend is the better choice in three cases. The first is any list you write to every week, because it costs less. The second is an online store that wants to send emails based on the products and pages people look at. Claritia doesn't track visitors on your website, so it can't do this. The third is a small list that you write to very often, where unlimited sending at a low price is hard to beat.
 

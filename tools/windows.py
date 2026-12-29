@@ -24,10 +24,10 @@ welcome = stack(f'<div class="rw-flow rw-flow--c">{at(.2, node(lg("stripe.svg"),
                 toast(2.4, ICON["bolt"] + "<span><b>Live</b><small>Starts with the next new customer</small></span>"))
 
 _p = lambda d, who, name, note: row_(d, f"{av(who)}<span><b>{name}</b><small>{note}</small></span>", "rw-li--p")
-audience = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:48">Bought twice, but nothing in the last 90 days</span>', "rw-c rw-line"),
-                 card(bar("Quiet regulars", tag("Segment", "b")),
-                      at(1.2, f'<span class="rw-chip">Orders <b>2 or more</b></span><span class="rw-chip">Last order <b>over 90 days ago</b></span>', "rw-chips"),
-                      _p(1.5, "women-65", "Nina Ross", "2 orders, last one in August"), _p(1.65, "men-46", "Dev Patel", "4 orders, last one in July"), _p(1.8, "women-26", "Sara Ortiz", "3 orders, last one in September"),
+audience = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:47">Stripe customers who haven’t clicked in 90 days</span>', "rw-c rw-line"),
+                 card(bar("Quiet customers", tag("Segment", "b")),
+                      at(1.2, f'<span class="rw-chip">Came from <b>Stripe</b></span><span class="rw-chip">No click in <b>90 days</b></span>', "rw-chips"),
+                      _p(1.5, "women-65", "Nina Ross", "Last clicked in August"), _p(1.65, "men-46", "Dev Patel", "Last clicked in July"), _p(1.8, "women-26", "Sara Ortiz", "Last clicked in September"),
                       at(2.1, "<b>312 people</b><small>New matches join on their own</small>", "rw-foot")))
 
 # ---------- Campaigns ----------
@@ -94,7 +94,7 @@ in_cursor = _agent("cursor.svg", "Cursor", "How did Tuesday’s email do?", "Use
 WIN = {
     "agentic": ("Agentic Email", "Ask for the email, get the design", "Say what you want to send. Claritia writes it and designs it in your brand, and you change anything right on the canvas.", ws.email_ai, "ai"),
     "ab": ("Campaigns", "Every send gets better results", "Claritia writes a few versions, tests them on part of your list and sends the winner to everyone else.", ab, "new"),
-    "audience": ("Audience", "The right email for the right people", "Pick who gets each email in plain words, like customers who bought twice. Bring your list over from Mailchimp, Kit or beehiiv in minutes.", audience, "new"),
+    "audience": ("Audience", "The right email for the right people", "Pick who gets each email in plain words, like customers who stopped clicking. Bring your list over from Mailchimp, Kit or beehiiv in minutes.", audience, "new"),
     "welcome": ("Automations", "Emails that sell while you sleep", "Welcome new customers and win back quiet ones on autopilot. Set it up once with one prompt.", welcome, "new"),
     "tx": ("Transactional Email", "Receipts and sign-in codes, in the same look", "Design them here, then your app sends each one with a single call. You can see who got it and who opened it.", ws.email_tx, "tx"),
     "sync": ("Sync", "Your CRM and your list always agree", "Change a contact in HubSpot or Salesforce and it changes here too. It works the other way as well.", ws.email_sync, "sync"),
