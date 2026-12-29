@@ -361,9 +361,9 @@ def bento() -> str:
 # ---------- Pricing (from /pricing) ----------
 PLANS = [
     ("Free", "For trying Claritia on your own", 0, 0, ["500 emails/month", "100 AI credits/month", "100 form submissions/month", "1 social account", "1 teammate"], False),
-    ("Growth", "For a small team that sends every week", 59, 47, ["5,000 emails/month", "2,000 AI credits/month", "2,500 form submissions/month", "5 social accounts", "Unlimited teammates"], False),
-    ("Pro", "For a team running campaigns every week", 199, 159, ["20,000 emails/month", "7,500 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Unlimited teammates"], True),
-    ("Scale", "For big lists and a sales team", 499, 399, ["100,000 emails/month", "20,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
+    ("Growth", "For a small team that sends every week", 59, 47, ["10,000 emails/month", "2,000 AI credits/month", "2,500 form submissions/month", "5 social accounts", "Unlimited teammates"], False),
+    ("Pro", "For a team running campaigns every week", 199, 159, ["50,000 emails/month", "7,500 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Unlimited teammates"], True),
+    ("Scale", "For big lists and a sales team", 499, 399, ["200,000 emails/month", "20,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
 ]
 
 # What each plan adds on top of the one before it (tools/pricing.py has every feature).

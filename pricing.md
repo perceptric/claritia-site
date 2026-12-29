@@ -8,10 +8,10 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 |---|---|---|---|---|---|
 | Price | $0 | $59/month ($47/month yearly) | $199/month ($159/month yearly) | $499/month ($399/month yearly) | Custom |
 | **Included each month** | | | | | |
-| Emails sent | 500 | 5,000 | 20,000 | 100,000 | Custom |
+| Emails sent | 500 | 10,000 | 50,000 | 200,000 | Custom |
 | AI credits | 100 | 2,000 | 7,500 | 20,000 | Custom |
 | Form submissions | 100 | 2,500 | 10,000 | Unlimited | Unlimited |
-| 10,000 more emails | – | $15, once | $10, up to 5 times | $7, no limit | Custom |
+| 10,000 more emails | – | $15, up to 3 times | $10, up to 5 times | $7, no limit | Custom |
 | 1,000 more AI credits | – | $25 | $22 | $18 | Custom |
 | **Your workspace** | | | | | |
 | Teammates | 1 | Unlimited | Unlimited | Unlimited | Unlimited |

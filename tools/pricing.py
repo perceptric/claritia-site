@@ -22,17 +22,17 @@ PLANS = [
      "emails": 500, "credits": 100, "forms": 100, "social": 1, "users": 1, "btn": ("Start for free", SIGNUP, "ghost"),
      "line": "500 emails, 100 AI credits and 100 form submissions a month, for one person. Every form template is included. No card needed."},
     {"id": "growth", "name": "Growth", "for": "For a small team that sends every week", "m": 59, "y": 47,
-     "emails": 5000, "credits": 2000, "forms": 2500, "social": 5, "users": None, "pack": (15, 1), "credit": 25,
+     "emails": 10000, "credits": 2000, "forms": 2500, "social": 5, "users": None, "pack": (15, 3), "credit": 25,
      "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "Free",
      "top": [("users", "Unlimited teammates"), ("repost", "Leads synced to your CRM"), ("shield", "No Claritia badge on forms"),
              ("pen", "Payments and e-signatures on forms"), ("star", "Your own brand on every form")]},
     {"id": "pro", "name": "Pro", "for": "For a team running campaigns every week", "m": 199, "y": 159, "pick": True,
-     "emails": 20000, "credits": 7500, "forms": 10000, "social": 15, "users": None, "pack": (10, 5), "credit": 22,
+     "emails": 50000, "credits": 7500, "forms": 10000, "social": 15, "users": None, "pack": (10, 5), "credit": 22,
      "btn": ("Start free trial", SIGNUP, "primary"), "plus": "Growth",
      "top": [("mail", "Follow-ups from your own domain"), ("link", "Your own domain on tracked links"), ("chart", "Inbox health, so you know emails land"),
              ("list", "Half-finished answers, saved"), ("chat", "Priority email help")]},
     {"id": "scale", "name": "Scale", "for": "For big lists and a sales team", "m": 499, "y": 399,
-     "emails": 100000, "credits": 20000, "forms": None, "social": 50, "users": None, "pack": (7, None), "credit": 18,
+     "emails": 200000, "credits": 20000, "forms": None, "social": 50, "users": None, "pack": (7, None), "credit": 18,
      "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "Pro",
      "top": [("repost", "Salesforce, synced both ways"), ("globe", "Forms on your own domain"), ("form", "No limit on form submissions"),
              ("chat", "Chat with our team")]},
@@ -51,10 +51,10 @@ CRMS = ["hubspot.svg", "pipedrive.png", "attio.png"]
 # Groups in MORE stay folded until someone asks for every feature.
 GROUPS = [
     ("Included each month", [
-        ("mail", "Emails sent", ["500", "5,000", "20,000", "100,000", "Custom"]),
+        ("mail", "Emails sent", ["500", "10,000", "50,000", "200,000", "Custom"]),
         ("spark", "AI credits", ["100", "2,000", "7,500", "20,000", "Custom"]),
         ("form", "Form submissions", ["100", "2,500", "10,000", "Unlimited", "Unlimited"]),
-        ("plus", "10,000 more emails", [N, "$15, once", "$10, up to 5 times", "$7, no limit", "Custom"]),
+        ("plus", "10,000 more emails", [N, "$15, up to 3 times", "$10, up to 5 times", "$7, no limit", "Custom"]),
         ("bolt", "1,000 more AI credits", [N, "$25", "$22", "$18", "Custom"]),
     ]),
     ("Your workspace", [
@@ -169,7 +169,7 @@ FAQ = [
     ("What happens when the trial ends?", "You move to the Free plan. Your forms keep working and saving every answer. Pick a paid plan any time to get the rest back."),
     ("Do teammates cost extra?", "No. Every paid plan has unlimited teammates. Free is for one person."),
     ("Do you charge for contacts?", "No. Contacts are unlimited on every plan, Free included. You pay for the emails you send."),
-    ("What if we need more emails?", "Add 10,000 more for the month. It's $15 on Growth (once), $10 on Pro (up to 5 times) and $7 on Scale (as many as you need). Need more than your plan can add? Move up a plan."),
+    ("What if we need more emails?", "Add 10,000 more for the month. It's $15 on Growth (up to 3 times), $10 on Pro (up to 5 times) and $7 on Scale (as many as you need). Need more than your plan can add? Move up a plan."),
     ("What is an AI credit?", "One thing Claritia AI does for you, like writing a form or drafting an email. A small change is 1 credit and a whole new form is 10."),
     ("What happens when AI credits run out?", "AI writing waits for the next month, or you can add 1,000 credits for $25 on Growth, $22 on Pro or $18 on Scale. Your forms and workflows keep running either way."),
     ("What if a plan passes its form submissions?", "Every submission is saved, so no lead is lost. Move up a plan for more room. Scale and Enterprise have no limit."),
@@ -184,7 +184,7 @@ JS = f'<script src="/assets/pricing.js?v={PRICE_V}" defer></script>'
 
 # Where the calculator starts: (id, label, note, stops, the stop it opens on). assets/pricing.js moves them.
 SLIDERS = [
-    ("emails", "Emails a month", "Every newsletter, campaign and follow-up you send.", [500, 1000, 2500, 5000, 10000, 15000, 20000, 30000, 50000, 70000, 100000, 150000, 200000, 300000], 4),
+    ("emails", "Emails a month", "Every newsletter, campaign and follow-up you send.", [500, 1000, 2500, 5000, 10000, 15000, 20000, 30000, 50000, 70000, 100000, 150000, 200000, 300000], 6),
     ("credits", "AI credits a month", "A small change is 1 credit. A whole new form is 10.", [100, 250, 500, 1000, 2000, 3000, 5000, 7500, 10000, 15000, 20000, 30000], 3),
     ("forms", "Form submissions a month", "Answers people send you.", [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000], 3),
     ("social", "Social accounts", "LinkedIn, Instagram, X and Facebook pages.", [1, 2, 3, 5, 8, 10, 15, 25, 50], 2),
