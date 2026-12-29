@@ -10,7 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OWN = (r"\b(our own (product|tool|platform|app|software|pricing|plans?)|(it's|is|are|which is|being) ours\b|we (also )?(make|made|built|build|run|own) (it|claritia|this)\b|our (product|tool|platform|app)\b|made by us|that's us\b|we're biased"
        r"|sister (tool|product|company)|arrowsterr|omniscient|from us\b|claritia, our|disclosure)")
 FAKE = r"\b(we|i)('ve| have)? (personally )?(tested|tried|used)\b|our test(s|ing)\b|hands-on|\b(independent|unbiased|impartial)(ly)? (review|compar|guide|list|rank|look)|no stake|not affiliated"
-STYLE = r"\*\*For [A-Z][a-z]+:\*\*|\*\*(The|What the) [\w' -]+ pays?:\*\*|\bseamless|(?<!")\bgame-chang|\beffortless|\bdelve|\brobust\b"
+STYLE = r'''\*\*For [A-Z][a-z]+:\*\*|\*\*(The|What the) [\w' -]+ pays?:\*\*|\bseamless|(?<!")\bgame-chang|\beffortless|\bdelve|\brobust\b'''
 args = sys.argv[1:]
 base = "HEAD"
 if "--base" in args: i = args.index("--base"); base = args[i + 1]; del args[i:i + 2]
