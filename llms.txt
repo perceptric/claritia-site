@@ -80,8 +80,8 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 
 ### Company size
 
-- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 14 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $49 a month.
-- [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $149 a month.
+- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 14 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $59 a month.
+- [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $199 a month.
 - [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.
 
 ## Compare

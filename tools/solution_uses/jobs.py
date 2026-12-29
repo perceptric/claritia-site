@@ -282,7 +282,7 @@ USES["growing-teams"] = dict(
     uses=[
         ("New colleagues", "Let a new hire ship in their first week",
          "The first month in a marketing job usually goes on asking where things are. Here the brand, the past campaigns and what worked are already in the workspace. A new person asks Tia for a first draft, and their manager approves it. Adding them costs nothing.",
-         scene(win(None, "Noor’s first week", rows([(IC["users"], "Joined the workspace", "Free on every plan", "Mon"), (IC["star"], "Read “What worked in Q1”", "Tia’s summary, 2 minutes", "Mon"), (IC["mail"], "Asked for a draft in Dutch", "“Hallo! Kitewell is er.”", "Wed"), (IC["check"], "Approved by Maya", "Sent to 1,120 people", "Thu")]), right=face("woman-long-hair")))),
+         scene(win(None, "Noor’s first week", rows([(IC["users"], "Joined the workspace", "No extra seat to buy", "Mon"), (IC["star"], "Read “What worked in Q1”", "Tia’s summary, 2 minutes", "Mon"), (IC["mail"], "Asked for a draft in Dutch", "“Hallo! Kitewell is er.”", "Wed"), (IC["check"], "Approved by Maya", "Sent to 1,120 people", "Thu")]), right=face("woman-long-hair")))),
         ("Handing over work", "Share the work without losing the thread",
          "When three teams touch one launch, things fall between them. Each piece in the plan has a date, each task has an owner, and comments stay with it. Anyone can open the calendar and see what’s late, so nobody has to be the person who chases.",
          scene(board(None, "Team plan launch", [("Product", [("Pricing table", "Leo, Apr 12")]), ("Marketing", [("Launch email", "Noor, Apr 16")]), ("Sales", [("Call list", "Grant, Apr 19")])], 1, ("Landing page", "Tia’s draft, for Noor"), right="April"))),

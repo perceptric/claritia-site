@@ -1,7 +1,7 @@
 """The rest of the integration pages: one per tool the app connects to beyond the first eight (tools/integrations.py
 holds those and the page layout). Tools of a kind share their workflows, steps and questions, written once per kind
 from what the app does today (claritia/docs/integrations-plan.md, its Next steps 1 to 13); each tool adds its own
-facts. Plan tags follow claritia/docs/pricing.md: connected tools are on every plan, the open trial included, payments on Growth, Salesforce on Scale, and embeds,
+facts. Plan tags follow claritia/docs/pricing.md: CRMs and payments start on Growth, other connected tools are on every plan, Free included, Salesforce on Scale, and embeds,
 webhooks, browser tags and the Google Forms import on every plan."""
 
 import products as px  # noqa: E402
@@ -25,7 +25,7 @@ def crm(n, t):
     return {
         "group": "CRM", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia forms to {n}: each fill becomes a {n} {record}, matched by email so there are no duplicates, and your follow-up emails start on their own. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: each fill becomes a {n} {record}, matched by email so there are no duplicates, and your follow-up emails start on their own. On every paid plan, from $59/month.",
         "sub": f"Send every form fill to {n} as a {record}, matched by email so there are no duplicates. Your follow-up email workflow starts at the same time.",
         "caps": [
             ("user", f"A {record} for each fill", f"Each fill makes a {n} {record}, or finds the one with that email first.", "Growth"),
@@ -44,7 +44,7 @@ def crm(n, t):
             h["row"](f"When the email is already in {n}", h["seg"](["Update it", "Leave it"], "Update it"), "Matched by email")
             + h["maps"]([("Work email", "Email"), ("Full name", "Name"), ("Company", "Company"), ("Phone", "Phone")])),
         "faq": [
-            (f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
+            (f"Which plan has the {n} integration?", "Every paid plan, from $59/month, and the 14-day free trial."),
             (f"Does it make duplicate {record}s?", f"No. Claritia looks for the email in {n} first, so the same person is one {record}."),
             (f"What does Claritia send to {n}?", f"The fields you map in the form's Sync tab, like name, email, phone and company. Each fill in Claritia links to its {record}."),
             (f"What happens if {n} is down?", f"Every fill is saved in Claritia first. The send to {n} tries again on its own, and you can send it again from the sync log."),
@@ -60,7 +60,7 @@ def email(n, t):
     return {
         "group": "Email", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia forms to {n}: each fill joins the {where} you pick{', with tags,' if tags else ''} and only with consent when you ask for it. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: each fill joins the {where} you pick{', with tags,' if tags else ''} and only with consent when you ask for it. On every plan, Free included.",
         "sub": f"Add every new lead to a {n} {where}{', with tags' if tags else ''}. People who tick the consent box join; the rest stay out.",
         "caps": [
             ("mail", f"Join a {where}", f"Each fill adds the person to the {n} {where} you pick for the form.", "Growth"),
@@ -80,7 +80,7 @@ def email(n, t):
             + (h["row"]("Tags", h["val"]("website, newsletter")) if tags else "")
             + h["row"]("Only with consent", h["tog"]())),
         "faq": [
-            (f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
+            (f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month."),
             (f"Does it add people without consent?", "Not when the consent box is on. Then only people who tick it join."),
             (f"What if the person is already in {n}?", "They're updated, never added a second time."),
         ],
@@ -95,7 +95,7 @@ def rows(n, t):
     return {
         "group": "Sheets", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia forms to {n}: each fill lands as a new {unit} in the {place} you pick, and new questions add their own {t.get('cols', 'columns')}. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: each fill lands as a new {unit} in the {place} you pick, and new questions add their own {t.get('cols', 'columns')}. On every plan, Free included.",
         "sub": f"Every form fill lands as a new {unit} in {n}. Add a question later and its {t.get('col', 'column')} shows up on its own.",
         "caps": [
             ("table", f"A {unit} per fill", f"Each fill adds one {unit} to the {place} you pick.", "Growth"),
@@ -114,7 +114,7 @@ def rows(n, t):
             h["row"](place.capitalize(), h["val"](t.get("example", "Registrations"), "table"))
             + h["maps"]([("Name", "Name"), ("Email", "Email"), ("Session", "Session"), ("Sent at", "Sent at")])),
         "faq": [
-            (f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
+            (f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month."),
             (f"What happens when I add a question?", t.get("grow", f"{n} gets a new {t.get('col', 'column')} for it on the next fill.")),
             (f"Can I use a {place} I already have?", t.get("own", f"Yes. Pick it in the form's Sync tab.")),
         ],
@@ -129,7 +129,7 @@ def work(n, t):
     return {
         "group": "Work tools", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia forms to {n}: each fill becomes a {n} {item} in the {place} you pick, with every answer in it and a link back. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: each fill becomes a {n} {item} in the {place} you pick, with every answer in it and a link back. On every plan, Free included.",
         "sub": f"Turn every form fill into a {n} {item}, with each answer in it, in the {place} your team already works from.",
         "caps": [
             ("check", f"A {item} per fill", f"Each fill becomes one {item} in the {place} you pick.", "Growth"),
@@ -149,7 +149,7 @@ def work(n, t):
             + h["row"]("Title", h["val"]("Support request from Ada Park"))
             + h["row"]("Body", h["val"]("Every answer and a link to the form"))),
         "faq": [
-            (f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
+            (f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month."),
             (f"What goes in the {item}?", f"The form's name and the person's in the title, then every answer, the fill's id and a link to it in Claritia."),
             (f"Can it make two {item}s for one fill?", f"No. A send that runs again looks for its {item} first."),
         ],
@@ -162,7 +162,7 @@ def docs(n, t):
     return {
         "group": "Documents", "plan": "Growth",
         "h1": t["h1"],
-        "desc": f"Connect Claritia forms to {n}: each fill {t['makes']} from your own template, with the answers filled in. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: each fill {t['makes']} from your own template, with the answers filled in. On every plan, Free included.",
         "sub": f"Each form fill {t['makes']} from your own template, with every answer in its place.",
         "caps": [
             ("sign", t["cap1_t"], t["cap1"], "Growth"),
@@ -180,7 +180,7 @@ def docs(n, t):
         "vis": lambda h: h["panel"](t["logo"], f"Send to {n}", "Client agreement",
             h["row"]("Template", h["val"](t.get("example", "Service agreement"), "sign"))
             + h["maps"]([("Full name", "{{name}}"), ("Email", "{{email}}"), ("Start date", "{{Start date}}")])),
-        "faq": t["faq"] + [(f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month.")],
+        "faq": t["faq"] + [(f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month.")],
         "tpls": ["general-terms-agreement", "agency-client-intake", "general-quote-request"],
         "short": t["short"],
     }
@@ -190,7 +190,7 @@ def files(n, t):
     return {
         "group": "Files", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia forms to {n}: the files people upload in a form are copied into a {n} folder for each fill. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: the files people upload in a form are copied into a {n} folder for each fill. On every plan, Free included.",
         "sub": f"Files people upload in your forms are copied into {n}, in a folder named after each fill.",
         "caps": [
             ("side", "A folder per fill", "Each fill's files go in a folder named for the form, the day and the fill.", "Growth"),
@@ -209,7 +209,7 @@ def files(n, t):
             h["row"]("Folder", h["val"]("Applications", "side"))
             + h["row"]("Each fill", h["val"]("Job application 2026-11-06 7f3a"))),
         "faq": [
-            (f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
+            (f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month."),
             ("Where do the files go?", f"Into a new folder for each fill, inside the one you pick in {n}."),
             ("Can a file be copied twice?", "No. A copy that runs again looks for each file by name first."),
         ],
@@ -222,7 +222,7 @@ def analytics(n, t):
     return {
         "group": "Analytics", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia forms to {n}: each fill goes to {n} as a Form Submitted event, tied to the person, and workflows send any event you name. On every plan, free trial included.",
+        "desc": f"Connect Claritia forms to {n}: each fill goes to {n} as a Form Submitted event, tied to the person, and workflows send any event you name. On every plan, Free included.",
         "sub": f"Send every form fill to {n} as an event, tied to the person by email, with their answers and where they came from.",
         "caps": [
             ("bolt", "Form Submitted events", "Each fill is one event with the form, the answers and the page, UTM and click ids.", "Growth"),
@@ -242,7 +242,7 @@ def analytics(n, t):
             + h["row"]("Person", h["val"]("ada@acme.com", "user"))
             + h["row"]("With", h["val"]("Answers, page, UTM"))),
         "faq": [
-            (f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month."),
+            (f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month."),
             ("What's in each event?", "The form, each answer by its label, and where the fill came from: the page, UTM tags and click ids."),
             ("Can a fill be counted twice?", f"No. Each event carries its own id, and {n} counts it once."),
         ],
@@ -261,7 +261,7 @@ def chat_page(n, t):
     return {
         "group": "Chat", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect Claritia to {n}: post each new form lead in a channel, and send {n} messages from any email workflow. On every plan, free trial included.",
+        "desc": f"Connect Claritia to {n}: post each new form lead in a channel, and send {n} messages from any email workflow. On every plan, Free included.",
         "sub": f"Post every new lead in a {n} channel, and message the team from any workflow.",
         "caps": t["caps"],
         "steps": t["steps"],
@@ -269,7 +269,7 @@ def chat_page(n, t):
             h["row"]("Channel", h["val"](t["channel"], "users"))
             + h["row"]("Message", h["val"]("New fill on Demo request: Ada Park"))
             + h["row"]("Pings", h["val"]("Off: an answer never pings anyone"))),
-        "faq": t["faq"] + [(f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month.")],
+        "faq": t["faq"] + [(f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month.")],
         "tpls": ["saas-demo-request", "general-contact-us", "general-callback-request"],
         "short": t["short"],
     }
@@ -279,7 +279,7 @@ def site_page(n, t):
     return {
         "group": "Website", "plan": "Free",
         "h1": f"{n} form integration",
-        "desc": f"Add Claritia forms to {n} with one snippet: in the page, full page, popup or slider. Multi-page forms and logic with no code. On every plan, free trial included.",
+        "desc": f"Add Claritia forms to {n} with one snippet: in the page, full page, popup or slider. Multi-page forms and logic with no code. On every plan, Free included.",
         "sub": f"Put a Claritia form on your {n} site with one snippet, in the page or as a popup, and start follow-up emails the moment it's sent.",
         "caps": [
             ("globe", "One snippet", t["where"], None),
@@ -299,7 +299,7 @@ def site_page(n, t):
             (f"How do I add a Claritia form to {n}?", t["how"]),
             ("Will it slow my site down?", "No. The script loads after the page, so your page draws first."),
             ("Where do the answers go?", "Into Claritia first, then to the tools you connect: your CRM, sheets, Slack, email lists and webhooks."),
-            ("Is it free?", "Yes. Embeds work on every plan, free trial included."),
+            ("Is it free?", "Yes. Embeds work on every plan, Free included."),
         ],
         "tpls": ["general-contact-us", "saas-demo-request", "general-quote-request"],
         "short": "Forms with one snippet",
@@ -322,7 +322,7 @@ def intake_page(n, t):
         "vis": lambda h: h["panel"](t["logo"], n, "Webhook",
             h["row"]("Address", h["val"]("app.tryclaritia.com/api/sources/hook/…", "hook"))
             + h["row"]("Signed", h["val"]("With your secret"))),
-        "faq": t["faq"] + [(f"Which plan has the {n} integration?", "Every plan, free trial included. After the trial, plans start at $49/month.")],
+        "faq": t["faq"] + [(f"Which plan has the {n} integration?", "Every plan, Free included. Paid plans start at $59/month.")],
         "tpls": t["tpls"],
         "short": t["short"],
     }
@@ -332,7 +332,7 @@ def pay_page(n, t):
     return {
         "group": "Payments", "plan": "Growth",
         "h1": f"{n} form integration",
-        "desc": f"Connect {n} to Claritia: take payments in forms, paid to your own {n} account. On Growth and up, from $49/month.",
+        "desc": f"Connect {n} to Claritia: take payments in forms, paid to your own {n} account. On Growth and up, from $59/month.",
         "sub": f"Take payments in your forms, with the money paid straight to your own {n} account.",
         "caps": [
             ("card", "Payments in forms", f"Pick {n} under Paid with in a form's payment block.", "Growth"),
@@ -348,7 +348,7 @@ def pay_page(n, t):
         "vis": lambda h: h["panel"](t["logo"], "Order form", "Payment block",
             h["row"]("Price", h["val"]("$120", "card")) + h["row"]("Paid with", h["seg"](["Stripe", n], n))),
         "faq": [
-            (f"Which plan has {n} payments?", "Growth and up, from $49/month."),
+            (f"Which plan has {n} payments?", "Growth and up, from $59/month."),
             ("Who holds the money?", f"You do. People pay your own {n} account directly."),
             (f"Can I use {n} and Stripe?", f"Yes. Stripe is the default, and you pick {n} where you want it."),
         ],
@@ -452,7 +452,7 @@ ONE_OFF = {
     "squarespace": ("Squarespace", "squarespace.svg", site_page, {"where": "Paste one snippet into a Code block. It works on every page and on phones.", "paste": "In Squarespace, add a Code block where the form goes and paste the snippet.", "how": "Open the form's Share tab, copy the snippet, then paste it into a Code block in Squarespace."}),
     "typeform": ("Typeform", "typeform.svg", intake_page, {
         "h1": "Typeform integration", "short": "Answers come in",
-        "desc": "Connect Typeform to Claritia: each Typeform answer comes into Claritia, so leads go to your CRM and get your follow-up emails. On every plan, free trial included.",
+        "desc": "Connect Typeform to Claritia: each Typeform answer comes into Claritia, so leads go to your CRM and get your follow-up emails. On every plan, Free included.",
         "sub": "Keep your Typeform. Each answer comes into Claritia, so the lead goes to your CRM and gets your follow-up emails.",
         "caps": [("hook", "Answers by webhook", "Each Typeform answer comes into Claritia the moment it's sent.", "Growth"), ("check", "Signed and checked", "Claritia checks each one with your Typeform secret.", "Growth"), ("user", "A contact for each", "Each answer becomes the person behind it in Claritia.", "Growth"), ("plug", "On to your tools", "From there it goes to your CRM, sheets, Slack and email lists.", "Growth"), ("flow", "Workflows follow up", "Send a reminder or a follow-up from Claritia's workflows.", "Growth"), ("form", "Or move to Claritia", "Rebuild the form in Claritia, with pages, logic and your brand.", None)],
         "paste": "In Typeform, open Connect, then Webhooks, add the address and turn it on.", "done": "Each new answer comes into Claritia.",
@@ -460,7 +460,7 @@ ONE_OFF = {
         "tpls": ["saas-demo-request", "general-customer-feedback", "general-contact-us"]}),
     "tally": ("Tally", "tally.png", intake_page, {
         "h1": "Tally integration", "short": "Answers come in",
-        "desc": "Connect Tally to Claritia: each Tally answer comes into Claritia, so leads go to your CRM and get your follow-up emails. On every plan, free trial included.",
+        "desc": "Connect Tally to Claritia: each Tally answer comes into Claritia, so leads go to your CRM and get your follow-up emails. On every plan, Free included.",
         "sub": "Keep your Tally forms. Each answer comes into Claritia, so the lead goes to your CRM and gets your follow-up emails.",
         "caps": [("hook", "Answers by webhook", "Each Tally answer comes into Claritia the moment it's sent.", "Growth"), ("check", "Signed and checked", "Claritia checks each one with your Tally signing secret.", "Growth"), ("user", "A contact for each", "Each answer becomes the person behind it in Claritia.", "Growth"), ("plug", "On to your tools", "From there it goes to your CRM, sheets, Slack and email lists.", "Growth"), ("flow", "Workflows follow up", "Send a reminder or a follow-up from Claritia's workflows.", "Growth"), ("form", "Or move to Claritia", "Rebuild the form in Claritia, with pages, logic and your brand.", None)],
         "paste": "In Tally, open the form's Integrations, add a webhook with the address and save.", "done": "Each new answer comes into Claritia.",
@@ -474,43 +474,43 @@ ONE_OFF = {
 FULL = {
     "omniscient": {"name": "Omniscient", "logo": "omniscient.svg", "group": "CRM", "plan": "Growth",
         "h1": "Omniscient form integration", "short": "People and deals, both ways",
-        "desc": "Connect Claritia forms to Omniscient: each fill becomes an Omniscient person and opportunity. One click on Omniscient's approve page. On every plan, free trial included.",
+        "desc": "Connect Claritia forms to Omniscient: each fill becomes an Omniscient person and opportunity. One click on Omniscient's approve page. On every paid plan, from $59/month.",
         "sub": "Send every form fill to Omniscient, Claritia's sister CRM, with one click to connect. Your follow-up emails start at the same time.",
         "caps": [("user", "A person for each fill", "Each fill makes an Omniscient person, or finds the one with that email.", "Growth"), ("plug", "One-click connect", "Approve Claritia on Omniscient's own page. No keys.", "Growth"), ("check", "No duplicates", "The same person filling twice is one record in Omniscient.", "Growth"), ("route", "Two-way", "People in Omniscient come back into Claritia, so your lists and workflows know them.", "Growth"), ("flow", "Follow-up emails", "Each fill can start an email workflow in Claritia at the same time.", None), ("refresh", "Never lost", "Every fill is saved in Claritia first. The send tries again on its own.", "Growth")],
         "steps": [("Connect Omniscient", "Go to Apps, click Connect Omniscient and approve."), ("Pick it on a form", "Open the form's Sync tab and add Omniscient."), ("Publish", "New fills go to Omniscient as they come in.")],
         "vis": lambda h: h["panel"]("omniscient.svg", "Send to Omniscient", "Demo request", h["row"]("When the email is already in Omniscient", h["seg"](["Update it", "Leave it"], "Update it"), "Matched by email") + h["maps"]([("Work email", "Email"), ("Full name", "Name"), ("Company", "Company")])),
-        "faq": [("Which plan has the Omniscient integration?", "Every plan, free trial included. After the trial, plans start at $49/month."), ("What is Omniscient?", "A CRM with deal rooms, made by the team behind Claritia, on the same look and sign-in.")],
+        "faq": [("Which plan has the Omniscient integration?", "Every paid plan, from $59/month, and the 14-day free trial."), ("What is Omniscient?", "A CRM with deal rooms, made by the team behind Claritia, on the same look and sign-in.")],
         "tpls": ["saas-demo-request", "saas-contact-sales", "general-contact-us"]},
     "twilio": {"name": "Twilio", "logo": "twilio.svg", "group": "Texts", "plan": "Growth",
         "h1": "Twilio SMS and WhatsApp integration", "short": "Text and WhatsApp steps",
-        "desc": "Connect your own Twilio to Claritia: send SMS and WhatsApp follow-ups from workflows, only to people who said yes, with STOP handled. On every plan, free trial included.",
+        "desc": "Connect your own Twilio to Claritia: send SMS and WhatsApp follow-ups from workflows, only to people who said yes, with STOP handled. On every plan, Free included.",
         "sub": "Send text and WhatsApp follow-ups from Claritia's workflows, through your own Twilio number, only to people who said yes.",
         "caps": [("phone", "Text message steps", "Add a Text message step to any workflow, like a note right after a fill.", "Growth"), ("phone", "WhatsApp steps", "Send the same from your WhatsApp sender.", "Growth"), ("check", "Only with consent", "A text goes only to someone whose latest text consent is yes.", "Growth"), ("eyeoff", "STOP handled", "Replies like STOP turn texts off for that number at once.", "Growth"), ("mail", "Email when a text can't go", "No mobile or no consent? The message goes by email instead.", "Growth")],
         "steps": [("Connect Twilio", "Go to Apps and add your account SID, auth token and number."), ("Ask for consent", "Add a Text consent box to a form."), ("Add a text step", "Add a Text message or WhatsApp step to a workflow.")],
         "vis": lambda h: h["panel"]("twilio.svg", "Text follow-up", "Workflow step", h["row"]("When", h["val"]("5 minutes after the fill", "clock")) + h["row"]("Message", h["val"]("Thanks for your request. We'll call you today. Reply STOP to opt out.")) + h["row"]("If it can't go", h["val"]("Send by email", "mail"))),
-        "faq": [("Whose Twilio account is it?", "Yours. Texts go from your own Twilio number, and Twilio bills you for them."), ("Do people have to say yes first?", "Yes. A text goes only to someone whose latest text consent is yes."), ("What happens when someone replies STOP?", "Texts to that number stop at once."), ("Which plan has texts?", "Every plan, free trial included. After the trial, plans start at $49/month.")],
+        "faq": [("Whose Twilio account is it?", "Yours. Texts go from your own Twilio number, and Twilio bills you for them."), ("Do people have to say yes first?", "Yes. A text goes only to someone whose latest text consent is yes."), ("What happens when someone replies STOP?", "Texts to that number stop at once."), ("Which plan has texts?", "Every plan, Free included. Paid plans start at $59/month.")],
         "tpls": ["general-callback-request", "events-registration", "general-contact-us"]},
     "meta": {"name": "Meta", "logo": "meta.svg", "group": "Ads", "plan": "Growth",
         "h1": "Meta Pixel and Conversions API for forms", "short": "Pixel and Conversions API",
-        "desc": "Send Claritia form views and fills to your Meta Pixel, and to the Conversions API from the server, after consent. On every plan, free trial included.",
+        "desc": "Send Claritia form views and fills to your Meta Pixel, and to the Conversions API from the server, after consent. On every plan, Free included.",
         "sub": "Send each form's views, starts and fills to your Meta Pixel, and to the Conversions API from the server, so ad reporting counts every lead.",
         "caps": [("bolt", "Pixel events", "Views, starts and fills go to your Meta Pixel.", None), ("globe", "Conversions API", "Fills go to Meta from the server too, so ad blockers don't lose them.", "Growth"), ("check", "Counted once", "The browser and server events share an id, so Meta counts each one once.", "Growth"), ("eyeoff", "After consent", "Nothing goes to Meta until the person agrees.", None), ("refresh", "Never lost", "Server events try again on their own.", "Growth")],
         "steps": [("Add your Pixel", "Open the form's Settings, then Tracking, and paste your Pixel ID."), ("Turn on Conversions API", "Connect Meta in Apps with a system user token, and turn it on."), ("Publish", "Each view and fill goes to Meta.")],
         "vis": lambda h: h["panel"]("meta.svg", "Tracking", "Form settings", h["row"]("Meta Pixel ID", h["val"]("1234567890")) + h["row"]("Conversions API", h["tog"]()) + h["row"]("After consent", h["tog"]())),
-        "faq": [("Do I need the Conversions API?", "It's optional. It sends fills from the server, so Meta counts leads an ad blocker would hide."), ("Does it count a lead twice?", "No. The browser and server events share an id."), ("Which plan has it?", "Every plan, free trial included. That covers the Pixel and the Conversions API.")],
+        "faq": [("Do I need the Conversions API?", "It's optional. It sends fills from the server, so Meta counts leads an ad blocker would hide."), ("Does it count a lead twice?", "No. The browser and server events share an id."), ("Which plan has it?", "Every plan, Free included. That covers the Pixel and the Conversions API.")],
         "tpls": ["saas-demo-request", "general-quote-request", "events-registration"]},
     "google-ads": {"name": "Google Ads", "logo": "googleads.svg", "group": "Ads", "plan": "Growth",
         "h1": "Google Ads conversion tracking for forms", "short": "Conversions and offline uploads",
-        "desc": "Track Claritia form fills as Google Ads conversions, in the browser and as offline conversions from the server, after consent. On every plan, free trial included.",
+        "desc": "Track Claritia form fills as Google Ads conversions, in the browser and as offline conversions from the server, after consent. On every plan, Free included.",
         "sub": "Count each form fill as a Google Ads conversion, and send them from the server too so none are lost.",
         "caps": [("bolt", "The conversion tag", "Each fill fires your Google Ads conversion.", None), ("globe", "Offline conversions", "Fills go to Google Ads from the server, with the click id.", "Growth"), ("grid", "Pick from your account", "Choose the Google Ads account and conversion action from lists.", "Growth"), ("eyeoff", "After consent", "Nothing goes to Google until the person agrees, with Consent Mode.", None), ("refresh", "Never lost", "Offline uploads try again on their own.", "Growth")],
         "steps": [("Add the tag", "Open the form's Settings, then Tracking, and paste the conversion ID and label."), ("Turn on offline conversions", "Connect Google Ads in Apps and pick the account and action."), ("Publish", "Each fill counts in Google Ads.")],
         "vis": lambda h: h["panel"]("googleads.svg", "Tracking", "Form settings", h["row"]("Conversion ID", h["val"]("AW-123456789")) + h["row"]("Offline conversions", h["tog"]()) + h["row"]("Conversion action", h["val"]("Demo request"))),
-        "faq": [("What's an offline conversion?", "A fill sent to Google Ads from the server with the ad click's id, so it counts even when the browser tag was blocked."), ("Which plan has it?", "Every plan, free trial included. That covers the conversion tag and offline conversions.")],
+        "faq": [("What's an offline conversion?", "A fill sent to Google Ads from the server with the ad click's id, so it counts even when the browser tag was blocked."), ("Which plan has it?", "Every plan, Free included. That covers the conversion tag and offline conversions.")],
         "tpls": ["saas-demo-request", "general-quote-request", "insurance-quote"]},
     "google-analytics": {"name": "Google Analytics", "logo": "googleanalytics.svg", "group": "Ads", "plan": "Free",
         "h1": "Google Analytics form tracking", "short": "GA4 and Tag Manager events",
-        "desc": "Send Claritia form views, starts and fills to Google Analytics 4 and Google Tag Manager, after consent. On every plan, free trial included.",
+        "desc": "Send Claritia form views, starts and fills to Google Analytics 4 and Google Tag Manager, after consent. On every plan, Free included.",
         "sub": "See each form's views, starts and fills in Google Analytics 4, or push them to Google Tag Manager.",
         "caps": [("bolt", "GA4 events", "Views, starts and fills go to your GA4 property.", None), ("grid", "Google Tag Manager", "Push the same events to your dataLayer for your own tags.", None), ("eyeoff", "After consent", "Consent Mode is on, so nothing counts until the person agrees.", None), ("route", "Where they came from", "UTM tags and the page travel with each fill.", None), ("check", "Every plan", "On every plan.", None)],
         "steps": [("Open Tracking", "Open the form's Settings, then Tracking."), ("Paste your ID", "Paste your GA4 measurement ID, or turn on Google Tag Manager."), ("Publish", "Each view, start and fill shows in Google Analytics.")],
@@ -519,7 +519,7 @@ FULL = {
         "tpls": ["saas-demo-request", "general-contact-us", "general-newsletter"]},
     "google-forms": {"name": "Google Forms", "logo": "googleforms.svg", "group": "Forms", "plan": "Free",
         "h1": "Import Google Forms to Claritia", "title": "Google Forms Import and Integration", "short": "Import a form in one step",
-        "desc": "Import a Google Form into Claritia in one step: questions, options and required ones come over, ready for pages, logic and follow-up emails. On every plan, free trial included.",
+        "desc": "Import a Google Form into Claritia in one step: questions, options and required ones come over, ready for pages, logic and follow-up emails. On every plan, Free included.",
         "sub": "Paste a Google Form's link and get the same form in Claritia, ready for pages, logic, your brand and follow-up emails.",
         "caps": [("form", "Every question comes over", "Short and long text, multiple choice, checkboxes, dropdowns, scales, dates and more.", None), ("check", "Kept as it was", "Labels, help text, options and required questions stay the same.", None), ("eyeoff", "Read-only", "Claritia only reads the form. Your Google Form isn't changed.", None), ("flow", "Follow-up emails", "Each fill can start an email workflow in Claritia.", None), ("type", "Your brand", "Claritia dresses the form in your site's look.", "Pro"), ("plug", "On to your tools", "Fills go to your CRM, sheets and Slack.", "Growth")],
         "steps": [("Open Forms", "In Claritia, go to Forms and pick Import from Google Forms."), ("Paste the link", "Paste the form's edit link. The first time, sign in with Google."), ("Make it yours", "The form opens in Form Studio as a draft.")],
@@ -528,16 +528,16 @@ FULL = {
         "tpls": ["general-contact-us", "events-registration", "general-customer-feedback"]},
     "webhooks": {"name": "Webhooks", "logo": "webhooks.svg", "group": "Developers", "plan": "Free",
         "h1": "Form webhooks", "short": "A signed POST of each fill",
-        "desc": "Send each Claritia form fill to any address as a signed webhook, from a form or a workflow step, with retries. On every plan, free trial included.",
+        "desc": "Send each Claritia form fill to any address as a signed webhook, from a form or a workflow step, with retries. On every plan, Free included.",
         "sub": "Send each form fill to your own address as a signed POST, from a form or from a workflow step, with retries when it fails.",
         "caps": [("hook", "A POST per fill", "Each fill goes to your address as JSON.", None), ("check", "Signed", "Each request is signed with your secret, so you know it's from Claritia.", None), ("refresh", "Retries", "A send that fails tries again with longer waits, and you can send it again.", None), ("flow", "From workflows", "A webhook step sends from any workflow, like when someone clicks a link.", None), ("table", "The sync log", "See each send, its answer and when it went.", None), ("check", "Every plan", "Webhooks work on every plan.", None)],
         "steps": [("Add the address", "Open the form's Sync tab and add a webhook with your address."), ("Check the signature", "Use your secret to check each request on your side."), ("Publish", "Each new fill goes to your address.")],
         "vis": lambda h: h["panel"]("webhooks.svg", "Webhook", "Demo request", h["row"]("Address", h["val"]("https://example.com/hooks/claritia", "hook")) + h["row"]("Signed", h["tog"]()) + h["row"]("Retries", h["val"]("On, with longer waits", "refresh"))),
-        "faq": [("Is it free?", "Yes. Webhooks work on every plan, free trial included."), ("Are requests signed?", "Yes. Each one carries a signature made with your secret."), ("What if my server is down?", "The send tries again with longer waits, and you can send it again from the sync log.")],
+        "faq": [("Is it free?", "Yes. Webhooks work on every plan, Free included."), ("Are requests signed?", "Yes. Each one carries a signature made with your secret."), ("What if my server is down?", "The send tries again with longer waits, and you can send it again from the sync log.")],
         "tpls": ["general-contact-us", "saas-demo-request", "general-quote-request"]},
     "gmail": {"name": "Gmail", "logo": "gmail.svg", "group": "Email", "plan": "Growth",
         "h1": "Send from Gmail with Claritia", "title": "Gmail Integration for Sending Emails", "short": "Emails from your own Gmail",
-        "desc": "Send Claritia workflow emails from your own Gmail, so replies land in your inbox. Held to Gmail's daily limit, with your team's domain as the fallback. On every plan, free trial included.",
+        "desc": "Send Claritia workflow emails from your own Gmail, so replies land in your inbox. Held to Gmail's daily limit, with your team's domain as the fallback. On every plan, Free included.",
         "sub": "Send workflow follow-ups from your own Gmail, so people reply to you and it lands in your inbox.",
         "caps": [("mail", "From your Gmail", "Follow-ups from you go from your Gmail.", "Growth"), ("clock", "Inside Gmail's limit", "Claritia keeps to the daily limit, and waits when it's reached.", "Growth"), ("refresh", "A fallback that works", "If the sign-in is gone, emails go from your team's domain and you're told once.", "Growth"), ("eyeoff", "Send only", "Claritia can send from your Gmail, never read it.", "Growth"), ("check", "Never sent twice", "An email with no clear answer is never sent again.", "Growth")],
         "steps": [("Open your profile", "Go to Settings, then Profile."), ("Connect Gmail", "Click Connect Gmail and sign in."), ("Done", "Your follow-ups now go from your Gmail.")],

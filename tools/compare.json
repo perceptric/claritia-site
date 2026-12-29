@@ -51,7 +51,7 @@
      ],
      [
       "How it is priced",
-      "By emails sent each month, from $49. Teammates are free, and there is a 14-day free trial",
+      "By emails sent each month. There is a Free plan, and paid plans start at $59 with unlimited teammates",
       "By the number of contacts, on paid plans"
      ],
      [
@@ -93,7 +93,7 @@
      [
       "users",
       "Priced by emails sent",
-      "Each plan has a set number of emails a month, and packs add more from $10. Teammates are free on every plan."
+      "Each plan has a set number of emails a month, and contacts are never counted. Teammates are free on every paid plan."
      ]
     ],
     "works": [
@@ -191,7 +191,7 @@
      ],
      [
       "How it is priced",
-      "By emails sent. Growth is $49, Pro is $149 and Scale is $399 a month, with unlimited teammates",
+      "By emails sent. There is a Free plan, then Growth is $59, Pro is $199 and Scale is $499 a month, with unlimited teammates",
       "By seats, and on Marketing Hub also by marketing contacts"
      ],
      [
@@ -228,7 +228,7 @@
      [
       "users",
       "Teammates are free",
-      "Plans are priced by emails sent each month, and every plan has unlimited teammates."
+      "Plans are priced by emails sent each month, and every paid plan has unlimited teammates."
      ]
     ],
     "works": [
@@ -260,11 +260,11 @@
     "faq": [
      [
       "Can I keep HubSpot as my CRM?",
-      "Yes. You can connect it on every plan, free trial included. People come in and new leads go out, both ways."
+      "Yes. You can connect it on every paid plan and in the free trial. People come in and new leads go out, both ways."
      ],
      [
       "Which plan includes HubSpot?",
-      "Every plan, free trial included. Salesforce is on Scale."
+      "Every paid plan, and the free trial. Salesforce is on Scale."
      ],
      [
       "Can I send HubSpot contacts emails from Claritia?",
@@ -336,7 +336,7 @@
      ],
      [
       "How it is priced",
-      "By emails sent each month, from $49. Social accounts and teammates come with each plan",
+      "By emails sent each month. There is a Free plan, and paid plans start at $59 with 5 social accounts and unlimited teammates",
       "By the number of social channels"
      ],
      [
@@ -476,7 +476,7 @@
      ],
      [
       "How it is priced",
-      "By emails sent each month, from $49. Forms are in every plan, and the 14-day free trial has 250 submissions",
+      "By emails sent each month. The Free plan has 100 submissions a month, and paid plans start at $59 with 2,500",
       "By the number of responses each month"
      ],
      [
@@ -549,7 +549,7 @@
      ],
      [
       "How many forms can I make?",
-      "Unlimited on every plan, including the free trial."
+      "Unlimited on every plan, including Free."
      ],
      [
       "How many submissions do I get?",

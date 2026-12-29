@@ -5,16 +5,17 @@ numbers and link the source. Each other tool has its own page in `tools/facts/`.
 Monthly price unless a line says "billed yearly".
 
 ## Claritia (https://www.tryclaritia.com/pricing)
-Growth $49 (10,000 emails, 5 social accounts, 1,000 AI credits, 2,000 form submissions) · Pro $149 (50,000 emails, 15
-accounts, 5,000 credits, 10,000 submissions) · Scale $399 (200,000 emails, 50 accounts, 15,000 credits, unlimited
-submissions) · Enterprise custom. Billed yearly: $39, $119, $319. Extra emails: +10,000 for $10, +50,000 for $40, +100,000
-for $70 a month. No contact limit and unlimited teammates on every plan. 14-day trial without a card (1,000 emails, 3
-social accounts, 100 credits, 250 submissions). No free plan.
+Free $0 (500 emails, 1 social account, 1 person, 100 AI credits, 100 form submissions a month, Claritia badge on forms, no CRM sync) ·
+Growth $59 (5,000 emails, 5 social accounts, 2,000 AI credits, 2,500 form submissions) · Pro $199 (20,000 emails, 15 accounts,
+7,500 credits, 10,000 submissions) · Scale $499 (100,000 emails, 50 accounts, 20,000 credits, unlimited submissions) ·
+Enterprise custom. Billed yearly: $47, $159, $399. 10,000 more emails a month: $15 on Growth (one pack at most), $10 on Pro (five
+at most), $7 on Scale (no limit). 1,000 more AI credits: $25, $22, $18. No contact limit on any plan, and unlimited teammates on every
+paid plan. 14-day trial of Pro without a card (1,000 emails, 3 social accounts, 100 credits, 250 submissions), then the Free plan.
 
-What a list costs when you email everyone about 4 times a month (Growth plus the cheapest packs, billed monthly):
-2,500 people = 10,000 emails = $49 · 5,000 = 20,000 = $59 · 10,000 = 40,000 = $79 (three +10,000 packs) · 25,000 = 100,000 =
-$119 (one +100,000 pack) · 50,000 = 200,000 = $189 (two +100,000 packs). Pro's extras (inbox health, tracking
-domain, 15 social accounts) start at $149. Every plan sends campaigns from your own domain.
+What a list costs when you email everyone about 4 times a month (the cheapest plan and packs, billed monthly):
+1,250 people = 5,000 emails = $59 · 2,500 = 10,000 = $74 (Growth and one pack) · 5,000 = 20,000 = $199 (Pro) · 10,000 = 40,000 =
+$219 (Pro and two packs) · 25,000 = 100,000 = $499 (Scale) · 50,000 = 200,000 = $569 (Scale and ten packs). Every plan sends campaigns
+from your own domain; follow-ups from your own domain start on Pro.
 Shopify stores: workflows can start on a new customer, an order, or a checkout left unfinished for an hour.
 
 ## Mailchimp (https://mailchimp.com/pricing/marketing/, https://mailchimp.com/help/about-mailchimp-pricing-plans/)

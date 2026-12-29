@@ -107,7 +107,7 @@ SOLUTIONS = {
     # ---------- Company size ----------
     "small-business": dict(who=(("shop", "form", "New order request", "Cake for 20 people"), ("two-women-red-laptop", "mail", "Reply sent", "While you were busy")),
         band=("You've got customers to look after.", "Tell Claritia what's new in a sentence and it handles the email, the posts and the replies you'd never get to.", ["We're open late on Thursdays", "New spring flowers are in", "Thank people for their first order"], "flower-buckets")),
-    "growing-teams": dict(who=(("three-laptops-sofa", "users", "3 new teammates", "Free on every plan"), ("founders", "cal", "Q2 is planned", "All on one calendar")),
+    "growing-teams": dict(who=(("three-laptops-sofa", "users", "3 new teammates", "No extra seats to buy"), ("founders", "cal", "Q2 is planned", "All on one calendar")),
         band=("New hire on Monday? They can ship by Tuesday.", "Your brand, your plans and your past campaigns are already there when they log in.", ["Plan April with the new team", "Show me our best campaign so far", "Draft a welcome email for a new market"], "open-office")),
     "enterprise": dict(who=(("two-women-meeting", "check", "Approved by legal", "Ready for Tuesday"), ("man-in-suit", "logo:salesforce.svg", "Salesforce", "Synced both ways")),
         band=("Big team. One clear plan.", "Every brand and region works in its own space, and nothing goes out until the right person says yes.", ["Plan the spring launch for three regions", "Show what each campaign brought in", "Draft the partner newsletter"], "office-evening")),

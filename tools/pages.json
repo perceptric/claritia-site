@@ -249,7 +249,7 @@
      [
       "like",
       "Bring the whole team",
-      "Every plan comes with unlimited teammates.",
+      "Every paid plan comes with unlimited teammates.",
       "team"
      ]
     ],
@@ -298,7 +298,7 @@
      ],
      [
       "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates."
+      "Yes. Every paid plan comes with unlimited teammates."
      ]
     ],
     "anim": "campaigns",
@@ -871,7 +871,7 @@
      [
       "users",
       "Every brand, every teammate",
-      "Run many brands in one place, with unlimited teammates on every plan.",
+      "Run many brands in one place, with unlimited teammates on every paid plan.",
       "workspace"
      ]
     ],
@@ -912,7 +912,7 @@
      ],
      [
       "Can my whole team use it?",
-      "Yes. Every plan comes with unlimited teammates."
+      "Yes. Every paid plan comes with unlimited teammates."
      ]
     ],
     "anim": "social",

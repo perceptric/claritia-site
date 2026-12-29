@@ -29,7 +29,7 @@ PLANS = [
     {"id": "pro", "name": "Pro", "for": "For a team running campaigns every week", "m": 199, "y": 159, "pick": True,
      "emails": 20000, "credits": 7500, "forms": 10000, "social": 15, "users": None, "pack": (10, 5), "credit": 22,
      "btn": ("Start free trial", SIGNUP, "primary"), "plus": "Growth",
-     "top": [("mail", "Emails from your own domain"), ("link", "Your own domain on tracked links"), ("chart", "Inbox health, so you know emails land"),
+     "top": [("mail", "Follow-ups from your own domain"), ("link", "Your own domain on tracked links"), ("chart", "Inbox health, so you know emails land"),
              ("list", "Half-finished answers, saved"), ("chat", "Priority email help")]},
     {"id": "scale", "name": "Scale", "for": "For big lists and a sales team", "m": 499, "y": 399,
      "emails": 100000, "credits": 20000, "forms": None, "social": 50, "users": None, "pack": (7, None), "credit": 18,
@@ -59,6 +59,7 @@ GROUPS = [
     ]),
     ("Your workspace", [
         ("users", "Teammates", ["1", "Unlimited", "Unlimited", "Unlimited", "Unlimited"]),
+        ("list", "Contacts", ["Unlimited", "Unlimited", "Unlimited", "Unlimited", "Unlimited"]),
         ("social", "Social accounts", ["1", "5", "15", "50", "Custom"]),
         ("cal", "Social calendar, posts, inbox and analytics", [Y, Y, Y, Y, Y]),
         ("flow", "Email workflows and campaigns", [Y, Y, Y, Y, Y]),
@@ -160,13 +161,14 @@ MORE = [
 PROMISES = [
     ("users", "Everyone gets a seat", "Marketing, sales, your agency. Every paid plan has unlimited teammates, so nobody shares a login to save money."),
     ("shield", "You never lose a lead", "Go past your form submissions and we still save every answer. Move up a plan when you want to see more."),
-    ("lock", "No surprise bill", "Extra emails and AI credits are there when you need them, and you only pay for what you choose to add."),
+    ("list", "Bring your whole list", "We don't count contacts on any plan. Your list can double and your price stays the same until you send more."),
 ]
 
 FAQ = [
     ("How does the free trial work?", "You get 14 days of Pro and no card is needed. The trial includes 1,000 emails, 100 AI credits, 250 form submissions and 3 social accounts, and you can connect your tools, such as HubSpot, Slack and Google Sheets. Salesforce is on Scale."),
     ("What happens when the trial ends?", "You move to the Free plan. Your forms keep working and saving every answer. Pick a paid plan any time to get the rest back."),
     ("Do teammates cost extra?", "No. Every paid plan has unlimited teammates. Free is for one person."),
+    ("Do you charge for contacts?", "No. Contacts are unlimited on every plan, Free included. You pay for the emails you send."),
     ("What if we need more emails?", "Add 10,000 more for the month. It's $15 on Growth (once), $10 on Pro (up to 5 times) and $7 on Scale (as many as you need). Need more than your plan can add? Move up a plan."),
     ("What is an AI credit?", "One thing Claritia AI does for you, like writing a form or drafting an email. A small change is 1 credit and a whole new form is 10."),
     ("What happens when AI credits run out?", "AI writing waits for the next month, or you can add 1,000 credits for $25 on Growth, $22 on Pro or $18 on Scale. Your forms and workflows keep running either way."),

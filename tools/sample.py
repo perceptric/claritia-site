@@ -370,7 +370,7 @@ PLANS = [
 PLAN_PLUS = [
     ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Connect Slack, Google Sheets and more", "Use it from Claude or ChatGPT"]),
     ("Everything in Free, plus", ["Leads synced to your CRM", "Your brand on every form", "No Claritia badge on forms", "Take payments and e-signatures"]),
-    ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Save half-finished answers"]),
+    ("Everything in Growth, plus", ["Follow-ups from your own domain", "Your own link tracking domain", "Inbox health report", "Save half-finished answers"]),
     ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "Chat help"]),
 ]
 

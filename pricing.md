@@ -15,6 +15,7 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 | 1,000 more AI credits | – | $25 | $22 | $18 | Custom |
 | **Your workspace** | | | | | |
 | Teammates | 1 | Unlimited | Unlimited | Unlimited | Unlimited |
+| Contacts | Unlimited | Unlimited | Unlimited | Unlimited | Unlimited |
 | Social accounts | 1 | 5 | 15 | 50 | Custom |
 | Social calendar, posts, inbox and analytics | Yes | Yes | Yes | Yes | Yes |
 | Email workflows and campaigns | Yes | Yes | Yes | Yes | Yes |

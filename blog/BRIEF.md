@@ -6,18 +6,18 @@ works, and what the page builder understands.
 ## What Claritia is (the position, December 2026)
 
 **Claritia runs the whole campaign.** You type one line. It plans the campaign, writes the emails, the posts and the form,
-puts them on one calendar and waits for your yes. Price line: from $49 a month for the whole team, and you pay for the
-emails you send.
+puts them on one calendar and waits for your yes. Price line: start on the Free plan, then from $59 a month for the whole
+team, and you pay for the emails you send.
 
 Four messages, each with its proof:
 1. One line becomes a full campaign. (Pieces, tasks and dates on one calendar, results per piece.)
 2. Email, social and forms work together. (A form answer, a Shopify order or a Stripe payment starts an email workflow.)
 3. Nothing goes out without your yes. (Sending, scheduling and publishing wait for an owner.)
-4. You pay for what you send. (No contact limit, unlimited teammates, extra packs from $10.)
+4. You pay for what you send. (No contact limit, unlimited teammates on every paid plan, 10,000 more emails for $7 to $15.)
 
 Say plainly when someone else fits better: Klaviyo or Omnisend for texts and store flows; HubSpot when you need its CRM;
 Buffer or Metricool for TikTok, YouTube and Pinterest; Sprout Social or Hootsuite for listening; beehiiv for paid newsletters;
-Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or Kit when you need a lasting free plan.
+Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or Kit when you need a free plan that sends more than 500 emails a month.
 
 ## Facts
 
@@ -25,13 +25,13 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
 - Rivals' prices are in `tools/blog-facts.md`, with the day they were read and the page they came from. Say that day in the
   article, link the page, and read the page again before publishing if the date is more than 30 days old.
 - **Never claim:** TikTok, YouTube, Pinterest or Threads posting; meeting booking; a CRM of our own; lead scoring; lead routing or picking an owner (removed from the app); HIPAA;
-  blog writing; visitor tracking; a free plan; anything marked "soon" in pricing.md. Texts and WhatsApp
+  blog writing; visitor tracking; anything marked "soon" in pricing.md. Texts and WhatsApp
   only work through the reader's own Twilio. From Claude or ChatGPT you can build forms, read answers, write emails and
   check email results; campaigns and posts stay in Claritia.
 - A plan is one flat price for one workspace, and each client brand needs its own workspace. Price agencies at one plan for each
   client, and never put several client brands on one plan.
-- Connections to other tools (Shopify, HubSpot, Mailchimp, Slack, Google Sheets and so on) are on every plan and in the free trial. They stop
-  when the trial ends, until a plan is picked. Salesforce is on Scale only, so never promise it in the trial. Payments and e-signatures in
+- Connections to other tools (Shopify, HubSpot, Mailchimp, Slack, Google Sheets and so on) are on every plan and in the free trial, except CRMs, which
+  start on Growth. When the trial ends the workspace moves to Free. Salesforce is on Scale only, so never promise it in the trial. Payments and e-signatures in
   forms start on Growth and aren't in the trial.
 - Cart reminders work for Shopify stores only: a workflow can start when someone begins a checkout and doesn't finish within
   an hour. There's no trigger for people who only viewed a product, and none for other store builders.

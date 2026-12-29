@@ -213,7 +213,7 @@ def page(slug, title, desc, main, ld=""):
 
 FORMS_FAQ = [
     ("What is an online form builder?", "An online form builder is a tool for making forms in your browser and putting them on your website, with no code. With Claritia you describe the form in a sentence, it builds it, and every answer is saved and sent to the tools you use."),
-    ("Is Claritia's online form builder free?", "You can try it free for 14 days with no card. The trial has unlimited forms, the AI form builder, conditional logic and 250 submissions. Paid plans start at $49 a month and add more submissions, payments and e-signatures."),
+    ("Is Claritia's online form builder free?", "Yes. The Free plan has unlimited forms, the AI form builder, conditional logic and 100 submissions a month, with no card. Paid plans start at $59 a month and add more submissions, payments and e-signatures."),
     ("Can I design a form with ChatGPT or Claude?", "Yes. Connect Claritia MCP to your own AI assistant and ask it for the form you want. The form goes live in Claritia, and every answer is saved there. You can start without an account and claim the form within 14 days."),
     ("How do I add a form to my website?", "Paste one line of code into any page, or follow the guides for Webflow, WordPress and Framer. The form can sit in the page or open as a popup, a slide-in, a corner button or a side tab."),
     ("Can I use Claritia instead of Google Forms?", "Yes. Paste a Google Form's edit link and its questions come over as a draft in Claritia. Your Google Form stays as it is, and the import works on every plan."),
