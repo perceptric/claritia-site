@@ -242,13 +242,13 @@ def forms_page():
     hogan = rows([
         f'<span class="grow"><b>Priya Raman</b><small>2 to 10, Germany</small></span>{person("LK")}<span class="tag tag--green">Replied</span>',
         f'<span class="grow"><b>Jonas Weber</b><small>51 or more, United States</small></span>{person("MO")}<span class="tag tag--green">In sales</span>',
-        f'<span class="grow"><b>Ana Souza</b><small>Catering quote, $2,480</small></span>{logo("stripe.svg", "")}<span class="tag tag--orange">Deposit paid</span>',
+        f'<span class="grow"><b>Ana Souza</b><small>Team plan quote, $2,480</small></span>{logo("stripe.svg", "")}<span class="tag tag--orange">Deposit paid</span>',
         f'<span class="grow"><b>Tom Hall</b><small>Under $1,000</small></span>{logo("hubspot.svg", "")}<span class="tag tag--gray">Guide sent</span>',
     ])
     price = rows([
-        '<span class="grow">Guests</span><span class="pd-num">40</span>',
-        '<span class="grow">Plated dinner<small>$52 a guest</small></span><span class="pd-num">$2,080</span>',
-        '<span class="grow">Open bar<small>Shown if Bar is Yes</small></span><span class="pd-num">$480</span>',
+        '<span class="grow">People</span><span class="pd-num">40</span>',
+        '<span class="grow">Team plan<small>$52 a person, for a year</small></span><span class="pd-num">$2,080</span>',
+        '<span class="grow">Onboarding<small>Shown if Onboarding is Yes</small></span><span class="pd-num">$480</span>',
         '<span class="grow"><b>Total</b></span><b>$2,560</b>',
         '<span class="grow">Deposit today<small>20%, with Stripe</small></span><b style="color:var(--green-ink)">$512</b>',
     ])
@@ -261,13 +261,13 @@ def forms_page():
              '<span class="pd-label">Shows as</span><div class="pd-tabs"><span class="is-on">In the page</span><span>Popup</span><span>Slide in</span><span>Corner button</span><span>Side tab</span></div>')
     main = (
         hero("form", "Forms", "The online form builder", "that gets you leads", "Describe the form you need and Claritia builds it in your brand, with pages, logic, prices and payments. Put it on any website with one line of code.", ("See all templates", "/templates"), shot,
-                   (("shop", "form", "New quote request", "Catering for 40"), ("woman-glasses-laptop", "logo:hubspot.svg", "Added to HubSpot", "A few seconds later")))
+                   (("woman-laptop-smile", "form", "New quote request", "Team of 40"), ("woman-glasses-laptop", "logo:hubspot.svg", "Added to HubSpot", "A few seconds later")))
         + frame(then_now("Instead of a form tool, a spreadsheet and your inbox, one place for every lead", "Each answer and follow-up stays on the same record.",
                          [("form", "Build the form in one tool", "Copy and paste"), ("globe", "Match it to your website", "With code"), ("table", "Paste answers into a sheet", "By hand"), ("mail", "Write each follow-up", "Often late")],
                          [("spark", "Claritia builds the form", "In minutes"), ("globe", "It looks like your website", "From the start"), ("table", "Every answer saved and synced", "On its own"), ("mail", "Follow-ups go out", "On time")]))
         + frame(features("Everything you need to turn a visit into a lead", [
             ("Describe it, and Claritia builds it", "Say what the form is for. Claritia asks what's missing, writes the questions and pages and drafts the follow-ups. Change anything by asking.", None, card("Claritia", TIA)),
-            ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Growth", card("Catering quote", price, "Example")),
+            ("Logic, prices and payments", "Show a question only when an earlier answer calls for it. Price every option as people answer, and take a payment or a deposit with Stripe.", "Payments on Growth", card("Team plan quote", price, "Example")),
             ("It looks like your website", "Claritia reads your site and copies its colors, fonts, buttons and fields. Or start from one of 108 styles.", None, card("Read from acme.com", brand)),
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
@@ -277,9 +277,9 @@ def forms_page():
             ("Share it or put it on your site", "A link, a QR code, or one line of code for any website."),
             ("Watch the leads come in", "Answers land in Submissions and in the tools you connect."),
         ], card("Share", share)))
-        + frame(shelf("Start from a template", "Real forms in 85 categories, each free on every plan.", ["food-catering-calculator", "agency-project-inquiry", "healthcare-patient-intake", "construction-roof-inspection", "creative-photo-session", "events-registration"], f"See all {len(tpl.T):,} templates", "/templates"))
+        + frame(shelf("Start from a template", "Real forms in 85 categories, each free on every plan.", ["saas-demo-request", "agency-project-inquiry", "healthcare-patient-intake", "construction-roof-inspection", "creative-photo-session", "events-registration"], f"See all {len(tpl.T):,} templates", "/templates"))
         + frame(guides("Guides to online form builders", FORMS_GUIDES))
-        + kit.band("What do you need to ask?", "Describe the form in a sentence. Claritia builds it in your brand, and you change anything you like.", ["A catering quote with a deposit", "Sign-ups for our Saturday class", "A survey for last week's guests"], "tiny-shopfront")
+        + kit.band("What do you need to ask?", "Describe the form in a sentence. Claritia builds it in your brand, and you change anything you like.", ["A plan quote with a deposit", "Sign-ups for our March webinar", "A survey for new customers"], "three-laptops-sofa")
         + frame(faq(FORMS_FAQ))
         + cta()
     )
@@ -393,7 +393,7 @@ def index_page():
 {head}
 {WORKSPACE}
 {kit.scenes("One thing", "leads to the next", [("plan", "Plan it", "Say what you're launching and get a calendar with every piece on it."), ("collect", "Collect the leads", "A form in your brand, on your site or behind a link."), ("nurture", "Follow up", "Every answer gets an email, and big ones go straight to sales.")])}
-{kit.band("What are you working on?", "Tell Claritia in one sentence. You'll have something to react to in a minute or two.", ["Fill 20 seats for Saturday's class", "A quote form for kitchen remodels", "Tell customers we moved"], "two-men-cafe")}
+{kit.band("What are you working on?", "Tell Claritia in one sentence. You'll have something to react to in a minute or two.", ["Fill 40 seats for our webinar", "A demo request form for our site", "Tell customers about our new plan"], "three-laptops-sofa")}
 </div>
 {kit.end()}"""
     extra = f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n<link rel="stylesheet" href="/assets/products.css?v={PX_V}">\n'

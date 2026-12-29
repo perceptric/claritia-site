@@ -140,8 +140,8 @@
 .ua-sw i { width: 34px; height: 34px; border-radius: 9px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .08); }
 .ua-sw small { font: 500 9px/1 var(--mono); }
 .ua-font { display: flex; align-items: center; gap: 8px; }
-.ua-font b { font: 400 30px/1 Georgia, serif; color: #3a2216; }
-.ua-font span { font: 600 12px/15px Georgia, serif; }
+.ua-font b { font: 400 30px/1 "Hanken Grotesk", sans-serif; color: #241b52; }
+.ua-font span { font: 600 12px/15px "Hanken Grotesk", sans-serif; }
 .ua-font small { font-family: var(--font); font-weight: 500; }
 .ua-voice { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
 .ua-voice small { width: 100%; margin: 0; }
@@ -181,12 +181,12 @@
 .ua-step + .ua-step::before { content: ""; position: absolute; left: 27px; top: -8px; height: 15px; width: 2px; background: var(--green-200); }
 
 /* Brand email */
-.ua-mail { position: absolute; left: 50%; top: 16px; width: 250px; margin-left: -125px; border-radius: 10px 10px 0 0; overflow: hidden; background: #fffaf2; box-shadow: 0 14px 30px -10px rgba(58, 34, 22, .28), 0 0 0 1px rgba(58, 34, 22, .1); text-align: center; }
-.ua-mail__top { padding: 4px; background: #3a2216; color: #f6eddf; font-size: 7.5px; font-weight: 700; letter-spacing: .1em; }
-.ua-mail__logo { padding: 7px; font: 700 11px/1 Georgia, serif; letter-spacing: .3em; color: #3a2216; }
+.ua-mail { position: absolute; left: 50%; top: 16px; width: 250px; margin-left: -125px; border-radius: 10px 10px 0 0; overflow: hidden; background: #fbfaff; box-shadow: 0 14px 30px -10px rgba(36, 27, 82, .28), 0 0 0 1px rgba(36, 27, 82, .1); text-align: center; }
+.ua-mail__top { padding: 4px; background: #241b52; color: #ece8ff; font-size: 7.5px; font-weight: 700; letter-spacing: .1em; }
+.ua-mail__logo { padding: 7px; font: 700 11px/1 "Hanken Grotesk", sans-serif; letter-spacing: .3em; color: #241b52; }
 .ua-mail img { display: block; width: 100%; height: 100px; object-fit: cover; }
-.ua-mail__h { padding: 10px 14px 6px; font: 400 15px/19px Georgia, serif; color: #3a2216; }
-.ua-mail__btn { display: inline-block; padding: 6px 14px; border-radius: 14px; background: #d9702b; color: #fff; font-size: 10px; font-weight: 700; }
+.ua-mail__h { padding: 10px 14px 6px; font: 400 15px/19px "Hanken Grotesk", sans-serif; color: #241b52; }
+.ua-mail__btn { display: inline-block; padding: 6px 14px; border-radius: 14px; background: #6a4df4; color: #fff; font-size: 10px; font-weight: 700; }
 
 /* Inbox health */
 .ua-hrow > .i { color: #6d3ae0; }
@@ -230,15 +230,15 @@
 .ua-browser > i { width: 8px; height: 8px; border-radius: 50%; background: #d4d4d4; }
 .ua-browser span { display: flex; align-items: center; gap: 4px; margin: 0 auto; padding: 0 10px; height: 20px; border-radius: 6px; background: #fff; font-size: 10.5px; color: var(--meta); }
 .ua-browser .i { width: 10px; height: 10px; }
-.ua-site__b { display: grid; grid-template-columns: 1fr 1.1fr; gap: 12px; padding: 14px; background: #fffaf2; }
+.ua-site__b { display: grid; grid-template-columns: 1fr 1.1fr; gap: 12px; padding: 14px; background: #fbfaff; }
 .ua-site__t { display: grid; align-content: start; gap: 4px; }
-.ua-site__t small { font-weight: 700; letter-spacing: .08em; color: #d9702b; font-size: 9px; }
-.ua-site__t b { font: 400 19px/22px Georgia, serif; color: #3a2216; }
+.ua-site__t small { font-weight: 700; letter-spacing: .08em; color: #6a4df4; font-size: 9px; }
+.ua-site__t b { font: 400 19px/22px "Hanken Grotesk", sans-serif; color: #241b52; }
 .ua-site__t span { color: #7a5a44; font-size: 11px; }
-.ua-form { display: grid; gap: 7px; padding: 10px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(58, 34, 22, .1); }
+.ua-form { display: grid; gap: 7px; padding: 10px; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(36, 27, 82, .1); }
 .ua-form p, .ua-field { display: grid; gap: 3px; }
 .ua-form span, .ua-field > span { display: flex; align-items: center; gap: 6px; height: 28px; padding: 0 9px; border-radius: 7px; box-shadow: inset 0 0 0 1px var(--line-strong); font-size: 11.5px; background: #fff; }
-.ua-form .ua-btn { height: 28px; background: #3a2216; box-shadow: none; }
+.ua-form .ua-btn { height: 28px; background: #241b52; box-shadow: none; }
 .ua-caret { width: 1.5px; height: 13px; background: var(--ink); animation: ua-blink 1s steps(1) infinite; }
 @keyframes ua-blink { 50% { opacity: 0; } }
 
@@ -391,13 +391,13 @@
 .ua-pf { display: grid; gap: 8px; }
 .ua-pf__h { display: flex; align-items: center; gap: 8px; font-size: 13px; }
 .ua-pf .ua-wsl { width: 24px; height: 24px; font-size: 9px; }
-.ua-btn--brand { background: #3a2216; }
+.ua-btn--brand { background: #241b52; }
 .ua-fun { display: grid; grid-template-columns: 56px minmax(0, 1fr) 44px; gap: 10px; align-items: center; height: 30px; font-size: 11.5px; }
 .ua-fun b { text-align: right; font-weight: 600; }
 .ua-kpi--big { margin-top: 10px; display: flex; align-items: baseline; gap: 8px; }
 .ua-kpi--big small { flex: 1; }
 .ua-kpi--big b { font-size: 20px; }
-.ua-pf .ua-btn { background: #3a2216; background-image: none; }
+.ua-pf .ua-btn { background: #241b52; background-image: none; }
 .pg-wk__s .ua-res, .pg-link .ua-res { grid-template-columns: minmax(0, 1fr); }
 .pg-wk__s .ua-res .ua-kpis, .pg-link .ua-res .ua-kpis { display: none; }
 

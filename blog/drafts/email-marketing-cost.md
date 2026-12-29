@@ -171,7 +171,7 @@ By software price, [Claritia](/) isn't one of the cheap ones. With 1,000 people 
 
 What it's meant to bring down is the other half of the budget. You tell it what's going on in a line, "recurring invoices launch on October 3, and yearly plans are 20% off that week," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your company talks, so the drafts sound more like you. You fix them and approve them, and nothing goes out until you have.
 
-![Claritia's saved notes for a coffee brand: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
+![Claritia's saved notes for a software company: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
 
 If that took the invoicing company from three hours an email to one, it would save eight hours a month, worth $240, for $25 more than it pays MailerLite. There's no promise that it will. It depends on how much of a draft you rewrite, and some people rewrite all of it. Time yourself on one campaign during the trial and you'll know.
 

@@ -262,7 +262,7 @@ And look past the click. If *See what it costs* gets more clicks and fewer booki
 
 Claritia is an AI marketing platform that makes emails, landing pages, forms and social posts. When the AI drafts one, it writes the button to go with it. If you don't like it, say so: "make the button about the dates". It can test two versions of an email on part of your list and send the winner to everyone else, and it shows you the clicks for each link.
 
-![An email in Claritia being written from a short request, with a button that says Save me a bag](/assets/blog/ui/ui-email-write.webp)
+![An email in Claritia being written from a short request, with a button that says Try Timelines](/assets/blog/ui/ui-email-write.webp)
 
 It doesn't track what people do on your website afterwards, so for bookings and sales, look in your booking tool or online store.
 

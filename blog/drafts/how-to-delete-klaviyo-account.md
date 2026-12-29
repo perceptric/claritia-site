@@ -155,7 +155,7 @@ Check before you go to all this trouble. Klaviyo charges for active profiles, wh
 
 Price isn't the whole story, either. Your flow sheets will tell you the rest. Read the line that says "What starts it." If it's a new customer, an order, or a Shopify checkout that somebody left for an hour, Claritia can do that, and it writes your social posts and forms as well. If it's "looked at a product three times," it can't, and Klaviyo is very good at that sort of thing. For texts, Claritia needs your own Twilio account.
 
-![A Claritia workflow that welcomes new Shopify customers with three emails](/assets/blog/ui/ui-email-workflow.webp)
+![A Claritia workflow that welcomes new customers with three emails](/assets/blog/ui/ui-email-workflow.webp)
 
 If neither one sounds right, there are more in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives), sorted by the kind of store they suit. And [this page](/solutions/switch) shows how a move to Claritia works.
 

@@ -22,9 +22,9 @@
   --sh-lift:0 30px 60px -18px rgba(8,60,40,.22),0 12px 24px -10px rgba(8,60,40,.12),0 0 0 1px rgba(0,0,0,.06);
   --sh-primary:0 0 0 1px rgba(0,0,0,.8),0 1px 3px rgba(0,0,0,.4),1px 4px 8px rgba(0,0,0,.12);
   --font:"Aptos","Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
-  /* Demo brand: Northwind Coffee */
-  --nw-espresso:#3a2216; --nw-cream:#f6eddf; --nw-paper:#fffaf2; --nw-orange:#d9702b; --nw-sand:#e8d6bb;
-  --serif:"Georgia","Times New Roman",serif;
+  /* Demo brand: Northwind, a project planning app */
+  --nw-espresso:#241b52; --nw-cream:#ece8ff; --nw-paper:#fbfaff; --nw-orange:#6a4df4; --nw-sand:#dcd5fb;
+  --serif:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
@@ -114,7 +114,7 @@ body{display:grid;place-items:center}
 .cursor svg{width:100%;height:100%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
 .ripple{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:2px solid var(--green);opacity:0;pointer-events:none;z-index:49}
 
-/* Northwind Coffee brand mark */
+/* Northwind brand mark */
 .nw-logo{display:inline-flex;align-items:center;gap:6px;font-family:var(--serif);font-weight:700;letter-spacing:.01em}
 .nw-logo i{width:14px;height:14px;border-radius:50%;background:var(--nw-orange);position:relative;flex:none}
 .nw-logo i::after{content:"";position:absolute;left:6px;top:2px;width:2px;height:10px;border-radius:2px;background:var(--nw-espresso);transform:rotate(18deg)}
@@ -232,7 +232,7 @@ body{display:grid;place-items:center}
       <div class="top">
         <div class="crumb">Campaigns <i data-i="chev"></i> <b id="ctitle"></b></div>
         <div class="sp"></div>
-        <div class="avs" id="avs" style="opacity:0"><i style="background:#0c8c5e">JL</i><i style="background:#d9702b">MC</i><i style="background:#5429d6">AR</i></div>
+        <div class="avs" id="avs" style="opacity:0"><i style="background:#0c8c5e">JL</i><i style="background:#D97030">MC</i><i style="background:#5429d6">AR</i></div>
         <div class="search"><i data-i="search"></i>Search<kbd>Ctrl K</kbd></div>
       </div>
       <div class="tabsrow" id="tabs">
@@ -246,15 +246,15 @@ body{display:grid;place-items:center}
 
         <div class="view" id="vBrief">
           <div class="bgrid">
-            <div class="bc"><div class="k"><i data-i="flag"></i>Goal</div><div class="v">300 pre-orders by Dec 17</div></div>
-            <div class="bc"><div class="k"><i data-i="users"></i>Audience</div><div class="v">Coffee lovers on our list and our followers</div></div>
+            <div class="bc"><div class="k"><i data-i="flag"></i>Goal</div><div class="v">300 upgrades by Dec 17</div></div>
+            <div class="bc"><div class="k"><i data-i="users"></i>Audience</div><div class="v">People on our free plan and our followers</div></div>
             <div class="bc wide"><div class="k"><i data-i="share"></i>Channels</div>
-              <div class="chips"><span class="chip"><i data-i="mail"></i>3 emails</span><span class="chip"><i data-i="linkedin"></i>LinkedIn</span><span class="chip"><i data-i="instagram"></i>Instagram</span><span class="chip"><i data-i="x"></i>X</span><span class="chip"><i data-i="facebook"></i>Facebook</span><span class="chip"><i data-i="form"></i>Pre-order form</span></div></div>
+              <div class="chips"><span class="chip"><i data-i="mail"></i>3 emails</span><span class="chip"><i data-i="linkedin"></i>LinkedIn</span><span class="chip"><i data-i="instagram"></i>Instagram</span><span class="chip"><i data-i="x"></i>X</span><span class="chip"><i data-i="facebook"></i>Facebook</span><span class="chip"><i data-i="form"></i>Early access form</span></div></div>
             <div class="bc wide"><div class="k"><i data-i="cal"></i>Key dates</div>
-              <div class="dates"><div><b>Dec 7</b><small>Teaser and pre-orders open</small></div><div class="launch"><b>Dec 10</b><small>Launch day</small></div><div><b>Dec 11</b><small>Last call</small></div><div><b>Dec 17</b><small>Goal check</small></div></div></div>
+              <div class="dates"><div><b>Dec 7</b><small>Teaser and early access open</small></div><div class="launch"><b>Dec 10</b><small>Launch day</small></div><div><b>Dec 11</b><small>Last call</small></div><div><b>Dec 17</b><small>Goal check</small></div></div></div>
             <div class="bc wide"><div class="k"><i data-i="check"></i>Tasks <span style="margin-left:auto;font-weight:400">3 of 6 shown</span></div>
-              <div class="task"><i class="cb"></i><span>Shoot photos of the new bag</span><i class="who" style="background:#d9702b">MC</i><small>Dec 5</small></div>
-              <div class="task"><i class="cb"></i><span>Record a 30-second roast video</span><i class="who" style="background:#5429d6">AR</i><small>Dec 6</small></div>
+              <div class="task"><i class="cb"></i><span>Take screenshots of Timelines</span><i class="who" style="background:#D97030">MC</i><small>Dec 5</small></div>
+              <div class="task"><i class="cb"></i><span>Record a 30-second demo video</span><i class="who" style="background:#5429d6">AR</i><small>Dec 6</small></div>
               <div class="task"><i class="cb done"></i><span>Write the three launch emails</span><i class="who mk"></i><small>Done</small></div></div>
           </div>
         </div>
@@ -267,10 +267,10 @@ body{display:grid;place-items:center}
             <div class="tile"><div class="k"><i data-i="users"></i>New leads</div><div class="n" id="s2">0</div><div class="d">+22%</div></div>
             <div class="tile"><div class="k"><i data-i="mail"></i>Email clicks</div><div class="n" id="s3">0</div><div class="d">12.4% click rate</div></div>
             <div class="tile"><div class="k"><i data-i="share"></i>Social reach</div><div class="n" id="s4">0</div><div class="d">4 networks</div></div>
-            <div class="tile hero"><div class="k"><i data-i="flag"></i>Pre-orders</div><div class="n" id="s5">0</div><div class="d" id="goal">Goal of 300 hit</div></div>
+            <div class="tile hero"><div class="k"><i data-i="flag"></i>Upgrades</div><div class="n" id="s5">0</div><div class="d" id="goal">Goal of 300 hit</div></div>
           </div>
           <div class="chart">
-            <div class="ch"><b>Pre-orders by piece</b><small>Dec 7 – 17</small></div>
+            <div class="ch"><b>Upgrades by piece</b><small>Dec 7 – 17</small></div>
             <div id="bars"></div>
           </div>
           <div class="area" id="area"><div class="ch"><b>Site visits by day</b><small>Launch day: 1,204 visits</small></div>
@@ -284,14 +284,14 @@ body{display:grid;place-items:center}
     <div class="chat">
       <div class="tabs"><span class="on">Chat</span><span>History</span></div>
       <div class="msgs">
-        <div class="bubble h" id="b1">We launch our Holiday Blend on Dec 10. Plan it: emails, posts and a pre-order form.</div>
-        <div class="created h" id="c1"><i data-i="flag"></i>Created <b>Holiday Blend Launch</b></div>
+        <div class="bubble h" id="b1">We launch Timelines on Dec 10. Plan it: emails, posts and an early access form.</div>
+        <div class="created h" id="c1"><i data-i="flag"></i>Created <b>Timelines Launch</b></div>
         <div class="ai h" id="a1"><span class="av" data-i="mark"></span><span>Here’s the brief: the goal, who it’s for and the key dates.</span></div>
         <div class="created h" id="c2"><i data-i="check"></i>Created <b>3 emails, 4 posts, 1 form</b></div>
         <div class="ai h" id="a2"><span class="av" data-i="mark"></span><span>Everything is on the calendar for launch week.</span></div>
         <div class="divider h" id="dv">One week later</div>
         <div class="bubble h" id="b2">What worked best?</div>
-        <div class="ai h" id="a3"><span class="av" data-i="mark"></span><span>The “It’s here” email brought in 112 pre-orders. The LinkedIn teaser was next with 74.</span></div>
+        <div class="ai h" id="a3"><span class="av" data-i="mark"></span><span>The “It’s here” email brought in 112 upgrades. The LinkedIn teaser was next with 74.</span></div>
       </div>
       <div class="input">
         <div class="txt"><span class="ph" id="ph">Describe a launch…</span><span id="typed"></span></div>
@@ -489,10 +489,10 @@ const TYPE = {
   x: `<i class="ic">${I.x}</i>X`, facebook: `<i class="ic">${I.facebook}</i>Facebook`,
 };
 const ITEMS = [
-  ['form', 0, 0, 'Pre-order page', 'Live'], ['linkedin', 0, 1, 'Teaser: it’s coming', 'Scheduled'],
-  ['email', 1, 0, 'Sneak peek', 'Scheduled'], ['instagram', 2, 1, 'Behind the roast', 'Scheduled'],
+  ['form', 0, 0, 'Early access page', 'Live'], ['linkedin', 0, 1, 'Teaser: it’s coming', 'Scheduled'],
+  ['email', 1, 0, 'Sneak peek', 'Scheduled'], ['instagram', 2, 1, 'How we built it', 'Scheduled'],
   ['email', 3, 0, 'It’s here', 'Scheduled'], ['x', 3, 1, 'Launch day', 'Scheduled'],
-  ['email', 4, 0, 'Last call', 'Scheduled'], ['facebook', 4, 2, 'Gift a bag', 'Scheduled'],
+  ['email', 4, 0, 'Last call', 'Scheduled'], ['facebook', 4, 2, 'Invite your team', 'Scheduled'],
 ].map(([ty, c, r, nm, st]) => {
   const el = document.createElement('div'); el.className = 'it';
   el.innerHTML = `<div class="ty">${TYPE[ty]}</div><div class="nm">${nm}</div><div class="stt"><i class="sch"></i>${st}</div>`;
@@ -502,7 +502,7 @@ const ITEMS = [
 // Bars
 const BARS = [
   ['email', '“It’s here” email', 112], ['linkedin', 'LinkedIn teaser', 74], ['email', '“Last call” email', 63],
-  ['instagram', 'Behind the roast', 41], ['form', 'Pre-order page', 22],
+  ['instagram', 'How we built it', 41], ['form', 'Early access page', 22],
 ];
 const LB = {email: `<span class="ti" style="background:var(--tag-orange);color:var(--tag-orange-ink)"><i class="ic">${I.mail}</i></span>`, form: `<span class="ti" style="background:var(--tag-purple);color:var(--tag-purple-ink)"><i class="ic">${I.form}</i></span>`, linkedin: `<i class="ic">${I.linkedin}</i>`, instagram: `<i class="ic">${I.instagram}</i>`};
 const bars = $('#bars');
@@ -523,7 +523,7 @@ const LOOP = 16200;
 
 // 1. Prompt
 at(300, 0, () => S.css($('#ph'), {display: 'none'}));
-const tE = type('#typed', 'We launch our Holiday Blend on Dec 10. Plan it: emails, posts and a pre-order form.', 300, 42);
+const tE = type('#typed', 'We launch Timelines on Dec 10. Plan it: emails, posts and an early access form.', 300, 42);
 at(tE + 150, 0, () => { S.text($('#typed'), ''); S.css($('#ph'), {display: 'inline'}); });
 show('#b1', tE + 150, 380, {y: 8});
 
@@ -531,7 +531,7 @@ show('#b1', tE + 150, 380, {y: 8});
 const C0 = tE + 500;   // ≈ 2.8s
 show('#c1', C0, 360, {y: 6});
 hide('#empty', C0, 300, {y: -6});
-type('#ctitle', 'Holiday Blend Launch', C0 + 100, 50, {caret: false});
+type('#ctitle', 'Timelines Launch', C0 + 100, 50, {caret: false});
 show('#tabs', C0 + 100, 400, {y: -4});
 show('#avs', C0 + 300, 400, {x: 8, y: 0});
 at(C0 + 100, 0, () => S.cls($('#tBrief'), 'on'));

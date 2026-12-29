@@ -264,7 +264,7 @@ Nine out of ten are invitations. The ones that decide how Saturday goes, for peo
 
 The plan below covers one week. An event with six weeks to fill looks the same, only longer:
 
-![A five-day plan for a tasting in Claritia, with a form on Monday and emails and posts after it](/assets/blog/ui/ui-campaigns-calendar.webp)
+![A five-day plan for a workshop in Claritia, with a form on Monday and emails and posts after it](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 One setting is worth getting right, here or in any other tool. The confirmation should go out automatically when someone signs up. The reminders should be scheduled for a date. If you set up a reminder as "30 days after they register," each guest gets it on a different day, and hardly any of them on the Friday.
 

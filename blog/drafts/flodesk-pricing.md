@@ -151,7 +151,7 @@ These are monthly prices, and everyone on the list receives four emails a month.
 
 You also get different things for the money. Flodesk is strongest at designing an email and selling from a checkout page. Claritia is made for planning a whole [campaign](/platform/campaigns). You describe it in one line, and it drafts the emails, the sign-up form and the posts for LinkedIn, Instagram, X or Facebook. Each piece waits for your approval:
 
-![A spring menu campaign in Claritia, spread over Monday to Friday with emails, posts and a form](/assets/blog/ui/ui-campaigns-calendar.webp)
+![A spring release campaign in Claritia, spread over Monday to Friday with emails, posts and a form](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 For the pottery studio, a new season of classes would need all of these: an email to past students, a few photos on Instagram, and a form to reserve a place. If two people run the studio, they could both work on it for $59 a month at the current size of the list.
 

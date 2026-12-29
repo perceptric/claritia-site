@@ -257,9 +257,9 @@ Add automations one at a time, in this order:
 2. **The thank-you,** a few days after a purchase.
 3. **The "should I keep sending these?" email,** after six months of silence.
 
-An automation is a short path of emails and waits. This one in Claritia belongs to an online store. It starts when a new customer orders on Shopify, and you can connect the store during the free trial:
+An automation is a short path of emails and waits. This one in Claritia belongs to a software company. It starts when a new customer pays with Stripe, and you can connect Stripe during the free trial:
 
-![A welcome workflow in Claritia that starts when a new customer orders, with a two-day wait](/assets/blog/ui/ui-email-workflow.webp)
+![A welcome workflow in Claritia that starts when a new customer pays, with a two-day wait](/assets/blog/ui/ui-email-workflow.webp)
 
 Two or three automations are enough for the first year. Reread each one every few months, because prices and features change.
 
@@ -358,7 +358,7 @@ At 240 people and two emails a month, Priya fits on MailerLite's free plan. Her 
 
 In Claritia, you type what the email is about and choose between drafts in your own colors. Here is the editor with a holiday email:
 
-![Claritia's email editor with two drafts of a holiday email in a brand's colors](/assets/blog/ui/ui-email-write.webp)
+![Claritia's email editor with two drafts of a feature email in a brand's colors](/assets/blog/ui/ui-email-write.webp)
 
 Check one detail before you choose Claritia. Newsletters go out from your own domain on every plan, but emails that follow a form, such as a welcome, only do so from Pro, at $199 a month.
 

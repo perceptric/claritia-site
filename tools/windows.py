@@ -15,12 +15,12 @@ toast = lambda d, html: at(d, html, "rw-c rw-say")
 # ---------- Email ----------
 _ver = lambda letter, subject, pct, d, win=False: (
     f'<div class="rw-ver{" is-win" if win else ""}"><p><b>{letter}</b>{at(2.2, ICON["check"] + "Winner", "rw-tag rw-tag--g", "span") if win else ""}</p>'
-    f'<h4>{subject}</h4>{pic("cafe-desserts" if win else "cappuccino")}<p class="rw-ver__n"><small>Clicked</small><b>{pct}%</b></p><span class="rw-m"><i style="--w:{float(pct) * 16:.0f}%"></i></span></div>')
+    f'<h4>{subject}</h4>{pic("nw-timeline" if win else "nw-board")}<p class="rw-ver__n"><small>Clicked</small><b>{pct}%</b></p><span class="rw-m"><i style="--w:{float(pct) * 16:.0f}%"></i></span></div>')
 ab = stack(card(bar("April news", tag("A/B test", "b")), f'<div class="rw-vers">{_ver("A", "Your April update", "3.1", .3)}{_ver("B", "3 things that changed in April", "4.6", .5, True)}</div>'),
            toast(2.8, ICON["send"] + "<span><b>Version B went to everyone else</b><small>The test used 20% of the list</small></span>"))
 
-welcome = stack(f'<div class="rw-flow rw-flow--c">{at(.2, node(lg("shopify.svg"), "New customer", "Shopify"))}{line}{at(.6, node(ICON["mail"], "Send email", "Welcome to Northwind"))}{line}'
-                f'{at(1, node(ICON["cal"], "Delay", "2 days"))}{line}{at(1.4, node(ICON["mail"], "Send email", "How we roast your coffee"))}{line}{at(1.8, node(ICON["mail"], "Send email", "15% off your next bag"))}</div>',
+welcome = stack(f'<div class="rw-flow rw-flow--c">{at(.2, node(lg("stripe.svg"), "New customer", "Stripe"))}{line}{at(.6, node(ICON["mail"], "Send email", "Welcome to Northwind"))}{line}'
+                f'{at(1, node(ICON["cal"], "Delay", "2 days"))}{line}{at(1.4, node(ICON["mail"], "Send email", "Your first plan in ten minutes"))}{line}{at(1.8, node(ICON["mail"], "Send email", "15% off your first year"))}</div>',
                 toast(2.4, ICON["bolt"] + "<span><b>Live</b><small>Starts with the next new customer</small></span>"))
 
 _p = lambda d, who, name, note: row_(d, f"{av(who)}<span><b>{name}</b><small>{note}</small></span>", "rw-li--p")
@@ -33,24 +33,24 @@ audience = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:48">Bought 
 # ---------- Campaigns ----------
 _piece = lambda ic, name, c="": f'<span class="rw-piece rw-piece--{c}">{ic}{name}</span>'
 _day = lambda d, w, n, *ps: row_(d, f'<span class="rw-day"><small>{w}</small><b>{n}</b></span><span class="rw-pieces">{"".join(ps)}</span>', "rw-li--d")
-calendar = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:39">Launch our spring menu to past customers</span>', "rw-c rw-line"),
-                 card(bar("Spring menu", tag("9 pieces")),
-                      _day(1.2, "Mon", 9, _piece(ICON["form"], "Tasting sign-up", "f"), _piece(lg("linkedin.svg"), "The story")),
+calendar = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:39">Launch our spring release to free users</span>', "rw-c rw-line"),
+                 card(bar("Spring release", tag("9 pieces")),
+                      _day(1.2, "Mon", 9, _piece(ICON["form"], "Workshop sign-up", "f"), _piece(lg("linkedin.svg"), "The story")),
                       _day(1.4, "Tue", 10, _piece(ICON["mail"], "First look", "m"), _piece(lg("instagram.svg"), "Teaser")),
-                      _day(1.6, "Wed", 11, _piece(lg("facebook.svg"), "Meet the chef")),
-                      _day(1.8, "Thu", 12, _piece(ICON["mail"], "The menu is here", "m"), _piece(lg("x.svg"), "It’s live")),
-                      _day(2, "Fri", 13, _piece(ICON["mail"], "Last seats", "m"), _piece(lg("instagram.svg"), "Behind the bar"))))
+                      _day(1.6, "Wed", 11, _piece(lg("facebook.svg"), "Meet the team")),
+                      _day(1.8, "Thu", 12, _piece(ICON["mail"], "Timelines is here", "m"), _piece(lg("x.svg"), "It’s live")),
+                      _day(2, "Fri", 13, _piece(ICON["mail"], "Last seats", "m"), _piece(lg("instagram.svg"), "How we built it"))))
 
 _task = lambda d, done, name, note, who, t, c="g": row_(d, f'<i class="rw-box{" is-done" if done else ""}">{ICON["check"] if done else ""}</i><span><b>{name}</b><small>{note}</small></span>{who}{tag(t, c)}', "rw-li--t")
-tasks = stack(card(bar("Spring menu", "3 of 5 done"),
+tasks = stack(card(bar("Spring release", "3 of 5 done"),
                    _task(.2, True, "Write the launch email", "Due Monday", CLARITIA, "Done"), _task(.35, True, "Draft 6 posts", "Due Monday", CLARITIA, "Done"),
-                   _task(.5, True, "Pick the menu photos", "Due Tuesday", av("women-65"), "Done"), _task(.65, False, "Check the sign-up form", "Due Wednesday", av("men-46"), "In review", "b"),
-                   _task(.8, False, "Print the table cards", "Due Thursday", av("women-90"), "To do", "x")),
+                   _task(.5, True, "Take the screenshots", "Due Tuesday", av("women-65"), "Done"), _task(.65, False, "Check the sign-up form", "Due Wednesday", av("men-46"), "In review", "b"),
+                   _task(.8, False, "Update the help page", "Due Thursday", av("women-90"), "To do", "x")),
               toast(1.6, f'{CLARITIA}<span><b>Both drafts are ready for you</b><small>Nothing goes out until you approve it</small></span>'))
 
 _won = lambda d, ic, name, n, w: row_(d, f'{ic}<b>{name}</b><span class="rw-m"><i style="--w:{w}%"></i></span><b class="rw-num">{n}</b>', "rw-li--w")
-results = stack(card(at(.1, "<small>Sign-ups from Spring menu</small><b>214</b><em>in 14 days</em>", "rw-big"),
-                     _won(.5, ICON["mail"], "The menu is here", 96, 96), _won(.65, lg("instagram.svg"), "Teaser", 58, 58), _won(.8, lg("linkedin.svg"), "The story", 37, 37), _won(.95, ICON["mail"], "First look", 23, 23)),
+results = stack(card(at(.1, "<small>Sign-ups from Spring release</small><b>214</b><em>in 14 days</em>", "rw-big"),
+                     _won(.5, ICON["mail"], "Timelines is here", 96, 96), _won(.65, lg("instagram.svg"), "Teaser", 58, 58), _won(.8, lg("linkedin.svg"), "The story", 37, 37), _won(.95, ICON["mail"], "First look", 23, 23)),
                 toast(2, ICON["spark"] + "<span><b>The launch day email won the most sign-ups</b><small>Want to send it again to people who missed it?</small></span>"))
 
 # ---------- Social ----------
@@ -60,19 +60,19 @@ month = stack(card(bar("March", tag("16 posts")), '<div class="rw-month">' + "".
               toast(2.2, ICON["cal"] + "<span><b>March is full</b><small>Each post goes out when your followers are online</small></span>"))
 
 # ---------- Forms ----------
-landing = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:38">A page for our tasting night on March 12</span>', "rw-c rw-line"),
-                card(f'<p class="rw-url"><i></i><i></i><i></i><span>northwind.example/tasting</span></p>{at(1.2, pic("cafe-desserts"), "rw-heroimg")}',
-                     f'<div class="rw-land">{at(1.4, "<h4>Taste the spring menu first</h4><p>One evening, five courses and 20 seats.</p>")}{at(1.7, field("Your email", "jamie@example.com") + "<span class=rw-go>Save my seat</span>", "rw-inline")}</div>'))
+landing = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:44">A page for our planning workshop on March 12</span>', "rw-c rw-line"),
+                card(f'<p class="rw-url"><i></i><i></i><i></i><span>northwind.example/workshop</span></p>{at(1.2, pic("nw-board"), "rw-heroimg")}',
+                     f'<div class="rw-land">{at(1.4, "<h4>Plan your quarter in one hour</h4><p>Live online, with 40 seats and a template to keep.</p>")}{at(1.7, field("Your email", "jamie@example.com") + "<span class=rw-go>Save my seat</span>", "rw-inline")}</div>'))
 
 # ---------- Claritia AI ----------
 _note = lambda d, ic, h, t, who: at(d, f"<p>{ic}<b>{h}</b></p><span>{t}</span><small>{who}</small>", "rw-c rw-note")
 notes = stack(card(bar("Notes", tag("Saved")), cls="rw-card--bar"),
-              _note(.3, ICON["pen"], "How we sound", "Warm and short. We say “bag”, never “unit”, and we don’t shout.", "Learned from your website"),
-              _note(.6, ICON["users"], "Who we write for", "People who brew at home, mostly before work. They like knowing where a coffee comes from.", "Edited by Maya"),
-              _note(.9, ICON["flag"], "This spring", "Fill the tasting on March 12 and win back regulars who went quiet.", "Added from your chat"))
-confirm = stack(at(.1, "Send the spring email to our regulars.", "rw-c rw-bub"),
+              _note(.3, ICON["pen"], "How we sound", "Warm and short. We say “plan”, never “solution”, and we don’t shout.", "Learned from your website"),
+              _note(.6, ICON["users"], "Who we write for", "Team leads who run projects next to their real job. They like things that take five minutes.", "Edited by Maya"),
+              _note(.9, ICON["flag"], "This spring", "Fill the workshop on March 12 and help trial users invite their team.", "Added from your chat"))
+confirm = stack(at(.1, "Send the Timelines email to our free users.", "rw-c rw-bub"),
                 card(f'<div class="rw-ask2">{CLARITIA}<span><b>Send this email?</b><small>I’ll wait for your yes.</small></span></div>',
-                     at(.9, "<small>Subject</small><b>The menu is here</b>", "rw-kv"), at(1.05, "<small>Goes to</small><b>Regulars, 2,410 people</b>", "rw-kv"), at(1.2, "<small>When</small><b>Thursday at 9:00</b>", "rw-kv"),
+                     at(.9, "<small>Subject</small><b>Timelines is here</b>", "rw-kv"), at(1.05, "<small>Goes to</small><b>Free plan, 2,410 people</b>", "rw-kv"), at(1.2, "<small>When</small><b>Thursday at 9:00</b>", "rw-kv"),
                      at(1.5, "<span class='rw-go'>Approve and schedule</span><span class='rw-no'>Change something</span>", "rw-btns")))
 
 
@@ -83,11 +83,11 @@ def _agent(logo, name, me, tool, say, body):
 
 
 _a = lambda *cells: '<p>' + "".join(f"<span>{c}</span>" for c in cells) + "</p>"
-in_claude = _agent("claude.svg", "Claude", "Write an email about our spring menu.", "Used Claritia to write an email", "Your draft is ready. Would you like a test in your inbox?",
-                   _a("<b>Subject</b>", "The menu is here") + _a("<b>Button</b>", "Save my seat") + _a("<b>Brand</b>", "Your colors and voice") + _a("<b>Status</b>", "Draft"))
-in_gpt = _agent("openai.svg", "ChatGPT", "Make a sign-up form for our tasting night.", "Used Claritia to build a form", "Your form is live. Want me to change anything?",
+in_claude = _agent("claude.svg", "Claude", "Write an email about our Timelines launch.", "Used Claritia to write an email", "Your draft is ready. Would you like a test in your inbox?",
+                   _a("<b>Subject</b>", "Timelines is here") + _a("<b>Button</b>", "Try Timelines") + _a("<b>Brand</b>", "Your colors and voice") + _a("<b>Status</b>", "Draft"))
+in_gpt = _agent("openai.svg", "ChatGPT", "Make a sign-up form for our planning workshop.", "Used Claritia to build a form", "Your form is live. Want me to change anything?",
                 '<div class="rw-mini"><b>Save your seat</b>' + field("Name", "Jamie Lee") + field("Email", "jamie@example.com") + '<span class="rw-go">Save my seat</span></div>')
-in_cursor = _agent("cursor.svg", "Cursor", "How did Tuesday’s email do?", "Used Claritia to read results", "It beat your last three. Most clicks went to the tasting link.",
+in_cursor = _agent("cursor.svg", "Cursor", "How did Tuesday’s email do?", "Used Claritia to read results", "It beat your last three. Most clicks went to the workshop link.",
                    _a("<b>Delivered</b>", "2,391") + _a("<b>Clicked</b>", "4.6%") + _a("<b>Signed up</b>", "96") + _a("<b>Top link</b>", "Save my seat"))
 
 # ---------- Every window: small label, headline, words, drawing, name for its styles ----------

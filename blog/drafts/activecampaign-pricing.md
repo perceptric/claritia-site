@@ -316,7 +316,7 @@ At 1,000 contacts, Claritia costs $10 more. At the larger sizes it costs less: e
 
 Claritia's price is the Growth plan up to 10,000 contacts, Pro at 25,000 and Scale at 50,000, plus extra email packs where they're needed. All three plans include AI writing, forms, landing pages, social posts for at least five accounts and unlimited teammates, so both owners of the bike company could log in. Landing pages start from a sentence. This one was made for a restaurant's tasting night, and a page for a bike route would work the same way:
 
-![A landing page in Claritia, built from one sentence about a tasting night](/assets/blog/ui/ui-forms-landing-page.webp)
+![A landing page in Claritia, built from one sentence about a planning workshop](/assets/blog/ui/ui-forms-landing-page.webp)
 
 Automations are called workflows in Claritia. A workflow starts when something happens, waits as long as you choose, and sends the next email:
 

@@ -137,7 +137,7 @@ A form can only collect orders from people who come to it. In January, when fewe
 
 [Claritia](/) is our own product, and it's made for the whole task. The owner types one line, such as "Valentine's cakes for past customers," and it prepares a small campaign with a few emails, some posts and an order form. She reads each piece and changes what she doesn't like, and nothing goes out until she approves it. When someone orders, a confirmation is sent, and a reminder can follow later.
 
-![A tasting event page with an email sign-up, made in Claritia from one sentence](/assets/blog/ui/ui-forms-landing-page.webp)
+![An online workshop page with an email sign-up, made in Claritia from one sentence](/assets/blog/ui/ui-forms-landing-page.webp)
 
 The Growth plan costs $59 a month, or $47 on yearly billing. It includes 10,000 emails and 2,500 form answers a month, five social accounts and unlimited teammates.
 

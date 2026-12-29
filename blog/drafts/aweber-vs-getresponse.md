@@ -165,7 +165,7 @@ AWeber and GetResponse both give you good tools for sending. What they leave to 
 
 [Claritia](/platform/campaigns) is our own product, and it starts with that step. You describe the goal, such as "Fill our March pasta class", and it plans the emails and social posts, writes them, and makes a sign-up page to match. You see everything on one calendar, change what you like, and approve each piece before it goes out.
 
-![A sign-up page for a tasting night, made in Claritia from one line](/assets/blog/ui/ui-forms-landing-page.webp)
+![A sign-up page for a planning workshop, made in Claritia from one line](/assets/blog/ui/ui-forms-landing-page.webp)
 
 Claritia charges for the emails you send, and never for contacts or teammates. If the school writes to its 2,500 people four times a month, it costs $59 a month. For 10,000 people it would be $104. Both prices are billed monthly.
 

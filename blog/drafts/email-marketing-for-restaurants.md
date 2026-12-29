@@ -275,7 +275,7 @@ One email a week to 1,600 people is about 6,400 a month, which fits in either on
 
 You give it the sentence about the chicken, and it writes the email and a post for each network. You fix whatever doesn't sound like you, and nothing goes out until an owner says yes. It'll do bigger things as well, like a week for a new spring menu:
 
-![A week in Claritia for a spring menu, with a tasting sign-up, three emails and posts for four networks](/assets/blog/ui/ui-campaigns-calendar.webp)
+![A week in Claritia for a spring release, with a workshop sign-up, three emails and posts for four networks](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 It doesn't take table bookings, so your button goes to the booking page you already have. It doesn't post to Google, so that one's by hand. And there's no automatic birthday email. You'd save a group for each month and send it yourself.
 

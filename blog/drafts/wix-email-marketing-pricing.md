@@ -146,7 +146,7 @@ It fits less well in two situations. The first is a growing list. Once you write
 
 [Claritia](/platform/email), our agentic marketing platform, is made for the second situation. You type what you're announcing, and it drafts the email together with posts for Instagram, Facebook, LinkedIn and X. You change what you like, and nothing goes out until you approve it. If the yoga teacher were opening a second studio, she could plan the emails, the posts and the sign-up form for the first class as one campaign.
 
-![An email drafted in Claritia for a coffee brand, with a chat beside it for asking for changes](/assets/blog/ui/ui-email-write.webp)
+![An email drafted in Claritia for a software company, with a chat beside it for asking for changes](/assets/blog/ui/ui-email-write.webp)
 
 For her two class updates a month, it would be more than she needs. The Free plan stops at 500 emails a month, so she would need Growth. It costs $59 a month, and 680 emails would use a small part of it. It makes sense only if you'd use the posts, the forms and the planning as well as the newsletter.
 

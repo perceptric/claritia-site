@@ -80,7 +80,7 @@ You then read the drafts, change what you want and approve them. Nothing goes ou
 
 You can also hand parts of a campaign to other people. One person might check the email while another picks a screenshot for LinkedIn, and both can log in at no extra cost on a paid plan.
 
-![A task list in Claritia for a spring menu, with three of five jobs done and two waiting for people](/assets/blog/ui/ui-campaigns-team.webp)
+![A task list in Claritia for a spring release, with three of five jobs done and two waiting for people](/assets/blog/ui/ui-campaigns-team.webp)
 
 Because it includes social posts and forms, Claritia is priced above the plain newsletter tools here. If you only send a weekly email, you'd be paying for a lot you won't use.
 

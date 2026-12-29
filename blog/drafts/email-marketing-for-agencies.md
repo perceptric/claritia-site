@@ -267,7 +267,7 @@ It depends on what else you do for your clients. These are monthly prices from e
 
 **Claritia** is [for agencies](/solutions/agencies) that spend most of the week writing. It reads a client's website and remembers how they sound, so you can type "two emails for the time-tracking app, one on calendar sync and one on whether contractors need a seat," and start from drafts in that company's voice. It'll do the posts and the form for the same news. Its saved notes on a brand look like this:
 
-![Claritia's saved notes about how a coffee brand sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
+![Claritia's saved notes about how a software company sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
 
 Each client gets their own workspace, with their own brand, people and sending domain, and you can invite the client in for nothing. Nothing goes out until an owner of the workspace has said yes.
 

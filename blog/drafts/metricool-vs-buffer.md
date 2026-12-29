@@ -166,7 +166,7 @@ Both of these tools are made for social media. That becomes a limit when a post 
 
 [Claritia](/) is our own product, and it prepares the whole launch from one request. It writes the posts and the email, builds the sign-up form and places everything on a calendar by date. You approve each piece before it goes anywhere.
 
-![A restaurant's launch week in Claritia, mixing emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
+![One launch week in Claritia, mixing emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 The Growth plan costs $47 a month billed yearly, and that includes five social accounts, 10,000 emails and unlimited people.
 

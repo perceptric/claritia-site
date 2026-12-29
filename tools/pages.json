@@ -492,12 +492,12 @@
         "tag:Live"
        ],
        [
-        "icon:mail|How we roast your coffee",
+        "icon:mail|Your first plan in ten minutes",
         "Day 2",
         "tag:Live"
        ],
        [
-        "icon:mail|15% off your first bag",
+        "icon:mail|15% off your first year",
         "Day 7",
         "tag:Live"
        ]
@@ -617,7 +617,7 @@
      ]
     ],
     "anim": "email",
-    "anim_alt": "A one-line request becomes a three-email welcome flow for a coffee brand, then goes live.",
+    "anim_alt": "A one-line request becomes a three-email welcome flow for a software company, then goes live.",
     "also_h": [
      "Everything you need",
      "to grow with email"

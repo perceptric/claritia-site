@@ -5,18 +5,18 @@ sample data."""
 import solution_art
 
 HOME = dict(
-    brand="Northwind Coffee", color="#7a4a22", serif=True, order="CESFR",
+    brand="Northwind", color="#6a4df4", order="CESFR",
     C=("Describe your campaign.", "Claritia gives you a full timeline, with blog posts, email workflows and social posts for you to approve.",
-       "Our January roast is back on the 12th. Fill the tasting on the 14th too.", "January roast", [("1/5", "blog", "How we roast in small batches"), ("1/8", "page", "Coffee tasting, January 14"), ("1/12", "mail", "The January roast is here"), ("1/13", "ig", "Orange peel. Dark chocolate."), ("1/15", "flow", "After the tasting: your first bag")]),
+       "Timelines launches on January 12. Fill the workshop on the 14th too.", "Timelines launch", [("1/5", "blog", "Why project plans slip"), ("1/8", "page", "Planning workshop, January 14"), ("1/12", "mail", "Timelines is here"), ("1/13", "ig", "Every date. One page."), ("1/15", "flow", "After the workshop: your first plan")]),
     E=("Tia designs all your emails in the exact style of your brand,", "then decides which one goes out and at what time, with the conditional logic built in.",
-       "w-cappuccino", "The January roast is here", "Orange peel, dark chocolate and a slow roast. We only make it once a year.", "Save me a bag",
-       ("form", "Joined the tasting", "January 14, 6 PM"), ("Your seat is saved", "Right away"), "Drinks espresso?", ("Grind it finer than you think", "Jan 15"), ("A slow pour for Sunday", "Jan 15")),
+       "w-nw-timeline", "Timelines is here", "See every date in your project on one page. Move one and the rest move with it.", "Try Timelines",
+       ("form", "Joined the workshop", "January 14, 6 PM"), ("Your seat is saved", "Right away"), "On the free plan?", ("Bring your team along", "Jan 15"), ("Five plans worth copying", "Jan 15")),
     S=("Tia also writes and posts on all of your social media channels,", "with different words for each one, at the hour your followers are there.",
-       "w-cafe-desserts", [("ig", "Orange peel. Dark chocolate. Friday.", "Tue 12:30"), ("li", "Nine winters ago we roasted this in a garage.", "Wed 9:00"), ("x", "The January roast is back. Set an alarm.", "Wed 10:15")]),
+       "w-nw-phone", [("ig", "Every date. One page. Friday.", "Tue 12:30"), ("li", "Our first roadmap was a wall of sticky notes.", "Wed 9:00"), ("x", "Timelines is live. Bring your messiest project.", "Wed 10:15")]),
     F=("Describe how you want your form to look, or bring one you designed in ChatGPT.", "Claritia builds it and hosts it for you.",
-       "tasting-form.html", "Save your seat", [("Name", "Jamie Lee"), ("Email", "jamie@example.com"), ("How do you brew?", "Espresso")], "Save my seat", "northwindcoffee.com/tasting", "chatgpt"),
+       "workshop-form.html", "Save your seat", [("Name", "Jamie Lee"), ("Email", "jamie@example.com"), ("How do you plan today?", "Spreadsheet")], "Save my seat", "northwind.example/workshop", "chatgpt"),
     R=("Finally, Tia reads the results and builds you insight-rich reports", "on all of your marketing, with what to do next at the top.",
-       "The tasting filled up in two days, mostly from the email. Do it again in February, and post the garage story first.", [("Sign-ups", "214"), ("Tasting seats", "40")], [("mail", "The January roast", 128), ("li", "The garage story", 61), ("ig", "Orange peel", 25)]),
+       "The workshop filled up in two days, mostly from the email. Do it again in February, and post the sticky note story first.", [("Sign-ups", "214"), ("Workshop seats", "40")], [("mail", "Timelines is here", 128), ("li", "The sticky note story", 61), ("ig", "Every date", 25)]),
 )
 HUES = {"C": 340, "E": 70, "S": 250, "F": 160, "R": 200}
 

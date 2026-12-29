@@ -158,7 +158,7 @@ A good feed makes people interested, but a follower who likes a photo hasn't bou
 
 You describe the launch in one sentence. Claritia then writes a version of the post for each network, drafts the email and makes the form, and all of it waits for your approval:
 
-![A coffee brand's announcement, rewritten by Claritia for four networks](/assets/blog/ui/ui-social-posts.webp)
+![A software company's announcement, rewritten by Claritia for four networks](/assets/blog/ui/ui-social-posts.webp)
 
 The Growth plan costs $47 a month on yearly billing, which is about $10 more than Later's Growth plan. It includes 10,000 emails a month and five social accounts, and it doesn't charge for people.
 

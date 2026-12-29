@@ -238,7 +238,7 @@ Before you share it, show it to one person who doesn't know what it's about. Giv
 
 In Claritia, you describe the page in a sentence, for example "a page for our dashboard course on October 7 and 8, 8 places, $240," and it writes the page [with the form built in](/platform/forms), in the colors and tone it has learned from your website. It can draft the confirmation email, the newsletter and the posts that lead to the page at the same time, so they all say the same thing. You read everything, change what you like, and nothing is sent or posted until you approve it.
 
-![A landing page for a tasting night in Claritia, made from one line of text, with an email box and a button](/assets/blog/ui/ui-forms-landing-page.webp)
+![A landing page for a planning workshop in Claritia, made from one line of text, with an email box and a button](/assets/blog/ui/ui-forms-landing-page.webp)
 
 It isn't a website builder, so it won't replace your site. It can't test two versions of a page against each other today either, and if that's what you need, a landing page tool is the better choice. The Free plan takes 100 form answers and sends 500 emails a month, with a Claritia badge on the form, and it can't take payments. After that, it starts at $59 a month. For one page and nothing else, use the tool you already have.
 

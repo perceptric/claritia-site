@@ -462,7 +462,7 @@ That also keeps you honest. You can't look up "212 people before lunch on Thursd
 
 [Claritia](/platform/social) helps with the writing and the scheduling. You give it one idea in plain words, such as "the clocks change tonight, check any job that runs between 1 and 3, moving it to 4 is enough," and it writes a version for Facebook, Instagram, LinkedIn and X in your tone. You fix what isn't right and approve it, and it goes out when you choose. Nothing is posted without your yes.
 
-![Four social posts written in Claritia from one sentence about a holiday blend](/assets/blog/ui/ui-social-posts.webp)
+![Four social posts written in Claritia from one sentence about a new feature](/assets/blog/ui/ui-social-posts.webp)
 
 What it can't do is find the red glove. The photo and the funny detail have to come from you. It doesn't post to TikTok, YouTube, Pinterest or Threads either. The Free plan covers one social account. After that it costs [$59 a month](/pricing), and that includes emails and forms, so if you only want to schedule a few posts, one of the [free or cheap social media tools](/blog/best-cheap-social-media-management-tools) is a better place to start.
 

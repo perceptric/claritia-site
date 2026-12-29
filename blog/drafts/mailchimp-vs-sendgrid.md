@@ -137,7 +137,7 @@ With two email tools, you have two designs to keep the same, two sets of contact
 
 [Claritia](/) puts the two jobs in one place. You make the newsletter and the receipt in the same tool with the same design, and your website sends the receipt through the API. You can ask for a draft in a sentence and edit the result, and nothing in a campaign is sent until you approve it.
 
-![Claritia drafting a coffee brand's announcement email from a short request](/assets/blog/ui/ui-email-write.webp)
+![Claritia drafting a software company's announcement email from a short request](/assets/blog/ui/ui-email-write.webp)
 
 The price depends on how many emails go out in total. Teammates don't cost extra on a paid plan, and the plan also covers [social posts](/platform/social) and sign-up forms, which many small businesses pay for separately. The pottery studio would pay $59 a month for up to 10,000 emails, and its newsletter and confirmations together stay well under that.
 

@@ -166,7 +166,7 @@ The answer changes when you sell something else and the newsletter helps you sel
 
 Claritia is made for that second case. You describe what's coming up in one line. It drafts the emails, a form and a post for each of your LinkedIn, Instagram, X and Facebook accounts, and nothing goes out until you've approved it:
 
-![Posts for LinkedIn, Instagram, Facebook and X written in Claritia from one line about a coffee launch](/assets/blog/ui/ui-social-posts.webp)
+![Posts for LinkedIn, Instagram, Facebook and X written in Claritia from one line about a feature launch](/assets/blog/ui/ui-social-posts.webp)
 
 It has no paid subscriptions and no ad network, and its free plan covers one person and only 500 emails a month. If you need paid readers, ads or a free plan with room to grow, beehiiv is the better choice.
 

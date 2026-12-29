@@ -135,7 +135,7 @@ Claritia is our own agentic marketing platform. It works the way Brevo does, wit
 
 Consider what a tasting night at the wine bar needs. The newsletter announces it, but the bar also needs a sign-up form, an Instagram post or two, and a reminder before the evening. With Brevo or SendGrid, someone still has to plan the evening's promotion and write each piece. With Claritia, you describe the night, and it plans and writes all of them for you to check. The ticket email goes out through the API, with the same logo and colors.
 
-![A tasting night campaign in Claritia, from the sign-up form to the last reminder](/assets/blog/ui/ui-campaigns-calendar.webp)
+![A product launch campaign in Claritia, from the sign-up form to the last reminder](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 Everyone on staff can have a login at no extra cost on any paid plan. The price rises in small steps up to 100,000 emails, which cost $249 a month. After that there's a jump, as there is with Brevo, and 150,000 emails cost $499.
 

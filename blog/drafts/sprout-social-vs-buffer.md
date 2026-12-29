@@ -153,7 +153,7 @@ For some teams, the count shows something else: customers aren't asking many que
 
 [Claritia](/) is our own product, and this is what we built it for. It's an agentic marketing platform for email, social posts, forms and campaigns. The events manager could type "author evening on the 14th, 40 seats" and get drafts of the posts, the invitation email and a page where people save a seat. They're planned together on one calendar, and the owner approves each one before it goes out.
 
-![A page for a tasting night, written from one sentence in Claritia, with a box to save a seat](/assets/blog/ui/ui-forms-landing-page.webp)
+![A page for a planning workshop, written from one sentence in Claritia, with a box to save a seat](/assets/blog/ui/ui-forms-landing-page.webp)
 
 The price is $47 a month on yearly billing. It includes five social accounts and 10,000 emails a month, and all three people can log in.
 

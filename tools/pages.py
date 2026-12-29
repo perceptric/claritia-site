@@ -28,7 +28,7 @@ ROOT = shell.ROOT
 SECTIONS = [("platform", "pages.json", "Platform"), ("solutions", "solutions.json", "Solutions"), ("compare", "compare.json", "Compare")]
 DATA = {folder: json.loads((ROOT / "tools" / src).read_text()) for folder, src, _ in SECTIONS}
 CSS = ('<link rel="stylesheet" href="/assets/sample.css?v=22">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=9">\n' + app_ui.CSS +
-       '<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n'
+       '<link rel="stylesheet" href="/assets/pages.css?v=14">\n<link rel="stylesheet" href="/assets/ui-art.css?v=10">\n'
        f'<link rel="stylesheet" href="/assets/recook/workspace.css?v={shell.RC_V}">\n')
 JS = '<script src="/assets/sample.js?v=12" defer></script>\n'
 i, lg, tag = sample.i, sample.lg, sample.tag
@@ -73,7 +73,7 @@ def shot(p: dict) -> str:
     return sample.win(esc(p["crumb"]), esc(p["ask"]), p["tools"], esc(p["say"]), body, by="claude" if p["slug"] == "mcp" else "tia")
 
 
-ANIM_V = 4
+ANIM_V = 5
 
 
 def anim(p: dict) -> str:

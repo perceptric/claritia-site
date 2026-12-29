@@ -90,7 +90,7 @@ if (mode === "tools") {
       await page.close();
     }));
     // Cards from /products/forms, by their title
-    const CARDS = { "Share": "forms-share", "Read from acme.com": "forms-read-from-acme-com", "Catering quote": "forms-catering-quote" };
+    const CARDS = { "Share": "forms-share", "Read from acme.com": "forms-read-from-acme-com", "Team plan quote": "forms-plan-quote" };
     const forms = await ctx.newPage();
     await forms.goto(`http://localhost:${port}/products/forms/index.html`, { waitUntil: "load" });
     await clean(forms);

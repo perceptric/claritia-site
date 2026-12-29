@@ -228,8 +228,8 @@ TOOLS = {
             ("Get paid", "Payments go to your Stripe account and show on each fill."),
         ],
         "vis": lambda: f"""<div class="ix-panel">
-        <div class="ix-panel__head"><img src="/assets/logos/stripe.svg" alt="" width="22" height="22"><b>Catering quote</b></div>
-        <div class="ix-rows">{row("40 guests, buffet", val("$1,520"))}{row("Open bar", val("$480"))}</div>
+        <div class="ix-panel__head"><img src="/assets/logos/stripe.svg" alt="" width="22" height="22"><b>Team plan quote</b></div>
+        <div class="ix-rows">{row("Team plan, 38 people", val("$1,520"))}{row("Onboarding", val("$480"))}</div>
         <div class="ix-total"><span>Total</span><b>$2,000</b></div>
         <div class="ix-total" style="padding-top:0;border-top:0"><span>Deposit now, 20%</span><b style="font-size:20px">$400</b></div>
         <div class="ix-pay">Pay $400</div>
@@ -239,7 +239,7 @@ TOOLS = {
             ("Who holds the money?", "You do. People pay your own Stripe account directly, and Stripe's fees are yours."),
             ("Can I take a deposit?", "Yes. Charge the full amount or a part of it, like 20% now."),
         ],
-        "tpls": ["food-catering-calculator", "general-invoice-payment", "food-custom-cake-order"],
+        "tpls": ["saas-custom-integration-quote", "general-invoice-payment", "saas-annual-billing-savings-calculator"],
     },
 }
 FIRST = ["hubspot", "salesforce", "slack", "webflow", "stripe"]

@@ -177,7 +177,7 @@ Whatever customers keep asking your support team. If "can I block out my Fridays
 
 Claritia is an AI marketing platform for emails, social posts and forms. You tell it what you want to say, and its AI writes the email in your voice with a subject line and two versions to choose from. You edit it, and nothing goes out until you approve it. It can also send welcome emails and other automatic ones, and make the sign-up form.
 
-![An announcement email for a coffee company being written in Claritia, with the request on the left and the finished email on the right](/assets/blog/ui/ui-email-write.webp)
+![An announcement email for a software company being written in Claritia, with the request on the left and the finished email on the right](/assets/blog/ui/ui-email-write.webp)
 
 It's $59 a month for 10,000 emails, with no limit on contacts, after a 14-day trial with no card. The Free plan is for one person and 500 emails a month. If you have forty subscribers and want to see whether you enjoy this, that's enough, and so are the free tools above. You can bring your list over later. More about it is on [the email page](/platform/email).
 

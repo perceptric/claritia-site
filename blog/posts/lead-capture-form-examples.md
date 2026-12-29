@@ -298,7 +298,7 @@ A calculator answers "Roughly what will this cost me?" before the visitor has to
 
 This form multiplies the number of people by $52, adds a fixed price for an extra and works out a 20% deposit:
 
-![A Claritia catering quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
+![A Claritia plan quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
 For 40 people, the total is $2,560. If the customer changes the count to 90, the price per person adds up to $4,680, and the total with the extra is $5,160. They see that before anyone spends time on a call.
 
@@ -427,7 +427,7 @@ Bots fill in public forms, and then you have to sort the real leads from the jun
 
 This is what comes back from one sentence about an event sign-up. You ask for changes in the same chat:
 
-![Claritia building a tasting sign-up form from one sentence, then adding a phone number on request](/assets/blog/ui/ui-forms-build.webp)
+![Claritia building a workshop sign-up form from one sentence, then adding a phone number on request](/assets/blog/ui/ui-forms-build.webp)
 
 It also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out. What you get depends on the plan:
 

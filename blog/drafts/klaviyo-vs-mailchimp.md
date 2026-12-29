@@ -226,7 +226,7 @@ In Claritia, you type one line, such as "Launch our holiday blend to past custom
 
 Here is a launch email for a holiday blend, with the request on the left and the draft on the right:
 
-![A holiday blend email in Claritia, drafted from a one-line request](/assets/blog/ui/ui-email-write.webp)
+![A feature announcement email in Claritia, drafted from a one-line request](/assets/blog/ui/ui-email-write.webp)
 
 The posts are worded for each network, so you don't paste the same text everywhere. For the roastery, the finished week could look like this:
 

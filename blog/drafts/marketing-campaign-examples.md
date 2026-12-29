@@ -273,7 +273,7 @@ That one week is a page, three emails, a video post and a screenshot. If the ses
 
 [Claritia](/platform/campaigns) is an AI marketing platform that keeps those pieces together. You write one line, such as "Fill the last nine places in our live setup session next Thursday." It suggests the pieces and the days, puts them on one calendar, and drafts the emails, the posts and the sign-up form. You throw out what you don't need and add what only you know, like which customer would let you show their inbox. Every piece waits there until you say yes to it.
 
-![A spring menu campaign in Claritia, planned over five days with emails, posts and a tasting sign-up](/assets/blog/ui/ui-campaigns-calendar.webp)
+![A spring release campaign in Claritia, planned over five days with emails, posts and a workshop sign-up](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 It posts to LinkedIn, Instagram, X and Facebook, and not to TikTok, so for a regular TikTok habit you'd want the app itself or a tool like Buffer next to it. And the Free plan is small, with 500 emails a month and one social account. After that it's from $59 a month.
 

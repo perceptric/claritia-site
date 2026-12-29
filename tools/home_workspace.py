@@ -16,34 +16,34 @@ bar = lambda title, right="": f'<div class="rw-bar">{MARK}<b>{title}</b><span>{r
 
 def mail(head, text, photo, btn, sel=False):
     h = f'<div class="rw-sel"><i>Heading</i><h4><span class="ty" style="--n:{len(head)}">{head}</span></h4></div>' if sel else f"<h4>{head}</h4>"
-    return f'<p class="rw-mail__b">Northwind Coffee</p>{pic(photo)}{h}<p>{text}</p><span class="rw-mail__go">{btn}</span>'
+    return f'<p class="rw-mail__b">Northwind</p>{pic(photo)}{h}<p>{text}</p><span class="rw-mail__go">{btn}</span>'
 
 
 email_ai = f'''<div class="rw-dots"></div>
-<div class="rw-c rw-chat">{bar("Holiday blend")}
-<div class="rw-chat__b">{at(.2, "Announce our holiday blend. Warm and short, with one photo.", "rw-me")}
+<div class="rw-c rw-chat">{bar("Timelines launch")}
+<div class="rw-chat__b">{at(.2, "Announce our Timelines feature. Warm and short, with one screenshot.", "rw-me")}
 {at(1, "Here are two versions in your voice.", "rw-ai")}
-{at(1.3, icon("sp-check") + "Your colors and logo", "rw-tick")}{at(1.6, icon("sp-check") + "Photo from your library", "rw-tick")}{at(1.9, icon("sp-check") + "Subject line and preview", "rw-tick")}</div>
+{at(1.3, icon("sp-check") + "Your colors and logo", "rw-tick")}{at(1.6, icon("sp-check") + "Screenshot from your library", "rw-tick")}{at(1.9, icon("sp-check") + "Subject line and preview", "rw-tick")}</div>
 <p class="rw-type">Ask for a change<i>{icon("sp-up")}</i></p></div>
-{at(.9, '<p class="rw-lab">Version A</p><div class="rw-mail">' + mail("The holiday blend is back", "Orange peel, dark chocolate and a slow roast. We only make it in December.", "cappuccino", "Save me a bag", True) + "</div>", "rw-art rw-art--a")}
-{at(1.5, '<p class="rw-lab">Version B</p><div class="rw-mail">' + mail("Your winter mornings, sorted", "The holiday blend just came off the roaster. Get yours before it goes.", "cafe-desserts", "Order the blend") + "</div>", "rw-art rw-art--b rw-wide")}
+{at(.9, '<p class="rw-lab">Version A</p><div class="rw-mail">' + mail("Every date, on one page", "Timelines shows your whole project at a glance. Move one date and the rest move with it.", "nw-timeline", "Try Timelines", True) + "</div>", "rw-art rw-art--a")}
+{at(1.5, '<p class="rw-lab">Version B</p><div class="rw-mail">' + mail("Know who has room this week", "Timelines is live, and it shows you who is free before you hand out the work.", "nw-workload", "See it in your plan") + "</div>", "rw-art rw-art--b rw-wide")}
 {at(2.6, f"<b>Title</b><b>B</b><em>I</em><u>U</u>{icon('sp-link')}{icon('sp-spark')}", "rw-tool")}'''
 
 email_tx = f'''<div class="rw-c rw-code"><p class="rw-code__h"><i></i><i></i><i></i><span>POST /api/v1/emails/send</span></p>
 <pre>{{
-  <b>"email"</b>: <s>"order-receipt"</s>,
+  <b>"email"</b>: <s>"payment-receipt"</s>,
   <b>"to"</b>: <s>"jamie@example.com"</s>,
   <b>"data"</b>: {{
     <b>"name"</b>: <s>"Jamie"</s>,
-    <b>"order_id"</b>: <s>"NW-2041"</s>,
+    <b>"invoice"</b>: <s>"NW-2041"</s>,
     <b>"total"</b>: <s>"$38.00"</s>
   }}
 }}</pre>{at(.8, icon("sp-check") + "Sent", "rw-code__ok")}</div>
-{at(1.1, f'<p class="rw-mail__b">Northwind Coffee</p><h4>Thanks, <mark>Jamie</mark></h4><p>We got order <mark>NW-2041</mark> and it ships tomorrow.</p><p class="rw-sum"><span>Holiday blend, 2 bags</span><b>$32.00</b></p><p class="rw-sum"><span>Shipping</span><b>$6.00</b></p><p class="rw-sum rw-sum--t"><span>Total</span><b><mark>$38.00</mark></b></p><span class="rw-mail__go">Track my order</span>', "rw-mail rw-rcpt")}
+{at(1.1, f'<p class="rw-mail__b">Northwind</p><h4>Thanks, <mark>Jamie</mark></h4><p>We got your payment for invoice <mark>NW-2041</mark>. You’re all set.</p><p class="rw-sum"><span>Team plan, 4 people</span><b>$32.00</b></p><p class="rw-sum"><span>Guest seats, 2</span><b>$6.00</b></p><p class="rw-sum rw-sum--t"><span>Total</span><b><mark>$38.00</mark></b></p><span class="rw-mail__go">See my invoice</span>', "rw-mail rw-rcpt")}
 <div class="rw-c rw-log">{bar("Logs", tag("Live"))}<div class="rw-rows">
-{at(1.7, "<span>jamie@example.com</span><span>Order receipt</span>" + tag("Opened"), "rw-row")}
+{at(1.7, "<span>jamie@example.com</span><span>Payment receipt</span>" + tag("Opened"), "rw-row")}
 {at(2, "<span>priya@example.com</span><span>Sign-in code</span>" + tag("Delivered"), "rw-row")}
-{at(2.3, "<span>sam@example.com</span><span>Shipping update</span>" + tag("Clicked", "b"), "rw-row")}</div></div>'''
+{at(2.3, "<span>sam@example.com</span><span>Trial reminder</span>" + tag("Clicked", "b"), "rw-row")}</div></div>'''
 
 
 def record(head, rows, cls):
@@ -61,13 +61,13 @@ email_sync = f'''<div class="rw-pair">{record(f'<p class="rw-rec__h">{lg("hubspo
 
 # ---------- Forms ----------
 field = lambda label, text: f'<div class="rw-f"><small>{label}</small><span>{text}</span></div>'
-form_ai = f'''<div class="rw-c rw-app">{bar("Tasting sign-up", tag("Draft", "x"))}<div class="rw-split">
-<div class="rw-chat__b rw-side">{at(.2, "A sign-up form for our coffee tasting. Ask what they brew with.", "rw-me")}
+form_ai = f'''<div class="rw-c rw-app">{bar("Workshop sign-up", tag("Draft", "x"))}<div class="rw-split">
+<div class="rw-chat__b rw-side">{at(.2, "A sign-up form for our planning workshop. Ask how they plan today.", "rw-me")}
 {at(1, "Your form is ready.", "rw-ai")}{at(1.3, icon("sp-check") + "4 questions", "rw-tick")}{at(1.6, icon("sp-check") + "Northwind colors", "rw-tick")}{at(1.9, icon("sp-check") + "Answers go to HubSpot", "rw-tick")}
 {at(2.5, "Add a phone number", "rw-me")}<p class="rw-type">Ask for a change<i>{icon("sp-up")}</i></p></div>
-<div class="rw-form">{at(.9, "<h4>Save your seat</h4><p>Dec 14 at 6 PM, 20 seats</p>")}
+<div class="rw-form">{at(.9, "<h4>Save your seat</h4><p>Dec 14 at 6 PM, 40 seats</p>")}
 {at(1.1, field("Name", "Jamie Lee"))}{at(1.25, field("Email", "jamie@example.com"))}
-{at(1.4, '<div class="rw-f"><small>How do you brew?</small><span class="rw-opts"><b>Pour over</b><b class="is-on">Espresso</b><b>French press</b></span></div>')}
+{at(1.4, '<div class="rw-f"><small>How do you plan today?</small><span class="rw-opts"><b>On paper</b><b class="is-on">Spreadsheet</b><b>An app</b></span></div>')}
 <div class="rw-drop"><div class="rw-f rw-drag"><small>{icon("sp-grid")}Phone</small><span>555 0100</span></div></div>
 {at(1.55, "Save my seat", "rw-go")}</div></div></div>'''
 
@@ -88,20 +88,20 @@ form_flow = f'''<div class="rw-dots"></div><div class="rw-flow">
 
 # ---------- Social ----------
 post = lambda f, net, text, photo, when, d, cls="": at(d, f'<p class="rw-post__h">{lg(f)}<b>{net}</b><small>{when}</small></p><p>{text}</p>{pic(photo) if photo else ""}', f"rw-c rw-post {cls}")
-social_post = f'''<div class="rw-c rw-ask">{icon("sp-spark")}<span><span class="ty" style="--n:34">Our holiday blend is back on Friday</span></span><b>Write posts</b></div>
+social_post = f'''<div class="rw-c rw-ask">{icon("sp-spark")}<span><span class="ty" style="--n:37">Our Timelines feature lands on Friday</span></span><b>Write posts</b></div>
 <div class="rw-posts"><div>
-{post("linkedin.svg", "LinkedIn", "We started roasting this blend in a garage nine winters ago. It's back on Friday, and the recipe hasn't changed.", "cafe-desserts", "Fri 9:00", 1.5)}
-{post("facebook.svg", "Facebook", "Who's been asking about the holiday blend? It lands on Friday, in the shop and online.", "", "Fri 10:00", 2.4)}</div><div>
-{post("instagram.svg", "Instagram", "Orange peel. Dark chocolate. Friday.", "cappuccino", "Fri 12:00", 1.8)}
-{post("x.svg", "X", "The holiday blend is back on Friday. Set an alarm.", "", "Fri 9:15", 2.1)}</div></div>
+{post("linkedin.svg", "LinkedIn", "Our first roadmap was a wall of sticky notes. On Friday, Timelines puts all of yours on one page.", "nw-board", "Fri 9:00", 1.5)}
+{post("facebook.svg", "Facebook", "Who's been asking for a timeline view? It lands on Friday, on every plan.", "", "Fri 10:00", 2.4)}</div><div>
+{post("instagram.svg", "Instagram", "Every date. One page. Friday.", "nw-phone", "Fri 12:00", 1.8)}
+{post("x.svg", "X", "Timelines is live on Friday. Bring your messiest project.", "", "Fri 9:15", 2.1)}</div></div>
 {at(3, icon("sp-check") + "<b>4 posts planned</b>", "rw-c rw-pill")}'''
 
 talk = lambda who, f, name, text, t, on="", d=0: at(d, f'<span class="rw-who">{av(who)}{lg(f)}</span><span><b>{name}</b><small>{text}</small></span><small>{t}</small>', f"rw-talk {on}")
 social_inbox = f'''<div class="rw-c rw-app">{bar("Inbox")}<div class="rw-split rw-split--in"><div class="rw-side rw-list"><p class="rw-tabs"><b>To answer <i>4</i></b><span>Done</span></p>
-{talk("women-26", "instagram.svg", "Sara Ortiz", "Is the holiday blend decaf?", "2m", "is-on", .2)}{talk("men-46", "linkedin.svg", "Dev Patel", "Do you supply offices?", "14m", "", .35)}{talk("women-65", "facebook.svg", "Nina Ross", "Saturday opening hours?", "1h", "", .5)}{talk("men-75", "x.svg", "Omar Haddad", "Best one yet", "3h", "", .65)}</div>
-<div class="rw-thread"><p class="rw-thread__p">{pic("cappuccino")}<span><small>Comment on your post</small><b>Orange peel. Dark chocolate. Friday.</b></span></p>
-{at(.6, av("women-26") + "<span>Is the holiday blend decaf? Asking for my 4 PM self.</span>", "rw-said")}
-{at(1.6, '<span>Hi Sara! There’s a decaf version too, in the green bag.</span>', "rw-said rw-said--me")}
+{talk("women-26", "instagram.svg", "Sara Ortiz", "Does it work on my phone?", "2m", "is-on", .2)}{talk("men-46", "linkedin.svg", "Dev Patel", "Is there a team plan?", "14m", "", .35)}{talk("women-65", "facebook.svg", "Nina Ross", "Can I import a spreadsheet?", "1h", "", .5)}{talk("men-75", "x.svg", "Omar Haddad", "Best one yet", "3h", "", .65)}</div>
+<div class="rw-thread"><p class="rw-thread__p">{pic("nw-phone")}<span><small>Comment on your post</small><b>Every date. One page. Friday.</b></span></p>
+{at(.6, av("women-26") + "<span>Does it work on my phone? Asking for my commute.</span>", "rw-said")}
+{at(1.6, '<span>Hi Sara! Yes, it’s in the phone app from Friday too.</span>', "rw-said rw-said--me")}
 <p class="rw-type">Reply to Sara<i>{icon("sp-send")}</i></p></div></div></div>'''
 
 kpi = lambda k, v, c, d: at(d, f"<small>{k}</small><b>{v}</b><em>{c}</em>", "rw-c rw-kpi")
@@ -109,8 +109,8 @@ social_stats = f'''<div class="rw-kpis">{kpi("Reach", "48.2K", "+18%", .1)}{kpi(
 <div class="rw-c rw-chart"><p class="rw-chart__h"><b>Sign-ups from social</b><small>Last 30 days</small></p>
 <svg viewBox="0 0 600 170" preserveAspectRatio="none" aria-hidden="true"><path class="gr" d="M0 42H600M0 85H600M0 128H600"/><path class="ar" d="M0 146C50 140 70 120 120 124S190 96 240 100 320 70 360 78 440 40 480 48 560 20 600 14V170H0Z"/><path class="ln" d="M0 146C50 140 70 120 120 124S190 96 240 100 320 70 360 78 440 40 480 48 560 20 600 14"/></svg></div>
 <div class="rw-c rw-top"><p class="rw-chart__h"><b>Top posts</b><small>Sign-ups</small></p>
-{at(1, lg("linkedin.svg") + "<b>We started in a garage</b><span class='rw-m'><i style='--w:92%'></i></span><small>84</small>", "rw-row")}
-{at(1.2, lg("instagram.svg") + "<b>Orange peel. Dark chocolate.</b><span class='rw-m'><i style='--w:66%'></i></span><small>61</small>", "rw-row")}
+{at(1, lg("linkedin.svg") + "<b>The sticky note story</b><span class='rw-m'><i style='--w:92%'></i></span><small>84</small>", "rw-row")}
+{at(1.2, lg("instagram.svg") + "<b>Every date. One page.</b><span class='rw-m'><i style='--w:66%'></i></span><small>61</small>", "rw-row")}
 {at(1.4, lg("facebook.svg") + "<b>Who’s been asking?</b><span class='rw-m'><i style='--w:38%'></i></span><small>35</small>", "rw-row")}</div>'''
 
 # ---------- Visitors ----------
@@ -146,7 +146,7 @@ visit_act = f'''<div class="rw-c rw-app rw-app--s">{bar("Visitors", "")}{views("
 PRODUCTS = [
     ("email", "Email", "sp-mail", "/platform/email/", "See Email", [
         ("sp-spark", "Agentic Email", "Say what you want to send. Claritia writes it and designs it in your brand, and you change anything right on the canvas.", email_ai, "ai"),
-        ("sp-bolt", "Transactional Email", "Receipts, sign-in codes and shipping updates. Design them here, then your app sends each one with a single call.", email_tx, "tx"),
+        ("sp-bolt", "Transactional Email", "Receipts, sign-in codes and trial reminders. Design them here, then your app sends each one with a single call.", email_tx, "tx"),
         ("sp-repost", "Sync", "Change a contact in HubSpot or Salesforce and it changes here too. It works the other way as well.", email_sync, "sync"),
     ]),
     ("forms", "Forms", "sp-form", "/platform/forms/", "See Forms", [

@@ -108,7 +108,7 @@ We read prices and limits on each company's own pages on December 22, 2026, and 
 
 You can describe the form you want in a sentence, start from one of 1,000 templates, or drag and drop the fields yourself. The sign-up form in this picture came from one short request, and the phone field was added by asking for it:
 
-![Claritia building a coffee tasting sign-up form from one sentence, with a phone field added on request](/assets/blog/ui/ui-forms-build.webp)
+![Claritia building a workshop sign-up form from one sentence, with a phone field added on request](/assets/blog/ui/ui-forms-build.webp)
 
 Multi-page forms, conditional logic, calculations and file uploads are on every plan, the free one included, and there's no cap on how many forms you make. When the form is done, Claritia drafts an email to go with it and waits for you to approve it. After that, each new sign-up gets something like this without you having to remember:
 

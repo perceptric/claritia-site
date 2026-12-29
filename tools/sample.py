@@ -486,7 +486,7 @@ MAIN = f"""{ICONS}{app_ui.SYMBOLS}
 
 TITLE = "The Agentic Marketing Platform"
 DESC = "One platform for all Email, Social, Forms and Campaigns. Plan, write, post and send every piece from one workspace."
-CSS = '<link rel="stylesheet" href="/assets/sample.css?v=23">\n<link rel="stylesheet" href="/assets/ui-art.css?v=9">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=10">\n' + app_ui.CSS
+CSS = '<link rel="stylesheet" href="/assets/sample.css?v=23">\n<link rel="stylesheet" href="/assets/ui-art.css?v=10">\n<link rel="stylesheet" href="/assets/sample-demo.css?v=10">\n' + app_ui.CSS
 JS = '<script src="/assets/sample.js?v=13" defer></script>\n'
 
 def main() -> None:

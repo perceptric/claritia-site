@@ -91,7 +91,7 @@ Suppose somebody asks for a demo of your field service app on a Sunday evening. 
 
 Rebuilding a Jotform is fairly quick. You describe the form in a sentence, or pick from 1,000 templates, and then check the questions. A Jotform import isn't listed, so expect to do this for each form. Forms can calculate a price and take a deposit through Stripe as well, starting on Growth, as this quote form does:
 
-![A Claritia catering quote form that adds up the cost for 40 guests and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
+![A Claritia plan quote form that adds up the cost for 40 people and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
 The price follows the number of emails you send. A fourth colleague or a fortieth form doesn't change the bill, which is the opposite of how Jotform's limits work.
 

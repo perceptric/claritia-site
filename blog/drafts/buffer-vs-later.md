@@ -182,7 +182,7 @@ Buffer and Later both stop at social media. For some businesses, a post is only 
 
 [Claritia](/) is our own product, and it's made for this situation. It's an agentic marketing platform, which means that you describe what you want to announce and it drafts the pieces. She could type "twelve new coats, on sale Sunday at 10." Claritia would write a post for each network, an email for her list and a page where people can ask to see the coats first. She reads them, changes what she doesn't like and approves them. Nothing is sent before that.
 
-![Claritia writing an announcement email with a photo, a headline and a button](/assets/blog/ui/ui-email-write.webp)
+![Claritia writing an announcement email with a screenshot, a headline and a button](/assets/blog/ui/ui-email-write.webp)
 
 The Growth plan costs $47 a month when billed yearly, so for one person with a few accounts it's more expensive than either Buffer or Later. The price includes five social accounts, 10,000 emails a month and forms. There's a Free plan too, but it holds one social account and 500 emails a month, so it's too small for our seller. If you don't have an email list and don't plan to start one, you'd be paying for something you don't use, and one of the other two is the better choice.
 

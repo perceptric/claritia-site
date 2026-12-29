@@ -155,7 +155,7 @@ Both tools assume that someone has time to run them. In many small shops nobody 
 
 [Claritia](/solutions/ecommerce), our own product, is made for that situation. It writes the first version, and you review it. You could connect Shopify and ask for a warm welcome for first-time customers. Claritia then prepares a short series of emails in your shop's style, and you change what you don't like and approve the rest. After that, the series starts by itself when a new customer orders:
 
-![A welcome series in Claritia that starts with a new Shopify customer](/assets/blog/ui/ui-email-workflow.webp)
+![A welcome series in Claritia that starts with a new customer](/assets/blog/ui/ui-email-workflow.webp)
 
 The Instagram and Facebook posts are made in the same place, and they wait for your approval in the same way. You can connect your store during the free trial, so you can see an email start from a real Shopify order before you pay.
 

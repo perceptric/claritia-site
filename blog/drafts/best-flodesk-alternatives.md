@@ -72,7 +72,7 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 
 It goes further than Flodesk once there's an occasion to promote. Suppose you make presentation software and the beta of a new template editor opens in September. Claritia can turn that into an announcement email, an Instagram post, a sign-up page for testers and a reminder two days before the date. They all appear on one calendar, two people can work on them at the same time, and nothing goes out before someone approves it.
 
-![Claritia drafting a holiday email with a photo, a heading and a button in a coffee brand's style](/assets/blog/ui/ui-email-write.webp)
+![Claritia drafting a feature email with a screenshot, a heading and a button in a software company's style](/assets/blog/ui/ui-email-write.webp)
 
 What you pay depends on how many people use it and how much you send. For a team of two, Growth at $59 a month is less than Flodesk's $99 plan. For one person who only sends a newsletter, it's $13 more than Flodesk from the first day, and the gap widens as the list grows. A weekly email to 10,000 people costs $104.
 

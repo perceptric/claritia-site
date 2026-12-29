@@ -286,7 +286,7 @@ In the giveaway example, the 5,000 newcomers would add nothing to a Claritia bil
 
 Growth also includes social posts for five accounts, forms and landing pages, unlimited teammates, and [campaigns](/platform/campaigns), where you describe a goal in one line and Claritia drafts the pieces in your brand. When you ask for an email, it writes two versions to choose from:
 
-![Claritia writing two versions of a holiday email in a coffee brand's colors](/assets/blog/ui/ui-email-write.webp)
+![Claritia writing two versions of a feature email in a software company's style](/assets/blog/ui/ui-email-write.webp)
 
 The emails, posts and form for a campaign share one calendar, and nothing goes out until you approve it. A spring launch for a new keyboard could look like this:
 

@@ -190,7 +190,7 @@ The comparison changes when you also send email for them. In Claritia, each clie
 
 The way of working is different too. You write down what a client is launching, and Claritia drafts the emails, the posts and the form in that client's voice. A person who has the right to approve has to say yes before anything is sent. Here it has written two versions of an email, so that you can choose between them:
 
-![Two versions of a holiday email written by Claritia in a coffee company's own colors](/assets/blog/ui/ui-email-write.webp)
+![Two versions of a feature email written by Claritia in a software company's own style](/assets/blog/ui/ui-email-write.webp)
 
 There are two limits to check before you consider a switch. The first is the networks: Claritia publishes to LinkedIn, Instagram, X and Facebook only, so a client on TikTok or Google Business would still need another tool. The second is how the price grows. We charge for each client's workspace, so every new client adds a plan, while Sendible lets you fill the empty places for free. If you have a long list of clients, write to hello@tryclaritia.com before you sign up. Our page [for agencies](/solutions/agencies) explains how the workspaces work.
 

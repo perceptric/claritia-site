@@ -158,7 +158,7 @@ Some businesses change form tools because their leads don't turn into customers,
 
 You can also build the form in Claritia itself. It can show one question at a time on a phone, and it includes logic and file uploads. This catering form adds up the price while the customer chooses:
 
-![A catering quote in Claritia that adds up the guests, the bar and a deposit](/assets/blog/ui/ui-forms-catering-quote.webp)
+![A plan quote in Claritia that adds up the seats, the onboarding and a deposit](/assets/blog/ui/ui-forms-plan-quote.webp)
 
 Growth costs $59 a month, or $47 billed yearly, with 2,500 form answers and 10,000 emails a month. There's a 14-day trial, and the Free plan after it stops at 100 answers a month and shows our badge. If you want a free form, Tally is the better choice, and we'd tell you to use it. Claritia makes sense when you'd otherwise pay for a form tool and an email tool separately. You can see the differences side by side on our [Typeform comparison page](/compare/typeform).
 

@@ -292,7 +292,7 @@ Beyond the AI draft, you can show questions based on earlier answers, share the 
 
 This is the builder at work, with a form made from one sentence and then changed with a second one:
 
-![Claritia building a coffee tasting sign-up form from a one-sentence request, with a follow-up request to add a phone number](/assets/blog/ui/ui-forms-build.webp)
+![Claritia building a workshop sign-up form from a one-sentence request, with a follow-up request to add a phone number](/assets/blog/ui/ui-forms-build.webp)
 
 What each part costs:
 

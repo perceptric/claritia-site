@@ -76,7 +76,7 @@ These prices are from December 22, 2026 (Claritia's and Zoho Forms' are from Dec
 
 [Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns under one roof. You can start a form from a sentence, from your own website or from one of 1,000 templates. Then you add the parts you need. The form in this picture works out a price per person, only shows an extra when someone asks for it, and takes a 20% deposit through Stripe:
 
-![A Claritia quote form that prices dinner and an open bar for 40 guests and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
+![A Claritia quote form that prices a team plan and onboarding for 40 people and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
 After the form is sent, a workflow takes over. It can confirm the order, wait until a few days before the workshop, and send a reminder. You can also have it branch, so a live workshop gets different emails from a recorded course. Claritia writes the drafts in your brand's voice, and they need your approval before they can go out:
 

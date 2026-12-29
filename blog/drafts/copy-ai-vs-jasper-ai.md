@@ -154,7 +154,7 @@ Both tools end with a draft, so there is a third option for teams that want to g
 
 The olive oil brand would describe the announcement in one line. Claritia then plans what is needed and writes the emails, the posts and a form where people can say that they're interested in ordering. The pieces share one calendar, so November 9 is a date in the plan and not something to remember. An owner reads and approves each one, and Claritia sends or publishes it at the time you chose. One announcement can become a separate post for each network:
 
-![A holiday post drafted by Claritia for LinkedIn, Instagram, Facebook and X, each with a time](/assets/blog/ui/ui-social-posts.webp)
+![A feature launch post drafted by Claritia for LinkedIn, Instagram, Facebook and X, each with a time](/assets/blog/ui/ui-social-posts.webp)
 
 The Growth plan costs $59 a month, or $47 when billed yearly, with unlimited teammates and 10,000 emails.
 

@@ -116,7 +116,7 @@ def steps() -> None:
     band = f'''<section class="rc-bandwrap" aria-labelledby="band-h"><div class="rc-band">
 <div class="rc-band__t"><h2 id="band-h">No marketing team yet? Start with one sentence.</h2>
 <p>Type what you're launching the way you'd tell a friend. Claritia turns it into a plan, and nothing goes out until you say so.</p>
-<a class="rc-ask" href="https://app.tryclaritia.com/signup"><span class="rc-ask__t" data-asks="Launch our spring menu to past customers|Turn my report into a week of LinkedIn posts|Follow up with everyone who asked for a quote|Fill 40 seats for our March webinar">Launch our spring menu to past customers</span><span class="rc-ask__b">Try it free{icon("sp-arrow")}</span></a></div>
+<a class="rc-ask" href="https://app.tryclaritia.com/signup"><span class="rc-ask__t" data-asks="Launch our new feature to free users|Turn my report into a week of LinkedIn posts|Follow up with everyone who asked for a quote|Fill 40 seats for our March webinar">Launch our new feature to free users</span><span class="rc-ask__b">Try it free{icon("sp-arrow")}</span></a></div>
 <div class="rc-band__p">{photo("band", "Four friends laughing together outside")}</div>
 </div></section>
 '''
