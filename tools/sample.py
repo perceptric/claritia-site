@@ -360,16 +360,16 @@ def bento() -> str:
 
 # ---------- Pricing (from /pricing) ----------
 PLANS = [
-    ("Free trial", "Try all of Claritia for 14 days", 0, 0, ["1,000 emails in the 14 days", "100 AI credits", "250 form submissions", "3 social accounts", "Unlimited teammates"], False),
-    ("Growth", "For small teams that send each week", 49, 39, ["10,000 emails/month", "1,000 AI credits/month", "2,000 form submissions/month", "5 social accounts", "Unlimited teammates"], False),
-    ("Pro", "For teams that send to bigger lists", 149, 119, ["50,000 emails/month", "5,000 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Unlimited teammates"], True),
-    ("Scale", "For teams with large lists", 399, 319, ["200,000 emails/month", "15,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
+    ("Free", "For trying Claritia on your own", 0, 0, ["500 emails/month", "100 AI credits/month", "100 form submissions/month", "1 social account", "1 teammate"], False),
+    ("Growth", "For a small team that sends every week", 59, 47, ["5,000 emails/month", "2,000 AI credits/month", "2,500 form submissions/month", "5 social accounts", "Unlimited teammates"], False),
+    ("Pro", "For a team running campaigns every week", 199, 159, ["20,000 emails/month", "7,500 AI credits/month", "10,000 form submissions/month", "15 social accounts", "Unlimited teammates"], True),
+    ("Scale", "For big lists and a sales team", 499, 399, ["100,000 emails/month", "20,000 AI credits/month", "Unlimited form submissions", "50 social accounts", "Unlimited teammates"], False),
 ]
 
 # What each plan adds on top of the one before it (tools/pricing.py has every feature).
 PLAN_PLUS = [
-    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Connect HubSpot, Slack and your other tools", "Use it from Claude or ChatGPT"]),
-    ("Everything in the trial, plus", ["Your brand on every form", "No Claritia badge on forms", "Redirect people after a form", "Take payments and e-signatures"]),
+    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Connect Slack, Google Sheets and more", "Use it from Claude or ChatGPT"]),
+    ("Everything in Free, plus", ["Leads synced to your CRM", "Your brand on every form", "No Claritia badge on forms", "Take payments and e-signatures"]),
     ("Everything in Growth, plus", ["Emails from your own domain", "Your own link tracking domain", "Inbox health report", "Save half-finished answers"]),
     ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "Chat help"]),
 ]
@@ -389,8 +389,8 @@ def plan_icon(line: str) -> str:
 def pricing() -> str:
     cards = "".join(f"""<div class="sp-plan{" sp-plan--top" if top else ""}">
 {'<span class="sp-plan__top">Most picked</span>' if top else ""}<h3>{name}</h3><p class="sp-plan__for">{who}</p>
-<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>{"/month" if m else "for 14 days"}</span></p>
-<a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">Start free trial</a>
+<p class="sp-plan__price"><b data-m="${m}" data-y="${y}">${m}</b><span>/month</span></p>
+<a class="btn {"btn--primary" if top else "btn--outline"} sp-plan__go" href="{SIGNUP}">{"Start free trial" if m else "Start for free"}</a>
 <ul>{"".join(f'<li><span class="sp-plan__ic sp-plan__ic--{plan_icon(x)}">{i(plan_icon(x))}</span>{x}</li>' for x in lines)}</ul>
 <p class="sp-plan__plus">{plus[0]}</p>
 <ul class="sp-plan__more">{"".join(f'<li>{i("check")}{x}</li>' for x in plus[1])}</ul>
@@ -399,13 +399,13 @@ def pricing() -> str:
 <div class="sp-frame">
 <div class="sp-head sp-head--c">
 <h2 class="sp-h2" id="price-h">Pricing</h2>
-<p class="sp-lead">Every plan has forms, social posts, email and AI, with unlimited teammates. Pick a plan by how many emails you send.</p>
+<p class="sp-lead">Every plan has forms, social posts, email and AI. Paid plans have unlimited teammates.</p>
 <div class="sp-switch" role="group" aria-label="Billing"><button type="button" class="is-on" data-bill="m" aria-pressed="true">Monthly</button><button type="button" data-bill="y" aria-pressed="false">Yearly <em>Save 20%</em></button></div>
 </div>
 <div class="sp-plans">{cards}</div>
 <div class="sp-planx">
 <p><b>Enterprise</b> Custom email volume, custom social accounts and a named account manager. <a href="{DEMO}">Book a demo</a></p>
-<p><b>Extra email packs</b> On any paid plan: +10,000 emails for $10/month, +50,000 for $40/month or +100,000 for $70/month.</p>
+<p><b>Extra email packs</b> 10,000 more for $15 on Growth, $10 on Pro or $7 on Scale.</p>
 </div>
 <p class="sp-more"><a href="/pricing/">Compare every feature, plan by plan{i("arrow")}</a></p>
 </div>
@@ -433,12 +433,12 @@ def blog() -> str:
 
 # ---------- Questions ----------
 FAQ = [
-    ("How is Claritia priced?", "By how many emails you send each month. Growth is $49 a month, or $39 when you pay yearly. Forms, social and unlimited teammates come with every plan. Need more emails? Add a pack from $10 a month."),
+    ("How is Claritia priced?", "Start on the Free plan. Growth is $59 a month, or $47 when you pay yearly. Forms, social, email and AI come with every plan, and paid plans have unlimited teammates."),
     ("Which channels can it post to?", "Email, LinkedIn, Instagram, X and Facebook. Forms and landing pages go on your own site."),
     ("How does Claritia learn my brand?", "Add your website. Claritia reads it and writes down your voice, your colors and who reads you. You can change any of it."),
-    ("Can my whole team use it?", "Yes. Every plan has unlimited teammates, so marketing, sales and your agency can work in one place."),
+    ("Can my whole team use it?", "Yes. Every paid plan has unlimited teammates, so marketing, sales and your agency can work in one place."),
     ("Can I use it from Claude or ChatGPT?", "Yes. Add Claritia as a connector in Claude, ChatGPT or Cursor and use it from the chat you already have open."),
-    ("Is there a free trial?", "Yes. Try all of Claritia free for 14 days, with no card. When the trial ends, your forms keep saving every answer until you pick a plan."),
+    ("Is there a free trial?", "Yes. Try Pro free for 14 days, with no card. When the trial ends, you move to the Free plan and your forms keep working."),
 ]
 
 
