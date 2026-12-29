@@ -22,7 +22,7 @@ This guide covers the 10 forms businesses use most. For each one, you'll see whi
 - High-intent forms, such as demo requests, quotes and consultations, can ask up to seven questions, because the lead wants something specific.
 - Low-intent forms, such as newsletters and content downloads, should have four fields at most.
 - Every form should record the campaign source in hidden fields and end with a clear next step.
-- Each example links to free templates in [Claritia](/), our own product, with logic, hidden fields and follow-up emails on every plan.
+- Each example links to free templates in [Claritia](/), with logic, hidden fields and follow-up emails on every plan.
 
 ## What is a lead capture form?
 
@@ -45,17 +45,17 @@ These five parts belong on almost every form:
 - **A consent line.** Say what you'll do with the details, and ask before adding anyone to a newsletter.
 - **A next step.** Offer a booked call, a download, a price or a clear time when you'll reply.
 
-Beyond those five, the right questions depend on the offer. A small catering company will be our example throughout, and its details are illustrative. It has a newsletter form and a wedding quote form, and they share very little:
+Beyond those five, the right questions depend on the offer. A small hosting company will be our example, and its details are illustrative. It has a newsletter form and a quote form for moving servers, and they share very little:
 
 :::board
-title: Two forms from the same catering company
-columns: Question | Newsletter | Wedding quote
+title: Two forms from the same hosting company
+columns: Question | Newsletter | Migration quote
 Email | +Ask | +Ask
 Name | ~Optional | +Ask
-Event date | Leave out | +Ask
-Number of guests | Leave out | +Ask
-Budget for food | Leave out | +Ask
-pop: search | One visitor is curious | The other has a date and 90 guests
+Moving date | Leave out | +Ask
+Number of servers | Leave out | +Ask
+Monthly budget | Leave out | +Ask
+pop: search | One visitor is curious | The other has a date and 90 servers
 :::
 
 ***Pro tip:** Before you add a question, write down who will read the answer and what they'll do with it. If you can't name anyone, leave it out.*
@@ -91,14 +91,14 @@ Our [demo request template](/templates/category/demo-request) puts the contact d
 
 A quote takes real work to write, and customers know it. They'll answer more questions here than on almost any other form, as long as each one clearly affects the price.
 
-**Who it's for:** agencies, trades, cleaning, catering, moving and other service businesses.
+**Who it's for:** software agencies, IT providers, hosting companies and anyone else who prices each job.
 
 **Fields to ask:**
 
 - Name and email
 - The service they need
-- Project size, such as rooms, guests or square feet
-- Location
+- Project size, such as pages, users or servers
+- Where the work is, or where the system runs today
 - When they need it done
 - Budget range
 
@@ -106,18 +106,18 @@ A quote takes real work to write, and customers know it. They'll answer more que
 
 **Next step:** Send the quote, or book a short call to agree on the details.
 
-This is the catering company's version, filled in by a customer planning a wedding for 90 guests:
+This is the hosting company's version, filled in by a customer who wants to move 90 servers:
 
 :::form
-title: Get a price for your event
+title: Get a price for your move
 text: Seven quick questions, and you'll have a quote by tomorrow evening.
-What are we cooking for? | *Wedding* / Office lunch / Party
+What do you need? | *Move a platform* / Move one app / Rent a test server
 Your name | Priya Shah
 Email | priya@example.com
-How many guests? | 90
-Where is it? | The old boathouse
+How many servers? | 90
+Where are they now? | Our own data center
 What date? | Saturday, September 11
-Budget for food | Under $5k / *$5k to $8k* / Over $8k
+Monthly budget | Under $5k / *$5k to $8k* / Over $8k
 button: Send me a quote
 :::
 
@@ -127,7 +127,7 @@ Start from a [quote request template](/templates/category/quote) and replace the
 
 This form protects your time as well as bringing in leads. It shows you, before you agree to a call, whether you can help.
 
-**Who it's for:** consultants, coaches, lawyers, accountants and agencies.
+**Who it's for:** software consultants, security advisers, agencies and anyone else who sells expertise.
 
 **Fields to ask:**
 
@@ -161,10 +161,10 @@ A newsletter is the smallest thing you can ask someone to agree to, so the form 
 
 **Next step:** Send a welcome email, and add the contact to your email tool, such as Mailchimp or Kit.
 
-"Join our newsletter" doesn't say what people will get or how often. The catering company puts both in the title:
+"Join our newsletter" doesn't say what people will get or how often. The hosting company puts both in the title:
 
 :::form
-title: Seasonal menus and party ideas, once a month
+title: Ways to cut your server bill, once a month
 Email | leo@example.com
 button: Send me the next one
 :::
@@ -188,13 +188,13 @@ People will give a little more for a guide than for a newsletter. Keep it short 
 
 **Next step:** Send them straight to the file, then follow up a day later with one helpful email.
 
-When the catering company offers a guide to office event menus, the role decides what each person hears next:
+When the hosting company offers a guide to lower cloud costs, the role decides what each person hears next:
 
 :::board
-title: Downloads of the office event menu guide
+title: Downloads of the cloud cost guide
 columns: Person | Role | Follow-up
-Noor | #Office manager | +Offer a tasting
-Ben | #Event planner | +Send group prices
+Noor | #CTO | +Offer a cost review
+Ben | #DevOps lead | +Send server prices
 Kai | #Student | ~Newsletter only
 pop: list | One dropdown sorts the list | Two people to contact this week
 :::
@@ -215,7 +215,7 @@ A registration form has two jobs. It saves the person a seat, and it tells you w
 - Which session or date
 - A question they want answered live
 
-**Why these fields:** The session choice puts people on the right list. Their question gives you material for the talk and a natural reason to write to them afterward. If three people ask "How do you feed 90 people on time?", that's the first topic to cover.
+**Why these fields:** The session choice puts people on the right list. Their question gives you material for the talk and a natural reason to write to them afterward. If three people ask "How do you move 90 servers without downtime?", that's the first topic to cover.
 
 **Next step:** Send a confirmation with a calendar invite, then a reminder before you start.
 
@@ -237,15 +237,15 @@ People use this form for everything, including questions that have nothing to do
 
 **Why these fields:** The dropdown is the most useful field here. It keeps support questions away from the sales team and sales leads away from the support queue.
 
-**Next step:** Give each topic one person who answers it, and tell sales leads when they'll hear back. The catering company agreed on this list:
+**Next step:** Give each topic one person who answers it, and tell sales leads when they'll hear back. The hosting company agreed on this list:
 
 :::board
 title: Who answers each kind of message
 columns: Topic | Answered by | Reply time
-#Sales | Ines, events | Same day
-#Support | Theo, bookings | Same day
-#Partnerships | Ines, events | Within a week
-#Something else | Theo, bookings | Within 2 days
+#Sales | Ines, sales | Same day
+#Support | Theo, support | Same day
+#Partnerships | Ines, sales | Within a week
+#Something else | Theo, support | Within 2 days
 pop: users | Every topic has a name | Nothing waits in a shared inbox
 :::
 
@@ -257,7 +257,7 @@ You can borrow the dropdown from our [contact form templates](/templates/categor
 
 Someone who asks for a callback has told you how they'd like to talk. Call when they expect it, and be ready with an answer.
 
-**Who it's for:** insurance, finance, home services and anyone who sells by phone.
+**Who it's for:** phone systems, payment providers, IT support and anyone else who sells by phone.
 
 **Fields to ask:**
 
@@ -284,7 +284,7 @@ If you sell by phone, a [callback request template](/templates/category/callback
 
 A calculator answers "Roughly what will this cost me?" before the visitor has to talk to anyone.
 
-**Who it's for:** businesses whose price depends on a few choices, such as guests, hours, rooms or add-ons.
+**Who it's for:** businesses whose price depends on a few choices, such as seats, usage, hours or add-ons.
 
 **Fields to ask:**
 
@@ -296,11 +296,11 @@ A calculator answers "Roughly what will this cost me?" before the visitor has to
 
 **Next step:** Take a deposit, or book a call to confirm the details.
 
-This catering form multiplies the guests by $52 for a plated dinner, adds the open bar and works out a 20% deposit:
+This form multiplies the number of people by $52, adds a fixed price for an extra and works out a 20% deposit:
 
 ![A Claritia catering quote form that prices options as people answer and takes a deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-For 40 guests, the total is $2,560. If the customer changes the count to 90, dinner alone comes to $4,680, and the total with the bar is $5,160. They see that before anyone spends time on a call.
+For 40 people, the total is $2,560. If the customer changes the count to 90, the price per person adds up to $4,680, and the total with the extra is $5,160. They see that before anyone spends time on a call.
 
 You can build your own from a [calculator template](/templates/category/calculator). Taking payments in Claritia needs a paid plan.
 
@@ -308,7 +308,7 @@ You can build your own from a [calculator template](/templates/category/calculat
 
 A waitlist keeps interest alive when you can't say yes yet. People easily forget they joined, so the message afterward matters as much as the form.
 
-**Who it's for:** new products, sold-out classes and services with a queue.
+**Who it's for:** new products, private betas and services with a queue.
 
 **Fields to ask:**
 
@@ -321,12 +321,12 @@ A waitlist keeps interest alive when you can't say yes yet. People easily forget
 
 **Next step:** Send a confirmation that says what happens next and roughly when.
 
-The catering company is fully booked on June weekends. Its confirmation gives a date, so nobody has to ask:
+The hosting company moves customers at weekends, and June is fully booked. Its confirmation gives a date, so nobody has to ask:
 
 :::email
-from: Your catering company
+from: Your hosting company
 subject: You're on the list for June
-Hi Amara, June is full for now, and you're on our waitlist for Saturday the 12th.
+Hi Amara, our June moves are full for now, and you're on the waitlist for Saturday the 12th.
 If a date opens up, you'll hear from us first. Either way, we'll write to you by April 1.
 pop: cal | A date they can count on | April 1, whatever happens
 :::
@@ -379,7 +379,7 @@ Forms tend to grow over time, because each team adds one more question. Check yo
 
 ### 1. Using the same form everywhere
 
-You end up with a newsletter box that has eight fields, or a demo form with two. If the catering company used its wedding form for the newsletter, it would ask for a guest count from someone who only wants recipes.
+You end up with a newsletter box that has eight fields, or a demo form with two. If the hosting company used its quote form for the newsletter, it would ask for a server count from someone who only wants to read tips.
 
 ### 2. Asking for a phone number you won't call
 
@@ -403,18 +403,18 @@ right: They know what's next
 
 ### 5. Asking questions that don't apply
 
-Someone ordering a weekly office lunch shouldn't have to name an event date. Conditional logic hides a question until an earlier answer calls for it. On the catering quote form, the first question decides what each person sees:
+Someone renting one test server shouldn't have to name a moving date. Conditional logic hides a question until an earlier answer calls for it. On the hosting company's quote form, the first question decides what each person sees:
 
 :::board
 title: What each customer sees on the quote form
-columns: Question | Wedding | Office lunch
-How many guests? | +Shown | +Shown
-Where is it? | +Shown | +Shown
+columns: Question | Move a platform | Rent a test server
+How many servers? | +Shown | +Shown
+Where are they now? | +Shown | Hidden
 What date? | +Shown | Hidden
-Budget for food | +Shown | +Shown
-What time should we deliver? | Hidden | +Shown
-How often? | Hidden | +Shown
-pop: flow | One answer shapes the form | "What are we cooking for?"
+Monthly budget | +Shown | +Shown
+Which operating system? | Hidden | +Shown
+How long do you need it? | Hidden | +Shown
+pop: flow | One answer shapes the form | "What do you need?"
 :::
 
 ### 6. Leaving the form open to spam
@@ -425,7 +425,7 @@ Bots fill in public forms, and then you have to sort the real leads from the jun
 
 [Claritia](/) is our agentic marketing platform for forms, emails, social posts and campaigns. Every example above starts as a free template, so you only change the questions. You can also describe your form in one sentence, or let Claritia read your website and build one.
 
-This is what comes back from one sentence about a coffee tasting. You ask for changes in the same chat:
+This is what comes back from one sentence about an event sign-up. You ask for changes in the same chat:
 
 ![Claritia building a tasting sign-up form from one sentence, then adding a phone number on request](/assets/blog/ui/ui-forms-build.webp)
 

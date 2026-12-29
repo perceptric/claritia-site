@@ -6,7 +6,7 @@ kind: workflow
 date: 2027-01-25
 ---
 
-Buy something from your own store tonight. Use an email address your shop has never seen, pay for it, and then watch the inbox.
+Buy something from your own store tonight. Use an email address your store has never seen, pay for it, and then watch the inbox.
 
 You'll get the receipt. After that, in a lot of small stores, there's nothing for five weeks, and then "20% OFF EVERYTHING" arrives as if the two of you had never met.
 
@@ -22,13 +22,13 @@ Most online stores need seven automatic emails: a welcome, a checkout reminder, 
 - On Shopify, its own email tool is the cheapest place to start.
 :::
 
-Our example is a small shop that sells bird feeders and bird food online. It's made up, and so is Joel, its customer. Two people run it, an order averages $38, and nearly everyone who buys a feeder has the same worry a week later: where are the birds?
+Our example is a small online store that sells filament and starter kits for 3D printers. It's made up, and so is Joel, its customer. Two people run it, an order averages $38, and nearly everyone who buys a starter kit has the same worry a week later: why won't the print stick?
 
 ## What Has to Happen Before You Write Anything
 
 An automatic email needs a trigger, which is just the thing that tells your email tool "now." A filled-in form can be one. So can a paid order.
 
-The catch is that a tool can only react to what it can see. If your email lives in one place and your orders in another, and nothing joins them, you could write the loveliest thank-you in the world and it would sit there. So before the writing, find out which of the seven your setup can send. Here's how it looks in Claritia, our own tool, for a Shopify store and for someone who takes payments with Stripe. Other tools use slightly different names for the same events.
+The catch is that a tool can only react to what it can see. If your email lives in one place and your orders in another, and nothing joins them, you could write the loveliest thank-you in the world and it would sit there. So before the writing, find out which of the seven your setup can send. Here's how it looks in Claritia, for a Shopify store and for someone who takes payments with Stripe. Other tools use slightly different names for the same events.
 
 | Email | Shopify | Stripe only |
 |---|---|---|
@@ -50,28 +50,28 @@ You'll also want to know your real delivery time, door to door. Two of the email
 
 **Hold it if:** they've already bought something. A first-order code that arrives after the first order just annoys people.
 
-Somebody who joins a store's list likes the look of it and doesn't know what to buy. Most welcome emails answer that with a discount. A discount makes the thing cheaper, but Joel still doesn't know which of eleven bags of seed he's supposed to want.
+Somebody who joins a store's list likes the look of it and doesn't know what to buy. Most welcome emails answer that with a discount. A discount makes the thing cheaper, but Joel still doesn't know which of eleven kinds of filament he's supposed to want.
 
-The shop knows, though. People ask them every week. So put that in the email.
+The store knows, though. People ask every week. So put that in the email.
 
 :::copy Welcome email
-Subject: Your 10% code, and the bag to start with
+Subject: Your 10% code, and the spool to start with
 
 Hi Joel,
 
-Here's your 10% off a first order: FIRSTFEEDER
+Here's your 10% off a first order: FIRSTLAYER
 
-If you're new to this, don't start with the big mixed bag. Start with plain sunflower hearts. More kinds of birds eat them than anything else we sell, there are no shells to sweep up, and nothing gets thrown on the ground.
+If you're new to this, don't start with the big mixed box. Start with plain PLA. It's the easiest one to print, it works on nearly every machine we know of, and it doesn't smell of much.
 
-If you don't have a feeder yet, the small tube one is the easiest to clean.
+If you've only just got a printer, the starter kit has a spool, a scraper and a sheet for the print bed.
 
-We write twice a month, usually about what's turning up in gardens right now.
+We write twice a month, usually with one thing to print and the settings we used.
 
 Ruth and Sam
 [See the starter set]
 :::
 
-The code comes first because he was promised one. Then one recommendation, by name, with a reason. For a clothing store it might be what to do when you're between two sizes. For skincare, which one is for dry skin. Whatever you'd say to a person standing in front of you looking lost, say that.
+The code comes first because he was promised one. Then one recommendation, by name, with a reason. For a store that sells headphones, it might be which pair is comfortable with glasses. For smart lights, which bulb works without a hub. Whatever you'd say to a person standing in front of you looking lost, say that.
 
 ## 2. The Checkout Reminder
 
@@ -79,25 +79,25 @@ The code comes first because he was promised one. Then one recommendation, by na
 
 **Hold it if:** they finished the order on their laptop.
 
-"You left something behind!" is what everybody sends. Joel knows. He left it behind on purpose, or the dog needed to go out.
+"You left something behind!" is what everybody sends. Joel knows. He left it behind on purpose, or a meeting started.
 
-You can't tell which, but the page he stopped on is a clue. If people leave when they see the shipping cost, talk about the shipping cost. If they leave before choosing a size, talk about returns.
+You can't tell which, but the page he stopped on is a clue. If people leave when they see the shipping cost, talk about the shipping cost. If they leave before choosing a model, talk about returns.
 
 :::copy Checkout reminder
-Subject: Your sunflower hearts, and why shipping is $7
+Subject: Your filament, and why shipping is $7
 
 Hi Joel,
 
-Your bag of sunflower hearts is still in your cart.
+Your spool of gray PLA is still in your cart.
 
-You stopped at the shipping page, so here's how it works. It's $7 for any order, whether that's one small bag or forty pounds of seed. Seed is heavy, and we decided we'd rather have one price than a complicated table.
+You stopped at the shipping page, so here's how it works. It's $7 for any order, whether that's one small spool or forty pounds of them. Filament is heavy, and we decided we'd rather have one price than a complicated table.
 
 If it was something else, reply to this. Sam reads these every afternoon.
 
 [Finish my order]
 :::
 
-For one small bag, $7 feels steep. Once he knows it stays at $7, it's a reason to add a second one.
+For one small spool, $7 feels steep. Once he knows it stays at $7, it's a reason to add a second one.
 
 And let people reply. Some of them will tell you what really stopped them, which is worth more than the order. If five people in a month ask whether it'll come before Saturday, that answer belongs on your shipping page.
 
@@ -112,7 +112,7 @@ Two practical things. A reminder can only reach people who've typed in their ema
 A new customer has just given money to strangers. The receipt says how much. It doesn't say when it's coming, or what happens if it shows up in pieces.
 
 :::copy Thank-you email
-Subject: Thank you, and when your feeder ships
+Subject: Thank you, and when your kit ships
 
 Hi Joel,
 
@@ -120,14 +120,14 @@ Thank you. There are two of us here, and we still look up when a new name comes 
 
 We pack every morning, and most orders take about three days to arrive.
 
-Now and then a feeder gets cracked on the way. If yours does, send a photo and we'll send you another one. You don't have to send anything back.
+Now and then a spool gets cracked on the way. If yours does, send a photo and we'll send you another one. You don't have to send anything back.
 
-One more thing: when it's up, give it a while. Birds are suspicious of anything new.
+One more thing: don't worry if the first print goes wrong. Nearly everybody's does.
 
 Ruth and Sam
 :::
 
-It feels odd to bring up a broken feeder with someone who's just bought one. But the few people who do open a box of bits will already know what to do, and they'll send a photo where they might have sent a one-star review. Think about whatever goes wrong most often in your own shop, and say it here.
+It feels odd to bring up a cracked spool with someone who's just bought one. But the few people who do open a box of bits will already know what to do, and they'll send a photo where they might have sent a one-star review. Think about whatever goes wrong most often in your own store, and say it here.
 
 There's no button, and no offer. He bought something four minutes ago. Let him enjoy it.
 
@@ -137,27 +137,27 @@ There's no button, and no offer. He bought something four minutes ago. Let him e
 
 **Hold it if:** the package is late.
 
-Nobody buys a second bag of something that's still in the cupboard. That goes for face cream, running gels and paint as much as seed. This email exists to get the thing out of the box while they're still excited about it, and to head off the question you know is coming.
+Nobody buys a second one of something that's still in its box. That goes for smart plugs, webcams and printer labels as much as filament. This email exists to get the thing out of the box while they're still excited about it, and to head off the question you know is coming.
 
 :::copy How-to email
-Subject: No birds yet? That's normal
+Subject: Print won't stick? That's normal
 
 Hi Joel,
 
-Your feeder should be there by now. Three things that help:
+Your kit should be there by now. Three things that help:
 
-Hang it near a bush or a tree. Birds like somewhere to hide while they decide about you.
+Wipe the print bed with rubbing alcohol first. Fingerprints are enough to stop a print from sticking.
 
-Only fill it a third of the way at first. Fresh seed gets eaten, old damp seed doesn't.
+Level the bed again, even if you did it last week. The nozzle should be about a sheet of paper away from it.
 
-Then leave it alone. A week with no visitors is normal, and two isn't unusual. Once one bird finds it, the others hear about it.
+Then slow the first layer right down. Two or three failed prints are normal, and five isn't unusual. Once the first layer holds, the rest usually does too.
 
-Still empty after three weeks? Send us a photo of where it's hanging. We've gotten quite good at spotting the problem.
+Still peeling after a week? Send us a photo of the first layer. We've gotten quite good at spotting the problem.
 
-[Read our page on where to hang a feeder]
+[Read our page on first layers]
 :::
 
-If the shop only ever sent one automatic email, we'd want it to be this one. Without it, a customer looks at an empty feeder for ten days, decides it doesn't work, and never comes back. He won't write to complain, either. You'd just see fewer second orders and wonder why.
+If the store only ever sent one automatic email, we'd want it to be this one. Without it, a customer peels failed prints off the bed for ten days, decides the filament is bad, and never comes back. He won't write to complain, either. You'd just see fewer second orders and wonder why.
 
 To find yours, read your last 20 customer messages. Whatever people ask after the package comes is your how-to.
 
@@ -170,22 +170,22 @@ To find yours, read your last 20 customer messages. Whatever people ask after th
 People who like a product mostly don't review it, because a blank box and five stars is homework. A question they can answer with one tap isn't.
 
 :::copy Review request
-Subject: So, who turned up first?
+Subject: So, what did you print first?
 
 Hi Joel,
 
-You've had the feeder for a few weeks. How's it going?
+You've had the kit for a few weeks. How are the prints coming out?
 
-[Lots of birds]
-[One or two]
-[Nobody yet]
+[They look great]
+[Some good, some bad]
+[Nothing sticks yet]
 
-You can add a line on the next page if you like. "Took them ten days" is just as useful as praise, because the next person will be wondering the same thing.
+You can add a line on the next page if you like. "Took me six tries" is just as useful as praise, because the next person will be wondering the same thing.
 :::
 
-Send all three answers to the same review page. It's tempting to only show it to the people with lots of birds, but then your reviews tell the next customer something that isn't true, and you'll hear about it later.
+Send all three answers to the same review page. It's tempting to only show it to the people whose prints look great, but then your reviews tell the next customer something that isn't true, and you'll hear about it later.
 
-You also find out who needs help. "Nobody yet" should get a reply from Sam that afternoon.
+You also find out who needs help. "Nothing sticks yet" should get a reply from Sam that afternoon.
 
 ## 6. The Restock Reminder
 
@@ -193,25 +193,25 @@ You also find out who needs help. "Nobody yet" should get a reply from Sam that 
 
 **Hold it if:** they've ordered again already.
 
-When the bag's empty, Joel has to notice, remember where he got it, and find you again. The supermarket has seed too, and he's going there anyway. A reminder that comes a week before he runs out skips all that.
+When the spool's empty, Joel has to notice, remember where he got it, and find you again. The big marketplaces have filament too, and he's on one of them anyway. A reminder that comes a week before he runs out skips all that.
 
 :::copy Restock reminder
-Subject: Getting to the bottom of the bag?
+Subject: Getting to the end of the spool?
 
 Hi Joel,
 
-A bag of sunflower hearts lasts most people about six weeks, so yours is probably looking a bit thin.
+A spool lasts most people about six weeks, so yours is probably looking a bit thin.
 
-You can order the same again with the button below. If they're getting through it faster than that, congratulations, and the 20-pound bag works out cheaper.
+You can order the same again with the button below. If you're getting through it faster than that, the box of four works out cheaper.
 
 Plenty left? Then ignore us.
 
 [Send me the same again]
 :::
 
-The six weeks is made up for our made-up shop. Yours is sitting in your order history. Find 20 customers who've ordered the same thing twice, count the days between the two orders, and set the reminder a few days before the usual gap.
+The six weeks is made up, like the store. Yours is sitting in your order history. Find 20 customers who've ordered the same thing twice, count the days between the two orders, and set the reminder a few days before the usual gap.
 
-This one's for things that run out: food, coffee, vitamins, skincare, razor blades. If you sell lamps, skip it and send a note on how to look after a lamp.
+This one's for things that run out or wear out: filament, printer labels, air purifier filters, earbud tips. If you sell keyboards, skip it and send a note on how to clean one.
 
 ## 7. The Win-Back
 
@@ -219,20 +219,20 @@ This one's for things that run out: food, coffee, vitamins, skincare, razor blad
 
 **Hold it if:** you're in the middle of a sale. They'll hear about that anyway.
 
-"We miss you" is a strange thing for a shop to say. People stopped for a reason, usually a small one. If you can guess what it was and you've done something about it, tell them that.
+"We miss you" is a strange thing for a store to say. People stopped for a reason, usually a small one. If you can guess what it was and you've done something about it, tell them that.
 
 :::copy Win-back email
-Subject: Was it the squirrels?
+Subject: Was it the tangles?
 
 Hi Joel,
 
-You bought seed from us twice last spring and then we didn't hear from you.
+You bought filament from us twice last spring and then we didn't hear from you.
 
-When people stop, it's nearly always squirrels. So we now have a feeder that closes when something heavy sits on it. There's a video on the page, starring one very annoyed squirrel.
+When people stop, it's nearly always because a spool tangled halfway through a long print. So we've changed how ours are wound, and every one now has a clip for the loose end. There's a video on the page of a 19-hour print that finished.
 
-If you've simply had enough of birds, or of us, press the second button and we'll stop writing.
+If you've simply had enough of printing, or of us, press the second button and we'll stop writing.
 
-[Show me the feeder]
+[Show me the new spools]
 [Take me off the list]
 :::
 
@@ -244,7 +244,7 @@ That second button is hard to add when you've worked for every name on the list.
 
 Each of these makes sense by itself. They don't know about each other, though, and that's how a good customer ends up with four emails in three days.
 
-Say Joel joins your list on Monday, wanders off from the checkout on Tuesday and buys on Wednesday morning. He gets the welcome, the reminder and the thank-you. Fair enough, he did all those things. Then at noon on Wednesday your newsletter lands and asks him to buy the feeder he bought at nine.
+Say Joel joins your list on Monday, wanders off from the checkout on Tuesday and buys on Wednesday morning. He gets the welcome, the reminder and the thank-you. Fair enough, he did all those things. Then at noon on Wednesday your newsletter lands and asks him to buy the kit he bought at nine.
 
 Decide the order once and you won't have to think about it again. The closer an email is to something the customer just did, the more it matters:
 
@@ -275,7 +275,7 @@ Put a second reminder in your calendar for the day the sale ends, to change it a
 
 ## What Does Ecommerce Email Marketing Cost?
 
-It depends on what you're charged for. Some tools count the emails you send. Others count the people on your list, whether you write to them or not. We worked it out for a store that emails everybody four times a month, using monthly prices we read on December 22, 2026, and our own from December 29.
+It depends on what you're charged for. Some tools count the emails you send. Others count the people on your list, whether you write to them or not. We worked it out for a store that emails everybody four times a month, using monthly prices we read on December 22, 2026, and Claritia's from December 29.
 
 | Tool | 5,000 people | 10,000 people | Charges for |
 |---|---|---|---|
@@ -284,9 +284,9 @@ It depends on what you're charged for. Some tools count the emails you send. Oth
 | [Omnisend](https://www.omnisend.com/pricing/) Standard | $81 | $132 | People |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $100 | $150 | People, meaning everyone it's able to email |
 
-Automatic emails count as well. If the bird shop has 300 orders a month and each one leads to four emails, that's 1,200 more. On the tools that charge by the email, leave a little room.
+Automatic emails count as well. If the filament store has 300 orders a month and each one leads to four emails, that's 1,200 more. On the tools that charge by the email, leave a little room.
 
-Then compare it with what an order is worth to you. Say the bird shop keeps $14 of its $38 after the seed, the box and the shipping. Claritia at $74 has to bring in six extra orders a month to pay for itself, and Klaviyo at $100 needs eight. With 5,000 people on the list, either is possible, so the price shouldn't settle it. If you keep $2 an order, that same $74 takes 37 orders, and you should start with the cheapest thing that works.
+Then compare it with what an order is worth to you. Say the filament store keeps $14 of its $38 after the stock, the box and the shipping. Claritia at $74 has to bring in six extra orders a month to pay for itself, and Klaviyo at $100 needs eight. With 5,000 people on the list, either is possible, so the price shouldn't settle it. If you keep $2 an order, that same $74 takes 37 orders, and you should start with the cheapest thing that works.
 
 ## Which Tool Should You Use?
 
@@ -298,9 +298,9 @@ Then compare it with what an order is worth to you. Say the bird shop keeps $14 
 
 **You want to email people about things they looked at:** Klaviyo. It knows the most about your shoppers and lets you do the most with it. It also takes the longest to set up, so be honest about who's going to do that. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) goes through the bill.
 
-**You want the emails, the posts and the sign-up form done together:** that's what we made [Claritia](/solutions/ecommerce) for. You connect [Shopify](/integrations/shopify) or [Stripe](/integrations/stripe) and say what you'd like, for example "a thank-you when someone orders, tips four days later, and ask for a review after three weeks." It drafts all three and waits. Nothing gets sent until you've read it and said yes.
+**You want the emails, the posts and the sign-up form done together:** [Claritia](/solutions/ecommerce). You connect [Shopify](/integrations/shopify) or [Stripe](/integrations/stripe) and say what you'd like, for example "a thank-you when someone orders, tips four days later, and ask for a review after three weeks." It drafts all three and waits. Nothing gets sent until you've read it and said yes.
 
-A new product works the same way. Type "the squirrel-proof feeder is out on June 3" and it'll plan the email, the posts for Instagram, Facebook, X and LinkedIn, and a form if you need one, all on one calendar.
+A new product works the same way. Type "the new no-tangle spools are out on June 3" and it'll plan the email, the posts for Instagram, Facebook, X and LinkedIn, and a form if you need one, all on one calendar.
 
 You can also describe a group in plain words, which is what the win-back runs on. People join it by themselves when they fit.
 
@@ -335,7 +335,7 @@ A thank-you, a how-to and a checkout reminder first. Then a welcome, a review re
 
 ### What is the best email marketing software for ecommerce?
 
-Shopify Messaging is the cheapest on Shopify, Omnisend covers the most store builders, and Klaviyo gives you the most control. Claritia, which is ours, fits small teams who'd like their emails, posts and forms written together.
+Shopify Messaging is the cheapest on Shopify, Omnisend covers the most store builders, and Klaviyo gives you the most control. Claritia fits small teams who'd like their emails, posts and forms written together.
 
 ### How often should an online store email its list?
 
@@ -347,7 +347,7 @@ Yes. If you take payments with Stripe, Claritia can send everything here except 
 
 ### Do store emails need a discount?
 
-No. Only one of the seven above has one. People also open emails that tell them where to hang the feeder.
+No. Only one of the seven above has one. People also open emails that tell them how to get the first print to stick.
 
 ### How long before it works?
 

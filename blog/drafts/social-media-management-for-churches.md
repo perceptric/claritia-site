@@ -226,7 +226,7 @@ You pay $12 a month for each account, so two are $24 and five are $60. Nonprofit
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/solutions/nonprofits) is our product, so read this one with that in mind. It makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Nothing is sent or posted until an owner in your workspace approves it. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
+[Claritia](/solutions/nonprofits) makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Nothing is sent or posted until an owner in your workspace approves it. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
 
 Growth is $59 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.
 
@@ -254,7 +254,7 @@ You don't have to start with a plan. This Sunday, ask one person what they wonde
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and turn next month's bulletin into posts and an email you only have to check.
 
-If you're starting from nothing, our [guide to social media for small teams](/blog/social-media-marketing-for-small-business) covers setting up profiles. It's written for shops, but most of it works for a church. For the newsletter, there's [the email guide](/blog/email-marketing-for-small-business).
+If you're starting from nothing, our [guide to social media for small teams](/blog/social-media-marketing-for-small-business) covers setting up profiles. It's written for businesses, but most of it works for a church. For the newsletter, there's [the email guide](/blog/email-marketing-for-small-business).
 
 ## FAQ
 

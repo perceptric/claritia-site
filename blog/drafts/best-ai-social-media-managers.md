@@ -25,12 +25,12 @@ The main difference is who starts. With an AI manager, you can log in on a Monda
 
 ## What will you still have to do?
 
-Some of the job can't be handed over, whichever tool you choose. If you ran a small glassblowing studio, for example, these would still be up to you:
+Some of the job can't be handed over, whichever tool you choose. If you made a screen recording app, for example, these would still be up to you:
 
-- **Telling it what happened this week**: If a student made their first bowl on Saturday, the AI only knows if you mention it. Otherwise you'll get posts about "the timeless beauty of handmade glass."
-- **Checking the facts**: Class sizes, prices and dates change, and somebody has to compare them with the post.
-- **Taking photos**: An AI image of a vase isn't your vase, and a customer may come in and ask for it.
-- **Knowing when to pause**: A cheerful scheduled post can look heartless on a day with bad local news.
+- **Telling it what happened this week**: If a customer replaced their Monday meeting with a recording, the AI only knows if you mention it. Otherwise you'll get posts about "the future of communication."
+- **Checking the facts**: Features, prices and launch dates change, and somebody has to compare them with the post.
+- **Taking photos and screenshots**: An AI image of an app isn't your app, and a customer may sign up for a feature that doesn't exist.
+- **Knowing when to pause**: A cheerful scheduled post can look heartless on a day with bad news.
 
 Plan on about an hour a week for this. If that's more time than you have, a freelancer may suit you better, and we've written about [what that costs](/blog/social-media-management-cost).
 
@@ -56,7 +56,7 @@ The prices come from each company's pricing page, read on December 22, 2026, or 
 - **Pricing:** Free for one social account; from $59/month for five
 - **What stands out:** it plans around a goal, and nothing goes out without an owner's approval
 
-[Claritia](/platform/ai) is an AI marketing platform with an agent called Tia. You tell it what you want to happen, and it plans a small campaign to get there. For "fill the two beginners' classes in November," it would suggest posts on different days, an email to people who've asked about classes before, and a sign-up form, and then write all of them in the tone of your website.
+[Claritia](/platform/ai) is an AI marketing platform with an agent called Tia. You tell it what you want to happen, and it plans a small campaign to get there. For "fill the two beginner webinars in November," it would suggest posts on different days, an email to people who've asked for a demo before, and a sign-up form, and then write all of them in the tone of your website.
 
 You go through the plan, change what isn't right and approve it. Publishing always waits for an owner, so a colleague can prepare posts without being able to send them out by accident.
 
@@ -71,7 +71,7 @@ Claritia fits a business where social media is one part of the marketing and ema
 If you never send email, you'd be paying for things you don't need, and SocialBee costs half as much. If you need pictures or videos made for you, look at Blaze, Sintra or Marblism.
 
 **Where Claritia shines:**
-- **It works toward a result**: Most tools here aim to fill a calendar. Claritia starts from what you want people to do, such as booking a class.
+- **It works toward a result**: Most tools here aim to fill a calendar. Claritia starts from what you want people to do, such as signing up for a webinar.
 - **Approval can't be skipped**: It's part of every plan, and there's no setting that you could forget to turn on.
 - **You can answer comments in one place**: Sintra only helps with Facebook pages, and several others don't cover replies at all.
 
@@ -101,7 +101,7 @@ There's a 14-day trial of Pro, which connects up to three social accounts.
 
 [SocialBee](https://socialbee.com/) is a social media scheduler with an AI planner called Copilot. You give it your website or answer some questions, and it works through the job in a sensible order. [According to its help center](https://help.socialbee.com/hc/en-us/articles/29979132682391-Social-Media-Copilot-All-You-Need-to-Know), it suggests which networks suit you, which types of posts to rotate, when to publish, and then the posts themselves, with captions, hashtags and images.
 
-The types of posts are what keep it working over time. The glassblowing studio might use "behind the furnace," "looking after glass" and "class dates." SocialBee takes turns between them, so your followers don't see four class dates in a row. You delete the drafts you don't like and approve the rest.
+The types of posts are what keep it working over time. The screen recording company might use "what we're building," "recording tips" and "webinar dates." SocialBee takes turns between them, so your followers don't see four webinar dates in a row. You delete the drafts you don't like and approve the rest.
 
 It publishes to ten networks, including TikTok, Pinterest and Google Business. The AI writing is unlimited, so you won't be counting credits as you would with Blaze or Sintra.
 
@@ -271,7 +271,7 @@ The Lite plan only includes posts for X. LinkedIn and Facebook need Pro. The pri
 
 Okara makes sense for a small software company whose customers spend time on X and Reddit, and which also needs help with search and ads.
 
-A local business should skip it. It costs more to start with than anything else in this guide, and people looking for a pottery or glassblowing class are more likely to be on Instagram. SocialBee or Claritia would serve them better.
+If you sell a consumer app or a gadget, skip it. It costs more to start with than anything else in this guide, and the people who'd buy from you are more likely to be on Instagram. SocialBee or Claritia would serve them better.
 
 **Where Okara shines:**
 - **A short daily list**: You can deal with it in about ten minutes and then get on with your day.
@@ -354,7 +354,7 @@ pen | Days 3 to 7: correct it | Change what's wrong, and say why
 check | Week 2: ask for another week | Then count what you had to change
 :::
 
-The ten facts matter most. For the glassblowing studio, they could be that classes hold six people, you must be at least 14, you should wear cotton and closed shoes, and your piece is ready two days later because it has to cool slowly. There's a month of posts in details like those, and very little in "we're passionate about glass."
+The ten facts matter most. For the screen recording app, they could be that viewers don't need an account, a recording can last two hours, you can blur a password after you've finished, and the first version was built for one customer's support team. There's a month of posts in details like those, and very little in "we're passionate about video."
 
 After the second week, sort the posts into three groups: fine as they are, fine after a small change, and not usable. If most are in the first two groups, keep the tool. If you rewrote nearly all of them, try a different one.
 
@@ -374,7 +374,7 @@ SocialBee is a good choice for planning social posts from scratch, starting at $
 
 ### Can AI run my social media by itself?
 
-Some of these tools can publish without you, but we wouldn't recommend it. The AI doesn't know that Saturday's class was canceled unless someone tells it, and people could turn up to a closed door.
+Some of these tools can publish without you, but we wouldn't recommend it. The AI doesn't know that Thursday's webinar was canceled unless someone tells it, and people could end up waiting in an empty call.
 
 ### Is there a free AI social media manager?
 

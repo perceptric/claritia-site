@@ -23,7 +23,7 @@ LinkedIn has a basic scheduler of its own. If you post once a week from one prof
 - **Does it count your profile and page separately?** Most tools treat them as two accounts, and some charge for each one. Work out the price for both before you compare.
 - **Can it post PDF carousels?** The slides people swipe through on LinkedIn are a document you upload. If you make them, a tool that only accepts photos and video won't do.
 - **Can it add the first comment?** Many people put their link there so the post itself stays clean. If the tool can schedule that comment, you don't have to be online when the post goes out.
-- **Will you see replies?** A comment such as "do you do this in Leeds?" could be a new client. It's worth paying a little more to see it the same day.
+- **Will you see replies?** A comment such as "does this work with Okta?" could be a new customer. It's worth paying a little more to see it the same day.
 
 You may not need all four. If you've never made a carousel, for example, don't pay more to have the option.
 
@@ -54,7 +54,7 @@ The last column is the monthly price for one person with a personal profile and 
 
 [Claritia](/) is an AI marketing platform that covers social posts, email and forms. It schedules to LinkedIn like the other tools here, but its main purpose is to run a whole campaign, with LinkedIn as one part.
 
-Say you run a recruitment firm and you're hosting a breakfast for clinic owners. Your LinkedIn post will reach some of the people who follow you. Clients from two years ago probably won't see it, so they need an email, and everyone needs a place to say they're coming. You type "20 clinic owners at our March breakfast," and Claritia drafts all three on one calendar. You change what doesn't sound like you and approve it, and nothing is published before then.
+Say you sell a security scanner and you're hosting an online roundtable for IT managers. Your LinkedIn post will reach some of the people who follow you. People who tried the product two years ago probably won't see it, so they need an email, and everyone needs a place to say they're coming. You type "20 IT managers at our March roundtable," and Claritia drafts all three on one calendar. You change what doesn't sound like you and approve it, and nothing is published before then.
 
 Comments on your LinkedIn posts come into a [shared inbox](/platform/social), so a colleague can answer if you're busy. After the event, you can check whether the post or the email brought in more sign-ups.
 
@@ -369,17 +369,17 @@ If you're still unsure, use Buffer's free plan for a month. You'll find out how 
 
 ## What to schedule first
 
-An empty calendar puts a lot of people off, so begin with something small from your own work. Here's an example from a recruiter who finds vets for animal clinics:
+An empty calendar puts a lot of people off, so begin with something small from your own work. Here's an example from the founder of a company that makes a security scanner:
 
 :::post linkedin
-from: A recruiter who works with animal clinics
+from: The founder of a security scanner
 when: Tuesday at 8:30
-I asked a vet last week what would make her stay at a clinic. I expected her to say money.
-She said a rota that's right two weeks in advance.
-If you run a clinic, that's one thing you can fix this month.
+I asked an IT manager last week what would make her keep a security tool. I expected her to say price.
+She said fewer alerts, so her team has time to read the ones that matter.
+If you run a security team, that's one thing you can fix this month.
 :::
 
-It comes from a real conversation, it's useful to the people she wants to reach, and it doesn't ask for anything. You've probably had a few conversations like that this month, so write them down while you remember them.
+It comes from a real conversation, it's useful to the people the founder wants to reach, and it doesn't ask for anything. You've probably had a few conversations like that this month, so write them down while you remember them.
 
 It's fine to post an invitation now and then too. Say when it is, how many places there are and what happens after someone signs up. If you need a form for it, these [short lead capture form examples](/blog/lead-capture-form-examples) are a good place to start.
 

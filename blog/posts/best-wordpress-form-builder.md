@@ -32,19 +32,19 @@ If you like having everything in WordPress admin, choose a plugin. If your site 
 
 ## What to look for in a WordPress form builder
 
-Decide what your form has to do before you look at any plans. Here's a fairly ordinary example, a quote form for a tree care company:
+Decide what your form has to do before you look at any plans. Here's a fairly ordinary example, a quote form for a company that moves websites to its own hosting:
 
 :::form
-title: What would your tree job cost?
+title: What would it cost to move your site?
 text: You'll see a rough price before you send it.
 Your name | Omar Haddad
-What's the job? | Trim a hedge / *Remove a tree* / Storm damage
-How tall is the tree, in feet? | 30
-Is it near power lines? | *Yes* / No
-A photo of the tree | back-garden.jpg
+What do you need? | Update a theme / *Move a website* / Fix a hacked site
+How many pages does it have? | 30
+Does it have an online store? | *Yes* / No
+A screenshot of the site | homepage.jpg
 Your rough price | $750
 button: Send my request
-pop: shield | Only for removals | Hedge jobs skip the power line question
+pop: shield | Only for moves | Theme jobs skip the store question
 :::
 
 It's short, but it needs three things that basic form plugins often leave out or charge for: file uploads, conditional logic and calculations. These questions will tell you if a tool can handle a form like that:
@@ -102,23 +102,23 @@ Over three years the order changes. Formidable Forms is the cheapest in year one
 
 ![Claritia's share panel with a form link, the embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
-You can describe the form in a sentence or begin with one of 1,000 templates. Logic, page skips, calculations and file uploads are on every plan, so the tree care form above would work on the Free one.
+You can describe the form in a sentence or begin with one of 1,000 templates. Logic, page skips, calculations and file uploads are on every plan, so the website move form above would work on the Free one.
 
-Most plugins stop once they've told you about a new entry. Claritia can also write to the person. It sends an email you've already approved, waits a few days, and then checks in again or takes a different route depending on what they answered. Someone who reported storm damage could hear something quite different from someone who wants a hedge trimmed:
+Most plugins stop once they've told you about a new entry. Claritia can also write to the person. It sends an email you've already approved, waits a few days, and then checks in again or takes a different route depending on what they answered. Someone who reported a hacked site could hear something quite different from someone who wants a theme updated:
 
 :::email
-from: Your tree care company
-subject: We have your tree removal request
-Hi Omar, thanks for the details and the photo. The price on the form is a guide, and we'll confirm it once we've seen the tree.
-Someone from the office will call you before 5 today to arrange a visit. Until then, please keep people away from any loose branches.
-button: See our recent removals
+from: Your hosting company
+subject: We have your website move request
+Hi Omar, thanks for the details and the screenshot. The price on the form is a guide, and we'll confirm it once we've looked at the site.
+Someone from the migrations team will call you before 5 today to plan the move. Until then, please don't change your domain settings.
+button: See how a move works
 :::
 
 Hidden fields record which campaign a person came from, and tags for Google Analytics, Google Tag Manager, Meta Pixel and Google Ads work as well.
 
 ### Claritia pros and cons
 
-It suits a service business where one person answers the phone, does the quotes and also looks after the website. The reply goes out even when that person is up a ladder.
+It suits a small hosting or software company where one person answers support, does the quotes and also looks after the website. The reply goes out even when that person is busy with another customer.
 
 If you only want entries saved in WordPress admin and an email alert, a plugin is cheaper. Fluent Forms costs $55 for the whole first year, and Forminator might cost you nothing.
 
@@ -159,13 +159,13 @@ The trial of Pro lasts 14 days, needs no card, and covers 1,000 emails and 250 s
 
 The free version, WPForms Lite, is fine for a simple contact form. It has the most installs of the five free plugins on this list. It doesn't include conditional logic, though, so you'll need a paid license once your questions depend on each other.
 
-Choosing that license takes a bit of care, because the features are spread over four of them. For the tree care form, a single feature decides the price:
+Choosing that license takes a bit of care, because the features are spread over four of them. For the website move form, a single feature decides the price:
 
 :::board
 title: Where each WPForms feature starts
 columns: Feature | First license | First year
-Photo upload | Basic | $49.50
-Power line logic | Basic | $49.50
+Screenshot upload | Basic | $49.50
+Online store logic | Basic | $49.50
 Rough price | -Pro | $199.50
 HubSpot | -Elite | $299.50
 pop: flag | One feature sets the bill | Calculations need Pro, which renews at $399
@@ -251,8 +251,8 @@ You choose between three [yearly licenses](https://www.gravityforms.com/pricing/
 :::board
 title: How a rough price adds up
 columns: Answer | Rule | Amount
-Remove a tree, 30 feet | $15 for each foot | $450
-Near power lines | Flat extra | $300
+Move a website, 30 pages | $15 for each page | $450
+Online store | Flat extra | $300
 Rough price | Added on the form | #$750
 pop: chart | Change a rule once | The next visitor sees the new price
 :::
@@ -304,7 +304,7 @@ The free version is useful as well. It has conditional logic, Stripe payments, e
 
 ### Fluent Forms pros and cons
 
-This is the best value here for a single business website. Our tree care form needs uploads, logic and calculations, and the cheapest license covers all of them, with HubSpot ready for later.
+This is the best value here for a single business website. Our website move form needs uploads, logic and calculations, and the cheapest license covers all of them, with HubSpot ready for later.
 
 If you have two or three sites, the next step is a big one, since Agency costs twice as much and covers five. Forminator's Standard plan covers three for $75 a year, so check whether its features are enough.
 
@@ -441,7 +441,7 @@ The plugin itself is free. Pro is included in every [WPMU DEV plan](https://wpmu
 
 It has a lot of features, even on the free plan. You get logic, answer piping, prefilled fields and an AI form generator. It can turn an entry into a PDF, add contacts and deals to HubSpot, and handle approvals and e-signatures.
 
-Unlike the plugins, it counts what you use, and the limits apply to your whole account. File uploads are a good example. If your form asks for photos, the free plan's 100 MB could fill up before you reach 100 submissions:
+Unlike the plugins, it counts what you use, and the limits apply to your whole account. File uploads are a good example. If your form asks for screenshots, the free plan's 100 MB could fill up before you reach 100 submissions:
 
 :::board
 title: One month on Jotform's free plan
@@ -449,12 +449,12 @@ columns: Limit | Used
 Forms | 2 of 5
 Submissions this month | 92 of 100
 Storage, in MB | 85 of 100
-pop: bell | Photos fill the space | Uploads count toward the 100 MB
+pop: bell | Screenshots fill the space | Uploads count toward the 100 MB
 :::
 
 ### Jotform pros and cons
 
-If you run a WordPress site, a shop on another platform and a landing page somewhere else, Jotform keeps all their forms in one account. A plugin can't do that.
+If you run a WordPress site, an online store on another platform and a landing page somewhere else, Jotform keeps all their forms in one account. A plugin can't do that.
 
 For a single WordPress site, it's hard to justify $34 a month when Fluent Forms costs $79 for a whole year, even after the sale ends.
 
@@ -492,7 +492,7 @@ First decide whether you want your entries in WordPress. If you do, choose one o
 - You look after several sites and want one place for all the forms: **Jotform**
 - You want each person to get an email back: **Claritia**
 
-It also helps to compare the exact plan you'd need. For a form with uploads, logic and calculations, like the tree care one, these are the plans that include all three according to the pages we read:
+It also helps to compare the exact plan you'd need. For a form with uploads, logic and calculations, like the website move one, these are the plans that include all three according to the pages we read:
 
 :::board
 title: A form with uploads, logic and calculations
@@ -506,7 +506,7 @@ pop: check | Lowest paid bill in both years | Fluent Forms has all three feature
 
 Claritia's Free plan has all three as well, for up to 100 submissions a month. The other tools aren't in the table because we couldn't confirm all three features on one specific plan. Forminator is free to install, so you can check that one yourself.
 
-If you price tree work for a living, there's a [tree work calculator template](/templates/construction-tree-service-calculator) that already asks about height, number of trees, access and stumps. You only have to put in your own rates.
+If you quote for web projects, there's a [website cost calculator template](/templates/agency-website-cost-calculator) that already asks about pages, design and features. You only have to put in your own rates. If you'd rather work out the price yourself, this [website quote form](/templates/agency-website-quote-with-scope) collects the pages, features and budget first.
 
 ## How to add a form without breaking anything
 

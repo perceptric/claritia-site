@@ -4,7 +4,7 @@ description: Google Forms is free and suits teams. Jotform takes payments and si
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Choose Google Forms when the people answering are your own team, class or members, because it is free and several people can edit a form together. Choose Jotform when customers need to pay, sign or send you a file, because Google Forms has no payment or signature field and its uploads require a Google account.
@@ -49,9 +49,9 @@ We read these prices on December 22, 2026, and Claritia's on December 29. The Wo
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-Here is the example we'll use throughout. A dog daycare with eight staff needs to know who can work over the holidays, and it also signs up new dogs every month. The business and its numbers are illustrative.
+As an example, take a hardware startup with eight staff that makes air quality sensors for offices. It needs to know who can cover customer support over the holidays, and it also lends out test kits to new customers every month. The company and its numbers are illustrative.
 
-For the holiday shifts, the manager sends a two-question Google Form to the staff. The replies collect in a sheet everyone can open:
+For the holiday shifts, the support lead sends a two-question Google Form to the staff. The replies collect in a sheet everyone can open:
 
 :::board
 title: Holiday shifts (responses)
@@ -81,17 +81,17 @@ Jotform also has a card layout that shows one question at a time. HIPAA features
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-At the daycare, this is the tool for new customers. Before a dog's first day, the owner sends a vaccination record, signs an agreement and pays a deposit. One Jotform can collect all three:
+For the test kits, Jotform is the better tool. Before a kit ships, the customer sends a floor plan, signs a loan agreement and pays a deposit. One Jotform can collect all three:
 
 :::form
-title: Register your dog
-text: We'll confirm your first day once the form is complete.
-Your dog's name | Pepper
-Vaccination record | pepper-vaccines.jpg
-Boarding agreement | Signed by Priya Nair
+title: Request a test kit
+text: We'll confirm your shipping date once the form is complete.
+Your company | Example Co
+Floor plan | second-floor.pdf
+Loan agreement | Signed by Priya Nair
 Deposit | $40, paid by card
-button: Send registration
-pop: check | Record, signature and deposit | Nothing left to chase
+button: Send request
+pop: check | Floor plan, signature and deposit | Nothing left to chase
 :::
 
 ## Google Forms vs Jotform pricing
@@ -127,7 +127,7 @@ Three limits on the free plan are easy to miss:
 - **Payments:** It allows 10 a month, whatever your submission count.
 - **Branding:** Your forms show Jotform's name.
 
-Going back to the daycare, suppose 14 new dogs register in June, and each owner pays a deposit. This is how the month looks on the free plan:
+Going back to the startup, suppose 14 companies ask for a test kit in June, and each one pays a deposit. This is how the month looks on the free plan:
 
 :::board
 title: June on Jotform's free plan
@@ -135,14 +135,14 @@ columns: Limit | Used | Status
 Forms | 3 of 5 | +Fine
 Submissions | 46 of 100 | +Fine
 Payments | 10 of 10 | -Used up
-pop: flag | 14 dogs, 10 deposits | Four owners over the limit
+pop: flag | 14 kits, 10 deposits | Four customers over the limit
 :::
 
-The daycare used less than half its submissions and still outgrew the plan. Jotform's pricing page doesn't say what happens to a payment past the limit, so treat the number as fixed. Bronze allows 100 payments a month, which covers a June like this one.
+The startup used less than half its submissions and still outgrew the plan. Jotform's pricing page doesn't say what happens to a payment past the limit, so treat the number as fixed. Bronze allows 100 payments a month, which covers a June like this one.
 
 Two terms make a paid plan easier to try. Jotform gives a full refund within 30 days of payment, and nonprofits and schools pay half price on Bronze, Silver and Gold.
 
-***Pro tip:** List your forms before you estimate submissions. A registration form, a booking request, a feedback survey, a job application and a contact form already use all 5 on Jotform's free plan.*
+***Pro tip:** List your forms before you estimate submissions. A demo request, a webinar sign-up, a feedback survey, a job application and a contact form already use all 5 on Jotform's free plan.*
 
 ## Ease of use
 
@@ -157,7 +157,7 @@ In Google Forms, you add questions one after another and pick a type for each. T
 
 Every Google Form therefore looks much like the next one. Jotform gives you more field types, widgets and templates, in a busier editor where even a simple form takes longer to build.
 
-Decide by who will see the result. Staff don't mind a plain form about shifts. Someone about to leave a dog with strangers for a week looks more closely.
+Decide by who will see the result. Staff don't mind a plain form about shifts. A customer who's deciding whether to put your sensors in every meeting room looks more closely.
 
 ## Logic and question types
 
@@ -173,18 +173,18 @@ Jotform works on single fields as well as pages. Based on the answers, a form ca
 - Change the thank-you page
 - Send emails to different people
 
-The daycare uses the first of these for medication. The registration form asks one extra question of everyone, and the follow-up questions appear only when the answer is yes:
+The first of these is useful for the test kits, because some offices have Wi-Fi that a sensor can't join without help. The request form asks everyone one extra question, and the follow-up questions appear only when the answer is yes:
 
 :::board
-title: One registration form, two dogs
-columns: Question | Pepper | Mango
-Does your dog take medicine? | No | Yes
-Which one, and how much? | #Hidden | +Shown
-What time is each dose? | #Hidden | +Shown
-pop: flow | Two more questions | Only for dogs on medicine
+title: One request form, two offices
+columns: Question | First office | Second office
+Does your Wi-Fi have a login page? | No | Yes
+Which system runs it? | #Hidden | +Shown
+Who can approve a new device? | #Hidden | +Shown
+pop: flow | Two more questions | Only for offices with a login page
 :::
 
-Pepper's owner never sees the medicine questions. In Google Forms, those two questions would need a section of their own.
+The first office never sees the extra questions. In Google Forms, those two questions would need a section of their own.
 
 Google Forms covers the core question types: short answers, paragraphs, multiple choice, checkboxes, dropdowns, file uploads, linear scales, ratings, grids, dates and times. Jotform adds fields that Google Forms lacks, such as payments and signatures.
 
@@ -199,13 +199,13 @@ Google Forms has no payment question and no e-signature field. File uploads do w
 - **People must sign in.** Anyone who uploads a file needs a Google account.
 - **Shared drives don't work.** You can't use the upload question when the form sits in a shared drive.
 
-The first restriction affects customers directly. An owner without a Google account can't send the vaccination record through the form, and the daycare ends up collecting it by hand:
+The first restriction affects customers directly. A customer without a Google account can't send the floor plan through the form, and somebody ends up collecting it by hand:
 
 :::chat
-Priya: Your form asks me to sign in to Google before I can add Pepper's vaccination record. I don't have an account.
-You: Sorry about that. Please email me a photo of the record.
+Priya: Your form asks me to sign in to Google before I can add our floor plan. We don't have Google accounts here.
+You: Sorry about that. Please email me the floor plan.
 Priya: Will do. Can I still finish the form?
-You: Email me her details too, and I'll register her myself.
+You: Email me the other details too, and I'll enter the request myself.
 :::
 
 Jotform covers all three, and its free plan includes:
@@ -214,7 +214,7 @@ Jotform covers all three, and its free plan includes:
 - 10 signed documents a month
 - 100 MB of storage
 
-Storage grows to 1 GB on Bronze, 10 GB on Silver and 100 GB on Gold. Check it against your own files. If each vaccination photo is about 3 MB, 100 MB holds around 33 of them, so the daycare would fill the free plan in its third month.
+Storage grows to 1 GB on Bronze, 10 GB on Silver and 100 GB on Gold. Check it against your own files. If each floor plan is about 3 MB, 100 MB holds around 33 of them, so at 14 kits a month the startup would fill the free plan in its third month.
 
 ***Pro tip:** Open your form in a private browser window, where you're signed out, and try to finish it. In two minutes you'll know whether a customer without a Google account gets stuck.*
 
@@ -224,15 +224,15 @@ Google Forms is easier for a team. Collaborators edit the form with you, and ans
 
 Jotform's plans below Enterprise are for one user. Answers land in that account, and integrations can pass them on. Its HubSpot connection, for example, can create contacts, deals and tickets from a submission.
 
-Count the people who build forms separately from the people who read the answers, because answers can go to another tool. At the daycare, the list looks like this:
+Count the people who build forms separately from the people who read the answers, because answers can go to another tool. At the startup, the list looks like this:
 
 :::board
-title: Who works with the daycare's forms
+title: Who works with the startup's forms
 columns: Person | Job | Needs to edit?
-Dana, manager | Builds the forms | +Yes
-Lena, front desk | Updates dates and prices | +Yes
-Owen, morning lead | Reads new registrations | #No
-Marta, bookkeeper | Checks the deposits | #No
+Dana, operations | Builds the forms | +Yes
+Lena, support | Updates dates and prices | +Yes
+Owen, shipping | Reads new kit requests | #No
+Marta, finance | Checks the deposits | #No
 pop: users | Two people edit | Jotform's plans allow one
 :::
 
@@ -282,36 +282,36 @@ Start with the form you need most:
 - **Choose Jotform** if customers have to pay, sign or upload a file, and one person builds the forms.
 - **Choose Jotform** if you need HIPAA features, which start on Gold.
 
-You can also use both, and the daycare should. Sort your own forms by who fills them in, and the choice usually follows:
+You can also use both, and the startup in our example should. Sort your own forms by who fills them in, and the choice usually follows:
 
 :::board
-title: The right tool for each daycare form
+title: The right tool for each form
 columns: Form | Filled in by | Tool
 Holiday shifts | Staff | #Google Forms
 Staff survey | Staff | #Google Forms
-New dog registration | Owners who have decided | #Jotform
-What does boarding cost? | Owners still deciding | ~Needs a quick reply
+Test kit request | Customers who have decided | #Jotform
+What would our office cost? | Customers still comparing | ~Needs a quick reply
 pop: mail | The last form is different | It needs an answer by email
 :::
 
-Jotform's free plan covers registrations until deposits pass 10 a month, with Dana as its one editor. After that, the daycare needs Bronze. The last row needs something else, because an owner who is comparing prices wants a reply more than a signature field.
+Jotform's free plan covers the kit requests until deposits pass 10 a month, with one person as its editor. After that, the startup needs Bronze. The last row needs something else, because a customer who is comparing prices wants a reply more than a signature field.
 
 ## Claritia as an alternative to Google Forms and Jotform
 
-[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one workspace. It's our own product. It fits forms that start a conversation with a possible customer, because an answer can trigger a series of follow-up emails.
+[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns in one workspace. It fits forms that start a conversation with a possible customer, because an answer can trigger a series of follow-up emails.
 
 You describe a form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and they wait for your approval. The [Claritia Forms](/products/forms) page shows everything the forms can do.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-At the daycare, an owner who asks for a price on Sunday night could get this email while the front desk is closed:
+A customer who asks the startup for a price on Sunday night could get this email while the office is closed:
 
 :::email
-from: Your dog daycare
-subject: What a week of boarding costs for Pepper
-Hi Priya, thanks for asking about boarding. A standard suite is $45 a night, so a week comes to $315.
-To hold a place, we need a current vaccination record and a $40 deposit. We'll confirm your dates when we open in the morning.
-button: Register Pepper
+from: A sensor startup
+subject: What sensors for seven meeting rooms cost
+Hi Priya, thanks for asking about our sensors. They're $45 each, so seven meeting rooms come to $315.
+To try them first, send us a floor plan and a $40 deposit, and we'll reserve a test kit. We'll confirm your shipping date in the morning.
+button: Request a test kit
 pop: mail | Sent after the form | The wording was approved earlier
 :::
 
@@ -327,14 +327,14 @@ Look elsewhere if you need:
 
 - **Graded quizzes:** Google Forms has them, and Claritia doesn't.
 - **A bigger free plan:** Claritia's is for one person and stops at 100 submissions a month.
-- **Many small apps:** Our app marketplace and community are smaller, with no Zapier or Make apps listed yet.
+- **Many small apps:** Its app marketplace and community are smaller, with no Zapier or Make apps listed yet.
 - **Meeting booking:** It isn't built in, so you would add a scheduling tool.
 
 :::banner drawing
-title: Start from a finished boarding form
-text: It asks for dates, vaccine records and a deposit. Card payments start on Growth.
-button: Open the boarding form
-link: /templates/pets-boarding
+title: Start from a finished pilot form
+text: It sets the size, the length and the success criteria of a pilot. Add a payment or a signature from Growth.
+button: Open the pilot form
+link: /templates/saas-pilot-program-scope
 show: sign
 :::
 

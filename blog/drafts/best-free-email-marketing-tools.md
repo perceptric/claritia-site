@@ -58,7 +58,7 @@ Three well-known names have smaller free plans and didn't make the list:
 
 [Kit](https://kit.com/) is an email newsletter tool for creators such as writers, teachers, musicians and podcasters. You may know it by its old name, ConvertKit.
 
-[The free plan](https://help.kit.com/en/articles/16627071-the-kit-free-plan) covers you as long as you have fewer than 10,000 subscribers, and there's no limit on how often you write to them. You also get unlimited sign-up forms and landing pages, and you can sell a digital product, such as a pattern or a recipe book. For a newsletter that's grown past 2,500 people, it's the only option here that stays free.
+[The free plan](https://help.kit.com/en/articles/16627071-the-kit-free-plan) covers you as long as you have fewer than 10,000 subscribers, and there's no limit on how often you write to them. You also get unlimited sign-up forms and landing pages, and you can sell a digital product, such as an ebook or a pack of templates. For a newsletter that's grown past 2,500 people, it's the only option here that stays free.
 
 What you give up is automation. A welcome email followed by another one three days later is called a sequence, and sequences are for paying customers. On the free plan you write each newsletter and send it yourself. That's fine for a weekly letter, but it means new subscribers won't hear from you until the next issue.
 
@@ -97,15 +97,15 @@ Kit charges by the number of active subscribers:
 
 [Sender](https://www.sender.net/) is an email and text marketing tool from Lithuania. It isn't as well known as some of the others, but its free plan leaves out less than any other on this list.
 
-You get 2,500 subscribers and 15,000 emails a month. That's six emails to everyone, so there's space for a weekly newsletter, a holiday message, and a correction if you get a date wrong.
+You get 2,500 subscribers and 15,000 emails a month. That's six emails to everyone, so there's space for a weekly newsletter, a product launch, and a correction if you get a date wrong.
 
-The best part is that automation is included, with no limit on the number of steps. You can set up a welcome series, a birthday email or a reminder, and it runs without you. You can also add popups to your website and build up to ten landing pages. With Kit and beehiiv, by comparison, automatic emails only start when you pay.
+The best part is that automation is included, with no limit on the number of steps. You can set up a welcome series, a few getting-started tips or a reminder, and it runs without you. You can also add popups to your website and build up to ten landing pages. With Kit and beehiiv, by comparison, automatic emails only start when you pay.
 
 The limits are mostly about teams and polish. One person can log in, Sender's logo stays on your emails, and you can't test two subject lines against each other.
 
 #### Sender pros and cons
 
-For a shop, studio or service business with up to 2,500 contacts, this is the free plan we'd suggest trying first. It covers the newsletter and the follow-ups.
+For a young software company with up to 2,500 contacts, this is the free plan we'd suggest trying first. It covers the newsletter and the follow-ups.
 
 If two or more people need their own login, look at Zoho Campaigns. You'd have a smaller list, but five people could use it.
 
@@ -186,7 +186,7 @@ That step is the thing to plan for. Your 2,501st subscriber means moving to the 
 
 Choose beehiiv if writing is the product and you plan to earn from it. The free plan gives you enough time to see whether people want to read it.
 
-If the newsletter is there to support a shop or a service, most of what makes beehiiv special won't be useful to you. EmailOctopus or Sender will do the job, and they cost far less later.
+If the newsletter is there to support an app or a service, most of what makes beehiiv special won't be useful to you. EmailOctopus or Sender will do the job, and they cost far less later.
 
 **Where beehiiv shines:**
 - **Issues keep working after you send them**: They stay on your website, where new readers can find them.
@@ -218,7 +218,7 @@ These are the prices for 5,000 subscribers, billed monthly, which is where you'd
 
 If you're launching a first course, that's most of what you need in one account. You could build a page that explains it, take payments, give students access, and email everybody who signed up but didn't buy. Doing that with separate tools would mean at least two or three subscriptions.
 
-The limits show up when you try to organize people. You get one tag, a label you add to a contact, so you can mark who bought the course but not who came to your open day as well. There's also just one automation rule.
+The limits show up when you try to organize people. You get one tag, a label you add to a contact, so you can mark who bought the course but not who came to your webinar as well. There's also just one automation rule.
 
 There's a ceiling on sales too. Once you've [sold $10,000 in total](https://help.systeme.io/article/1509-how-systeme-io-subscription-plans-are-moderated), you have three days to upgrade before your payment pages stop working. At $17 a month, though, you can probably manage that by then.
 
@@ -250,13 +250,13 @@ Each plan raises the limits on contacts, funnels, courses and rules:
 
 [![Zoho Campaigns page](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-- **Best for:** clubs, charities and small teams that take turns with the newsletter
+- **Best for:** small teams that take turns with the newsletter
 - **Pricing:** Free for 500 contacts; Standard $7/month for 1,000
 - **What stands out:** five people can log in for free
 
 [Zoho Campaigns](https://www.zoho.com/campaigns/) is the email tool from Zoho, which makes business software for nearly everything an office does. The free plan covers 500 people and 2,000 emails a month, so you can write to all of them once a week.
 
-What's unusual is that five people can have an account. In a club where three volunteers share the newsletter, each can log in with their own password, and nobody has to hand theirs over when they leave. Most of the other free plans here stop at one or two logins, although systeme.io also lets you add assistants without a limit.
+What's unusual is that five people can have an account. If a founder, a marketer and someone from support share the newsletter, each can log in with their own password, and nobody has to hand theirs over when they leave. Most of the other free plans here stop at one or two logins, although systeme.io also lets you add assistants without a limit.
 
 It also includes a drag-and-drop editor and AI that helps you draft your text. The design is practical more than pretty, and it can feel a bit like office software. If that doesn't bother you, there's nothing difficult about it.
 
@@ -296,7 +296,7 @@ Billed monthly, the smallest sizes cost:
 
 [Brevo](https://www.brevo.com/) is an email marketing tool that counts emails instead of people. You can store [up to 100,000 contacts](https://help.brevo.com/hc/en-us/articles/208580669) for free, but you can only send 300 emails a day, and anything you don't use today is lost.
 
-That makes it awkward for a normal newsletter. If you have 900 people, the first 300 would get it on Tuesday, the next 300 on Wednesday and the rest on Thursday. An email that says "come by on Wednesday" would reach the last group too late.
+That makes it awkward for a normal newsletter. If you have 900 people, the first 300 would get it on Tuesday, the next 300 on Wednesday and the rest on Thursday. An email that says "join our webinar on Wednesday" would reach the last group too late.
 
 It works much better for emails that go out one by one. Automations are included for up to 2,000 contacts, so you can send a thank-you to each person who fills in a form, or a reminder a week after someone buys. Very few small businesses would need more than 300 of those in a day.
 
@@ -350,7 +350,7 @@ If you expect to reach a thousand people soon, start with Sender or EmailOctopus
 
 **Where MailerLite shines:**
 - **It's easy to learn**: You can have a form, a welcome email and a first newsletter ready in an evening.
-- **You get more than email**: The free website gives you a place to put your form and your opening hours.
+- **You get more than email**: The free website gives you a place to put your form and explain what your product does.
 - **People who leave don't take up space**: Unsubscribed contacts don't count toward the 250.
 
 **What could be improved:**
@@ -405,13 +405,13 @@ Go by the number of people you have today, not the number you're hoping for:
 - You want to send thank-yous and reminders one at a time: **Brevo**
 - You want to learn the basics with a brand-new list: **MailerLite**
 
-Then try to send something this week, even if it's only a few lines and a photo. If you're not sure what to include, these [seven steps for a first newsletter](/blog/how-to-create-a-newsletter) will help.
+Then try to send something this week, even if it's only a few lines and a screenshot. If you're not sure what to include, these [seven steps for a first newsletter](/blog/how-to-create-a-newsletter) will help.
 
 ## What you may still have to pay for
 
 The software is free, but there are two other things to budget for:
 
-- **Your own domain:** Most tools ask you to send from an address like hello@yourshop.com instead of a Gmail address. [Google tells senders not to impersonate Gmail](https://support.google.com/mail/answer/81126), and a newsletter tool sending as a Gmail address looks like exactly that. A domain costs around $10 to $20 a year. You'll need to prove that it's yours by adding a few records, and our guide to [DMARC](/blog/what-is-dmarc) explains how.
+- **Your own domain:** Most tools ask you to send from an address like hello@yourcompany.com instead of a Gmail address. [Google tells senders not to impersonate Gmail](https://support.google.com/mail/answer/81126), and a newsletter tool sending as a Gmail address looks like exactly that. A domain costs around $10 to $20 a year. You'll need to prove that it's yours by adding a few records, and our guide to [DMARC](/blog/what-is-dmarc) explains how.
 - **A postal address:** In the United States, [every marketing email has to include a real postal address](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). If you work from home and don't want to share yours, a registered post office box counts.
 
 ## How to stay on a free plan for longer

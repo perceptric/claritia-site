@@ -8,7 +8,7 @@ date: 2027-09-26
 
 The newsletter went out this morning, and the report has a number in red. *Bounced: 3.4%.*
 
-It doesn't sound like much. Ninety-six and a half people out of a hundred got it. You'd be pleased with 96.6% in an exam.
+It doesn't sound like much. Ninety-six and a half people out of a hundred got it. For most numbers in marketing, 96.6% would be a good result.
 
 With email, though, 3.4% is high. Most businesses are under 1%, and some email tools pause an account somewhere between 2% and 5%. So it's good that you looked. The number is one of the easiest in email marketing to bring down, because every bounce comes with a reason attached, and after you've read a few of them you usually know what happened.
 
@@ -26,7 +26,7 @@ Email bounce rate is the share of your emails that were refused and came back. D
 
 **Bounced emails ÷ sent emails × 100 = bounce rate**
 
-We'll stay with one example. It's a small zoo, it's made up, and it has a newsletter with 4,000 readers and a very popular otter.
+We'll stay with one example. It's a made-up company that sells an AI notetaker for meetings, and its newsletter has 4,000 readers.
 
 136 ÷ 4,000 × 100 = 3.4%
 
@@ -48,7 +48,7 @@ The codes come from [an internet standard](https://www.rfc-editor.org/rfc/rfc346
 
 A soft bounce can turn into a hard one if it goes on long enough. In Mailchimp, for example, that happens [after 7 soft bounces for somebody who's never been active, and up to 15 for somebody who has](https://mailchimp.com/help/soft-vs-hard-bounces/).
 
-In the zoo's report, 104 of the 136 were hard and 32 were soft. That's 2.6% and 0.8%. The 32 can wait. The 104 are the story.
+In the notetaker company's report, 104 of the 136 were hard and 32 were soft. That's 2.6% and 0.8%. The 32 can wait. The 104 are the ones to look into.
 
 ## What Is a Good Email Bounce Rate?
 
@@ -60,7 +60,7 @@ Under 1%, hard and soft together. These are the averages that three email compan
 | [MailerLite](https://www.mailerlite.com/blog/understanding-soft-and-hard-bounced-emails) | 0.55% | Its own customers. It doesn't give the period |
 | [Brevo](https://www.brevo.com/blog/email-marketing-benchmarks/) | 0.51% | More than 175,000 customers in 2025 |
 
-Your line of work makes a difference. In MailerLite's list, online shops are at 0.39% and non-profits at 0.47%. Restaurants have 0.73%, and construction companies come last with 1.89%. That makes sense when you think about where the addresses come from. An online shop's customer types her address because she wants the parcel. A builder's customer writes it on a clipboard, in the wind.
+Your line of work makes a difference. In MailerLite's list, online shops are at 0.39% and non-profits at 0.47%, and construction companies come last with 1.89%. That makes sense when you think about where the addresses come from. Somebody who orders online types the address carefully, because the receipt goes there. An address that's written down by hand, or typed into a phone at a busy event, has more chances to go wrong.
 
 ## The Limits That Get You Paused
 
@@ -74,7 +74,7 @@ Here it stops being a matter of taste. Email tools share their sending addresses
 | [MailerLite](https://www.mailerlite.com/legal/anti-spam-policy) | More than 5% is too many |
 | [Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/faqs-enforcement.html) | Aim for under 2%. Your account goes under review at 5% and may be paused at 10% |
 
-With 2.6% hard bounces, the zoo would be in trouble at Brevo and fine at Amazon. You don't want to be anywhere near finding out.
+With 2.6% hard bounces, the notetaker company would be in trouble at Brevo and fine at Amazon. You don't want to be anywhere near finding out.
 
 There's a second cost that nobody writes to you about. Gmail and the others see those failed deliveries too, and a sender who gets many addresses wrong looks like one who doesn't know the people on the list. That makes it harder for [the rest of your email to reach the inbox](/blog/email-deliverability).
 
@@ -82,16 +82,16 @@ There's a second cost that nobody writes to you about. Gmail and the others see 
 
 Open the report, find the list of bounced addresses, and read the first twenty. You're looking for something they have in common. It's nearly always one of these.
 
-**They all came from the same place.** The zoo sorted its 104 hard bounces by where each address was collected:
+**They all came from the same place.** The notetaker company sorted its 104 hard bounces by where each address was collected:
 
 | Where the address came from | People on the list | Hard bounces | Rate |
 |---|---|---|---|
 | The website form | 2,650 | 9 | 0.3% |
-| Paper cards at the ticket desk | 880 | 71 | 8.1% |
-| Teachers who booked a school visit | 470 | 24 | 5.1% |
+| Paper sign-up sheets at conferences | 880 | 71 | 8.1% |
+| People who booked a demo with a work address | 470 | 24 | 5.1% |
 | **Total** | **4,000** | **104** | **2.6%** |
 
-So there's nothing wrong with the newsletter. There's something wrong with a clipboard. The teachers are a different case: they change schools, and the old address goes with the job.
+So there's nothing wrong with the newsletter. The problem is the paper sheets, where handwriting gets misread. The demo bookings are a different case: people change jobs, and the old address goes with the job.
 
 **They're old.** If you haven't written to a group for a year, all the addresses that died in that year bounce on the same day.
 
@@ -120,20 +120,20 @@ The first two are about the address. The last three are about you, and for those
 ### This week
 
 - **Check that hard bounces are blocked.** In most tools it's automatic. Look one up and see whether it says "cleaned," "suppressed" or "blocked."
-- **Fix the typos you're sure about.** otterfan@gmial.com is a person who'd like to read about otters.
+- **Fix the typos you're sure about.** sam@gmial.com is a person who'd like your newsletter.
 - **Look at the codes.** If any of them begins with 5.7, stop here and repair your domain's records first.
-- **Take the bad group out.** The zoo pauses its paper cards and school contacts, and sends to everyone else.
+- **Take the bad group out.** The notetaker company pauses its conference and demo contacts, and sends to everyone else.
 
 What would that do? The next newsletter goes to 2,641 people from the website, which is 2,650 without the 9. If about as many fail again, that's 0.3%.
 
 ### This month
 
-- **Check the group you took out.** For the zoo's 1,255 it costs about ten dollars. We've compared the tools and what the results mean in our guide to [email verification](/blog/email-verification).
+- **Check the group you took out.** For the notetaker company's 1,255 it costs about ten dollars. We've compared the tools and what the results mean in our guide to [email verification](/blog/email-verification).
 - **Write to the ones that pass, in a small batch.** Say who you are and where they signed up.
 
 ### From now on
 
-- **Get rid of the clipboard.** Put a QR code on the ticket desk that opens the form on people's own phones. They type their own address, and they know how to spell it.
+- **Get rid of the paper sheet.** Put a QR code on your conference stand that opens the form on people's own phones. They type their own address, and they know how to spell it.
 - **Let the form catch mistakes.** A good one notices an address without a dot, or gmial.com, before it's sent.
 - **Send a first email immediately.** If the address is wrong, you find out about one person today and not about ninety in the spring. That's one of the jobs of a [welcome email](/blog/welcome-email).
 - **Write at least every month or two.** Lists go bad in the dark.
@@ -145,9 +145,9 @@ It's tempting to tidy up everything that's red. But a full mailbox may belong to
 
 ## How Claritia Handles Bounces
 
-[Claritia](/platform/email) is our tool. It checks the addresses on your list and marks them as valid, risky or invalid, and it leaves the invalid ones out when you send. An address that's been blocked stays blocked. On the Pro plan, at $199 a month, you can also see bounces for each mailbox provider, which helps with the "they're all at one provider" question.
+[Claritia](/platform/email) checks the addresses on your list and marks them as valid, risky or invalid, and it leaves the invalid ones out when you send. An address that's been blocked stays blocked. On the Pro plan, at $199 a month, you can also see bounces for each mailbox provider, which helps with the "they're all at one provider" question.
 
-It can't tell you that the ticket desk has a clipboard. If you give each form its own name, though, you'll see which one the bad addresses came from.
+It can't tell you that your conference stand still uses paper. If you give each form its own name, though, you'll see which one the bad addresses came from.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your list and see what it would leave out before you send. You get 14 days, and we don't want your card.
 
@@ -155,7 +155,7 @@ It can't tell you that the ticket desk has a clipboard. If you give each form it
 
 A bounce rate is a number about where your addresses come from. The email you wrote this morning has almost nothing to do with it.
 
-So before you do anything else, sort those bounced addresses by source. It takes ten minutes. If most of them come from one place, you've found your clipboard, and everything on the list above gets easier.
+So before you do anything else, sort those bounced addresses by source. It takes ten minutes. If most of them come from one place, you've found the cause, and everything on the list above gets easier.
 
 ## FAQ
 

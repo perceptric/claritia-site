@@ -10,7 +10,7 @@ SendGrid is one of the best-known ways to send email from a website or app, and 
 
 Each of those points to a different replacement. A tool with a good free plan won't necessarily keep a long history, and the services developers love often have nothing for the person writing the newsletter.
 
-This guide compares eight SendGrid alternatives and says which problem each one solves. We've also worked out what they'd all cost for the same small business, because the starting prices are hard to compare on their own.
+This guide compares eight SendGrid alternatives and says which problem each one solves. We've also worked out what they'd all cost for the same small software company, because the starting prices are hard to compare on their own.
 
 ## What SendGrid costs today
 
@@ -27,7 +27,7 @@ For app email alone, $19.95 for 50,000 emails is a good price, and few services 
 
 ## What is a SendGrid alternative?
 
-A SendGrid alternative is a service that sends the emails your website or app depends on, like receipts, sign-in codes and booking confirmations. Your code asks for an email, and the service delivers it and keeps a record of what happened.
+A SendGrid alternative is a service that sends the emails your website or app depends on, like receipts, sign-in codes and trial reminders. Your code asks for an email, and the service delivers it and keeps a record of what happened.
 
 Some alternatives handle newsletters as well, and that splits this list in two:
 
@@ -148,7 +148,7 @@ All [plans](https://resend.com/pricing) are billed monthly, with no yearly optio
 
 [Postmark](https://postmarkapp.com/) is an email delivery service for developers, built mostly around the emails people are waiting for. It solves the "I never got it" problem better than anything else here.
 
-You can open any email from the last 45 days and read it exactly as it was sent. Imagine a theater where someone turns up on Saturday without the ticket they bought three weeks ago. With Postmark, the box office can find the message, see that the address was misspelled and send it again. On SendGrid Essentials, that record would have been gone for more than two weeks.
+You can open any email from the last 45 days and read it exactly as it was sent. Imagine you sell desktop software, and someone can't activate it because the license key they bought three weeks ago never arrived. With Postmark, your support team can find the message, see that the address was misspelled and send it again. On SendGrid Essentials, that record would have been gone for more than two weeks.
 
 Postmark also keeps app email and bulk email in separate streams. If a newsletter gets complaints, it's less likely to slow down the receipts and password resets.
 
@@ -232,7 +232,7 @@ These [starting prices](https://www.brevo.com/pricing/) are for monthly billing,
 
 [Mailgun](https://www.mailgun.com/) is an email service for developers, similar to SendGrid's API, with servers in the US and the EU. It stands out if you send from a lot of different domains.
 
-Suppose you make booking software for 200 theaters, and each of them wants its tickets to come from its own address. That means setting up 200 sending domains. Mailgun allows 1,000 from the Foundation plan at $35 a month, while Resend includes that many on its $90 plan.
+Suppose you make status page software for 200 companies, and each of them wants its incident updates to come from its own address. That means setting up 200 sending domains. Mailgun allows 1,000 from the Foundation plan at $35 a month, while Resend includes that many on its $90 plan.
 
 Mailgun is also good at receiving email. When a customer replies to an automatic message, Mailgun can pass the reply to your app, so it can end up in your support system. It can check addresses before you send to them too.
 
@@ -291,7 +291,7 @@ Small businesses without a developer should skip it. MailerSend and Brevo cost a
 **What could be improved:**
 - **You build the rest**: Templates for colleagues, reports and searchable history are up to your developers.
 - **No lasting free plan**: New AWS customers get up to $200 in credits to use within 12 months.
-- **Attachments cost extra**: Data is billed at $0.12 per GB, which matters if you send PDF tickets or invoices.
+- **Attachments cost extra**: Data is billed at $0.12 per GB, which matters if you send PDF contracts or invoices.
 
 #### Amazon SES pricing
 
@@ -312,7 +312,7 @@ There are four [plans](https://aws.amazon.com/ses/pricing/), and new accounts st
 
 [Mailtrap](https://mailtrap.io/) is an email service with a safe place for testing. While you're building, your app sends its emails to the sandbox, where the team can check them and nobody else receives anything.
 
-That's useful because emails tend to break in unusual cases. A ticket for one adult looks fine, but a group booking with a discount code might show the wrong total. In a sandbox you can run through every combination you can think of before a customer finds the mistake.
+That's useful because emails tend to break in unusual cases. A receipt for one monthly seat looks fine, but a yearly plan with ten seats and a discount code might show the wrong total. In a sandbox you can run through every combination you can think of before a customer finds the mistake.
 
 Mailtrap also sends live email, and it reports results separately for each mailbox provider. If Gmail accepts everything and Outlook doesn't, you'll see that straight away, where a single average would hide it.
 
@@ -355,7 +355,7 @@ Here are the [live sending plans](https://mailtrap.io/pricing/). Paying yearly t
 
 With most of the developer tools here, the design of a receipt is part of the code. If your address changes, someone has to ask a developer to update it. In MailerSend, whoever notices can open the email and fix it themselves.
 
-From the Starter plan, you can also text people in the US and Canada. A venue could use that when a show is canceled in the afternoon and an email might not be read in time.
+From the Starter plan, you can also text people in the US and Canada. A hosting company could use that when a server goes down and an email might not be read in time.
 
 MailerSend doesn't list marketing automation, so newsletters and welcome series would need another tool.
 
@@ -386,7 +386,7 @@ If you go over the allowance, emails keep going out and the extra ones are bille
 
 ## SendGrid alternatives compared on price
 
-To see how the bills compare, take one small business as an example. Its website sends 20,000 ticket emails a month, and it sends one monthly newsletter to 5,000 people, so 25,000 emails altogether.
+To see how the bills compare, take a small company with an invoicing app as an example. The app sends 20,000 receipts a month, and the company sends one monthly newsletter to 5,000 people, so 25,000 emails altogether.
 
 | Tool | Monthly bill | Newsletter included? | How far back can you look? |
 |---|---|---|---|
@@ -397,8 +397,8 @@ To see how the bills compare, take one small business as an example. Its website
 | Brevo | More than $9 | Yes | Not listed |
 | Mailgun | $35 | Only through the API | 5 days on Foundation |
 | Amazon SES | About $4 | Only through the API | Depends on what you build |
-| Mailtrap | $25 for tickets | A separate product | 5 days on Basic |
-| MailerSend | $35 for tickets | No | 7 days on Starter |
+| Mailtrap | $25 for receipts | A separate product | 5 days on Basic |
+| MailerSend | $35 for receipts | No | 7 days on Starter |
 
 The Claritia bill is Growth with two extra packs, and the Mailtrap one is Basic with 10,000 extra emails. MailerSend would be about $29.50 on Hobby with extra emails, but you'd only have one day of history.
 

@@ -11,7 +11,7 @@ MailerLite gives you 25 days to change your mind. You ask it to delete your acco
 
 You came here to keep the list, and that part is easy enough. An admin exports it, and we'll go through how. What catches people is the rest of the account. MailerLite also makes websites, landing pages and forms, and if you built one there two years ago, it's still there. It goes when the account goes.
 
-Take a fencing club. We've invented it, but there are plenty like it. A volunteer called Marit sends the newsletter, and as far as she knows that's all MailerLite is for. Then she looks around. The training timetable that everyone has bookmarked is a MailerLite page. The waiting list for summer camp is a MailerLite form. And every beginner who signs up gets three emails about shoes and safety, written by somebody who left. If she'd deleted it on Monday, she'd have found out from a parent standing outside a locked gym.
+Take a small company that makes a browser extension for designers. We've invented it, but there are plenty like it. The founder sends the newsletter, and as far as she knows that's all MailerLite is for. Then she looks around. The release notes page that customers have bookmarked is a MailerLite page. The waitlist for the beta is a MailerLite form. And every new user gets three emails about setting up the extension, written by somebody who left. If she'd deleted the account on Monday, she'd have found out from a customer whose bookmark had stopped working.
 
 **To delete a MailerLite account and keep your list, export your subscribers first, one file for each kind, then move any pages and forms it hosts, and only then ask MailerLite to delete it.** The 25 days start when you ask.
 
@@ -33,14 +33,14 @@ The third one happens all the time. You switch tools, you mean to close the old 
 
 The free plan holds 250 active subscribers and sends 2,500 emails a month, with three automations, three forms, one landing page and one website. Over 250 people, MailerLite pauses your campaigns, your automations and new imports. It doesn't remove anybody.
 
-If you just want somewhere to look up what you wrote last spring, paused is fine. Marit's club has 900 subscribers, so it couldn't send from there. But it could keep the account as a cupboard while everyone gets used to the new tool.
+If you just want somewhere to look up what you wrote last spring, paused is fine. The extension company has 900 subscribers, so it couldn't send from there. But it could keep the account as a cupboard while everyone gets used to the new tool.
 
 ## Find Out What Else Is in There
 
 Give this half an hour before you export anything. Go through the account and write down everything that somebody outside it can see or receive:
 
 - **Websites and landing pages.** Open each one. Where will it live now? If your own web address points at it, that has to be changed too, once the new page is up.
-- **Forms on other sites.** On your blog, on your link-in-bio page, on the website of a club you ran an event with once. Look for all of them.
+- **Forms on other sites.** On your blog, on your link-in-bio page, on the website of a company you ran a webinar with once. Look for all of them.
 - **Automations.** Write down what starts each one, how long it waits and what the emails say. Copy the text out.
 - **Things you sell.** MailerLite can sell digital products and paid newsletters. If you have paying customers there, ask its support what happens to them before you do anything else.
 - **Links in old emails.** People click on newsletters from months ago. Links to MailerLite pages will stop working, so think about which ones matter.
@@ -77,16 +77,16 @@ Now add up the rows in all the files and compare that with the total MailerLite 
 
 ## A Five-Week Plan for Leaving
 
-There's no prize for speed, and for a few weeks you'll be glad the old account still works. Here's how it could go for the club:
+There's no prize for speed, and for a few weeks you'll be glad the old account still works. Here's how it could go for the extension company:
 
-| When | What Marit does |
+| When | What to do |
 |---|---|
-| Week 1 | Exports the five files. Copies out the beginner emails, the templates and the text on the pages |
-| Week 2 | Sets up the new tool. Loads the block list first, then the active people. Sends a test to herself |
-| Week 3 | Puts up the new timetable and the new camp form. Changes the links. Switches off the MailerLite automations one by one, as each new one starts working |
-| Week 4 | Sends the first real newsletter from the new tool. Exports the unsubscribed list **again** and blocks anyone new |
-| Week 5 | Cancels the paid plan, or lets it run to the end of the cycle. Has one last look for old forms and links |
-| End of week 5 | Asks MailerLite to delete the account. The 25 days begin |
+| Week 1 | Export the five files. Copy out the setup emails, the templates and the text on the pages |
+| Week 2 | Set up the new tool. Load the block list first, then the active people. Send yourself a test |
+| Week 3 | Put up the new release notes page and the new beta waitlist form. Change the links. Switch off the MailerLite automations one by one, as each new one starts working |
+| Week 4 | Send the first real newsletter from the new tool. Export the unsubscribed list **again** and block anyone new |
+| Week 5 | Cancel the paid plan, or let it run to the end of the cycle. Have one last look for old forms and links |
+| End of week 5 | Ask MailerLite to delete the account. The 25 days begin |
 
 A few of those are in that order for a reason. The block list goes in before the active list so the new tool already knows who to leave alone when everybody else arrives. The automations go off one at a time because if you stop them all on Tuesday, whoever joins on Wednesday hears nothing. And the second export in week 4 is there because people kept unsubscribing while you were busy. Your week 1 file has never heard of them.
 
@@ -122,13 +122,13 @@ And if you wake up on day three and regret it, contact MailerLite that morning. 
 
 ## Is It Worth Switching?
 
-Depends why you're going. If it's the price, check first, because MailerLite isn't expensive. Its Comfort plan is $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing), as of December 22, 2026. Our own product, Claritia, is $59 for up to 2,500 people and $74 for 5,000, if you write to everyone four times a month. MailerLite is still cheaper at 10,000, at $89 to our $104. For a club with 900 people, you'd be paying us $40 a month more.
+Depends why you're going. If it's the price, check first, because MailerLite isn't expensive. Its Comfort plan is $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing), as of December 22, 2026. [Claritia](/pricing), an AI marketing platform, is $59 for up to 2,500 people and $74 for 5,000, if you write to everyone four times a month. MailerLite is still cheaper at 10,000, at $89 to Claritia's $104. With 900 subscribers, Claritia would cost you $40 a month more.
 
-What you'd be paying for is less running around. When the club opens a new beginners' class, Marit writes an email, then an Instagram post, then a Facebook post, then a form, and somewhere along the way the start time changes. In Claritia she'd describe the class once and get all four as drafts on one calendar. She changes what she likes, and nothing goes out until she approves it.
+What you'd be paying for is having the whole announcement in one place. When you open a beta, you write an email, then a LinkedIn post, then a post for X, then a sign-up form, and somewhere along the way the start date changes. In Claritia you'd describe the beta once and get all four as drafts on one calendar. You edit the drafts, and each one waits for your approval.
 
 ![A week of emails, posts and a form on one calendar in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-We don't build whole websites, and we don't have a shop. If your site or your products live in MailerLite and you're happy with them, that's a very good reason to stay. If you'd like to see who else is out there, we've compared eight [MailerLite alternatives](/blog/best-mailerlite-alternatives).
+Claritia doesn't build whole websites, and it can't sell products for you. If your site or your products live in MailerLite and you're happy with them, that's a very good reason to stay. If you'd like to see who else is out there, we've compared eight [MailerLite alternatives](/blog/best-mailerlite-alternatives).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your list settled somewhere new before the 25 days begin.
 

@@ -81,7 +81,7 @@ So the list matters twice. Dead addresses hurt you now, and people who never ask
 
 ### 4. Is this normal for them?
 
-A telescope shop we've made up sends 3,000 emails on the first Tuesday of the month. Everybody's used to it. In November it finds an old contest list and sends 30,000 on a Friday night.
+Say a company that makes a video captioning tool sends 3,000 emails on the first Tuesday of the month. Everybody's used to it. In November it finds an old list from a conference prize draw and sends 30,000 on a Friday night.
 
 To a mailbox provider, that looks like a break-in. Even if every address is fine, the email slows down, or goes to spam, until the provider has worked out what's going on. A new domain has the same trouble with any amount, because nobody has seen it before.
 
@@ -121,7 +121,7 @@ You can't see the inbox directly, so you look at four things around it. Do it on
 
 [Google Postmaster Tools](https://support.google.com/mail/answer/9981691) is free. You add your domain, prove it's yours with one record, and after that it shows you what Gmail users do with your email. If you send only a little, [some days will be blank](https://support.google.com/mail/answer/14668346).
 
-Number 4 is the most useful of the five. Here's the telescope shop over three months:
+Number 4 is the most useful of the five. Here's what the captioning company might see over three months:
 
 | | September | October | November |
 |---|---|---|---|
@@ -131,7 +131,7 @@ Number 4 is the most useful of the five. Here's the telescope shop over three mo
 | Bounces | 0.4% | 0.5% | 3.8% |
 | Spam reports at Gmail | 0.05% | 0.06% | 0.4% |
 
-You could have told them without the table that the contest list was a bad idea. The table tells them where it hurt and how badly, and next month it'll tell them if it's healing.
+You could have told them without the table that the prize draw list was a bad idea. The table tells them where it hurt and how badly, and next month it'll tell them if it's healing.
 
 There are paid tools that send your email to a set of test inboxes and report where it landed. For a business with a few thousand readers, the five lines above are enough.
 
@@ -149,17 +149,17 @@ If more than one thing is wrong, go from the top. Each one makes the next one ea
 
 If you've just found your last email in the spam folder and you're here in a hurry, go to [why your emails go to spam](/blog/why-are-my-emails-going-to-spam). It's the same knowledge, arranged for emergencies.
 
-The telescope shop would take the contest list out again and send its December email only to people who opened in the last 60 days. In January it would add those who opened in the last six months. It wouldn't apologize to anyone, because the people who got that email in spam don't know about it.
+The captioning company would take the prize draw list out again and send its December email only to people who opened in the last 60 days. In January it would add those who opened in the last six months. It wouldn't apologize to anyone, because the people who got that email in spam don't know about it.
 
 ## Habits That Keep You in the Inbox
 
 Most of deliverability is housekeeping, and it's done in small bits.
 
 - **Send on a rhythm.** Every other week is better than silence followed by a flood.
-- **Say what people are signing up for**, right on the form. "Two emails a month about the night sky" gets fewer spam reports than "Subscribe."
+- **Say what people are signing up for**, right on the form. "Two emails a month about making better videos" gets fewer spam reports than "Subscribe."
 - **Send the first email straight away.** People remember you for about a day. A [welcome email](/blog/welcome-email) uses that.
 - **Make leaving easy.** An unsubscribe costs you one reader. A spam report costs you a bit of everybody.
-- **Keep receipts and promotions apart.** [Google advises against mixing them](https://support.google.com/mail/answer/81126), and you don't want an order confirmation to suffer for a sale. Some companies use a separate address or subdomain for each.
+- **Keep receipts and promotions apart.** [Google advises against mixing them](https://support.google.com/mail/answer/81126), and you don't want a password reset to suffer for a promotion. Some companies use a separate address or subdomain for each.
 - **Raise the amount slowly** when you grow, and before the holidays most of all.
 
 What about the logo you sometimes see next to an email? That's called [BIMI](/blog/bimi). It's a nice extra for later, and it doesn't move anything out of spam.
@@ -174,7 +174,7 @@ Stay on the shared one, and choose an email tool that's strict about who it lets
 
 ## Where Claritia Fits In
 
-We make [Claritia](/platform/email), so this is us talking about our own tool. Campaigns go out from your own domain, and you can see that SPF, DKIM and DMARC pass. From the Pro plan, at $199 a month, it also shows bounces and spam complaints for each mailbox provider, so number 4 on the monthly check has some company. Opens and clicks made by software aren't counted. A new domain starts at 500 emails a day, and the limit doubles each week.
+[Claritia](/platform/email) is an AI marketing platform with email built in. Campaigns go out from your own domain, and you can see that SPF, DKIM and DMARC pass. From the Pro plan, at $199 a month, it also shows bounces and spam complaints for each mailbox provider, so number 4 on the monthly check has some company. Opens and clicks made by software aren't counted. A new domain starts at 500 emails a day, and the limit doubles each week.
 
 It has limits. It can't promise you the inbox, and it can't show you which folder an email landed in. If you want test inboxes, you'll need a separate tool. You'd still set up Google Postmaster Tools yourself, too.
 

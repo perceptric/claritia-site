@@ -5,7 +5,7 @@ description: Inbound lead generation for small B2B teams: the channels that brin
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Inbound lead generation is the work of attracting potential buyers and getting them to contact you first. It needs two things: a reason for buyers to find you, and a quick way for them to reach you once they do.
@@ -28,17 +28,17 @@ This guide covers which channels to choose, what the form should ask, how fast t
 
 Inbound lead generation means publishing something useful, showing up where your buyers look, and giving them an easy way to reach you, such as a short form or a booking page. The people who get in touch are called inbound leads.
 
-Our example in this guide is illustrative. A company of six people runs forklift and machine safety training for small factories. Marta manages operations at one of those factories. She has new hires starting soon and nobody to train them.
+Our example in this guide is illustrative. A company of six people sells security training software to small tech companies. Marta manages operations at one of those companies. She has new hires starting soon, a customer who wants proof that everyone has been trained, and no training to give them.
 
-Marta is one of four inbound leads the training company gets that week. Each arrives by a different route, and the buyer makes the first move every time:
+Marta is one of four inbound leads the software company gets that week. Each arrives by a different route, and the buyer makes the first move every time:
 
 :::board
 title: Inbound leads this week
 columns: Lead | How they found us | First contact
 Marta, operations manager | Search, then a guide | #Form
-Owen, plant owner | A customer's advice | #Phone call
+Owen, startup founder | A customer's advice | #Phone call
 Ines, HR manager | An AI tool's answer | #Form
-Paul, site supervisor | A review site | #Chat
+Paul, IT manager | A review site | #Chat
 pop: users | All four wrote or called first | That makes them inbound
 :::
 
@@ -59,10 +59,10 @@ For Marta, the six steps look like this:
 
 :::steps
 title: From a search to a call with Marta
-search | Attract | She finds the guide to training new forklift drivers
+search | Attract | She finds the guide to security training for new hires
 form | Convert | She fills in the form below it
 check | Qualify | 12 people to train, within a month
-users | Route | Her request goes to Jon, who plans the courses
+users | Route | Her request goes to Jon, who runs the demos
 cal | Book | She picks Tuesday at 10
 bell | Follow up | A reminder goes out on Monday
 :::
@@ -76,14 +76,14 @@ Choose two or three channels, because each one needs regular work. Put every ide
 - Your buyers already use it when they have the problem you solve.
 - You can keep it going every month, including a busy one.
 
-The training company runs five ideas through both tests and starts with the three that pass:
+The company runs five ideas through both tests and starts with the three that pass:
 
 :::board
 title: Which channels should we start with?
 columns: Channel | Buyers use it? | Can we keep it up? | Decision
 Guides for search | +Yes | +One a month | Start now
-Customer referrals | +Yes | +After each course | Start now
-Factory managers' group | +Yes | +An hour a week | Start now
+Customer referrals | +Yes | +After each rollout | Start now
+IT managers' group | +Yes | +An hour a week | Start now
 Paid ads | +Yes | ~Needs a budget | Later
 Weekly podcast | -Not that we know of | -No | Skip
 pop: check | Three are enough | Each has a clear monthly task
@@ -93,9 +93,9 @@ pop: check | Three are enough | Each has a clear monthly task
 
 A page that answers a buyer's search plainly can bring in leads for years. Cover three kinds of search:
 
-- **The problem:** "how to train new forklift drivers"
-- **The solution:** "on-site forklift training for factories"
-- **The comparison:** "in-house trainer or outside company"
+- **The problem:** "how to train new hires on security"
+- **The solution:** "security training software for startups"
+- **The comparison:** "security training software or a yearly workshop"
 
 The questions your sales team hears every week are the pages to write first.
 
@@ -109,10 +109,10 @@ Buyers also ask AI tools for recommendations. You can't control the answer, but 
 
 ### 3. Offer content that's worth an email address
 
-A guide, template, calculator or checklist gives buyers a reason to tell you who they are. It should be useful even to someone who never buys from you. The training company's checklist helps Marta whichever trainer she picks:
+A guide, template, calculator or checklist gives buyers a reason to tell you who they are. It should be useful even to someone who never buys from you. The security company's checklist helps Marta whichever tool she picks:
 
 :::form
-title: What to ask before you book a safety trainer
+title: What to ask before you buy security training
 text: A one-page checklist, sent to your inbox.
 Your email | marta@example.com
 Would you like our monthly tips too? | Yes please / *Just the checklist*
@@ -131,11 +131,11 @@ B2B buyers check review sites and directories before they talk to you, and an ou
 
 ### 6. Share what you know on social media
 
-Posts from you and your teammates bring people to your site, and so do helpful answers in the places your buyers gather. One clear answer in a group for factory managers shows every member what the training company knows:
+Posts from you and your teammates bring people to your site, and so do helpful answers in the places your buyers gather. One clear answer in a group for IT managers shows every member what the company knows:
 
 :::chat
 Luis: How do you all keep track of whose training is about to run out?
-You: One sheet, with an expiry date next to each name. Sort it by date on the first of the month and book anyone with less than 60 days left.
+You: One sheet, with the date it expires next to each name. Sort it by date on the first of the month and remind anyone with less than 60 days left.
 Luis: That's simpler than what we do now. Thank you.
 You: Glad it helps. We have a blank copy of the sheet if you'd like it.
 :::
@@ -157,18 +157,18 @@ The form is where a visitor becomes a lead, so an improvement here helps every c
 - **Placement.** Put the form on your pricing, product and demo pages, with a popup or slide-in on blog posts.
 - **A next step.** Offer a calendar, a guide or a clear promise of when you'll reply.
 
-The training company asks for five things. The answers show how big the job is and how soon it's needed:
+The company asks for five things. The answers show how big the job is and how soon it's needed:
 
 :::form
-title: Tell us who needs training
+title: Tell us about your team
 text: Five questions. A reply with the next step arrives right away.
 Name | Marta Silva
 Work email | marta@example.com
 How many people? | 1 to 5 / *6 to 20* / More than 20
 When do you need it? | *Within a month* / Within three months / Not sure yet
-What should they learn? | Forklift basics, for new hires
-button: Ask about training
-pop: users | A worthwhile job | 6 to 20 people, within a month
+What should they learn? | Security basics, for new hires
+button: Ask for a demo
+pop: users | A good fit | 6 to 20 people, within a month
 :::
 
 Our guide to [what lead capture is](/blog/what-is-lead-capture) goes deeper into the form itself, or you can start from a [lead generation template](/templates/category/lead-generation).
@@ -185,7 +185,7 @@ columns: When | Without an automatic reply | With one
 Friday, 4:40 pm | Marta sends the form | Marta sends the form
 Friday, 4:41 pm | -Nothing arrives | +An email with a booking link
 Friday, 5:15 pm | She tries another company | +She picks Tuesday at 10
-Monday, 9:00 am | -You reply, and she has a trainer | +You read her answers before the call
+Monday, 9:00 am | -You reply, and she has chosen a tool | +You read her answers before the call
 pop: bell | Lost before Monday | The reply came one weekend late
 :::
 
@@ -209,15 +209,15 @@ Let leads choose a time as soon as they finish the form. Suggesting times by ema
 - **Sensible limits.** Set working hours, buffers between calls, a minimum notice and a daily cap.
 - **A path for poor fits.** Send leads who are too small, or not a match, to a guide or a self-serve option.
 
-The training company needs only one rule, based on the number of people to train:
+The company needs only one rule, based on the number of people to train:
 
 :::board
-title: What happens after the training form
+title: What happens after the form
 columns: People to train | Who takes it | Next step
-#1 to 5 | Nobody yet | Dates of the next open course
+#1 to 5 | Nobody yet | A link to start a free trial
 #6 to 20 | Jon | A 20-minute call
-#More than 20 | Jon and Rosa | A visit to the factory
-pop: cal | Small groups skip the call | They only need a date
+#More than 20 | Jon and Rosa | A demo with their IT team
+pop: cal | Small teams skip the call | They can start on their own
 :::
 
 Claritia has no booking of its own. On every plan, the form's thank-you screen can have a button to your booking page, and from Growth the form can send people straight there.
@@ -234,9 +234,9 @@ Some leads won't book, and some who book won't show up. Four short emails cover 
 If Marta had sent the form and never picked a time, Monday's email could be this short:
 
 :::email
-from: Jon at your training company
-subject: Forklift training for your new hires
-Hi Marta, thanks for asking about forklift basics for your new hires. You mentioned you need it within a month.
+from: Jon at your security training company
+subject: Security training for your new hires
+Hi Marta, thanks for asking about security basics for your new hires. You mentioned you need it within a month.
 A 20-minute call is enough to plan it. If you haven't picked a time yet, choose one here:
 button: Pick a time
 pop: pen | Two details from her form | The topic and the deadline
@@ -272,18 +272,18 @@ A link sent hours later gets fewer bookings than a calendar shown right away. By
 
 ### 5. Losing track of where leads came from
 
-If you can't tell which channel brought your last ten customers, you can't tell which one deserves more of your time. Save the source with every lead, then compare leads with customers. The training company's count changes its plan:
+If you can't tell which channel brought your last ten customers, you can't tell which one deserves more of your time. Save the source with every lead, then compare leads with customers. The security training company's count changes its plan:
 
 :::board
 title: Where the last ten customers came from
 columns: Channel | Leads | Customers | Next step
 Guides for search | 14 | 4 | +Write another
-Customer referrals | 5 | 4 | +Ask after every course
-Managers' group | 9 | 2 | ~Keep going
+Customer referrals | 5 | 4 | +Ask after every rollout
+IT managers' group | 9 | 2 | ~Keep going
 pop: chart | 4 of 5 referrals became customers | The best rate, from the fewest leads
 :::
 
-Search brings the most leads, but referrals turn into customers far more often. Asking for one after every course is the cheapest improvement the company can make.
+Search brings the most leads, but referrals turn into customers far more often. Asking for one after every rollout is the cheapest improvement the company can make.
 
 ### 6. Treating every lead the same
 
@@ -294,7 +294,7 @@ Taken together, the mistakes and their fixes look like this from Marta's side:
 :::compare
 left: How the company loses Marta
 right: How it keeps her
-Nine questions, one about her budget | Five questions about the training
+Nine questions, one about her budget | Five questions about the team
 A shared inbox that everyone watches | Jon's name on her request
 "What times work for you?" on Monday | A booking link on Friday at 4:41
 :::
@@ -305,7 +305,7 @@ The best choice depends on where your leads get stuck. HubSpot and OptinMonster 
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It's our product. It suits small teams that want the form and its follow-up emails in one place.
+[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It suits small teams that want the form and its follow-up emails in one place.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 

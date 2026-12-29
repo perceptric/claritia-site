@@ -30,7 +30,7 @@ The website doesn't say whether your account will stay where it is in the long r
 
 Hi,
 
-We run a small model train shop and we've been on your Pro plan for a while. Our yearly plan renews in June, and I have three questions first.
+We make a time tracking app and we've been on your Pro plan for a while. Our yearly plan renews in June, and I have three questions first.
 
 1. Are you planning to change the price of Pro, or what's in it, in the next year?
 2. Will our account stay in Moosend, or could it move to Constant Contact?
@@ -94,9 +94,9 @@ Moosend is $48 and $160. The table uses the first paid plan of each tool, or Sta
 - **Pricing:** Free plan; Growth from $59/month; Pro $199/month past 40,000 emails; 14-day free trial
 - **What stands out:** it turns one goal into drafts of the emails, social posts and form
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans and drafts whole campaigns. Moosend does a good job of sending an email once you've written it. Claritia helps with the part before that. If a model train shop has a new locomotive arriving on the 14th, the owner can type that in and get an announcement email, a few social posts and a form for reserving one, all on a calendar.
+[Claritia](/platform/campaigns) is an AI marketing platform that plans and drafts whole campaigns. Moosend does a good job of sending an email once you've written it. Claritia helps with the part before that. If a time tracking app has a new calendar integration coming out on the 14th, its marketer can type that in and get an announcement email, a few social posts and a form for early access, all on a calendar.
 
-They'd read through it, correct anything that's wrong, such as the scale of the model, and approve it. Until then nothing is sent or posted. The AI agent, Tia, takes colors, fonts and tone from your website, so the drafts look like they belong to your business.
+They'd read through it, correct anything that's wrong, such as which plans include the integration, and approve it. Until then nothing is sent or posted. The AI agent, Tia, takes colors, fonts and tone from your website, so the drafts look like they belong to your company.
 
 There's one thing to check carefully before you move. Claritia doesn't track which pages or products people look at on your website, so automations that start from a product view won't come across. If you have a Shopify store, it can follow up on a new order or on a checkout that's been left for an hour.
 
@@ -253,13 +253,13 @@ The [Pro plan](https://emailoctopus.com/pricing) moves up by itself as your list
 
 Its team moves your lists, templates and automations free of charge, in up to five days. That takes away the biggest obstacle to leaving Moosend, because its automations can't be exported.
 
-You'd pay $33 a month more than Moosend at 5,000 contacts. If better cart emails bring in one or two more orders a month, that covers it for most shops. If you mostly send store news, it won't.
+You'd pay $33 a month more than Moosend at 5,000 contacts. If better cart emails bring in one or two more orders a month, that covers it for most stores. If you mostly send store news, it won't.
 
 #### Omnisend pros and cons
 
 For a store on Shopify, WooCommerce, BigCommerce or Wix, Omnisend is the upgrade that makes sense. You'll get more out of it than out of a general email tool.
 
-For any other business it's an expensive choice. MailerLite costs $32 less at 5,000 contacts and suits services and clubs much better.
+For any other business it's an expensive choice. MailerLite costs $32 less at 5,000 contacts and suits companies that sell subscriptions much better.
 
 **Where Omnisend shines:**
 - **Emails that are built for selling**: You begin with working store automations, so you don't need to rebuild your Moosend ones step by step.
@@ -289,7 +289,7 @@ You can find more tools like it in our list of [Klaviyo alternatives](/blog/best
 
 [GetResponse](https://www.getresponse.com/) is an email platform with landing pages, popups, sales funnels, webinars and courses. Like Moosend, it doesn't limit how many emails you send on any plan.
 
-The extra features are for teaching. A model shop could run a winter course on building landscapes, with a live session every other Sunday, and handle the sign-ups, reminders and recordings in the same account. The Creator plan includes that for $109 a month at 5,000 contacts.
+The extra features are for teaching. A company with a time tracking app could run a winter course on pricing client projects, with a live session every other Tuesday, and handle the sign-ups, reminders and recordings in the same account. The Creator plan includes that for $109 a month at 5,000 contacts.
 
 Automations are where you'd lose out. Moosend includes them without a limit on its only plan. GetResponse Starter has a welcome series and one automation of your own, so to rebuild a typical Moosend account you'd need Marketer, at almost twice the price.
 
@@ -332,7 +332,7 @@ The number of users is limited. Standard includes one, and you can add two more 
 
 #### Brevo pros and cons
 
-Brevo is best for a seasonal business with a long list. You can store everyone, write a few times a year and pay very little.
+Brevo is best for a company with a long list and only a few big announcements a year. You can store everyone and pay very little in between.
 
 If you email all your contacts every week, staying with Moosend is likely to be cheaper. Its unlimited sending is worth a lot at that pace.
 

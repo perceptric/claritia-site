@@ -17,21 +17,21 @@ This guide compares eight form builders in more detail. For each one, we look at
 
 A lead generation form builder makes forms that collect contact details and a few qualifying answers from your visitors. It also handles what surrounds the form: keeping out spam, recording where each person came from, and passing them to your CRM, calendar or email tool.
 
-Here's what a good one looks like, for a company that makes shop signs:
+Here's what a good one looks like, for a company that builds data connectors between business apps:
 
 :::form
-title: Get a quote for your sign
-text: Three questions about your sign. We reply the same day.
+title: Get a quote for your connector
+text: Three questions about your data. We reply the same day.
 Your name | Nadia Karim
 Email | nadia@example.com
-What do you need? | *Sign above the door* / Window lettering / Both
-Should it light up? | *Yes* / No
-When do you open? | February 8
+What do you need? | *Custom connector* / Ready-made sync / Both
+Should it update live? | *Yes* / No
+When do you need it? | February 8
 button: Get my quote
-pop: flow | One question appears | Window lettering skips the lights
+pop: flow | One question appears | Ready-made sync skips the live updates
 :::
 
-It asks only for what the company needs to work out a price. The question about lights shows up only for people who want a sign, which is called conditional logic.
+It asks only for what the company needs to work out a price. The question about live updates shows up only for people who want a custom connector, which is called conditional logic.
 
 ## What to look for in a lead generation form builder
 
@@ -46,8 +46,8 @@ Saving the source is worth the few minutes it takes. Say a company spends $300 a
 :::board
 title: Two ads, one month
 columns: Ad | Clicks | Quote requests | Cost of each request
-Window lettering | 240 | 6 | -$50
-Shop signs | 110 | 15 | +$20
+Ready-made sync | 240 | 6 | -$50
+Custom connectors | 110 | 15 | +$20
 pop: chart | Fewer clicks, more requests | The form saved the source
 :::
 
@@ -106,14 +106,14 @@ Zoho Forms would be free at both sizes. Typeform also sells extra responses on B
 
 [Claritia](/) is an AI marketing platform that combines forms with email, social posts and campaigns. It can write a lead form from one sentence or by reading your website, and there are 1,000 templates if you'd rather start from something finished.
 
-The follow-up is what makes it a good fit for lead generation. The AI drafts an email in your tone of voice, and once you've approved it, every new lead gets it right after submitting. For the sign company above, it might look like this:
+The follow-up is what makes it a good fit for lead generation. The AI drafts an email in your tone of voice, and once you've approved it, every new lead gets it right after submitting. For the connector company above, it might look like this:
 
 :::email
-from: The sign company
+from: The connector company
 subject: We have your request, Nadia
-Hi Nadia, thanks for telling us about your sign. We'll send you a price by 5 pm today.
-To help us get it right, please reply with a photo of the shop front, taken from across the street.
-button: See signs we've installed
+Hi Nadia, thanks for telling us about your connector. We'll send you a price by 5 pm today.
+To help us get it right, please reply with the names of the two apps and a link to their API docs.
+button: See connectors we've built
 :::
 
 You can also treat leads differently. The workflow below checks one answer from a quote form. Large teams go to a list and trigger a Slack message, and everyone else gets a quote email with a second one two days later:
@@ -124,7 +124,7 @@ For tracking, hidden fields catch UTM tags, and you can add Google Analytics, Go
 
 ### Claritia pros and cons
 
-If you're a small company without a salesperson, Claritia takes care of the part that usually slips. Leads get an answer even when everyone is out on a job, and you don't need a separate email tool for it.
+If you're a small company without a salesperson, Claritia takes care of the part that usually slips. Leads get an answer even when everyone is at a conference, and you don't need a separate email tool for it.
 
 If you get a dozen leads a month and answer them all the same day, the paid plans are more than you need. The Free plan or Zoho Forms would do. If you want people to book a time inside the form, Paperform and Fillout are better suited.
 
@@ -198,7 +198,7 @@ The forms are free, and more advanced features come with [Marketing Hub](https:/
 
 [Typeform](https://www.typeform.com/) is an online form builder that shows one question at a time. It gives you a lot of control over the design, so a lead form can look like a natural part of your brand.
 
-For leads, its most interesting feature is Clarify with AI. If someone types only "a sign" when you ask what they need, the form can ask where it will go and how wide the space is. You get enough detail to prepare a quote without a phone call.
+For leads, its most interesting feature is Clarify with AI. If someone types only "an integration" when you ask what they need, the form can ask which apps it should link and how often the data changes. You get enough detail to prepare a quote without a phone call.
 
 It can also draft a form from a prompt, accept video and audio replies, and summarize open answers. Leads can go to HubSpot, where answers are matched to your existing fields, or to Google Sheets, Notion, Stripe and Calendly.
 
@@ -206,7 +206,7 @@ The limits are strict, though. When you reach your monthly number, your forms go
 
 ### Typeform pros and cons
 
-Choose Typeform if each lead is worth a lot and the impression you make matters. Consultants, studios and agencies often fit that description.
+Choose Typeform if each lead is worth a lot and the impression you make matters. Software agencies and companies that sell large yearly contracts often fit that description.
 
 For large numbers of leads, it's one of the more expensive options here. A thousand responses a month costs $56 at Typeform and nothing at Fillout.
 
@@ -239,7 +239,7 @@ These are the [yearly-billing prices](https://www.typeform.com/pricing) per mont
 
 [Fillout](https://www.fillout.com/) is an online form builder that gives away more than anyone else on this list. The free plan has unlimited forms and unlimited logins for your team, and leads can go straight to HubSpot, Google Sheets, Airtable or Notion.
 
-You can build by dragging fields or by describing the form to its AI. It also has scheduling forms that sync with Google Calendar and Outlook, so a lead can ask for a quote and pick a time for a visit in one go. After someone submits, it can create a PDF or start a workflow.
+You can build by dragging fields or by describing the form to its AI. It also has scheduling forms that sync with Google Calendar and Outlook, so a lead can ask for a quote and pick a time for a call in one go. After someone submits, it can create a PDF or start a workflow.
 
 If you run ads, two details matter. There's no CAPTCHA on the free plan, so you'll see more fake requests, and the Meta Pixel only comes with Business at $75 a month. For a handful of leads a week, you can delete the fakes yourself. With ads running, Starter is worth the $15.
 
@@ -284,8 +284,8 @@ Its HubSpot connection is more detailed than most. When someone asks for a quote
 title: What one Jotform submission can create in HubSpot
 users | A contact | With their email and phone
 home | A company | The business they work for
-flag | A deal | One sign above the door, with lights
-bell | A ticket | Their question about permits
+flag | A deal | One custom connector, with live updates
+bell | A ticket | Their question about data security
 :::
 
 If you sell something with a deposit, you can also collect that in the same form. The free plan allows ten payments a month, and Bronze allows 100.
@@ -294,13 +294,13 @@ Conditional logic is free, along with prefilled fields and translations. There's
 
 ### Jotform pros and cons
 
-Jotform fits businesses with detailed requests, such as contractors, event suppliers and clinics, where a form replaces several emails.
+Jotform fits businesses with detailed requests, such as hardware makers, custom software developers and companies that set up large systems, where a form replaces several emails.
 
 It's awkward for teams. Every plan below Enterprise is for a single user, so four people can't each have their own login. Fillout and Paperform include unlimited users on their free plans.
 
 **Where Jotform shines:**
 - **It creates deals as well as contacts**: Your sales list is ready to work from without copying details over.
-- **Payments are built in**: A lead who pays a deposit is far more likely to turn into a job.
+- **Payments are built in**: A lead who pays a deposit is far more likely to become a customer.
 - **Lots of templates**: You'll probably find a form for your industry and only need to change a few questions.
 
 **What could be improved:**
@@ -325,7 +325,7 @@ All [four plans](https://www.jotform.com/pricing/) have the same basic tools, wi
 - **Pricing:** Free plan; Pro $49 a month; Business $124, billed yearly
 - **What stands out:** the form can look and read like a web page
 
-[Paperform](https://paperform.co/) is a form builder that works like a document. You type, add photos, and place questions wherever they make sense. A sign maker could show three finished jobs, explain what a site visit includes, and only then ask for contact details.
+[Paperform](https://paperform.co/) is a form builder that works like a document. You type, add photos, and place questions wherever they make sense. The connector company could show three finished projects, explain what setup includes, and only then ask for contact details.
 
 People can also choose an appointment from the form, and it syncs with Google Calendar. That feature is on every plan, including the free one, so a new lead can leave with a time already booked.
 
@@ -458,14 +458,14 @@ Think about where you'd like to find a new lead on a busy day:
 - **Ask for one thing.** A quote, a call or a download. If the form offers all three, people hesitate.
 - **Keep it to three or four questions.** Save the rest for your first conversation.
 - **Say what happens next.** "You'll have a price today" is more reassuring than "Thank you for your submission."
-- **Match the page to the ad.** If the ad says "Shop signs, installed in four weeks," use the same words at the top of the page.
+- **Match the page to the ad.** If the ad says "Custom connectors, live in four weeks," use the same words at the top of the page.
 - **Send yourself a test lead.** Do it from your phone and time the reply. If nothing arrives in a few minutes, fix that before you spend more on ads.
 
 It also helps to see what others ask. This template covers a first meeting with a new client:
 
 :::banner picture
-title: What should you know before a first visit?
-text: This discovery questionnaire covers it in three short pages. Change the questions to fit your business.
+title: What should you know before a first call?
+text: This discovery questionnaire covers it in three short pages. Change the questions to fit what you sell.
 button: Open the discovery form
 link: /templates/consulting-discovery
 show: /assets/blog/ui/tpl-consulting-discovery-cover.webp

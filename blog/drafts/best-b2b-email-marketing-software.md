@@ -53,7 +53,7 @@ Prices were read on each company's site on December 22, 2026. Campaign Monitor's
 - **Pricing:** Growth $59/month for 10,000 emails, with HubSpot included; a trial and a small free plan
 - **What stands out:** one topic becomes emails, LinkedIn posts and a landing page
 
-[Claritia](/) is an AI marketing platform that turns a goal or a topic into a campaign. Type "help building managers get through their yearly inspection," and it drafts a few emails, LinkedIn posts on the same subject and a page with a checklist to download. You correct the details and approve what you want to use.
+[Claritia](/) is an AI marketing platform that turns a goal or a topic into a campaign. Type "help IT managers get through their yearly security audit," and it drafts a few emails, LinkedIn posts on the same subject and a page with a checklist to download. You correct the details and approve what you want to use.
 
 This is useful to [B2B service companies](/solutions/b2b-services) because the early months are easy to fill and the later ones aren't. You can introduce the company, explain the service and make your case. After that, many teams are down to "just checking in" by the fifth month.
 
@@ -135,7 +135,7 @@ If you mainly want better emails than your CRM can send, keep the free CRM and c
 - **Pricing:** Pro $79/month or Enterprise $145/month for 1,000 contacts, billed yearly
 - **What stands out:** one email can show different paragraphs to different readers
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email automation tool, and from the Pro plan up it has a feature that's especially helpful in B2B. You can write one email with sections that change depending on who opens it. A building manager would see what gets checked and when, and a finance director would see what emergency repairs cost last year.
+[ActiveCampaign](https://www.activecampaign.com/) is an email automation tool, and from the Pro plan up it has a feature that's especially helpful in B2B. You can write one email with sections that change depending on who opens it. If you sell a security scanner, an IT manager would see what gets checked and when, and a finance director would see what a data breach can cost.
 
 Automations are its main strength. You can send different follow-ups depending on what people open, click or ask for, and let them run for months. Every plan has this, including the cheapest.
 
@@ -341,7 +341,7 @@ Both [plans](https://userlist.com/pricing/) cover up to 10,000 users. The page c
 - **Pricing:** Starter $19/month; Marketer $59/month; Creator $69/month for 1,000 contacts
 - **What stands out:** webinars are run from the same account as your email
 
-[GetResponse](https://www.getresponse.com/) is an email platform that also hosts webinars. Plenty of buyers who'd avoid a sales call will happily spend 40 minutes learning what an inspector looks for first. By the end of it, you know who's interested, and they've seen that you know your subject.
+[GetResponse](https://www.getresponse.com/) is an email platform that also hosts webinars. Plenty of buyers who'd avoid a sales call will happily spend 40 minutes learning what a security auditor looks for first. By the end of it, you know who's interested, and they've seen that you know your subject.
 
 The invitation, the reminders, the webinar and the follow-up all come from one place, so you don't have to move lists of names between tools. Landing pages for sign-ups are included on every plan.
 
@@ -411,9 +411,9 @@ The person who likes your work often isn't the one who approves the money. They 
 
 Hi [First name],
 
-If [the elevator contract] comes up this month, here's a paragraph you can use. Change whatever you like.
+If [the monitoring contract] comes up this month, here's a paragraph you can use. Change whatever you like.
 
-"Our [maintenance] contract ends in [month]. We had [number] call-outs last year, and they cost us [amount]. A yearly contract at a fixed price would be [amount]. I'd like to get two quotes by [date]."
+"Our [server monitoring] contract ends in [month]. We had [number] outages last year, and they cost us [amount]. A yearly contract at a fixed price would be [amount]. I'd like to get two quotes by [date]."
 
 We'd be glad to be one of the two. If you'd like somebody to look over the other one with you, I'll do that as well.
 

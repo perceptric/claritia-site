@@ -22,32 +22,32 @@ Email marketing for coaches works by letting people try your coaching before the
 
 ## Start With Something They Can Finish
 
-Most free guides are e-books. "7 Secrets of Confident Leaders," 34 pages, a photo of a mountain. People download it, feel good about downloading it, and never see page two.
+Most free guides are e-books, such as "7 Secrets of Confident Leaders," with 34 pages and a photo of a mountain on the cover. People download it, feel good about downloading it, and never see page two.
 
 Even if they did read it, they'd have learned about coaching. They wouldn't have been coached. For that they have to do something, and notice that something's a bit different afterwards.
 
 So think of the smallest thing you ask a new client to do in the first session. Then find four more about that size. One a day, ten minutes each, five days. Ten minutes fits into a lunch break, and after five days there's something to show for it.
 
-Let's follow one coach through this. She's made up, and she helps people who dread speaking at work. Her guide could look like this:
+Here's what that could look like for a coach who helps people at software companies speak up at work:
 
 | Day | Ten minutes |
 |---|---|
-| Monday | Record yourself on your phone, talking about your breakfast for one minute. Don't listen to it |
+| Monday | Record yourself on your phone, talking about what you're working on for one minute. Don't listen to it |
 | Tuesday | Listen to it once. Write down one thing you'd keep |
-| Wednesday | Tell a friend the same story, standing up |
-| Thursday | Say one thing in the first five minutes of a meeting. A question counts |
-| Friday | Tell someone something they don't know about your work. Two minutes, no notes |
+| Wednesday | Tell a colleague the same thing on a video call, with your camera on |
+| Thursday | Say one thing in the first five minutes of a stand-up or a planning meeting. A question counts |
+| Friday | Show someone on another team a thing you've built or fixed. Two minutes, no slides |
 
-There isn't a presentation anywhere in it. People expect one on Monday, and if it were there, they'd open PowerPoint, spend an evening on the title slide and decide that this wasn't for them. As it is, by Friday someone who hadn't opened her mouth in a meeting since spring has done it once. And she did it with your voice in her ear.
+There isn't a presentation anywhere in it. People expect one on Monday, and if it were there, they'd open PowerPoint, spend an evening on the title slide and decide that this wasn't for them. As it is, by Friday someone who hadn't spoken in a planning meeting since spring has done it once, with your guide to help her.
 
 It works for other kinds of coaching too:
 
 | You coach | A first exercise |
 |---|---|
-| New runners | Go outside for 10 minutes at the same time each day |
-| First-time managers | Thank one person on your team, in person, for something specific |
-| Parents of teenagers | Ask one question at dinner that can't be answered with "fine" |
-| People going back to work | Write down three things you did last week that an employer would pay for |
+| New engineering managers | Thank one person on your team, in person or on a call, for something specific |
+| Founders raising money | Explain what your product does to someone outside tech, in two sentences |
+| Product managers | Say no to one small request this week, and give the reason in a single line |
+| Developers looking for a new job | Write down three things you did last month that an employer would pay for |
 
 Give it to four or five people you know before you put it on your website. If they don't finish, make the exercises smaller. Don't touch anything else until somebody finishes.
 
@@ -69,7 +69,7 @@ They go out over ten days: the guide right away, a check-in on day 3, a question
 
 ### Day 0: Here's Your Guide
 
-Send this one the second they sign up. They're holding the phone right now, thinking about the thing they want to change. Tomorrow they'll be thinking about the dentist.
+Send this one the second they sign up. They're holding the phone right now, thinking about the thing they want to change. Tomorrow they'll be thinking about a deadline.
 
 :::copy Email 1: The guide
 Subject: Your five-day guide
@@ -87,7 +87,7 @@ That's all for now. I'll check in with you in three days.
 [Your name]
 :::
 
-Don't leave out the example. When our speaking coach writes "talk about your breakfast for one minute," some people will be stuck for something worth saying. "I burned the toast and ate it anyway" tells them that nothing impressive is required.
+Don't leave out the example. If an exercise says "talk about what you're working on for one minute," some people will be stuck for something worth saying. "I spent the morning on a bug and it's still there" tells them that nothing impressive is required.
 
 ### Day 3: Haven't Started? That's Fine
 
@@ -139,7 +139,7 @@ Each line is a link, so answering takes one tap. Then:
 - **"I still don't feel ready"** gets one more exercise, and the offer a week after that.
 - **"I never got round to it"** gets the guide again in a month, and no offer. They haven't tried anything yet, so they'd be looking at a price tag and nothing else.
 
-Your email tool needs to sort people by the link they click for this. In Claritia, a click can start the next emails. If yours can't, you can move them by hand. With 30 new readers a month it's a coffee's worth of work.
+Your email tool needs to sort people by the link they click for this. In Claritia, a click can start the next emails. If yours can't, you can move them by hand. With 30 new readers a month, that takes a few minutes a week.
 
 ### Day 10: The Offer
 
@@ -165,22 +165,22 @@ You can join until [date], or until the [number] places are gone: [link]
 [Your name]
 :::
 
-The last two parts feel odd to write in an email that's supposed to sell. Try them anyway. If our coach writes "this isn't for you if you have a big talk next Friday," the person with the talk next Friday saves her money. Everyone else reads it and thinks, good, I've got a few months. And someone who tells you what she can't promise is easier to believe about the rest.
+The last two parts feel odd to write in an email that's supposed to sell. Try them anyway. If you write "this isn't for you if you're giving a conference talk next Friday," the person with the talk saves her money. Everyone else can see that the program takes a few months, and that you're honest about it. And someone who tells you what she can't promise is easier to believe about the rest.
 
 You can add a link to a call. Just remember who we're writing to. The call is what she backed away from in the first place, so "or reply with a question" might be kinder.
 
 ## What to Say Instead of Promising
 
-"Never be nervous again!" You can't promise that. Our speaking coach is probably still nervous herself.
+"Never be nervous again!" isn't something a coach can promise. Most people who speak for a living still get nervous.
 
-Whether the client gets the job, the raise or the applause depends on her and on other people. What you do have a say in is what happens on Tuesday evenings. Describe that. As it turns out, it sells better too:
+Whether the client gets the job, the raise or the applause depends on them and on other people. What you do have a say in is what happens on Tuesday evenings. Describe that. As it turns out, it sells better too:
 
 | Instead of | Write |
 |---|---|
 | "Speak with total confidence" | "Eight evenings of standing up and talking, in front of seven people who are nervous too" |
-| "Double your income in 90 days" | "Four sessions on setting your price and saying it out loud" |
-| "Land your dream job" | "Five practice interviews with the difficult questions" |
-| "Fall in love with running" | "Eight Saturday runs with a coach, walking breaks included" |
+| "Double your salary in 90 days" | "Four sessions on what to ask for at your next review, and saying it out loud" |
+| "Land your dream job in tech" | "Five practice interviews with the difficult questions" |
+| "Become a leader people love" | "Eight one-to-ones you prepare with a coach, difficult ones included" |
 
 Anyone could have written the left side. On the right you can picture the room, and you know whether you want to be in it.
 
@@ -194,11 +194,11 @@ If you coach one-to-one, you're more or less done. The welcome emails run all ye
 
 A group is different, because everybody starts on the same evening. There are also people on your list who did the exercises last fall and have been getting your letters since. They should hear about it too.
 
-Say our coach runs 8 weeks for 8 people at $640 each. A full group is $5,120. For a group that starts on Tuesday, May 4, her emails go like this:
+Say you run 8 weeks for 8 people at $640 each. A full group is $5,120. For a group that starts on Tuesday, May 4, the emails could go like this:
 
 | Date | Email |
 |---|---|
-| Thursday, April 8 | Her regular letter, about the moment before you speak in a meeting |
+| Thursday, April 8 | Your regular letter, about the moment before you speak in a meeting |
 | Tuesday, April 20 | You can join. Dates and price |
 | Tuesday, April 27 | Three questions people asked, answered |
 | Thursday, April 29 | It closes tomorrow. One reminder |
@@ -269,7 +269,7 @@ Ask people what they'd like to change and some of them will really tell you. You
 
 Probably between $0 and $59 a month. You need a sign-up page and an email tool, plus a booking link and a way to get paid, and you likely have those two.
 
-Our coach has 420 readers. A letter every two weeks is about 840 emails a month, and 30 new people getting four welcome emails is another 120. So 960 emails, which isn't much for any tool.
+Take a coach with 420 readers. A letter every two weeks is about 840 emails a month, and 30 new people getting four welcome emails is another 120. So 960 emails, which isn't much for any tool.
 
 | | [MailerLite](https://www.mailerlite.com/pricing) | [Claritia](/pricing) |
 |---|---|---|
@@ -277,11 +277,11 @@ Our coach has 420 readers. A letter every two weeks is about 840 emails a month,
 | With 420 readers | $12 a month (Comfort) | $59 a month (Growth) |
 | Writes your social posts | Not on its pricing page | LinkedIn, Instagram, Facebook and X |
 
-We read MailerLite's prices on December 22, 2026, and ours on December 29, and they're for paying monthly.
+We read MailerLite's prices on December 22, 2026, and Claritia's on December 29, and they're for paying monthly.
 
-If you're starting out, go with MailerLite's free plan. You can find out whether anyone finishes your exercises before you've spent a cent. At 420 readers it's still $47 a month cheaper than we are. [Claritia](/) is ours, and it's worth the difference when the writing is what's stopping you.
+If you're starting out, go with MailerLite's free plan. You can find out whether anyone finishes your exercises before you've spent a cent. At 420 readers it's still $47 a month cheaper than Claritia. [Claritia](/) is worth the difference when the writing is what's stopping you.
 
-A launch has a lot of bits to it: the page, the welcome emails, the letters, the launch emails, the posts. You write them on six different evenings, and then the page says eight weeks and a post says two months. In Claritia you describe it once, and the pieces are drafted together. You edit whatever doesn't sound like you, and it all waits for your yes. This page was made for a tasting evening, and one for a free guide works the same way:
+A launch has a lot of bits to it: the page, the welcome emails, the letters, the launch emails, the posts. You write them on six different evenings, and then the page says eight weeks and a post says two months. In Claritia you describe it once, and the pieces are drafted together. You edit whatever doesn't sound like you, and it all waits for your yes. This page was made for an event, and one for a free guide works the same way:
 
 ![A sign-up page made in Claritia from one sentence, with a photo, a short pitch and an email box](/assets/blog/ui/ui-forms-landing-page.webp)
 
@@ -311,7 +311,7 @@ Let people try your exercises, then tell them what the program is, what it costs
 
 ### Can you fill a coaching group from a small list?
 
-Yes, if they've done the exercises. We'd rather have 200 people who finished the guide than 5,000 who once entered a competition.
+Yes, if they've done the exercises. It's better to have 200 people who finished the guide than 5,000 who once entered a competition.
 
 ### Should clients get the same emails as readers?
 

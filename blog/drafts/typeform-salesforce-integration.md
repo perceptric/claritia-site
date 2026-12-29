@@ -54,7 +54,7 @@ The fourth question isn't about money. We couldn't find the answer, and it decid
 
 ## Four Ways to Get Typeform Leads Into Salesforce
 
-Take a company that moves offices. Desks, plants, the coffee machine, the filing cabinet nobody has a key for. About 80 businesses a month ask for a quote through its Typeform, and two people follow up from Salesforce.
+Take a company that sells an online phone system to offices. About 80 businesses a month ask for a quote through its Typeform, and two salespeople follow up from Salesforce.
 
 | Route | Total a month, billed yearly | How fast | What you do |
 |---|---|---|---|
@@ -63,17 +63,17 @@ Take a company that moves offices. Desks, plants, the coffee machine, the filing
 | Typeform's app | $266 | Soon after each answer | Install it and match the fields |
 | Claritia Scale | $399 | As answers come in | Build the form in Claritia |
 
-The first two include Typeform Basic at $28. The prices are from December 22, 2026. The last row is our own product, priced on December 29, and also the most expensive, so we'll keep that for later and be brief.
+The first two include Typeform Basic at $28. The prices are from December 22, 2026. Claritia's is from December 29. It's also the most expensive, so it gets a short section of its own further down.
 
 ### 1. Download a CSV file
 
 Typeform lets you download your responses. Once a week, somebody does that and imports the file into Salesforce as leads. It costs nothing and there's nothing to break.
 
-It's slow, though. A business that asks on Monday turns up in Salesforce on Friday, and by Friday another mover has been round to count the desks. This is fine for surveys and event lists. For quotes, it isn't.
+It's slow, though. A business that asks on Monday turns up in Salesforce on Friday, and by Friday another phone company has given them a demo. This is fine for surveys and event lists. For quotes, it isn't.
 
 ### 2. Use Zapier
 
-Zapier waits for a new answer in Typeform and creates a lead in Salesforce. It's the route we'd try first for the office movers.
+Zapier waits for a new answer in Typeform and creates a lead in Salesforce. It's the route we'd try first for 80 leads a month.
 
 1. In Zapier, make a new automation that starts with a new Typeform response.
 2. Sign in to Typeform and choose the form.
@@ -83,11 +83,11 @@ Zapier waits for a new answer in Typeform and creates a lead in Salesforce. It's
 
 Zapier counts tasks, and a task is about one action, so 80 leads use 80 tasks. Its free plan has 100 a month, and [Professional](https://zapier.com/pricing) has 750 from $19.99, billed yearly. The catch is that some apps count as premium and need Professional. We couldn't see from the pricing page whether Salesforce is one of them. Try it on the free plan. You'll know in two minutes, and you may never have to pay.
 
-Do keep an eye on Typeform's own limit. Basic takes 100 answers a month, so our movers have room for 20 more. If they get busier, Plus is $56 for 1,000 answers, and it takes Typeform's logo off as well. With Zapier, that comes to about $76.
+Do keep an eye on Typeform's own limit. Basic takes 100 answers a month, so with 80 leads there's room for 20 more. If you get busier, Plus is $56 for 1,000 answers, and it takes Typeform's logo off as well. With Zapier, that comes to about $76.
 
 ### 3. Use Typeform's own app
 
-It does the same basic job for the movers as Zapier, for $218 more a month. Over a year that's $2,616.
+For a quote form like this one, it does the same basic job as Zapier, for $218 more a month. Over a year that's $2,616.
 
 So buy Growth Flow for the other things in it. You get 10,000 answers a month, five users, extra company details added to 1,500 answers, and Typeform's own email and text follow-ups. If you're paying for a separate follow-up tool now and could cancel it, take that off the $266 and look again.
 
@@ -101,7 +101,7 @@ The order goes like this. Keep Typeform's [installation page](https://help.typef
 6. **Match each question to a field** under **Dynamic Field Mappings**. If every lead from this form should get the same value, such as "Website" for the source, that goes under **Static Field Mappings**.
 7. **Publish, and send a real answer.** Use an email address you'll recognize and compare every field in Salesforce.
 
-Typeform says file uploads can't be sent to a Salesforce field yet. So if your form asks for photos of the office, sales will have to look at those in Typeform.
+Typeform says file uploads can't be sent to a Salesforce field yet. So if your form asks for a copy of the current phone bill, sales will have to look at that in Typeform.
 
 Tests on a published form count toward your monthly answers. Looking at the preview doesn't. So fix the wording in the preview, and save the real sends for checking the connection.
 
@@ -111,7 +111,7 @@ Tests on a published form count toward your monthly answers. Looking at the prev
 
 Every automatic route will ask you which answer goes where. Work it out before you start, because it'll probably make you change the form.
 
-The trick is that a field has a *type* as well as a name. Salesforce has fields for text, for numbers, for dates and for fixed lists. A number field won't take "40ish, plus the ones in the basement".
+The trick is that a field has a *type* as well as a name. Salesforce has fields for text, for numbers, for dates and for fixed lists. A number field won't take "40ish, plus the contractors".
 
 | Question | Type in Typeform | Salesforce field | Type in Salesforce |
 |---|---|---|---|
@@ -119,9 +119,9 @@ The trick is that a field has a *type* as well as a name. Salesforce has fields 
 | Last name | Short text | Last Name | Text |
 | Work email | Email | Email | Email |
 | Company | Short text | Company | Text |
-| How many desks? | Number | Desks (custom) | Number |
-| When are you moving? | Date | Move date (custom) | Date |
-| What needs moving? | Multiple choice | Services (custom) | A list with the same options |
+| How many people need a line? | Number | Seats (custom) | Number |
+| When do you want to go live? | Date | Go-live date (custom) | Date |
+| What do you need? | Multiple choice | Products (custom) | A list with the same options |
 | Anything we should know? | Long text | Description | Long text |
 | utm_source | Hidden field | Lead source detail (custom) | Text |
 
@@ -129,11 +129,11 @@ Some of those deserve a second look.
 
 **The name is two questions.** Plenty of forms ask "What's your name?" and leave it there. Salesforce wants first and last in separate places, and somebody will end up splitting them by hand, 80 times a month.
 
-**The desks are a number question.** In a plain text box, people write "it depends if we count reception". With a number, sales can sort by size and call the 200-desk move before the 6-desk one.
+**The seats are a number question.** In a plain text box, people write "it depends if we count the interns". With a number, sales can sort by size and call the 200-seat company before the 6-seat one.
 
-**The date has to be a date.** "Sometime in March, depending on the landlord" is a real answer, so give it somewhere to go. That's what the last open question is for.
+**The date has to be a date.** "Sometime in March, when the old contract runs out" is a real answer, so give it somewhere to go. That's what the last open question is for.
 
-**The hidden field is for you.** Typeform can read a tag from the link, like `utm_source=linkedin`, without showing it to anyone. You won't miss it today. In November, when you want to know which ad brought in the good clients, you'll be glad it's there.
+**The hidden field is for you.** Typeform can read a tag from the link, like `utm_source=linkedin`, without showing it to anyone. You won't miss it today. In November, when you want to know which ad brought in the good customers, you'll be glad it's there.
 
 Where it says "custom", your admin has to make that field in Salesforce first. You can't pick something that doesn't exist yet.
 
@@ -145,7 +145,7 @@ A connection that works today can still stop in three months, usually because so
 
 **You move to a smaller plan.** If the new plan doesn't include Salesforce, Typeform shows the app as suspended and answers stop arriving. The form still looks perfect to visitors. Set up Zapier *before* you downgrade, and test it.
 
-**You run out of answers.** Typeform emails you at 90% and at 100%. At 100%, your forms go private until next month or until you upgrade. On Basic that's 100 answers, so a good month for the office movers could close the quote form on the 24th.
+**You run out of answers.** Typeform emails you at 90% and at 100%. At 100%, your forms go private until next month or until you upgrade. On Basic that's 100 answers, so a company that normally gets 80 could have a good month and find its quote form closed on the 24th.
 
 **Somebody adds a question.** It'll be in Typeform and nowhere else until it's matched. Whoever adds the question should also match it and send a test. Write that down somewhere people will see it.
 
@@ -155,7 +155,7 @@ A connection that works today can still stop in three months, usually because so
 
 ## Where Claritia Fits
 
-[Claritia](/) is our own marketing platform, for email, social posts, forms and campaigns. If all you want is form answers in Salesforce, it's the wrong thing to buy. Go with Zapier.
+[Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns. If all you want is form answers in Salesforce, it's the wrong thing to buy. Go with Zapier.
 
 It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. You can build the form in it, or keep your Typeform and go on paying for that. Each answer comes into Claritia, the person gets an email you've approved, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
 

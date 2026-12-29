@@ -22,7 +22,7 @@ To connect Typeform to Google Sheets, open your form in Typeform, go to Connect,
 
 You need a published form, a Google account and a few answers to spare.
 
-**Think about whose Google account it is.** The spreadsheet belongs to whoever signs in. If that's a helper's private Gmail and she moves to Spain, so does your customer list. Use an account that belongs to the business.
+**Think about whose Google account it is.** The spreadsheet belongs to whoever signs in. If that's a colleague's private Gmail and she leaves, your sign-up list goes with her. Use an account that belongs to the company.
 
 **Count your tests.** Typeform counts every submitted answer, and yours are no exception. From [its pricing page](https://www.typeform.com/pricing), read on December 22, 2026:
 
@@ -66,21 +66,21 @@ It's one row, so whatever's wrong takes a minute to fix. In June, with 300 rows,
 
 ## Set Up the Sheet in Three Tabs
 
-Our example is an imaginary swimming teacher. She has three classes, Beginners, Improvers and Deep End, and parents sign their children up through a Typeform. She wants to know how many are in each class, and which parents she still has to write to.
+Our example is an imaginary company that sells reporting software. It runs three live training sessions for customers, called Basics, Dashboards and API, and people sign up through a Typeform. The customer success team wants to know how many are in each session, and who still needs a reply.
 
 Three tabs will do it, and each has one job.
 
 ### Tab 1: What came in
 
-This is the tab Typeform writes to. Leave it completely alone. Don't sort it, don't color it, don't rename it, and please don't write "called mum, coming Saturday" at the end of a row.
+This is the tab Typeform writes to. Leave it completely alone. Don't sort it, don't color it, don't rename it, and please don't write "called her, coming Thursday" at the end of a row.
 
-Typeform is in charge of that tab. If the rows ever move, your note stays where it was, and then it's next to somebody else's mum.
+Typeform is in charge of that tab. If the rows ever move, your note stays where it was, and then it's next to the wrong customer.
 
 ### Tab 2: What it adds up to
 
 Make a new tab called **Summary**. This is where your totals go, and it's where Monday's zero came from.
 
-Most people write a formula like "count everything in column D". It works until someone adds a question and the classes move to column E. The formula carries on counting column D and gives you a number, and it looks perfectly believable.
+Most people write a formula like "count everything in column D". It works until someone adds a question and the sessions move to column E. The formula carries on counting column D and gives you a number, and it looks perfectly believable.
 
 It's safer to have the formula find the column by its heading. First, give two areas of tab 1 a name. In Google Sheets, that's called **Named ranges**.
 
@@ -93,15 +93,15 @@ Now for the formulas. This one lists every email address and skips the empty cel
 
 `MATCH` finds the column with "Email" at the top. `INDEX` fetches that column, wherever it's gone. The first line you get back is the heading itself.
 
-This one counts the sign-ups for the Beginners class:
+This one counts the sign-ups for the Basics session:
 
-`=COUNTIF(INDEX(Answers, 0, MATCH("Class", Headings, 0)), "Beginners")`
+`=COUNTIF(INDEX(Answers, 0, MATCH("Session", Headings, 0)), "Basics")`
 
 And this one counts the sign-ups from the last seven days:
 
 `=COUNTIF(INDEX(Answers, 0, MATCH("Date", Headings, 0)), ">="&TODAY()-7)`
 
-Change **Email**, **Class** and **Date** to the headings in your own sheet, letter for letter. If the heading says "Which class would you like?", that's what goes between the quotation marks. And if you're in a country where Google Sheets writes decimals with a comma, put semicolons between the parts of the formula.
+Change **Email**, **Session** and **Date** to the headings in your own sheet, letter for letter. If the heading says "Which session would you like?", that's what goes between the quotation marks. And if you're in a country where Google Sheets writes decimals with a comma, put semicolons between the parts of the formula.
 
 Now if someone adds a question or moves one, the formulas follow. If someone *rewords* one and the heading changes, you get an error, which is what you want, because you'll notice it on Monday morning. If your sheet adds a second column for the new wording instead, the formula goes on counting the old one. The test further down shows you which of the two happens in yours.
 
@@ -111,8 +111,8 @@ The third tab is for people. Call it **Follow-up** and give it four columns: ema
 
 | Email | Who's replying | Where it stands | Next |
 |---|---|---|---|
-| ana@example.com | Ruth | Answered | Send the pool address |
-| leo@example.com | Ruth | Waiting for them | Confirm Improvers |
+| ana@example.com | Ruth | Answered | Send the video call link |
+| leo@example.com | Ruth | Waiting for them | Confirm Dashboards |
 | kai@example.com | Sam | Nobody's written yet | Write today |
 
 Since these rows are yours, they stay put whatever happens to the form. If you share the work, never leave the second column empty. An empty box there means two people who each think the other one's done it.
@@ -136,7 +136,7 @@ Make a copy of the form. Connect the copy to its own new spreadsheet and send on
 
 That's five answers in total, half a month on the free plan. If that's too many, test only the kind of change you make most.
 
-Some edits are a bad idea even if the sheet handles them beautifully. Say the swimming teacher changes "How many people are coming?" to "How many children are coming?" A mother with two kids would have written 3 on Friday and writes 2 on Monday. Both land in the same column, and the total now means nothing at all. When the meaning changes, add a new question and retire the old one.
+Some edits are a bad idea even if the sheet handles them well. Say the team changes "How many people are coming?" to "How many admins are coming?" A customer who's bringing two admins and an analyst would have written 3 on Friday and writes 2 on Monday. Both land in the same column, and the total now means nothing at all. When the meaning changes, add a new question and retire the old one.
 
 ## Typeform Answers Not Showing in Google Sheets?
 
@@ -153,13 +153,13 @@ With the last three, nothing's lost. Your answers are still in Typeform, and you
 
 Maybe not. If you look at your answers once a month, download them from Typeform, open the file in Google Sheets and you're done. Nothing can disconnect and nothing can break.
 
-You want it live when more than one person uses the sheet, because a downloaded file is old by the next morning. And you want it live when being late costs you. If a father signs up on Friday night for a class on Saturday, a file you download on Monday isn't much use to either of you.
+You want it live when more than one person uses the sheet, because a downloaded file is old by the next morning. And you want it live when being late costs you. If someone signs up on Wednesday night for Thursday morning's session, a file you download on Friday isn't much use to either of you.
 
 ## The Part a Spreadsheet Can't Do
 
 In all of this, somebody still has to open the sheet and write to each new person. On a busy week, that's what doesn't get done.
 
-[Claritia](/) is our own product, and that's the part it takes over. You can keep your Typeform. Each answer comes into Claritia, goes on to [Google Sheets](/integrations/google-sheets) as a row, and starts a welcome email that you've read and approved. The father on Friday night gets the address of the pool and a reminder about goggles, and the teacher gets her evening.
+[Claritia](/) takes over that part. You can keep your Typeform. Each answer comes into Claritia, goes on to [Google Sheets](/integrations/google-sheets) as a row, and starts a welcome email that you've read and approved. The person who signs up on Wednesday night gets the video call link and a short list of what to prepare, and nobody on the team has to be online to send it.
 
 ![Claritia's list of connected tools, with HubSpot, Slack and Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 

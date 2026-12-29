@@ -89,7 +89,7 @@ Three of the studies split their results by type of business. The last column is
 | Travel and hotels | Tue 2 to 6 p.m., Thu 4 to 6 p.m. | Tue 8 to 11 a.m., Thu 4 to 8 p.m. | Not listed | Thursday, 4 to 6 p.m. |
 | Nonprofits | Wed 2 to 9 p.m., Fri 4 to 10 p.m. | Not listed | Wed and Thu, 10 a.m. to 2 p.m. | Wednesday, 2 p.m. |
 
-The food row makes sense if you've ever stood in a kitchen at half past four wondering what's for dinner. The schools row is the last lesson and the bus home.
+The food times fall just before people decide what to have for dinner, and the school times are around the end of the day's lessons.
 
 A few more groups turn up in only one study. Treat them as ideas:
 
@@ -114,22 +114,22 @@ One small check before you trust it: some guides say parts of TikTok's analytics
 
 Pick two times at least four hours apart, one from your analytics and one from the tables. Post the same kind of video at both, on the same days, for three weeks. Then leave the last one up for ten days before you count. Metricool found that a post has had 96% of its reach by then, and before that you're counting a race that isn't over.
 
-What to do with the numbers is where people go wrong on TikTok, so here's an example. A made-up neon sign maker posts twelve videos in three weeks, six at 3 p.m. and six at 8 p.m.:
+What to do with the numbers is where people go wrong on TikTok, so here's an example. A made-up company that sells mechanical keyboards posts twelve videos in three weeks, six at 3 p.m. and six at 8 p.m.:
 
 | Video | Posted at 3 p.m. | Posted at 8 p.m. |
 |---|---|---|
-| Bending the letter S | 540 views | 410 views |
-| Filling the tube with gas | 690 views | 520 views |
-| A sign from 1962 | 480 views | 380 views |
+| Soldering the first switch | 540 views | 410 views |
+| Filling the case with foam | 690 views | 520 views |
+| A keyboard from 1986 | 480 views | 380 views |
 | Something breaks | 720 views | 14,200 views |
-| Switching it on | 650 views | 460 views |
+| The first typing test | 650 views | 460 views |
 | A customer's odd request | 590 views | 610 views |
 | **Average** | **612** | **2,763** |
 | **Middle (median)** | **620** | **490** |
 
-By the average, 8 p.m. wins by a mile. But look down the columns. The 3 p.m. video won in four rows out of six. All of the evening's lead comes from one video where a glass tube broke, and people love that at any hour.
+By the average, 8 p.m. wins by a mile. But look down the columns. The 3 p.m. video won in four rows out of six. All of the evening's lead comes from one video where a finished keyboard fell off the bench, and people love that at any hour.
 
-The median tells you what a normal video got. Put the six numbers in order and take the middle, which with six is the halfway point between the third and the fourth. In a spreadsheet it's `=MEDIAN(B2:B7)`. Here it says a normal 3 p.m. video got 620 views and a normal 8 p.m. one got 490, so the sign maker should post at 3. And break more glass.
+The median tells you what a normal video got. Put the six numbers in order and take the middle, which with six is the halfway point between the third and the fourth. In a spreadsheet it's `=MEDIAN(B2:B7)`. Here it says a normal 3 p.m. video got 620 views and a normal 8 p.m. one got 490, so the keyboard company should post at 3.
 
 One runaway video can hide everything else on TikTok, so use the median whenever you compare things there, whether that's times, topics or lengths.
 
@@ -143,7 +143,7 @@ TikTok has its own scheduler. On a computer, go to tiktok.com, upload the video,
 
 If you want to plan further ahead or post the same video to other networks, use a scheduling tool. [Buffer](https://buffer.com/pricing) is free for three accounts with ten posts waiting on each (we checked on December 22, 2026), and TikTok can be one of them. Metricool and Later do TikTok too. We've compared more of them in our list of [social media schedulers](/blog/best-social-media-schedulers).
 
-Our own tool, [Claritia](/platform/social), doesn't post to TikTok, so it won't help you with this one. It writes and schedules posts for Instagram, Facebook, LinkedIn and X. If your TikTok video is announcing something, a new class or a sale, it can take care of the posts and the email that go with it, and you upload the video yourself.
+[Claritia](/platform/social) doesn't post to TikTok, so it won't help you with this one. It writes and schedules posts for Instagram, Facebook, LinkedIn and X. If your TikTok video is announcing something, a new feature or a beta, it can take care of the posts and the email that go with it, and you upload the video yourself.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write the posts and emails around your next video. The video itself still goes up in TikTok.
 
@@ -165,7 +165,7 @@ Late at night. Iconosquare found that videos posted between 11 p.m. and 8 a.m. d
 
 ### Is it bad to post on TikTok in the afternoon?
 
-No. Sprout Social's best times are all in the afternoon, and Buffer calls it the weakest part of most days. They measure different things. If your customers are students, parents or people deciding what to eat, the afternoon is a good first test.
+No. Sprout Social's best times are all in the afternoon, and Buffer calls it the weakest part of most days. They measure different things. If you sell software to people who are at a desk all day, the afternoon is a good first test.
 
 ### How long does a TikTok keep getting views?
 

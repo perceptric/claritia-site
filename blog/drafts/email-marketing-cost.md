@@ -6,9 +6,9 @@ kind: email
 date: 2027-05-14
 ---
 
-A man repairs accordions for a living. He has a thousand people on his mailing list, writes to them twice a month, and uses a free email tool. His email marketing costs him $1,440 a year.
+A developer makes a photo-tagging app on his own. He has a thousand people on his mailing list, writes to them twice a month, and uses a free email tool. His email marketing costs him $1,440 a year.
 
-We made him up, but the sum is real. Each email takes him two hours, because he likes to get it right and because the photo is never where he left it. That's 48 hours a year. At $30 an hour, he has spent $1,440 on something he'd tell you is free.
+We made him up, but the sum is real. Each email takes him two hours, because he likes to get it right and because the screenshot always turns out to be from the old version. That's 48 hours a year. At $30 an hour, he has spent $1,440 on something he'd tell you is free.
 
 So there are two answers to what email marketing costs. One is the price of the software, which is the one everybody gives you, and we'll give it to you as well, for 13 tools at three list sizes. The other is the work, and for a small business it's usually the bigger number. If you're putting together a budget, you want both.
 
@@ -16,7 +16,7 @@ So there are two answers to what email marketing costs. One is the price of the 
 
 ## What Email Marketing Software Costs by List Size
 
-We read these prices on each company's own site on December 22, 2026, and our own on December 29. They're monthly, in US dollars, before tax, and for the cheapest paid plan that sends newsletters. The last column is what the company counts to work out your bill, and we'll come back to that one.
+We read these prices on each company's own site on December 22, 2026, and Claritia's on December 29. They're monthly, in US dollars, before tax, and for the cheapest paid plan that sends newsletters. The last column is what the company counts to work out your bill, and we'll come back to that one.
 
 | Tool and plan | 1,000 people | 5,000 | 25,000 | You pay for |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ We read these prices on each company's own site on December 22, 2026, and our ow
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $30 | $100 | $400 | Active profiles |
 | [beehiiv](https://www.beehiiv.com/pricing) Lite | $59 | $109 | $199 | Subscribers |
 
-A few of these need a word of explanation. Mailchimp and Campaign Monitor have no price for exactly 1,000 people, so you're seeing the next size up: 1,500 for Mailchimp, 2,500 for Campaign Monitor. ActiveCampaign only showed us yearly prices, which flatters it a little. Claritia is our own product, and its prices are for the cheapest plan that fits, with any extra emails: Growth for the first two sizes and Pro for 25,000.
+A few of these need a word of explanation. Mailchimp and Campaign Monitor have no price for exactly 1,000 people, so you're seeing the next size up: 1,500 for Mailchimp, 2,500 for Campaign Monitor. ActiveCampaign only showed us yearly prices, which flatters it a little. Claritia's prices are for the cheapest plan that fits, with any extra emails: Growth for the first two sizes and Pro for 25,000.
 
 Read the table across as well as down. Klaviyo is $30 with a thousand people, close to what AWeber and Mailchimp ask, and with 25,000 it's the most expensive one here. Flodesk does the opposite. At the start it's one of the dearest and by the end it's the cheapest, because its price never moves. So look up the size you expect to be next year. Moving a list is a nuisance, and you'd rather not do it twice.
 
@@ -59,7 +59,7 @@ More than you might expect. These plans have no end date:
 
 Each one holds something back, and there's often a logo at the bottom of your emails. The thing to check is automation, because without it nobody gets a welcome email unless you're sitting there. Sender includes it for free and beehiiv doesn't.
 
-If you've never sent a newsletter, start on one of the top three, even if you have the money. In three months you'll know how often you really write and what you kept wishing it could do. Then you can shop properly.
+If you've never sent a newsletter, start on one of the top three, even if you have the money. In three months you'll know how often you really write and what you kept wishing it could do. Then you can compare the paid ones properly.
 
 ## Why Is One Tool Three Times the Price of Another?
 
@@ -81,9 +81,9 @@ Logins, text messages, a sign-up form that isn't ugly, something to post on Inst
 
 ## What Your Time Costs
 
-Now for the accordion problem. You need two numbers.
+Now for the part the developer forgot. You need two numbers.
 
-The first is how long one email takes, from "we should send something" to pressing send. Count the photo, the subject line and the bit where you go and make coffee because you don't know how to start. If your guess is an hour, time one anyway.
+The first is how long one email takes, from "we should send something" to pressing send. Count the screenshot, the subject line and the bit where you answer your messages because you don't know how to start. If your guess is an hour, time one anyway.
 
 The second is what an hour is worth. If an employee writes it, that's easy. If it's you, use what you'd earn doing your actual job.
 
@@ -96,7 +96,7 @@ Here's a month with four emails:
 | 3 hours | $360 | $600 |
 | 4 hours | $480 | $800 |
 
-Put that next to the software prices and it changes how you shop. With 5,000 people, moving from a $75 tool to a $49 one saves you $26 a month. If the cheaper one is clumsy and every email takes an hour longer, you've lost four hours, worth $120. Your saving has cost you $94.
+Put that next to the software prices and it changes how you choose. With 5,000 people, moving from a $75 tool to a $49 one saves you $26 a month. If the cheaper one is clumsy and every email takes an hour longer, you've lost four hours, worth $120. Your saving has cost you $94.
 
 It works the other way too. If you like writing and you're done in 45 minutes, there's hardly any time left to save. Get the cheap tool and don't let anyone sell you a clever one.
 
@@ -116,9 +116,9 @@ Leave an hour or two of your own in the budget either way. Somebody has to tell 
 
 ## Three Email Marketing Budgets, Added Up
 
-The accordion man has company. Here are two more invented businesses, with real software prices and time at $30 an hour:
+Here is that developer again, with two more invented companies. The software prices are real, and time is $30 an hour:
 
-| | Accordion repairs | Ice rink | Online bird food shop |
+| | One-person photo app | Invoicing software | Online keyboard store |
 |---|---|---|---|
 | People on the list | 1,000 | 5,000 | 25,000 |
 | Emails a month | 2 | 4 | 4 |
@@ -131,16 +131,16 @@ The accordion man has company. Here are two more invented businesses, with real 
 :::chart
 title: Where a year of email money goes
 series: Time | Software
-Accordion repairs: 1440 | 0
-Ice rink: 4320 | 588
-Bird food shop: 4320 | 4800
+One-person photo app: 1440 | 0
+Invoicing software: 4320 | 588
+Online keyboard store: 4320 | 4800
 :::
 
-**The accordion repairer** can't save anything on software, because there's nothing there. He can write faster, or write once a month. Half as many emails would save him $720.
+**The one-person app** can't save anything on software, because there's nothing there. Its developer can write faster, or write once a month. Half as many emails would save him $720.
 
-**The ice rink** pays $49 a month and might feel it should shop around. Software is about 12% of what it spends. A tool at half the price would save $294 a year. Getting each email down from three hours to two would save 48 hours, or $1,440. It should be looking at how it makes its emails and leaving the tool alone.
+**The invoicing company** pays $49 a month and might feel it should look for something cheaper. Software is about 12% of what it spends. A tool at half the price would save $294 a year. Getting each email down from three hours to two would save 48 hours, or $1,440. It should be looking at how it makes its emails and leaving the tool alone.
 
-**The bird food shop** is the one that should shop around. An email takes three hours to write whether 5,000 people get it or 25,000, so the time hasn't grown and the software has. If it lives on Klaviyo's automations, the $4,800 may be well spent. If it mostly sends a newsletter, the same year would cost $1,032 on Zoho Campaigns, $2,988 on Claritia or $552 on Flodesk.
+**The keyboard store** is the one that should compare prices. An email takes three hours to write whether 5,000 people get it or 25,000, so the time hasn't grown and the software has. If it lives on Klaviyo's automations, the $4,800 may be well spent. If it mostly sends a newsletter, the same year would cost $1,032 on Zoho Campaigns, $2,988 on Claritia or $552 on Flodesk.
 
 You can probably tell which of the three you are. With a small list, look after your hours. With a big one, look at the bill.
 
@@ -169,11 +169,11 @@ Zoho Campaigns, AWeber and Claritia don't show one, so ask.
 
 By software price, [Claritia](/) isn't one of the cheap ones. With 1,000 people it ties with beehiiv as the most expensive in that first table. With 5,000 it's in the middle, and with 25,000 only Mailchimp, ActiveCampaign and Klaviyo cost more. You pay for the emails you send, and people are free. There's a Free plan too, for up to 500 emails a month.
 
-We made it for the other half of the budget. You tell it what's going on in a line, "the rink reopens on October 3, early skaters get in for $5," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your business talks, so the drafts sound more like you. You fix them and approve them, and nothing goes out until you have.
+What it's meant to bring down is the other half of the budget. You tell it what's going on in a line, "recurring invoices launch on October 3, and yearly plans are 20% off that week," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your company talks, so the drafts sound more like you. You fix them and approve them, and nothing goes out until you have.
 
 ![Claritia's saved notes for a coffee brand: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
 
-If that took the ice rink from three hours an email to one, it would save eight hours a month, worth $240, for $25 more than it pays MailerLite. We can't promise you it will. It depends on how much of a draft you rewrite, and some people rewrite all of it. Time yourself on one campaign during the trial and you'll know.
+If that took the invoicing company from three hours an email to one, it would save eight hours a month, worth $240, for $25 more than it pays MailerLite. There's no promise that it will. It depends on how much of a draft you rewrite, and some people rewrite all of it. Time yourself on one campaign during the trial and you'll know.
 
 There are people who shouldn't buy it. If you have 300 readers and enjoy the writing, use something free. If your store depends on cart emails and texts, look at Klaviyo or Omnisend. We've gone through the first one's bill in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
@@ -183,7 +183,7 @@ There are people who shouldn't buy it. If you have 300 readers and enjoy the wri
 
 You need three numbers for a budget: how many people you'll have a year from now, how many emails you'll send a month, and how long one takes. The first two pick your row in the price table. The third tells you whether a cheaper tool would help at all.
 
-Start with the third, since it's the only one you can't look up. Set a timer when you begin your next newsletter, and don't stop it for coffee.
+Start with the third, since it's the only one you can't look up. Set a timer when you begin your next newsletter, and don't stop it when you get stuck.
 
 ## FAQ
 
@@ -209,4 +209,4 @@ Extra logins, text messages, charges for going over a limit, and paying for peop
 
 ### Is email marketing worth the money?
 
-Work out how many extra sales a month would pay for it, time included. For the ice rink that's $409 a month. If its emails fill a couple of quiet Tuesdays, that may be all it takes. If you've never sent one, our guide to [email marketing for small businesses](/blog/email-marketing-for-small-business) will get you to the first.
+Work out how many extra sales a month would pay for it, time included. For the invoicing company that's $409 a month. If a customer pays it $39 a month, the emails have to win or keep 11 of them. If you've never sent one, our guide to [email marketing for small businesses](/blog/email-marketing-for-small-business) will get you to the first.

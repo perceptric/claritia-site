@@ -31,7 +31,7 @@ Whatever you type goes to another company's computers. So leave out:
 - anything about health, money or a dispute
 - passwords, contracts, and anything you've promised to keep to yourself
 
-The US Small Business Administration [says the same](https://www.sba.gov/business-guide/manage-your-business/ai-small-business). When you need an example from real life, change it: "a customer whose grandmother's cookbook fell apart" is as useful to the AI as her name would be.
+The US Small Business Administration [says the same](https://www.sba.gov/business-guide/manage-your-business/ai-small-business). When you need an example from real life, change it: "a customer who had a year of sales notes in a broken spreadsheet" is as useful to the AI as the customer's name would be.
 
 ### Turn off the training switch, if you'd like to
 
@@ -60,18 +60,18 @@ Turning it off doesn't make it safe to paste in a customer list. It's an extra l
 
 That's just under four hours in all. Weekends are free.
 
-To show what it looks like, we'll use a business we've made up. Ines repairs old books. She works alone in a garage behind her house, and most of her orders are family cookbooks and Bibles that people want in time for Christmas. She has 180 past customers in a spreadsheet, a website from 2019, and an Instagram account she feels bad about.
+To show what it looks like, we'll use a company we've made up. It's a one-person software business with an app that turns messy spreadsheets into a customer list a small sales team can share. Ines, the founder, does every import by hand. She has 180 customers, a website from 2019, and a LinkedIn page she hasn't touched in months.
 
 ## Week One: Teach It Who You Are
 
 ### Day 1: Let it interview you
 
-Most people begin by typing "write me a post about book repair," and they get something that could be about any book repairer in the world. The tool isn't being lazy. It doesn't know anything about you, so it fills in the gaps with the most ordinary thing it can think of.
+Most people begin by typing "write me a post about our CRM app," and they get something that could be about any CRM in the world. The tool isn't being lazy. It doesn't know anything about you, so it fills in the gaps with the most ordinary thing it can think of.
 
 So the first thing to do is to tell it. And because it's hard to know what's worth telling, have it ask you:
 
 :::copy Day 1: the interview
-I run a small business and I'd like your help with my marketing over the next two weeks. Don't write anything yet.
+I run a small software company and I'd like your help with my marketing over the next two weeks. Don't write anything yet.
 
 Interview me first. Ask me one question at a time, 12 questions in all, about what I do, who buys it, why they choose me, what it costs, what people worry about before they buy, and what I never want to say. If an answer is vague, ask me again.
 
@@ -80,7 +80,7 @@ When we're done, write a fact sheet about my business on one page. Use only what
 
 Answer as if you were talking to somebody at a party. If your phone can take dictation, talk.
 
-Ines's answers are about cookbooks with butter on page 40. She gets asked if she can take the stains out, and she always tells people to keep them. That goes on the fact sheet, and it'll be more useful than her opening hours.
+Give it the odd details too. Ines's customers often have a column called "ask Dave" in their spreadsheet. They want to know if she can clean it up, and she always tells them to keep it, because that's where the useful notes are. That goes on the fact sheet, and it'll be more useful than a list of features.
 
 Read the page when it's done, correct it, and save it in a document of your own. If your tool has **projects**, which are folders with a memory, make one and put the page in there, so you won't have to paste it in each time. ChatGPT and Claude both have them on the free plan. If yours doesn't, paste the page at the top of each new chat.
 
@@ -103,11 +103,11 @@ You'll probably laugh at the two sentences. Tell it why. "I'd never say 'cherish
 Now you can ask for something, and you'll see what the first two days were for.
 
 :::copy Day 3: one post
-Write one [Instagram] post using my fact sheet and my style.
+Write one [LinkedIn] post using my fact sheet and my style.
 
-It's about: [one thing, for example the cookbook I finished on Tuesday]
+It's about: [one thing, for example the import I finished on Tuesday]
 It's for: [one kind of person]
-I'd like them to: [one thing, for example ask me for a price]
+I'd like them to: [one thing, for example ask me for a demo]
 It's true that: [two or three details only you know]
 
 Under 80 words. If you need a fact that I haven't given you, leave a gap in square brackets and don't make it up.
@@ -119,23 +119,23 @@ That last line is the one to remember. These tools would sooner invent something
 
 Yesterday's post was probably fine and a bit dull. Don't start over. Reply to it.
 
-This is the difference between people who find AI useful and people who tried it once. The first answer is where you start, and the good one tends to be the third or fourth. Here's how it went for Ines, in our example:
+This is the difference between people who find AI useful and people who tried it once. The first answer is where you start, and the good one tends to be the third or fourth. Here's how it could go in our example:
 
 :::compare
 left: First answer
 right: After three replies
-Every book tells a story, and we're here to preserve yours! | This cookbook came in as 212 loose pages and a rubber band. It has a new spine now.
-Our expert restoration services bring cherished family heirlooms back to life. | The butter on page 40 is still there, because that's the page everybody uses.
-Contact us today for a free quote! | If yours is held together with a rubber band, send me a photo.
+Every customer tells a story, and we're here to organize yours! | This customer list came to us as 212 spreadsheets and a sticky note. It's one list now.
+Our powerful platform brings your valuable customer data back to life. | The column called "ask Dave" is still there, because that's the one everybody uses.
+Contact us today for a free demo! | If yours needs a sticky note too, send me a screenshot.
 :::
 
 And these were the three replies:
 
-1. "Take out everything that another bookbinder could also say."
-2. "Start with the rubber band."
-3. "Don't ask them to contact us today. Ask them to send a photo, that's easier."
+1. "Take out everything that another CRM could also say."
+2. "Start with the sticky note."
+3. "Don't ask them to contact us today. Ask them to send a screenshot, that's easier."
 
-Notice that she didn't ask it to be more engaging, more creative or more human. That doesn't mean anything, so you'd only get more exclamation marks. Say what to take out, what to put first and what to change it to, as you would to a person.
+Notice that none of them asks it to be more engaging, more creative or more human. That doesn't mean anything, so you'd only get more exclamation marks. Say what to take out, what to put first and what to change it to, as you would to a person.
 
 ### Day 5: Turn one thing into four
 
@@ -147,13 +147,13 @@ Here's a post I'm happy with. [paste it]
 Give me four more posts from the same story, each about something different in it:
 1. How it was done, in three steps
 2. A question people always ask me about this
-3. A mistake people make at home, and what to do about it
+3. A mistake people make when they try it themselves, and what to do about it
 4. Something for people who already know me
 
 Same style and same facts. Don't repeat the first line of the original.
 :::
 
-Read number 3 with extra care. It's advice, and AI is happy to give advice that's wrong. If it told people to fix a cracked spine with tape, Ines would see it at once. That's why you should only let it write about things that you know better than it does.
+Read number 3 with extra care. It's advice, and AI is happy to give advice that's wrong. If it told people to delete every duplicate row without making a copy first, somebody who does imports for a living would see it at once. That's why you should only let it write about things that you know better than it does.
 
 Throw away the weakest one. Three posts for next week is plenty.
 
@@ -161,7 +161,7 @@ Throw away the weakest one. Three posts for next week is plenty.
 
 ### Day 6: Write an email
 
-Choose a small, real reason to write to people who've bought from you before. For Ines it's August, and anyone who wants a book repaired by Christmas has to send it by the end of October. Nobody knows that but her.
+Choose a small, real reason to write to people who've bought from you before. In our example it's August, and any customer who wants last year's data imported before the new year has to send the files by the end of October. Nobody knows that but Ines.
 
 :::copy Day 6: an email to past customers
 Write an email to people who have bought from me before.
@@ -189,11 +189,11 @@ Write 15 subject lines for it, under 45 characters. Five should say plainly what
 No emojis, no "don't miss," nothing that isn't true.
 :::
 
-Cross out the ones that make you wince, and you'll have about three left. Read those out loud and choose the one you'd say to a friend. For Ines it's "Christmas books: send them by October 29." There's a big [collection of subject lines](/blog/email-subject-lines) if you'd like to see what good ones have in common.
+Cross out the ones that make you wince, and you'll have about three left. Read those out loud and choose the one you'd say to a friend. In our example it's "New year imports: send files by October 29." There's a big [collection of subject lines](/blog/email-subject-lines) if you'd like to see what good ones have in common.
 
 ### Day 8: Answer the hard questions
 
-Write down the five questions you like least. What does it cost, why does it take so long, why should I pay that when the book is worth $8?
+Write down the five questions you like least. What does it cost, why does the import take so long, why should I pay for this when a spreadsheet is free?
 
 :::copy Day 8: the hard questions
 A customer asks: "[the question]"
@@ -219,7 +219,7 @@ Go through it from top to bottom and tell me, in that person's words, what you'r
 Finish with the three changes that would help the most.
 :::
 
-It isn't a real customer, and it can be wrong about what people care about. But it's very good at finding the things that aren't there. Ines's page never said how to get a fragile book to her in the first place. Everybody asks. She'd stopped noticing.
+It isn't a real customer, and it can be wrong about what people care about. But it's very good at finding the things that aren't there. The page in our example never said how to send in a file with customers' details safely. Everybody asks, and Ines had stopped noticing that the answer was missing.
 
 ### Day 10: Plan next month, and decide
 
@@ -250,7 +250,7 @@ Before anything goes out with your name on it, spend two minutes on this:
 
 The last one catches people out most often. AI can produce a very convincing statistic from a study that never took place. If you can't find the page it's from, cut it.
 
-There are some things you shouldn't use it for at all. Don't let it write reviews or testimonials. In the US [that's against the rules](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), and it's a rotten thing to do anywhere. Don't use an AI picture of a repair you didn't do. And write it yourself when somebody's upset, or has died, or has been a customer for 20 years.
+There are some things you shouldn't use it for at all. Don't let it write reviews or testimonials. In the US [that's against the rules](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), and it's a rotten thing to do anywhere. Don't use an AI picture of a feature you haven't built. And write it yourself when somebody's upset, or has died, or has been a customer for 20 years.
 
 As for your website, Google doesn't mind that you had help from AI. It does mind [lots of pages that are no use to anyone](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content), and it asks you to check the facts before you publish.
 
@@ -260,7 +260,7 @@ We can't tell you, and be careful with anyone who can. Try it with a clock.
 
 Pick one job you do every week and time it the old way and the new way, with the checking included. Say a post takes you 40 minutes. With AI it might be 5 minutes to ask, 5 to reply twice and 8 to check and fix, so 18. With two posts a week, that's 44 minutes back. It isn't a trip to the beach, but it's lunch.
 
-If it comes out slower, look at the replies you're giving. "Make it better" costs a lot of time. "Start with the rubber band" doesn't.
+If it comes out slower, look at the replies you're giving. "Make it better" costs a lot of time. "Start with the sticky note" doesn't.
 
 ## When to Pay, and for What
 
@@ -272,17 +272,17 @@ You'll know when it's time, because you'll run into something.
 
 ### Where Claritia comes in
 
-[Claritia](/platform/ai) is ours, and it's for the second of those. It reads your website and keeps what it learned in notes that you can open and correct, a bit like your fact sheet from day 1. When you ask for an email or a week of posts, you get finished drafts with your colors and a time on the calendar, and they're sent or posted after you've said yes.
+[Claritia](/platform/ai) is for the second of those. It reads your website and keeps what it learned in notes that you can open and correct, a bit like your fact sheet from day 1. When you ask for an email or a week of posts, you get finished drafts with your colors and a time on the calendar, and they're sent or posted after you've said yes.
 
 ![Notes in Claritia about how a business sounds, who it writes for and what it's working on this spring](/assets/blog/ui/ui-ai-notes.webp)
 
-It posts to Instagram, Facebook, LinkedIn and X. It isn't a chatbot for everything, so you'll still want ChatGPT or one of the others for a letter to the landlord. There's a small Free plan with 100 AI credits a month, and paid plans start at $59 a month. If you're writing one post a week, a free chat and a bit of copying is all you need.
+It posts to Instagram, Facebook, LinkedIn and X. It isn't a chatbot for everything, so you'll still want ChatGPT or one of the others for a contract question or a job ad. There's a small Free plan with 100 AI credits a month, and paid plans start at $59 a month. If you're writing one post a week, a free chat and a bit of copying is all you need.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** once your two weeks are over, and see how much of the copying and pasting goes away.
 
 ## Conclusion
 
-Do day 1 today, even if you don't do the rest. Half an hour of being asked good questions about your own business is worth it by itself, and you'll come away with a page that helps whoever writes for you next, whether that's a machine, a nephew or you.
+Do day 1 today, even if you don't do the rest. Half an hour of being asked good questions about your own business is worth it by itself, and you'll come away with a page that helps whoever writes for you next, whether that's a machine, a freelancer or you.
 
 After that, the main thing is to keep replying. Tell it what's wrong with the first answer, in plain words. It never gets offended.
 
@@ -302,7 +302,7 @@ For writing, the three big ones are close enough that the page of facts you give
 
 ### Will people notice that I used AI?
 
-They'll notice if it could be about anybody. The rubber band and the butter on page 40 are what make it yours, and those can only come from you.
+They'll notice if it could be about anybody. The sticky note and the "ask Dave" column are what make it yours, and those can only come from you.
 
 ### Is it OK to use AI for marketing without saying so?
 
@@ -310,4 +310,4 @@ For help with writing, most businesses don't mention it, and in general you don'
 
 ### Can AI do all of my marketing?
 
-No. It doesn't know what happened in your workshop on Tuesday, it can't decide what you should promise, and it doesn't answer for the result. It's good at the stretch in between, from a rough idea to a decent draft.
+No. It doesn't know what a customer told you on Tuesday, it can't decide what you should promise, and it doesn't answer for the result. It's good at the stretch in between, from a rough idea to a decent draft.

@@ -7,7 +7,7 @@ kind: form
 date: 2027-09-27
 ---
 
-She filled in your form on Tuesday evening. She'd heard about your walking tours from a friend, she typed her address, she pressed the button, and your website said "Almost there! Please check your inbox."
+She filled in your form on Tuesday evening. She'd heard about your time tracking app from a friend, she typed her address, she pressed the button, and your website said "Almost there! Please check your inbox."
 
 Then the baby woke up.
 
@@ -61,7 +61,7 @@ What do you get in return? [GetResponse compared its customers' accounts](https:
 
 So the lists were livelier, and they grew a lot more slowly. Be a little careful with it, because these were different companies with different readers. Double opt-in didn't cause all of the difference. Somebody who bothers to confirm would probably have opened your emails anyway.
 
-Here's what it means for our example, a made-up company that runs walking tours in Chicago and Leipzig. Say 1,000 people fill in the form this year and 700 of them confirm:
+Here's what it means for our example, a made-up company that sells a time tracking app from offices in Chicago and Leipzig. Say 1,000 people fill in the form this year and 700 of them confirm:
 
 - With single opt-in it has 1,000 names. Some are typos, a few are fake, and some have forgotten by Thursday.
 - With double opt-in it has 700, and all of them are real.
@@ -78,12 +78,12 @@ You're deciding how much you mind about her.
 | You give away something good for an email address | Yes. People type anything to get a free PDF |
 | You collect addresses on paper or on a tablet at an event | Yes. It catches the handwriting |
 | Your bounces or spam reports are too high | Yes, at least for a few months |
-| Small shop, US readers, clean list | You don't need it |
+| Small software company, US readers, clean list | You don't need it |
 | Customers who tick the newsletter box at checkout | Usually not, outside Germany and Austria. You know the address works |
 
 Fake sign-ups deserve a word. There are programs that enter a stranger's address into thousands of forms at once, to bury that person in newsletters. [Klaviyo describes how this works](https://help.klaviyo.com/hc/en-us/articles/9890182538011). With single opt-in, you'd be one of the thousands. With double opt-in, the stranger gets a single email from you and that's the end of it.
 
-You don't have to choose one for the whole company, either. The walking tour company could ask its Leipzig readers to confirm and let its Chicago readers straight in, with a form for each city.
+You don't have to choose one for the whole company, either. The time tracking company could ask its German readers to confirm and let its American readers straight in, with one form on the German site and another on the US site.
 
 ## Is Double Opt-In Required by Law?
 
@@ -147,12 +147,12 @@ Then do these four things, in this order.
 Tools give you a standard one. It says "Please confirm your subscription," and it looks like something a printer would send. Replace it.
 
 :::copy The confirmation email
-From: Long Way Round Walking Tours
+From: Example Timesheets
 Subject: One click, and you're on the list
 
 Hi,
 
-You asked for our newsletter about walks in Leipzig. We send it twice a month.
+You asked for our newsletter about tracking project hours. We send it twice a month.
 
 Please click the button so we know that this address is yours.
 
@@ -163,7 +163,7 @@ If you didn't sign up, just ignore this email. We won't write again.
 
 It says who's writing, what they asked for, and what to do if it's a mistake. Then it stops.
 
-And nothing else. No discount, no "while you're here," no pictures of tours. Until they click, they haven't agreed to any advertising, and [Germany's highest civil court has ruled](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2015/2015205.html) against advertising in an automatic confirmation that was sent to someone who had objected to it. Leaving it out also gets you more clicks, because there's only one thing to press.
+And nothing else. No discount, no "while you're here," no screenshots of the app. Until they click, they haven't agreed to any advertising, and [Germany's highest civil court has ruled](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2015/2015205.html) against advertising in an automatic confirmation that was sent to someone who had objected to it. Leaving it out also gets you more clicks, because there's only one thing to press.
 
 If you want to deliver the free guide or the discount, do it in the next email.
 
@@ -174,7 +174,7 @@ This is where most people get lost, and it's usually because the page says "Than
 :::copy The page after the form
 One more step
 We've just sent an email to {email}. Open it and click the button, and you're in.
-It's from Long Way Round Walking Tours, and the subject is "One click, and you're on the list."
+It's from Example Timesheets, and the subject is "One click, and you're on the list."
 Not there after five minutes? Have a look in your spam folder.
 :::
 
@@ -194,8 +194,8 @@ If the confirmation lands in spam, nobody will ever confirm anything. In that ca
 
 - **Send it at once.** After ten minutes they're somewhere else.
 - **Tell them before they sign up.** "We'll send you an email to confirm" under the button is enough.
-- **Give them a reason to look.** "Your map of the ten best courtyards comes right after you confirm."
-- **Use a name they know.** They signed up with Long Way Round, so it shouldn't come from "noreply."
+- **Give them a reason to look.** "Your ten timesheet templates come right after you confirm."
+- **Use a name they know.** They signed up with Example Timesheets, so it shouldn't come from "noreply."
 - **Watch the number.** Divide confirmed people by everybody who filled in the form. If 1,000 filled it in and 700 confirmed, that's 70%. If it suddenly drops, the email is probably going to spam.
 
 Should you remind the ones who didn't click? In Germany and Austria, don't. They haven't confirmed, so you have no proof that they want to hear from you. Elsewhere, one friendly reminder after a day or two is common, though not every tool allows it. MailerLite, for one, doesn't let you write to unconfirmed people again.
@@ -214,7 +214,7 @@ That gives you most of the benefit. What you won't have is the proof.
 
 ## What About Claritia?
 
-[Claritia](/platform/forms) is our own tool, and here the answer may be no. Double opt-in isn't among its features today. If most of your readers are in Germany or Austria, choose one of the five tools in the table above for your newsletter.
+[Claritia](/platform/forms) is an AI marketing platform for email, forms and social posts, and here the answer may be no. Double opt-in isn't among its features today. If most of your readers are in Germany or Austria, choose one of the five tools in the table above for your newsletter.
 
 If single opt-in is right for you, it covers a good part of the list in the last section. Its forms check each field, block throwaway addresses and keep robots out, on every plan. Once people are on your list, it marks bad addresses and leaves them out when you send. An automatic welcome email from your own domain needs the Pro plan, which is [$199 a month](/pricing).
 
@@ -224,7 +224,7 @@ If single opt-in is right for you, it covers a good part of the list in the last
 
 ## Conclusion
 
-Double opt-in trades some of your sign-ups for certainty. Where the law wants proof, or where your form attracts nonsense, that's a good trade. For a small shop with a clean list, a warm welcome does the job.
+Double opt-in trades some of your sign-ups for certainty. Where the law wants proof, or where your form attracts nonsense, that's a good trade. For a small company with a clean list and readers in the US, a warm welcome does the job.
 
 If you decide to use it, start with the page after the form. Change "Thank you!" to "One more step." It's the smallest change on this page, and it's the one that would have helped the woman with the baby.
 

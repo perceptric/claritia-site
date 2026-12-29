@@ -19,15 +19,15 @@ Lead capture software turns an anonymous visit into a contact you can write back
 
 Most tools also include spam protection, a CRM connection and hidden fields. Hidden fields record details the visitor doesn't have to type, such as the campaign that brought them to you. The better tools also start a next step, like a reply email or a booked meeting.
 
-A good lead form is short. This one, for a bookkeeping firm that works with restaurants, asks only what's needed to give a price:
+A good lead form is short. This one, for a company that sells security scanning software, asks only what's needed to give a price:
 
 :::form
-title: Get a bookkeeping quote
+title: Get a price for security scans
 text: Four quick questions. You'll have a price by tomorrow.
 Name | Rosa Marino
 Email | rosa@example.com
-How many restaurants do you run? | Just one / *2 to 4* / 5 or more
-What takes the most time? | Tips / *Payroll* / Supplier bills
+How many apps do you run? | Just one / *2 to 4* / 5 or more
+Why are you looking now? | A customer asked / *An audit* / A past incident
 button: Get my quote
 :::
 
@@ -177,11 +177,11 @@ Timing is what it does best. You can use the page, time on site, how far someone
 left: A popup readers close
 right: A popup readers fill in
 Appears in the first second | Waits until they've read for a minute
-"Join our newsletter" | "Get this year's restaurant tax dates"
-On every page of the site | On the tax posts only
+"Join our newsletter" | "Get the security audit checklist"
+On every page of the site | On the audit posts only
 :::
 
-Targeting can save you money, too. If your blog gets 9,000 views a month and 2,000 of them are on tax posts, showing the popup only on those posts keeps you within Basic at $210 a year. Showing it everywhere would take the $570 Plus plan.
+Targeting can save you money, too. If your blog gets 9,000 views a month and 2,000 of them are on posts about audits, showing the popup only on those posts keeps you within Basic at $210 a year. Showing it everywhere would take the $570 Plus plan.
 
 OptinMonster stops once the address is collected. You'll need an email tool to reply, and possibly a CRM as well.
 
@@ -221,10 +221,10 @@ If you get a few hundred visits a month, that precision won't have much to work 
 [Tidio](https://www.tidio.com/) is a customer service tool with live chat at its center and an AI agent called Lyro. Some people won't fill in a form until they know you can help them, and chat lets them find out in a minute:
 
 :::chat
-Visitor: Hi, do you work with my payroll system?
-You: Hi, probably. Which one do you use?
-Visitor: The one built into our till, for two cafés
-You: Yes, we work with that one. Where should we send a price?
+Visitor: Hi, can you scan a mobile app too?
+You: Hi, probably. What is it built with?
+Visitor: React Native, and we have two apps
+You: Yes, we can scan both of them. Where should we send a price?
 Visitor: amira@example.com, thank you
 :::
 
@@ -273,7 +273,7 @@ The page didn't show monthly-billing prices or the "Human only" plans without AI
 
 :::form
 title: Question 3 of 5
-How many restaurants do you run? | Just one / *2 to 4* / 5 or more
+How many apps do you run? | Just one / *2 to 4* / 5 or more
 button: OK
 :::
 
@@ -361,7 +361,7 @@ All [plans](https://www.fillout.com/pricing) include unlimited forms and seats:
 
 You can start from an AI prompt, a template or a blank page, and publish on your own domain without a developer. Forms are on every plan and pass leads to your other tools. Popups and sticky bars come with Build.
 
-The main reason to pay for Unbounce is testing. An A/B test splits visitors between two versions and shows you which brings in more leads. A bookkeeper might compare "Bookkeeping for restaurants" with "Get your evenings back" and find that the plain one wins because it says who the page is for.
+The main reason to pay for Unbounce is testing. An A/B test splits visitors between two versions and shows you which brings in more leads. The security company might compare "Security scans for small SaaS teams" with "Sleep better at night" and find that the plain one wins because it says who the page is for.
 
 Tests start on Experiment, at $149 a month. On Optimize, a feature called Smart Traffic sends each visitor to the version most likely to work for them.
 
@@ -412,14 +412,14 @@ You don't need every format at once. Many teams end up with a form for quote req
 4. **Add a popup when the form brings in leads every week.** Put it on your most-read articles, with an offer that fits the topic.
 5. **Add chat last,** once someone can answer it during working hours.
 
-For ideas on what to ask, browse the [lead generation templates](/templates/category/lead-generation). If you do taxes for clients, this longer form is a useful example:
+For ideas on what to ask, browse the [lead generation templates](/templates/category/lead-generation). If you need a longer form later, this one shows how to break it up:
 
 :::banner picture
-title: Do you prepare taxes for clients?
-text: See how this intake form spreads its questions over seven pages, and copy the parts that fit.
-button: Open the tax prep form
-link: /templates/accounting-tax-intake
-show: /assets/blog/ui/tpl-accounting-tax-intake-cover.webp
+title: Do you have a lot to ask?
+text: See how this enterprise demo form spreads 21 questions over five pages, and use the same layout for yours.
+button: Open the demo form
+link: /templates/saas-enterprise-demo
+show: /assets/blog/ui/tpl-saas-enterprise-demo-cover.webp
 :::
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and connect your first lead form to an automatic reply.

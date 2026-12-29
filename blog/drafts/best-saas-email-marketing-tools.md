@@ -101,7 +101,7 @@ You can test the full product for 14 days without a card. [Plans](/pricing) afte
 
 [Loops](https://loops.so/) is an email platform made only for software companies. It sends all three kinds of email from one account, and it's the tool we'd suggest to most small teams first.
 
-A workflow can start when someone signs up, when your app reports an event, or when something about a user changes. Say your app helps bakeries plan what to bake, and new users have to enter the size of their oven. Loops can wait two days, check whether they've done it, and send a short explanation only to the ones who haven't.
+A workflow can start when someone signs up, when your app reports an event, or when something about a user changes. Say your app forecasts revenue for subscription companies, and new users have to enter their churn rate. Loops can wait two days, check whether they've done it, and send a short explanation only to the ones who haven't.
 
 You can also write newsletters and product updates in it, using themes that keep your emails consistent. Marketers don't need a developer for that once the events are connected.
 
@@ -411,7 +411,7 @@ If it was something else, just reply and tell me. I'd like to help.
 [Product]
 :::
 
-Be specific about the reason. In the bakery example, most people don't know the capacity of their oven, so the email could tell them to leave it blank and enter what they baked yesterday. That's far more useful than asking if they need any help.
+Be specific about the reason. In the forecasting example, most people don't know their exact churn rate, so the email could tell them to leave it blank and enter how many customers canceled last month. That's far more useful than asking if they need any help.
 
 For this to work, your app has to report a few events: account created, first useful thing done, teammate invited, payment started and subscription canceled. Agree with your developer on what "first useful thing" means for your product, because most of the plan depends on it. Our [email API guide](/blog/best-email-marketing-apis) covers the technical side, and the guide to [marketing automation for SaaS](/blog/marketing-automation-for-saas) covers what to send after the first payment.
 

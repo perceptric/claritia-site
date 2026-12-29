@@ -70,7 +70,7 @@ Because it's answering a different question.
 
 Sprout Social and Metricool look for the hours when the most is happening on Instagram, and that's when people are on the sofa. Later looks at how well each post does for the size of its audience. Its explanation is that hardly anybody posts at 5 a.m., so when people wake up and reach for their phone, your post is near the top and there isn't much else.
 
-Think of a Saturday market. At eleven it's packed, and you're one of sixty stalls. At seven there are only a few people about, but you're the only one selling coffee.
+Think of a day when sixty new apps launch on the same site. Everybody's looking, and you're one of sixty. On a quiet Sunday there are only a few people about, but yours may be the only launch they see.
 
 You can see the same thing in a study of short videos that Metricool did in 2024. Reels posted at midnight got more views each than Reels posted at 6 p.m.:
 
@@ -89,7 +89,7 @@ If you're curious, test it. There's a way to do that further down.
 
 ## Best Time to Post on Instagram by Industry
 
-A hotel and a primary school don't have the same followers, and those followers don't pick up their phones at the same moment. Sprout Social and Later both split their results by type of business. Where the two agree, you have a very good time to test first.
+A payroll tool and a photo app don't have the same followers, and those followers don't pick up their phones at the same moment. Sprout Social and Later both split their results by type of business. Where the two agree, you have a very good time to test first.
 
 | Industry | Sprout Social | Later | Where both agree |
 |---|---|---|---|
@@ -100,9 +100,9 @@ A hotel and a primary school don't have the same followers, and those followers 
 | Health | Mon 12 to 9 p.m., Wed 11 a.m. to 5 p.m. | 6 a.m. and 5 p.m., Mon and Wed | 5 p.m. on Monday |
 | Software | Tue 11 a.m. to 4 p.m., Thu 11 a.m. to 3 p.m. | 10 a.m. and 2 p.m., Tue and Thu | 2 p.m. on Tuesday or Thursday |
 
-A lot of these make sense once you picture the person. People look at food around lunchtime. Parents look at the school's account when the school day ends.
+A lot of these make sense once you picture the person. People look at food around lunchtime. People who use software for work look at it during the working day.
 
-Go easy on the health row. Later means "health and wellness" and Sprout Social means hospitals and healthcare, and a yoga studio isn't much like a hospital.
+Go easy on the health row. Later means "health and wellness" and Sprout Social means hospitals and healthcare, and a meditation app isn't much like a hospital.
 
 Four more groups appear in only one of the two studies, so treat these as hints:
 
@@ -127,9 +127,9 @@ If you followed all of that, you'd have three timetables to keep and not much re
 
 ## How to Find Your Own Best Time in Two Weeks
 
-Everything so far is about other people's followers. Yours might be night-shift nurses.
+Everything so far is about other people's followers. Yours might be developers who work at night.
 
-A small test will tell you, and it only takes eight posts. To show how it works, we've made up a cheese shop. It has one owner, a decent number of local followers, and four posts a week.
+A small test will tell you, and it only takes eight posts. To show how it works, we've made up a photo editing app. It has a marketing team of one, a decent number of followers who post their own pictures, and four posts a week.
 
 ### 1. Look at When Your Followers Are Online
 
@@ -141,36 +141,36 @@ Many people stop here and post at the busiest hour. But being online isn't the s
 
 Leave at least four hours between them. If you test 6 p.m. against 7 p.m., you're mostly asking the same people twice.
 
-The cheese shop has the most followers online around 7 p.m., so that's one. The other is noon, from the food row in the table.
+The photo app has the most followers online around 7 p.m., so that's one. The other is noon, the daytime hour that Buffer and Sprout Social both like on Wednesdays.
 
 Two is enough. With four times you'd need a lot more posts before any of them had a fair chance.
 
 ### 3. Post at Both Times on the Same Days
 
-If the shop posts at noon on Mondays and at 7 on Wednesdays, and Wednesday wins, was it the hour or the day? You can't tell. So use the same days in both weeks, and swap the times:
+If the app posts at noon on Mondays and at 7 on Wednesdays, and Wednesday wins, was it the hour or the day? You can't tell. So use the same days in both weeks, and swap the times:
 
 | Day | Week 1 | Week 2 | What it posts |
 |---|---|---|---|
-| Monday | 12 p.m. | 7 p.m. | A new cheese |
-| Tuesday | 7 p.m. | 12 p.m. | How to serve it |
-| Wednesday | 12 p.m. | 7 p.m. | Behind the counter |
+| Monday | 12 p.m. | 7 p.m. | A new filter |
+| Tuesday | 7 p.m. | 12 p.m. | How to use it |
+| Wednesday | 12 p.m. | 7 p.m. | Behind the scenes |
 | Thursday | 7 p.m. | 12 p.m. | A question |
 
 Now each time gets four posts, two in each week, and one of each kind.
 
-Keep the two posts in a pair alike as well. If Monday's first post is a photo of a goat's cheese, the second should be a photo of a cheese too. If it's a video of the owner dropping one, that video will win at any hour and you'll have learned nothing about time.
+Keep the two posts in a pair alike as well. If Monday's first post is a before-and-after photo, the second should be a before-and-after photo too. If it's a video of the founder's cat walking across the keyboard, that video will win at any hour and you'll have learned nothing about time.
 
 ### 4. Give Each Post Three Days, Then Count
 
 After three full days, add up the likes, comments, saves and shares. Give each post the same three days, or the early ones will look better only because they've been up longer.
 
-Here's how it might come out for the shop:
+Here's how it might come out for the photo app:
 
 | Post | At 12 p.m. | At 7 p.m. |
 |---|---|---|
-| A new cheese | 38 | 61 |
-| How to serve it | 55 | 72 |
-| Behind the counter | 44 | 40 |
+| A new filter | 38 | 61 |
+| How to use it | 55 | 72 |
+| Behind the scenes | 44 | 40 |
 | A question | 26 | 37 |
 | **Total** | **163** | **210** |
 
@@ -186,7 +186,7 @@ Do it again when the season changes. School holidays and long summer evenings mo
 
 ## How Much Does Posting Time Matter?
 
-Less than the post does. Look at the cheese shop's evening column again. The best post got 72 and the worst got 37, and both went out at 7 p.m. That's a gap of 35. The biggest gap between noon and 7 p.m. for any one kind of post was 23.
+Less than the post does. Look at the photo app's evening column again. The best post got 72 and the worst got 37, and both went out at 7 p.m. That's a gap of 35. The biggest gap between noon and 7 p.m. for any one kind of post was 23.
 
 This is good news for anyone who can't be on their phone at the perfect minute. A post that somebody sends to a friend will do fine on a Thursday at 3. A dull one won't be rescued by Tuesday evening. If you have twenty spare minutes, spend them on the photo.
 
@@ -194,13 +194,13 @@ Posting regularly helps too. Buffer suggests three to five posts a week, and two
 
 ## How to Post at 7 p.m. Without Being There
 
-At 7 in the evening, most owners are locking up or eating. And the test only works if every post goes out on time. So write them when you have a quiet hour and let a scheduler do the posting. Buffer, Later, Metricool and Sprout Social can all do that, and they can all suggest a time for you too.
+At 7 in the evening, most small teams have closed their laptops. And the test only works if every post goes out on time. So write them when you have a quiet hour and let a scheduler do the posting. Buffer, Later, Metricool and Sprout Social can all do that, and they can all suggest a time for you too.
 
-[Claritia](/platform/social) is our product, and it does the same for Instagram, LinkedIn, X and Facebook. You tell it what's new, it drafts a post for each network, and it picks a time when your followers are online. You can change the time, which you'll want to do during the test. Nothing is published until you approve it. If the same news should also be an email, it writes that as well.
+[Claritia](/platform/social) does the same for Instagram, LinkedIn, X and Facebook. You tell it what's new, it drafts a post for each network, and it picks a time when your followers are online. You can change the time, which you'll want to do during the test. Nothing is published until you approve it. If the same news should also be an email, it writes that as well.
 
 ![A month of posts in Claritia, with a note that each goes out when followers are online](/assets/blog/ui/ui-social-calendar.webp)
 
-There are cases where it isn't the right tool. It doesn't post to TikTok, YouTube, Pinterest or Threads. And if all you need is a few scheduled Instagram posts, you can pay less than the $59 a month our paid plans start at. We've listed some in our [Buffer alternatives](/blog/best-buffer-alternatives).
+There are cases where it isn't the right tool. It doesn't post to TikTok, YouTube, Pinterest or Threads. And if all you need is a few scheduled Instagram posts, you can pay less than the $59 a month Claritia's paid plans start at. We've listed some in our [Buffer alternatives](/blog/best-buffer-alternatives).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to put your eight test posts on one calendar and have each one go out on time.
 

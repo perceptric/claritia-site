@@ -45,7 +45,7 @@ We read Mailchimp's article on December 22, 2026. It describes the older app clo
 
 Look at the third row. You add a lead to Salesforce on Monday, you send the newsletter on Thursday, and that lead doesn't get it. Nothing is broken. The lead was never sent over. Someone has to run a query, which is a search like "open leads in Texas", and the people it finds go to Mailchimp.
 
-The second row is the one sales will ask about. Say you sell coffee machines to offices and hotels. At nine on Tuesday morning, an office manager opens your email and clicks "See prices". It's the best sign you've had all week. Your rep finds out on Wednesday, because the click sits in Mailchimp until midnight.
+The second row is the one sales will ask about. Say you sell visitor sign-in software to companies with several offices. At nine on Tuesday morning, an office manager opens your email and clicks "See prices". It's the best sign you've had all week. Your rep finds out on Wednesday, because the click sits in Mailchimp until midnight.
 
 For a monthly newsletter that's fine. For somebody who's ready to buy, it's a long time. The fix is to give eager people something quicker than a click: put "Just reply to this email and Marta will call you" under the prices. A reply lands in Marta's inbox straight away.
 
@@ -57,13 +57,13 @@ Connecting takes an afternoon. Untangling 900 wrong records takes a lot longer, 
 
 **Whose Mailchimp login is it?** The connection runs through one person's account, and that person needs Manager access or higher. When they leave, or somebody lowers their role, the connection goes too, and you'll have to disconnect and start again. Use a shared admin login.
 
-**Should Mailchimp make leads?** If you switch this on, everyone who joins your list becomes a lead in Salesforce. That includes the student writing an essay about coffee and the 300 people who entered the giveaway. Most sales teams will want this off.
+**Should Mailchimp make leads?** If you switch this on, everyone who joins your list becomes a lead in Salesforce. That includes the student writing an essay about office security and the 300 people who entered the giveaway. Most sales teams will want this off.
 
 **Which audience?** An audience is Mailchimp's word for a list. Each one has its own fields and its own settings, so connecting five means doing the work five times. Start with your main one.
 
 **Do you want opens and clicks in Salesforce at all?** They take up storage there. If your reps won't look at them, you can sync subscribers only, or keep the activity for a shorter time.
 
-**When the two disagree, who's right?** Salesforce says she works at the Grand Hotel, Mailchimp says she works somewhere else. Pick a winner for each field now. For the coffee machine company, it might look like this:
+**When the two disagree, who's right?** Salesforce says she works at one company, Mailchimp says she works at another. Pick a winner for each field now. For the visitor sign-in company, it might look like this:
 
 | Salesforce field | Mailchimp field | Who's right? |
 |---|---|---|
@@ -71,7 +71,7 @@ Connecting takes an afternoon. Untangling 900 wrong records takes a lot longer, 
 | First and last name | First and last name | Salesforce |
 | Company | Company | Salesforce |
 | Lead status | Stage | Salesforce |
-| Machine type | Interest | Mailchimp, because they picked it on the sign-up form |
+| Product interest | Interest | Mailchimp, because they picked it on the sign-up form |
 | Email opt-out | Unsubscribed | Whichever one says no |
 
 Salesforce wins most rows, because that's where people talk to customers and fix their details. The last row has no exceptions. If someone said stop in either place, stop in both. They won't care which system hadn't heard.
@@ -100,13 +100,13 @@ You'll need a link from Mailchimp support. Also check your Salesforce edition. T
 
 Then give people access. A **Mailchimp User** can see the email data in Salesforce. A **Mailchimp Admin** can also run the queries that send people to Mailchimp. Keep the second group to one or two people. You'll see why in a moment.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next campaign drafted as emails, posts and a form. The Salesforce part is on our Scale plan, so it isn't in the trial.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next campaign drafted as emails, posts and a form. The Salesforce part is on the Scale plan, so it isn't in the trial.
 
 ## What It Does to Your Mailchimp Bill
 
 A lead in Salesforce costs you nothing extra. The same lead in Mailchimp does, every month, whether you write to them or not. Mailchimp counts everyone stored in your audience, including [people who've unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/) and people who never signed up for anything.
 
-Let's do it for the coffee machine company. It has 2,300 newsletter readers in Mailchimp and 12,500 leads in Salesforce. These are [Mailchimp's Standard prices](https://mailchimp.com/pricing/marketing/), before any sale, read on December 22, 2026:
+Let's do it for the visitor sign-in company. It has 2,300 newsletter readers in Mailchimp and 12,500 leads in Salesforce. These are [Mailchimp's Standard prices](https://mailchimp.com/pricing/marketing/), before any sale, read on December 22, 2026:
 
 | What it sends over | Contacts in Mailchimp | Price a month |
 |---|---|---|
@@ -142,9 +142,9 @@ One more test, before you trust it with real people. Unsubscribe your own addres
 
 **If you want longer follow-up for leads, look at ActiveCampaign.** It does a lot more automation than Mailchimp. It lists its Salesforce connection on the [Enterprise plan](https://www.activecampaign.com/pricing), which is $255 a month for 2,500 contacts and $375 for 5,000, billed yearly.
 
-**If nobody has time to run queries, look at Claritia.** It's our own product, a marketing platform for email, social posts, forms and campaigns. [Salesforce sync](/integrations/salesforce) goes both ways. Every five minutes it picks up new and changed leads, contacts and accounts, so the lead you add on Monday is there for Thursday's email. Changes you make in Claritia go back, except the owner and the lead status, which stay as sales left them. Each form answer and email shows up on the person's record as a completed task.
+**If nobody has time to run queries, look at Claritia.** It's a marketing platform for email, social posts, forms and campaigns. [Salesforce sync](/integrations/salesforce) goes both ways. Every five minutes it picks up new and changed leads, contacts and accounts, so the lead you add on Monday is there for Thursday's email. Changes you make in Claritia go back, except the owner and the lead status, which stay as sales left them. Each form answer and email shows up on the person's record as a completed task.
 
-It costs $499 a month, or $399 billed yearly, because the sync is only on our Scale plan. That's more than Mailchimp Standard until you have well over 50,000 contacts, so don't switch for the sync alone. It starts to make sense when you'd also use the 200,000 emails, the social accounts and the forms, and could cancel something else. If a newsletter is all you need, stay with Mailchimp. You can [see it in a demo](/#demo) first.
+It costs $499 a month, or $399 billed yearly, because the sync is only on the Scale plan. That's more than Mailchimp Standard until you have well over 50,000 contacts, so don't switch for the sync alone. It starts to make sense when you'd also use the 200,000 emails, the social accounts and the forms, and could cancel something else. If a newsletter is all you need, stay with Mailchimp. You can [see it in a demo](/#demo) first.
 
 ## Conclusion
 

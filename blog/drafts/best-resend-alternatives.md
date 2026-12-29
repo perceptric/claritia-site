@@ -184,7 +184,7 @@ Yearly billing takes 10% off these [prices](https://www.brevo.com/pricing/), whi
 
 [Customer.io](https://customer.io/) is a messaging platform that writes to people based on their activity in your product. It sends email, push notifications, texts, WhatsApp and messages inside the app, and one series can use several of them.
 
-Here's where that helps. If a user cancels three bookings in a week, you might want to ask what went wrong. Someone who opens the app every day will see an in-app message first. Someone who hasn't been back since Sunday is easier to reach by email. In Customer.io you can build that as one workflow.
+Here's where that helps. If a user's exports fail three times in a week, you might want to ask what went wrong. Someone who opens the app every day will see an in-app message first. Someone who hasn't been back since Sunday is easier to reach by email. In Customer.io you can build that as one workflow.
 
 Compared with Loops, it reaches people in more places and takes more work. Your developer has to send it the right events, and someone needs to keep the workflows up to date as the product changes.
 

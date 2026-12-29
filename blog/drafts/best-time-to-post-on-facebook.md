@@ -42,7 +42,7 @@ So Iconosquare's best day is Sprout Social's worst. One of them must be wrong, y
 
 They aren't measuring the same thing. It's easiest to see with one photo.
 
-We'll use a bowling alley for the rest of this guide. It's made up, it's family-run, and it has 1,200 followers on Facebook. One of its photos usually gets about 18 reactions, comments, shares and clicks, all added together. One Monday evening, a photo gets 24. How good is that?
+Take a small company that makes an app for repairing old family photos. It's made up, and it has 1,200 followers on Facebook, many of them people looking into their family history. One of its photos usually gets about 18 reactions, comments, shares and clicks, all added together. One Monday evening, a photo gets 24. How good is that?
 
 | If you ask it like... | The answer is | Which tells you |
 |---|---|---|
@@ -60,7 +60,7 @@ And all three have the same blind spot. They looked at posts that had already go
 
 ## Best Time to Post on Facebook by Day
 
-The last column is ours. It's an hour that at least two of the studies support, or a test where there isn't one.
+The last column is our suggestion. It's an hour that at least two of the studies support, or a test where there isn't one.
 
 | Day | Buffer | Sprout Social | Iconosquare | We'd try |
 |---|---|---|---|---|
@@ -72,13 +72,13 @@ The last column is ours. It's an hour that at least two of the studies support, 
 | Saturday | 10 p.m., 6 a.m., 9 p.m. | No peak | 7 to 10 p.m. (+10.2%) | 9 p.m. |
 | Sunday | 10, 9 and 8 a.m. | Worst day | 7 to 10 p.m. (+10.9%) | 10 a.m. against 7 p.m. |
 
-**Tuesday** is the one. Seven in the evening is in Buffer's top three for the day. Sprout Social's good stretch lasts until 8, and Iconosquare's starts at 8. Nobody put it first, and everybody's fine with it, a bit like the restaurant that a group of six ends up in.
+**Tuesday** is the one. Seven in the evening is in Buffer's top three for the day. Sprout Social's good stretch lasts until 8, and Iconosquare's starts at 8. No study put it first, but it's a good hour or close to one in all three.
 
 **Monday** at 7 p.m. has two studies behind it. If you post twice a week and want to be careful, use Monday and Tuesday.
 
 **Sunday** evening is the bolder choice. It only has Iconosquare on its side, but it was the best time in that whole study, and that's the study that suits a small Page.
 
-**Friday** has a vote for the morning, a vote for midday and a vote for the evening. If Fridays matter to you, because you're open all weekend for example, the test further down is worth the trouble.
+**Friday** has a vote for the morning, a vote for midday and a vote for the evening. If Fridays matter to you, because people use your app most on weekends for example, the test further down is worth the trouble.
 
 **Saturday** at 9 p.m. is a good hour on what Buffer calls the weakest day. Try it if your news is about the weekend.
 
@@ -123,27 +123,27 @@ Posts that are only text do best on weekend mornings, at 9% above usual.
 
 Photos swing the most, by 26 points between the worst slot and the best. A link on a weekday morning does about as well as a link ever does.
 
-So if you have one good evening slot and two things to post, give it to the photo. The bowling alley's holiday opening hours are a link, and people want those early, so they can go up on Wednesday at 9 without losing much. The picture of somebody's grandfather getting three strikes in a row should wait for Saturday night:
+So if you have one good evening slot and two things to post, give it to the photo. For the photo app, a help page on scanning old prints is a link, so it can go up on Wednesday at 9 without losing much. A picture that a customer has just repaired should wait for Saturday night:
 
 :::post facebook
-from: Your bowling alley
+from: Your photo repair app
 when: Saturday at 8:30 p.m.
-This is Walter. He's 81, he came for his grandson's birthday, and he hadn't bowled since 1989.
-Three strikes in a row. The grandson isn't speaking to him.
-Who's the best bowler in your family?
+This is Walter in 1964. His granddaughter found the print at the back of a drawer, torn in two and faded to orange.
+She scanned both halves this week, and here he is in one piece. Walter would like everyone to know that the haircut was his mother's idea.
+What's the oldest photo in your family?
 :::
 
-It doesn't matter that most people aren't going out again tonight. They can answer from the sofa, and come next week.
+It doesn't matter that most people won't scan a photo tonight. They can answer from the sofa, and try the app next week.
 
 ## How to Find the Best Time for Your Own Page
 
-A Page full of retired gardeners and a Page full of students can both read "Tuesday at 7," and it can't be equally right for both. Eight posts over two weeks will tell you about yours.
+A Page followed by retired people and a Page followed by developers can both read "Tuesday at 7," and it can't be equally right for both. Eight posts over two weeks will tell you about yours.
 
 ### 1. Work Out What's Normal for You
 
 "24 actions" means nothing until you know what you usually get. Open your last ten posts, and for each one add up the reactions, comments, shares and clicks. Then take the average for photos and for links separately.
 
-The bowling alley has six photos with 108 actions between them, so its usual photo gets 18. It has four links with 32, so its usual link gets 8.
+The photo app has six photos with 108 actions between them, so its usual photo gets 18. It has four links with 32, so its usual link gets 8.
 
 If it had thrown all ten together, "usual" would be 14. Every link would look like a failure and every photo like a triumph, whatever the time was.
 
@@ -155,7 +155,7 @@ Take one from the tables and one from your own followers.
 
 For your own, open the Planner in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite). According to Sprout Social's guide, it has an option called "Active times" that shows when your followers were around in the past seven days.
 
-Keep the two several hours apart, or you'll be showing both posts to the same people. The bowling alley's followers are mostly there around 7:30 in the evening, with a smaller bump at noon, so it tests those.
+Keep the two several hours apart, or you'll be showing both posts to the same people. The photo app's followers are mostly there around 7:30 in the evening, with a smaller bump at noon, so it tests those.
 
 You might wonder why it bothers, when the evening is clearly busier. Because people who are online aren't always paying attention. Someone can scroll past twenty posts at night with the TV on, and read three of them properly at lunch.
 
@@ -172,7 +172,7 @@ Post the same kind of thing on the same day in both weeks, and swap the time:
 
 If all the noon posts were on Mondays and all the evening ones on Sundays, you'd never know if it was the hour or the day. This way each time gets two photos and two links, on the same four days.
 
-Keep the pairs alike. If Monday's first photo is Walter and the second is the new carpet, you've tested Walter.
+Keep the pairs alike. If Monday's first photo is Walter and the second is a screenshot of the new settings page, you've tested the pictures and not the time.
 
 Schedule all eight at once, so none of them goes out late. Meta Business Suite does that for free.
 
@@ -190,7 +190,7 @@ Give each post three full days. Then divide what it got by your usual number for
 
 Look at the Tuesday link in the evening. It got 11 actions, about half of what the photos got, and you'd have thought it was a flop. It's the best result in the table.
 
-The evening won three times out of four and came out about 25% ahead, with photos and with links. The bowling alley can move most of its posts to 7:30 and get on with its life.
+The evening won three times out of four and came out about 25% ahead, with photos and with links. The company can move most of its posts to 7:30 and stop thinking about it.
 
 Yours may be closer than that. On a small Page, two friendly people can change a score by themselves. Two extra likes on a link that normally gets 8 take it to 1.25. If the two averages are within 10% of each other, call it a draw and post when it suits you.
 
@@ -198,7 +198,7 @@ Yours may be closer than that. On a small Page, two friendly people can change a
 
 Two or three times a week is plenty for most small businesses. That's a Tuesday, a Sunday, and one to experiment with.
 
-If you only have one good thing to say this week, say it on Tuesday and spend the rest of the time answering comments. Somebody who asks what time you close and gets an answer will come back. And Iconosquare, after counting nearly two million posts, says that what you post matters more than when. If you're stuck for ideas, we have a [social media guide for small businesses](/blog/social-media-marketing-for-small-business) with plenty of them.
+If you only have one good thing to say this week, say it on Tuesday and spend the rest of the time answering comments. Somebody who asks if your app works on an older phone and gets an answer is more likely to try it. And Iconosquare, after counting nearly two million posts, says that what you post matters more than when. If you're stuck for ideas, we have a [social media guide for small businesses](/blog/social-media-marketing-for-small-business) with plenty of them.
 
 ## Let Something Else Press the Button
 
@@ -206,11 +206,11 @@ You may have noticed that all the good times are when you've gone home. You'll r
 
 If Facebook and Instagram are all you use, get Meta Business Suite. It's free, it does both, and you've already got it open from step 2.
 
-If you're also on LinkedIn or X, or if the same news should go out as an email, have a look at [Claritia](/platform/social). It's our product. You tell it what's new and it drafts a post for each network. It picks a time when your followers are online, which you can change, and nothing goes up until you approve it. It also counts the sign-ups each post brought in, next to the reach and the likes:
+If you're also on LinkedIn or X, or if the same news should go out as an email, have a look at [Claritia](/platform/social). You tell it what's new and it drafts a post for each network. It picks a time when your followers are online, which you can change, and nothing goes up until you approve it. It also counts the sign-ups each post brought in, next to the reach and the likes:
 
 ![Claritia's social results, with reach, engagement and sign-ups from posts](/assets/blog/ui/ui-social-analytics.webp)
 
-That last number is the one I'd look at. Everybody liked Walter. It'd be good to know if anybody booked a lane.
+That last number is the one to look at. A photo like Walter's can get plenty of likes, and it's useful to know if anybody started a trial because of it.
 
 Claritia doesn't post to TikTok, YouTube, Pinterest or Threads. After the 14-day trial it costs $59 a month, or nothing if one social account is enough for you. If either of those rules it out, our lists of [Buffer alternatives](/blog/best-buffer-alternatives) and [Loomly alternatives](/blog/best-loomly-alternatives) have others.
 

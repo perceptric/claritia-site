@@ -193,7 +193,7 @@ Team seats don't cost extra on any [plan](https://loops.so/pricing):
 
 [Customer.io](https://customer.io/) is a messaging platform that reacts to what people do. Email is one of several ways it can reach them.
 
-That matters when timing is important. If tonight's rehearsal moves to a different building, some people won't read an email about it until tomorrow. You could build a workflow that sends the email, waits an hour, and sends a push message to anyone who hasn't opened it. None of the other tools here can do that in a single series.
+That matters when timing is important. If tonight's maintenance has to start two hours early, some people won't read an email about it until tomorrow. You could build a workflow that sends the email, waits an hour, and sends a push message to anyone who hasn't opened it. None of the other tools here can do that in a single series.
 
 The data comes from your app, and the quality of your emails depends on it. Agree on names for your events at the start and keep them consistent, or your colleagues won't know which ones to use.
 
@@ -357,7 +357,7 @@ The [rates](https://aws.amazon.com/ses/pricing/) below apply to the first 10 mil
 
 ## What one app would pay
 
-Here's the same app priced on all seven. It helps choirs organize rehearsals. Each month it sends 34,000 reminders, sign-in codes and receipts, plus a weekly newsletter to 4,000 choir leaders, which is another 16,000 emails. It also needs one automated series for new trials.
+Here's the same app priced on all seven. It helps engineering teams plan who's on call. Each month it sends 34,000 reminders, sign-in codes and receipts, plus a weekly newsletter to 4,000 team leads, which is another 16,000 emails. It also needs one automated series for new trials.
 
 | Tool | How we got there | Monthly bill | Who can change an email? |
 |---|---|---|---|
@@ -371,7 +371,7 @@ Here's the same app priced on all seven. It helps choirs organize rehearsals. Ea
 
 Loops is the best match for this app. It does everything on the list for $49, which is $150 a month less than Claritia. Claritia would only make sense if the same team also needed social posts and forms, and even then $150 buys quite a lot of other software.
 
-The Customer.io total only counts the 4,000 choir leaders. If you also stored every singer who gets a reminder, the bill would be much higher. Ask Loops the same question about people who only receive app emails.
+The Customer.io total only counts the 4,000 team leads. If you also stored every engineer who gets a reminder, the bill would be much higher. Ask Loops the same question about people who only receive app emails.
 
 ### Check the sending speed
 

@@ -62,7 +62,7 @@ Every price is from the company's own pricing page. We read them on December 22,
 
 [Claritia](/) is an AI marketing platform that covers social media, email and forms. You tell it once what happened, and it writes an Instagram caption, versions for Facebook, LinkedIn and X, and an email to your list. They all land on a calendar, and nothing is published until you approve it.
 
-The versions differ in more than length. Say you're a beekeeper with fresh spring honey. People on your email list have bought from you before, so the email can simply say that the new jars are in and there are only 90. People on Instagram may never have heard of you, so the caption tells a story about the bees first.
+The versions differ in more than length. Say you sell mechanical keyboards online and have a new batch ready. People on your email list have bought from you before, so the email can simply say that the new model is out and there are only 90. People on Instagram may never have heard of you, so the caption tells the story of how it was made first.
 
 [The AI](/platform/ai) reads your website to learn how you write, and you can correct its notes when it gets something wrong. Comments from your connected accounts arrive in one inbox, so you can answer them in the same place.
 
@@ -145,7 +145,7 @@ You pay [per social account](https://buffer.com/pricing), and yearly billing tak
 
 [SocialBee](https://socialbee.com/) is a social media scheduler that can plan as well as write. It asks about your business and drafts a posting plan with captions and images. Some of the ideas won't suit you, but deleting a bad idea is much quicker than coming up with a good one.
 
-Posts are sorted into categories, and the schedule takes turns between them. A beekeeper might use hive news, honey recipes and market days. That way your followers see some variety, and you avoid having an account that only ever says "come and buy a jar."
+Posts are sorted into categories, and the schedule takes turns between them. A keyboard company might use customers' desks, typing tips and new models. That way your followers see some variety, and you avoid having an account that only ever says "buy a keyboard."
 
 The AI writing has no limit on any plan. You'll want to set aside an afternoon at the beginning to create your categories and sort through the first drafts. After that, you only have to top them up.
 
@@ -221,7 +221,7 @@ These are the regular [monthly prices](https://contentstudio.io/pricing). There 
 - **Pricing:** Core $32/month; Rise $79/month with auto posting
 - **What stands out:** one line of text becomes a finished carousel or video
 
-[Predis.ai](https://predis.ai/) is an AI tool that makes complete social posts. You type a line such as "three things to do with honey besides putting it on toast," choose an image, carousel or video, and it designs the slides and writes the caption and hashtags.
+[Predis.ai](https://predis.ai/) is an AI tool that makes complete social posts. You type a line such as "three keyboard shortcuts that save you time every day," choose an image, carousel or video, and it designs the slides and writes the caption and hashtags.
 
 Carousels are where this saves the most time. Making five slides that match, with the text in the same place on each, can easily take an hour by hand. If you don't have a designer or any design habits, the result will probably look better than what you'd make yourself.
 
@@ -295,13 +295,13 @@ You can try the [paid plans](https://simplified.com/pricing) free for seven days
 
 [![Planoly's homepage](/assets/blog/tools/planoly.webp)](https://www.planoly.com/)
 
-- **Best for:** florists, tattoo artists and others who are judged by their profile
+- **Best for:** gadget brands, app designers and others who are judged by their profile
 - **Pricing:** from $24/month when billed yearly, with a 14-day trial
 - **What stands out:** you can preview and rearrange your grid before you post
 
 [Planoly](https://www.planoly.com/) is a visual planner for social media. It shows you how your Instagram profile will look with the next few posts in place, and you can move them around until the grid works. The AI plays a smaller role than in the other tools here, and suggests captions and ideas.
 
-It's in this guide because for some businesses the grid matters more than any caption. Someone looking for a florist will tap on your name, glance at your last nine pictures and make up their mind. If three of those are blurry photos of the van, a clever first line won't help.
+It's in this guide because for some businesses the grid matters more than any caption. Someone who's thinking of ordering a keyboard from you will tap on your name, glance at your last nine pictures and make up their mind. If three of those are blurry photos of cardboard boxes, a clever first line won't help.
 
 You also get a link-in-bio page with a small store, direct message automations and a calendar of holidays. It posts to Instagram, TikTok, Pinterest, Facebook, LinkedIn, YouTube and Threads.
 
@@ -358,33 +358,33 @@ If you have your own photos and only post on Instagram, there's little reason to
 - You plan weeks ahead across several networks: **ContentStudio**
 - You want carousels and videos made for you: **Predis.ai**
 - You want to design your own posts more quickly: **Simplified**
-- Your profile grid is your shop window: **Planoly**
+- Your profile grid is what makes people buy: **Planoly**
 
 Two cheap tools can also work better than one expensive one. Making carousels on Predis.ai's Core plan and scheduling them with Buffer costs $32 a month in total.
 
 ## How to get a caption that sounds like you
 
-If you ask any of these tools for "a post about local honey," you'll get something like this:
+If you ask any of these tools for "a post about our new keyboard," you'll get something like this:
 
-> Nothing beats the taste of pure, local honey! Straight from our hives to your table. Which one's your favorite? Tell us in the comments!
+> Nothing beats the feel of a great keyboard! Designed for comfort and built to last. Which color's your favorite? Tell us in the comments!
 
-Any beekeeper could have posted that. The AI had nothing specific to work with, so it wrote something general. Give it five lines about what happened and you'll see a big difference:
+Any keyboard company could have posted that. The AI had nothing specific to work with, so it wrote something general. Give it five lines about what happened and you'll see a big difference:
 
 :::copy A five-line brief for a caption
-What happened: we collected a swarm from a letterbox on Mill Lane on Tuesday. The postman wasn't pleased. The bees live with us now.
-Who it's for: people nearby who like a story with their honey.
-One detail only we'd know: it took two hours and a cardboard box.
-What I'd like them to do: come to the market on Saturday. The spring jars are back, 90 of them.
+What happened: our accountant tested the new keyboard for a week, and the person at the next desk asked her to stop. So we changed the switches.
+Who it's for: people who type all day in a shared office.
+One detail only we'd know: it took eleven tries to find a quiet switch.
+What I'd like them to do: order one on our website on Friday. The first batch is 90 keyboards.
 How I talk: short, dry, no exclamation marks.
 :::
 
 With that brief, you can expect something much closer to this example:
 
 :::post instagram
-from: Rosa's bees
+from: Your keyboard company
 when: Thursday at 6:00 pm
-A swarm moved into a letterbox on Mill Lane on Tuesday. It took two hours and a cardboard box to get them out again, and the postman wasn't pleased.
-They live with us now. The spring honey's back as well. There are 90 jars, and they're at the market on Saturday.
+Our accountant tested the new keyboard for a week. Then the person at the next desk asked her to stop.
+So we changed the switches, and it took eleven tries to find a quiet one. The first 90 keyboards go on sale on our website tomorrow.
 :::
 
 The third line of the brief makes the biggest difference, because it's the one thing nobody else could write. The last line you can save and use again, since the way you talk doesn't change from week to week.
@@ -393,9 +393,9 @@ Before you publish, cover up your business name and read the first line. If it c
 
 ## Should you use AI images on Instagram?
 
-They're fine for general announcements, such as "back on Saturday." For anything people can buy, use a real photo.
+They're fine for general announcements, such as "the sale ends on Friday." For anything people can buy, use a real photo.
 
-AI images often get small things wrong. The jar has a slightly different shape, or the label has a word on it that doesn't exist. A customer may then come in asking for a product you've never sold. A slightly crooked phone picture of the real thing avoids that, and it shows people what they'll get.
+AI images often get small things wrong. The keyboard has an extra row of keys, or a port on the side that doesn't exist. A customer may then order it and expect a product you've never sold. A slightly crooked phone picture of the real thing avoids that, and it shows people what they'll get.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own five lines, and get an Instagram caption and an email from the same story.
 

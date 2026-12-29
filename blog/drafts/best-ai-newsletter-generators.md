@@ -6,7 +6,7 @@ kind: email
 date: 2027-06-25
 ---
 
-An AI can write you a newsletter in about 20 seconds. If all you typed was "write a newsletter for our garden center," it will open with something like "Summer is here, and there's no better time to think about your garden!" There's nothing wrong with that sentence, but nobody is going to forward it to a friend.
+An AI can write you a newsletter in about 20 seconds. If all you typed was "write a newsletter for our website monitoring app," it will open with something like "Summer is here, and there's no better time to think about your website!" There's nothing wrong with that sentence, but nobody is going to forward it to a friend.
 
 The result gets much better when you give the tool something real to work with, even if it's one line about a question customers keep asking. That's also the easiest way to choose between these tools, because they expect different things from you. Some turn a single idea into a designed email. Others help you sort a pile of notes, or send out articles you've already published.
 
@@ -28,15 +28,15 @@ Check the last one before you pick. If the tool has no mailing list, you'll be c
 
 ## Start with what you already have
 
-Picture a garden center with 1,000 people on its list. The August issue is due on Tuesday, and these are the notes:
+Picture a company that makes a website monitoring app, with 1,000 people on its list. The app checks customers' websites and alerts them when one goes down. The August issue is due on Tuesday, and these are the notes:
 
-1. A supplier's page about a battery mower, back in stock on August 2
-2. A reminder that the shop closes early on Saturday, August 7
-3. An article from two summers ago about laying a drip hose
-4. A message from Priya, who works at the till: "4 people this week with split tomatoes, all asking what they did wrong"
-5. A free seed-saving morning on August 14, 10 to noon, with 12 places
+1. A partner's long page about a new chat integration, live on August 2
+2. A reminder that support closes early on Friday, August 6
+3. An article from two summers ago about checking a site from two locations
+4. A message from Priya in support: "4 people this week woken up by false alarms, all asking what they did wrong"
+5. A free online setup session on August 12, 10 to noon, with 12 places
 
-If you gave all five to an AI and asked for a newsletter, it might well lead with the mower, because that page has the most words. The note that readers would care about is number 4, and it's only one line long.
+If you gave all five to an AI and asked for a newsletter, it might well lead with the integration, because that page has the most words. The note that readers would care about is number 4, and it's only one line long.
 
 So before you compare features, decide which situation is closest to yours:
 
@@ -66,17 +66,17 @@ These are monthly prices for the cheapest paid plan that sends newsletters, or t
 - **Pricing:** Free plan with 500 emails a month; Growth costs $59/month and Pro $199/month
 - **What stands out:** one idea becomes a newsletter and the posts that go with it
 
-[Claritia](/) is an AI marketing platform for small teams. You type something like "a newsletter about why tomatoes split, using what Priya tells customers," and you get a designed issue with a subject line. The colors, logo and tone come from your website, so the first version already looks like yours.
+[Claritia](/) is an AI marketing platform for small teams. You type something like "a newsletter about why false alarms happen, using what Priya tells customers," and you get a designed issue with a subject line. The colors, logo and tone come from your website, so the first version already looks like yours.
 
 It also keeps notes on what it has learned about your brand, and you can read and correct them. If it has decided that you sound "playful" and you'd rather it didn't, you change the note once and later drafts follow it.
 
-What makes it different from the other newsletter tools here is the social side. The tomato answer is just as useful to people who follow the garden center and never joined the mailing list. Claritia can turn the same idea into posts for Instagram, Facebook, LinkedIn and X, and put everything on one calendar. Each piece waits for approval before it goes out. The [email page](/platform/email) shows how the editor and the sending work.
+What makes it different from the other newsletter tools here is the social side. The answer about false alarms is just as useful to people who follow the company and never joined the mailing list. Claritia can turn the same idea into posts for Instagram, Facebook, LinkedIn and X, and put everything on one calendar. Each piece waits for approval before it goes out. The [email page](/platform/email) shows how the editor and the sending work.
 
 It won't collect links or articles for you. If your newsletter is a roundup of industry news, you'd have to gather the stories yourself, and Claude would be more help with reading and summarizing them.
 
 #### Claritia pros and cons
 
-Claritia works well for a small business that wants to say the same thing by email and on social media without writing it twice. You save the most time when you publish every week.
+Claritia works well for a small software company that wants to say the same thing by email and on social media without writing it twice. You save the most time when you publish every week.
 
 For one email a month and no social posts, it's more than you need to spend. MailerLite sends to the same 1,000 people for $19, and the free combination in the cost table below is cheaper still.
 
@@ -103,7 +103,7 @@ Contacts are unlimited on [every plan](/pricing), so the price follows how much 
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-- **Best for:** photographers, florists and other businesses with good pictures to show
+- **Best for:** gadget brands, app makers and other businesses with good pictures to show
 - **Pricing:** Email $46/month; Everything $99/month; 14-day trial without a card
 - **What stands out:** the price stays the same however long your list gets
 
@@ -113,7 +113,7 @@ It also handles more than the newsletter. You get forms, landing pages and a lin
 
 The flat rate is the most unusual part. You pay $46 a month with 100 subscribers, and you'd pay $46 with 100,000. That makes Flodesk one of the best deals in this guide for a big list and one of the weaker ones for a small one.
 
-The first plan has a single login. In the garden center's case, if Priya wanted to fix her own quote in the draft, they'd need the $99 plan.
+The first plan has a single login. In the monitoring company's case, if Priya wanted to fix her own quote in the draft, they'd need the $99 plan.
 
 #### Flodesk pros and cons
 
@@ -151,7 +151,7 @@ Both [paid plans](https://flodesk.com/pricing) have unlimited subscribers and em
 
 Once you've settled on a version, you have two choices. Brew can send it from your own domain, or you can export it to Klaviyo and other email tools. With the export, your subscribers and automations stay where they are, and you only change how the emails get made. None of the other generators here offers that as clearly.
 
-It's priced for companies that send a lot, though. The first plan includes 50,000 emails. A garden center with 1,000 readers and one issue a month would use 2% of that.
+It's priced for companies that send a lot, though. The first plan includes 50,000 emails. A company with 1,000 readers and one issue a month would use 2% of that.
 
 #### Brew pros and cons
 
@@ -185,9 +185,9 @@ These are the full [prices](https://brew.new/pricing). When we looked, new custo
 - **Pricing:** Lite is free for 500 contacts; Pro from $99/month; Max by quote
 - **What stands out:** people can fill in a form without leaving the email
 
-[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that builds interactive emails. In a normal newsletter, a reader who wants a place at the seed-saving morning clicks a button, waits for a page and fills in a form there. With Mailmodo, they can type their name inside the email itself.
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that builds interactive emails. In a normal newsletter, a reader who wants a place in the setup session clicks a button, waits for a page and fills in a form there. With Mailmodo, they can type their name inside the email itself.
 
-That's useful for sign-ups, but it's even better for questions. You could ask readers what they're growing, or what they'd like to read about next month, and use the replies to plan the next few issues. If you usually guess what your readers want, their answers will help you more than any AI draft.
+That's useful for sign-ups, but it's even better for questions. You could ask readers which feature they use most, or what they'd like to read about next month, and use the replies to plan the next few issues. If you usually guess what your readers want, their answers will help you more than any AI draft.
 
 The AI tools cover templates, campaigns, segments and automations, and they come with every plan, including the free one. You can also set up automated journeys, although the free plan only runs one at a time.
 
@@ -195,7 +195,7 @@ Not every email app shows the interactive parts, so put a normal link under each
 
 #### Mailmodo pros and cons
 
-Mailmodo is a good match for event organizers, clubs and teachers, or anyone else whose newsletter regularly ends with "let us know". With fewer than 500 contacts, you can use it for free.
+Mailmodo is a good match for companies that run webinars, beta tests or customer surveys, or anyone else whose newsletter regularly ends with "let us know". With fewer than 500 contacts, you can use it for free.
 
 If you only want people to read, the interactive features won't add much, and MailerLite or Flodesk would be simpler. It could also get expensive once you pass 500 contacts, since the next plan starts at $99.
 
@@ -310,7 +310,7 @@ The website doesn't tell you much about the AI. The pricing page doesn't explain
 
 If you run a professional or trade association with thousands of members, rasa.io is the only tool here built for you, and the call is worth your time.
 
-For a shop, a studio or a normal company newsletter, it isn't the right fit. Any of the first six would be quicker to start with, and you'd know the price before you spoke to anyone.
+For a startup, a software company or a normal customer newsletter, it isn't the right fit. Any of the first six would be quicker to start with, and you'd know the price before you spoke to anyone.
 
 **Where rasa.io shines:**
 - **Made for member organizations**: It deals with overlapping emails from different departments, which general email tools don't focus on.
@@ -354,35 +354,35 @@ These steps work in any of the tools above. They're also a fair way to compare t
 
 ### Step 1: Ask for an opinion before a draft
 
-Here's how the garden center could begin:
+Here's how the monitoring company could begin:
 
 :::copy Sort my notes first
-Here are five notes for our August newsletter. Our readers have small gardens nearby, and most of them are beginners.
+Here are five notes for our August newsletter. Our readers look after one or two websites each, and most of them are beginners.
 
 Don't write anything yet. Tell me which note would help them most this month, and why. Then tell me which ones belong together, and which one I should leave out.
 :::
 
-You'd want it to choose the split tomatoes. A good answer would also notice that the drip hose article belongs with them, because uneven watering is what makes tomatoes split. The seed-saving morning needs a sign-up button, and the mower can wait for its own email.
+You'd want it to choose the false alarms. A good answer would also notice that the article about two locations belongs with them, because checking from only one place is a common cause. The setup session needs a sign-up button, and the integration can wait for its own email.
 
-If it picks the mower, describe your readers in more detail and ask again. Some tools skip the discussion and start writing at once, so you may have to do this part yourself.
+If it picks the integration, describe your readers in more detail and ask again. Some tools skip the discussion and start writing at once, so you may have to do this part yourself.
 
 ### Step 2: Fill in the missing detail
 
-The note says that people asked about tomatoes, but not what Priya told them. An AI will gladly fill that gap with general advice, so go and ask her first:
+The note says that people asked about false alarms, but not what Priya told them. An AI will gladly fill that gap with general advice, so go and ask her first:
 
 :::chat
-You: What do you tell them about the split tomatoes?
-Priya: That it's the watering. They forget for a week, then they feel guilty and soak it. The inside grows faster than the skin.
-You: And can they still eat them?
-Priya: Course they can. Just eat those ones first.
+You: What do you tell them about the false alarms?
+Priya: That it's the settings. They check from one place and ask for an alert on the first failure. One slow connection and the phone rings.
+You: And was the site really down?
+Priya: Hardly ever. Check from two places and most of it stops.
 :::
 
-That's a one-minute conversation, and it gives you the best paragraph in the issue. If you work alone, write down what you'd say to a customer who asked the same question in person.
+That's a one-minute conversation, and it gives you the best paragraph in the issue. If you work alone, write down what you'd say to a customer who asked the same question on a call.
 
 ### Step 3: Ask for the draft
 
 :::copy Write the issue
-Lead with the split tomatoes and use Priya's words. Link to our drip hose guide right after. Then one line about closing early on August 7. Last, the seed-saving morning, with the only button.
+Lead with the false alarms and use Priya's words. Link to our guide to checking from two locations right after. Then one line about support closing early on August 6. Last, the setup session, with the only button.
 
 Under 170 words in all. Don't add anything I haven't told you.
 :::
@@ -390,18 +390,18 @@ Under 170 words in all. Don't add anything I haven't told you.
 The last instruction is the one to keep in every prompt, because it stops the tool from inventing tips and offers. This example shows the sort of result you're aiming for:
 
 :::email
-from: Your garden center
-subject: Why your tomatoes are splitting
-**It's the watering.** Four of you came in this week with split tomatoes, so here's what Priya says at the till: "They forget for a week, then they feel guilty and soak it. The inside grows faster than the skin." A little water often is better. If you'll forget anyway (we do), our guide to laying a drip hose takes the job off your hands.
-And yes, you can still eat them. Eat those ones first.
-**We close early on Saturday, August 7.** Come in the morning.
-**Seed-saving morning, August 14.** Bring a tomato you liked and go home knowing how to grow it again. 10 to noon, free, 12 places.
+from: Your website monitoring app
+subject: Why your phone rang at 3 am
+**It's probably the settings.** Four of you wrote to us this week about false alarms, so here's what Priya in support says: "They check from one place and ask for an alert on the first failure. One slow connection and the phone rings." Our guide to checking from two locations shows you how to change that.
+And no, your site was hardly ever down.
+**Support closes early on Friday, August 6.** Write to us in the morning.
+**Online setup session, August 12.** Bring your alert settings and we'll go through them together. 10 to noon, free, 12 places.
 button: Save me a place
 :::
 
 ### Step 4: Check the dates, times and names
 
-An AI can write "Saturday, August 14" whether or not that day is a Saturday. Compare every date, time, price and name with your notes before you send. It takes two minutes, and it's much easier than emailing 1,000 people a correction.
+An AI can write "Thursday, August 12" whether or not that day is a Thursday. Compare every date, time, price and name with your notes before you send. It takes two minutes, and it's much easier than emailing 1,000 people a correction.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with a question a customer asked you this week, and see it as an email and a social post.
 

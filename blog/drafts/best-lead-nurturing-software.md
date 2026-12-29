@@ -6,7 +6,7 @@ kind: logic
 date: 2027-07-02
 ---
 
-When someone asks for a price and then goes quiet, it doesn't always mean no. With bigger purchases, such as a new kitchen, a wedding or solar panels, people can take months to decide. They're saving up, comparing options, or waiting for a better time. By the time they're ready, your quote is buried in their inbox, and they often go with whoever contacted them last.
+When someone asks for a price and then goes quiet, it doesn't always mean no. With bigger purchases, such as an HR platform, a security tool or a new CRM, companies can take months to decide. They're getting a budget approved, comparing options, or waiting for an old contract to end. By the time they're ready, your quote is buried in their inbox, and they often go with whoever contacted them last.
 
 Lead nurturing software helps you stay in touch during those months. It sends useful emails or texts to people who've shown interest, and it helps you notice when one of them is ready to talk. You can set it up once and it keeps running while you look after current customers.
 
@@ -23,7 +23,7 @@ It's easy to confuse with a few related tools. Lead capture is the form where so
 If people usually buy on the day they find you, you can skip it and spend the money elsewhere. It's worth having if:
 
 - **Customers take weeks or months to decide.** This is common when there's a big budget or more than one person involved.
-- **Older inquiries get forgotten.** It's normal to remember this week's callers and lose track of the ones from March.
+- **Older inquiries get forgotten.** It's normal to remember this week's demo requests and lose track of the ones from March.
 - **Your only follow-up is "have you decided yet?"** A good series gives people useful information instead of pressure.
 
 Give it time to work. If your customers normally take eight months to decide, two quiet months don't tell you much.
@@ -48,7 +48,7 @@ The costs below are for one person handling 480 leads a year, or about 40 a mont
 | [Sender](#3-sender) Free | Trying nurturing at no cost | Your steps | $0 | $0 |
 | [HubSpot](#4-hubspot) Professional | Sales teams with too many leads | A score | $13,680 | $28.50 |
 | [Zoho Campaigns](#5-zoho-campaigns) Professional | Low-cost lead scoring | A score, or your steps | $144 | $0.30 |
-| [HighLevel](#6-highlevel) Starter | Trades that sell by text | A conversation | $1,164 and usage | $2.43 and usage |
+| [HighLevel](#6-highlevel) Starter | Teams that sell by text | A conversation | $1,164 and usage | $2.43 and usage |
 | [Follow Up Boss](#7-follow-up-boss) Grow | Real estate agents | Your steps | $828 | $1.73 |
 
 Prices come from the companies' own pages. Claritia's was read on December 29, 2026, and the rest on December 22.
@@ -65,7 +65,7 @@ Apart from HubSpot, none of them costs more than about $2.50 a lead before usage
 
 [Claritia](/solutions/lead-follow-up) is an AI marketing platform for email, forms and social posts. For lead nurturing, the useful part is that a form and the emails that follow it are created together, and the answers decide who gets what.
 
-Take a kitchen company as an example. Its quote form could ask, "When would you like to be cooking in it?" Someone who answers "before Christmas" gets an email with free dates for a visit. Someone who answers "next year" gets a few emails about budgets and planning, spread over several months. You describe this in a sentence or two, and Claritia drafts the form and both sets of emails. You read them, change what you like, and approve them before anything is sent.
+Take a company that sells HR software as an example. Its quote form could ask, "When would you like to be up and running?" Someone who answers "in the next three months" gets an email with free times for a demo. Someone who answers "next year" gets a few emails about budgets and planning, spread over several months. You describe this in a sentence or two, and Claritia drafts the form and both sets of emails. You read them, change what you like, and approve them before anything is sent.
 
 It relies on people telling you what they want. It doesn't score leads, track which pages they visit, or show a sales pipeline. If someone's plans change and they don't mention it, Claritia won't notice, while a tool like Zoho Campaigns might.
 
@@ -73,9 +73,9 @@ There's one detail to check before you choose a plan. On Growth you can change t
 
 #### Claritia pros and cons
 
-It suits businesses whose customers can answer a simple question about timing, budget or type of job, and where nobody has time to write three separate series of emails.
+It suits businesses whose customers can answer a simple question about timing, budget or company size, and where nobody has time to write three separate series of emails.
 
-If you want to know who keeps coming back to your price list, you'll need scoring, so Zoho Campaigns or HubSpot would be a better choice.
+If you want to know who keeps coming back to your pricing page, you'll need scoring, so Zoho Campaigns or HubSpot would be a better choice.
 
 **Where Claritia shines:**
 - **People sort themselves**: You don't have to guess from clicks, since the lead has told you when they plan to buy.
@@ -106,7 +106,7 @@ For lead nurturing, look at the form submissions as well as the emails in each [
 
 [ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation tool where you build the path each lead follows. You might send a price guide, wait a week, check whether the person opened it, and then send one of two different emails.
 
-It works best when you already know your customers well. Suppose most people ask about price first, then about how long the work takes, and then go quiet for a month while they think. You can have the right email ready for each stage. If you don't know the pattern yet, it's easy to spend days building a complicated automation around a guess, so begin with three or four emails.
+It works best when you already know your customers well. Suppose most people ask about price first, then about how long setup takes, and then go quiet for a month while they think. You can have the right email ready for each stage. If you don't know the pattern yet, it's easy to spend days building a complicated automation around a guess, so begin with three or four emails.
 
 The automation builder is included on Starter, which makes $15 a month a low price for what you can do with it. Plus adds generative AI and landing pages. Pro can show different paragraphs of the same email to different people, but it costs $79 a month.
 
@@ -151,7 +151,7 @@ That makes it a low-risk way to test the idea. Write one series of four or five 
 
 The automations follow the steps you set, much like ActiveCampaign's. There's less to configure, which is fine for a first series.
 
-One thing you may want to change fairly soon is the logo. Free emails include Sender's branding at the bottom. That's fine for a newsletter, but it can look out of place under a quote for a $30,000 kitchen. The Standard plan removes it.
+One thing you may want to change fairly soon is the logo. Free emails include Sender's branding at the bottom. That's fine for a newsletter, but it can look out of place under a quote for a $30,000 software contract. The Standard plan removes it.
 
 #### Sender pros and cons
 
@@ -263,28 +263,28 @@ There's a free plan for 500 contacts, and a 14-day trial of the paid ones withou
 
 ### 6. HighLevel
 
-- **Best for:** roofers, movers and other trades where customers answer texts
+- **Best for:** sales teams whose customers answer texts sooner than emails
 - **Pricing:** Starter $97/month plus usage
 - **What stands out:** texts, calls, emails and a sales pipeline in one place
 
 [HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform. When a lead comes in, a workflow can text them within moments. If they reply, the conversation is saved on their record with any calls and emails, and the whole team can read it.
 
-For a lot of local businesses, that's more effective than a series of emails. You might ask a homeowner whether you should check in again in February, and they text back "yes please." That tells you more than a score could. You then set the reminder or the message for February, and HighLevel takes care of the rest.
+If your buyers are rarely at a desk, that's more effective than a series of emails. Say you sell route planning software to delivery companies. You might ask an operations manager whether you should check in again in February, and they text back "yes please." That tells you more than a score could. You then set the reminder or the message for February, and HighLevel takes care of the rest.
 
-The pipeline shows where each lead is, from first contact to signed quote. That's something Claritia, Sender and Zoho Campaigns don't offer by themselves.
+The pipeline shows where each lead is, from first contact to signed contract. That's something Claritia, Sender and Zoho Campaigns don't offer by themselves.
 
 It's difficult to know the full cost in advance. Texts, calls and emails are charged by use, the pricing page doesn't list the rates, and the fees can apply during the trial. Ask for them, and multiply by the number of messages you send in a normal month.
 
 #### HighLevel pros and cons
 
-It's a strong option for a busy trade business with several people answering leads, especially if you're also paying for a separate CRM.
+It's a strong option for a busy sales team with several people answering leads, especially if you're also paying for a separate CRM.
 
 If you work alone and mainly send emails, you'd be paying $97 a month for a system you'd barely use. ActiveCampaign does the email part for $15.
 
 **Where HighLevel shines:**
 - **You reach people where they reply**: Many customers will answer a text in minutes and leave an email for days.
 - **Everything about a lead is together**: Calls, texts, emails and the stage of the deal are all on one record.
-- **It doesn't charge by person**: Contacts and users are unlimited, so the office and the crew can both have access.
+- **It doesn't charge by person**: Contacts and users are unlimited, so sales and customer success can both have access.
 
 **What could be improved:**
 - **You don't know the real price at first**: The $97 is only the base, and messages are extra.
@@ -354,51 +354,51 @@ We also looked at [Freshsales](https://www.freshworks.com/crm/pricing/), a sales
 
 ## A lead nurturing plan you can copy
 
-You can build this plan in any tool above that connects a form to an automation. It uses the kitchen example, and it depends on one extra question:
+You can build this plan in any tool above that connects a form to an automation. It uses the HR software example, and it depends on one extra question:
 
 :::form
-title: Tell us about your kitchen
+title: Tell us about your team
 Your name | Leila Haddad
-What's there now? | A 1990s kitchen and a wall we'd like gone
-When would you like to be cooking in it? | Before Christmas / *Next year* / Just collecting ideas
+What do you use now? | Spreadsheets, and a time off app we'd like to replace
+When would you like to be up and running? | In the next three months / *Next year* / Just comparing options
 button: Ask for a price
 :::
 
 Each answer then gets its own emails:
 
-| | Before Christmas | Next year | Just collecting ideas |
+| | In the next three months | Next year | Just comparing options |
 |---|---|---|---|
-| Email 1 | Today: two free dates for a visit | Today: how long a kitchen takes, start to finish | Today: six small kitchens we like |
-| Email 2 | Day 2: what happens at the visit | Week 2: what makes one cost more than another | Month 1: what a kitchen costs to run |
-| Email 3 | Day 5: a last word about the dates | Month 2: living without a sink for three weeks | Month 3: one kitchen, week by week |
+| Email 1 | Today: two free times for a demo | Today: how long a rollout takes, start to finish | Today: six questions to ask any HR vendor |
+| Email 2 | Day 2: what we'll show you in the demo | Week 2: what makes one rollout cost more than another | Month 1: what HR software costs per person |
+| Email 3 | Day 5: a last word about the times | Month 2: running payroll while you switch systems | Month 3: one customer's rollout, week by week |
 | After that | You call | One a month, three times | One every other month, twice |
-| Stop when | They book a visit | They ask for a visit | They pick a date, or unsubscribe |
+| Stop when | They book a demo | They ask for a demo | They pick a date, or unsubscribe |
 
-The last row is important. Without it, someone whose kitchen you measured yesterday could get an email asking them to book a visit. Keep the dates honest as well. If you mention two free dates, there should really be two.
+The last row is important. Without it, someone who sat through your demo yesterday could get an email asking them to book one. Keep the times honest as well. If you mention two free times, there should really be two.
 
 It's more email than you might think. If one month's 40 leads split into 8, 14 and 18, that's 24 emails for the first group, 84 for the second and 90 for the third. The total is 198 emails over about seven months, which is hard to keep up by hand.
 
 The second email to the "next year" group probably does the most work. It arrives when people are thinking about money and may not want to ask:
 
-:::copy What makes one kitchen cost more than another
-**Subject:** Why two kitchens the same size can cost very different money
+:::copy What makes one rollout cost more than another
+**Subject:** Why two companies the same size can pay very different prices
 
 Hi [First name],
 
-You said you'd like a new kitchen next year. If you're working out a budget, three things move the price more than anything else:
+You said you'd like to move to a new HR system next year. If you're working out a budget, three things move the price more than anything else:
 
-**Moving the sink.** If the water stays where it is, you save days of work.
+**Your old records.** If they're all in one spreadsheet, importing them is quick. If they're spread over five, somebody has to clean them up first.
 
-**The walls.** Old houses are rarely straight, and crooked walls mean cupboards cut to fit.
+**The tools you want to connect.** Payroll is the big one, and every extra connection adds setup time.
 
-**The worktop.** It's the easiest place to spend a lot, and the easiest place to save.
+**The modules you pick.** Hiring and performance reviews are the easiest place to spend a lot, and you can often add them later.
 
-If you send me two photos, one of the sink and one of the wall you'd like to change, I'll tell you which of these you're in for.
+If you send me two things, a list of the tools you use today and roughly how many people you employ, I'll tell you which of these you're in for.
 
 [Your name]
 :::
 
-The email is helpful even if the reader chooses another company. It also asks for something small, and anyone who takes the trouble to send photos is seriously planning a kitchen.
+The email is helpful even if the reader chooses another company. It also asks for something small, and anyone who takes the trouble to send that list is seriously planning a switch.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to have the form and all three sets of emails drafted from your own question. Check every date and price before you switch it on.
 

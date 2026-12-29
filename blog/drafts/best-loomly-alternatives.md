@@ -137,13 +137,13 @@ All [prices](https://planable.io/pricing/) are for one workspace, which usually 
 
 [![HeyOrca's homepage](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-- **Best for:** teams that share their calendar with partners, shops or volunteers
+- **Best for:** teams that share their calendar with partners, resellers or freelancers
 - **Pricing:** Free plan for one person; Basic is $59/month and Pro is $149/month, charged per brand
 - **What stands out:** unlimited people, posts and approvals on every paid plan
 
 [HeyOrca](https://www.heyorca.com/) is a social media calendar made for teams and agencies. You plan posts, get them approved and publish them, and you can invite as many people as you want. It counts brands, so adding a fourth or a fourteenth person doesn't change what you pay.
 
-It's particularly good with people outside your team. You can share a link to the calendar, and they can approve from that link without creating an account. If a shop that sells your products wants to know when the holiday posts are going out, you can just send them the link.
+It's particularly good with people outside your team. You can share a link to the calendar, and they can approve from that link without creating an account. If a reseller that sells your software wants to know when the launch posts are going out, you can just send them the link.
 
 The Basic plan covers planning and publishing for ten profiles. Reports with listening are a $79 add-on and the inbox is $39. If you want both, the total is $177, so take the Pro plan at $149, which includes them.
 
@@ -307,9 +307,9 @@ The [listed prices](https://www.kontentino.com/pricing/) are before tax and assu
 - **Pricing:** from $35/month, but approvals start on the $99 Plus plan; 14-day free trial
 - **What stands out:** three separate workspaces and unlimited people on Plus
 
-[Sendible](https://www.sendible.com/) is a social media tool for agencies and businesses with more than one location. It sells workspaces and doesn't charge for people. Plus has three workspaces with 18 profiles in total, so a shop, a café and a wholesale business could each have their own calendar with the same four people looking after them.
+[Sendible](https://www.sendible.com/) is a social media tool for agencies and businesses with more than one location. It sells workspaces and doesn't charge for people. Plus has three workspaces with 18 profiles in total, so a company with a scheduling app, a payments app and a developer API could give each one its own calendar, with the same four people looking after them.
 
-Keeping brands apart like this prevents a common mistake. When ten accounts are in one long list, it's easy to publish the café's lunch menu on the wholesale company's LinkedIn page.
+Keeping brands apart like this prevents a common mistake. When ten accounts are in one long list, it's easy to publish the API's changelog on the scheduling app's Instagram account.
 
 For approvals, you assign a post to someone, and they review it before it's scheduled. This starts on Plus, and Core doesn't have it. Core does include unlimited people, so if you use it with a larger team, anyone could publish without a check.
 
@@ -350,7 +350,7 @@ With one brand, you'd be paying for two empty workspaces. Planable, HeyOrca and 
 
 [Buffer](https://buffer.com/) is a simpler scheduler than Loomly. You add posts to a queue, and they go out at the times you've set. It's easy to teach to someone new, and the free plan lets one person try it with three accounts.
 
-The Team plan is the one to compare with Loomly. It has unlimited people and approvals, and you can choose who may write and who may publish on each account. You could let a freelance photographer prepare drafts for Instagram, for example, without giving them access to LinkedIn.
+The Team plan is the one to compare with Loomly. It has unlimited people and approvals, and you can choose who may write and who may publish on each account. You could let a freelance designer prepare drafts for Instagram, for example, without giving them access to LinkedIn.
 
 Buffer supports 12 networks, X and Bluesky included. It also has an AI assistant on every plan and an inbox for comments, although its pricing page doesn't mention private messages.
 
@@ -430,7 +430,7 @@ Loomly is still a good choice for some teams:
 - **You're a nonprofit.** Loomly takes 50% off for life once you've shown proof.
 - **You have a very large number of accounts.** With 50 accounts, Beyond works out at less than $7 for each, with unlimited people.
 
-It's also worth counting who really needs a login. A photographer who sends you a folder of pictures every Friday doesn't need one. If that brings you back to three people, you can stay where you are.
+It's also worth counting who really needs a login. A designer who sends you a folder of images every Friday doesn't need one. If that brings you back to three people, you can stay where you are.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you approve more than social posts, and bring your approver along.
 

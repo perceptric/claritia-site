@@ -69,7 +69,7 @@ We read these prices on December 22, 2026, and Claritia's on December 29.
 - **Pricing:** Free plan; paid from $59/month, or $47 billed yearly
 - **What stands out:** the popup and the email it promises are written at the same time
 
-[Claritia](/) is an AI marketing platform for campaigns, email, social posts and forms. You give it a goal, such as "grow our list before the holidays," and it drafts a sign-up form, a welcome email and a few social posts that all mention the same offer.
+[Claritia](/) is an AI marketing platform for campaigns, email, social posts and forms. You give it a goal, such as "grow our list before the spring release," and it drafts a sign-up form, a welcome email and a few social posts that all mention the same offer.
 
 Any form can open as a popup, slide in from the side of the page, or sit behind a button in the corner. You choose one and paste a line of code into your website. From there, a workflow sends the [emails](/platform/email) you've approved, with delays and branches if you want different messages for different people.
 
@@ -237,7 +237,7 @@ The price depends on your list and rises in steps. With 2,500 contacts, you're p
 
 Omnisend is a strong choice for a shop that's ready to run everything from one tool. Recovering a few abandoned carts a month could cover the bill.
 
-If you sell services or run a blog, most of its features won't apply to you. MailerLite does the same basic job for less.
+If you sell software or run a blog, most of its features won't apply to you. MailerLite does the same basic job for less.
 
 **Where Omnisend shines:**
 - **Popups that know your shop**: Sign-ups, carts and orders are all in one account, so follow-up emails can be specific.
@@ -267,7 +267,7 @@ Standard sends 12 times your list size each month. [Paying for three months at o
 
 [GetResponse](https://www.getresponse.com/) is an email marketing platform that includes popups, banners and bars on every plan. A bar is the thin strip across the top of a page. If you find popups too pushy, it's a good alternative, since people can read it or ignore it without closing anything.
 
-You can send as many emails as you like. A shop that writes weekly for most of the year and daily in December pays the same each month, while MailerLite's Comfort plan and Omnisend's Standard plan both limit sending by list size.
+You can send as many emails as you like. A software company that writes weekly for most of the year and daily during a launch pays the same each month, while MailerLite's Comfort plan and Omnisend's Standard plan both limit sending by list size.
 
 Starter also includes landing pages, AI writing, a welcome series and one automation of your own. That's enough for one popup with one set of emails behind it.
 
@@ -305,7 +305,7 @@ If you run different popups for different pages, you'll outgrow Starter fast. Se
 - **Pricing:** Free plan for forms; Email $46/month, or $38 billed yearly; Everything $99/month
 - **What stands out:** popups and emails that match, at a price that never rises with your list
 
-[Flodesk](https://flodesk.com/) is an email tool known for its design. The popup and the first email come from the same set of templates, so a visitor sees one consistent look from your website to their inbox. If you've spent money on packaging or photography, you'll appreciate that.
+[Flodesk](https://flodesk.com/) is an email tool known for its design. The popup and the first email come from the same set of templates, so a visitor sees one consistent look from your website to their inbox. If you've spent money on your brand and your website, you'll appreciate that.
 
 You pay a flat price for any number of subscribers. At 2,500, Flodesk is more expensive than MailerLite, $456 against $356 for a year. By 10,000 it's far cheaper, because MailerLite charges $80.10 a month at that size and Flodesk still charges $38.
 
@@ -373,34 +373,34 @@ If a popup and a newsletter are all you need, Sender, GetResponse and MailerLite
 
 ## Three popups you can copy
 
-Most sites need three popups at the most. Any more, and visitors spend their time closing boxes. These examples are for a tea shop, and you can swap in your own offer.
+Most sites need three popups at the most. Any more, and visitors spend their time closing boxes. These examples are for a company that sells a video editor, and you can swap in your own offer.
 
 The first is for someone who has been looking around for a little while:
 
 :::copy After about 20 seconds
-**One tea every Sunday**
+**One editing trick every Tuesday**
 
-We write to you once a week about one tea and how to brew it. The first one comes with 10% off.
+We write to you once a week about one edit and how to do it. The first one comes with 10% off a yearly plan.
 
-**[Send me Sunday's]**
+**[Send me Tuesday's]**
 :::
 
 It tells people what they'll get and how often. "Join our newsletter" doesn't say either.
 
 :::copy At the end of an article
-**Want the brewing times on one page?**
+**Want the keyboard shortcuts on one page?**
 
-Tell us where to send it. It fits on the inside of a cupboard door.
+Tell us where to send it. You can print it and keep it next to your screen.
 
 **[Email it to me]**
 :::
 
-This one works because it's related to what the visitor just read. A discount on mugs in the same spot would feel like an interruption.
+This one works because it's related to what the visitor just read. A discount on extra storage in the same spot would feel like an interruption.
 
-:::copy When they're leaving the cart
+:::copy When they're leaving the checkout
 **Not today?**
 
-We'll tell you when this one's on offer, and that's all we'll write about.
+We'll tell you when the yearly plan is on offer, and that's all we'll write about.
 
 **[Let me know]**
 :::

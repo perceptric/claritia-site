@@ -83,7 +83,7 @@ There are more parts you can add. For a small business these three are enough, a
 
 ## How to Set Up DMARC in 6 Steps
 
-Our example is a mini-golf course. It's made up. It has eighteen holes, one windmill and the domain example.com, and it sends email from more places than its owner thinks.
+Our example is a made-up company with a time tracking app. It has eighteen employees and the domain example.com, and it sends email from more places than its founder thinks.
 
 ### Step 1. Check whether you already have one
 
@@ -103,16 +103,16 @@ If you'd rather not type commands, Google's free [Admin Toolbox](https://toolbox
 
 This is the step people skip, and it's the one that causes the trouble later. Go through a normal month and note each tool that sends something with your domain in the "From" line.
 
-For the mini-golf course, the list turned out like this:
+For the time tracking company, the list turned out like this:
 
 | What gets sent | Which tool sends it |
 |---|---|
 | Everyday email | Google Workspace |
 | The monthly newsletter | A newsletter tool |
-| Booking confirmations for birthday parties | The booking system |
-| Invoices to schools and companies | The accounting software |
+| Demo confirmations | The scheduling tool |
+| Invoices to larger customers | The accounting software |
 
-The owner would have said "Gmail and the newsletter." The other two had been sending quietly for years. Think about your website's contact form, your shop, your online calendar and your help desk, too.
+The founder would have said "Gmail and the newsletter." The other two had been sending quietly for years. Think about password resets and receipts from your app, your website's contact form, your billing system and your help desk, too.
 
 ### Step 3. Get SPF and DKIM working for each of them
 
@@ -189,13 +189,13 @@ It's easier to let a tool turn them into a table. Two are free at the time of wr
 
 `rua=mailto:dmarc@example.com,mailto:address-they-give-you@example.net`
 
-After a week, the mini-golf course might be looking at this:
+After a week, the time tracking company might be looking at this:
 
 | Who sent it | Emails | DMARC | What to do |
 |---|---|---|---|
 | Google Workspace | 412 | Pass | Nothing |
 | The newsletter tool | 1,840 | Pass | Nothing |
-| The booking system | 148 | Pass | Nothing |
+| The scheduling tool | 148 | Pass | Nothing |
 | The accounting software | 96 | Fail | It's theirs. Set up DKIM there |
 | A server nobody recognizes | 37 | Fail | Not theirs. This is what DMARC is for |
 
@@ -251,7 +251,7 @@ For you, little changes. Records written the old way still work, and `v=DMARC1` 
 
 ## Sending From Your Own Domain in Claritia
 
-Claritia is our product. It writes and sends marketing email, and every plan sends your campaigns from your own domain. When you add the domain, [Claritia](/platform/email) gives you the records to copy into your settings and shows whether SPF, DKIM and DMARC pass, so the newsletter line in your table is taken care of.
+Claritia writes and sends marketing email, and every plan sends your campaigns from your own domain. When you add the domain, [Claritia](/platform/email) gives you the records to copy into your settings and shows whether SPF, DKIM and DMARC pass, so the newsletter line in your table is taken care of.
 
 It only sees the email it sends itself. It doesn't read your DMARC reports, and it can't tell you about the accounting software. For that, use one of the free report readers above.
 

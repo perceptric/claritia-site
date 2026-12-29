@@ -68,11 +68,11 @@ If you recognize two of these, you may want two tools. A free project calendar n
 - **Pricing:** Growth $59/month for up to 5 accounts; Pro $199/month for up to 15; Free plan
 - **What stands out:** the emails, posts and form are on the calendar as finished drafts
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts everything in it. A small record label could type "album out June 11, get people to pre-order" and get a set of emails, social posts and a pre-order form, already placed on suitable dates.
+[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts everything in it. The team behind a video editor could type "version 4 out June 11, get people to join the beta" and get a set of emails, social posts and a beta sign-up form, already placed on suitable dates.
 
 Those entries are the real thing, which is the main difference from a planning calendar. If the release moves by a week, you drag the email to its new date and it will be sent then. With CoSchedule you'd change the calendar and then change the date in your email tool too. Nothing is sent or posted until it's approved.
 
-You can also add tasks for people between the emails and posts, such as sending the cover to the printer. They're basic, though. For work with many steps, or a plan that covers a whole year of production, you'd want a proper project tool like Asana.
+You can also add tasks for people between the emails and posts, such as recording the demo video. They're basic, though. For work with many steps, or a plan that covers a whole year of releases, you'd want a proper project tool like Asana.
 
 #### Claritia pros and cons
 
@@ -110,7 +110,7 @@ The number of emails and social accounts [decides the plan](/pricing):
 
 [HeyOrca](https://www.heyorca.com/) is a social media calendar for planning, approving and publishing posts. Its price is per brand, with unlimited people on paid plans. If you're leaving CoSchedule because you've hired a fourth person, that solves the problem for $59 a month.
 
-You can share the calendar with a link, so people outside the team can check what's planned without a login. That could be a client, a partner or a band waiting for its single to be announced.
+You can share the calendar with a link, so people outside the team can check what's planned without a login. That could be a client, a partner or an engineer who wants to know when their feature will be announced.
 
 HeyOrca also lists Mailchimp and HubSpot as "read-only" connections. That may mean you can see your emails on the same calendar without editing them, but the page doesn't explain it. If that would be useful, ask for a demonstration.
 
@@ -223,7 +223,7 @@ There are [two plans with listed prices](https://www.loomly.com/pricing), and a 
 
 [SocialBee](https://socialbee.com/) is a social media scheduler built around recycling posts. You put them into categories, choose how often each category is used, and it keeps your calendar full. It's very similar to ReQueue, with more room. Accelerate allows 50 categories, and CoSchedule Professional allows ten groups.
 
-That suits any business with older content that's still worth sharing. For a record label, a post about an album from 2014 will be new to most of its followers. You can also give a post an end date, which stops a Christmas offer from coming back in March.
+That suits any business with older content that's still worth sharing. If you make a video editor, a tip about keyboard shortcuts from two years ago will be new to most of your followers. You can also give a post an end date, which stops a Christmas offer from coming back in March.
 
 SocialBee only handles social posts. There's no space for tasks or emails, so you'd still need another tool to plan a launch.
 
@@ -303,9 +303,9 @@ It has a lot of features, and that can be confusing at first. If you only want t
 - **Pricing:** Free for 2 people; Starter $10.99/month per person, billed yearly
 - **What stands out:** a timeline that shows how tasks affect each other
 
-[Asana](https://asana.com/) is a project and task manager with list, board and calendar views. The Starter plan adds a timeline, which is the best reason to pay for it. You can see that the video can't begin until the cover is done, and that the cover is a week late, early enough to do something about it.
+[Asana](https://asana.com/) is a project and task manager with list, board and calendar views. The Starter plan adds a timeline, which is the best reason to pay for it. You can see that the demo video can't begin until the new screens are done, and that the screens are a week late, early enough to do something about it.
 
-Starter also includes forms, which are helpful if other people ask your team for work. Someone who needs a poster fills in the size, the date and the location, and it arrives as a task with everything the designer needs.
+Starter also includes forms, which are helpful if other people ask your team for work. A salesperson who needs a one-page product sheet fills in the audience, the date and the format, and it arrives as a task with everything the designer needs.
 
 As with ClickUp, publishing isn't mentioned anywhere on the page. You'd need a separate tool for sending emails and posting to social media.
 
@@ -347,15 +347,15 @@ Before you decide, put one real launch into the tool and ask a colleague who was
 
 ## An example launch calendar
 
-Whichever tool you choose, a calendar works better when each entry has an owner and a date by which it must be ready. Here's a week for a record label releasing an album. You can copy the columns into any tool:
+Whichever tool you choose, a calendar works better when each entry has an owner and a date by which it must be ready. Here's a week for a software company releasing a new version of its video editor. You can copy the columns into any tool:
 
 | Day | What | Who | Ready by | What we want people to do |
 |---|---|---|---|---|
-| Mon | Email to past buyers with one track | Marketing | Thursday before | Listen |
-| Tue | Studio photos on Instagram | Designer | Friday before | Save or share |
-| Wed | How the record was made, on LinkedIn and Facebook | Label owner | Friday before | Comment |
-| Fri | Release email and posts everywhere | Marketing | Tuesday | Buy it |
-| Next Thu | Short email to people who clicked and didn't buy | Marketing | Tuesday | Buy it before the weekend |
+| Mon | Email to current users with a short preview clip | Marketing | Thursday before | Watch it |
+| Tue | Screenshots of the new timeline on Instagram | Designer | Friday before | Save or share |
+| Wed | Why the timeline was rebuilt, on LinkedIn and Facebook | Founder | Friday before | Comment |
+| Fri | Release email and posts everywhere | Marketing | Tuesday | Upgrade |
+| Next Thu | Short email to people who clicked and didn't upgrade | Marketing | Tuesday | Upgrade before the launch price ends |
 
 "Ready by" is the most important column. Without it, everyone works towards the release date, and problems only appear when it's too late to fix them. Two working days is usually enough if one person approves. Allow four if two people do.
 

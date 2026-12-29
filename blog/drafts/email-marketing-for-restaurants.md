@@ -262,7 +262,7 @@ If the special comes with wine or cocktails, look up your local rules on promoti
 
 Before you buy anything, look at your booking system and your card reader. Some of them include email, and your guests are already in there. That may be all you need.
 
-If not, here's what two tools cost for our restaurant with 1,600 people, billed monthly. We read MailerLite's price on its page on December 22, 2026. Claritia is ours.
+If not, here's what two tools cost for our restaurant with 1,600 people, billed monthly. We read MailerLite's price on its page on December 22, 2026.
 
 | | [MailerLite Comfort](https://www.mailerlite.com/pricing) | [Claritia Growth](/pricing) |
 |---|---|---|

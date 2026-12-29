@@ -63,7 +63,7 @@ We took these prices from the companies' pricing pages on December 22, 2026. Cla
 - **Pricing:** Free plan; paid plans at $59, $199 and $499/month; 14 days of Pro to try first
 - **What stands out:** you start with a finished draft and change it, so there's no blank page
 
-[Claritia](/) is an AI marketing platform that covers forms, email, social posts and campaigns. Its form builder works the other way round from most of this list. You type something like "a sign-up form for a kids' summer camp, with allergies, pickup contacts and a permission box," and it writes the questions and splits them into pages.
+[Claritia](/) is an AI marketing platform that covers forms, email, social posts and campaigns. Its form builder works the other way round from most of this list. You type something like "a sign-up form for our developer workshop, with experience level, laptop type and a box for the code of conduct," and it writes the questions and splits them into pages.
 
 After that, it's an ordinary editor. You can change any question by hand, or ask Claritia to add or fix one for you. There are 36 field types, and multi-page forms, show-if rules and calculations are available on every plan. If you'd like to see what's possible first, you can look through 1,000 [form templates](/templates) without an account.
 
@@ -71,15 +71,15 @@ Putting the form on your site is one copy and paste. The Share panel gives you a
 
 ![Claritia's Share panel with a form link, a short embed code and five ways to show the form](/assets/blog/ui/ui-forms-share.webp)
 
-What the other editors here don't focus on is the emails that come after. Claritia drafts those too, and once you've approved them, they go out whenever someone submits. For a summer camp, that could be a packing list:
+What the other editors here don't focus on is the emails that come after. Claritia drafts those too, and once you've approved them, they go out whenever someone submits. If you sell a maps API and run workshops for developers, that could be a list of what to bring:
 
 :::email
-from: Your summer camp
-subject: Mateo's week, and what to pack
-Hi Elena, Mateo has a place for the week of July 12. Drop-off is at 8:30 on Monday, at the main gate.
-Please pack a swimsuit, a sun hat, a water bottle and shoes that can get muddy.
-button: See the full packing list
-pop: shield | No health details here | Those stay with the camp office
+from: Your developer workshop team
+subject: Mateo's workshop, and what to bring
+Hi Elena, Mateo has a seat for the workshop that starts on July 12. Doors open at 8:30 on Monday, at the main entrance.
+Please ask him to bring a laptop, a charger, a photo ID for the building and a map project to work on.
+button: See the full checklist
+pop: shield | No health details here | Those stay with the events team
 :::
 
 ### Claritia pros and cons
@@ -123,13 +123,13 @@ The trial needs no card and has room for 250 submissions. Another 10,000 emails 
 The template library is the biggest reason to choose it. Whatever you're making, somebody has likely made one like it, so you're editing from the start. Do read a template properly before you style it, though. They tend to ask for more than you need, and they can't know the questions that are particular to you:
 
 :::board
-title: Editing a camp template
+title: Editing a workshop template
 columns: Question in the template | Decision | Reason
-Child's name and age | +Keep | Needed for groups
-School name | -Remove | Nobody uses it
-Which week? | ~Edit | Add the three July weeks
-Medicine at camp | ~Add | It wasn't in the template
-pop: pen | Questions first, colors later | Every extra question slows parents down
+Name and experience level | +Keep | Needed for groups
+Fax number | -Remove | Nobody uses it
+Which date? | ~Edit | Add the three July workshops
+Coding language | ~Add | It wasn't in the template
+pop: pen | Questions first, colors later | Every extra question slows people down
 :::
 
 Jotform also does a lot beyond the form. It takes recurring payments, collects signatures, makes PDFs from submissions, and has related tools for tables, approvals and reports. Conditional logic is free, and a question can repeat something the person wrote earlier.
@@ -178,7 +178,7 @@ Upgrades are mostly about polish and a few specific fields. Signatures, redirect
 
 If you don't know which tool to try and you don't use WordPress, try this one. You can build your real form, share it with colleagues and collect live answers before you decide whether to pay.
 
-Template lovers may miss Jotform's library, though. And if your form has repeating items, such as three children on one sign-up, Cognito Forms is built for that.
+Template lovers may miss Jotform's library, though. And if your form has repeating items, such as three colleagues on one sign-up, Cognito Forms is built for that.
 
 **Where Fillout shines:**
 - **A busy month won't close the form**: Past the limit, it keeps collecting, and the count resets on the 1st. You can upgrade at your own pace.
@@ -260,13 +260,13 @@ All four are yearly licenses, shown at the regular price with the first-year sal
 
 [Zoho Forms](https://www.zoho.com/forms/) belongs to Zoho's large set of business apps. The editor has what you'd expect, including templates, conditional logic and payments, and it also has subforms, which are small forms that sit inside a bigger one.
 
-It's at its best when forms are part of a working day away from a desk. The mobile app collects entries offline, so staff can check people in at a field or a loading dock and let the entries go through later. The app can also read a business card or an ID and fill in the fields. Ask whoever is holding the phone to check the scan before saving:
+It's at its best when forms are part of a working day away from a desk. The mobile app collects entries offline, so staff can check people in at a conference hall with no signal and let the entries go through later. The app can also read a business card or an ID and fill in the fields. Ask whoever is holding the phone to check the scan before saving:
 
 :::steps
-title: Check-in at the camp gate
-users | A parent arrives | No signal at the gate
+title: Check-in at the workshop door
+users | A developer arrives | No signal in the basement
 form | Staff open the check-in form | In the mobile app
-search | They photograph the parent's ID | Fields fill in for checking
+search | They photograph the ID | Fields fill in for checking
 save | The entry is kept | Collected offline
 :::
 
@@ -322,7 +322,7 @@ There's also a separate version for companies that run on Salesforce, where the 
 
 ### Formstack pros and cons
 
-Formstack is worth a look if you're a hospital, a university or any organization where a form is the first page of a file. Having the document and the signature under one contract is simpler than connecting three products.
+Formstack is worth a look if you're a large software company, a public agency or any organization where a form is the first page of a file. Having the document and the signature under one contract is simpler than connecting three products.
 
 A small business would pay a lot for things it won't touch. Documents and signatures cost $250 a month here, while Cognito Forms adds e-signatures for $19 and Fillout for $15.
 
@@ -355,16 +355,16 @@ Paying yearly saves two months, and these are the yearly rates:
 
 [Cognito Forms](https://www.cognitoforms.com/) is an online form builder with a talent for math. You can add calculations for prices, totals and dates, and use tables or repeating sections for lists of people or items.
 
-Repeating sections are easiest to explain with an example. When a parent signs up three children for camp, most forms make them start again for each child. Here, they click to add another, fill in the same few questions, and the deposit adds up as they go:
+Repeating sections are easiest to explain with an example. When a team lead signs up three developers for a workshop, most forms make them start again for each person. Here, they click to add another, fill in the same few questions, and the deposit adds up as they go:
 
 :::board
-title: One family, one form
-columns: Child | Week | Deposit
-Mateo, 8 | July 12 | $75
-Lucia, 10 | July 12 | $75
-Nico, 6 | July 19 | $75
+title: One team, one form
+columns: Developer | Workshop | Deposit
+Mateo | July 12 | $75
+Lucia | July 12 | $75
+Nico | July 19 | $75
 Total to pay | 3 places | #$225
-pop: grid | 3 children × $75 | The parent sees the total before paying
+pop: grid | 3 seats × $75 | The team lead sees the total before paying
 :::
 
 Payments are available on every plan, the free one included, through Square, Stripe, PayPal or Cognito Pay. From the Team plan, entries can also move through approval steps, and one form can look up data collected by another.
@@ -376,7 +376,7 @@ This is the one to pick for group registrations, quotes and wholesale orders. A 
 For a three-question contact form, the builder feels heavier than it needs to, and Google Forms or Fillout will get you there sooner. If the look of the form matters a lot, you may also prefer something more design-minded.
 
 **Where Cognito Forms shines:**
-- **Families and bulk orders are easy**: People enter everything in one go, and you get one tidy entry.
+- **Teams and bulk orders are easy**: People enter everything in one go, and you get one tidy entry.
 - **You can charge money for free**: There's no need to upgrade before your first paid registration.
 - **Signatures are affordable**: Pro includes them, along with the option to save a form and finish it later.
 
@@ -409,7 +409,7 @@ HIPAA features are only on Enterprise. If you put prices in a form, enter the la
 You can make quizzes, share a form by email or link, or put it on a web page. Several people can edit the same form, and the answers appear as live charts or in a Google Sheet. For something like ordering staff T-shirts, you'd have what you need by lunchtime:
 
 :::board
-title: T-shirt sizes from 24 counselors
+title: T-shirt sizes from 24 people in support
 columns: Size | Answers
 Small | 5 of 24
 Medium | 9 of 24
@@ -421,7 +421,7 @@ There are clear limits once customers are involved. It has no payments and no bo
 
 ### Google Forms pros and cons
 
-Use Google Forms for staff polls, class sign-ups and anything you'd otherwise ask in a group chat. It's free, and nobody needs instructions.
+Use Google Forms for staff polls, internal training sign-ups and anything you'd otherwise ask in a group chat. It's free, and nobody needs instructions.
 
 For a form on your company's website, choose something else. Fillout is also free, looks more like your own brand, and can take a payment.
 
@@ -454,7 +454,7 @@ Think of the hardest thing your form has to do, because almost all of these can 
 
 ## What a real form costs in each tool
 
-Starting prices only tell you so much, so here's a worked example with made-up numbers. A summer camp expects 180 sign-ups, nearly all of them in April. Its form asks about the child on one page and the parent on the next, and it needs a signed permission and a deposit.
+Starting prices only tell you so much, so here's a worked example with made-up numbers. A company with a maps API runs developer workshops in July and expects 180 sign-ups, nearly all of them in April. Its form asks about the developer on one page and the person paying on the next. It also needs a signed NDA, because people will see unreleased features, and a deposit.
 
 A free plan's monthly limit is the first thing to check:
 
@@ -465,42 +465,42 @@ Jotform Starter | 100 | -No, 80 too many
 Cognito Forms Individual | 100 | -No, 80 too many
 Zoho Forms | 500 | +Yes
 Fillout | 1,000 | +Yes
-pop: cal | Check the busiest month | The camp is quiet for the other eleven
+pop: cal | Check the busiest month | The form is quiet for the other eleven
 :::
 
-The signature is what pushes the camp onto a paid plan. This is the cheapest one that covers both the signature and 180 deposits in five of the tools:
+The signature is what pushes the company onto a paid plan. This is the cheapest one that covers both the signature and 180 deposits in five of the tools:
 
 :::board
-title: One year of the camp form
+title: One year of the workshop form
 columns: Tool | Plan needed | First year
 Fillout | Starter | $180
 WPForms | Pro | $199.50
 Cognito Forms | Pro | $228
 Jotform | Silver | $468
 Claritia | Growth | $564
-pop: grid | Repeating sections decide it | Families pay for all children at once
+pop: grid | Repeating sections decide it | Team leads pay for everyone at once
 :::
 
-Fillout is the cheapest, and WPForms goes up to $399 in its second year. For this particular form, Cognito Forms is probably worth the extra $48, because a family can register all their children together. Claritia costs the most, and it only earns that back if the camp also uses it for emails and social posts. We left Zoho Forms out because we couldn't confirm which of its plans include signatures.
+Fillout is the cheapest, and WPForms goes up to $399 in its second year. For this particular form, Cognito Forms is probably worth the extra $48, because a team lead can register everyone together. Claritia costs the most, and it only earns that back if the company also uses it for emails and social posts. We left Zoho Forms out because we couldn't confirm which of its plans include signatures.
 
-If you're building something similar, this template already has the questions, and you can change any of them:
+If you're building something similar, this template already has the basic questions, and you can change any of them:
 
 :::banner photo
-title: Start from a finished camp sign-up form
-text: It signs campers up by the week and takes a deposit. You can change any question.
-button: Open the summer camp form
-link: /templates/education-summer-camp
+title: Start from a finished workshop sign-up form
+text: It books seats for a whole team and adds up the total. You can change any question.
+button: Open the workshop form
+link: /templates/consulting-workshop-registration
 show: hands-in-the-air
 :::
 
-One more thing if you collect health details, as a camp would: ask only for what your staff will use, limit who can see the answers, and keep those details out of automatic emails.
+One more thing if you collect health details, such as food allergies for the lunch at an event: ask only for what your staff will use, limit who can see the answers, and keep those details out of automatic emails.
 
 ## How to test an editor before you commit
 
 Pick two tools and build the same form in both, with the number of questions you really need. Then try the following in each:
 
 1. Move a question to a different page, copy one, and undo a mistake.
-2. Add one rule, such as "if the child takes medicine, ask for the name and dose," and test it in the preview.
+2. Add one rule, such as "if someone has a food allergy, ask what it is," and test it in the preview.
 3. Put the form on a hidden page of your website and check the width and colors.
 4. Ask someone who hasn't seen it to fill it in on their phone while you watch.
 

@@ -4,7 +4,7 @@ description: Typeform pricing for 2027, plan by plan. See what the free plan all
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Typeform charges by the number of answers you collect each month. Its main paid plans cost $28, $56, $91 and $266 a month billed yearly, and there is a free plan with 10 responses a month.
@@ -22,7 +22,7 @@ This guide covers what each plan costs and includes, what the free plan leaves o
 - The monthly response limit is 100 on Basic, 1,000 on Plus and 10,000 on Business and Growth Flow.
 - Typeform's branding comes off from Plus. Drop-off analysis and conversion tracking start on Business.
 - The pricing page lists Salesforce under Growth Flow. If you need it, ask Typeform which plan applies to you before you pay.
-- [Claritia](/), our own product, suits small teams that want a form and the emails after it in one tool. The free trial includes 250 submissions over 14 days.
+- [Claritia](/) suits small teams that want a form and the emails after it in one tool. The free trial includes 250 submissions over 14 days.
 
 ## Is Typeform free?
 
@@ -38,14 +38,14 @@ The features are more generous than the limit. The free plan includes:
 
 You can also try paid features in trial mode, but a form that uses them can't be published until you upgrade.
 
-Because every form draws on the same 10 responses, two or three small forms can use them up in days. Here is how that could happen at a two-person wedding photography studio, an illustrative example we'll use throughout this guide:
+Because every form draws on the same 10 responses, two or three small forms can use them up in days. Here is how that could happen at a startup that sells payroll software and has two founders answering every form:
 
 :::board
-title: The studio's first week on the free plan
+title: A payroll startup's first week on the free plan
 columns: Form | Answers | Left this month
-Wedding inquiry | 5 | 5 of 10
-Album order | 2 | 3 of 10
-Photo print request | 2 | 1 of 10
+Demo request | 5 | 5 of 10
+Webinar sign-up | 2 | 3 of 10
+Feature request | 2 | 1 of 10
 Your own test answer | 1 | 0 of 10
 pop: lock | All three forms close | They reopen next month
 :::
@@ -87,26 +87,26 @@ If you need more responses without changing plans, you can buy them up to a ceil
 
 The pricing page doesn't show what the extra responses cost. Ask before you count on them, because the next plan up may be the better deal.
 
-Now back to the studio. It gets about 40 inquiries in a normal month and 130 in January, when newly engaged couples start planning. Each couple fills in this form:
+To see how that plays out, say the payroll startup gets about 40 demo requests in a normal month and 130 in January, when many companies switch payroll providers. Each one comes in through this form:
 
 :::form
-title: Tell us about your wedding
-text: We reply to every inquiry within two days.
-Your names | Maya and Jonah
-Email | maya@example.com
-Wedding date | June 14
-How long do you need us? | Half a day / *All day* / Not sure yet
-Your budget | $3,200
-button: Check our availability
+title: Book a payroll demo
+text: We reply to every request within two days.
+Your name | Maya Ortiz
+Work email | maya@example.com
+First payroll date | March 1
+How many people do you pay? | 1 to 10 / *11 to 50* / More than 50
+Your monthly budget | $300
+button: Request a demo
 :::
 
-Every form sent uses one response, whether or not the couple books.
+Every form sent uses one response, whether or not the company buys.
 
 ***Pro tip:** Choose your plan by your busiest month. An average hides the weeks when your form is most likely to hit its limit.*
 
 ## Typeform Basic plan
 
-Basic suits one person who runs a few forms with modest traffic, such as a lead form for a small service business.
+Basic suits one person who runs a few forms with modest traffic, such as the demo request form of a founder who does the selling alone.
 
 It costs $28 a month billed yearly, or $39 billed monthly. You get 100 responses a month and 1 user, plus:
 
@@ -123,19 +123,19 @@ These are the limits you're most likely to notice:
 - There is no reCAPTCHA, which helps keep bots out
 - You can't send people to your own web page after they submit
 
-Basic covers the studio for most of the year. January is the exception:
+Basic would cover the payroll startup for most of the year. January is the exception:
 
 :::board
-title: The studio's winter on Basic
-columns: Month | Inquiries | Against the 100 limit
+title: Four months of demo requests on Basic
+columns: Month | Requests | Against the 100 limit
 November | 40 | +60 to spare
 December | 40 | +60 to spare
 January | 130 | -30 over
 February | 40 | +60 to spare
-pop: flag | 30 couples can't get through | In the best month for bookings
+pop: flag | 30 companies can't get through | In the best month for sales
 :::
 
-The studio would have to buy extra responses for January. The single user is a second problem, because both partners need to read inquiries.
+The startup would have to buy extra responses for January. The single user is a second problem, because both founders need to read the requests.
 
 ## Typeform Plus plan
 
@@ -144,11 +144,11 @@ Plus suits a small team that wants forms in its own brand. It is the first plan 
 It costs $56 a month billed yearly, or $79 billed monthly. On yearly billing that is double the price of Basic for ten times the responses: 1,000 a month. You also get 3 users and 2 GB of file uploads. Your visitors would notice these differences:
 
 :::compare
-left: The studio's form on Basic
-right: The studio's form on Plus
+left: Your form on Basic
+right: Your form on Plus
 Typeform's branding on the form | No Typeform branding
 Standard themes | Premium themes and a custom subdomain
-Ends on the form's last screen | Opens the studio's price page after submit
+Ends on the form's last screen | Opens your own booking page after submit
 No bot check | reCAPTCHA blocks spam
 :::
 
@@ -159,7 +159,7 @@ The gaps are in reporting, and they matter most if you pay for traffic:
 - No Salesforce integration
 - No more than 2,500 responses a month, even if you buy extra
 
-Plus is the right plan for the studio. It covers January, gives both partners a login and puts the studio's own name on the form. Most teams of two or three with one busy season can stop here.
+Plus is the right plan for the payroll startup. It covers January, gives both founders a login and takes Typeform's name off the form. Most teams of two or three with one busy season can stop here.
 
 ## Typeform Business plan
 
@@ -172,17 +172,17 @@ It costs $91 a month billed yearly, or $129 billed monthly. You get 10,000 respo
 - Up to 3 partial submit points instead of 1
 - 4 GB of file uploads and priority support
 
-Drop-off analysis is the main reason to upgrade. Suppose 200 couples start the studio's form in January and 130 finish it. A question-by-question report shows where the other 70 went:
+Drop-off analysis is the main reason to upgrade. Suppose 200 people start the demo form in January and 130 finish it. A question-by-question report shows where the other 70 went:
 
 :::board
-title: Where couples leave the inquiry form
+title: Where people leave the demo form
 columns: Question | Reached it | Left here
-Your names | 200 of 200 | 4
-Email | 196 of 200 | 5
-Wedding date | 191 of 200 | 1
-How long do you need us? | 190 of 200 | 2
-Your budget | 188 of 200 | -58
-pop: chart | One question loses 58 couples | Offer price ranges instead
+Your name | 200 of 200 | 4
+Work email | 196 of 200 | 5
+First payroll date | 191 of 200 | 1
+How many people do you pay? | 190 of 200 | 2
+Your monthly budget | 188 of 200 | -58
+pop: chart | One question loses 58 people | Offer price ranges instead
 :::
 
 Business makes sense when each lost answer costs you ad money. A form with 200 visits a month rarely justifies it.
@@ -242,7 +242,7 @@ The 10-response limit is the main gap. These features also need a paid plan:
 
 Logic is included. If you want branching questions for a handful of people, the free plan is enough.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to give your inquiry form a follow-up email that goes out while you're at a shoot.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to give your demo form a follow-up email that goes out while you're on another call.
 
 ## Hidden costs of Typeform
 
@@ -250,13 +250,13 @@ Most surprises on a Typeform bill come from responses, users and cancellation.
 
 ### 1. Your forms go private when responses run out
 
-Typeform emails you at 90% of your limit and again at 100%. At 100%, your forms switch to private until the next month starts or you upgrade. On Basic, the studio's January could go like this:
+Typeform emails you at 90% of your limit and again at 100%. At 100%, your forms switch to private until the next month starts or you upgrade. On Basic, the payroll startup's January could go like this:
 
 :::steps
 title: How Basic runs out in January
 mail | January 22: 90 responses | Typeform sends a warning
 lock | January 24: 100 responses | Every form goes private
-x | January 24 to 31 | About 30 couples find it closed
+x | January 24 to 31 | About 30 companies find it closed
 cal | February 1 | The count resets, forms reopen
 :::
 
@@ -275,7 +275,7 @@ This add-on sends email follow-ups. It is charged every month and came in two si
 - $25 a month for 2,400 actions, on Plus and up
 - $75 a month for 12,000 actions, on Business and up
 
-It is included at no extra cost only on Growth Flow. For the studio, the smaller size would bring Plus to $81 a month.
+It is included at no extra cost only on Growth Flow. With the smaller size, Plus comes to $81 a month.
 
 ### 4. Each plan has a fixed number of users
 
@@ -290,8 +290,8 @@ Cancelling can also lock forms. Any form that uses paid features stops taking re
 If you aren't sure Typeform will suit you, pay monthly for the first two or three months. It costs more per month, but it limits what you lose if you leave.
 
 :::banner picture
-title: Do your clients sign a photo release?
-text: This form asks where their pictures may appear. Change any question to fit your studio.
+title: Using customer photos in a case study?
+text: This form asks people where their pictures may appear. Change any question to fit your company.
 button: Open the photo release form
 link: /templates/creative-photo-release
 show: /assets/blog/ui/tpl-creative-photo-release-cover.webp
@@ -311,7 +311,7 @@ Plus: 5.6
 Business: 0.91
 :::
 
-You only get those prices if you fill the plan. The studio receives 570 inquiries a year, counting 11 normal months and one January. Plus costs $672 for the year, or about $1.18 for each inquiry.
+You only get those prices if you fill the plan. With 40 demo requests in 11 normal months and 130 in January, the payroll startup gets 570 a year. Plus costs $672 for the year, or about $1.18 for each request.
 
 Choose by what you need most:
 
@@ -327,14 +327,14 @@ If you book a meeting with each lead, budget for a scheduling tool as well.
 
 The best alternative depends on what doesn't fit. If it's the response limit, our list of [the best Typeform alternatives](/blog/best-typeform-alternatives) compares other form builders by price and limits.
 
-[Claritia](/) is one of them, and it's our product. It suits small teams that want the form, the emails after it and their social posts in one place. When someone submits, a follow-up workflow starts by itself. The lead can also go to your CRM, and from Growth you write the reply in your own words. Maya and Jonah could get this one:
+[Claritia](/) is one of them. It suits small teams that want the form, the emails after it and their social posts in one place. When someone submits, a follow-up workflow starts by itself. The lead can also go to your CRM, and from Growth you write the reply in your own words. Someone who asked for a payroll demo could get this one:
 
 :::email
-from: Your photography studio
-subject: June 14 is still free
-Hi Maya and Jonah, congratulations, and thank you for telling us about your wedding.
-We're available on June 14. Our full-day prices are below, and one of us will write to you personally tomorrow.
-button: See full-day prices
+from: Your payroll startup
+subject: Your payroll demo, and what March 1 takes
+Hi Maya, thanks for asking for a demo.
+For a first payroll on March 1, we'd need your employee list by the middle of February. Prices for 11 to 50 people are below, and one of us will write to you personally tomorrow.
+button: See prices for your team
 :::
 
 You build that reply as a workflow. A workflow can also branch on an answer, wait a few days and send a second email:

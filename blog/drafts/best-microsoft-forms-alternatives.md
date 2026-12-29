@@ -19,12 +19,12 @@ Ask who fills in each form. Colleagues will finish it whatever it looks like. A 
 | Form | Who fills it in | Keep or move? |
 |---|---|---|
 | Lunch poll | Your team | Keep |
-| Safety quiz | Your team | Keep |
+| Security training quiz | Your team | Keep |
 | Equipment request | Your team | Keep |
 | Yearly staff survey | Your team | Keep |
 | Customer feedback | Customers | Either is fine |
 | Quote request | People who don't know you yet | Move |
-| Open day sign-up | People who don't know you yet | Move |
+| Webinar sign-up | People who don't know you yet | Move |
 | Job application | People who don't know you yet | Move |
 
 If everything on your list says "keep", you don't need another tool.
@@ -71,7 +71,7 @@ We read Claritia's prices on December 29, 2026, and the rest on December 22.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** quote and enquiry forms where a quick reply wins the job
+- **Best for:** quote and enquiry forms where a quick reply wins the deal
 - **Pricing:** Free plan; Growth from $47/month billed yearly, with every teammate included
 - **What stands out:** it answers the person who filled in the form and keeps following up
 
@@ -154,7 +154,7 @@ You can stay on the free plan as long as you like, or [pay for extras](https://t
 
 [Fillout](https://www.fillout.com/) is an online form builder with unlimited users on every plan. If you're used to everyone at work having access, this will be the easiest change to get used to.
 
-It's good at keeping forms short, too. With conditional logic, you can ask about stairs only when someone says they live on the third floor. Logic, calculations and payments are all part of the free plan, along with 1,000 responses a month.
+It's good at keeping forms short, too. With conditional logic, you can ask about single sign-on only when someone says their company has more than 100 people. Logic, calculations and payments are all part of the free plan, along with 1,000 responses a month.
 
 What you pay for is mostly the look. Your own logo starts on Starter, and Fillout's name disappears on Pro. Answers can be exported as a CSV file, which opens in Excel.
 
@@ -191,7 +191,7 @@ Here's what each [plan](https://www.fillout.com/pricing) costs a month when you 
 - **Pricing:** Free plan; Pro $49/month billed yearly, with unlimited users
 - **What stands out:** the form and the page around it are the same thing
 
-[Paperform](https://paperform.com/) lets you build a form as if it were a web page. Text, headings and photos go anywhere between the questions, so an open day invitation can show the building, explain the program and take the sign-up all in one place.
+[Paperform](https://paperform.com/) lets you build a form as if it were a web page. Text, headings and photos go anywhere between the questions, so a conference invitation can show last year's event, explain the program and take the sign-up all in one place.
 
 This is about as far from Microsoft Forms as you can get on looks. If your website already does the explaining and you only need a few boxes at the bottom, you won't use much of what you're paying for.
 
@@ -199,7 +199,7 @@ It handles payments well. Stripe, PayPal, Square and Braintree work on every pla
 
 #### Paperform pros and cons
 
-Choose Paperform if the form has to persuade people as well as collect their details. Events, workshops and small shops are typical examples.
+Choose Paperform if the form has to persuade people as well as collect their details. Conferences, workshops and pre-orders for a new gadget are typical examples.
 
 For internal requests or a short contact form, it's more than you need. Tally costs half as much with its branding removed.
 
@@ -238,7 +238,7 @@ You'll need to watch the limits, though, because they're very different from Mic
 
 #### Typeform pros and cons
 
-Typeform is a good choice for a brand where the form is part of the experience, such as a design studio or a survey sent to your best customers.
+Typeform is a good choice for a brand where the form is part of the experience, such as a company that sells a design tool, or for a survey sent to your best customers.
 
 It's a riskier choice for a busy quote form. If it goes private during a good month, you lose requests, and both Fillout and Tally avoid that problem.
 
@@ -269,7 +269,7 @@ The [monthly prices](https://www.typeform.com/pricing) are lower if you pay for 
 - **Pricing:** Free plan; Pro $19/month for one user, Team $49/month for five, billed yearly
 - **What stands out:** approvals and a customer portal on the same plan
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with a process attached. A customer asks to change a delivery date, the driver checks the schedule, and the office confirms it. Everyone looks at the same request, and the customer can log in to see where it stands.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with a process attached. A customer asks for a refund on a yearly plan, support checks the account, and finance confirms it. Everyone looks at the same request, and the customer can log in to see where it stands.
 
 If you handle requests like that now, you're probably forwarding emails or updating a shared spreadsheet. Cognito Forms keeps it all in one place.
 
@@ -277,7 +277,7 @@ Go straight to the Team plan if this is why you're interested. Pro is cheaper an
 
 #### Cognito Forms pros and cons
 
-Cognito Forms makes sense for service companies, schools and offices where one person can't answer a request alone. Five users for $49 is a fair price for that.
+Cognito Forms makes sense for IT support companies, software resellers and offices where one person can't answer a request alone. Five users for $49 is a fair price for that.
 
 If one person reads every form and replies to it, you'd pay for steps you never use. Tally or Fillout will be quicker to set up.
 
@@ -397,16 +397,16 @@ Start with one form, ideally the one most customers see:
 3. **Build the new form and fill it in on your phone.** Many customers will see it on a small screen first.
 4. **Link to the new form from the old one.** Leave that in place for at least a month, since old links live on in emails and bookmarks.
 
-Some tools can build a form from a description. This is the kind of thing you'd write for a company that moves pianos:
+Some tools can build a form from a description. This is the kind of thing you'd write for a hosting company that moves customers' websites to its own servers:
 
 :::copy Description of a quote form
-Build a quote request form for a company that moves pianos.
+Build a quote request form for a hosting company that moves websites.
 
-Ask for name, email, both zip codes, and what kind of piano it is (upright, baby grand, grand, not sure).
+Ask for name, email, the website's address, and what it's built with (WordPress, Drupal, custom code, not sure).
 
-If there are stairs at either end, ask how many steps and ask for a photo.
+If the site has an online store, ask how many products it has and how many orders it gets a month.
 
-If they pick "not sure", ask for a photo of the piano.
+If they pick "not sure", ask for a screenshot of the page where they edit the site.
 
 End by saying we'll reply with a price within one working day.
 :::

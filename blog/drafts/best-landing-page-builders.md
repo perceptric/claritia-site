@@ -63,7 +63,7 @@ We read the prices between December 22 and 29, 2026.
 - **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month; 14-day trial of Pro
 - **What stands out:** the page, its form, the emails and the social posts come from the same request
 
-[Claritia](/platform/forms) is an AI marketing platform for campaigns, email, social posts, and forms with landing pages. For a page, you describe the offer in a sentence, something like "a page for our Saturday workshop, 14 places, $55, bring boots." Claritia writes the page with the form already on it, and you edit the parts you'd say differently.
+[Claritia](/platform/forms) is an AI marketing platform for campaigns, email, social posts, and forms with landing pages. For a page, you describe the offer in a sentence, something like "a page for our two-hour API workshop, 14 places, $55, bring a laptop." Claritia writes the page with the form already on it, and you edit the parts you'd say differently.
 
 Where it differs from the other builders here is the work around the page. The same goal can produce an email to past customers, a few social posts and a reminder, all placed on one calendar. When someone signs up, a workflow can send them a reply straight away and another message a few days later. All of it waits as drafts until you approve it.
 
@@ -106,13 +106,13 @@ Landing pages come with all of the plans, so the difference is mostly volume:
 
 The plan to buy is [Pro Standard](https://carrd.co/docs/pro/plans), at $19 a year. It adds forms, your own web address and basic analytics, and it covers ten sites. Pro Lite is $10 cheaper, but it lists neither forms nor custom domains, so it isn't much use for a landing page.
 
-Sign-up forms can send names to Mailchimp, MailerLite, Kit, Brevo, Klaviyo or HubSpot. You can also embed a payment button from Stripe or PayPal, which is enough to sell a ticket or a small product.
+Sign-up forms can send names to Mailchimp, MailerLite, Kit, Brevo, Klaviyo or HubSpot. You can also embed a payment button from Stripe or PayPal, which is enough to sell a workshop seat or a small template pack.
 
 Carrd stays simple on purpose. It has no A/B testing and nothing for managing ads, and long pages with many sections get fiddly to edit.
 
 #### Carrd pros and cons
 
-For a freelancer, a local class or a side project, Carrd is hard to argue with. It does the job, and if you stop using it, you've lost $19.
+For a solo founder, a beta waitlist or a side project, Carrd is hard to argue with. It does the job, and if you stop using it, you've lost $19.
 
 It's less suited to a business that expects to add pages, a blog or a team of editors. Framer gives you 30 pages for $10 a month and can grow into a full website.
 
@@ -142,7 +142,7 @@ These are prices for a year, not a month:
 - **Pricing:** Free plan; Basic $10/month; Pro $30/month, both billed yearly
 - **What stands out:** design freedom, with room to turn the page into a full website
 
-[Framer](https://www.framer.com/) is a website builder with a lot of design control. You can animate sections as people scroll, use full-screen photos, and place things exactly where you want them. If you sell furniture, weddings or anything else people judge by eye, that's a good reason to pick it over a plainer tool.
+[Framer](https://www.framer.com/) is a website builder with a lot of design control. You can animate sections as people scroll, use full-screen photos, and place things exactly where you want them. If you sell a design tool, a video editor or anything else people judge by eye, that's a good reason to pick it over a plainer tool.
 
 You can start with its AI and edit from there. Forms are designed the same way as the rest of the page, with more than ten types of field, and [there's no limit on answers](https://www.framer.com/blog/ai-credits-simpler-plans-and-lower-prices/). They can go to your inbox, a Google Sheet or another app through a webhook.
 
@@ -222,7 +222,7 @@ Plans depend on how many active subscribers you have. These are for 500, with 10
 - **Pricing:** Pro $29/month; Business $49/month; Grow $99/month; Optimize $199/month
 - **What stands out:** no visitor limits and no extra charges for traffic
 
-[Leadpages](https://leadpages.com/) is a dedicated landing page builder. You pick a template or let its AI draft a page, fill in your offer, and publish. The Business plan allows 50 pages, so you can keep one for every class, product or season instead of rewriting the same one.
+[Leadpages](https://leadpages.com/) is a dedicated landing page builder. You pick a template or let its AI draft a page, fill in your offer, and publish. The Business plan allows 50 pages, so you can keep one for every webinar, product or launch instead of rewriting the same one.
 
 It doesn't charge by visitor on any plan. If a post does unexpectedly well and sends you thousands of people, your bill stays the same, whereas Unbounce would charge you $80.
 
@@ -232,7 +232,7 @@ Leadpages makes pages and doesn't send email, although it connects to tools that
 
 #### Leadpages pros and cons
 
-Leadpages suits a business that publishes pages often and prefers filling in a template to designing from scratch. Coaches, course creators and small agencies with a steady run of offers will get the most from it.
+Leadpages suits a business that publishes pages often and prefers filling in a template to designing from scratch. Software companies with several products and small agencies with a steady run of offers will get the most from it.
 
 For one page a year, it's too much money. Carrd covers that for $19. And if testing is your main reason to pay, Landingi offers it for $30 a month less.
 

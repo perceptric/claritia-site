@@ -32,15 +32,15 @@ A lot of people who search for this want one thing, which is no more bills. Ther
 
 [![Klaviyo's home page](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-For most shops we'd cancel now and close later. The bills stop on either one. The difference is what happens two weeks from now, when you're trying to remember the subject line that everybody opened. If you canceled, you log in and look. Still do your exports first, because Klaviyo doesn't promise to keep a canceled account forever.
+For most stores we'd cancel now and close later. The bills stop on either one. The difference is what happens two weeks from now, when you're trying to remember the subject line that everybody opened. If you canceled, you log in and look. Still do your exports first, because Klaviyo doesn't promise to keep a canceled account forever.
 
-Close it when you really do want the data gone. The shop has shut, for example, or you'd rather not have your customers' details sitting with a company you don't use.
+Close it when you really do want the data gone. The store has closed, for example, or you'd rather not have your customers' details sitting with a company you don't use.
 
 One odd thing about canceling. If you ever reopen the account on the free plan, flows that were live before go live again **by themselves**. Check them before you reactivate, or a welcome series from last year will start greeting people.
 
 ## What to Save Before You Delete Klaviyo
 
-Say you sell handmade soap on Shopify. You have 3,200 profiles, five flows and three years of campaigns. Here's what you'd want to take with you, and whether the closing screen gives it to you:
+Say you sell 3D printers and filament, the plastic they print with, on Shopify. You have 3,200 profiles, five flows and three years of campaigns. Here's what you'd want to take with you, and whether the closing screen gives it to you:
 
 | What | Why you'll want it | On the closing screen? |
 |---|---|---|
@@ -59,25 +59,25 @@ Most of that list is just clicking. Two of them need care.
 
 ### The flows
 
-Open each flow and write down what it does. It's dull and there's no way around it. This sheet makes it quicker. The answers are the soap shop's, so swap in your own:
+Open each flow and write down what it does. It's dull and there's no way around it. This sheet makes it quicker. The answers are the printer store's, so swap in your own:
 
 :::copy One sheet for each flow
-**Flow:** Time for a new bar
+**Flow:** Time for a new spool
 
-**What starts it:** First order placed
+**What starts it:** First filament order placed
 
 **Who's left out:** Anyone who has ordered again
 
-**Email 1:** 21 days later. Subject: "How's the soap?" Link to the page on making a bar last.
+**Email 1:** 21 days later. Subject: "How are the first prints?" Link to the page on storing filament.
 
-**Email 2:** 20 days after that. Subject: "Down to the last sliver?" Link to the refill set.
+**Email 2:** 20 days after that. Subject: "Down to the last few meters?" Link to the three-spool pack.
 
 **Discount:** None
 
 **What we know:** Email 2 brings in most of the orders
 :::
 
-The waiting times are the treasure here. Forty-one days is about how long a first bar lasts in this shop's customers' bathrooms, and nobody knew that at the start. They tried 30 days, then 60. If you lose the number, you get to find it out all over again.
+The waiting times are the most valuable part. Forty-one days is about how long a first spool lasts this store's customers, and nobody knew that at the start. They tried 30 days, then 60. If you lose the number, you get to find it out all over again.
 
 Take a screenshot of the flow's map too, so you can see the order. Five flows is about half an hour's work.
 
@@ -113,7 +113,7 @@ It's the same place: **Billing**, **Overview**, **Cancel plan**. Klaviyo asks wh
 
 Your orders and customers are fine. They belong to the store, and Klaviyo only had a copy.
 
-What closing does is cut the connection. It doesn't tidy up after itself, though, so somebody has to walk round the shop:
+What closing does is cut the connection. It doesn't tidy up after itself, though, so somebody has to check the store for what's left:
 
 - **The code in your theme.** In Shopify's theme settings, under **App embeds**, there's a switch that Klaviyo's setup turned on. Turn it off, or every page keeps loading a script that does nothing.
 - **Pop-ups and forms.** Klaviyo's sign-up forms stop working. Open the home page, the footer and the checkout on your phone and look for a gap where one used to be.
@@ -129,7 +129,7 @@ If you're going somewhere else, do as much of it as you can before anything is s
 1. **Save everything** in the table above.
 2. **Block the suppressed people in the new tool.** In Claritia that's **Audiences**, then **Blocked addresses**, and you paste them in. Once they're blocked they get nothing, even if they turn up in another file by mistake.
 3. **Import the people who agreed to hear from you,** and only them.
-4. **Build your flows from the sheets** and leave them off. Start with the one that sells the most. For the soap shop that's the new bar.
+4. **Build your flows from the sheets** and leave them off. Start with the one that sells the most. For the printer store that's the new spool.
 5. **On your quiet day, cancel Klaviyo.** Then connect the store to the new tool, put up the new forms and switch the flows on.
 6. **Send your first newsletter to a small group,** the people who bought most recently. They know you. If a link is broken, only a few of them see it. Send to more people next time.
 7. **Wait a month, then close the Klaviyo account.** Whatever you forgot to save will come up in those weeks.
@@ -140,9 +140,9 @@ If you chose the end of the billing cycle, the quiet day is the day the cycle en
 
 ## Would Another Tool Really Cost Less?
 
-Check before you go to all this trouble. Klaviyo charges for active profiles, which is everyone you can email, including people who bought one bar of soap in 2023. Cleaning those out can put you on a smaller plan. Our [guide to Klaviyo's prices](/blog/klaviyo-pricing) shows how, and for some shops that's the end of it.
+Check before you go to all this trouble. Klaviyo charges for active profiles, which is everyone you can email, including people who bought one spool in 2023. Cleaning those out can put you on a smaller plan. Our [guide to Klaviyo's prices](/blog/klaviyo-pricing) shows how, and for some stores that's the end of it.
 
-[Claritia](/integrations/shopify) is our own product, and we charge for emails sent. This is what each costs with monthly billing, if you write to everybody four times a month:
+[Claritia](/integrations/shopify) charges for emails sent. This is what each costs with monthly billing, if you write to everybody four times a month:
 
 | Active profiles | Klaviyo Email | Claritia |
 |---|---|---|
@@ -151,13 +151,13 @@ Check before you go to all this trouble. Klaviyo charges for active profiles, wh
 | 5,000 | $100 | $74 |
 | 10,000 | $150 | $104 |
 
-[Klaviyo's prices](https://www.klaviyo.com/pricing) are from December 22, 2026, and ours are from December 29. With 3,200 people, the soap shop would send 12,800 emails and pay us $74. With 1,000 it would pay us about twice what it pays Klaviyo, and we'd tell it to stay put. At 2,500 the two are a dollar apart, so the price won't decide it.
+[Klaviyo's prices](https://www.klaviyo.com/pricing) are from December 22, 2026, and Claritia's are from December 29. With 3,200 people, the printer store would send 12,800 emails and pay Claritia $74. With 1,000 it would pay Claritia about twice what it pays Klaviyo, so it should stay put. At 2,500 the two are a dollar apart, so the price won't decide it.
 
-Price isn't the whole story, either. Your flow sheets will tell you the rest. Read the line that says "What starts it." If it's a new customer, an order, or a Shopify checkout that somebody left for an hour, Claritia can do that, and it writes your social posts and forms as well. If it's "looked at a product three times," it can't, and Klaviyo is very good at that sort of thing. Texts need your own Twilio account with us.
+Price isn't the whole story, either. Your flow sheets will tell you the rest. Read the line that says "What starts it." If it's a new customer, an order, or a Shopify checkout that somebody left for an hour, Claritia can do that, and it writes your social posts and forms as well. If it's "looked at a product three times," it can't, and Klaviyo is very good at that sort of thing. For texts, Claritia needs your own Twilio account.
 
 ![A Claritia workflow that welcomes new Shopify customers with three emails](/assets/blog/ui/ui-email-workflow.webp)
 
-If neither of us sounds right, there are more in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives), sorted by the kind of store they suit. And [this page](/solutions/switch) shows how a move to Claritia works.
+If neither one sounds right, there are more in our list of [Klaviyo alternatives](/blog/best-klaviyo-alternatives), sorted by the kind of store they suit. And [this page](/solutions/switch) shows how a move to Claritia works.
 
 ## Conclusion
 

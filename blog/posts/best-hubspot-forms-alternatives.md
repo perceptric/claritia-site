@@ -19,16 +19,16 @@ You can fix any of these without leaving HubSpot. This guide compares eight form
 
 It's a form builder you use in place of HubSpot's own forms while keeping HubSpot as your CRM. You build the form in the other tool and put it on your site. When someone submits it, HubSpot gets a contact, or in some cases a deal or a ticket.
 
-Most people switch for conditional logic, which lets one form suit different visitors. An IT support company, for example, gets quote requests from a dentist's office with 6 computers and from a warehouse with 200 staff. It needs to know much more about the second one:
+Most people switch for conditional logic, which lets one form suit different visitors. A company that sells device management software, for example, gets quote requests from a design agency with 6 computers and from a payments company with 200 staff. It needs to know much more about the second one:
 
 :::board
 title: One quote form, two visitors
-columns: Question | Dentist's office | Warehouse
+columns: Question | Design agency | Payments company
 Name and work email | +Shown | +Shown
 How many people use a computer? | 1 to 10 | More than 50
 What's bothering you most? | +Shown | +Shown
 How many servers do you have? | Skipped | +Shown
-How many sites need support? | Skipped | +Shown
+How many offices do you have? | Skipped | +Shown
 pop: flow | One answer changes the form | "More than 50" adds two questions
 :::
 
@@ -99,13 +99,13 @@ Two of those need explaining. Typeform's $28 plan stops at 100 responses, so you
 
 ![A Claritia workflow that starts from a quote form and sends large teams to a list and a Slack alert, and smaller teams a series of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-You can create the form from a sentence, from your website or from a template. Claritia also drafts the emails, and nothing goes out until you've approved it. For an IT quote, the first one could be as simple as this:
+You can create the form from a sentence, from your website or from a template. Claritia also drafts the emails, and nothing goes out until you've approved it. For a software quote, the first one could be as simple as this:
 
 :::email
-from: Your IT support company
+from: Your device management company
 subject: Your quote for 6 computers
-Hi Ines, thanks for your request. Slow computers in a busy practice are usually fixable, and we can help.
-We'll send you a price by noon tomorrow. If something stops working before then, reply to this email and one of us will see it.
+Hi Ines, thanks for your request. Keeping 6 laptops up to date shouldn't take up your Fridays, and we can help with that.
+We'll send you a price by noon tomorrow. If you'd like to add more computers before then, reply to this email and one of us will change the quote.
 button: See what's included
 :::
 
@@ -120,7 +120,7 @@ Claritia makes sense if your main problem is what happens after the form, and yo
 If you only want a better form that feeds HubSpot, Fillout does that for free. And if your forms need to open deals or tickets, go with Jotform, since Claritia works with contacts only.
 
 **Where Claritia shines:**
-- **Leads hear from you quickly**: The first email can go out while your team is on site or asleep, and HubSpot still has the full record.
+- **Leads hear from you quickly**: The first email can go out while your team is in a demo or asleep, and HubSpot still has the full record.
 - **Logic doesn't depend on the plan**: Show-if rules, page skips and calculations are on Free as well as the paid plans.
 - **Campaign details come along**: Hidden fields can save the UTM tags, the page and the referrer with each lead.
 
@@ -251,9 +251,9 @@ That means each form can open the kind of record your team already works from. A
 title: What each form creates in HubSpot
 columns: Form | Who sends it | New records
 Get a quote | A new lead | #Contact / Deal
-Something's broken | An existing client | #Contact / Ticket
-New client details | A client who just signed | #Contact / Company
-pop: flag | "Nothing prints this morning" | The request is already a ticket
+Something's broken | An existing customer | #Contact / Ticket
+New account details | A customer who just signed | #Contact / Company
+pop: flag | "Two laptops stopped syncing" | The request is already a ticket
 :::
 
 Jotform's pricing page doesn't say which plan you need for the HubSpot connection. Before you commit, create one test ticket on the plan you intend to use.
@@ -290,7 +290,7 @@ Prices below assume yearly billing:
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-- **Best for:** service companies that explain an offer before asking for details
+- **Best for:** companies that explain an offer before asking for details
 - **Pricing:** Free plan; $49 or $124 a month on yearly billing
 - **What stands out:** the form and the page around it are the same thing
 
@@ -380,7 +380,7 @@ You buy a license for a year at a time:
 
 [![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
 
-- **Best for:** hospitals, universities and other large organizations
+- **Best for:** large organizations that need approvals and signed documents
 - **Pricing:** Forms from $83/month and Suite from $250/month on yearly billing
 - **What stands out:** one request can go through a form, an approval, a document and a signature
 
@@ -496,13 +496,13 @@ columns: Field | Typed in the form | Result in HubSpot
 Email | ines@example.com | +Existing contact updated
 Town | Leeds | -Saved under Job title
 Computers in use | 1 to 10 | +Correct
-Campaign (hidden) | spring-checkup | +Correct
+Campaign (hidden) | spring-webinar | +Correct
 pop: search | One field to move | Fix it before real leads arrive
 :::
 
 Use an email address that's already in HubSpot for this test. If you end up with two contacts for the same person, the email field isn't matched properly, and you'll want to fix that before real leads come in.
 
-If IT support happens to be your business, you can start from a form that already has the questions:
+If you sell managed IT or software that's priced per computer, you can start from a form that already has the questions:
 
 :::banner drawing
 title: A quote form for managed IT, ready to change

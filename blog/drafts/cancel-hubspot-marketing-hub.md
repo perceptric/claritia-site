@@ -115,17 +115,17 @@ Send it the same week you turn off renewal. If the answer to number 3 is "they s
 
 ## A Month-by-Month Plan
 
-Say you run a company that inspects fire alarms. You're on Professional and the contract renews on August 31, 2027. You send one newsletter a month, and there are two series of automatic emails, one for people who ask for a quote and one for new customers. It's April. That's plenty of time, as long as you use it.
+Say you run a company that sells a security scanner for websites. You're on Professional and the contract renews on August 31, 2027. You send one newsletter a month, and there are two series of automatic emails, one for people who ask for a demo and one for new customers. It's April. That's plenty of time, as long as you use it.
 
 **April: turn it off.** Do the steps above, send the email, and save the notice. Nothing changes yet.
 
-**May: make a list.** Write down every workflow, form, landing page and contact list. Next to each one, put yes or no: do we still need this? You'll find a workflow for a trade show in 2023. You'll find a form called "Test." The fire alarm company thought it had a huge job ahead and ends up with two email series and three forms.
+**May: make a list.** Write down every workflow, form, landing page and contact list. Next to each one, put yes or no: do we still need this? You'll find a workflow for a trade show in 2023. You'll find a form called "Test." The security company thought it had a huge job ahead and ends up with two email series and three forms.
 
 **June: choose the new tool and connect it.** Check that your contacts show up in it properly before you build anything. If the numbers don't match, find out why now.
 
 **July: build.** Set up the two series in the new tool, test them on yourself, and leave them switched off. Put the new forms on the website. Send July's newsletter from the new tool, so you've done it once while the old one is still there.
 
-**Early August: switch over, one at a time.** Take the first series. Turn the new one on and the old one off on the same day. If both are running, everyone who asks for a quote gets two welcome emails, which isn't a great look for a company that sells attention to detail. A few days later, do the second. Then save your reports, designs and lists from HubSpot.
+**Early August: switch over, one at a time.** Take the first series. Turn the new one on and the old one off on the same day. If both are running, everyone who asks for a demo gets two welcome emails, which isn't a great look for a company that sells security. A few days later, do the second. Then save your reports, designs and lists from HubSpot.
 
 **August 24: last call.** That's five business days before the renewal. If you've decided the two free logins aren't enough and you want Starter after all, don't leave that conversation any later than this.
 
@@ -154,7 +154,7 @@ Your contacts stay in the CRM. A lot of the thinking around them doesn't.
 - **Every workflow, as a picture.** Add a note about what starts it and who's left out. You can't open them once the plan ends, and 90 days later they're deleted.
 - **Anything HubSpot will take away.** Its page recommends exporting your social post results, your URL redirects and the numbers for your buttons.
 - **The emails you send often.** Words and images.
-- **The rule behind each list.** HubSpot shows you the 300 people on it. What you'll want later is "customers in Texas with no inspection booked in six months," because you can rebuild a list from that and you can't from 300 names.
+- **The rule behind each list.** HubSpot shows you the 300 people on it. What you'll want later is "customers on the yearly plan who haven't run a scan in six months," because you can rebuild a list from that and you can't from 300 names.
 - **A year of results.** Opens, clicks and form answers. When September's newsletter does worse than you'd hoped, you'll want to know if September always does.
 - **Everyone who unsubscribed.** Put the date in the file name. Even if your new tool brings the opt-outs over by itself, this is how you check that it did.
 
@@ -162,9 +162,9 @@ Export your contacts as well, while you're at it. They should be fine. It's free
 
 ## Who Sends Your Emails Now?
 
-You've kept a CRM full of customers, and it can send 2,000 emails a month with somebody else's logo on them. For the fire alarm company that isn't enough, so it needs a marketing tool that gets on with HubSpot.
+You've kept a CRM full of customers, and it can send 2,000 emails a month with somebody else's logo on them. For the security company that isn't enough, so it needs a marketing tool that gets on with HubSpot.
 
-[Claritia](/compare/hubspot) is ours, and it's one way to do it. Sales stays in HubSpot and doesn't have to learn anything. Marketing happens in Claritia. You write what you want in a line, such as "remind restaurants that their yearly inspection is due before the holidays," and it drafts the emails, the social posts and the form. Nothing goes out until you approve it.
+[Claritia](/compare/hubspot) is one way to do it. Sales stays in HubSpot and doesn't have to learn anything. Marketing happens in Claritia. You write what you want in a line, such as "remind trial users to run their first scan before the trial ends," and it drafts the emails, the social posts and the form. Nothing goes out until you approve it.
 
 The [HubSpot connection](/integrations/hubspot) brings your contacts in and keeps bringing changes, and it sends new leads to HubSpot. When somebody fills in a form, it shows up on their timeline there, so a salesperson can see what they asked for before calling. You can keep the HubSpot forms you have, too, and let Claritia pick up the answers and start the follow-up.
 

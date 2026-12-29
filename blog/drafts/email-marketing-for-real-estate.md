@@ -8,7 +8,7 @@ date: 2027-01-12
 
 Find the last newsletter you sent and read it twice.
 
-First, read it as someone who rents an apartment above a bakery and would like, one day, to own a front door. Then read it again as someone who's lived in the same house for 22 years and is starting to wonder about the stairs. If you're like most agents, there's an article in there about whether to redo your kitchen, which the first person doesn't have, and one about winning a bidding war, which makes the second person a little nervous about whose side you're on.
+First, read it as someone who rents an apartment on a noisy main road and would like, one day, to own a front door. Then read it again as someone who's lived in the same house for 22 years and is starting to wonder about the stairs. If you're like most agents, there's an article in there about whether to redo your kitchen, which the first person doesn't have, and one about winning a bidding war, which makes the second person a little nervous about whose side you're on.
 
 Neither of them unsubscribes. They just stop opening it. And since people can take a year or more to decide, you find out much later, when there's a different agent's sign on the lawn.
 
@@ -22,7 +22,7 @@ Real estate email marketing works best with separate lists for buyers and seller
 - Describe the home, and never who it's for.
 :::
 
-Our agent is called Ines, and she works in a town called Millbrook. Owen is the man above the bakery. Pauline owns the house with the stairs, at 9 Cedar Lane. We made up all three.
+Our agent is called Ines, and she works in a town called Millbrook. Owen is the man on the main road. Pauline owns the house with the stairs, at 9 Cedar Lane. We made up all three.
 
 ## Start With One Question
 
@@ -236,7 +236,7 @@ An open house eats a Sunday. Most of what you get out of it comes from the days 
 
 **Tuesday, by phone.** Call the ones who replied. That's a few calls to people who are interested, and you can leave the rest of the sign-in sheet alone.
 
-**Wednesday, to the owner.** Everybody forgets this one. You've moved on to the next listing, but they cleaned for two days, sat in a café all afternoon with the dog, and have heard nothing since. If you don't write, they'll decide it went badly.
+**Wednesday, to the owner.** Everybody forgets this one. You've moved on to the next listing, but they cleaned for two days, stayed out all afternoon with the dog, and have heard nothing since. If you don't write, they'll decide it went badly.
 
 :::copy Note to the owner after an open house
 Subject: Sunday at Cedar Lane
@@ -276,7 +276,7 @@ It's better writing, too. You could call any house in Millbrook perfect for a yo
 
 The same goes for who gets the email. If you send a two-bedroom only to the people you can picture living in it, you've done the same thing without writing it down. Choose by what they told you: area, price, bedrooms. If anyone ever asks why they weren't sent it, you'll have an answer.
 
-We make marketing software and we aren't lawyers. Your state or city may have rules of its own, so have your broker read your templates before you switch them on.
+None of this is legal advice. Your state or city may have rules of its own, so have your broker read your templates before you switch them on.
 
 ## Don't Forget the People You've Already Moved
 
@@ -291,12 +291,12 @@ Hi Dana,
 
 It's a year this week since you got the keys. I hope the house is being good to you.
 
-One small question: who did your roof? I've got a client who needs somebody decent.
+One small question: which internet provider did you go with, and is it any good? I've got a client two streets away who works from home.
 
 Ines
 :::
 
-Agents usually use this email to ask for a referral, and you can feel it coming from the first line. Ask her to recommend a roofer. She'll be pleased you thought of her, and she'll remember that recommending people is a thing one does.
+Agents usually use this email to ask for a referral, and you can feel it coming from the first line. Ask her to recommend an internet provider. She'll be pleased you thought of her, and she'll remember that recommending people is a thing one does.
 
 And between the offer and the keys, write every Friday, even if nothing's happened. For you those are the quiet weeks. For them they're awful.
 
@@ -308,7 +308,7 @@ It depends on what keeps going wrong. We read these prices on December 22, 2026.
 
 **Leads come in and nobody's sure who called them.** [Follow Up Boss](https://www.followupboss.com/pricing) is a CRM made for real estate teams, with texting, automatic follow-up, and leads shared out by price or ZIP code. It starts at $69 a month, or $58 a user paid yearly. For a team of six passing leads around, that's the one.
 
-**You work alone and every listing means writing the same thing four times.** That's what we'd suggest [Claritia](/solutions/real-estate) for. It's our product. Someone picks "buying" on your form and gets the buyer emails, or picks "selling" and gets the other set, and you never have to move anyone from one list to another. This one splits on a different question, but it works the same way:
+**You work alone and every listing means writing the same thing four times.** [Claritia](/solutions/real-estate) fits here. It's an AI marketing platform with forms, email and social posts in one place. Someone picks "buying" on your form and gets the buyer emails, or picks "selling" and gets the other set, and you never have to move anyone from one list to another. This one splits on a different question, but it works the same way:
 
 ![A Claritia workflow where one form answer leads to two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 
@@ -342,7 +342,7 @@ Open house sign-ins, a home value form, and a guide to one area that sticks to f
 
 ### What is the best email marketing software for real estate?
 
-MailerLite for a plain newsletter, Follow Up Boss if you need a CRM for a team, and Claritia, which we make, if you want the forms, emails and posts together.
+MailerLite for a plain newsletter, Follow Up Boss if you need a CRM for a team, and Claritia if you want the forms, emails and posts together.
 
 ### Does my brokerage's name have to be in every email?
 

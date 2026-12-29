@@ -37,7 +37,7 @@ These aren't equal, of course. A like takes half a second and might be an accide
 
 ## The Three Engagement Rate Formulas
 
-We'll use a small kite shop, which is made up, along with its numbers. On a windy Friday it posts a video of a six-foot octopus kite getting stuck on the roof. The shop has 2,000 followers.
+The example is a small company that makes a screen recording app, and its numbers are made up. On a Friday it posts a video of one of its own demos freezing in front of 40 people. The company has 2,000 followers.
 
 | | |
 |---|---|
@@ -81,12 +81,12 @@ Then don't switch. A rate of 4% this month means something next to a 3% you work
 
 ## Engagement Rate for a Whole Month
 
-This is where people get different answers from the same spreadsheet. Say the kite shop posted three times:
+This is where people get different answers from the same spreadsheet. Say the company posted three times:
 
 | Post | Reach | Engagements | Rate |
 |---|---|---|---|
-| Octopus on the roof | 1,500 | 90 | 6% |
-| How to fold a kite | 4,000 | 120 | 3% |
+| The demo that froze | 1,500 | 90 | 6% |
+| How to record one window | 4,000 | 120 | 3% |
 | Thank you to a customer | 500 | 50 | 10% |
 
 You could add up the three rates and divide by three: 19 ÷ 3 = **6.3%**.
@@ -123,7 +123,7 @@ Buffer looked at more than 52 million posts, and its numbers are the median for 
 
 Look at the Facebook row. 5.6% and 0.13% are both "the average engagement rate on Facebook." If you worked yours out by followers, got 0.3% and read the first column, you'd think you were hopeless. By the second column, you're doing twice as well as most.
 
-Then there's [Hootsuite](https://blog.hootsuite.com/average-engagement-rate/), which also divides by followers but reports only the type of post that does best on each network. It has Instagram at 4.2%, LinkedIn at 3.9%, Facebook at 2.9%, X at 1.8% and TikTok at 1.5%. It's the one to look at if you'd like to see your industry. Nonprofits, for example, get 5.5% on Instagram, and shops get 4.3% on LinkedIn.
+Then there's [Hootsuite](https://blog.hootsuite.com/average-engagement-rate/), which also divides by followers but reports only the type of post that does best on each network. It has Instagram at 4.2%, LinkedIn at 3.9%, Facebook at 2.9%, X at 1.8% and TikTok at 1.5%. It's the one to look at if you'd like to see your industry. Nonprofits, for example, get 5.5% on Instagram, and retailers get 4.3% on LinkedIn.
 
 If you'd like something to go by:
 
@@ -143,16 +143,16 @@ Take your last 20 posts, work out the rate for each and find the middle one. Tha
 
 ## Can a Lower Engagement Rate Be Better?
 
-Yes, and it happens all the time. Two posts from the kite shop:
+Yes, and it happens all the time. Two posts from the same company:
 
 | | Reach | Engagements | Rate |
 |---|---|---|---|
-| A photo for regulars | 300 | 30 | 10% |
+| A photo for existing users | 300 | 30 | 10% |
 | A video that got shared | 9,000 | 180 | 2% |
 
-The photo "won" by five times. The video reached thirty times more people and six times more of them did something. If the shop wants to be found by new customers, the video is the better post by a long way.
+The photo "won" by five times. The video reached thirty times more people and six times more of them did something. If the company wants to be found by new customers, the video is the better post by a long way.
 
-The rate drops when a post travels. The first people to see it are your fans, and the later ones are strangers who've never thought about kites. You can see it on Instagram, too. In Buffer's study, Reels reached 36% more people than carousels (those posts with several pictures you swipe through), and had less than half their engagement rate: 3.31% against 6.90%.
+The rate drops when a post travels. The first people to see it are your fans, and the later ones are strangers who've never thought about screen recording. You can see it on Instagram, too. In Buffer's study, Reels reached 36% more people than carousels (those posts with several pictures you swipe through), and had less than half their engagement rate: 3.31% against 6.90%.
 
 So always look at the two numbers together:
 
@@ -161,7 +161,7 @@ So always look at the two numbers together:
 | **High rate** | A hit. Make another one | Your regulars love it. Show it to more people |
 | **Low rate** | Strangers saw it. Check whether any of them followed or clicked | Didn't work. Move on |
 
-And neither number tells you whether anyone bought a kite. A post saying "we open at 8 on Saturday, wind's perfect" may get four likes and fill the shop. The rate is about how people respond to a post, and what happens after that needs another number.
+And neither number tells you whether anyone started a trial. A post saying "the beta opens at 8 on Thursday, 50 places" may get four likes and fill every place. The rate is about how people respond to a post, and what happens after that needs another number.
 
 ## Where to Find the Numbers
 
@@ -173,7 +173,7 @@ And neither number tells you whether anyone bought a kite. A post saying "we ope
 
 Wait a week before you write anything down. A post from yesterday is still collecting.
 
-If you use a scheduling tool, it probably shows engagement already. [Claritia](/platform/social), ours, lists followers, reach and engagement for each of your Instagram, Facebook, LinkedIn and X accounts in one place, and next to it how many people signed up through your forms because of a post. It doesn't cover TikTok, and it won't show you other people's accounts. For those, we compared [social media analytics tools](/blog/best-social-media-analytics-tools).
+If you use a scheduling tool, it probably shows engagement already. [Claritia](/platform/social) lists followers, reach and engagement for each of your Instagram, Facebook, LinkedIn and X accounts in one place, and next to it how many people signed up through your forms because of a post. It doesn't cover TikTok, and it won't show you other people's accounts. For those, we compared [social media analytics tools](/blog/best-social-media-analytics-tools).
 
 ![Reach, engagements, posts and sign-ups from social media for the last 30 days in Claritia](/assets/blog/ui/ui-social-analytics.webp)
 
@@ -185,11 +185,11 @@ There's a lot of advice about this, and most of it is about tricks. These three 
 
 **Answer your comments.** Accounts that replied did better than the same accounts when they didn't: about 30% on LinkedIn, 21% on Instagram and 9% on Facebook. It can't prove that the replies did it. But it's polite, and it's free.
 
-**Use several pictures.** On Instagram, carousels had about one and a half times the engagement rate of single pictures. The kite shop could show folding a kite in six steps.
+**Use several pictures.** On Instagram, carousels had about one and a half times the engagement rate of single pictures. A software company could show one task in six screenshots.
 
-**Ask something people can answer.** "What do you think?" gets silence. "Has anyone ever got one of these off a roof?" gets stories.
+**Ask something people can answer.** "What do you think?" gets silence. "What's the worst thing that ever happened in your live demo?" gets stories.
 
-And leave out the things that raise the number without helping you. A competition where people tag three friends will send your rate through the roof. Then you've got 200 people who wanted a free kite, and next month's rate is worse than before.
+And leave out the things that raise the number without helping you. A competition where people tag three friends will raise your rate for a week. Then you've got 200 people who wanted a free subscription, and next month's rate is worse than before.
 
 ## Conclusion
 

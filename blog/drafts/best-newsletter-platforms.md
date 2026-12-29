@@ -1,12 +1,12 @@
 ---
 title: 9 Best Newsletter Platforms for Business (2027)
-description: 9 newsletter platforms compared for shops, small companies and paid writers, with the cost of an issue at 2,500 readers and where Substack gets pricey.
+description: 9 newsletter platforms compared for small companies and for paid writers, with the cost of an issue at 2,500 readers and where Substack gets pricey.
 category: Email
 kind: email
 date: 2027-03-30
 ---
 
-Newsletter platforms are hard to compare because they're made for two very different kinds of people. A shop owner sends a newsletter so that customers come back. A writer sends one because the writing itself is what people sign up for, and possibly pay for. Both are "starting a newsletter," and the best tool for one is often wrong for the other.
+Newsletter platforms are hard to compare because they're made for two very different kinds of people. A software company sends a newsletter so that customers keep using its product and trial users come back. A writer sends one because the writing itself is what people sign up for, and possibly pay for. Both are "starting a newsletter," and the best tool for one is often wrong for the other.
 
 Most lists mix the two together, so this one is split. The first six platforms are for businesses that sell something else. The last three are for people whose newsletter is the product. If you aren't sure which group you're in, imagine your newsletter stopped tomorrow. If you'd still have a business, start with the first six.
 
@@ -29,7 +29,7 @@ Since those are so common, compare the limits instead. Look at how many readers 
 
 ## Is a Newsletter Worth It for a Business?
 
-Yes, as long as you'll keep writing it. Most of your past customers don't need you this week. They might in two months, and a useful email now and then means they'll remember your name when they do. You also reach them directly, without depending on what a social network decides to show.
+Yes, as long as you'll keep writing it. Most people who've looked at your product don't need it this week. They might in two months, and a useful email now and then means they'll remember your name when they do. You also reach them directly, without depending on what a social network decides to show.
 
 The main cost is your time, so be realistic about how often you'll write. A plan with room for a weekly newsletter is wasted if you send four issues a year.
 
@@ -42,7 +42,7 @@ The main cost is your time, so be realistic about how often you'll write. A plan
 | [Claritia](#1-claritia) | Turning one idea into an issue and social posts | 500 emails a month | $59 |
 | [MailerLite](#2-mailerlite) | A first newsletter, with a website | 250 readers | $12 |
 | [EmailOctopus](#3-emailoctopus) | The lowest price | 2,500 readers | $10 |
-| [Flodesk](#4-flodesk) | Businesses that sell on looks | Doesn't send email | $46 |
+| [Flodesk](#4-flodesk) | Companies that sell on looks | Doesn't send email | $46 |
 | [AWeber](#5-aweber) | Help setting it up | None listed | $15 |
 | [Campaign Monitor](#6-campaign-monitor) | Several people writing together | None, only a trial | $13 |
 | [Substack](#7-substack) | Testing a paid newsletter | Free to publish | 10% of what readers pay |
@@ -59,9 +59,9 @@ Prices are per month for the smallest list or sending volume each platform sells
 - **Pricing:** Growth $59/month for 10,000 emails, with a Free plan for very small lists
 - **What stands out:** it drafts the issue, the social posts and a form from the same short description
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. You tell it what's happening, for example "40 signed copies of the new crime novel arrive on Thursday," and it writes the newsletter, posts for Instagram, Facebook, LinkedIn and X, and a form where people can reserve one. Everything waits on a calendar until somebody approves it.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. You tell it what's happening, for example "our maps API gets live traffic on Thursday, and 40 teams can test it early," and it writes the newsletter, posts for Instagram, Facebook, LinkedIn and X, and a form where people can ask for early access. Everything waits on a calendar until somebody approves it.
 
-This helps with a very common problem. Plenty of small businesses write a good newsletter and then never mention it anywhere else, because rewriting it for three social networks takes another hour nobody has. Here the posts come with the issue, so your followers hear the news as well as your subscribers.
+This helps with a very common problem. Plenty of small companies write a good newsletter and then never mention it anywhere else, because rewriting it for three social networks takes another hour nobody has. Here the posts come with the issue, so your followers hear the news as well as your subscribers.
 
 There are proper newsletter tools underneath. You can start a design from a prompt and edit it by hand, test two versions with part of your list before the rest goes out, and send an issue only to a certain group, which you describe in plain words.
 
@@ -76,7 +76,7 @@ If you only want to send a newsletter, it's the most expensive of the six busine
 **Where Claritia shines:**
 - **Less rewriting**: One short description gives you a draft for each channel, already adapted to where it'll appear.
 - **Nothing goes out by accident**: Every issue and post needs an approval, which is reassuring when several people share the account.
-- **Everyone can take part**: Paid plans don't limit logins, so an owner can approve what a colleague wrote.
+- **Everyone can take part**: Paid plans don't limit logins, so a founder can approve what a colleague wrote.
 
 **What could be improved:**
 - **The price for a plain newsletter**: A weekly issue to 2,500 readers costs $59 a month, almost three times EmailOctopus Pro.
@@ -100,7 +100,7 @@ Count your readers, multiply by the issues you send in a month, and pick the [pl
 - **Pricing:** Comfort $33/month for 2,500 subscribers; Power $49; 14-day trial
 - **What stands out:** a simple website builder is included
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool that also lets you build small websites. That second part is more useful than it sounds. People like to see an old issue before they share their address, and that's difficult if your business only has an Instagram profile. With MailerLite you can put up a page with your opening hours, a few past issues and a sign-up form, without hiring anyone.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool that also lets you build small websites. That second part is more useful than it sounds. People like to see an old issue before they share their address, and that's difficult if your website is a single page about a product that hasn't launched yet. With MailerLite you can put up a page with a short introduction, a few past issues and a sign-up form, without asking a developer.
 
 Writing an issue is simple. You add blocks for text, pictures and buttons, choose who gets it and pick a time. You can set up a welcome email so new subscribers hear from you straight away, and the Comfort plan has room for 50 automations if you want to go further.
 
@@ -140,11 +140,11 @@ Here's what a list of 2,500 costs each month:
 
 [EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool at a low price. You get about 100 templates, an editor and a way to schedule your issue, and you could learn all of it in an afternoon.
 
-The free plan has space for 2,500 subscribers and 10,000 emails a month, and it doesn't expire. That's four issues a month to a full list. For a small shop or a local group, it may be a long time before there's any reason to pay.
+The free plan has space for 2,500 subscribers and 10,000 emails a month, and it doesn't expire. That's four issues a month to a full list. For a young startup, it may be a long time before there's any reason to pay.
 
-One limit is easy to overlook. Reports on the free plan are deleted after 30 days. You won't mind at first, but when you're planning a holiday issue and want to know how last year's did, there's nothing to look at. The Pro plan keeps them for good.
+One limit is easy to overlook. Reports on the free plan are deleted after 30 days. You won't mind at first, but when you're planning a launch issue and want to know how last year's did, there's nothing to look at. The Pro plan keeps them for good.
 
-EmailOctopus can also spread an issue over up to 24 hours, which is handy if your website or your phone line can't cope with everybody responding at once.
+EmailOctopus can also spread an issue over up to 24 hours, which is handy if your website or your support team can't cope with everybody responding at once.
 
 #### EmailOctopus pros and cons
 
@@ -160,7 +160,7 @@ If you want a website, a stylish design or follow-ups based on what people do, M
 **What could be improved:**
 - **One user and one form on Free**: Two people can't have their own logins without paying.
 - **Your brand isn't alone**: Free emails carry EmailOctopus' branding at the bottom.
-- **Few extras**: There's no website builder or shop to grow into.
+- **Few extras**: There's no website builder or online store to grow into.
 
 #### EmailOctopus pricing
 
@@ -173,11 +173,11 @@ For 2,500 readers you can choose either plan:
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-- **Best for:** florists, bakers, stylists and others whose products sell through photos
+- **Best for:** companies whose products sell through pictures, such as design tools and gadgets
 - **Pricing:** Email $46/month for any number of readers; Everything $99/month
 - **What stands out:** its templates and AI builder make picture-led emails easy
 
-[Flodesk](https://flodesk.com/) is an email tool that puts design first. You describe the issue in a sentence and its AI builder lays it out, or you start from a template with space for large photos. If you've ever struggled to get a picture and its caption to line up, you'll appreciate how little fixing is needed.
+[Flodesk](https://flodesk.com/) is an email tool that puts design first. You describe the issue in a sentence and its AI builder lays it out, or you start from a template with space for large pictures. If you've ever struggled to get a picture and its caption to line up, you'll appreciate how little fixing is needed.
 
 The price is $46 a month for any number of readers and any number of issues. For 300 people that's expensive. For 30,000 it's a bargain. At 2,500 it sits in the middle, a bit more than MailerLite or AWeber.
 
@@ -185,14 +185,14 @@ It has forms, landing pages and automations too, so you can collect subscribers 
 
 #### Flodesk pros and cons
 
-Flodesk is a good investment if customers choose you for your style, because the newsletter becomes another example of your work.
+Flodesk is a good investment if customers choose you for your style, because the newsletter becomes another example of it.
 
-If your newsletter is mostly words, you'd be paying for something you don't need. A consultant or a bookshop could send the same issue from EmailOctopus for less than half the price.
+If your newsletter is mostly words, you'd be paying for something you don't need. A company with a written monthly changelog could send the same issue from EmailOctopus for less than half the price.
 
 **Where Flodesk shines:**
-- **Your photos look their best**: Layouts are made for big images, so you don't have to adjust the spacing yourself.
+- **Your pictures look their best**: Layouts are made for big images, so you don't have to adjust the spacing yourself.
 - **A predictable cost**: You'll pay the same next year, whatever happens to your list.
-- **No limit on issues**: Sending more before a busy season is free.
+- **No limit on issues**: Sending more around a launch is free.
 
 **What could be improved:**
 - **One person per account on Email**: Working together takes the more expensive plan.
@@ -211,7 +211,7 @@ These apply to any list, large or small:
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-- **Best for:** owners who want help from a person, or want someone else to set it up
+- **Best for:** founders who want help from a person, or want someone else to set it up
 - **Pricing:** Lite $35/month for 2,500 subscribers; Plus $55; 14-day trial
 - **What stands out:** its team can build your first newsletter setup for a one-time fee
 
@@ -219,11 +219,11 @@ These apply to any list, large or small:
 
 If you already have a newsletter somewhere else, AWeber will move it for free. If you've never had one and would rather not learn, its team can build your template, a form, landing pages and a welcome series in about seven days. The setup fee is normally $599, on top of the plan. It was on sale for $79 when we read the page, so check the current price.
 
-Day to day, it does what you'd expect: you can write and schedule issues, set up automations, and build landing pages and simple sales pages. Read the limits on Lite before you choose it, since it only includes one list and three automations. A shop that writes to regular customers and to schools would want two lists, and that needs Plus.
+Day to day, it does what you'd expect: you can write and schedule issues, set up automations, and build landing pages and simple sales pages. Read the limits on Lite before you choose it, since it only includes one list and three automations. A company that writes to developers and to the managers who pay the bill might want two lists, and that needs Plus.
 
 #### AWeber pros and cons
 
-AWeber is worth considering if technology isn't your strong point and you'd use the support. The setup service in particular can save a busy owner a week of evenings.
+AWeber is worth considering if technology isn't your strong point and you'd use the support. The setup service in particular can save a busy founder a week of evenings.
 
 If you're happy to work things out on your own, MailerLite costs slightly less than Lite at this size and includes much more.
 
@@ -249,11 +249,11 @@ At 2,500 subscribers, you'd pay:
 
 [![Campaign Monitor's homepage](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
 
-- **Best for:** museums, schools and other teams where several people contribute
+- **Best for:** teams where several people contribute to each issue
 - **Pricing:** Lite $47/month for 2,500 contacts; Essentials $74; Premier $182
 - **What stands out:** unlimited users on every plan, including the cheapest
 
-[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool that doesn't charge for logins. Think of a museum newsletter, where the director writes the introduction, the shop adds two products and a curator checks the dates. With a single login, all of that has to pass through one person. Here everyone can open the issue and do their own part.
+[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool that doesn't charge for logins. Think of a monthly product newsletter, where the founder writes the introduction, a product manager adds two new features and a developer checks the details. With a single login, all of that has to pass through one person. Here everyone can open the issue and do their own part.
 
 It has a drag-and-drop builder and automated emails, and Lite even accepts templates you've coded yourself. Essentials adds a preview of how your issue looks in different inboxes, along with AI tools for writing, images and translations.
 
@@ -268,7 +268,7 @@ If you write the newsletter yourself, you'd be paying for logins you don't need.
 **Where Campaign Monitor shines:**
 - **The whole team can join in**: Adding a tenth contributor costs nothing.
 - **Checks before you send**: Inbox previews on Essentials help you catch a broken layout before your readers do.
-- **Lots of connections**: It has more than 250 integrations, so your ticketing or donor system may be covered.
+- **Lots of connections**: It has more than 250 integrations, so your CRM or webinar tool may be covered.
 
 **What could be improved:**
 - **A low sending limit on Lite**: Most tools in this list allow about ten emails per person each month, or don't set a limit.
@@ -303,9 +303,9 @@ If it works, the cost grows along with your income. Substack keeps 10% of what r
 
 #### Substack pros and cons
 
-Substack is the right first step for a writer who doesn't know yet if there's an audience. It also works for consultants and coaches whose business is mostly their own name.
+Substack is the right first step for a writer who doesn't know yet if there's an audience. It also works for consultants and founders who are better known than their company.
 
-It's not the best fit for a shop or a company that wants its own design and automatic follow-ups. MailerLite handles those, and lets you sell a paid edition too.
+It's not the best fit for a company that wants its own design and automatic follow-ups. MailerLite handles those, and lets you sell a paid edition too.
 
 **Where Substack shines:**
 - **No upfront cost**: You only pay once readers are paying you.
@@ -440,7 +440,7 @@ If the newsletter supports a business:
 - You want help with the issue and the social posts: **Claritia**
 - You want an all-round tool and maybe a website: **MailerLite**
 - You want the smallest possible bill: **EmailOctopus**
-- You sell something that has to look beautiful: **Flodesk**
+- You sell something people choose for its looks: **Flodesk**
 - You want support, or someone to set it up for you: **AWeber**
 - You have a whole team contributing: **Campaign Monitor**
 
@@ -456,19 +456,19 @@ It's easy to spend two weeks comparing platforms and then discover that you don'
 
 Open an empty document, write the issue you'd send this Friday and note how long it takes. If you finish in 40 minutes and already have an idea for the next one, plan on sending weekly. If it takes all afternoon, plan on monthly and start with a free plan. You can always send more later.
 
-It doesn't have to be long. Here's an example for a bookshop:
+It doesn't have to be long. Here's an example for a company that sells a maps API:
 
 :::email
-from: Ines at the bookshop
-subject: The one I keep putting in people's hands
-Hi Tom, a woman came in on Saturday asking for "something sad but not too sad", and I gave her The Summer Book by Tove Jansson. She came back on Tuesday for two more copies.
-It's about a girl and her grandmother on a small island. Hardly anything happens. You'll want to call your grandmother.
-We have six left, and I've put one aside for the window.
-What should I read next? Hit reply, I do read them.
-button: Keep a copy for me
+from: Ines from the maps team
+subject: When the address is right and the pin is wrong
+Hi Tom, a customer wrote to us on Monday because her delivery app kept sending drivers to the back of buildings. The addresses were correct, but the pins were in the middle of the roof.
+Since last week you can ask our API for the entrance as well as the address. It's one extra setting in your request, and the driver gets sent to the door.
+I've put the line to copy on one page, with a map from before and after.
+Where has a pin sent you by mistake? Hit reply, I do read them.
+button: See the new setting
 :::
 
-It covers one book, gives a reason for writing now and ends with a question. It takes less than a minute to read, and someone who doesn't buy the book still gets a nice story.
+It covers one feature, gives a reason for writing now and ends with a question. It takes less than a minute to read, and someone who doesn't need the setting still gets a story they'll recognize.
 
 Once you've written yours, build it in two of the platforms on this list, send both versions to yourself and open them on your phone. You'll probably prefer one of them quite quickly. Try the export button as well, so you know you can take your readers with you if you ever leave.
 
@@ -488,7 +488,7 @@ beehiiv and EmailOctopus are both free for up to 2,500 subscribers. beehiiv does
 
 ### Can I use Substack for a business newsletter?
 
-You can, and it works well for consultants and coaches who are the face of their business. A shop will probably miss having its own design, detailed sign-up forms and automatic follow-ups.
+You can, and it works well for consultants and founders who are the face of their business. A company with a product to promote will probably miss having its own design, detailed sign-up forms and automatic follow-ups.
 
 ### How often should you send a business newsletter?
 

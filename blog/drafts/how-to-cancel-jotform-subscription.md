@@ -24,9 +24,9 @@ So this guide has one thing before the clicks and a few after:
 
 Starter is free for as long as you like. Your login stays and your account stays. For somebody with a contact form and a yearly survey, it's a perfectly good place to end up, as long as you don't mind Jotform's branding on the forms.
 
-There are several limits, though, and you only need to be over one of them to have a problem. Say you run a boatyard that stores boats over the winter. You've been on the Bronze plan for three years. Owners book a place, send a photo of their insurance papers and pay a deposit. This is how that looks next to [Jotform's limits](https://www.jotform.com/pricing/), which we read on December 22, 2026:
+There are several limits, though, and you only need to be over one of them to have a problem. Say your company rents out phones and tablets to teams that need to test their apps. You've been on the Bronze plan for three years. Customers book the devices, send a photo of their insurance papers and pay a deposit. This is how that looks next to [Jotform's limits](https://www.jotform.com/pricing/), which we read on December 22, 2026:
 
-| | Starter allows | The boatyard has | Fits? |
+| | Starter allows | The rental company has | Fits? |
 |---|---|---|---|
 | Forms | 5 | 14 | No |
 | New answers a month | 100 | 160 | No |
@@ -38,7 +38,7 @@ There are several limits, though, and you only need to be over one of them to ha
 
 Go down the list for your own account. If it's yes all the way, skip to the clicks.
 
-If it isn't, look at which rows say no. Some are about next month. Too many new answers or too many payments is a nuisance, and you can solve it by moving those forms somewhere else. **Stored answers and file space are about the past.** The boatyard has nearly eight times as many answers as Starter keeps, plus 800 MB of insurance papers. Once those are gone, the only way to get them back would be to write to a few hundred boat owners and ask them to find the paper again. In February.
+If it isn't, look at which rows say no. Some are about next month. Too many new answers or too many payments is a nuisance, and you can solve it by moving those forms somewhere else. **Stored answers and file space are about the past.** The rental company has nearly eight times as many answers as Starter keeps, plus 800 MB of insurance papers. Once those are gone, the only way to get them back would be to write to a few hundred customers and ask them to find the paper again.
 
 So those two rows decide whether you need the next section.
 
@@ -60,7 +60,7 @@ This is the one everybody forgets, because it looks as if you've already got the
 
 Download the files themselves. Jotform says it can put them in one zip file for you, and for a big form that can take a while to arrive. Then open three: an old one, a new one and a big one.
 
-Think about folders while you're at it. "scan_0042.pdf" doesn't mean anything to anyone. The boatyard would make a folder for each owner, because one day somebody will be standing on the dock asking whether a boat is insured.
+Think about folders while you're at it. "scan_0042.pdf" doesn't mean anything to anyone. The rental company would make a folder for each customer, because one day a tablet will come back with a cracked screen and somebody will ask whether it was insured.
 
 ### 3. The forms
 
@@ -68,12 +68,12 @@ Other form builders usually can't open a Jotform form, so you'll be building it 
 
 - Every question, and whether it's required
 - The choices in each drop-down
-- The rules, such as "only ask about the mast if it's a sailboat"
+- The rules, such as "only ask about the SIM card if it's a phone"
 - The thank-you message and any automatic emails
 - Where the answers go: an inbox, a sheet, a payment account
 - Every place the form is linked or embedded
 
-Spend some time on the last one. The booking form is on your website, sure. It may also be on your Google listing, in a newsletter from last year and at the bottom of your email signature.
+Spend some time on the last one. The booking form is on your website, sure. It may also be in your help center, in a newsletter from last year and at the bottom of your email signature.
 
 ## How to Cancel Jotform on the Website
 
@@ -125,9 +125,9 @@ Keep the screenshot from step 7 in case they ask.
 
 ## Before You Go, Two Reasons to Stay
 
-**You might be able to pay half.** Nonprofits and schools get 50% off Bronze, Silver and Gold. Bronze would be $17 a month instead of $34, billed yearly. If you're leaving because of the price and you run a sailing club for kids, send that email before you rebuild 14 forms.
+**You might be able to pay half.** Nonprofits and schools get 50% off Bronze, Silver and Gold. Bronze would be $17 a month instead of $34, billed yearly. If you're leaving because of the price and you work at a nonprofit, ask for the discount before you rebuild 14 forms.
 
-**You collect health information.** Jotform has features for HIPAA, the American health privacy law, on Gold and Enterprise. Claritia doesn't, so please don't bring patient forms to us. If you leave, find a tool that will sign the agreement you need, and get that settled before you move anything.
+**You collect health information.** Jotform has features for HIPAA, the American health privacy law, on Gold and Enterprise. Claritia doesn't, so please don't use it for health forms. If you leave, find a tool that will sign the agreement you need, and get that settled before you move anything.
 
 You could also go down one plan and not all the way. There's a table of every plan and limit in our [Jotform pricing guide](/blog/jotform-pricing).
 
@@ -144,7 +144,7 @@ flag | Point the old form to the new one | Title: "We've moved"
 check | Wait for a quiet week | Download again, then downgrade
 :::
 
-1. **Publish the new form and fill it in twice.** Be a normal customer first, then a strange one. A catamaran, no email address, arriving on a Sunday. The strange one finds the broken rules.
+1. **Publish the new form and fill it in twice.** Be a normal customer first, then a strange one. Forty tablets, no email address, starting on a Sunday. The strange one finds the broken rules.
 2. **Change it on your busiest page.** That's where most answers come from, so in two days you'll know if they're arriving.
 3. **Work through your list** of the other places.
 4. **Rename the old form "We've moved"** and link to the new one from it. Somebody will still find the old one, and now they'll end up in the right place.
@@ -152,15 +152,15 @@ check | Wait for a quiet week | Download again, then downgrade
 
 ### Rebuilding a form in Claritia
 
-[Claritia](/platform/forms) is our own form builder, and it's part of a bigger product for email, social posts and campaigns. You don't add questions one at a time. You describe the form, and your notes from earlier are most of the description:
+[Claritia](/platform/forms) is an AI form builder, and it's part of a bigger product for email, social posts and campaigns. You don't add questions one at a time. You describe the form, and your notes from earlier are most of the description:
 
-> A winter storage request for boats. Ask for the owner's name, phone and email, the boat's name, type and length, and the dates. Let them upload insurance papers. If it's a sailboat, ask whether the mast comes down. Take a $50 deposit.
+> A rental request for test devices. Ask for the customer's name, company, phone and email, the type and number of devices, and the dates. Let them upload insurance papers. If they want phones, ask whether they need SIM cards. Take a $50 deposit.
 
 You get a draft in your own colors. You fix it the same way, by typing "make the phone number required" or "put the dates first." Then go through it next to your screenshots, one question at a time.
 
 ![A sign-up form in Claritia, built from a short request on the left](/assets/blog/ui/ui-forms-build.webp)
 
-Conditional questions and file uploads work in the free trial. Payments and signatures don't. Those start on Growth, at $59 a month or $47 billed yearly, with unlimited forms and 2,500 answers a month. The boatyard takes deposits, so that's the plan it would need, and it's more than the $34 it pays now. What it'd get for the difference is what happens after someone books: a confirmation goes out by itself, then a reminder of what to bring, and the owners become an email list for next autumn.
+Conditional questions and file uploads work in the free trial. Payments and signatures don't. Those start on Growth, at $59 a month or $47 billed yearly, with unlimited forms and 2,500 answers a month. The rental company takes deposits, so that's the plan it would need, and it's more than the $34 it pays now. What it'd get for the difference is what happens after someone books: a confirmation goes out by itself, then a reminder of the return date, and the customers become an email list for your next offer.
 
 Your old answers won't come into Claritia as answers. They stay in the files you saved. You can import the people from them, names and addresses, if they agreed to hear from you.
 

@@ -8,7 +8,7 @@ date: 2027-04-05
 
 Just listed. Just listed. Open house Sunday. Just sold!! Just listed.
 
-Scroll through a few real estate agents' pages and that's most of what you'll see. If you happen to be one of the nine people in town looking for three bedrooms this week, it's gripping. For everyone else, it's like being on the mailing list of a shop that only sells wedding dresses.
+Scroll through a few real estate agents' pages and that's most of what you'll see. If you happen to be one of the nine people in town looking for three bedrooms this week, it's gripping. For everyone else, it's like getting the release notes for an app they don't use.
 
 And then the houses sell, there's nothing to list for six weeks, and the page goes silent. The last post is a home nobody can buy.
 
@@ -24,26 +24,26 @@ Social media management for real estate comes down to a small weekly routine: on
 
 The hard part of posting is sitting there on a Tuesday night trying to think of something. So decide it once. Give each day a job, and on Tuesday you only have to choose which street.
 
-Here's a week for an agent who works alone and has two homes for sale. We've made her up, and we'll stay with her for the rest of this guide.
+Here's a week for an agent who works alone and has two homes for sale. She's made up, but the routine works for any agent.
 
 | Day | Post | This week | If there's no listing |
 |---|---|---|---|
-| Tuesday | Somewhere local | The bakery's taking over the shop next door | Same |
+| Tuesday | Somewhere local | The park on Finch Road is getting new benches | Same |
 | Wednesday | A home | One detail from a house she's selling | A house that sold nearby |
 | Thursday | An answer | "Do I pay my agent if the sale falls through?" | Same |
-| Saturday | An invitation | Open house, 11 to 1, and where to park | The street market |
+| Saturday | An invitation | Open house, 11 to 1, and where to park | The town's spring clean-up day |
 
 Two of the four never need a listing, and the other two have a stand-in. That's how you get through February.
 
 The local one is the easiest, and it's probably the one that matters most. It's a photo and two sentences:
 
 :::copy A local post
-The bakery on Finch Road is taking over the empty shop next door. Work starts in May, and they're going from 2 tables to 8.
+The park on Finch Road is getting new lights and more places to sit. Work starts in May, and it's going from 2 benches to 8.
 
-What would you like to see open here next?
+What else would you like to see there?
 :::
 
-It doesn't mention her once. But everybody within a mile has an opinion about what should open on Finch Road, and the people who tell her are exactly the people who'll sell a house there one day. When they do, they'll know one agent's name already.
+It doesn't mention her once. But everybody within a mile has an opinion about what the park needs, and the people who tell her are exactly the people who'll sell a house there one day. When they do, they'll know one agent's name already.
 
 ### Where the Two Hours Go
 
@@ -72,19 +72,19 @@ So a listing comes in. You post it on Monday, and then again the week after, in 
 
 A house goes through stages, though, and at each one people want to know something else. First, what is it? Then, what's wrong with it? Then, when can I see it? Write one post for each and you can talk about the same house for weeks.
 
-Our agent has 27 Larch Street. Three bedrooms, one and a half baths, and a front room where the owner taught piano.
+Our agent has 27 Larch Street. Three bedrooms, one and a half baths, and a front room where the owner kept a piano.
 
 ### Day 1: The One Thing You'd Tell a Friend
 
 :::copy Introducing the home
-There are two dents in the floor of the front room at 27 Larch Street. That's where the piano stood. The owner gave lessons here for 31 years, and half the town learned "Für Elise" by that window.
+There are two dents in the floor of the front room at 27 Larch Street. That's where the piano stood. The owner played here every evening for 31 years, and half the street can hum "Für Elise" because of it.
 
 It has 3 bedrooms, 1.5 baths and very good light in the afternoon.
 
 The full listing is in our profile.
 :::
 
-"Stunning home with versatile living space" would have been quicker to write. It would also have fitted every house on the street. This one gets sent to somebody's sister who took lessons there.
+"Stunning home with versatile living space" would have been quicker to write. It would also have fitted every house on the street. This one gets sent to somebody's sister who grew up across the road and remembers the music.
 
 If you can't find the piano in a house, ask the sellers what they'll miss. They always know.
 
@@ -147,7 +147,7 @@ Describe the house and let people work out for themselves whether they'd like it
 |---|---|
 | "Perfect for a young family" | "3 bedrooms and a fenced yard, 2 blocks from Cole Park" |
 | "Ideal for empty nesters" | "Everything on one floor, no steps from the garage" |
-| "Great bachelor pad" | "1 bedroom above the shops, with a balcony that gets the evening sun" |
+| "Great bachelor pad" | "1 bedroom on the top floor, with a balcony that gets the evening sun" |
 | "Walk to your new church" | "10 minutes on foot to the center of town" |
 
 The right-hand side is better writing as well. A family can see the three bedrooms and the park. So can two people who'd like an office and somewhere to walk the dog.
@@ -223,11 +223,11 @@ Claritia is the most expensive one here if all you want is posts. It also comes 
 
 ## A New Listing in Claritia
 
-[Claritia](/solutions/real-estate) is our product. A new listing usually needs posts, an email to the buyers on your list, and a page where people can ask to see it. You type in the address and the facts, and it drafts all of that together, with a different post for each network. You change what you want and approve it, and only then does it go out.
+[Claritia](/solutions/real-estate) is an AI marketing platform for social posts, email and forms. A new listing usually needs posts, an email to the buyers on your list, and a page where people can ask to see it. You type in the address and the facts, and Claritia drafts all of that together, with a different post for each network. You change what you want and approve it, and only then does it go out.
 
 It can only be as good as what you tell it. If you put in "3 bed, 1.5 bath," you'll get three beds and a bath and a half. Put in the piano.
 
-Here's one announcement from a coffee roaster, written for four networks:
+Here's one announcement, written for four networks:
 
 ![One announcement written as separate posts in Claritia for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
@@ -248,14 +248,14 @@ Once a month, count three things: showing requests from people who saw a post, m
 
 | Post | Comments | Showing requests |
 |---|---|---|
-| The bakery | 31 | 0 |
+| The park benches | 31 | 0 |
 | Four things about 27 Larch Street | 18 | 2 |
 | Do I pay if the sale falls through? | 9 | 0 |
 | Open house on Saturday | 4 | 1 |
 
 She should do the "four things" post for every listing from now on. That one with the trains in it brought two of the three requests.
 
-She should also keep posting about the bakery. Thirty-one people who live near Finch Road just talked to her, and none of them had to be thinking about moving.
+She should also keep posting about places like the park. Thirty-one people who live near Finch Road just talked to her, and none of them had to be thinking about moving.
 
 ## Conclusion
 

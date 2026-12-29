@@ -6,13 +6,13 @@ kind: email
 date: 2027-08-24
 ---
 
-You sent yourself a test first, like a sensible person. It didn't arrive. You waited, you refreshed, you checked that you'd typed your own address correctly. Then you looked in the spam folder and there it was, between a lottery win and somebody selling roof tiles.
+You sent yourself a test first, like a sensible person. It didn't arrive. You waited, you refreshed, you checked that you'd typed your own address correctly. Then you looked in the spam folder and there it was, between a lottery win and a fake invoice.
 
 Your own email. In your own spam folder. And you've just sent it to 1,900 people.
 
 It's a horrible feeling, and the first thing most people do is go back and take out the word "free." That's hardly ever the reason. Spam filters stopped being that simple a long time ago. They care much more about who's sending, whether that can be proved, and what people did with your last few emails.
 
-So we'll go through this the way you'd look for a leak, starting where the water usually comes from.
+So we'll go through the reasons in order, starting with the most likely place.
 
 :::answer
 Emails usually go to spam for one of three reasons: your domain isn't set up to prove the email is yours, you're sending to people who don't open or didn't ask, or you suddenly sent far more than usual. Check them in that order.
@@ -42,7 +42,7 @@ Open the email inside the spam folder. Gmail often puts a line at the top about 
 
 If your email tool can show opens by provider, or lets you filter by addresses that end in gmail.com, compare them.
 
-Say a kite shop we've made up sent its spring email to 1,900 people:
+Say a password manager we've made up sent its spring product update to 1,900 people:
 
 | Where they read email | Got the email | Opened | Open rate |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Mailbox providers watch what people do with your emails. When a few hundred of t
 
 **How to fix it:** stop sending to them for now. Send your next few emails only to people who opened something in the last 30 to 60 days. Then write once to the quiet ones and ask if they'd like to stay, and take out whoever doesn't answer. There are examples in our guide to the [re-engagement email](/blog/re-engagement-email).
 
-Your list will be smaller. For the kite shop, that's 800 people who read instead of 1,900 who mostly don't, and the 800 were the ones buying kites.
+Your list will be smaller. For the password manager, that's 800 people who read instead of 1,900 who mostly don't, and the 800 were the ones upgrading.
 
 ### 3. People are pressing "Report spam"
 
@@ -101,8 +101,8 @@ Be careful with a number that looks too good. When most of your email is already
 **How to fix it:**
 
 - Put the unsubscribe link where people can find it, and make it one click. If you send around 5,000 a day or more to Gmail, [that's a rule, and so is stopping within 48 hours](https://support.google.com/mail/answer/81126).
-- Say in the first line why they're getting this. "You're on our list because you bought a kite from us last summer."
-- Keep your name the same every time. If they signed up with Tailwind Kites, don't write to them as "Jess."
+- Say in the first line why they're getting this. "You're on our list because you started a free trial last summer."
+- Keep your name the same every time. If they signed up with Harbor Passwords, don't write to them as "Jess."
 
 ### 4. You sent much more than usual
 
@@ -128,7 +128,7 @@ Honest lists have a gentler version of the problem. An address dies when somebod
 
 Filters follow the links. If one of them goes to a site that spammers like, you're judged by it.
 
-Short links are the usual culprit. You share the address with everybody who's ever used that service, and some of them weren't sending kites. [Postmark once watched its Gmail delivery drop](https://postmarkapp.com/blog/url-shorteners-hurt-gmail-deliverability-quite-a-bit) and come back to normal after it replaced short links with the real ones.
+Short links are the usual culprit. You share the address with everybody who's ever used that service, and some of them were sending junk. [Postmark once watched its Gmail delivery drop](https://postmarkapp.com/blog/url-shorteners-hurt-gmail-deliverability-quite-a-bit) and come back to normal after it replaced short links with the real ones.
 
 **How to check:** send the email to yourself without any links. If that version arrives, put them back one at a time.
 
@@ -143,16 +143,16 @@ Now we get to the words, and it's the overall impression that matters.
 - **Hidden text**, such as white words on a white background. [Google names it](https://support.google.com/mail/answer/81126) as something that can get you marked as spam.
 - **A display name that isn't your name.** "Urgent notice" isn't who you are.
 
-Here's the kite shop's spring email before and after:
+Here's the password manager's spring email before and after:
 
 | | Before | After |
 |---|---|---|
-| From | Info | Tailwind Kites |
-| Subject | RE: DON'T MISS OUT!!! | The spring kites are in, and one is a pelican |
-| First line | Click the image below | It's 6 feet wide and it flies better than it looks |
-| Link | A short link | The product page on their own website |
+| From | Info | Harbor Passwords |
+| Subject | RE: DON'T MISS OUT!!! | You can now share a password with your whole team |
+| First line | Click the image below | Pick a password, choose who sees it, and take it back whenever you like |
+| Link | A short link | The feature page on their own website |
 
-You may have seen lists of 400 forbidden words. You can say "free" if something is free. A shop with good readers and a proper domain can say it in the subject line and arrive.
+You may have seen lists of 400 forbidden words. You can say "free" if something is free. A company with good readers and a proper domain can say it in the subject line and arrive.
 
 ### 8. You're sharing a sending address with bad company
 
@@ -203,7 +203,7 @@ It can't see your readers, though. You can score ten out of ten and land in spam
 
 ## How Claritia Helps With This
 
-[Claritia](/platform/email) is ours, so weigh this accordingly. It sends your campaigns from your own domain and shows whether SPF, DKIM and DMARC pass, which is reason 1. It has ready-made groups for people who opened in the last 30 days and people who've gone quiet, which is reason 2. And a new domain starts at 500 emails a day, with the limit doubling each week, so reason 4 is harder to do by accident.
+[Claritia](/platform/email) sends your campaigns from your own domain and shows whether SPF, DKIM and DMARC pass, which is reason 1. It has ready-made groups for people who opened in the last 30 days and people who've gone quiet, which is reason 2. And a new domain starts at 500 emails a day, with the limit doubling each week, so reason 4 is harder to do by accident.
 
 It doesn't have a button that gets you out of spam, and neither does anybody else. It won't tell you which folder an email landed in, either. For that, you still need three addresses and a friend with Hotmail.
 

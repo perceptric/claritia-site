@@ -26,7 +26,7 @@ This is the part that surprises people. You bought a tool that promises to send 
 
 It does that by sending little messages, which developers call events. "ines@example.com started a trial." "karl@example.com paid."
 
-We'll use one made-up app from here on. It's for small marinas. It shows which berths are free and who has booked them, and a trial lasts 14 days. The first thing a new customer does is draw their harbor by adding berths to a map. After that they can take bookings.
+We'll use one made-up app from here on. It's for software teams that get more feature requests than they can count. It puts the requests on a public board, customers vote on them, and a trial lasts 14 days. The first thing a new customer does is build that board by adding requests to it. After that they can share it and collect votes.
 
 Here's everything its trial emails need to know:
 
@@ -34,8 +34,8 @@ Here's everything its trial emails need to know:
 |---|---|
 | A trial started, and when it ends | Sets off the welcome email |
 | Someone joined by invitation | Keeps the sales emails away from staff, and shows a colleague is on board |
-| The map is ready (five berths added) | Tells you who's stuck |
-| The first real booking came in | Tells you who's getting something out of it |
+| The board is ready (five requests added) | Tells you who's stuck |
+| The first real vote came in | Tells you who's getting something out of it |
 | They paid | Stops the trial emails |
 | They closed the account | Stops everything except receipts |
 
@@ -50,8 +50,8 @@ I'm setting up our trial emails, and I need the app to tell our email tool when 
 
 1. A trial started. Include the date it ends.
 2. Someone was invited and joined. Include whose account it is.
-3. They finished setup. For us that's [five berths added].
-4. They did the main thing for the first time: [a booking, not a demo one].
+3. They finished setup. For us that's [five requests added].
+4. They did the main thing for the first time: [a vote from a customer, not a demo one].
 5. They paid.
 6. They closed the account.
 
@@ -67,17 +67,17 @@ Those last two lines come from things that go wrong in real life. When people si
 
 ## Find the Step That Matters
 
-Number 3 on that list is the important one. It's the point where your app starts being useful to somebody, and people in software call it activation. For the marina app, it's the map. Before the berths are in, you're looking at an empty screen. Afterward you're looking at your own harbor.
+Number 3 on that list is the important one. It's the point where your app starts being useful to somebody, and people in software call it activation. For the feedback app, it's the board. Before the requests are in, you're looking at an empty screen. Afterward you're looking at what your own customers have asked for.
 
 You probably have a guess about yours. Check it, it only takes an hour. Open the accounts of your last 20 paying customers and write down what each had done by the end of their second day. Then do the same for 20 people who left.
 
 | By the end of day two | Of 20 who paid | Of 20 who left |
 |---|---|---|
 | Confirmed their email | 20 | 18 |
-| Added five berths | 17 | 4 |
+| Added five requests | 17 | 4 |
 | Invited a colleague | 8 | 2 |
 
-If you'd only looked at the first column, you'd have picked "confirmed their email." All 20 did it! But so did nearly everyone who left. The map is where the two groups split.
+If you'd only looked at the first column, you'd have picked "confirmed their email." All 20 did it! But so did nearly everyone who left. The board is where the two groups split.
 
 Twenty people isn't many, so treat the answer as a good guess and look again in six months. And make sure it's something a person can finish in one sitting. If the step needs a data export from their old supplier, your first email will be asking for something they can't do yet.
 
@@ -87,58 +87,58 @@ Now the emails. In the old version you had a list of days. In this one there's a
 
 | When | The question | If yes | If no |
 |---|---|---|---|
-| Right away | None | Welcome, with one job: add your first five berths | |
-| 24 hours later | Is the map ready? | Nothing | An offer to build it for them |
-| Day 4 | Have they had a booking? | How to take bookings by phone and online | "What got in the way?" |
-| Day 8 | Has a colleague joined? | Nothing | Why the dock staff will want a login |
+| Right away | None | Welcome, with one job: add your first five requests | |
+| 24 hours later | Is the board ready? | Nothing | An offer to build it for them |
+| Day 4 | Have they had a vote? | How to share the board in your app and by email | "What got in the way?" |
+| Day 8 | Has a colleague joined? | Nothing | Why the support team will want a login |
 | Day 11 | None | Price, plan and what happens on day 14 | |
 | Day 15 | None | "What was missing?" | |
 
 And in front of every single one after the welcome: have they paid? If so, stop.
 
-The welcome only asks for one thing. It's hard to hold back here, because you've built eight good features and you'd like to mention them. But somebody who adds five berths will find the other seven. Somebody who gets a tour of eight things has to work out for themselves which one comes first.
+The welcome only asks for one thing. It's hard to hold back here, because you've built eight good features and you'd like to mention them. But somebody who adds five requests will find the other seven. Somebody who gets a tour of eight things has to work out for themselves which one comes first.
 
-The "nothing" boxes matter too. A person whose map is finished and who then gets an email about how to make a map learns that your emails aren't really about them. You need them to open the one on day 11.
+The "nothing" boxes matter too. A person whose board is finished and who then gets an email about how to make a board learns that your emails aren't really about them. You need them to open the one on day 11.
 
 ### The email for people who are stuck
 
-Ines runs a marina with 40 berths and closed the tab about a third of the way through. A reminder to finish won't help her much. She knows it isn't finished. It's 40 berths, it's dull work, and the phone was ringing.
+Ines looks after the product at a small invoicing company. She had 40 requests to add and closed the tab about a third of the way through. A reminder to finish won't help her much. She knows it isn't finished. It's 40 requests, it's dull work, and a customer was waiting for an answer.
 
 So offer to do the dull part.
 
 :::copy Setup help, after 24 hours
-**Subject:** Send me a photo and I'll set up your map
+**Subject:** Send me your list and I'll set up your board
 
 Hi Ines,
 
-Adding the berths is the slowest bit of getting started, so I'm happy to do it for you.
+Adding the requests is the slowest bit of getting started, so I'm happy to do it for you.
 
-There's probably a plan of the harbor on your office wall. Take a photo of it and reply to this email. A pencil sketch is fine too. I'll put your berths in and write back when it's ready.
+There's probably a spreadsheet or a long document with all of them in it. Attach it and reply to this email. A photo of sticky notes is fine too. I'll put your requests in and write back when the board's ready.
 
 [Your name]
 :::
 
-Yes, that costs you half an hour each time someone says yes. When you're small, it's worth it. You see with your own eyes where new people get stuck, and anybody who bothers to photograph a wall for you wants the product to work.
+Yes, that costs you half an hour each time someone says yes. When you're small, it's worth it. You see with your own eyes where new people get stuck, and anybody who bothers to dig out that file for you wants the product to work.
 
-What would the dull part be in your app? Importing a spreadsheet, perhaps, or connecting a bank account, or typing in the price list. That's your day-one email.
+What would the dull part be in your app? Connecting a bank account, perhaps, or inviting the whole team, or typing in the price list. That's your day-one email.
 
 ### The email that asks
 
-If there's still no booking on day 4, the map wasn't the whole story, and you can't tell from the data what the rest of it is. So ask, and keep it short enough to answer from a phone.
+If there's still no vote on day 4, the board wasn't the whole story, and you can't tell from the data what the rest of it is. So ask, and keep it short enough to answer from a phone.
 
 :::copy Check-in, day 4
-**Subject:** No bookings yet?
+**Subject:** No votes yet?
 
 Hi Ines,
 
-I noticed nothing has been booked in the app yet. Was it a busy week, or did something get in the way?
+I noticed nobody has voted on your board yet. Was it a busy week, or did something get in the way?
 
 One line is plenty. I read these myself.
 
 [Your name]
 :::
 
-She might write back that her dock manager keeps everything in a paper diary and won't look at a screen. You'd never have guessed that. From the outside she looked like someone who'd lost interest, and what she needs is a page he can print each morning.
+She might write back that her support lead keeps every request in his own spreadsheet and won't open another tool. You'd never have guessed that. From the outside she looked like someone who'd lost interest, and what she needs is a file he can export each morning.
 
 ### Why these days?
 
@@ -153,13 +153,13 @@ If your trial is seven days, try hour 3, day 2, day 5 and day 8. If it's 30, kee
 A workflow keeps going until something tells it not to. These four things should:
 
 - **They paid.** Check before every email. The usual mistake is checking only before the last one, on the idea that nobody pays early. Karl paid early.
-- **They replied.** If you're chatting with Ines about her dock manager in the morning, she shouldn't get a robot in the afternoon. Not every tool notices replies, so find out if yours does. If it doesn't, somebody has to take her out by hand.
+- **They replied.** If you're chatting with Ines about her support lead in the morning, she shouldn't get a robot in the afternoon. Not every tool notices replies, so find out if yours does. If it doesn't, somebody has to take her out by hand.
 - **They unsubscribed.** They still get receipts and password resets, so send those separately.
 - **They closed the account.** Asking somebody how their trial is going a week after they left is a bad look.
 
 There's one more thing that can go wrong with time. If you give a customer an extra week, and the emails count 14 days from the signup, they'll keep saying "three days left." That's why the end date is in the message to your developer. When you extend a trial, change the date.
 
-And colleagues need a rule of their own. Ines invites her dock manager and four summer staff. If each new login counts as a new trial, five people who can't buy anything get your prices on day 11. Send the trial emails to whoever made the account, and give everyone they invite one short hello with no prices in it.
+And colleagues need a rule of their own. Ines invites her support lead and four developers. If each new login counts as a new trial, five people who can't buy anything get your prices on day 11. Send the trial emails to whoever made the account, and give everyone they invite one short hello with no prices in it.
 
 ## Test It With Four Pretend People
 
@@ -169,14 +169,14 @@ Make four accounts with email addresses of your own, cut every wait down to a fe
 
 | Who you are | What you do | What should arrive |
 |---|---|---|
-| The keen one | Finish the map, take a booking, invite somebody, pay before the price email | Welcome, then the booking tips |
+| The keen one | Finish the board, get a vote, invite somebody, pay before the price email | Welcome, then the sharing tips |
 | The stuck one | Sign up, close the tab | All six |
 | Karl | Pay straight away | The welcome and nothing else |
-| The dock manager | Join from an invitation | One short hello |
+| The support lead | Join from an invitation | One short hello |
 
 Write down the last column before you start. It's easy to spot an email that didn't come and surprisingly hard to spot one that shouldn't have.
 
-If Karl gets the offer to build his map, you know what's missing: the payment check is only at the end. Better that you find it than he does.
+If Karl gets the offer to build his board, you know what's missing: the payment check is only at the end. Better that you find it than he does.
 
 Two small tips. Many inboxes ignore whatever comes after a plus sign, so you+karl@yourcompany.com and you+ines@yourcompany.com can both land in yours. And if you're importing old users, switch the workflow on *after* the import. Otherwise 2,000 people who've been with you for years get a cheerful welcome.
 
@@ -186,15 +186,15 @@ When it's live, look up the first 20 real people and check that what they got ma
 
 Once the trial works, there are three short ones worth having. They're easier, because they mostly start from a payment.
 
-**A welcome for new customers.** Wait an hour, so it doesn't arrive on top of the receipt, and give them one thing that makes the app part of a normal week. For the marina it's a sign for the dock with the booking link on it. Once that's screwed to a post, bookings come in without anybody having to remember the app exists.
+**A welcome for new customers.** Wait an hour, so it doesn't arrive on top of the receipt, and give them one thing that makes the app part of a normal week. For the feedback app it's a "Suggest a feature" link in the customer's own help menu. Once that's there, votes come in without anybody having to remember the board exists.
 
 **A failed payment.** Usually it's an expired card and a customer who has no idea. So write as if that's what happened. "Your card has probably expired. Here's the link to update it, and nothing changes until next Friday." Send one that day, one on day three with what happens next, and one on day seven with the date the account will pause. Check for a payment before each.
 
-**A goodbye.** Confirm the end date, explain how to take their data with them, and ask one question about why. Then leave them alone for a couple of months. A marina that cancels in October may only be closing for the winter.
+**A goodbye.** Confirm the end date, explain how to take their data with them, and ask one question about why. Then leave them alone for a couple of months. A team that cancels in October may only be waiting for next year's budget.
 
 ## Which Tool Should You Use?
 
-All four of these can run the trial above. What you need besides trial emails is what decides it. The prices are from December 22, 2026, and ours is from December 29.
+All four of these can run the trial above. What you need besides trial emails is what decides it. The prices are from December 22, 2026, and Claritia's is from December 29.
 
 | Tool | Pick it if | Price a month |
 |---|---|---|
@@ -203,29 +203,29 @@ All four of these can run the trial above. What you need besides trial emails is
 | [Userlist](https://userlist.com/pricing/) | You sell to companies with lots of users each | $149 for up to 10,000 users, as we read the page |
 | [Claritia](/pricing) | The same people also launch features, post and make landing pages | Free for 500 emails, then $59 for 10,000, with no contact limit |
 
-[Loops](https://loops.so/) is where we'd send most small software teams first. It's made for exactly this. You can put a rule on a whole workflow, such as "still on trial," and it takes out anyone who stops matching, which saves you adding a payment check in front of every email.
+[Loops](https://loops.so/) is where most small software teams should look first, because it's made for exactly this. You can put a rule on a whole workflow, such as "still on trial," and it takes out anyone who stops matching, which saves you adding a payment check in front of every email.
 
 [![The Loops homepage, an email tool made for software companies](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-[Customer.io](https://customer.io/) makes sense when an email is the wrong place for the message, because the person is on a phone or already in the app. You buy credits first, and sending pauses when they run out, so somebody has to keep an eye on the balance. [Userlist](https://userlist.com/) groups people by company, so you could ask whether *anyone* at the marina has taken a booking. That's worth $149 if your customers are teams of ten. It's a lot if you have 50 accounts.
+[Customer.io](https://customer.io/) makes sense when an email is the wrong place for the message, because the person is on a phone or already in the app. You buy credits first, and sending pauses when they run out, so somebody has to keep an eye on the balance. [Userlist](https://userlist.com/) groups people by company, so you could ask whether *anyone* at Ines's company has had a vote. That's worth $149 if your customers are teams of ten. It's a lot if you have 50 accounts.
 
 The emails themselves won't cost you much. Nobody in our workflow gets more than six, so 120 signups a month is 720 emails at the very most. A product update to 1,500 people twice a month is 3,000. When you compare prices, it's your update list you should be looking at.
 
 ## Set It Up in Claritia
 
-[Claritia](/solutions/saas) is ours. You write the workflow as a sentence or two, and it lays out the steps and drafts the emails. For the marina, the first part could be:
+In [Claritia](/solutions/saas), you write the workflow as a sentence or two, and it lays out the steps and drafts the emails. For the feedback app, the first part could be:
 
-> When a trial starts, welcome them and ask them to add five berths. After a day, offer to build the map if it isn't ready. Stop when they pay.
+> When a trial starts, welcome them and ask them to add five requests. After a day, offer to build the board if it isn't ready. Stop when they pay.
 
-The start can be an event your app sends through our API, which is on every plan. It can also come from Segment, from a filled-in form, from someone being added to a list, or from [Stripe](/integrations/stripe), which starts on the Growth plan. Nothing goes to a customer until an owner has read it and approved it.
+The start can be an event your app sends through Claritia's API, which is on every plan. It can also come from Segment, from a filled-in form, from someone being added to a list, or from [Stripe](/integrations/stripe), which starts on the Growth plan. Nothing goes to a customer until an owner has read it and approved it.
 
 Your developer can use the same API for receipts and sign-in codes, and there's a log of what happened to each one.
 
 ![A receipt designed in Claritia, the API call that sends it and a log of who opened it](/assets/blog/ui/ui-email-transactional.webp)
 
-Build the "is the map ready?" step in the first week of your trial and test it, since everything else hangs on it. The failed-payment emails come ready to edit, three of them over a week. Our Stripe connection only tells Claritia about new customers and payments that worked, though, so your app has to send the "payment failed" event itself. Put it on the list for your developer. And there are no messages inside your app. For those you'd need Customer.io or Userlist.
+Build the "is the board ready?" step in the first week of your trial and test it, since everything else hangs on it. The failed-payment emails come ready to edit, three of them over a week. The Stripe connection only tells Claritia about new customers and payments that worked, though, so your app has to send the "payment failed" event itself. Put it on the list for your developer. And there are no messages inside your app. For those you'd need Customer.io or Userlist.
 
-If trial emails are all you're after, Loops is free to begin with, and you'll be happy there. We're a better fit when the person writing them is also the one announcing the new waiting list feature on LinkedIn, sending it to customers and putting up a page for it. Claritia drafts all of that from one request too, and our guide to [agentic marketing](/blog/agentic-marketing) shows how it goes.
+If trial emails are all you're after, Loops is free to begin with, and you'll be happy there. Claritia is a better fit when the person writing them is also the one announcing the new roadmap page on LinkedIn, sending it to customers and putting up a page for it. It drafts all of that from one request too, and our guide to [agentic marketing](/blog/agentic-marketing) shows how it goes.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to describe your trial in two sentences and see the emails drafted.
 
@@ -233,7 +233,7 @@ If trial emails are all you're after, Loops is free to begin with, and you'll be
 
 Send the message to your developer today. It's the only part of this that depends on somebody else, and you may well hear that half of it is recorded already.
 
-While you wait, open those 40 accounts and find your step. After that the emails almost write themselves, because you know who you're writing to: someone who's stuck on the map, someone who's doing fine, or Karl, who'd like to be left alone now.
+While you wait, open those 40 accounts and find your step. After that the emails almost write themselves, because you know who you're writing to: someone who's stuck on the board, someone who's doing fine, or Karl, who'd like to be left alone now.
 
 If you've never sent email from your own domain before, sort that out first. Our [beginner's guide to email](/blog/email-marketing-for-small-business) covers it.
 

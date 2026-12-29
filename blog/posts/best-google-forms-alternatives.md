@@ -7,7 +7,7 @@ date: 2026-10-23
 updated: 2026-12-29
 ---
 
-Google Forms is good at what it was made for. It costs nothing with a Google account, a few people can edit a form together, and the answers land in Google Sheets. For a staff poll or a class quiz, you can stop reading here and keep using it.
+Google Forms is good at what it was made for. It costs nothing with a Google account, a few people can edit a form together, and the answers land in Google Sheets. For a staff poll or a quiz for new hires, you can stop reading here and keep using it.
 
 People usually start looking around when customers are the ones filling in the form. You can't fully match your brand, there's no way to take a payment, and writing your own follow-up email takes an add-on.
 
@@ -19,18 +19,18 @@ The best free alternative is Tally, because it adds logic, payments and signatur
 
 A Google Forms alternative is another tool for building a form, sharing it and collecting the answers, with more control over the design and over what happens next. Most of them are online form builders. A couple in this guide lean toward surveys or marketing instead.
 
-You don't have to replace everything. A tutoring center, for example, might use one form to ask tutors for their hours, another for quizzes, and a third for parents who want a trial lesson. Only the last one has any reason to move:
+You don't have to replace everything. A company that makes an AI notetaker, for example, might use one form to plan its support shifts, another to quiz new hires, and a third for buyers who want a demo. Only the last one has any reason to move:
 
 :::board
 title: Which Google Forms should move?
 columns: Form | Who fills it in | Decision
-When can you work? | Tutors | +Keep
-Math quiz after each unit | Students | +Keep
-Ask for a trial lesson | Parents | -Move
+When can you cover support? | Support team | +Keep
+Product quiz | New hires | +Keep
+Ask for a demo | Buyers | -Move
 pop: flag | One form brings in new customers | It's worth the effort to replace
 :::
 
-A parent who fills in that third form is probably looking at other tutors as well. A form in your own colors makes a better first impression than a plain one, and a quick reply helps even more.
+A buyer who fills in that third form is probably looking at other notetakers as well. A form in your own colors makes a better first impression than a plain one, and a quick reply helps even more.
 
 ## What to look for when you leave Google Forms
 
@@ -42,25 +42,25 @@ Almost every tool here has a free plan, so the useful question is what each one 
 - **How many answers are free?** Google Forms has no monthly limit, but most free plans do.
 - **How hard is it to move?** Look for a way to import your questions, and make sure your answers can still go to Google Sheets if that's where you read them.
 
-Logic is easier to understand with an example. Here the age of the child decides which questions a parent sees, so nobody is asked about exams for a nine-year-old:
+Logic is easier to understand with an example. Here the size of the team decides which questions a buyer sees, so nobody is asked about a security review for a team of nine:
 
 :::board
-title: One trial lesson form, two parents
-columns: Question | A child aged 9 | A child aged 17
-How old is your child? | 9 | 17
-Which skill needs work? | +Shown | -Skipped
-Which exam is coming up? | -Skipped | +Shown
-When could you come? | +Shown | +Shown
-pop: flow | The age decides the rest | Each parent answers three questions
+title: One demo form, two buyers
+columns: Question | A team of 9 | A team of 170
+How many people take meetings? | 9 | 170
+Which meetings need notes most? | +Shown | -Skipped
+What does your security review cover? | -Skipped | +Shown
+When could we show you? | +Shown | +Shown
+pop: flow | The team size decides the rest | Each buyer answers three questions
 :::
 
 If you'd rather start fresh than copy an old form, a finished template can save you some time:
 
 :::banner photo
-title: Start from a finished trial lesson form
-text: It asks for the student's name, the subject and the best time. Change any question to fit your lessons.
-button: Open the trial lesson form
-link: /templates/education-trial-lesson
+title: Start from a finished demo request form
+text: It asks for the name, the company and the team size. Change any question to fit your product.
+button: Open the demo request form
+link: /templates/saas-short-demo-request
 show: two-women-red-laptop
 :::
 
@@ -127,15 +127,15 @@ Moving over is quick, because the import works from your form's edit link. It co
 
 ![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
 
-The email that follows is drafted for you and waits until you approve it. If you're on Growth or above, you can write it in your own words, decide when it goes out, and send a different message depending on the answers. For a tutoring center, a parent who writes in at 9:40 in the evening could hear back while the office is closed:
+The email that follows is drafted for you and waits until you approve it. If you're on Growth or above, you can write it in your own words, decide when it goes out, and send a different message depending on the answers. For the notetaker company, a buyer who writes in at 9:40 in the evening could hear back while the office is closed:
 
 :::email
-from: Your tutoring center
-subject: A trial lesson for Leo
-Hi Maya, thank you for telling us about Leo. Many of our nine-year-olds start with fractions, so our tutors know where to begin.
-A math tutor will email you tomorrow with two possible times. This page shows what happens in a first lesson.
-button: See a first lesson
-pop: mail | Sent after the form | Leo's name and subject come from the answers
+from: Your AI notetaker team
+subject: A demo for your team of nine
+Hi Maya, thank you for telling us about your team. Many teams of your size start with their sales calls, so we'll use one as the example.
+A product specialist will email you tomorrow with two possible times. This page shows what happens in a first demo.
+button: See what a demo covers
+pop: mail | Sent after the form | Maya's name and team size come from the answers
 :::
 
 You can keep Google Sheets as well, since answers can still be sent to a spreadsheet.
@@ -179,16 +179,16 @@ You can try Pro for 14 days without a card, with 1,000 emails and 250 submission
 
 Building a form is different, though. In Google Forms you add question cards. In Tally you write on a blank page as you would in a document, and drop in blocks for ratings, uploads or a signature. It takes a few minutes to get used to and is quite fast after that.
 
-The free plan then gives you several things Google doesn't: conditional logic on single questions, calculations, Stripe payments with no added fee, and your own thank-you page. An earlier answer can appear in a later question too, so you can ask what *Leo* finds difficult instead of what "your child" does:
+The free plan then gives you several things Google doesn't: conditional logic on single questions, calculations, Stripe payments with no added fee, and your own thank-you page. An earlier answer can appear in a later question too, so you can ask what goes wrong after *sales calls* and not just after "your meetings":
 
 :::form
-title: Ask for a trial lesson
+title: Ask for a demo
 text: It takes about two minutes. We reply the next working day.
-Your child's name | Leo
-How old is your child? | 5 to 7 / *8 to 11* / 12 and up
-What would you like help with? | *Math* / Reading / Something else
-Which topic is hardest right now? | Fractions
-button: Ask for a lesson
+Your name | Maya Torres
+How many people take meetings? | Under 5 / *5 to 20* / More than 20
+Which meetings need notes most? | *Sales calls* / Interviews / Something else
+What goes wrong after your sales calls? | Nobody sends the next steps
+button: Ask for a demo
 :::
 
 ### Tally pros and cons
@@ -199,8 +199,8 @@ It's a step back for teams, because the free plan doesn't include working togeth
 
 **Where Tally shines:**
 - **Real logic for free**: You can ask a follow-up question only when it's needed, which makes a long form much shorter for most people.
-- **You can charge for something**: A deposit or a class fee can be paid in the form, so you don't have to chase it later.
-- **Hosting is in Europe**: There are no tracking cookies either, which may matter to schools and to European customers.
+- **You can charge for something**: A deposit or a workshop fee can be paid in the form, so you don't have to chase it later.
+- **Hosting is in Europe**: There are no tracking cookies either, which may matter to European customers and to anyone with strict privacy rules.
 
 **What could be improved:**
 - **Tally's name is on free forms**: You'll swap one company's branding for another until you pay for Pro.
@@ -230,11 +230,11 @@ The free plan takes 1,000 responses a month and includes logic, payments and unl
 What Google Forms can't do at all is take a booking. A Fillout scheduling form syncs with Google Calendar or Outlook, and the person picks a time as one of the questions:
 
 :::board
-title: Trial lessons booked through the form
-columns: Student | Subject | Lesson time | Calendar
-Leo, 9 | Math | Tue, 4:00 pm | +Added
-Ana, 17 | Chemistry | Tue, 5:30 pm | +Added
-Omar, 12 | Reading | Thu, 4:00 pm | +Added
+title: Demos booked through the form
+columns: Buyer | Meetings | Demo time | Calendar
+Maya, team of 9 | Sales calls | Tue, 4:00 pm | +Added
+Ana, team of 170 | Interviews | Tue, 5:30 pm | +Added
+Omar, team of 12 | Project calls | Thu, 4:00 pm | +Added
 pop: cal | The form fills the calendar | Nobody emails back and forth about times
 :::
 
@@ -242,7 +242,7 @@ If you go over 1,000 responses, the form carries on collecting them and the coun
 
 ### Fillout pros and cons
 
-Fillout suits a small business where a few people look after the forms, and it's particularly good if the next step is an appointment. A clinic, a salon or a tutoring center could run on the free plan for a long time.
+Fillout suits a small business where a few people look after the forms, and it's particularly good if the next step is an appointment. A startup that books its demos this way could run on the free plan for a long time.
 
 If you regularly get more than 1,000 answers a month, compare the price with Tally first. Fillout only removes the limit on Business.
 
@@ -269,7 +269,7 @@ Prices below are per month with [yearly billing](https://www.fillout.com/pricing
 
 [![Microsoft Forms homepage](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-- **Best for:** schools and offices that use Excel and Teams all day
+- **Best for:** companies that use Excel and Teams all day
 - **Pricing:** Free with a personal account; comes with Microsoft 365 for business and education
 - **What stands out:** it does what Google Forms does, for people on the Microsoft side
 
@@ -281,7 +281,7 @@ For a customer form, you'd be in the same position as before. The design is abou
 
 ### Microsoft Forms pros and cons
 
-Choose Microsoft Forms because of the software around it. A school that already pays for Microsoft 365 gets a tool with very generous limits and nothing new to approve.
+Choose Microsoft Forms because of the software around it. A company that already pays for Microsoft 365 gets a tool with very generous limits and nothing new to approve.
 
 It doesn't solve the usual complaints about Google Forms, so if you wanted a nicer design or a follow-up email, look at Typeform or Claritia.
 
@@ -318,10 +318,10 @@ You can check the details on [Microsoft's limits page](https://support.microsoft
 [Typeform](https://www.typeform.com/) is about as far from Google Forms as you can get. Where Google shows a long page of questions, Typeform shows a single one in large type, waits for the answer, and moves on to the next. A few short questions feel more like a chat:
 
 :::steps
-title: A trial lesson form, one screen at a time
-users | Who are the lessons for? | "My son, he's 9"
-page | Which subject? | "Math"
-pen | What should improve? | "Fractions"
+title: A demo form, one screen at a time
+users | How big is your team? | "Nine people"
+page | Which meetings? | "Sales calls"
+pen | What goes wrong? | "No next steps"
 check | Where can we reach you? | An email address
 :::
 
@@ -331,7 +331,7 @@ The limits are the hard part, especially if you've never had to think about them
 
 ### Typeform pros and cons
 
-If a form is part of how you sell, such as a quote quiz for a design studio, Typeform is worth considering. It looks good straight away, and you can test the idea for free with a handful of people.
+If a form is part of how you sell, such as a quiz that recommends a plan, Typeform is worth considering. It looks good straight away, and you can test the idea for free with a handful of people.
 
 For anything with steady traffic, it gets expensive. Tally gives you unlimited answers for nothing, and Typeform's 1,000 cost $79 a month.
 
@@ -401,7 +401,7 @@ If two or three of you share the forms today, you'd lose that by moving. Fillout
 - **Pricing:** Free for 30 submissions a month; Pro at $49/month and Business at $124/month, paid yearly
 - **What stands out:** the form can double as a web page
 
-A Google Form gives you a title, a description, and then the questions begin. With [Paperform](https://paperform.co/), you can put text and pictures wherever you want them. A tutoring center could show a photo of a lesson, explain how it works, list the prices, and only then ask about the child.
+A Google Form gives you a title, a description, and then the questions begin. With [Paperform](https://paperform.co/), you can put text and pictures wherever you want them. The notetaker company could show a sample summary, explain how it works, list the prices, and only then ask about the team.
 
 It can finish the job too. Bookings and payments work on the free plan, so someone could read, choose a time and pay on the same page. Payments go through Stripe, PayPal, Braintree or Square, and Paperform doesn't add its own fee. Longer contracts can be signed through Papersign, its e-signature tool.
 
@@ -409,7 +409,7 @@ A few things wait until you pay. Formulas that work out a price and emails to th
 
 ### Paperform pros and cons
 
-Paperform makes sense when you'd otherwise build a small landing page and then link it to a form. A workshop, a rental or a service with a few options would all work well.
+Paperform makes sense when you'd otherwise build a small landing page and then link it to a form. A paid workshop, a setup package or a service with a few options would all work well.
 
 For a simple contact form, you'd be paying for design you don't need. Its first paid plan costs $49 a month, more than three times Fillout's.
 
@@ -478,12 +478,12 @@ Some people use Google Forms mainly for surveys and find that one chart per ques
 That sorting is the most useful part if you ask open questions. Reading 30 comments takes a while, and it's easy to remember only the angriest one. A summary by theme shows what came up most:
 
 :::board
-title: What 30 parents wrote about, by theme
+title: What 30 customers wrote about, by theme
 columns: Theme | Mentioned by | Mood
-Lesson times | 14 of 30 | -Unhappy
-Tutors | 9 of 30 | +Happy
-Progress reports | 7 of 30 | ~Mixed
-pop: chart | Start with lesson times | It came up most, and parents are unhappy
+Speaker names | 14 of 30 | -Unhappy
+Summaries | 9 of 30 | +Happy
+Search | 7 of 30 | ~Mixed
+pop: chart | Start with speaker names | It came up most, and customers are unhappy
 :::
 
 You can send a survey by link, email, text message or QR code, or place it on your website. If you need opinions from people who aren't your customers, you can also buy answers from a research panel.

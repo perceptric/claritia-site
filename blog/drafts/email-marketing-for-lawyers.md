@@ -10,7 +10,7 @@ A woman fills in your contact form at eleven at night, sitting in her car in the
 
 A minute later your automatic reply arrives. The subject line is "About your divorce inquiry." It arrives on her phone, and on the tablet in the kitchen that the whole family uses.
 
-Nobody at the firm did anything careless that night. Somebody set up a friendly auto-reply two years ago and never thought about kitchens. But that's why email for a law firm can't be borrowed from a guide for shoe shops. The people who write to you are often in the worst month of their lives, they may not have told anyone, and there are professional rules on top.
+Nobody at the firm did anything careless that night. Somebody set up a friendly auto-reply two years ago and never thought about kitchens. But that's why a law firm can't borrow its emails from a guide for software companies. The people who write to you are often in the worst month of their lives, they may not have told anyone, and there are professional rules on top.
 
 Done carefully, though, it's a small job with a lot of good in it. There are really only six emails: a first reply, two notes for when you can't reach someone, a way to say no, a letter to past clients, and a line to the people who send you work. We've written them all out, in the order you'd need them.
 
@@ -223,12 +223,12 @@ No logo and no columns. You've had coffee with this man. And check your rules on
 
 ## What to Keep Out of All of Them
 
-Anything about a client's matter. Taking the name off isn't enough. In a small town, "a recent case about a bakery lease" is a name.
+Anything about a client's matter. Taking the name off isn't enough. In a small industry, "a recent case about a payroll app and its former co-founder" is a name.
 
 The emails themselves are easy to watch. The places people forget are around the edges:
 
 - **List names.** "Divorce inquiries 2026" looks private until it turns up in an export that goes to a designer. Call it "Spring letter."
-- **AI tools.** Ask for "a letter about when to update a will" and leave out the story that made you think of it. That goes for every tool, ours included.
+- **AI tools.** Ask for "a letter about when to update a will" and leave out the story that made you think of it. That goes for every tool, Claritia included.
 - **Sorting people by their problems.** Let them tick the topics they'd like to hear about. Then your list says what they're interested in, and nothing about what happened to them.
 
 Before you send anything, picture it open on that tablet in the kitchen.
@@ -255,7 +255,7 @@ For Whitlow & Baines, that makes a year of four: wills in January, a question cl
 
 If the letter is all you want, don't spend much. [EmailOctopus](https://emailoctopus.com/pricing) is free for up to 2,500 people, with its own branding on your emails, and [MailerLite](https://www.mailerlite.com/pricing) is $33 a month for 2,500. We read both prices on December 22, 2026.
 
-[Claritia](/solutions/legal) is our product, and the plan you'd need is $59 a month. What you'd pay the extra for is the form, the first reply and the approval step. You describe the form in a sentence and it builds it, it drafts the reply and the quarterly letter, and it can write a LinkedIn post on the same topic.
+[Claritia](/solutions/legal) is an AI marketing platform, and the plan you'd need is $59 a month. What you'd pay the extra for is the form, the first reply and the approval step. You describe the form in a sentence and it builds it, it drafts the reply and the quarterly letter, and it can write a LinkedIn post on the same topic.
 
 The approval is the bit lawyers tend to care about. Somebody at your firm answers for every public word, and with a shared login a draft can go out before that person has seen it. In Claritia nothing goes out until a workspace owner says yes, so make that person the owner. They see the subject, the list and the time all together:
 

@@ -34,7 +34,7 @@ You need a Google account, a short plan for the form and somewhere to keep the a
 
 Spend five minutes on the list. AI writes questions well, but it can't tell which answers you'll use, so it may add more than you need.
 
-Here is an example that runs through this guide, with illustrative details. You and a business partner run half-day workshops for product teams, and you need a sign-up form with three sessions to choose from. Before you open any tool, write down each question and what its answer is for:
+Here is an example that runs through this guide, with illustrative details. You do the marketing for a product roadmap app, the company runs half-day workshops for product teams, and you need a sign-up form with three sessions to choose from. Before you open any tool, write down each question and what its answer is for:
 
 :::board
 title: Plan for the workshop sign-up form
@@ -62,7 +62,7 @@ Your Google plan and your audience decide this:
 
 For internal surveys, class quizzes and team polls, Gemini or an add-on is enough. For forms that customers see, an AI form builder gives you more control over how the form looks, who sees which question and what happens after someone submits.
 
-The workshop company needs both. The sign-up form is often a customer's first contact, so it goes in an AI form builder. The feedback survey after each workshop can stay in Google Forms.
+The roadmap company needs both. The sign-up form is often a customer's first contact, so it goes in an AI form builder. The feedback survey after each workshop can stay in Google Forms.
 
 ## Step 2: Write a prompt for an AI form builder
 
@@ -206,7 +206,7 @@ In Google Forms, the sheet link appears at the top of the **Responses** tab:
 
 [![Google Forms Responses tab with a response count, a Link to Sheets button and the Accepting responses toggle](/assets/blog/vendor/google-forms-link-to-sheets-01.webp)](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html)
 
-Once people sign up, the sheet becomes your working list. The workshop company reads its lunch order straight from the last column:
+Once people sign up, the sheet becomes your working list. The roadmap company reads its lunch order straight from the last column:
 
 :::board
 title: Workshop sign-ups in Google Sheets
@@ -264,7 +264,7 @@ The second problem is the costly one, because the old version is gone. To try Ge
 
 Google Forms with Gemini makes a true Google Form. The other four make their own forms and send the answers to Google Sheets.
 
-We read the prices for Fillout, Tally and Jotform on December 22, 2026, and our own on December 29:
+We read the prices for Fillout, Tally and Jotform on December 22, 2026, and Claritia's on December 29:
 
 | Tool | Free plan | Paid plans start at, billed yearly | Google Sheets |
 |---|---|---|---|
@@ -286,11 +286,11 @@ Beyond the AI draft, you can show questions based on earlier answers, share the 
 
 ### 2. Claritia
 
-[Claritia](/) is an agentic marketing platform that covers email, social posts, forms and campaigns. It's our product. It builds a form from a sentence or from one of 1,000 templates, and each answer can start a follow-up email workflow. Emails are drafted in your brand's voice, and nothing is sent until you approve it.
+[Claritia](/) is an agentic marketing platform that covers email, social posts, forms and campaigns. It builds a form from a sentence or from one of 1,000 templates, and each answer can start a follow-up email workflow. Emails are drafted in your brand's voice, and nothing is sent until you approve it.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-This is the builder at work on a sign-up form for a coffee tasting:
+This is the builder at work, with a form made from one sentence and then changed with a second one:
 
 ![Claritia building a coffee tasting sign-up form from a one-sentence request, with a follow-up request to add a phone number](/assets/blog/ui/ui-forms-build.webp)
 
@@ -380,10 +380,10 @@ AI gives you a first draft in seconds. The plan before it and the test after it 
 Then decide what people receive after they submit. A thank-you screen can carry a button to your booking page, and a follow-up email can confirm the details. For Ines, that email could read like this:
 
 :::email
-from: Your workshop company
+from: Your roadmap app
 subject: Your seat at the midday workshop is saved
 Hi Ines, your seat at the midday session is confirmed, and your lunch will be free of nuts.
-Bring a laptop and one product question you'd like to work on. We'll send the room and directions two days before.
+Bring a laptop and one roadmap question you'd like to work on. We'll send the room and directions two days before.
 button: See the agenda
 pop: form | Written from her answers | Midday session, no nuts
 :::

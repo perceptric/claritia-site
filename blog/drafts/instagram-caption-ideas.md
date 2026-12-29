@@ -1,450 +1,450 @@
 ---
 title: 150 Instagram Caption Ideas by Business Type (2027)
-description: 150 Instagram caption ideas to copy and paste, for cafés, salons, gyms, shops, trades and ten more kinds of business, plus how to make each one yours.
+description: 150 Instagram caption ideas to copy and paste for SaaS and tech companies, from AI apps and developer tools to hardware, plus how to make each one yours.
 category: Social
 kind: social
 date: 2027-08-21
 ---
 
-"Table six got engaged. He'd left the ring in the car."
+"We've deleted the button. Nine people will miss it. We've written to all nine."
 
-That's a caption. It goes under a photo of an empty table with two glasses on it, and you'd stop and read it, wouldn't you? You'd want to know if he went back for the ring. (He did. She'd already said yes.)
+That's a caption. It goes under a screenshot of a very tidy settings page, and you'd stop and read it, wouldn't you? You'd want to know what the button did, and what the nine people said.
 
-Now put "Love is in the air tonight!" under the same photo. Nothing wrong with it, and nobody would stop.
+Now put "Exciting updates to our settings page!" under the same screenshot. Nothing is wrong with it, and nobody would stop.
 
-The restaurant is invented, but the difference isn't. A caption works when it tells you something the picture can't. So the 150 below were written that way, with a small fact, a question or a bit of news in each. There are ten for each of 15 kinds of business, and you can copy them as they are.
+The button is invented, but the difference isn't. A caption works when it tells you something the picture can't. So the 150 below were written that way, with a small fact, a question or a bit of news in each. There are ten for each of 15 kinds of software and tech company, and you can copy them as they are.
 
 Anything in [square brackets] is for you to fill in. In every group the short ones come first and the longest one comes last, so if you only want five words, look near the top.
 
 ## Find Your Business
 
-| Kind of business | Captions |
+| Kind of company | Captions |
 |---|---|
-| Coffee shops | 1 to 10 |
-| Restaurants | 11 to 20 |
-| Bakeries and cake makers | 21 to 30 |
-| Hair salons and barbers | 31 to 40 |
-| Nails, skin and beauty | 41 to 50 |
-| Gyms, yoga and fitness | 51 to 60 |
-| Clothing boutiques | 61 to 70 |
-| Jewelry and handmade goods | 71 to 80 |
-| Florists and plant shops | 81 to 90 |
-| Pet groomers, sitters and shops | 91 to 100 |
-| Photographers | 101 to 110 |
-| Real estate agents | 111 to 120 |
-| Builders, cleaners and home services | 121 to 130 |
-| Hotels and vacation rentals | 131 to 140 |
-| Coaches, consultants and tutors | 141 to 150 |
+| Project and productivity apps | 1 to 10 |
+| Developer tools and APIs | 11 to 20 |
+| Design and video tools | 21 to 30 |
+| AI tools | 31 to 40 |
+| Analytics and data tools | 41 to 50 |
+| Finance, invoicing and payroll software | 51 to 60 |
+| Help desk and support software | 61 to 70 |
+| Security and password tools | 71 to 80 |
+| HR and hiring software | 81 to 90 |
+| CRM and sales tools | 91 to 100 |
+| Hosting and infrastructure companies | 101 to 110 |
+| Online learning platforms | 111 to 120 |
+| Hardware startups | 121 to 130 |
+| Software for online stores | 131 to 140 |
+| Founders, consultants and agencies | 141 to 150 |
 
-If yours isn't there, look at the one that sells in the same way as you do. A dentist can borrow from the salons. A museum can do a lot with the hotels.
+If yours isn't there, look at the one that sells in the same way as you do. A calendar app can borrow from the productivity group. A maps API can do a lot with the hosting companies.
 
-## Coffee Shop Instagram Captions
+## Captions for Project and Productivity Apps
 
-These go with a cup, a counter, or steam in the morning light. Your regulars are the interesting part, so let them into the caption.
+Your screenshots will look like everyone else's, because a task list is a task list. Write about the day around it: the meeting that got canceled, or the Friday that ended on time.
 
-**1.** Decaf is a personal choice and we respect it.
+**1.** This meeting is now a comment.
 
-**2.** Your usual, or are we being brave today?
+**2.** Your to-do list called. It wants fewer things on it.
 
-**3.** The window seat is free. This won't last.
+**3.** Drag, drop, done. Then a walk.
 
-**4.** You don't have to talk to anyone before the first sip. House rule.
+**4.** What's been on your list since [January]? We won't tell anyone.
 
-**5.** Oat, whole, almond, soy. Tell us yours and we'll guess your job.
+**5.** Dark mode is here. You can stop writing to us about it. (Please keep writing to us.)
 
-**6.** We open at [6:30]. The person outside at 6:24 knows who she is, and we love her.
+**6.** Recurring tasks can now skip [weekends]. So can you.
 
-**7.** New beans from [Guatemala] in the grinder today. They taste like [cherries and a bit of cocoa]. Ask for the [filter] if you want to meet them properly.
+**7.** Try this on Monday: before you open your inbox, write down the one thing that has to be finished by Friday. Put everything else under it.
 
-**8.** If your coffee at home tastes bitter, grind it a little coarser before you blame the beans. If it's sour, go finer. That's most of what we know, for free.
+**8.** Which are you: one long list, or [eleven] boards with color codes? Our team is split, and it's getting personal.
 
-**9.** Four laptops, two first dates and one man reading the same page for an hour. A good Tuesday.
+**9.** You can now turn an email into a task without leaving your inbox. It's on every plan, and it's in the [Settings] menu under [Integrations].
 
-**10.** A customer asked if she could pay for the next person's coffee. The next person paid for the one after. It went on for [eleven] cups, and it stopped at someone who'd only come in to use the bathroom. He bought a muffin. We think that counts.
+**10.** A customer told us she'd canceled her team's Monday status meeting, because everyone could already see the board. We asked what they do with the hour now. She said they still meet, but they talk about [the weekend] and nobody shares a screen.
 
-## Restaurant Instagram Captions
+## Captions for Developer Tools and APIs
 
-Take the picture close and in daylight if you can. Then write about the evening, the kitchen or the one dish. "Delicious" isn't needed, because we can see it.
+Developers can tell when a caption was written by someone who has never read the docs. Be exact, show real code in the picture, and let the joke come second.
 
-**11.** Get the fries. You'll only steal someone else's.
+**11.** It works on our machine. We checked yours too.
 
-**12.** The special is [short rib]. There are [14]. Then there aren't.
+**12.** Rate limits are up. Go on, then.
 
-**13.** Order for the table. Argue about the last one.
+**13.** The docs have a search bar now. It finds things.
 
-**14.** Somebody's grandmother would approve of this, and she's hard to please.
+**14.** Tabs or spaces? We support both and judge neither.
 
-**15.** We've got a table for two at [7:45] tonight. Is that you?
+**15.** Version [4.2] is out. [Nine] fixes, one new endpoint, nothing breaks.
 
-**16.** Which one's staying on the menu: the [mushroom] or the [squash]? The kitchen is split and we need a ruling.
+**16.** What's the oldest TODO in your codebase? Ours is from [2021].
 
-**17.** This sauce takes [two days]. You'll need about four minutes.
+**17.** New SDK for [Go]. Install it, paste your test key, and your first call takes about [five minutes]. The link in our bio goes straight to the quickstart.
 
-**18.** Eating alone? Take the end of the bar. Best view of the kitchen, and nobody will ask if you're waiting for someone.
+**18.** If a webhook arrives twice, your code should shrug. Save the event ID, check for it before you do anything, and you'll never bill somebody two times for one order.
 
-**19.** [Tuesdays] are quiet here, and that's why we like them. You can hear each other, the kitchen has time to show off, and you won't need to book. Come tonight.
+**19.** We're retiring [v1] of the API on [March 31]. If you're still on it, you've had an email from us with your endpoints listed. If you can't find it, message us and we'll send it again.
 
-**20.** Chef put this dish on the menu in our first week and took it off in the second, because nobody ordered it. People have been asking about it ever since. So it's back, from [Thursday], for as long as you keep your word.
+**20.** Someone opened an issue that said only, "The error message is rude." We went and read it. It was. It told people they'd sent a bad request and left them there. Now it says which field is wrong and what to send instead, and [support tickets about it] have stopped.
 
-## Bakery Instagram Captions
+## Captions for Design and Video Tools
 
-Flour on hands, a tray coming out, a cut slice. Bakeries sell out, and that's the best news you have, so use times and numbers.
+You have the best-looking product shots on this list. Tell people how something was made, or how long it took, because they can already see that it's nice.
 
-**21.** Still warm. Hurry.
+**21.** Final_v7_really_final. We've all shipped it.
 
-**22.** The corner piece. You know who you are.
+**22.** The background is gone. One click. Bye, background.
 
-**23.** Sold out by [10:40]. Sorry. Also, thank you.
+**23.** Made in [12 minutes], including the coffee.
 
-**24.** Calories? In this light?
+**24.** Yes, you can undo that. And that.
 
-**25.** Butter: [40] pounds. Regrets: none.
+**25.** Swipe for the version the client didn't pick.
 
-**26.** Do you eat the crust first or save it for last? There's a right answer.
+**26.** Which one would you stop for: the [blue] or the [orange]? We've got a bet on it.
 
-**27.** Order by [Wednesday noon] for the weekend. We'd love to say yes to Friday-night messages, but the oven's asleep.
+**27.** Captions now come in [14] languages. Upload the video, choose the ones you need, and check the names, because names are where it slips.
 
-**28.** To keep bread for more than a day, slice it and freeze it. Straight from the freezer into the toaster. Never the fridge, that's where bread goes to get old.
+**28.** A tip for screen recordings: make the window smaller before you hit record. The text gets bigger for whoever's watching on a phone.
 
-**29.** Today's cake is for a man turning [90] who told his daughter, "Nothing fancy." So it's only three layers.
+**29.** You asked for shared brand kits, so they're live today on [Team] plans. Set your colors and fonts once, and nobody has to ask which blue it is.
 
-**30.** We got the order for this cake at 9 at night. The one they'd planned had slid off a car seat and the party was at noon. We don't normally do this. But she sent a photo of the car seat, and what can you say to that? It was ready at 11:15. They sent us a photo back, and there's not one crumb in it.
+**30.** At 9 at night a customer wrote that her launch video had the wrong price in it. The launch was at 8 the next morning, and the editor who made it was on a plane. We showed her how to change the text without rendering the whole thing again. She sent us the finished file at 9:40, and then a second message to say she'd found another typo.
 
-## Hair Salon and Barber Captions
+## Captions for AI Tools
 
-People want to know two things from a hair photo: could it look like that on me, and how much trouble is it at home? Answer one of them.
+People have read a lot of big promises about AI. Show one small job, say what it gets right, and be open about what a person still has to check.
 
-**31.** "Just a trim." (It wasn't.)
+**31.** It wrote the notes. You had the conversation.
 
-**32.** New hair. Same excuse to leave the house.
+**32.** Still can't make coffee. We've asked.
 
-**33.** Yes, we can fix the bangs. No, we won't ask.
+**33.** Read [40] pages. Kept the [three] that matter.
 
-**34.** Eight weeks since the last one? We can tell. Come in.
+**34.** It'll say "I don't know" now. We're proud of that one.
 
-**35.** She asked for low maintenance. This needs [two] visits a year and a comb.
+**35.** What's the most boring part of your week? We're choosing what to build next.
 
-**36.** Bring a photo. Bring three. Even bring the one of what you don't want, that one's the most useful.
+**36.** It joins the call, takes the notes and leaves. More of us should try it.
 
-**37.** [Friday at 4:15] just came free. If your weekend has a camera in it, call us.
+**37.** Better prompts start with who's going to read the answer. "Explain this to a new customer" gets you further than "explain this."
 
-**38.** From [box-dye black] to this in [three] visits. If someone promises to do it in one, please ask about your hair afterward, not only the color.
+**38.** Your data isn't used to train our models. That's on every plan, and the [security page] in our bio says it in plain words.
 
-**39.** Try this tonight: dry the front first. It sets quickest and it's the part you'll look at in the mirror all day. The back can do what it likes.
+**39.** Things you should still check yourself: names, numbers, dates, and anything you'd be embarrassed to get wrong in front of a customer. It's good. It isn't in the room with you.
 
-**40.** He's come every [four] weeks since we opened. Same cut, same chair, same joke about how we should charge him less every year. Today he brought his grandson for his first haircut, and he held the boy's hand and told him the joke.
+**40.** We tested the new summary on one of our own meetings. It listed [four] decisions. We remembered making two. So we went back to the recording, and all four were in there, including the one where somebody had agreed to write this post.
 
-## Nail, Skin and Beauty Captions
+## Captions for Analytics and Data Tools
 
-Close-ups do well here. Say what it is, how long it takes and how long it lasts, since that's what everyone asks in the comments.
+A chart on its own gets scrolled past. Put the question it answered in the caption, or the surprise that was in it.
 
-**41.** Short nails deserve nice things too.
+**41.** The line went up. Now find out why.
 
-**42.** An hour of nobody needing you.
+**42.** Fewer dashboards. Better questions.
 
-**43.** The color is [Brick]. You're welcome.
+**43.** That spike? Somebody's test account.
 
-**44.** She came in for clear. We've all been there.
+**44.** Which number does your boss ask about first?
 
-**45.** Save this for the next time we ask "so what are we doing today?" and your mind goes blank.
+**45.** [Eleven] reports, and one of them gets opened. Keep that one.
 
-**46.** [Two] openings left this week: [Wednesday 11:00] and [Saturday 9:30]. Message us the one you want.
+**46.** Funnels now load in [two] seconds. You'll have to find another time to get tea.
 
-**47.** The secret to polish that lasts is dull. Dry nails, thin coats, gloves for the dishes.
+**47.** Before you celebrate a record week, check that it wasn't one customer, one bot or one very keen colleague.
 
-**48.** First facial? You keep your [top] on, the lights are low, and it takes [50 minutes]. You can chat or fall asleep. About half of you fall asleep.
+**48.** First time connecting your data? It's [read-only], you choose the tables, and it takes [20 minutes]. You can disconnect it whenever you like. Most people see their first chart before the call ends.
 
-**49.** Please stop picking at your gels. We've seen what's under there. If you can't come in, soak them in acetone, wait [ten] minutes, and be gentle. We'll tidy up the rest, no lecture.
+**49.** "Active users" can mean opened the app, or did something useful in it. Pick one, write it down where everyone can see it, and a good half of your arguments about numbers will go away.
 
-**50.** She'd bitten her nails for thirty years and asked if we could do anything with them. We could. This is visit number [five]. She told us she keeps pointing at things on menus.
+**50.** A founder was sure that people were leaving because of the price. We looked at the data with him. Nearly everyone who left had never finished [step three] of the setup. He didn't change the price. He took out step three.
 
-## Gym, Yoga and Fitness Captions
+## Captions for Finance, Invoicing and Payroll Software
 
-Most of the people reading your posts haven't been for a while, or have never been. Write to them. The ones who come five times a week are fine already.
+Money makes people nervous, so be calm and clear. Relief is a better subject than features.
 
-**51.** You're allowed to be bad at this.
+**51.** Paid. What a lovely word.
 
-**52.** Nobody's looking at you. We're all counting.
+**52.** Your receipts can leave the shoebox now.
 
-**53.** The hardest rep is the parking lot.
+**53.** Payday took [six] minutes. Nobody cried.
 
-**54.** You did [20 minutes]? That's a workout. Put it down.
+**54.** "Just following up on this invoice." We'll send it so you don't have to.
 
-**55.** What song gets you through the last minute? We're building a playlist and it needs help.
+**55.** What's the longest you've waited to get paid? Ours was [143] days.
 
-**56.** Can't touch your toes? Good, that's what the class is for. [Mondays at 6], mats are free.
+**56.** The quarter closes on [Friday]. Your future self would like you to start on Wednesday.
 
-**57.** New here? Come [ten minutes] early. We'll show you where everything is, and you can stand at the back with [Joan], who's lovely.
+**57.** Put the due date on the invoice as a date. "Net 30" makes people count, and people who have to count put it off.
 
-**58.** Knees hurting in a squat? Sit back onto a chair and stand up again. Do that for two weeks. If it still hurts, tell a professional before you tell the internet.
+**58.** You can now pay contractors in [38] countries from the same screen as everybody else. It's on the [Growth] plan from today.
 
-**59.** [Six] weeks ago she couldn't hang from this bar for five seconds. Today was [forty]. Her arms are shaking and she's already asking about next week.
+**59.** New hire starting on the first? Add them by the [20th] and they'll be in that month's payroll. After that it still works, but you'll be doing one payment by hand.
 
-**60.** Somebody emailed to ask if she was too old, too heavy and too out of shape to join. She'd put all three in the subject line. We wrote back with the class times. That was in [March]. This morning she held the door for a woman who looked terrified and said, "Stand by me, I'll show you."
+**60.** She runs a [four]-person software company, and she used to do the invoices on Sunday nights. She set up automatic reminders in [March]. Last week she wrote to say that a customer had paid before the first reminder went out, and could we please tell someone, because her family had stopped listening.
 
-## Clothing Boutique Captions
+## Captions for Help Desk and Support Software
 
-Put it on a person if you can. Then tell people what the photo can't: the fabric, the fit, the size it runs, the price.
+Your readers answer upset people all day. Be on their side, and give them something they can use before lunch.
 
-**61.** It has pockets.
+**61.** "Have you tried..." Yes. They have.
 
-**62.** Cute, and you can sit down in it.
+**62.** Inbox zero. Take the screenshot quickly.
 
-**63.** Runs small. Go up one, tell no one.
+**63.** Reply first. Fix second. They just want to know you saw it.
 
-**64.** This shirt has fixed three Mondays so far.
+**64.** To whoever wrote "no rush" and meant it: thank you.
 
-**65.** Sizes [XS to 3X], [$68], and it doesn't need ironing. We'll pause while you read that again.
+**65.** What's the kindest thing a customer has written to you? We could use a few of those.
 
-**66.** One dress, three ways: with sneakers, with boots, and with the shoes you bought for that wedding. Which is you?
+**66.** Saved replies now fill in the customer's name and plan. The nice bit in the middle is still up to you.
 
-**67.** Only the [medium] is left in green. If you're a medium who's been thinking about it since Tuesday, this is your sign.
+**67.** Read your last [20] tickets and count how many ask the same thing. Then write one help article with that question as the title, in the customer's words.
 
-**68.** [Dana] is 5'3" and wearing a small. [Ruth] is 5'10" and wearing a large. Same pants. We thought you'd want to see both.
+**68.** Moving from a shared inbox? We'll bring over your old conversations, it takes about [a day], and nobody has to stop answering while it happens.
 
-**69.** Wash wool less than you think. Hang it by an open window overnight and it'll usually come back to life. Your sweater will last years longer and so will your Sunday.
+**69.** "We're looking into it" is fine once. The second time, say what you've checked, what you're checking now and when they'll hear from you again. People can wait a long time if they know what they're waiting for.
 
-**70.** She'd tried on [eleven] things and was getting quiet, the way you do. Then she came out in this one and didn't look at the mirror. She looked at her friend. We've been doing this long enough to know what that means, so we just started looking for a bag.
+**70.** A customer wrote in all capitals. The agent answered the question, and added that she hoped his day got better. He wrote back in lower case. He'd been trying to log in for [an hour] before a demo. He got in, the demo went well, and now he signs every ticket with a weather report.
 
-## Jewelry and Handmade Goods Captions
+## Captions for Security and Password Tools
 
-Your customers can buy a cheaper one anywhere. What they can't get there is you making it. Show the bench, the mess and the hours.
+Fear is easy to sell and people are tired of it. Be the calm one who tells them what to do next.
 
-**71.** Made by one person, at one table, with one bad lamp.
+**71.** Your dog's name is not a password. Even with a 1.
 
-**72.** No two are the same. We've tried.
+**72.** Locked. Checked. Go to bed.
 
-**73.** This took [nine] hours. The first two didn't work.
+**73.** "Password123!" We see you.
 
-**74.** Yes, that's a fingerprint. We left it in.
+**74.** The best security alert is the one you didn't get.
 
-**75.** Small enough to mail. Nice enough to keep.
+**75.** How many people still have the login to your old [Twitter] account? Take a guess, then check.
 
-**76.** What should we make next: something for the [kitchen] or something for the [desk]?
+**76.** Passkeys are here. It's your fingerprint or your face, and nothing to remember.
 
-**77.** There are [seven] of these. When they're gone we'll make something else, because we get bored too.
+**77.** When somebody leaves the company, remove their logins the same day. Make the list now, while everybody's still here and friends.
 
-**78.** Take your rings off to do the dishes. Soap leaves a film that makes any stone look tired. A soft toothbrush and warm water will wake it up.
+**78.** An "urgent" email from your CEO asking for gift cards isn't from your CEO. Call them. They'll enjoy it.
 
-**79.** Last day to order for [Mother's Day] is [May 3]. After that we can still make it, but we can't make the mail go faster.
+**79.** We've finished our [SOC 2 Type II] audit. If your customers send you long security questionnaires, the report is ready to share, and you can ask for it through the link in our bio.
 
-**80.** He sent us a drawing on the back of a receipt and said, "She liked one like this when we were 22, and we couldn't afford it." We made it a little bigger than the drawing. He's giving it to her on [Saturday]. If you know him, say nothing.
+**80.** We ran a pretend phishing test on ourselves. [Three] people clicked. One of them was the person who wrote the test. She says the subject line was very good, and she's right, so we've put it in the training.
 
-## Florist and Plant Shop Captions
+## Captions for HR and Hiring Software
 
-Everyone's flowers look good. Tell people what they're called, what they cost, how long they'll last, or who they were for.
+Write for the person who does hiring, onboarding and birthdays, often on top of another job.
 
-**81.** No reason. That's the best reason.
+**81.** First days should have a laptop in them.
 
-**82.** Smells better than your phone does. Trust us.
+**82.** Time off: approved. Go.
 
-**83.** The [peonies] are here. That's the whole post.
+**83.** "We'll be in touch." So be in touch.
 
-**84.** "Something that's hard to kill, please." We hear you. It's this one.
+**84.** Nobody has ever missed the spreadsheet.
 
-**85.** Buy yourself the flowers. You know what you like.
+**85.** What did your first boss get right? We're collecting the good ones.
 
-**86.** What was the last plant you lost? This is a safe place.
+**86.** Put the salary in the job ad. You'll get fewer emails and better ones.
 
-**87.** [$25] gets you this much. Tell us the colors you like and we'll do the rest.
+**87.** New today: offer letters people can sign on their phone. Our quickest so far took [four] minutes, from a train.
 
-**88.** If the leaves are yellow, it's probably too much water, not too little. Put a finger in the soil. If it's damp, walk away.
+**88.** Before a new person starts, send them three things: who they'll meet on day one, what time to show up, and what they'll be doing by Friday. That's most of what they're worrying about.
 
-**89.** To make a bouquet last: cut an inch off the stems, use a clean vase, change the water every other day, and keep it away from the fruit bowl. The fruit bowl is what gets them.
+**89.** We're hiring a [product designer]. It's [remote], it pays [$110,000 to $130,000], and there are [three] interviews and no homework. If you know somebody who's quietly looking, send them this.
 
-**90.** A man called and asked for "whatever says sorry, but isn't too much, because it wasn't that bad." We talked for a while. We settled on [ranunculus]. Then he called back and said, "Maybe a bit bigger."
+**90.** On her first day, the welcome message came from someone who'd joined [two weeks] before her. He'd written down everything he wished he'd known, including which channel is only for pictures of cats. We've added it to the template. The cats stayed in.
 
-## Pet Business Captions
+## Captions for CRM and Sales Tools
 
-You have the easiest photos on this list. Write as little as possible, or let the dog do it.
+Salespeople scroll between calls. Give them a line they can use, or a feeling they'll recognize.
 
-**91.** Employee of the month. Again.
+**91.** "Circling back." We've all been the circle.
 
-**92.** He was promised a walk. This was a bath.
+**92.** The deal closed. Ring something.
 
-**93.** Before: a cloud. After: a dog.
+**93.** A "no" today beats a "maybe" until June.
 
-**94.** Name: [Otto]. Weight: [9] pounds. Attitude: more.
+**94.** Your pipeline isn't full. It's just old.
 
-**95.** Who's in charge at your house? Photos, please.
+**95.** What's the best first question on a sales call? Wrong answers welcome.
 
-**96.** She didn't like us at 9. By 9:40 she was asleep on [Kim]'s foot.
+**96.** Call notes now save themselves to the right contact. You can stop typing while people talk.
 
-**97.** Going away for [Thanksgiving]? We've got [four] spots left, and they'll be gone by the first of the month.
+**97.** [Demo days] are back. We've got [four] spots left on [Thursday], 30 minutes each, and you'll see it with your own data.
 
-**98.** Your dog's nails should be quiet on a hard floor. If you can hear tapping in the kitchen, it's time.
+**98.** If a deal has been quiet for three weeks, ask one thing they can answer from a phone: "Is this still a problem you want to fix this quarter?"
 
-**99.** We always do the face last. By then they've worked out that nothing terrible is going to happen, and we get to see it.
+**99.** Clean your CRM on a Friday afternoon. Sort by last activity, close whatever hasn't moved in [90 days], and leave a note saying why. Monday's forecast will be smaller, and you'll believe it.
 
-**100.** When he came to us he hid behind the dryer. We didn't go after him. We sat on the floor and read the shampoo bottle out loud for [fifteen minutes]. This is visit [six]. He walked in by himself, sat down on the table mat, and looked at us as if we were late.
+**100.** He lost the deal in [spring] and sent a short note to say thanks, with no pitch in it. In [September] the same buyer started at a new company. She still had the email. She forwarded it to her new boss and wrote, "Let's talk to this one first."
 
-## Photographer Captions
+## Captions for Hosting and Infrastructure Companies
 
-People are about to spend money on something they can't see yet, and they hate having their picture taken. Calm them down.
+People only think about you when something breaks. Use the quiet weeks to show who's keeping it quiet, and be straight with them on the bad days.
 
-**101.** Nobody's ready. That's usually the good one.
+**101.** Boring is the product.
 
-**102.** The one between the ones they posed for.
+**102.** Nothing happened last night. You're welcome.
 
-**103.** "We're so awkward in photos." Exhibit A.
+**103.** Not on a Friday. Never on a Friday.
 
-**104.** Rain at [2:00]. This was [2:20].
+**104.** New region: [Frankfurt]. Hallo.
 
-**105.** What to wear: something you've already sat down in.
+**105.** When did you last test your backup? Not make it. Test it.
 
-**106.** You don't have to know what to do with your hands. That's what I'm for.
+**106.** [Three] pages, [one] pager, [zero] hours of sleep. Be nice to whoever's on call.
 
-**107.** [Three] fall weekends left. If the leaves are the point, those are the weekends.
+**107.** Your site should be up when you're on TV. Tell us [a day] before a big launch and we'll keep an eye on it with you.
 
-**108.** Phone tip: wipe the lens. Then step closer. Then take it again without telling them.
+**108.** Prices for [storage] go down on [May 1]. You don't have to do anything. Your next bill will just be smaller.
 
-**109.** [40] minutes, [one] toddler, [zero] minutes of sitting still. We chased him around a field and you'd never know. Well, you might.
+**109.** We were down for [22 minutes] this morning, and that's on us. A change to our [network settings] went out to every region at once, when it should have gone to one. It's fixed, and the full write-up is linked in our bio.
 
-**110.** I asked them to walk away from me and talk about what they'd have for dinner. It's an old trick, people forget about the camera. I couldn't hear what he said. But this is her face when he said it, and it's going to be on their wall for the next fifty years.
+**110.** A game studio told us they expected [2,000] players on launch day. By lunch they had [31,000]. Their whole team was on a call with ours, watching one graph. Nobody said anything for a while. Then somebody's kid walked in and asked if the game was working, and it was.
 
-## Real Estate Agent Captions
+## Captions for Online Learning Platforms
 
-Skip "stunning." Tell people one thing about living there that isn't in the listing.
+Most people who sign up mean to finish and don't. Write to the ones who've stopped, and make it easy to start again.
 
-**111.** Yes, that's the actual light.
+**111.** Lesson one is [four] minutes. You've got four minutes.
 
-**112.** The kitchen where everybody ends up.
+**112.** Nobody's grading this.
 
-**113.** Three bedrooms, one bath, zero neighbors behind you.
+**113.** Start again. It still counts.
 
-**114.** You could walk to [the bakery] in your slippers. I've timed it: [four] minutes.
+**114.** You don't need a new notebook. (Buy the notebook.)
 
-**115.** Would you give up a garage for this porch? Honest answers only.
+**115.** What did you try to learn this year and quietly drop? You're among friends.
 
-**116.** Open house [Sunday, 1 to 3], at [address]. Park on [Elm], bring your most critical friend.
+**116.** Watching isn't practicing. Pause the video and write the query yourself.
 
-**117.** [$20,000] over asking isn't always the winning offer. Last week a lower one won, because they could move when the sellers needed them to.
+**117.** New course: [SQL for marketers]. [Six] short lessons, and by the end you can pull your own numbers without asking anyone.
 
-**118.** Before you fall for a house, stand in the front yard at [5:30 on a weekday]. You'll learn more about the street than I could ever tell you.
+**118.** Our next live session is [Tuesday at noon], and it's free. Bring a real spreadsheet and we'll fix it together on screen.
 
-**119.** First-time buyers: get your loan pre-approval before you look at houses, not after. It isn't romantic. It's just very sad to find the one and not be able to make an offer on it.
+**119.** Stuck for more than [20 minutes]? Write down what you expected to happen and what happened. Half the time you'll see it as you type. The other half, you've just written a very good question.
 
-**120.** They raised [four] kids here. On the last day they asked if they could take the piece of door frame with the heights on it. The buyers said of course. Then they asked for a picture of it first, so they could start their own at the same spot.
+**120.** He started the Python course in [January], stopped in February, and came back in [June] with a message that said, "Is it embarrassing to start over?" We told him most people do. On [Friday] he sent us a script that renames [900] files at his job. It's eleven lines long, and he's shown it to everyone.
 
-## Home Service Captions
+## Captions for Hardware Startups
 
-For builders, cleaners, plumbers, painters and everyone who works in other people's homes. Show the finished job, and also the part that'll be hidden behind the wall.
+You make something people can hold, so show the bench, the bad prototypes and the box. Give the size and the price, because a photo can't.
 
-**121.** You'll never see this part. We did it properly anyway.
+**121.** It has a real off switch.
 
-**122.** "While you're here..." The four most expensive words we know.
+**122.** USB-C. Obviously.
 
-**123.** Left it cleaner than we found it. Checked twice.
+**123.** Prototype [14]. We don't talk about 13.
 
-**124.** The last guy used tape.
+**124.** The box opens without scissors.
 
-**125.** What's the job you've been walking past since [January]?
+**125.** Small enough for a coat pocket. We bought several coats to check.
 
-**126.** We'll be on [Oak Street] all [Thursday]. If you're nearby and want a quote, wave.
+**126.** What's the one cable you can never find? Asking for our next product.
 
-**127.** Know where your water shut-off is? Go and look now. The day you need it, there won't be time to look.
+**127.** [$89] gets you the keyboard, the cable and two spare keys. Tell us which switches you like and we'll do the rest.
 
-**128.** Monday: [avocado-green tiles, 1974]. Friday: this. The homeowner kept one tile. We get it.
+**128.** To make a battery last for years, try not to leave it empty for weeks at a time. If it's going in a drawer, put it away about half full.
 
-**129.** Our quote says what's included, what isn't, and what happens if we find a surprise behind the wall. There's nearly always a surprise behind the wall.
+**129.** Batch [two] ships on [October 6]. If you ordered in [August], that's you. We'll email a tracking link the day it leaves, and if your address has changed, tell us by [Friday].
 
-**130.** She said the back bedroom didn't need painting, really, nobody used it anymore. We had some paint left at the end of the job. It took an hour and a half. She's just sent us this photo. There's a sewing table in there now, and a lamp, and the radio's on.
+**130.** The first [200] units came back from the factory with a rattle. It was one screw, and it didn't affect anything. We opened all [200] boxes on the office floor and fixed them by hand, and it took [three] days. If you have one of those, there's a tiny pencil mark under the lid. That's us.
 
-## Hotel and Vacation Rental Captions
+## Captions for Software for Online Stores
 
-Anyone can photograph a bed. Tell people what the morning's like, or what's at the end of the road.
+Your customers run stores, and they're busiest when everyone else is on holiday. Plan your posts around their calendar.
 
-**131.** Checkout is at 11. We're sorry too.
+**131.** Checkout: one page. As it should be.
 
-**132.** There's no TV in this room. Nobody's asked yet.
+**132.** "Where's my order?" Answered before they ask.
 
-**133.** Bring one book. You'll finish it.
+**133.** Test your own checkout today. On your phone. With one thumb.
 
-**134.** Breakfast is until [10:30], because it's a vacation.
+**134.** The cart was abandoned. It isn't over.
 
-**135.** Lake side or mountain side? You can only have one for the first night.
+**135.** What's the strangest thing anyone's typed in your search bar?
 
-**136.** Sound on. That's [the river]. It does that all night.
+**136.** Black Friday is [nine] weeks away. We're sorry. We thought you'd want to know.
 
-**137.** [Two] nights just came free: [October 12 and 13]. That's peak leaves, and it's midweek, so it'll be you and the leaves.
+**137.** Returns can now be started by the customer, without an email. They pick a reason, print the label, and you see it all in one list.
 
-**138.** The best table in town isn't ours. It's at [the fish place by the harbor], outside, after 7. Tell them we sent you.
+**138.** Add the shipping cost before the last step. People don't mind paying it nearly as much as they mind finding out late.
 
-**139.** Our GPS directions are wrong and we've given up trying to fix them. Turn left at the red barn, whatever your phone says. If you get to the bridge, you've met the goats and gone too far.
+**139.** Our [Shopify] app now works in [six] more currencies. Your prices round the way people expect, so nobody sees [€27.43] again.
 
-**140.** They came for their honeymoon in [1987] and stayed in room [four]. They came back this week. The wallpaper's changed, the bed's changed, and he says the view of the parking lot is as good as ever. She had to explain to us that it's a joke, and then that it isn't.
+**140.** A store selling phone chargers kept getting the same return reason: "not what I expected." They read the comments. People thought it came with the cable. They put "cable not included" in the first line and a cable in the "add to cart" box. Returns went down, and now most people buy the cable.
 
-## Coach, Consultant and Tutor Captions
+## Captions for Founders, Consultants and Agencies
 
-You sell something nobody can take a picture of, so the caption carries more of it. One useful thing in each post is plenty.
+When you're the face of the company, write as yourself. One useful thing in each post is plenty, and it's fine to say what didn't work.
 
 **141.** You don't need a five-year plan. You need Thursday.
 
-**142.** Done, then good. In that order.
+**142.** Shipped. Then fixed. In that order.
 
 **143.** "I should already know this" is how most first calls start.
 
-**144.** What would you do this week if nobody was going to grade it?
+**144.** We said no to a big customer this week. It was the right size of no.
 
-**145.** I have room for [two] new people in [September]. If you've been drafting me a message since spring, just send the draft.
+**145.** What would you build if nobody was going to ask about the market?
 
-**146.** Three questions to ask before you say yes to anything: What does it cost me? Who asked? What gets dropped?
+**146.** I have room for [two] new projects in [September]. If you've been drafting me a message since spring, just send the draft.
 
-**147.** Homework fights usually start before the homework does. Ten minutes and a snack first. I've seen it save whole evenings.
+**147.** Three questions to ask before you build anything: Who asked for it? What do they do today without it? What are we going to drop?
 
-**148.** She raised her prices by [15%] and lost [one] client. It was the one who called on Sundays.
+**148.** We raised our prices by [15%] and lost [one] customer. It was the one who called on Sundays.
 
 **149.** A first call with me is [30 minutes] and it's free. You talk for most of it. At the end I'll tell you if I can help, and if I can't, I'll tell you who could.
 
-**150.** He came to me for help with a presentation. We practiced the opening [nine] times. On the ninth, he stopped halfway and said, "I don't think I want this job." We sat there for a bit. Then we used the rest of the hour to work out which one he did want, and that turned out to be the presentation he should've been writing.
+**150.** He came to me for help with his pitch deck. We practiced the opening [nine] times. On the ninth, he stopped halfway and said, "I don't think this is the product." We sat there for a bit. Then we used the rest of the hour to talk about the small internal tool he kept mentioning, and that turned out to be the pitch he should've been writing.
 
 ## How to Make a Caption Yours
 
-A few of those are stories, and stories need to be true. If you've never had a man on the phone asking for a not-too-big apology, don't borrow him. Use the shape and tell your own: someone asked for something, you did it, and here's the small thing that happened after.
+A few of those are stories, and stories need to be true. If you've never had a customer who signs his tickets with a weather report, don't borrow him. Use the shape and tell your own: someone asked for something, you did it, and here's the small thing that happened after.
 
 For the rest, three changes will do it.
 
-**Swap in your own detail.** "The special is short rib" becomes your dish and your number. If you post a true number, people learn to believe the next one.
+**Swap in your own detail.** "Version 4.2 is out" becomes your release and your number of fixes. If you post a true number, people learn to believe the next one.
 
 **Read it out loud.** If you'd feel silly saying it to a customer, change the words until you don't.
 
-**Say what to do next, if there's something to do.** "Message us," "book on the link in our bio," "come before six." One is enough. Plenty of captions don't need any, and it's a relief when they don't.
+**Say what to do next, if there's something to do.** "Message us," "book a demo with the link in our bio," "sign up before Friday." One is enough. Plenty of captions don't need any, and it's a relief when they don't.
 
-Here's how that looks for a dentist, borrowing number 48 from the beauty group:
+Here's how that looks for a payroll tool, borrowing number 48 from the analytics group:
 
-| The original | The dentist's version |
+| The original | The payroll version |
 |---|---|
-| First facial? You keep your top on, the lights are low, and it takes 50 minutes. You can chat or fall asleep. | First visit in ten years? It takes 40 minutes, we look before we touch anything, and nobody's going to tell you off. Raise a hand and we stop. |
+| First time connecting your data? It's read-only, you choose the tables, and it takes 20 minutes. You can disconnect it whenever you like. | Switching payroll in the middle of the year? It takes 40 minutes, we bring over what you've already paid, and you check every number before anyone gets a cent. Your old system stays on until you're sure. |
 
-It has the same three parts, which are what happens, how long it takes, and what you're secretly worried about. That works for nearly any business where people are nervous before the first visit.
+It has the same three parts, which are what happens, how long it takes, and what you're secretly worried about. That works for nearly any product where people are nervous before they start.
 
 ## How Long Should an Instagram Caption Be?
 
 You can use up to [2,200 characters](https://support.buffer.com/articles/character-limits-for-each-social-network-mNDqsEV9Nf), which is about a page of text. Few people will see it all at once, because the app hides the rest behind "more." Instagram doesn't say exactly where it cuts. Hootsuite, which makes a [caption preview tool](https://www.hootsuite.com/social-media-tools/social-media-caption-preview), puts it at around 125 characters.
 
-So the first line has to earn the tap. Look at number 30 again. It starts with "We got the order for this cake at 9 at night," and you want to know why. If it had started with "We love helping our customers celebrate," the car seat would still be hidden behind "more."
+So the first line has to earn the tap. Look at number 30 again. It starts with "At 9 at night a customer wrote that her launch video had the wrong price in it," and you want to know if she fixed it. If it had started with "We love helping our customers succeed," the wrong price would still be hidden behind "more."
 
 For the same reason, put the date and price near the start when you're selling something, and any hashtags at the end.
 
 ### Do you still need hashtags?
 
-A few at most. Instagram's advice for being found is to put [keywords and hashtags in the caption, not in the comments](https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works), because its search matches the words you use. In plain terms, if you're a florist in Tacoma, have "florist" and "Tacoma" in there somewhere. In December 2025 Instagram was [reported to have started limiting posts to five hashtags](https://postnext.io/blog/instagram-hashtag-limit/), down from 30. We'd pick two or three that say what you do and where.
+A few at most. Instagram's advice for being found is to put [keywords and hashtags in the caption, not in the comments](https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works), because its search matches the words you use. In plain terms, if you sell invoicing software for freelancers, have "invoicing" and "freelancers" in there somewhere. In December 2025 Instagram was [reported to have started limiting posts to five hashtags](https://postnext.io/blog/instagram-hashtag-limit/), down from 30. We'd pick two or three that say what you do and who it's for.
 
-If you're working on being found by more people nearby, a good caption is only part of it. [Instagram scheduling tools](/blog/best-instagram-scheduling-tools) can help you keep going, and it's worth knowing [when your posts are likely to be seen](/blog/best-time-to-post-on-instagram).
+If you're working on being found by more people, a good caption is only part of it. [Instagram scheduling tools](/blog/best-instagram-scheduling-tools) can help you keep going, and it's worth knowing [when your posts are likely to be seen](/blog/best-time-to-post-on-instagram).
 
 ## Write Captions Like These in Claritia
 
-[Claritia](/platform/social) is our product. It reads your website to learn how you talk, and then you tell it what happened in a sentence: "Cake slid off a car seat, we made a new one overnight, ready at 11:15." It writes the Instagram caption, and if you like, a version for Facebook, LinkedIn and X. You edit it, and it goes out only after you approve it.
+[Claritia](/platform/social) is an AI marketing platform that covers social posts as well as email and forms. It reads your website to learn how you talk, and then you tell it what happened in a sentence: "Customer found a wrong price in her launch video at 9 at night, fixed by 9:40." It writes the Instagram caption, and if you like, a version for Facebook, LinkedIn and X. You edit it, and it goes out only after you approve it.
 
-It won't have anything to say if you don't tell it what happened, and it can't take the photo. If all you're after is one caption for tonight, copy one from this page. Claritia makes sense when you're posting every week and sending emails too. It's [$59 a month](/pricing) after 14 free days, or free for one account with 100 AI credits a month, and we've compared it with others in our guide to [AI Instagram post generators](/blog/best-ai-instagram-post-generators).
+It won't have anything to say if you don't tell it what happened, and it can't take the screenshot. If all you're after is one caption for tonight, copy one from this page. Claritia makes sense when you're posting every week and sending emails too. It's [$59 a month](/pricing) after 14 free days, or free for one account with 100 AI credits a month, and we've compared it with others in our guide to [AI Instagram post generators](/blog/best-ai-instagram-post-generators).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn a sentence about your day into a caption that sounds like you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn a sentence about your product into a caption that sounds like you.
 
 ## Conclusion
 
-When you're stuck, look at the photo and ask yourself what somebody would never guess from it. How long it took. Who it was for. What went wrong ten minutes before. Write that down, and stop there.
+When you're stuck, look at the photo and ask yourself what somebody would never guess from it. It might be how long it took, who asked for it, or what went wrong ten minutes before. Write that down, and stop there.
 
-And if tonight isn't the night for it, take number 61. It has pockets. It always works.
+And if you can't think of anything today, take number 61 and post it with a photo of your support team.
 
 ## FAQ
 
@@ -462,8 +462,8 @@ If you'd use one in a text to a customer, it'll look natural. One or two is plen
 
 ### What should I write if I'm selling something?
 
-Say what it is, who it's for, the price, and how to get it. Number 87 gets most of that into two short sentences. A price in the caption saves you from answering the same comment twenty times.
+Say what it is, who it's for, the price, and how to get it. Number 127 gets most of that into two short sentences. A price in the caption saves you from answering the same comment twenty times.
 
 ### How do I come up with captions every week?
 
-Keep a note on your phone and write down the odd things customers say. Our list of [60 social media post ideas](/blog/social-media-post-ideas) will help with the photo, and by the end of the week your note will have written most of the captions.
+Keep a note on your phone and write down the odd things customers say in tickets and on calls. Our list of [60 social media post ideas](/blog/social-media-post-ideas) will help with the photo, and by the end of the week your note will have written most of the captions.

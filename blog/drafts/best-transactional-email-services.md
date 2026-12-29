@@ -84,7 +84,7 @@ If a developer looks after your app's emails and there's no newsletter, go for P
 **What could be improved:**
 - **It's the most expensive option at 50,000 emails**: You'd pay $199, and the next highest in our comparison is $66.
 - **No dedicated IP or incoming email listed**: If customers reply to your automatic emails and your app needs to read the replies, Mailgun is made for that.
-- **The free plan is limited**: 500 emails a month covers a small shop's receipts, but not a growing app.
+- **The free plan is limited**: 500 emails a month covers the receipts for a product with a few hundred customers, but not a growing app.
 
 #### Claritia pricing
 
@@ -225,7 +225,7 @@ At smaller volumes, the time you'd spend on it is worth more than the savings. R
 
 [Mailgun](https://www.mailgun.com/) is an email service for developers that pays as much attention to receiving as to sending.
 
-Think of a delivery company that tells a customer the van will come at three. She replies and asks if it could come after five. If the notice came from a no-reply address, nobody reads her answer and the driver turns up to an empty house. With Mailgun, the reply goes to your app, where you can show it to the right person or change the booking.
+Think of an app that tells a customer her yearly plan renews on Friday. She replies and asks to remove five seats first. If the notice came from a no-reply address, nobody reads her answer and she's charged for seats she doesn't want. With Mailgun, the reply goes to your app, where you can show it to the right person or change the order.
 
 It can also check that an address is real before you send to it, and you can use servers in the US or the EU from one account. If you go past your monthly emails, it keeps sending and charges for the extra.
 
@@ -382,7 +382,7 @@ The [Email API](https://www.twilio.com/en-us/products/email-api/pricing) has two
 
 ## Transactional email services compared
 
-Take a company that delivers vegetable boxes and sends about 50,000 codes, receipts and delivery notices a month. A customer has just asked about a receipt from 12 days ago. Here's what each service would cost, and whether support could find that email:
+Take a company that sells smart home sensors with an app, and sends about 50,000 codes, receipts and delivery notices a month. A customer has just asked about a receipt from 12 days ago. Here's what each service would cost, and whether support could find that email:
 
 | Service and plan | 50,000 emails | Remembers | Finds the receipt? | At your limit |
 |---|---|---|---|---|
@@ -437,7 +437,7 @@ It works for [number] minutes. If you didn't ask for it, you can ignore this ema
 The code is in the subject line so that people can read it on their lock screen without opening the email. We left out any link on purpose, since "click here to sign in" is a common trick in scam emails.
 
 :::copy Order receipt
-**Subject:** Your [shop name] receipt, order [number]
+**Subject:** Your [store name] receipt, order [number]
 
 Hi [first name],
 
@@ -451,7 +451,7 @@ Delivery: [price]
 
 If you need to change something, reply to this email before [time] and we'll help you.
 
-[Your name or shop name]
+[Your name or store name]
 :::
 
 After paying, most people want to know when the order will arrive and whether they can still change it. This receipt answers both, which should mean fewer messages for you. Make sure somebody reads the replies.

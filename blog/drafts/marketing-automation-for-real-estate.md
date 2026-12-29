@@ -84,7 +84,7 @@ Use a form on a tablet, or a QR code by the door, with three questions:
 
 The third one saves you a lot of embarrassment. Some of your visitors live across the street and have wondered about that kitchen for years. They get a thank-you and that's all. Buyers get the property information and two follow-ups. People who are thinking of selling get a different email altogether, and you'll want to read those names first.
 
-Our [open house form](/templates/real-estate-open-house) is free to start from. It comes with questions about what people thought of the home, so swap in the three above. Try it at the house and not at the office, since basements and thick walls eat phone signal, and bring paper anyway.
+This [open house form](/templates/real-estate-open-house) is free to start from. It comes with questions about what people thought of the home, so swap in the three above. Try it at the house and not at the office, since basements and thick walls eat phone signal, and bring paper anyway.
 
 ### Listing sites
 
@@ -98,7 +98,7 @@ Ask how your CRM treats someone who asks about four houses in one evening. She s
 
 With a Facebook lead ad, people fill in their details without leaving Facebook. The details then sit there until something fetches them, which is probably how you get to 38 hours. The lead was there on Wednesday night. Nobody looked until Friday.
 
-You can fix it in one of two ways. Use a CRM that connects to Facebook lead ads, as Follow Up Boss does. Or run a normal ad that links to a page with your own form. That's one more step for people, so you may get fewer of them, but each one goes straight into the ten minutes you've already built. (Claritia doesn't collect from Facebook lead ads, so with us it's the second way.)
+You can fix it in one of two ways. Use a CRM that connects to Facebook lead ads, as Follow Up Boss does. Or run a normal ad that links to a page with your own form. That's one more step for people, so you may get fewer of them, but each one goes straight into the ten minutes you've already built. (Claritia doesn't collect from Facebook lead ads, so there it's the second way.)
 
 Start the reply with what they asked for: "Here's the list of lake homes with docks." An hour ago they were looking at photos of a cousin's wedding. They may not remember you.
 
@@ -172,7 +172,7 @@ After a month, keep the log for another week and put it next to the first one. I
 
 It depends almost entirely on where your leads come from, because no tool can answer someone it never hears about.
 
-[Follow Up Boss](https://www.followupboss.com/pricing) is a CRM for real estate teams. It gathers leads from everywhere, shares them out and keeps track of the conversations. [Claritia](/solutions/real-estate) is ours. It makes the forms, pages, emails and posts that bring people to you directly, and answers them. We read its prices on December 22, 2026, and ours on December 29.
+[Follow Up Boss](https://www.followupboss.com/pricing) is a CRM for real estate teams. It gathers leads from everywhere, shares them out and keeps track of the conversations. [Claritia](/solutions/real-estate) is an AI marketing platform. It makes the forms, pages, emails and posts that bring people to you directly, and answers them. We read Follow Up Boss's prices on December 22, 2026, and Claritia's on December 29.
 
 | | Follow Up Boss | Claritia |
 |---|---|---|
@@ -183,11 +183,11 @@ It depends almost entirely on where your leads come from, because no tool can an
 | Social posts | Not mentioned | Yes |
 | Three people, billed yearly | $174 a month | $47 a month |
 
-Follow Up Boss charges by the person: $58 a month each on Grow with yearly billing, or from $69 without. Ours is one price for the team, $47 yearly or $59 monthly. Don't choose by that, though. They do different jobs. If most of your leads come from listing sites, we'd never see them, and a cheap tool that never sees your leads is an expensive one.
+Follow Up Boss charges by the person: $58 a month each on Grow with yearly billing, or from $69 without. Claritia is one price for the team, $47 yearly or $59 monthly. Don't choose by that, though. They do different jobs. If most of your leads come from listing sites, Claritia would never see them, and a cheap tool that never sees your leads is an expensive one.
 
 So: Follow Up Boss if your leads come from outside and there are several of you to share them. Claritia if they come from your own site, your signs and your open houses, and you'd also like help with the listing page and the posts.
 
-You can use both, at $221 a month for three people, billed yearly. There's no ready-made connection between the two, so somebody technical would have to set up a webhook. If you'd like a CRM that already connects to us, look at HubSpot or Pipedrive.
+You can use both, at $221 a month for three people, billed yearly. There's no ready-made connection between the two, so somebody technical would have to set up a webhook. If you'd like a CRM that already connects to Claritia, look at HubSpot or Pipedrive.
 
 ## Setting It Up in Claritia
 
@@ -201,7 +201,7 @@ One answer can send people two ways, which is what the open house form needs. Th
 
 ![A Claritia workflow that starts with a form, splits based on one answer, and sends an email and a Slack alert or a series of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-We don't have a CRM or a booking calendar, and we don't choose which agent gets a lead, so you'll need that daily "who's on duty." Texts go through your own Twilio account. Automatic replies to a form come from your own domain on the Pro plan, at $199 a month.
+Claritia has no CRM or booking calendar, and it doesn't choose which agent gets a lead, so you'll need that daily "who's on duty." Texts go through your own Twilio account. Automatic replies to a form come from your own domain on the Pro plan, at $199 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to make the sign-in form for your next open house, with the email that follows it.
 

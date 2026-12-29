@@ -417,7 +417,7 @@ Once a month suits most people. Active buyers can hear from you weekly, provided
 
 ### What should I send to past clients?
 
-Send things a homeowner can use, such as recent sales on their street, the name of a reliable plumber, or a reminder to clean the gutters before winter. A short note on the anniversary of moving in is a nice touch too.
+Send things a homeowner can use, such as recent sales on their street, how long homes nearby are taking to sell, or a reminder to clean the gutters before winter. A short note on the anniversary of moving in is a nice touch too.
 
 ### Can I add open house visitors to my newsletter?
 

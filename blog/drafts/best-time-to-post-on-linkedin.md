@@ -36,7 +36,7 @@ Four of these are about the afternoon, or at least let it in. Two are about the 
 
 **Metricool** says on its page that it looked at how often people post at each hour. That's a different thing from how well those posts do. If a third of the internet publishes at 10 or 11, then 10 or 11 will come out on top, and it tells you when the crowd is there.
 
-**Hootsuite's** 4 to 6 in the morning is hard to square with the others, and its own day-by-day table gives different times. We'd leave it alone. If your readers are bakers, by all means.
+**Hootsuite's** 4 to 6 in the morning is hard to square with the others, and its own day-by-day table gives different times. We'd leave it alone. If your readers are engineers on a night shift, it might be worth a try.
 
 The most interesting one is Buffer, because it ran the same study a year before. In 2025, its best times were all inside working hours, and things fell off after five. In 2026, the strongest hours were 3 to 8 p.m. It can't say why. Its guess is that people now read LinkedIn on the way home or on the sofa, once the laptop's closed.
 
@@ -82,7 +82,7 @@ Three of the studies break it down by type of business.
 
 This table is all about the late morning, and the one before it was about the late afternoon. We'd love to tell you which one is right. The honest reading is that you have two candidates, a morning one from your industry and an afternoon one from the general results, and the only people who can choose between them are your readers.
 
-Think about what your reader does at work. A finance director has a quiet hour at ten. A site manager has no quiet hours at all, and looks at LinkedIn in the van at half past four.
+Think about what your reader does at work. A finance director has a quiet hour at ten. A head of customer support has no quiet hours at all, and looks at LinkedIn on the train home at half past four.
 
 ## Pick a Time When You Can Answer
 
@@ -111,24 +111,24 @@ The time doesn't have to change. But Iconosquare's numbers are from company page
 
 You'll find plenty of advice to post at two different times and see which gets more likes. On LinkedIn we'd count something else.
 
-Take a made-up company of two people who design playgrounds. Ruth posts from her own profile twice a week. What she wants is for schools and town councils to get in touch. She keeps the same two days, Tuesday and Thursday, and posts at 9 a.m. in the first and third week and at 4 p.m. in the second and fourth. After each post has been up for a week, she writes down four things:
+Say you're one of two founders of a company that makes a chatbot for support teams. You post from your own profile twice a week, and you'd like heads of support to get in touch. Keep the same two days, Tuesday and Thursday, and post at 9 a.m. in the first and third week and at 4 p.m. in the second and fourth. After each post has been up for a week, write down four things. Your month might look like this:
 
 | | 9 a.m. (4 posts) | 4 p.m. (4 posts) |
 |---|---|---|
 | Impressions, on average | 1,240 | 1,180 |
 | Reactions, on average | 31 | 27 |
 | Comments, in total | 19 | 14 |
-| Comments from schools and councils | 3 | 7 |
+| Comments from people who run support teams | 3 | 7 |
 
-An impression is one showing of the post on somebody's screen. By the first three rows, 9 a.m. wins, though not by much. But most of its 19 comments came from other designers, who are friendly and will never buy a playground. The people she's looking for turned up at four, when school's out.
+An impression is one showing of the post on somebody's screen. By the first three rows, 9 a.m. wins, though not by much. But most of its 19 comments came from other founders, who are friendly and will never buy a chatbot. The people you're looking for turned up at four, when the day's questions had mostly been answered.
 
-So Ruth moves to 4 p.m., and she'd have missed it if she'd stopped at likes.
+So 4 p.m. is your better time, and you'd have missed that if you'd only counted likes.
 
 To do the same:
 
 - **Write down the time you post.** LinkedIn shows "3h" or "2d" on a post and no clock time, so you can't look it up later. A note on your phone is enough. If you use a scheduler, it keeps the record for you.
 - **Look at who, as well as how many.** Open the analytics under your post. LinkedIn shows the [job titles, companies, industries and locations](https://www.linkedin.com/help/linkedin/answer/a516971) of the people who saw it.
-- **Keep the posts alike.** If all the morning posts are photos of finished playgrounds and all the afternoon ones are job ads, you've tested photos.
+- **Keep the posts alike.** If all the morning posts are product videos and all the afternoon ones are job ads, you've tested videos.
 - **Do it for a month.** Eight posts are few, so if the result is close, keep whichever time suits your week.
 
 ## What If Your Readers Are in Several Countries?
@@ -150,7 +150,7 @@ To change your mind, start a new post, click the clock again and choose **View a
 
 That's all you need for one profile. If you post from a profile and a page, or to other networks as well, a separate tool saves you doing it twice. We compared eight of them in our guide to [LinkedIn post schedulers](/blog/best-linkedin-post-schedulers).
 
-One of them is ours. [Claritia](/platform/social) writes and schedules posts for LinkedIn, Instagram, Facebook and X. You give it the idea, it drafts a version for each network and suggests a time when your followers are online, and you can change that to Tuesday at 4 if you'd rather. Nothing is published until you say yes. Comments from all your accounts come into one inbox, so the half hour of answering doesn't mean four open tabs. There's a Free plan for one person and one social account. Beyond that it costs $59 a month, which is too much if one LinkedIn post a week is all you do. LinkedIn's own clock is free.
+One of them is [Claritia](/platform/social), which writes and schedules posts for LinkedIn, Instagram, Facebook and X. You give it the idea, it drafts a version for each network and suggests a time when your followers are online, and you can change that to Tuesday at 4 if you'd rather. Nothing is published until you say yes. Comments from all your accounts come into one inbox, so the half hour of answering doesn't mean four open tabs. There's a Free plan for one person and one social account. Beyond that it costs $59 a month, which is too much if one LinkedIn post a week is all you do. LinkedIn's own clock is free.
 
 ![The Claritia inbox with comments from several social accounts in one list](/assets/blog/ui/ui-social-inbox.webp)
 

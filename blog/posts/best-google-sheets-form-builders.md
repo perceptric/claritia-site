@@ -19,23 +19,23 @@ Adding a row is easy, and all eight tools in this guide can do it. They're less 
 
 It's a form tool that sends every answer to a Google Sheet by itself. You sign in with Google once and pick a sheet, and from then on each submission adds a row with one column per question.
 
-Take a farm that sells vegetable boxes. Customers fill in a form like this instead of sending a text:
+Take a hardware startup that sells sensor kits to developers. Customers fill in a form like this instead of sending an email:
 
 :::form
-title: Order your vegetable box
+title: Order your sensor kit
 text: Orders for this week close on Tuesday at noon.
 Name | Noor Haddad
 Email | noor@example.com
-Which box? | Small / *Large*
-Pickup day | *Wednesday* / Friday
-button: Order my box
+Which kit? | Small / *Large*
+Shipping day | *Wednesday* / Friday
+button: Order my kit
 :::
 
 A few seconds later, the order is in the sheet that everyone packs from:
 
 :::board
-title: Box orders
-columns: Sent | Name | Box | Pickup
+title: Kit orders
+columns: Sent | Name | Kit | Ships
 Mon 18:40 | Ben Carver | Small | #Friday
 Mon 19:05 | Rosa Lim | Large | #Wednesday
 Mon 19:22 | Noor Haddad | Large | #Wednesday
@@ -50,7 +50,7 @@ A demo will always show you a perfect row appearing in a tidy sheet. Ask about t
 
 - **Which plan has the connection, and how many answers does it take?** All eight tools here include Google Sheets for free. The free limits run from 10 answers a month to no set number, so that's where to compare.
 - **What happens when you add a question?** In some tools, a new column appears automatically. In others you match it by hand, and until you do, those answers might not reach the sheet.
-- **Can the same answer arrive twice?** Duplicates are a nuisance in a list and a real problem in a sheet you count from. One repeated row means packing a box nobody ordered.
+- **Can the same answer arrive twice?** Duplicates are a nuisance in a list and a real problem in a sheet you count from. One repeated row means packing a kit nobody ordered.
 - **Is there a safe copy if a send fails?** The tool should save the answer itself before it sends it to Google. Automatic retries and an email when something breaks are good signs.
 - **What else does the form have to do?** If customers need to pay, or should get an email back, that will narrow the list faster than anything to do with spreadsheets.
 
@@ -114,14 +114,14 @@ The same answer can go to other places too. You can post an alert in Slack, and 
 
 ![Claritia's list of integrations with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-The person who filled in the form can also get an email, which Claritia drafts and you approve once. For the farm, it would confirm the order without anyone leaving the field:
+The person who filled in the form can also get an email, which Claritia drafts and you approve once. For the sensor kits, it would confirm the order without anyone on the team having to write:
 
 :::email
-from: Your farm
-subject: Your large box is set for Wednesday
-Hi Noor, your order is in. Your large box will be ready at the farm gate on Wednesday from 3 pm to 7 pm.
+from: Your sensor kit team
+subject: Your large kit ships on Wednesday
+Hi Noor, your order is in. Your large kit leaves our office on Wednesday, and the tracking link will reach you between 3 pm and 7 pm.
 Need to change it? Reply before Tuesday at noon and we'll update your order.
-button: See what's in this week's box
+button: See what's in the kit
 :::
 
 ### Claritia pros and cons
@@ -133,7 +133,7 @@ If the sheet is all you want, you're better off with Tally or Fillout, which tak
 **Where Claritia shines:**
 - **You can change the form without fixing the sheet**: New questions get new columns by themselves, and the older rows stay as they were.
 - **Rows are easy to trace**: Each one starts with the time, the submission's ID and the name of the form.
-- **Follow-up emails can depend on the answer**: Someone who orders a small box and someone who asks about wholesale don't have to get the same message.
+- **Follow-up emails can depend on the answer**: Someone who orders a small kit and someone who asks about a bulk order don't have to get the same message.
 
 **What could be improved:**
 - **The Free plan stops at 100 submissions a month**: It also has one login and a badge on the form.
@@ -153,7 +153,7 @@ Google Sheets works on all of these [plans](/pricing), and in the 14-day trial o
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-- **Best for:** internal forms, classes and quick lists
+- **Best for:** internal forms, training sign-ups and quick lists
 - **Pricing:** Free; Google Workspace starts at $7/user a month
 - **What stands out:** the link to Google Sheets is already there
 
@@ -167,7 +167,7 @@ You also get quizzes, simple question logic and live charts, and several people 
 
 ### Google Forms pros and cons
 
-For a form that only colleagues or students will see, use this and don't look any further. The connection is the simplest of the eight, and you don't have to worry about a monthly limit.
+For a form that only colleagues will see, use this and don't look any further. The connection is the simplest of the eight, and you don't have to worry about a monthly limit.
 
 For customers, it looks a bit bare, and you can't take money. Tally costs the same and solves both.
 
@@ -274,20 +274,20 @@ Google Sheets doesn't affect the [price](https://tally.so/pricing), because it's
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-- **Best for:** stock counts, memberships and other lists with one line per person or item
+- **Best for:** stock counts, beta testers and other lists with one line per person or item
 - **Pricing:** Free plan; Bronze $34/month, or up to $99/month for Gold, billed yearly
 - **What stands out:** a form can change a row that's already in the sheet
 
 [Jotform](https://www.jotform.com/) is a form builder with a very large template library, and new answers go across to Google Sheets right away. It's in this list mainly because it can do something most of the others can't.
 
-Jotform lists ways to update existing rows from a form. If a customer changes a pickup day, you can end up with one corrected line instead of a second one you have to sort out later:
+Jotform lists ways to update existing rows from a form. If a customer changes a shipping day, you can end up with one corrected line instead of a second one you have to sort out later:
 
 :::board
 title: One customer's row, before and after a change
 columns: Column | Monday | Tuesday
 Name | Noor Haddad | Noor Haddad
-Box | Large | Large
-Pickup | Wednesday | +Friday
+Kit | Large | Large
+Ships | Wednesday | +Friday
 Rows for this customer | 1 | +Still 1
 pop: form | Changed from a form | Nobody edited the sheet by hand
 :::
@@ -296,7 +296,7 @@ It also has conditional logic, prefilled fields, translations, and one-time or r
 
 ### Jotform pros and cons
 
-Jotform suits you if the spreadsheet is something you keep up to date, like an equipment list or a member register, and not only a pile of new answers.
+Jotform suits you if the spreadsheet is something you keep up to date, like an equipment list or a list of beta testers, and not only a pile of new answers.
 
 For a simple order form, the free plan is small. With 320 orders a month you'd need Bronze, while Zoho Forms, Fillout and Tally would all take that for free.
 
@@ -337,8 +337,8 @@ title: From sheet headings to form questions
 columns: Heading in the sheet | Question in the form | Check it
 Name | Name | +Ready
 Email | Email | +Ready
-Box | Box | -Add Small and Large
-Pickup | Pickup | -Add the two days
+Kit | Kit | -Add Small and Large
+Shipping day | Shipping day | -Add the two days
 pop: pen | A quick edit | Then the form is ready to share
 :::
 
@@ -419,7 +419,7 @@ These are the [yearly prices](https://www.typeform.com/pricing), followed by the
 
 [![Zoho Forms Integrate with Google Sheets screen with new or existing spreadsheet options and a Google Drive section for attachments](/assets/blog/vendor/zoho-forms-google-sheets-01.webp)](https://help.zoho.com/portal/en/kb/forms/integrations/google-sheets/articles/google-sheets-integration)
 
-It's a practical tool in other ways too. You can make a form from a prompt, a PDF or a photo of a paper one, scan a business card into the fields, and take entries offline in the mobile app. At a market stall with no signal, that means you don't go back to pen and paper.
+It's a practical tool in other ways too. You can make a form from a prompt, a PDF or a photo of a paper one, scan a business card into the fields, and take entries offline in the mobile app. At a conference booth with no signal, that means you don't go back to pen and paper.
 
 On higher plans, an entry can go through several levels of approval. As you'd expect, it also connects closely to Zoho CRM.
 
@@ -460,7 +460,7 @@ They can all add a row, so choose by what else you need:
 - You need thousands of rows for a few dollars: **Zoho Forms**
 - Everyone who fills it in should get a follow-up email: **Claritia**
 
-Price the plan you'd really use, because volume can change the order. For a form that gets 320 answers a month, like a farm with 160 households that each order twice, it looks like this:
+Price the plan you'd really use, because volume can change the order. For a form that gets 320 answers a month, like a kit seller with 160 customers who each order twice, it looks like this:
 
 :::chart
 title: Monthly price for 320 answers sent to Google Sheets, billed yearly
@@ -478,14 +478,14 @@ Typeform Plus: 56
 
 Four of the eight would do it for nothing, so there's no reason to pay just to fill a sheet. Pay when you need something more, such as updated rows, a certain look or emails that go out by themselves.
 
-If you take orders, this form is ready to change and share:
+If you want to hear from new customers, this form is ready to change and share:
 
 :::banner picture
-title: Start from a finished order form
-text: Change the products and dates, then share the link or add it to your site.
-button: Open the custom order form
-link: /templates/ecommerce-custom-order
-show: /assets/blog/ui/tpl-ecommerce-custom-order-cover.webp
+title: Start from a finished onboarding survey
+text: Change the questions to fit your product, then share the link or add it to your site.
+button: Open the onboarding survey
+link: /templates/saas-onboarding-survey
+show: /assets/blog/ui/tpl-saas-onboarding-survey-cover.webp
 :::
 
 ## How to send form answers to Google Sheets
@@ -503,7 +503,7 @@ Look at that test row closely. It's easy to see that something arrived and miss 
 title: What to check in the test row
 columns: Look at | What you want to see | Test
 Every answer | Under its own heading | +Correct
-Pickup day | Spelled as in the form | +Correct
+Shipping day | Spelled as in the form | +Correct
 Time sent | Your local time | -Shown in UTC
 Skipped question | An empty cell | +Correct
 pop: search | One column to fix | A formula turns UTC into local time

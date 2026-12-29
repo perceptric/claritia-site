@@ -16,12 +16,12 @@ This guide compares eight survey tools on two practical questions: how many answ
 
 An online survey tool lets you write questions, share them with a link, and see the answers counted and charted in one place.
 
-The counting is what separates it from a basic form. A form gives you a list of what each person wrote. A survey tool also tells you that 62% of them chose Sunday. With 30 answers you could work that out by hand, but with 300 you wouldn't want to.
+The counting is what separates it from a basic form. A form gives you a list of what each person wrote. A survey tool also tells you that 62% of them want an offline mode. With 30 answers you could work that out by hand, but with 300 you wouldn't want to.
 
 A few terms come up on every pricing page:
 
 - **Response:** one person's set of answers. Limits are usually counted this way.
-- **Skip logic:** a rule that hides questions that don't apply. Someone who has never visited you won't be asked about the service.
+- **Skip logic:** a rule that hides questions that don't apply. Someone who has never contacted support won't be asked how it went.
 - **Rating scale:** a question answered from 1 to 5, or something similar.
 - **Export:** downloading the answers as a spreadsheet. Check that it's included, because some free plans leave it out.
 
@@ -34,7 +34,7 @@ A few terms come up on every pricing page:
 
 ## How many answers do you get for free?
 
-To compare costs, take a small cinema that wants to ask its 3,000 email subscribers eight questions about showing old films on Sunday mornings.
+To compare costs, take a small company with a note-taking app that wants to ask its 3,000 email subscribers eight questions about adding an offline mode.
 
 [A 2025 study of 4,332 surveys](https://www.questionpro.com/blog/good-survey-response-rate/) found that about 10% of people answer a typical one, so we've assumed 300 responses:
 
@@ -69,7 +69,7 @@ It includes the features a basic survey needs. You can send people to different 
 
 The design is limited. You can change the color and add a header image, but it always looks like Google Forms. If you're asking colleagues or regular customers, that rarely matters. On your own website it can look out of place.
 
-There's now a published limit of [500,000 answers per form](https://support.google.com/docs/answer/139706), which came in from September 2026. Our cinema would use less than a tenth of one percent of that.
+There's now a published limit of [500,000 answers per form](https://support.google.com/docs/answer/139706), which came in from September 2026. The 300 answers in our example are less than a tenth of one percent of that.
 
 #### Google Forms pros and cons
 
@@ -220,7 +220,7 @@ For long surveys of 30 questions, tapping through one at a time gets slow. Surve
 
 [Microsoft Forms](https://forms.office.com/) covers surveys, quizzes and polls. If your work email runs on Microsoft 365, check whether you have it before you look at anything else. You can share a survey in a Teams chat, and the results go to Excel.
 
-The type of account makes a big difference. A business or education account can collect up to five million answers on one form. A free personal account stops at [200 per form](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms), which isn't enough for the cinema's 300.
+The type of account makes a big difference. A business or education account can collect up to five million answers on one form. A free personal account stops at [200 per form](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms), which isn't enough for the 300 in our example.
 
 Microsoft suggests a workaround for the smaller limit: export the answers to Excel, clear them and keep collecting. It works, but only if you're paying attention when the form fills up.
 
@@ -292,7 +292,7 @@ If you know you'll want a spreadsheet or skip logic, Google Forms has both for f
 
 Everyone else can open a [free account](https://www.qualtrics.com/support/survey-platform/managing-your-account/trial-accounts/). It allows three active surveys, 30 questions in each, and 500 answers. That total is for the whole account and doesn't start again every month.
 
-For the cinema, it would cover one survey of 300 people comfortably. A second one of the same size would run out before the end.
+In our example, it would cover one survey of 300 people comfortably. A second one of the same size would run out before the end.
 
 It takes longer to learn than the other tools here, because it's designed for complicated studies. Allow some time to find your way around before you need the survey to go out.
 
@@ -363,11 +363,11 @@ QuestionPro is similar to SurveyMonkey and has a larger free allowance, with [20
 
 ## How many people do you need to ask?
 
-Probably fewer than you think. Suppose 300 of the cinema's 3,000 subscribers answer, and 62% would like Sunday films. If those 300 are a fair mix of everyone, the true figure is likely to be between about 57% and 67%. That's accurate enough to make the decision, and 300 more answers would only narrow it slightly.
+Probably fewer than you think. Suppose 300 of the app's 3,000 subscribers answer, and 62% would like an offline mode. If those 300 are a fair mix of everyone, the true figure is likely to be between about 57% and 67%. That's accurate enough to make the decision, and 300 more answers would only narrow it slightly.
 
 For very large groups of more than 100,000 people, around [400 answers gets you within 5 points](https://www.surveymonkey.com/mp/sample-size/). Beyond that size, it makes very little difference how big the group is.
 
-Who answers matters more than how many. People who reply to a cinema's survey are usually the ones who already like it, so they'll be more positive than everyone else. If you're going to spend money because of the result, talk to a few people who never visit as well.
+Who answers matters more than how many. People who reply to a software company's survey are usually the ones who already like the product, so they'll be more positive than everyone else. If you're going to spend money because of the result, talk to a few people who've cancelled as well.
 
 ## A short survey you can copy
 
@@ -376,20 +376,20 @@ Length has a big effect on how many people reply. In the study mentioned above, 
 This one has five questions and works in any of the eight tools:
 
 :::copy Five questions for your customers
-1. When did you last visit us? (This month / In the last six months / Longer ago / Never)
-2. Would you come [on a Sunday morning] if we [showed old films]? (Yes / Maybe / No)
+1. When did you last use [product]? (This month / In the last six months / Longer ago / Never)
+2. Would you use it [without a connection] if we [added an offline mode]? (Yes / Maybe / No)
 3. If yes, about how often? (Every week / Once a month / A few times a year)
-4. What would make you more likely to come? (Pick up to two: [four or five short choices])
+4. What would make you use [product] more? (Pick up to two: [four or five short choices])
 5. Is there anything else you'd like to tell us?
 :::
 
 You can send it with a short email like this:
 
 :::email
-from: The Lantern Cinema
-subject: Would you get up for an old film?
-We're thinking of opening on Sunday mornings, with old films and coffee.
-Before we buy the coffee, we'd like to know if you'd come. It's five questions and takes about a minute.
+from: Your notes app
+subject: Would you use an offline mode?
+We're thinking of adding an offline mode, so you can open and edit your notes without a connection.
+Before we start on it, we'd like to know if you'd use it. It's five questions and takes about a minute.
 We'll tell you what everybody said, whatever it is.
 button: Answer five questions
 :::
@@ -445,4 +445,4 @@ Yes. Don't ask for a name or email address, and check the settings, because some
 
 ### What's the best day to send a survey?
 
-Soon after someone has visited or bought something matters more than the day of the week. They'll remember the details, and their answers will be more useful.
+Soon after someone has used or bought something matters more than the day of the week. They'll remember the details, and their answers will be more useful.

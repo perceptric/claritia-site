@@ -4,7 +4,7 @@ description: Inbound vs outbound leads explained: who reaches out first, how war
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 An inbound lead contacts you first. An outbound lead is someone you contacted first. That single difference decides how warm the person is, how fast you need to act and where your team's hours go.
@@ -27,7 +27,7 @@ This guide compares inbound and outbound leads, shows examples of both, and help
 
 The difference is who makes the first move. Inbound starts with the buyer's interest: someone fills in your form, books a call or starts a chat. Outbound starts with your choice: you send a cold email, make a call, write a social message or approach someone at an event.
 
-Here is an example we'll come back to in each section, with illustrative details. An IT support company of five people looks after computers for dental offices. On Monday, Renee, an office manager, finds the company on Google because her X-ray software keeps freezing, and she fills in the form. On Tuesday, the company emails a few dental offices that are about to expand, including Dr. Osei's.
+Here is an example we'll come back to in each section, with illustrative details. A managed hosting company of five people looks after servers for small software companies. On Monday, Renee, who runs operations at a booking app, finds the company on Google because her app keeps timing out, and she fills in the form. On Tuesday, the hosting company emails a few software companies that are about to expand, including the one where Daniel Osei is CTO.
 
 By Friday, four people are on the lead list. The first message sorts them:
 
@@ -35,13 +35,13 @@ By Friday, four people are on the lead list. The first message sorts them:
 title: Who made the first move?
 columns: Lead | How it started | Kind of lead
 Renee Walsh | She filled in the form | #Inbound
-Dr. Osei | You sent an email | #Outbound
-Lakeside Dental | A customer told them to call you | #Inbound
-Hill Street Dental | You wrote after meeting at an event | #Outbound
+Daniel Osei | You sent an email | #Outbound
+Lakeside Payroll | A customer told them to call you | #Inbound
+Hill Street Analytics | You wrote after meeting at a conference | #Outbound
 pop: users | Two of each | And two ways to handle them
 :::
 
-Renee wants a reply today. Dr. Osei was busy with something else when the email arrived, so that message needs a reason to answer and patience afterward.
+Renee wants a reply today. Daniel was busy with something else when the email arrived, so that message needs a reason to answer and patience afterward.
 
 ## Inbound vs outbound leads comparison
 
@@ -72,16 +72,16 @@ Step 3 is where the buyer commits, so ask for just enough to help them. Renee's 
 
 :::form
 title: Tell us what's going wrong
-text: IT support for dental offices. We reply the same working day.
+text: Managed hosting for software companies. We reply the same working day.
 Your name | Renee Walsh
 Work email | renee@example.com
-What's giving you trouble? | *Imaging software* / Internet / Printers / Something else
-How urgent is it? | *Patients are waiting* / This week is fine
+What's giving you trouble? | *App keeps timing out* / Slow database / Failed backups / Something else
+How urgent is it? | *Customers are affected* / This week is fine
 button: Get help
-pop: bell | Call this one first | Patients are waiting
+pop: bell | Call this one first | Customers are affected
 :::
 
-The step after the form is where small teams lose people. While Renee waits, she is wondering whether anyone got her message, whether you know dental software, and whether to call the next company on the list. A quick reply that mentions her problem answers all three.
+The step after the form is where small teams lose people. While Renee waits, she is wondering whether anyone got her message, whether you know her kind of app, and whether to call the next company on the list. A quick reply that mentions her problem answers all three.
 
 Our guide to [inbound lead generation](/blog/inbound-lead-generation) covers the full path.
 
@@ -98,13 +98,13 @@ With outbound, you do the finding, so most of the work comes before anyone repli
 Step 2 is easy to rush, and it's the one the other person notices. Before you write to anyone, answer three questions: why this company, why this person, and why now? The third decides who gets an email this month:
 
 :::board
-title: Offices to write to this month
-columns: Dental office | Why now? | This month?
-Dr. Osei | Opens a second office in March | +Write
-Northgate Dental | Is hiring for a new front desk | +Write
-Elm Street Dental | Moves to a bigger building in May | +Write
-Harbor Dental | No reason found | -Leave for now
-pop: search | Three offices with a reason | Look at Harbor again next month
+title: Companies to write to this month
+columns: Company | Why now? | This month?
+Daniel Osei's company | Launches in Europe in March | +Write
+Northgate Helpdesk | Is hiring its first server engineer | +Write
+Elm Street Invoicing | Moves off its old servers in May | +Write
+Harbor Forms | No reason found | -Leave for now
+pop: search | Three companies with a reason | Look at Harbor again next month
 :::
 
 Ten emails with a real reason are easier to follow up on than 200 without one. The reason also shapes the message, as these two versions show:
@@ -112,8 +112,8 @@ Ten emails with a real reason are easier to follow up on than 200 without one. T
 :::compare
 left: The email people delete
 right: The email people answer
-"We offer IT services" | "You're opening a second office in March"
-Could go to anyone on the list | Could only go to Dr. Osei
+"We offer hosting services" | "You're launching in Europe in March"
+Could go to anyone on the list | Could only go to Daniel
 Asks for a 30-minute call | Asks one small question
 :::
 
@@ -140,13 +140,13 @@ Here, you or someone on your team starts the conversation:
 - A founder sends a short LinkedIn message to a buyer they met at an event.
 - An SDR (a rep whose job is starting conversations) calls companies that use a tool your product connects to.
 
-Each has a reason behind it: new funding, a shared event, a tool in common. That gives a stranger something to reply to. This is the email to Dr. Osei:
+Each has a reason behind it: new funding, a shared event, a tool in common. That gives a stranger something to reply to. This is the email to Daniel:
 
 :::email
-from: Sam at your IT support company
-subject: Two offices, one patient schedule
-Hi Dr. Osei, I saw that you're opening a second office in March. Congratulations.
-Both front desks will need to see the same patient schedule from day one. Is someone already setting that up for you?
+from: Sam at your hosting company
+subject: European servers by March
+Hi Daniel, I saw that you're launching in Europe in March. Congratulations.
+Some of your new customers may ask for their data to stay in the EU from day one. Is someone already setting that up for you?
 Sam
 pop: chat | One question, no meeting yet | A yes or no is enough to start
 :::
@@ -183,7 +183,7 @@ Inbound takes patience at the start, and outbound takes steady effort all the wa
 - It uses a lot of your reps' time.
 - Too much cold email can hurt your domain's reputation, and more of your email lands in spam.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send new inquiries a reply while your team is out on a job.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send new inquiries a reply while your team is busy with customers.
 
 ## Inbound vs outbound leads for a small B2B team
 
@@ -193,12 +193,12 @@ Where to put your effort first depends on your stage and your buyers:
 - **You sell something new, or to a short list of large accounts:** start with outbound, which gets you in front of them sooner.
 - **You're just starting:** use a little outbound for early conversations while you build inbound.
 
-The IT company belongs in the first group, since dental offices look for help when something breaks. It writes a page about each common problem and keeps outbound for a small list of offices that are about to grow. A normal week has room for both:
+The hosting company belongs in the first group, since software companies look for help when something breaks. It writes a page about each common problem and keeps outbound for a small list of companies that are about to grow. A normal week has room for both:
 
 :::week
 title: One week with both kinds of lead
-Mon | page | Publish a page on freezing X-ray software | Inbound
-Tue | mail | Write to three offices with a reason | Outbound
+Mon | page | Publish a page on apps that time out | Inbound
+Tue | mail | Write to three companies with a reason | Outbound
 Wed | bell | Answer new inquiries, as on every day | Inbound
 Thu | send | Follow up on last week's emails | Outbound
 Fri | chart | Count each kind of lead | Both
@@ -222,20 +222,20 @@ Most of these come from handling both kinds of lead in the same way.
 Someone who asks for a demo or for help has already decided to talk, so a sequence spread over weeks only slows them down. Put the next step in your first reply, and save the long sequence for people who have never heard of you.
 
 :::chat
-Renee: Hi, our X-ray software froze again and we have patients at 2.
+Renee: Hi, our app timed out again and we have a big customer demo at 2.
 You: Hi Renee, I can look at it with you at noon or at 12:30. Which suits you?
 Renee: Noon, please. Thank you.
 :::
 
-An email with "5 tips for choosing an IT partner" could have sent her to another company.
+An email with "5 tips for choosing a hosting partner" could have sent her to another company.
 
 ### 2. Leaving inbound leads without an owner
 
-Leads sit in a shared inbox while reps focus on their outbound targets, and everyone assumes someone else has replied. Name one person for each day. At the IT company, whoever is on support answers new inquiries, and Sam looks after outbound.
+Leads sit in a shared inbox while reps focus on their outbound targets, and everyone assumes someone else has replied. Name one person for each day. At the hosting company, whoever is on support answers new inquiries, and Sam looks after outbound.
 
 ### 3. Mixing inbound and outbound numbers in one report
 
-The two convert at different rates, so one combined number hides what's going on. The IT company books 12 meetings every month and seems to be standing still. Split by kind, the numbers tell a different story:
+The two convert at different rates, so one combined number hides what's going on. The hosting company books 12 meetings every month and seems to be standing still. Split by kind, the numbers tell a different story:
 
 :::board
 title: Meetings booked, by kind of lead
@@ -266,7 +266,7 @@ A shared spreadsheet and your normal inbox are enough until leads arrive faster 
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform that keeps your forms, email, social posts and campaigns together. It's our product, and it only covers the inbound side. It suits teams that want every inquiry to get an answer, even when nobody is at a desk:
+[Claritia](/) is an agentic marketing platform that keeps your forms, email, social posts and campaigns together. It only covers the inbound side. It suits teams that want every inquiry to get an answer, even when nobody is at a desk:
 
 - **Forms:** build one from a sentence, from your website, or from one of 1,000 templates.
 - **Follow-up:** it drafts each email in your brand's voice and waits for your approval before sending.
@@ -322,7 +322,7 @@ HubSpot's free tools cover up to 2 users. Sequences come with the Professional p
 
 Two-way SMS comes with every plan. Dialers come with higher plans, and you'd want one for outbound calling.
 
-If you're starting with the inbound half and you sell IT support, this form already has the right questions:
+If you're starting with the inbound half and you sell hosting or IT services, this form already has the right questions:
 
 :::banner drawing
 title: Start from a finished IT assessment form

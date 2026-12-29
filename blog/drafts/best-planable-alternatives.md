@@ -54,11 +54,11 @@ Compare the columns from left to right as well as from top to bottom. If you pla
 - **Pricing:** Growth $59/month for each client; Pro $199/month for clients with more email
 - **What stands out:** clients approve posts, emails and forms in the same place
 
-[Claritia](/solutions/agencies) is an AI marketing platform for social posts, email and forms. Each client has a workspace with their own colors and tone of voice. You enter a goal, such as filling a bike shop's repair class, and it drafts the posts, a couple of emails and a sign-up form for you to edit.
+[Claritia](/solutions/agencies) is an AI marketing platform for social posts, email and forms. Each client has a workspace with their own colors and tone of voice. You enter a goal, such as filling an HR platform's webinar on onboarding new hires, and it drafts the posts, a couple of emails and a sign-up form for you to edit.
 
 Approval works by signing in. You and the client look over the drafts, and nothing is sent or published until an owner approves it. It's a simple yes or no for each piece. Clients who like to go through several rounds of comments will be better served by Planable.
 
-One advantage is what you can report at the end of the month. Because the form is part of the campaign, you can tell the bike shop how many people signed up and which of them came from the email. That's easier for most business owners to understand than reach or impressions.
+One advantage is what you can report at the end of the month. Because the form is part of the campaign, you can tell the client how many people signed up and which of them came from the email. That's easier for most business owners to understand than reach or impressions.
 
 #### Claritia pros and cons
 
@@ -68,7 +68,7 @@ If you only do social posts, it's too expensive. SocialPilot looks after five cl
 
 **Where Claritia shines:**
 - **Emails get approved too**: Clients can check the newsletter where they check the posts, so you don't need a second approval process for it.
-- **Unlimited people for each client**: You can invite the owner, the manager and anyone else who needs to have a say.
+- **Unlimited people for each client**: You can invite the founder, the product marketer and anyone else who needs to have a say.
 - **It speeds up the first draft**: You start with a full set of posts to edit, which leaves more time for the client's feedback.
 
 **What could be improved:**
@@ -136,7 +136,7 @@ Clients approve posts from a link to a shared calendar, so they don't need to si
 
 #### Pallyy pros and cons
 
-Pallyy is our first suggestion for freelancers. It's also good for an agency that has a dozen or so local businesses and needs to keep the cost of each one low.
+Pallyy is our first suggestion for freelancers. It's also good for an agency that has a dozen or so small clients and needs to keep the cost of each one low.
 
 If you have two or more people but only one or two clients, it's harder to justify, because you'd have to pay for the $99 plan. Later would cost less than half of that.
 
@@ -166,7 +166,7 @@ Paid plans have a free trial, though [the page](https://pallyy.com/pricing) does
 - **Pricing:** Growth $37.50/month for two clients, billed yearly
 - **What stands out:** you can add clients and people one at a time
 
-[Later](https://later.com/) is a social media scheduler with analytics and a link-in-bio page. It works well for visual businesses, such as a wedding venue, where the client mostly wants to see whether you've picked the right photo. They can look at posts and give feedback without logging in.
+[Later](https://later.com/) is a social media scheduler with analytics and a link-in-bio page. It works well for clients with a visual product, such as a photo app or a headphone brand, who mostly want to see whether you've picked the right picture. They can look at posts and give feedback without logging in.
 
 The price goes up in small steps, which is unusual. Growth includes two clients and two people, another client is $11.25 a month and another person is $3.75. That's how five clients and three people come to just $75, the lowest total in our table for that size.
 
@@ -181,7 +181,7 @@ If even one client uses X, you'd need a second tool for them. SocialPilot would 
 **Where Later shines:**
 - **Reviewers don't need a login**: Clients who approve three posts a month will appreciate that.
 - **Predictable steps**: Nothing in its pricing doubles because you've signed one more client.
-- **Useful for shops**: The link-in-bio page gives followers somewhere to go from an Instagram profile.
+- **A page for your links**: The link-in-bio page gives followers somewhere to go from an Instagram profile.
 
 **What could be improved:**
 - **Missing networks**: It covers eight, and X isn't one of them.
@@ -257,7 +257,7 @@ If waiting for clients is what costs you the most time, Social Champ could help 
 If your clients like to rewrite captions themselves, they'd be better off on Planable, where suggested edits are a main feature.
 
 **Where Social Champ shines:**
-- **Quick approvals**: A busy client can deal with it on their phone between two appointments.
+- **Quick approvals**: A busy client can deal with it on their phone between two meetings.
 - **A low price to begin with**: It's the cheapest option for one client, and one of the cheapest for three.
 - **The inbox isn't an extra**: You get it on every plan, which saves you Planable's $9 per client.
 
@@ -286,7 +286,7 @@ It has [a price per account and a set of bundles](https://www.socialchamp.com/pr
 
 On the Agency Unlimited plan your own team approves a post first, and then it goes to the client. The plan has no limit on people or workspaces, and it includes 25 accounts, enough for six clients with four each.
 
-Its reports can include competitors and ads. A bike shop, for example, could see how its page is doing compared with the other one in town, and clients tend to find that more interesting than their own numbers alone.
+Its reports can include competitors and ads. An HR platform, for example, could see how its page is doing compared with its closest rival, and clients tend to find that more interesting than their own numbers alone.
 
 #### ContentStudio pros and cons
 

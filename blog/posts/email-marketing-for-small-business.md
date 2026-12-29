@@ -4,6 +4,7 @@ description: Start email marketing for your small business in a week. Build a li
 category: Email
 kind: email
 date: 2026-12-26
+updated: 2026-12-29
 ---
 
 Email marketing for a small business means collecting the addresses of people who want to hear from you, then sending them useful news and offers on a regular schedule. You need three things to start: one sign-up form, a welcome email that sends itself, and one helpful email a month.
@@ -16,8 +17,8 @@ This guide covers the full setup in five steps, with five emails you can copy, t
 
 ## Key takeaways
 
-- Start with people who already know you: customers, event guests and anyone who has asked you a question. Ask before you add them.
-- Send from your own domain, such as you@yourshop.com. Gmail and Yahoo expect it, and customers trust it more.
+- Start with people who already know you: customers, trial users and anyone who has asked you a question. Ask before you add them.
+- Send from your own domain, such as you@yourcompany.com. Gmail and Yahoo expect it, and customers trust it more.
 - Write the welcome email first, because it keeps working on the days when you're too busy to.
 - One helpful email a month is enough to begin. A steady schedule matters more than a frequent one.
 - MailerLite, Mailchimp and Klaviyo are free up to 250 people. At 500 people, the cheapest of them costs $10.80 a month, billed yearly.
@@ -26,17 +27,17 @@ This guide covers the full setup in five steps, with five emails you can copy, t
 
 Email reaches people who asked to hear from you, and the list belongs to you. If you change tools, the list comes with you.
 
-Social media is better for being discovered by strangers, but each network decides who sees a post. A regular who follows you can still miss your new opening hours.
+Social media is better for being discovered by strangers, but each network decides who sees a post. A customer who follows you can still miss your new release.
 
 Email also suits the slow way people buy. Someone may like your work today and need you in five months. A short monthly email keeps your name in front of them until then.
 
-A small bakery will be our example in every step, and its details are illustrative. Priya and her brother run it on Mill Street, with 240 people on the email list. They use the list to:
+A small software company will be our example in every step, and its details are illustrative. Priya and her brother make an invoicing app for freelancers, with 240 people on the email list. They use the list to:
 
-- Tell regulars about a new loaf before the Saturday line forms
-- Fill the order book ahead of a holiday weekend
-- Ask customers a question, such as whether to open on Sundays
+- Tell customers about a new feature on the day it's ready
+- Bring in yearly plans before a price change
+- Ask customers a question, such as whether they need a phone app
 
-These are the five steps that get the bakery there:
+These are the five steps that get them there:
 
 :::steps
 title: Email marketing in five steps
@@ -59,23 +60,23 @@ Ask these people first:
 
 - Past customers, starting with the most recent
 - Anyone who has asked you for a quote
-- People who have visited your stall or come to an event
+- People who have tried your product or come to a webinar
 
 Keep the message short and say what the emails will be about:
 
 :::chat
-You: Hi Sam, it's Priya from the bakery. I'm starting a short email about what's new in the oven. Would you like to get it?
-Sam: Yes please. Will you say when the rye is in?
+You: Hi Sam, it's Priya from the invoicing app. I'm starting a short email about what's new in it. Would you like to get it?
+Sam: Yes please. Will you say when recurring invoices are ready?
 You: Yes, that will be in the first one. Which email address should I use?
 :::
 
 Write down who said yes, when, and how. If anyone ever asks why they're on your list, you have the answer. Priya's record looks like this:
 
 :::board
-title: Who said yes to the bakery's emails
+title: Who said yes to the invoicing app's emails
 columns: Person | How they were asked | Answer
 Sam | Text message, March 3 | +Yes
-Elena | At the counter, March 4 | +Yes
+Elena | After a demo call, March 4 | +Yes
 Marcus | Email, March 6 | ~No answer yet
 Joan | Sign-up form, March 7 | +Yes
 pop: shield | Leave Marcus off for now | No answer means no emails
@@ -87,9 +88,9 @@ Do not buy a list, even a cheap one. Those people never asked to hear from you, 
 
 "Sign up for our newsletter" doesn't say what will arrive or how often. Name the thing people will receive, in words your customers would use:
 
-- **A shop:** "Get first pick of new arrivals, twice a month."
-- **A bookkeeper:** "One tax date and one tip, on the first of each month."
-- **A studio:** "Hear about new classes a day before everyone else."
+- **A design tool:** "Get two new templates to use, twice a month."
+- **A tax app:** "One tax date and one tip, on the first of each month."
+- **A security scanner:** "Hear about new threats a day before we post them."
 
 This line is also a promise, so choose a schedule you can keep in your busiest month.
 
@@ -98,15 +99,15 @@ This line is also a promise, so choose a schedule you can keep in your busiest m
 A form works best where someone has just enjoyed what you do or is about to buy:
 
 - The end of a helpful page
-- Your checkout
+- Your checkout or trial sign-up
 - Your contact page
-- A small sign with a QR code on your counter
+- A link in your app's menu or your email signature
 
 Ask for an email address and a first name. Every extra question costs you sign-ups, and the rest can wait. Priya's form has two fields and a clear promise:
 
 :::form
-title: Know what's in the oven
-text: Two emails a month, and 10% off your next order.
+title: Get your invoices paid sooner
+text: Two emails a month, and 10% off your first year.
 First name | Sam
 Email | sam@example.com
 button: Sign me up
@@ -114,11 +115,11 @@ button: Sign me up
 
 For more layouts, see our [lead capture form examples](/blog/lead-capture-form-examples).
 
-***Pro tip:** Scan your own QR code from where customers stand. Glare, a low counter or a weak phone signal can stop people before they reach the form.*
+***Pro tip:** Fill in your own form on a phone, using mobile data. A slow page, a tiny field or a button below the keyboard can stop people before they finish.*
 
 ## Step 2: Set up a sending address for email marketing
 
-Send from an address on your own domain, such as priya@yourbakery.com, and prove to inboxes that the email really comes from you. This is the most technical part of the week, and you only do it once.
+Send from an address on your own domain, such as priya@yourapp.com, and prove to inboxes that the email really comes from you. This is the most technical part of the week, and you only do it once.
 
 Your email tool gives you a few short lines of text, called records, to paste into your domain settings. Inboxes check them each time an email arrives:
 
@@ -129,7 +130,7 @@ Your email tool gives you a few short lines of text, called records, to paste in
 Most tools show which records they can find, so you know when you're finished. Priya has one left to add:
 
 :::board
-title: Records for the bakery's domain
+title: Records for the invoicing app's domain
 columns: Record | Question it answers | Status
 SPF | Is this tool allowed to send for us? | +Found
 DKIM | Is the signature ours? | +Found
@@ -143,33 +144,33 @@ If you get stuck, contact the company where you bought your domain. Its support 
 
 ## Step 3: Write small business marketing emails
 
-Five emails cover most of what a small business needs. Each one below is a short version from the bakery that you can copy and adapt.
+Five emails cover most of what a small business needs. Each one below is a short version from the invoicing app that you can copy and adapt.
 
 ### 1. Welcome email, sent right after someone joins
 
 Send this one immediately, while people still remember signing up. It should deliver what the form promised and say what comes next:
 
 :::email
-from: Priya at the bakery on Mill Street
+from: Priya from your invoicing app
 subject: Welcome, and here's your 10% off
-Hi Sam, thanks for joining. I'm Priya, and I run the bakery on Mill Street with my brother.
-Here's 10% off your next order: WELCOME10. It works in the shop and online.
-I'll write twice a month with what's new in the oven. What's your favorite loaf? Reply and tell me. I read every answer.
+Hi Sam, thanks for joining. I'm Priya, and I make this app with my brother.
+Here's 10% off your first year: WELCOME10. It works on any plan.
+I'll write twice a month with what's new and one way to get paid sooner. Which part of invoicing takes you the longest? Reply and tell me. I read every answer.
 Priya
 pop: chat | Ends with a question | The answers give Priya her next topic
 :::
 
 ### 2. Monthly newsletter with one or two pieces of news
 
-A newsletter can be shorter than most people expect. Tell regulars what's new, then ask them something.
+A newsletter can be shorter than most people expect. Tell customers what's new, then ask them something.
 
-> **Subject:** Two new loaves, and a question
+> **Subject:** Two new features, and a question
 >
 > Hi Sam,
 >
-> We've added a walnut rye and a seeded sourdough this month. The rye sells out by ten on Saturdays, so reply if you'd like one kept back.
+> We've added recurring invoices and automatic late reminders this month. The reminders are off until you switch them on, so reply if you'd like me to set them up with you.
 >
-> We're also thinking about opening on Sundays. Would you come? A yes or no is all I need.
+> We're also thinking about making a phone app. Would you use it? A yes or no is all I need.
 >
 > Priya
 
@@ -177,29 +178,29 @@ This takes about ten minutes to write. If yours takes an afternoon, it's probabl
 
 ### 3. Offer email with a clear deadline
 
-An offer works best when the deadline has a real reason behind it, such as a shop that's closed on Monday. Customers notice when a deadline is invented.
+An offer works best when the deadline has a real reason behind it, such as a price that goes up on Friday. Customers notice when a deadline is invented.
 
-> **Subject:** Order by Thursday for the long weekend
+> **Subject:** Today's yearly price ends on Thursday
 >
 > Hi Sam,
 >
-> We're closed Monday, so we're baking extra on Friday. Order by Thursday at noon and we'll have it ready from 8 am.
+> Our yearly plan goes from $90 to $108 on Friday, because it now includes recurring invoices. Switch by Thursday at noon and you'll pay $90 for the next year.
 >
-> **[Order for Friday]**
+> **[Switch to yearly]**
 >
 > Priya
 
-The email has one thing to order, one deadline and one button, so readers know exactly what to do.
+The email has one thing to buy, one deadline and one button, so readers know exactly what to do.
 
 ### 4. Thank-you email that asks for a review
 
 Wait a few days after a purchase, so the customer has had time to use what they bought.
 
-> **Subject:** How was the cake?
+> **Subject:** How did your first invoices go?
 >
 > Hi Sam,
 >
-> I hope the birthday went well. If you have a minute, would you tell us how the cake was? A line or two helps other people choose.
+> I hope setting up was quick. If you have a minute, would you tell us how sending your first invoices went? A line or two helps other freelancers choose.
 >
 > And if anything wasn't right, reply here and I'll fix it.
 >
@@ -211,15 +212,15 @@ The last line matters. It gives an unhappy customer a way to reach you before th
 
 After months of silence, ask people whether they still want your emails. The ones who don't answer come off the list, which also saves money with any tool that charges by the person.
 
-Choose the group by actions, such as the last click or the last order. Here is who Priya would write to, and who she would leave alone:
+Choose the group by actions, such as the last click or the last sign-in. Here is who Priya would write to, and who she would leave alone:
 
 :::board
 title: Who gets the "still want these?" email
-columns: Customer | Last click | Last order | Send it?
-Nina | Clicked 8 months ago | Ordered 9 months ago | +Send
-Dev | Clicked 7 months ago | Ordered 7 months ago | +Send
-Sara | Never clicked | Ordered 2 weeks ago | #Leave alone
-pop: users | Check orders as well as clicks | Sara buys every month and never clicks
+columns: Customer | Last click | Last sign-in | Send it?
+Nina | Clicked 8 months ago | Signed in 9 months ago | +Send
+Dev | Clicked 7 months ago | Signed in 7 months ago | +Send
+Sara | Never clicked | Signed in 2 days ago | #Leave alone
+pop: users | Check sign-ins as well as clicks | Sara uses the app every week and never clicks
 :::
 
 Write to that group once:
@@ -228,7 +229,7 @@ Write to that group once:
 >
 > Hi Nina,
 >
-> It's been a while since we saw you at the bakery, so I wanted to check that you still want these emails.
+> It's been a while since you signed in to the invoicing app, so I wanted to check that you still want these emails.
 >
 > If you'd like to stay, click below. If you wouldn't, there's nothing to do. I'll take you off the list next week.
 >
@@ -248,7 +249,7 @@ These are written for customers and subscribers. For chasing a quote or followin
 
 ## Step 4: Set up email automation for a small business
 
-An **automation** is an email that goes out on its own when something happens, such as someone joining your list. It lets Priya welcome a new subscriber at 7 am while she's baking.
+An **automation** is an email that goes out on its own when something happens, such as someone joining your list. It lets Priya welcome a new subscriber at 7 am while she's on a support call.
 
 Add automations one at a time, in this order:
 
@@ -256,11 +257,11 @@ Add automations one at a time, in this order:
 2. **The thank-you,** a few days after a purchase.
 3. **The "should I keep sending these?" email,** after six months of silence.
 
-An automation is a short path of emails and waits. This one in Claritia belongs to a coffee company. It starts when a new customer orders from its Shopify store, and you can connect the store during the free trial:
+An automation is a short path of emails and waits. This one in Claritia belongs to an online store. It starts when a new customer orders on Shopify, and you can connect the store during the free trial:
 
 ![A welcome workflow in Claritia that starts when a new customer orders, with a two-day wait](/assets/blog/ui/ui-email-workflow.webp)
 
-Two or three automations are enough for the first year. Reread each one every few months, because prices and opening hours change.
+Two or three automations are enough for the first year. Reread each one every few months, because prices and features change.
 
 ***Pro tip:** If the welcome email has a discount code, put the code's end date in your own calendar. An expired code makes a poor first impression.*
 
@@ -272,26 +273,26 @@ Plan the month in advance so you never have to invent an email the night before.
 - What's useful?
 - What can people buy?
 
-Then give each email a date. This is a month at the bakery:
+Then give each email a date. This is a month at the invoicing app:
 
 | Week | Email | Example |
 |---|---|---|
-| 1 | Something useful | How to keep bread fresh for four days |
-| 2 | Nothing, or a social post | A photo from the kitchen |
-| 3 | Something new or on offer | Easter orders are open |
+| 1 | Something useful | Three lines that get an invoice paid sooner |
+| 2 | Nothing, or a social post | A screenshot of the next feature |
+| 3 | Something new or on offer | Recurring invoices are ready |
 | 4 | Check the numbers | Note which subject line did best |
 
 If two emails are too many, keep the one in week 1 and drop the other.
 
-For a launch or an event, plan emails and social posts together so they tell the same story on the same days. A [campaign calendar](/platform/campaigns) does this. Priya's Easter week has two emails, two posts and a collection day:
+For a launch or an event, plan emails and social posts together so they tell the same story on the same days. A [campaign calendar](/platform/campaigns) does this. Priya's launch week has two emails, two posts and a live demo:
 
 :::week
-title: Easter orders at the bakery
-Mon | mail | Easter orders are open | 10:00
-Tue | instagram | The first tray of hot cross buns | 8:00
-Wed | facebook | How to order, and by when | 12:00
-Thu | mail | Last day to order | 9:00
-Sat | heart | Collection day | From 8 am
+title: Launch week at the invoicing app
+Mon | mail | Recurring invoices are ready | 10:00
+Tue | instagram | A 20-second look at the first one | 8:00
+Wed | facebook | How to set one up, step by step | 12:00
+Thu | mail | Tomorrow's live demo | 9:00
+Fri | heart | Live demo with questions | From 11 am
 :::
 
 She can write all four pieces in one afternoon the week before.
@@ -306,18 +307,18 @@ Three numbers tell you most of what you need to know:
 
 Opens are only a rough guide, because some email apps load every message automatically and count it as opened. Use them to compare your own subject lines, and ignore other companies' averages.
 
-Compare your emails with each other to see what your readers respond to. These are illustrative results for three of the bakery's emails:
+Compare your emails with each other to see what your readers respond to. These are illustrative results for three of the app's emails:
 
 :::board
-title: The bakery's last three emails
+title: The invoicing app's last three emails
 columns: Email | Clicked | Unsubscribed
-How to keep bread fresh for four days | 24 of 240 | 0 opt-outs
-Two new loaves, and a question | 31 of 240 | 1 opt-out
-Order by Thursday for the long weekend | 43 of 240 | 2 opt-outs
+Three lines that get an invoice paid sooner | 24 of 240 | 0 opt-outs
+Two new features, and a question | 31 of 240 | 1 opt-out
+Today's yearly price ends on Thursday | 43 of 240 | 2 opt-outs
 pop: chart | The clear deadline won | Use one again next month
 :::
 
-Clicks rose from 10 percent to about 18 percent, and only three people left. That tells Priya her readers will act when there's something to order and a date to do it by.
+Clicks rose from 10 percent to about 18 percent, and only three people left. That tells Priya her readers will act when there's something to buy and a date to do it by.
 
 With a larger list, you can also test two subject lines. Send each one to a small part of the list, then send the better one to everybody else. On a list of 240, a handful of clicks can decide the result, so treat it as a hint.
 
@@ -351,11 +352,11 @@ Choose by what else you need the tool to do:
 - **A small list at the lowest cost:** MailerLite is an easy newsletter tool with a lasting free plan.
 - **An online store that needs texts and cart reminders:** Klaviyo is email and text marketing built around what shoppers do.
 - **A familiar name with plenty of guides:** Mailchimp is an email marketing tool that has taught beginners for years.
-- **Email, social posts, forms and campaigns together:** Claritia is an agentic marketing platform that covers all four in one plan, with the whole team included on every paid one, and [writes the first draft](/platform/ai). Claritia is ours, so weigh this one accordingly.
+- **Email, social posts, forms and campaigns together:** Claritia is an agentic marketing platform that covers all four in one plan, with the whole team included on every paid one, and [writes the first draft](/platform/ai).
 
-At 240 people and two emails a month, Priya fits on MailerLite's free plan. Her 480 emails would just fit on Claritia's Free plan too, with almost no room for welcome emails. The next step there is $59 a month, which only makes sense if she also plans Instagram posts and takes cake orders through a form.
+At 240 people and two emails a month, Priya fits on MailerLite's free plan. Her 480 emails would just fit on Claritia's Free plan too, with almost no room for welcome emails. The next step there is $59 a month, which only makes sense if she also plans Instagram posts and takes demo requests through a form.
 
-In Claritia, you type what the email is about and choose between drafts in your own colors. Here is the editor with a coffee company's holiday email:
+In Claritia, you type what the email is about and choose between drafts in your own colors. Here is the editor with a holiday email:
 
 ![Claritia's email editor with two drafts of a holiday email in a brand's colors](/assets/blog/ui/ui-email-write.webp)
 
@@ -371,7 +372,7 @@ Choosing fonts and layouts can take weeks. Send a plain email in the meantime. P
 
 ### 2. Using a no-reply address
 
-Replies tell you what customers want, and they are how Priya learns whether people would come on Sundays. Send from an address that someone reads.
+Replies tell you what customers want, and they are how Priya learns whether people would use a phone app. Send from an address that someone reads.
 
 ### 3. Putting five messages in one email
 
@@ -385,14 +386,14 @@ An offer after a long silence feels abrupt. If it has been six months, send some
 
 People who can't find the link press the spam button, which hurts you more than losing them would.
 
-Here is how the same bakery news looks with these mistakes and without them:
+Here is how the same news from the invoicing app looks with these mistakes and without them:
 
 :::compare
 left: The email people skip
 right: The email people answer
 From noreply@ | From Priya, with her name at the end
-Five pieces of news and an offer | Two new loaves and one question
-"March newsletter" | "Should we open on Sundays?"
+Five pieces of news and an offer | Two new features and one question
+"March newsletter" | "Should we make a phone app?"
 :::
 
 If you only fix one today, change the no-reply address. It takes a minute, and replies can start with your next email.
@@ -443,6 +444,6 @@ Use an address on your own domain. Free addresses aren't meant for bulk sending,
 
 A small list that hears from you every month will do more for your business than a large one you never write to.
 
-Start today with the sentence that tells people what they'll get for joining. Priya's was "Two emails a month, and 10% off your next order." The form, the welcome email and the first newsletter all follow from it.
+Start today with the sentence that tells people what they'll get for joining. Priya's was "Two emails a month, and 10% off your first year." The form, the welcome email and the first newsletter all follow from it.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card. Type that sentence, and it will draft the form and the welcome email for you to approve.

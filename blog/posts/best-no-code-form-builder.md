@@ -9,7 +9,7 @@ updated: 2026-12-29
 
 Putting a form online without code is the easy bit. Every tool in this guide can do it, and you could have one live by this afternoon.
 
-The harder part is everything around the form. Someone orders catering for 40 people, and now you need a price, a deposit, a yes from the kitchen, a row in your orders sheet and a reply to the customer. If your form tool can't handle one of those steps, you'll be doing it by hand, paying for another app, or asking a developer friend for a favor.
+The harder part is everything around the form. Say you make a design tool and sell training for it. Someone orders a workshop for 40 people, and now you need a price, a deposit, a yes from the trainer, a row in your orders sheet and a reply to the customer. If your form tool can't handle one of those steps, you'll be doing it by hand, paying for another app, or asking a developer friend for a favor.
 
 So this guide compares eight no-code form builders on the whole job. We look at logic, calculations, payments and what each tool can do after someone submits, and we point out which plan you'd need for it. Fillout does the most on a free plan. Jotform and Cognito Forms are good with approvals, Paperform is made for selling, and Claritia makes sense when the job ends with a series of emails.
 
@@ -35,15 +35,15 @@ If you only need a contact form, you don't have to worry about most of that, and
 - **Does it connect directly to your other tools?** A direct link has fewer parts that can break than a chain with Zapier in the middle, and you avoid a second subscription.
 - **What does the next plan up look like?** A form is easy to move to another tool. A form with five steps behind it has to be rebuilt and tested again, so check there's room to grow.
 
-Here's what the list might look like for a small catering company. Four of its six steps are musts, and those are the ones that should decide which tool it picks:
+Here's what the list might look like for that training order. Four of the six steps are musts, and those are the ones that should decide which tool you pick:
 
 :::board
-title: What a catering order form should do
+title: What a training order form should do
 columns: Step | What happens | Priority
-1. Ask | Date, guests and menu | #Must
+1. Ask | Date, people and type of training | #Must
 2. Price | The total appears as they choose | #Must
 3. Deposit | 20% is paid on the form | #Must
-4. Chef's yes | The kitchen confirms the date | ~Extra
+4. Trainer's yes | The trainer confirms the date | ~Extra
 5. Orders sheet | The order becomes a new row | ~Extra
 6. Emails | A confirmation, then a reminder | #Must
 pop: list | Four musts, two extras | Every tool gets checked against this list
@@ -74,27 +74,27 @@ These prices are from December 22, 2026 (Claritia's and Zoho Forms' are from Dec
 - **Pricing:** Free plan; Growth $59, Pro $199 and Scale $499 a month, or $47, $159 and $399 billed yearly
 - **What stands out:** the form, the deposit and the follow-up emails are set up in one place
 
-[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns under one roof. You can start a form from a sentence, from your own website or from one of 1,000 templates. Then you add the parts you need. This catering form works out a price per guest, only shows the bar when someone asks for it, and takes a 20% deposit through Stripe:
+[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns under one roof. You can start a form from a sentence, from your own website or from one of 1,000 templates. Then you add the parts you need. The form in this picture works out a price per person, only shows an extra when someone asks for it, and takes a 20% deposit through Stripe:
 
 ![A Claritia quote form that prices dinner and an open bar for 40 guests and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-catering-quote.webp)
 
-After the form is sent, a workflow takes over. It can confirm the order, wait until a few days before the event, and send a reminder. You can also have it branch, so a wedding gets different emails from an office lunch. Claritia writes the drafts in your brand's voice, and they need your approval before they can go out:
+After the form is sent, a workflow takes over. It can confirm the order, wait until a few days before the workshop, and send a reminder. You can also have it branch, so a live workshop gets different emails from a recorded course. Claritia writes the drafts in your brand's voice, and they need your approval before they can go out:
 
 :::email
-from: Your catering company
-subject: Dinner for 40 on December 12, confirmed
-Hi Hana, thanks for your order. That's a plated dinner and open bar for 40 people, at $2,560 in total. Your $512 deposit has arrived.
-Do any of your guests have allergies? Tell us by December 5, and the kitchen will plan around them.
-button: Tell us about allergies
+from: Your training team
+subject: Training for 40 on December 12, confirmed
+Hi Hana, thanks for your order. That's a live workshop with certificates for 40 people, at $2,560 in total. Your $512 deposit has arrived.
+Which features does your team use most? Tell us by December 5, and the trainer will plan around them.
+button: Tell us about your team
 :::
 
 For the other steps, there are direct links to [Google Sheets](/integrations/google-sheets), Slack and webhooks on every plan, and to HubSpot, Pipedrive and other CRMs on the paid ones.
 
 ### Claritia pros and cons
 
-Claritia fits when the emails are the most important part of your list. If you send a confirmation, a reminder, a request for feedback and news about the next menu, having them beside the form saves a good deal of setup.
+Claritia fits when the emails are the most important part of your list. If you send a confirmation, a reminder, a request for feedback and news about the next workshop, having them beside the form saves a good deal of setup.
 
-It isn't the tool for internal approvals. If your chef has to say yes before you take any money, Jotform and Fillout both have a proper step for that.
+It isn't the tool for internal approvals. If a trainer has to say yes before you take any money, Jotform and Fillout both have a proper step for that.
 
 **Where Claritia shines:**
 - **Logic and math from the start**: Show-if rules, page skips, calculations and formulas are on every plan, and you can publish with them for free.
@@ -104,7 +104,7 @@ It isn't the tool for internal approvals. If your chef has to say yes before you
 **What could be improved:**
 - **Payments start on Growth**: Stripe and e-signatures work during the trial, but you lose both if you stay on the Free plan afterwards.
 - **It connects to fewer apps**: Without a Zapier or Make app, anything it doesn't support has to go through a webhook.
-- **You can't book a visit in the form**: Tastings and site visits need a separate scheduling tool.
+- **You can't book a call in the form**: Demos and planning calls need a separate scheduling tool.
 
 ### Claritia pricing
 
@@ -128,14 +128,14 @@ New accounts get 14 days of Pro without a card. For a busy season, 10,000 more e
 
 [Fillout](https://www.fillout.com/) is a no-code form builder that covers more of the surrounding work for free than anything else here. The $0 plan includes 1,000 responses a month, unlimited seats, calculations, payments, PDFs, and Fillout Workflows, which handles scheduling, approvals and other steps after a form is sent.
 
-Direct links to Google Sheets, Airtable, Notion, HubSpot, Mailchimp and webhooks are free as well. If you check it against the catering list, only one step asks you to upgrade:
+Direct links to Google Sheets, Airtable, Notion, HubSpot, Mailchimp and webhooks are free as well. If you check it against the training list, only one step asks you to upgrade:
 
 :::board
-title: The catering order on Fillout
+title: The training order on Fillout
 columns: Step | Lowest plan
 Live total | +Free
 Deposit | +Free
-Chef's approval | +Free
+Trainer's approval | +Free
 Row in Google Sheets | +Free
 Confirmation email to the customer | ~Starter, $15 a month
 pop: mail | One step costs money | The rest runs at $0
@@ -151,7 +151,7 @@ It does less well as a sales page, where Paperform has products, coupons and tax
 
 **Where Fillout shines:**
 - **Approvals are free**: On Cognito Forms, the same step costs $49 a month.
-- **Everyone can work on it**: Unlimited seats mean the kitchen and the office can both log in.
+- **Everyone can work on it**: Unlimited seats mean the trainers and the sales team can all log in.
 - **Bookings are part of the package**: Scheduling forms sync with Google Calendar or Outlook.
 
 **What could be improved:**
@@ -178,14 +178,14 @@ Every plan has unlimited forms and seats, and these are the yearly-billing price
 
 [Jotform](https://www.jotform.com/) comes with its own workflow builder, and you can use it without paying. A new submission can create a task for a colleague, ask for an approval or send a payment request, and there are ready-made flows to start from.
 
-The order of those steps matters more than you'd think. If a couple pays a deposit for a June Saturday that's already taken, you have to refund them and apologize. With an approval in the middle, they aren't asked for money until the date is certain:
+The order of those steps matters more than you'd think. If a customer pays a deposit for a Thursday in June that's already taken, you have to refund them and apologize. With an approval in the middle, they aren't asked for money until the date is certain:
 
 :::steps
-title: A wedding order that needs approval
-form | The order arrives | 180 guests, a Saturday in June
-users | The chef gets a task | Can we do this date?
-check | The chef approves it | From a phone
-mail | The couple is asked to pay | After the date is certain
+title: A training order that needs approval
+form | The order arrives | 180 people, a Thursday in June
+users | The trainer gets a task | Can we do this date?
+check | The trainer approves it | From a phone
+mail | The customer is asked to pay | After the date is certain
 :::
 
 Payments can go through Stripe, Square, PayPal, Authorize.Net and other gateways, once or on a schedule, and Jotform says it adds no transaction fee. Submissions can become PDFs, fill Jotform's own tables or go to a CRM. You also get logic, prefilled fields and translations.
@@ -216,13 +216,13 @@ These are the prices with yearly billing:
 | Silver | $39 | 2,500 | 250 |
 | Gold | $99 | 10,000 | 1,000 |
 
-Silver takes 2.5 times as many payments as Bronze for $5 more, which makes it the better deal for most shops.
+Silver takes 2.5 times as many payments as Bronze for $5 more, which makes it the better deal for most companies that charge through a form.
 
 ## 4. Paperform
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-- **Best for:** small businesses that sell through a form and don't want a full online shop
+- **Best for:** small teams that sell through a form and don't want to build a full checkout
 - **Pricing:** Free plan; Pro at $49 and Business at $124 a month, billed yearly
 - **What stands out:** products, coupons, tax and bookings on a single page
 
@@ -232,11 +232,11 @@ Contracts can be signed through Papersign. For the steps after submit, there's a
 
 One limit could catch you by surprise. You can add a calculation field on the free plan, but the form won't publish until you're on Pro. The same goes for hidden, product and subscription fields. If your form shows a price, treat the free plan as a place to practice.
 
-If you want to plan your questions first, this [catering quote form](/templates/events-catering-quote-request) asks six things, with sliders for guests and budget and a choice of food style. The same questions will work in any of these tools.
+If you want to plan your questions first, this [quote request form](/templates/general-quote-request) covers the service, the budget and any files in nine questions. You can use the same list in any of these tools.
 
 ### Paperform pros and cons
 
-Paperform makes sense for a baker, a photographer or a caterer who takes orders and bookings and doesn't have a shop system. It might replace your booking app and your signature tool at the same time.
+Paperform makes sense for a software company that sells training, setup packages or paid events and has no other way to take those orders. It might replace your booking app and your signature tool at the same time.
 
 If you want a live price and a deposit but none of the rest, you can get those for less. Tally includes both on its free plan, and Cognito Forms does too.
 
@@ -275,7 +275,7 @@ That works fine as long as you remember the other half of the bill. Tally's side
 
 ### Tally pros and cons
 
-Tally is a good choice if you already use Zapier or Make and like to put your own system together. Three of the four musts on the catering list work for $0, and the customer emails need Pro.
+Tally is a good choice if you already use Zapier or Make and like to put your own system together. Three of the four musts on the training list work for $0, and the customer emails need Pro.
 
 If you'd like approvals or longer flows to be built in, it'll feel like something is missing. Fillout gives you those steps for free in the same tool as the form.
 
@@ -304,15 +304,15 @@ There's no submission limit on any plan beyond fair use:
 - **Pricing:** Free plan; Pro at $19 and Team at $49 a month, billed yearly
 - **What stands out:** totals that stay right when the order changes
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder known for its calculations. It copes well with complicated orders, such as ten menu items with a group discount and tax on top. Math works across fields, including ones that repeat.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder known for its calculations. It copes well with complicated orders, such as ten add-ons with a volume discount and tax on top. Math works across fields, including ones that repeat.
 
-The benefit shows when somebody changes their mind. If a dinner goes from 40 guests to 46, one number changes on the form and everything else follows:
+The benefit shows when somebody changes their mind. If a workshop goes from 40 people to 46, one number changes on the form and everything else follows:
 
 :::board
-title: A customer adds six guests
-columns: Line | 40 guests | 46 guests
-Plated dinner, $52 each | $2,080 | $2,392
-Open bar, $12 each | $480 | $552
+title: A customer adds six people
+columns: Line | 40 people | 46 people
+Live workshop, $52 each | $2,080 | $2,392
+Certificates, $12 each | $480 | $552
 Total | #$2,560 | #$2,944
 Deposit, 20% | $512 | $588.80
 pop: plus | One number changed | The form redid the other four
@@ -352,9 +352,9 @@ The step up for approvals is steep if you only need one person to say yes. Fillo
 
 [Zoho Forms](https://www.zoho.com/forms/) is the form builder in Zoho's suite. If you use the other apps, it saves you the integration work, since an order can land in Zoho CRM, Books or Desk without anything in between. The free plan also connects to Google Sheets, Microsoft Excel, Zapier and webhooks.
 
-From Standard, entries can go through several levels of sign-off. Payments are supported through Stripe, PayPal, Square and others, and subforms let people repeat a group of fields, such as one for each menu item. You can create a form from a prompt, a PDF or a photo.
+From Standard, entries can go through several levels of sign-off. Payments are supported through Stripe, PayPal, Square and others, and subforms let people repeat a group of fields, such as one for each add-on. You can create a form from a prompt, a PDF or a photo.
 
-The mobile app deserves a mention. It works offline, so you can take an order in a basement kitchen or a field with no signal and have it sent later.
+The mobile app deserves a mention. It works offline, so you can take an order at a conference booth with no signal and have it sent later.
 
 ### Zoho Forms pros and cons
 
@@ -393,11 +393,11 @@ Prices are from November 2026 and submission limits from December 26:
 
 [Formstack](https://www.formstack.com/) is a set of three tools that work as one. Forms collects the information, Documents puts it into a file, and Sign gets it signed. It has the highest starting price in this guide, and it's meant for organizations with a lot of paperwork.
 
-A lender is a typical case. Someone applies online, a manager approves it, and the agreement comes out already filled in with the applicant's details:
+A company that leases laptops and servers is a typical case. Someone applies online, a manager approves it, and the agreement comes out already filled in with the applicant's details:
 
 :::steps
 title: From application to signed agreement
-form | A customer applies | Income, loan amount, ID
+form | A customer applies | Company, equipment, contact
 check | A manager approves it | Inside Formstack
 page | The agreement is filled in | From the form's answers
 pen | The customer signs | Online
@@ -407,9 +407,9 @@ The Forms part has AI form creation, prefilled links, branded themes, logic and 
 
 ### Formstack pros and cons
 
-If every form at your company turns into a file that somebody has to sign, Formstack can take out most of the manual work. HIPAA is available as an add-on for Forms and Suite, which matters to clinics and hospitals.
+If every form at your company turns into a file that somebody has to sign, Formstack can take out most of the manual work. HIPAA is available as an add-on for Forms and Suite, which matters if you sell software for healthcare.
 
-A caterer or a small shop would be paying for a system built for someone else. For a form that ends in a signature, Paperform and Cognito Forms cost a fraction of the $250 Suite.
+A small software company would be paying for a system built for someone else. For a form that ends in a signature, Paperform and Cognito Forms cost a fraction of the $250 Suite.
 
 **Where Formstack shines:**
 - **Nothing gets retyped**: The answers go into the document, and the document goes to the signer.
@@ -462,14 +462,14 @@ Fillout Starter is the cheapest way to send one confirmation per order. Claritia
 Build a small version of your form in two of these tools and take one order all the way through. This one works well as a test, since it has a rule, a total and a payment:
 
 :::form
-title: Order catering for your event
+title: Order training for your team
 Your name | Hana Kim
-Guests | 40
-Menu | *Plated dinner, $52* / Garden lunch, $30
-Add an open bar for $12 a guest? | *Yes* / No
+People | 40
+Training | *Live workshop, $52* / Recorded course, $30
+Add certificates for $12 a person? | *Yes* / No
 Your total | $2,560
 button: Pay $512 deposit
-pop: check | 40 x $64 | Dinner and bar, worked out live
+pop: check | 40 x $64 | Workshop and certificates, worked out live
 :::
 
 Then check a few things:

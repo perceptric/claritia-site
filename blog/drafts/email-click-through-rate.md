@@ -10,7 +10,7 @@ Two percent.
 
 That's roughly the average, so if you've just seen 1.9% in your report and felt your stomach drop, you can sit back down. In an ordinary marketing email, 98 people out of 100 don't click on anything. It's the same for companies with a whole floor of marketers.
 
-It's still a number worth understanding, because a click is the first thing in your report that somebody did on purpose. This guide covers what's normal for your kind of business, how the number is worked out (there are three versions, and they get mixed up constantly), and what to do when yours is low. We'll also look at one email that had nearly every reason to get no clicks, and repair it.
+It's still a number worth understanding, because a click is the first thing in your report that somebody did on purpose. This guide covers what's normal for your kind of business, how the number is worked out (there are three versions, and they get mixed up constantly), and what to do when yours is low. We'll also look at one email that had nearly every reason to get no clicks, and rewrite it.
 
 :::answer
 A good email click-through rate is anything above 2%, which is about the average in the newest big studies. Above 3% is strong for most businesses, and the best senders get around 5%. Automatic emails, such as welcome emails and cart reminders, should do much better than that: 5% to 7% is average for them.
@@ -32,7 +32,7 @@ The trouble is that your report may show other numbers with very similar names. 
 | Total clicks | Every click, including the person who clicked four times | 84 ÷ 3,000 = **2.8%** |
 | Click-to-open rate, CTOR | People who clicked ÷ people who opened | 63 ÷ 1,200 = **5.25%** |
 
-All three are right, and they're answers to different questions. So when somebody at a networking breakfast says they get 12%, ask "of what?" It's nearly always the third one.
+All three are right, and they're answers to different questions. So when somebody at a conference says they get 12%, ask "of what?" It's nearly always the third one.
 
 For the rest of this article we mean the first: people, divided by delivered.
 
@@ -72,13 +72,13 @@ Two other companies fit the picture. Constant Contact says the average is [about
 
 They agree with each other much better here than they do on opens. That's a good reason to trust clicks more.
 
-### Why a restaurant gets 1% and a law firm gets 5%
+### Why software gets 1% and legal gets 5%
 
-It isn't because lawyers write better emails.
+It isn't because legal companies write better emails.
 
-Look at what each one is asking for. A law firm writes about a new rule in two sentences and links to the explanation. If you need it, you have to click. A restaurant writes "We've got asparagus from Thursday." You've read it, you're hungry, and you know where the restaurant is. There's nothing to click on, and the email worked perfectly.
+Look at what each one is asking for. A legal publisher writes about a new rule in two sentences and links to the explanation. If you need it, you have to click. A software company writes "Dark mode is on for everyone from today." You've read it, and you'll see it the next time you open the app. There's nothing to click on, and the email still did its job.
 
-So before you compare, ask whether your email needs a click at all. If the whole answer is in the email, a low click rate is fine. Count bookings, replies or people at the door.
+So before you compare, ask whether your email needs a click at all. If the whole answer is in the email, a low click rate is fine. Count replies, logins or people who used the feature.
 
 ## Campaigns and Automatic Emails Are Two Different Worlds
 
@@ -110,7 +110,7 @@ You've probably got robots if:
 - one person clicked on every link, including the privacy policy
 - several people at the same company did it in the same minute
 
-If you write to people at work, you'll have more of them than a shop that writes to people at home. Some tools remove them. Mailchimp, for example, [has filtered automatic clicks since August 2025](https://mailchimp.com/help/about-bot-activity/), so a drop around then may only mean that the robots left. Look for "bot filtering" in your tool's help pages.
+If you write to people at work, you'll have more of them than a company that writes to people at home. Some tools remove them. Mailchimp, for example, [has filtered automatic clicks since August 2025](https://mailchimp.com/help/about-bot-activity/), so a drop around then may only mean that the robots left. Look for "bot filtering" in your tool's help pages.
 
 If yours doesn't do it, don't start anything important from a single click. An automatic "I saw you were interested in our prices!" is awkward when it goes to a firewall.
 
@@ -121,7 +121,7 @@ Take your last ten campaigns, leaving out automatic emails, and write the click 
 | Your usual number | What it means | What to do |
 |---|---|---|
 | Under 1% | Most people find nothing to click on | Check that the email asks for one clear thing. See below |
-| 1% to 2% | Ordinary, especially for shops | Look at your best one and do that again |
+| 1% to 2% | Ordinary, especially for software and online stores | Look at your best one and do that again |
 | 2% to 3% | Average to good | Work on what happens after the click |
 | Over 3% | Strong | Send it to more of the right people |
 | Over 5% | Either excellent, or a small list of fans, or robots | Check for robots, then be pleased |
@@ -130,9 +130,9 @@ If your list is small, be careful with percentages. With 150 people, one click m
 
 ### The email with fewer clicks may be the better one
 
-Drizzle & Daughter sells umbrellas and repairs them. (We made them up. We'd like them to exist.) They've got 3,000 subscribers, and these are two of their emails:
+Here's an invented example. A company sells a tool that checks websites for broken links, and for $35 its team will fix what the tool finds. It has 3,000 subscribers, and these are two of its emails:
 
-| | "Which umbrella are you?" | "We fix the broken one" |
+| | "Which kind of website owner are you?" | "We fix the broken ones" |
 |---|---|---|
 | Delivered | 3,000 | 3,000 |
 | People who clicked | 120 (4%) | 45 (1.5%) |
@@ -140,13 +140,13 @@ Drizzle & Daughter sells umbrellas and repairs them. (We made them up. We'd like
 | Average order | $60 | $35 |
 | Money | $60 | $315 |
 
-The quiz was fun, and people like a quiz. The repair email got well under half the clicks and brought in five times the money, because each of those 45 people had a broken umbrella.
+The first email led to a quiz, and people like a quiz. The one about fixing links got well under half the clicks and brought in five times the money, because the people who clicked on it had a problem they wanted solved.
 
 So a click rate can tell you if an email made people curious. For what it was worth, you have to follow them to the next page. If you add [UTM tags](/blog/utm-parameters) to your links, you can see in Google Analytics what people did after they arrived.
 
 ## How to Improve Your Click-Through Rate
 
-Let's repair an email. This is what Drizzle & Daughter sent in September. It got 0.6%, which was 18 people:
+Let's rewrite an email. This is what the same company sent in September. It got 0.6%, which was 18 people:
 
 :::copy Before: 0.6%
 **Subject:** September News
@@ -155,13 +155,13 @@ Dear customers,
 
 Fall is upon us, and we have been busy! We're delighted to share our latest updates.
 
-Our new collection has arrived, with six patterns. Learn more here.
+Our new dashboard has arrived, with six themes. Learn more here.
 
-Did you know that we also repair umbrellas? Most repairs take around a week. Find out more on our website.
+Did you know that we also fix broken links for you? Most websites take around a week. Find out more on our website.
 
-We were at the Craft Fair last weekend. See the photos on Instagram.
+We were at a web conference last weekend. See the photos on Instagram.
 
-Follow us on Facebook. Read our blog. Visit our shop. Refer a friend.
+Follow us on Facebook. Read our blog. Visit our help center. Refer a friend.
 
 Best wishes,
 The team
@@ -170,38 +170,37 @@ The team
 There's nothing terrible in it. It just asks for seven things, all in the same quiet voice, and a reader who's being asked for seven things does none of them. Here's one way to write it again:
 
 :::copy After
-**Subject:** Is there a broken umbrella in your hallway?
-**Preview:** Bring it in before the 15th and it'll be ready for the rain.
+**Subject:** Is there a broken link on your pricing page?
+**Preview:** Send it before the 15th and it'll be fixed before the holiday rush.
 
 Hi [First name],
 
-Most of us have one. A rib has come loose, or it opens on one side only, and it's been standing in the corner since March because it was a good umbrella and you don't want to throw it out.
+Most websites have a few. A page was renamed in March, or a partner closed their site, and now somebody clicks on "See the plans" and gets an error.
 
-Don't. Nine times out of ten it's a $35 repair and it takes us a week. In October, when it starts raining, it takes three.
+You don't have to hunt for them yourself. Nine times out of ten it's a $35 fix and it takes us a week. In October, when everyone's getting ready for Black Friday, it takes three.
 
-**[Send us a photo of it]**
+**[Send us your web address]**
 
-We'll tell you today if it can be saved, and what it costs. If it can't, we'll say so.
+We'll tell you today what's broken, and what it costs to fix. If nothing is, we'll say so.
 
-Pilar
-Drizzle & Daughter
+Pilar, customer support
 
-P.S. The new ones are in too. There's one with herons on it.
+P.S. The new dashboard is live too. There's a dark theme.
 :::
 
 What changed?
 
-**1. It's about one thing.** The fair, the blog and the friends can have their own email, or none.
+**1. It's about one thing.** The conference, the blog and the friends can have their own email, or none.
 
-**2. It starts with the reader.** "Is there a broken umbrella in your hallway?" is about them. "We have been busy" is about the shop.
+**2. It starts with the reader.** "Is there a broken link on your pricing page?" is about them. "We have been busy" is about the company.
 
 **3. There's a reason to do it now.** It's a week today and three weeks in October. That happens to be true, so it doesn't need an exclamation mark.
 
-**4. The button says what happens.** "Send us a photo of it" is a small, clear thing to do. "Find out more" is homework. There are plenty more to borrow in our [call to action examples](/blog/call-to-action-examples).
+**4. The button says what happens.** "Send us your web address" is a small, clear thing to do. "Find out more" doesn't say what you'll find. There are plenty more to borrow in our [call to action examples](/blog/call-to-action-examples).
 
 **5. It's easy to press.** It stands on its own line, it's big enough for a thumb, and it comes before the reader has to scroll far.
 
-**6. The next page continues the sentence.** The button leads to a page with a place to upload a photo, and it doesn't lead to the homepage.
+**6. The next page continues the sentence.** The button leads to a page with one box for the web address, and it doesn't lead to the homepage.
 
 For the whole job, from an empty page to the last line, there's a guide on [how to write a marketing email](/blog/how-to-write-a-marketing-email).
 
@@ -213,15 +212,15 @@ You can have both. Link to the same page two or three times: once from the butto
 
 ### Send it to fewer people
 
-It sounds backwards, and it's the change that often makes the biggest difference. If the repair email goes only to people who bought an umbrella more than two years ago, fewer people get it, more of them have a broken one, and the rest of your list isn't bothered.
+It sounds backwards, and it's the change that often makes the biggest difference. If the email about broken links goes only to people who haven't checked their website for two years, fewer people get it, more of them have something to fix, and the rest of your list isn't bothered.
 
 ## Clicks in Claritia
 
-Claritia is made by us. It writes the email in your own colors and tone, sends it once you've approved it, and shows you [who clicked, and which link they clicked on](/platform/email). It can write two versions, so you can test one button against another. Links in a campaign get their UTM tags added for you. If you want to write only to people who've clicked on something before, you can describe that group in a sentence.
+Claritia is an AI marketing platform. It writes the email in your own colors and tone, sends it once you've approved it, and shows you [who clicked, and which link they clicked on](/platform/email). It can write two versions, so you can test one button against another. Links in a campaign get their UTM tags added for you. If you want to write only to people who've clicked on something before, you can describe that group in a sentence.
 
 ![An email being written in Claritia, with one photo, one heading and one button](/assets/blog/ui/ui-email-write.webp)
 
-It won't tell you what people did on your website after the click, since it doesn't track visitors. You'd use your shop's reports or Google Analytics for that. There's a 14-day trial, and after it a Free plan with 500 emails a month. Paid plans start at $59 a month. If you send one newsletter a month to 200 people, the Free plan is enough, and other free email tools will show you clicks as well.
+It won't tell you what people did on your website after the click, since it doesn't track visitors. You'd use Google Analytics or your product's own reports for that. There's a 14-day trial, and after it a Free plan with 500 emails a month. Paid plans start at $59 a month. If you send one newsletter a month to 200 people, the Free plan is enough, and other free email tools will show you clicks as well.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your next email around one button. You've got 14 days, and you don't need a card.
 
@@ -247,7 +246,7 @@ Usually because the email asks for too many things, or because nothing in it nee
 
 ### Is a 1% click-through rate bad?
 
-Not for a shop or a restaurant. MailerLite's middle value for online stores is 1.07%, and for restaurants it's 1.06%. For a nonprofit or a consultant it's on the low side.
+Not for a software company or an online store. MailerLite's middle value for software is 1.15%, and for online stores it's 1.07%. For a nonprofit or a consultant it's on the low side.
 
 ### Do more links mean more clicks?
 
@@ -255,4 +254,4 @@ Up to a point. In MailerLite's study, two to five links did best. They work best
 
 ### Which matters more, open rate or click rate?
 
-Click rate, in most cases. Apple's Mail app opens emails on its own, while a click is nearly always a person, once security robots are filtered out. Orders, bookings and replies matter more than either.
+Click rate, in most cases. Apple's Mail app opens emails on its own, while a click is nearly always a person, once security robots are filtered out. Trials, orders and replies matter more than either.

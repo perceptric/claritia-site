@@ -139,7 +139,7 @@ There are two [plans](https://www.averi.ai/pricing), and no yearly discount is s
 - **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month; 14-day free trial of Pro
 - **What stands out:** emails, social posts and forms are planned together as one campaign
 
-[Claritia](/) is an AI marketing platform that plans and produces whole campaigns. You type in a goal, such as "get 40 cafés to book a free water test by June 30," and it comes back with a timeline of emails, social posts and a sign-up form, all laid out on one calendar. You can move things around, edit the drafts and hand tasks to other people on your team.
+[Claritia](/) is an AI marketing platform that plans and produces whole campaigns. You type in a goal, such as "get 40 agencies to book a demo by June 30," and it comes back with a timeline of emails, social posts and a sign-up form, all laid out on one calendar. You can move things around, edit the drafts and hand tasks to other people on your team.
 
 The [AI agent](/platform/ai) is called Tia. It reads your website to learn your colors, fonts and tone, then saves what it learns about your brand, audience and goals as notes. You can open those notes and correct them, which is handy when it gets something wrong about your business. Every email and post stays a draft until you approve it.
 
@@ -309,19 +309,19 @@ For more options sorted by job, see our list of [AI marketing tools for small bu
 
 A new hire would spend their first two weeks asking you questions. Software asks one or two and gets started, then fills the gaps with advice that would fit almost any company. That's the main reason AI drafts end up sounding bland.
 
-You can avoid most of that with a short brief. Here's an example for a small company that sells water filters to coffee shops:
+You can avoid most of that with a short brief. Here's an example for a small company that sells an invoicing tool to software agencies:
 
 :::copy A one-page brief for an AI CMO
-Who we're for: owners of one to three coffee shops who've already paid for one espresso machine repair.
-Why us: we test your water for free and tell you if you don't need a filter.
-Our one goal: 40 free water tests booked between April 1 and June 30.
+Who we're for: agencies of 5 to 30 people who bill by the hour and have had an invoice disputed.
+Why us: every hour on the invoice links back to the ticket, so clients can check it themselves.
+Our one goal: 40 demos booked between April 1 and June 30.
 What we'll spend: $200 a month, tools included.
-Where we'll be: email and Instagram. Nothing new before July.
+Where we'll be: email and LinkedIn. Nothing new before July.
 What we won't do: scare people, invent deadlines, or say "game-changing."
 Who approves: the marketing lead, for anything a customer can see.
 :::
 
-The goal is the most important line. Forty tests in 13 weeks is about three a week, so you can check on any Friday whether you're on track. "Get more customers" doesn't tell you anything until it's too late to change course.
+The goal is the most important line. Forty demos in 13 weeks is about three a week, so you can check on any Friday whether you're on track. "Get more customers" doesn't tell you anything until it's too late to change course.
 
 "Why us" is usually the hardest line to write, and most companies end up with something like "quality and service." Try looking through old emails for a thank-you from a customer, and use their words. They'll often mention something you'd never have thought to say about yourself.
 

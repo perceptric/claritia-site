@@ -27,16 +27,16 @@ You can skip total likes, impressions on their own, and the daily follower count
 
 ## Start With What You Want
 
-The same number can be the most important one for one business and useless for another. A museum that wants visitors and a software company that wants to hire engineers shouldn't have the same report.
+The same number can be the most important one for one business and useless for another. A photo app that wants downloads and a security company that wants to hire engineers shouldn't have the same report.
 
 | You want | Track this first | Then this |
 |---|---|---|
-| Bookings or sales | Bookings from social media | Clicks on your link |
+| Trials or sales | Trials and orders from social media | Clicks on your link |
 | People to know you exist | Reach among non-followers | New followers a month |
 | Inquiries | Messages and form replies | What they ask about |
 | Repeat customers | Comments and replies from people you know | Story views, or email sign-ups |
 | Job applicants | Applications, and where they heard | Clicks on the job page |
-| Fewer support calls | The same questions coming up less | How fast you answer |
+| Fewer support tickets | The same questions coming up less | How fast you answer |
 
 If you can't choose between two rows, take the one that pays the bills.
 
@@ -44,23 +44,23 @@ If you can't choose between two rows, take the one that pays the bills.
 
 ### 1. Did It Bring Us Anything?
 
-This is the number your boss was asking about. How many people booked, bought, signed up, called or wrote to you because of social media this month?
+This is the number your boss was asking about. How many people signed up, booked a demo, bought or wrote to you because of social media this month?
 
 It's the hardest one to get, which is why so many reports leave it out and talk about impressions. But you don't need it to be perfect. There are three ways to get close:
 
 - **A form or booking page of its own.** If the link in your posts goes to a page that nothing else links to, everyone who signs up there came from social media.
 - **Tagged links.** You add a few words to the end of a link, and Google Analytics shows you which post a visitor came from. It takes a minute per post, and our guide to [UTM parameters](/blog/utm-parameters) has the names ready to copy.
-- **Asking.** "How did you hear about us?" on the form, or at the desk.
+- **Asking.** "How did you hear about us?" on the form, or at the start of a demo.
 
-Do the last one whatever else you do. In a [2023 test by SparkToro](https://sparktoro.com/blog/new-research-dark-social-falsely-attributes-significant-percentages-of-web-traffic-as-direct/), every visit that came from TikTok or WhatsApp showed up in analytics as if the person had typed in the address. For links sent in Facebook Messenger it was three out of four. It was a small test, about 1,100 visits. But if somebody sends your post to her husband and he books, your software will probably say he came from nowhere. He'll tell you it was his wife.
+Do the last one whatever else you do. In a [2023 test by SparkToro](https://sparktoro.com/blog/new-research-dark-social-falsely-attributes-significant-percentages-of-web-traffic-as-direct/), every visit that came from TikTok or WhatsApp showed up in analytics as if the person had typed in the address. For links sent in Facebook Messenger it was three out of four. It was a small test, about 1,100 visits. But if somebody sends your post to a colleague in a private chat and he signs up, your software will probably say he came from nowhere. If you ask him, he'll tell you who sent it.
 
 ### 2. Did the Right People See It?
 
 The basic number here is reach: people, counted once each, however many times they looked. Instagram and LinkedIn call it that, more or less, and Facebook has begun to say "viewers."
 
-The total is less interesting than who's in it. Look for the split between **followers and non-followers**. If nearly everyone who sees your posts already follows you, you're talking to the same room every week. That's fine for a yoga studio with full classes. It's a problem if you need new people.
+The total is less interesting than who's in it. Look for the split between **followers and non-followers**. If nearly everyone who sees your posts already follows you, you're talking to the same room every week. That's fine if your posts are there to help the customers you have. It's a problem if you need new people.
 
-Look at **where they are**, too. If you fix roofs in Leeds and your best video was seen by 40,000 people in Texas, you've had a lovely week and no customers. LinkedIn even shows [job titles and employers](https://www.linkedin.com/help/linkedin/answer/a516971), which is worth more than any reach figure if you sell to businesses.
+Look at **where they are**, too. If your payroll app only works in the UK and your best video was seen by 40,000 people in Texas, none of them can become customers. LinkedIn even shows [job titles and employers](https://www.linkedin.com/help/linkedin/answer/a516971), which is worth more than any reach figure if you sell to businesses.
 
 ### 3. Did They Care?
 
@@ -68,14 +68,14 @@ Some reactions take effort. Those are the ones to count.
 
 - **Shares and sends.** Someone thought of another person while looking at your post. It's how strangers find you.
 - **Saves.** They want to come back to it. Usually that means it was useful.
-- **Comments with words in them.** "How much is it for two?" is worth a hundred hearts.
+- **Comments with words in them.** "Does it work with Slack?" is worth a hundred hearts.
 - **Watch time,** for video. If half the people leave in the first three seconds, the problem's in the first three seconds, and now you know where to look.
 
 You can roll all of these into one figure, the engagement rate. It's handy for comparing a post that reached 500 people with one that reached 5,000. There are three ways to calculate it and they give very different answers, so read [how engagement rate works](/blog/engagement-rate) before you compare yours with anybody's.
 
 ### And One That Isn't a Number
 
-Write down the questions people asked this month. All of them, in their words. If four people wanted to know whether children can come, that's a post, a line on your website, and maybe a new product. No dashboard will ever show you that.
+Write down the questions people asked this month. All of them, in their words. If four people wanted to know whether your app works offline, that's a post, a line on your website, and maybe a new feature. No dashboard will ever show you that.
 
 ## What to Skip
 
@@ -92,30 +92,30 @@ You don't have to pretend these don't exist. Just don't spend time on them, and 
 | "Sentiment" and other scores out of 100 | You can read 30 comments yourself in five minutes | When you get thousands |
 | Numbers from every network added together | A view on TikTok and a view on LinkedIn aren't the same thing | Almost never |
 
-The follower count is the one people find hard to let go of. It's at the top of your profile and everybody can see it. But followers matter less than they used to. On TikTok, [about 73% of views](https://metricool.com/press-release-tiktok-study-2026/) come from a feed that has nothing to do with who follows whom. 900 people who live nearby will do more for a small business than 20,000 who came for one funny video.
+The follower count is the one people find hard to let go of. It's at the top of your profile and everybody can see it. But followers matter less than they used to. On TikTok, [about 73% of views](https://metricool.com/press-release-tiktok-study-2026/) come from a feed that has nothing to do with who follows whom. 900 people who do the job your product is made for will help you more than 20,000 who came for one funny video.
 
 Here's a quick test for any number: **if it doubled next month, what would you do differently?** If the answer is "be pleased," leave it out.
 
 ## What It Looks Like in Practice
 
-Let's try it on a made-up business that sells hot air balloon rides. A flight costs $260 a person and nobody books one on the spur of the moment. The goal for March is to sell 24 places in May. These are four of the month's posts:
+Let's try it on a made-up company that sells design software and runs a conference for its users every May. A ticket costs $260, and most people have to ask their manager before they buy one. The goal for March is to sell 24 of the places for May. These are four of the month's posts:
 
 | Post | Reach | Likes | Shares and saves | Clicks | Places booked |
 |---|---|---|---|---|---|
-| Sunrise over the valley, photo | 11,400 | 912 | 38 | 41 | 1 |
-| "What happens if it's windy?" | 2,100 | 47 | 66 | 88 | 9 |
-| The pilot's dog in the basket | 6,800 | 730 | 52 | 12 | 0 |
-| "What do you wear up there?" | 1,900 | 39 | 58 | 64 | 6 |
+| Last year's main stage, all lit up, photo | 11,400 | 912 | 38 | 41 | 1 |
+| "What if I have to cancel?" | 2,100 | 47 | 66 | 88 | 9 |
+| The office dog wearing a speaker badge | 6,800 | 730 | 52 | 12 | 0 |
+| "How do I get my manager to pay for it?" | 1,900 | 39 | 58 | 64 | 6 |
 
-Sort that by likes and the sunrise wins, then the dog. Any report would put them on page one.
+Sort that by likes and the stage wins, then the dog. Any report would put them on page one.
 
-Now read the last column. The two plain posts with a question in them brought in 15 of the 16 bookings. Look at their shares and saves as well. They reached far fewer people and got more of both than the pretty ones, because somebody was planning a birthday and had a nervous husband to persuade.
+Now read the last column. The two plain posts with a question in them brought in 15 of the 16 bookings. Look at their shares and saves as well. They reached far fewer people and got more of both than the pretty ones, because people were sending them to the manager they had to persuade, or keeping them for later.
 
 So what do you do in April?
 
-- **Write more answers.** "Can my mother come if she's 78?" "What does the basket feel like?" The questions are already in the messages.
-- **Keep the sunrise.** It reached the most new people. Put a line under it that leads somewhere: "Worried about the wind? We answered that on Tuesday."
-- **Keep the dog,** because everyone likes the dog. But once a month.
+- **Write more answers.** "Will the talks be recorded?" "Is it worth it if I'm new to the software?" The questions are already in the messages.
+- **Keep the stage.** It reached the most people. Put a line under it that leads somewhere: "Worried you'll have to cancel? We answered that on Tuesday."
+- **Keep the dog,** because everyone likes the dog, but only once a month.
 
 That took ten minutes and it changed next month's plan. If a report doesn't do that, it's a scrapbook.
 
@@ -167,7 +167,7 @@ Copy your three or four numbers into a sheet on the same day each month. The net
 
 ### What You'll See in Claritia
 
-We make [Claritia](/platform/social), and it was built around the first question. When people sign up through a Claritia form, it can show you which post they came from. So you see "84 sign-ups" next to a post, as well as its reach and engagement. It covers Instagram, Facebook, LinkedIn and X.
+[Claritia](/platform/social) is most useful for the first question. When people sign up through a Claritia form, it can show you which post they came from. So you see "84 sign-ups" next to a post, as well as its reach and engagement. It covers Instagram, Facebook, LinkedIn and X.
 
 ![Top posts in Claritia, listed by how many people signed up because of each one](/assets/blog/ui/ui-social-analytics.webp)
 
@@ -201,7 +201,7 @@ Once a month, for decisions. A quick look after each post is fine if you enjoy i
 
 ### Can I track sales from social media?
 
-Partly. Tagged links and a separate booking page will catch the people who click and buy straight away. Many see a post, think about it, and come back another way, so ask customers how they heard about you as well.
+Partly. Tagged links and a separate sign-up page will catch the people who click and buy straight away. Many see a post, think about it, and come back another way, so ask customers how they heard about you as well.
 
 ### Is social media analytics free?
 

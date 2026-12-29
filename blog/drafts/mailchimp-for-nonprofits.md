@@ -13,7 +13,7 @@ It's the budget meeting. The treasurer is going down the list of monthly payment
 
 They do. Mailchimp gives verified nonprofits 15% off, and nobody told you because it doesn't switch on by itself. You have to write and ask.
 
-So ask, by all means. But 15% off $135 is about twenty dollars, and there may be a bigger saving sitting in the account already. Mailchimp charges for everybody it has stored, including people who will never get your newsletter, and charities collect a lot of those. Every raffle, every fun run, every person who once sponsored a colleague's haircut.
+So ask, by all means. But 15% off $135 is about twenty dollars, and there may be a bigger saving sitting in the account already. Mailchimp charges for everybody it has stored, including people who will never get your newsletter, and charities collect a lot of those. They come from raffles, sponsored runs, online events and everybody who once gave $10 because a colleague asked.
 
 This guide covers both: how to get the discount and what it does to the price, and how to stop paying for people you don't write to. Then we'll look at what the other email tools charge a nonprofit, in case it's still too much.
 
@@ -50,15 +50,15 @@ Mailchimp sorts people into groups. **Subscribed** means they said yes to your e
 
 You can only send the newsletter to the first group. [All three count](https://mailchimp.com/help/about-mailchimp-pricing-plans/) toward your bill.
 
-There's a fourth group, **archived**, and those are free. Archiving takes somebody out of your active contacts while Mailchimp keeps their history. It's a drawer, not a shredder.
+There's a fourth group, **archived**, and those are free. Archiving takes somebody out of your active contacts while Mailchimp keeps their history. Nothing is deleted.
 
-Say you run a donkey sanctuary. You have a newsletter that people like, about 4,700 of them. You also have a shop, an open day and a scheme where you can adopt a donkey for somebody's birthday, and that's been going for nine years. So the account looks like this:
+Say you run a charity that repairs donated laptops and gives them to students. You have a newsletter that people like, about 4,700 of them. You also run online coding classes and a scheme where people can sponsor a laptop as somebody's birthday present, and that's been going for nine years. So the account looks like this:
 
 | Who they are | How many | Do they get the newsletter? | Do you pay for them? |
 |---|---|---|---|
 | Subscribers | 4,700 | Yes | Yes |
 | Unsubscribed | 1,900 | No | Yes |
-| Bought a gift adoption once, never signed up | 3,200 | No | Yes |
+| Sponsored a laptop as a gift once, never signed up | 3,200 | No | Yes |
 | **Total** | **9,800** | | |
 
 You think of it as a newsletter with 4,700 readers. Mailchimp sees 9,800 contacts, and you're on the 10,000 price. More than half of what you're paying for is people who never hear from you.
@@ -72,7 +72,7 @@ If you archive those 5,100, you fit in the 5,000 size. On Standard, this is what
 | Archive 5,100 people | $100.00 | $35.00 |
 | Both | $85.00 | $50.00 |
 
-That's $600 a year, and every single reader still gets the newsletter. If the sanctuary also moves to Essentials it pays $63.75, and the saving goes up to $855 a year. That's a lot of hay.
+That's $600 a year, and every single reader still gets the newsletter. If the charity also moves to Essentials it pays $63.75, and the saving goes up to $855 a year.
 
 ### How to archive them without losing anyone
 
@@ -89,19 +89,19 @@ Don't expect this month's bill to change. Mailchimp charges by the highest numbe
 
 You'll look at those 3,200 names and somebody will say it. "We're paying for them anyway. Why don't we just add them to the newsletter?"
 
-Because they bought a present. A man adopted a donkey called Gerald for his sister in 2022, typed his email address to get the receipt, and has no memory of you at all. If a newsletter turns up now, he'll wonder how you got his address, and there's a button next to it that says "spam." When enough people press that, your emails start going to the junk folder for the 4,700 who like them too.
+Because they bought a present. A man sponsored a laptop in his sister's name in 2022, typed his email address to get the receipt, and has no memory of you at all. If a newsletter turns up now, he'll wonder how you got his address, and there's a button next to it that says "spam." When enough people press that, your emails start going to the junk folder for the 4,700 who like them too.
 
-You can ask him, though. Do it somewhere he's already expecting to hear from you, like the letter that goes out with the adoption certificate or a donation receipt:
+You can ask him, though. Do it somewhere he's already expecting to hear from you, like the email that goes out with the gift certificate or a donation receipt:
 
-:::copy A line for your thank-you letter
-P.S. Would you like to know how [Gerald] is getting on? We send one email a month with news and photos from the yard, and you can stop it whenever you like.
+:::copy A line for your thank-you email
+P.S. Would you like to know where the laptops end up? We send one email a month with news from the workshop and the students, and you can stop it whenever you like.
 
-Sign up at [link], or write your email address on the slip and post it back to us.
+Sign up here: [link]
 :::
 
 It says how often you'll write and what will be in it, which are the two things anyone wants to know first. Change it to fit whatever you do. If you run a food bank, it's the story of what a $20 donation bought this month.
 
-Most people won't sign up, and that's all right. If 300 of the 3,200 do, the sanctuary has exactly 5,000 readers and still fits its size. Those 300 also chose you, so they're the ones who'll open the winter appeal.
+Most people won't sign up, and that's all right. If 300 of the 3,200 do, the charity has exactly 5,000 readers and still fits its size. Those 300 also chose you, so they're the ones who'll open the winter appeal.
 
 ## How to Get the Mailchimp Nonprofit Discount
 
@@ -141,21 +141,21 @@ We couldn't find how long the check takes. If your big appeal is in December, ap
 
 ## Where Mailchimp Gets Awkward for a Charity
 
-A charity's list doesn't grow like a shop's. It's flat for months, then there's an open day, and then there's Christmas. Mailchimp has a few rules that matter on exactly those days.
+A charity's list doesn't grow like a software company's, a few sign-ups a day. It's flat for months, then there's a fundraising day, and then there's Christmas. Mailchimp has a few rules that matter on exactly those days.
 
-**The free plan stops.** You get 250 contacts and 500 emails a month, so a full list gets two newsletters. For a brand-new charity that's fine. But put a sign-up sheet out at a spring fair, add 60 names in an afternoon, and you may be over. Run out of emails and sending stops until next month. Go over 250 people and it stops until you remove some or upgrade. You don't want to find that out halfway through an appeal, so move to a paid plan before a busy month and not during it.
+**The free plan stops.** You get 250 contacts and 500 emails a month, so a full list gets two newsletters. For a brand-new charity that's fine. But run one online event, add 60 names in an afternoon, and you may be over. Run out of emails and sending stops until next month. Go over 250 people and it stops until you remove some or upgrade. You don't want to find that out halfway through an appeal, so move to a paid plan before a busy month and not during it.
 
 **Paid plans keep going, and charge you.** Go over your size on a paid plan and the emails still go out. Mailchimp adds a charge for the extra contacts. That's the kinder of the two, but you'll only notice when the invoice comes.
 
-**A short peak costs the same as a long one.** Say the sanctuary starts December with its tidy 4,700. The appeal goes well and 800 people join, so now it's 5,500. In January, 600 of them leave again. December is still billed as 5,500, because that was the highest number that month.
+**A short peak costs the same as a long one.** Say the laptop charity starts December with its tidy 4,700. The appeal goes well and 800 people join, so now it's 5,500. In January, 600 of them leave again. December is still billed as 5,500, because that was the highest number that month.
 
-What helps is making room before the rush. Do your archiving in November, every November, and the new people take the places of the ones you've put in the drawer.
+What helps is making room before the rush. Do your archiving in November, every November, and the new people take the places of the ones you've archived.
 
 ## Do Other Email Tools Cost Less for Nonprofits?
 
 Yes, quite a few. Do the clean-up before you compare, though. Otherwise you're comparing somebody else's price with a Mailchimp bill you don't need to pay.
 
-These are monthly prices after each company's nonprofit discount, worked out from prices we read on December 22, 2026, and on December 29 for our own:
+These are monthly prices after each company's nonprofit discount, worked out from prices we read on December 22, 2026, and on December 29 for Claritia's:
 
 | Tool | Nonprofit discount | 2,500 contacts | 5,000 | 10,000 |
 |---|---|---|---|---|
@@ -167,7 +167,7 @@ These are monthly prices after each company's nonprofit discount, worked out fro
 | [Claritia Growth](/pricing) | None listed | $59.00 | $74.00 | $104.00 |
 | Mailchimp Standard | 15% | $51.00 | $85.00 | $114.75 |
 
-Moosend's first price is for up to 3,000 contacts. Claritia, which is ours, charges by emails sent, so we've counted four a month to everybody.
+Moosend's first price is for up to 3,000 contacts. Claritia charges by emails sent, so we've counted four a month to everybody.
 
 :::chart
 title: 5,000 contacts, after nonprofit discounts
@@ -197,15 +197,15 @@ We've compared more of them in our [Mailchimp alternatives](/blog/best-mailchimp
 
 ## Where Claritia Fits
 
-[Claritia](/solutions/nonprofits) is our own product, and if you just send a newsletter it isn't the one to get. Five rows in that table do it for less, Mailchimp Essentials included.
+If you just send a newsletter, [Claritia](/solutions/nonprofits) isn't the one to get. Five rows in that table do it for less, Mailchimp Essentials included.
 
-It makes more sense when one or two people are doing everything. A winter appeal is an email to past donors, a different one to volunteers, some posts and a page with a form. Usually that's three tools and a lot of copying, and one of them ends up with last year's target in it. In Claritia you'd write "Our winter hay appeal starts November 20, we need $8,000," and it drafts all of those pieces with dates. You change what you don't like, and nothing is sent or posted until you approve it.
+It makes more sense when one or two people are doing everything. A winter appeal is an email to past donors, a different one to volunteers, some posts and a page with a form. Usually that's three tools and a lot of copying, and one of them ends up with last year's target in it. In Claritia you'd write "Our winter laptop appeal starts November 20, we need $8,000," and it drafts all of those pieces with dates. You change what you don't like, and nothing is sent or posted until you approve it.
 
 ![A campaign in Claritia with emails, posts and a form across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-You pay for emails and not for contacts, so the 3,200 birthday donkeys wouldn't cost anything. Two newsletters a month to 4,700 people is 9,400 emails, and the $59 plan has 10,000. Everyone on the team gets a login, and forms can take donations through Stripe, PayPal or Square on that plan.
+You pay for emails and not for contacts, so the 3,200 people who once gave a laptop as a gift wouldn't cost anything. Two newsletters a month to 4,700 people is 9,400 emails, and the $59 plan has 10,000. Everyone on the team gets a login, and forms can take donations through Stripe, PayPal or Square on that plan.
 
-We don't have a nonprofit discount on the pricing page, though you can ask at hello@tryclaritia.com. There's a Free plan, but it's for one person, stops at 500 emails a month and can't take donations. The trial of the bigger plan lasts 14 days.
+Claritia's pricing page doesn't list a nonprofit discount, though you can ask at hello@tryclaritia.com. There's a Free plan, but it's for one person, stops at 500 emails a month and can't take donations. The trial of the bigger plan lasts 14 days.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next appeal drafted as emails, posts and a form.
 

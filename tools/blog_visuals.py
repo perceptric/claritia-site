@@ -217,7 +217,7 @@ def post(name, block, inline):
 
 
 def week(name, block, inline):
-    """Rows: "Mon | linkedin | How the menu started | 9:00": a day, a network or an icon, what it is, and a time or detail."""
+    """Rows: "Mon | linkedin | Why we rebuilt search | 9:00": a day, a network or an icon, what it is, and a time or detail."""
     meta, rows = parts(block, ("title", "pop"))
     li = ""
     for n, row in enumerate(rows):
@@ -296,12 +296,12 @@ def board(name, block, inline):
 
 # Banners ---------------------------------------------------------------------------------------------------------
 
-PEOPLE = ("woman-laptop-smile", "two-women-red-laptop", "man-big-laugh", "man-smiling-office", "woman-scarf-phone", "team-lunch", "two-men-cafe", "woman-laughing-laptop",
-          "man-plants-desk", "consult", "shop", "man-denim-shirt", "woman-glasses-laptop", "teams")
-FORM_ASKS = ("A quote form for kitchen remodels", "A demo request form with 4 questions", "A sign-up form for our spring class", "An intake form for new clients",
-             "A feedback form for our cafe", "A short survey for new customers", "A short contact form in our brand", "A waitlist form for our launch")
-ALL_ASKS = ("Write a welcome email for new subscribers", "Plan a week of LinkedIn posts for us", "A form for our spring tasting night", "Write an email that wins back quiet customers",
-            "Turn our launch into five social posts", "Plan a campaign for our summer sale")
+PEOPLE = ("woman-laptop-smile", "two-women-red-laptop", "man-big-laugh", "man-smiling-office", "woman-scarf-phone", "team-lunch", "woman-laughing-laptop",
+          "man-plants-desk", "consult", "man-denim-shirt", "woman-glasses-laptop", "teams")
+FORM_ASKS = ("A sign-up form for our beta", "A demo request form with 4 questions", "A registration form for our webinar", "An intake form for new clients",
+             "A feedback form for our new feature", "A short survey for new customers", "A short contact form in our brand", "A waitlist form for our launch")
+ALL_ASKS = ("Write a welcome email for new subscribers", "Plan a week of LinkedIn posts for us", "A form for our product webinar", "Write an email that wins back inactive users",
+            "Turn our launch into five social posts", "Plan a campaign for our next release")
 
 
 def banner(style: str, title: str, text: str, label: str, href: str, inline, what: str = "", asks=FORM_ASKS[:3]) -> str:

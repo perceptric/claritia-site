@@ -55,23 +55,23 @@ And in step 4, put the page in the subject line: "Contact form, prices page". If
 
 ## When You Need More Than Framer's Form
 
-Take a studio that makes and repairs stained glass, invented for this article. Two kinds of people write to them.
+Take a company that hosts databases, invented for this article. Two kinds of people write to it.
 
-The first kind has a question. Do you fix lampshades? Can I visit? For them there's a small form in the footer, three boxes, straight to the studio's email. It's Framer's own form, it matches the site to the pixel, and it should stay exactly as it is.
+The first kind has a question. Do you have a server in Europe? Which versions do you support? For them there's a small form in the footer, three boxes, straight to the support inbox. It's Framer's own form, it matches the site to the pixel, and it should stay exactly as it is.
 
-The second kind has a window. And here it gets complicated, because it might be a couple who'd like a panel above their front door, or it might be a church with twelve windows from 1890 and a hole in one of them. If one form asks both of them everything, the couple gets asked about scaffolding. The church gets asked about color ideas for the hallway. Both close the tab.
+The second kind has a project. And here it gets complicated, because it might be two founders who need a first database for a new app, or it might be a company with twelve old databases to move, one of which fails every other night. If one form asks both of them everything, the founders get asked about downtime and migration dates. The bigger company gets asked what it's planning to build. Both close the tab.
 
 So the project page needs a form that listens to the first answer:
 
 | Step | Question | What happens |
 |---|---|---|
-| 1 | What are you planning? Something new, or a repair? | Decides what comes next |
-| 2, for something new | Where will it go, and roughly what size? Any pictures you love? | The pictures stay with the request |
-| 2, for a repair | How many windows? How high up? Can you send photos? | The studio gets a Slack message right away |
+| 1 | What are you planning? Something new, or a move? | Decides what comes next |
+| 2, for something new | What are you building, and roughly how much data will it hold? Do you have a diagram? | The file stays with the request |
+| 2, for a move | How many databases? How big? How long can they be offline? | The team gets a Slack message right away |
 | 3 | When do you need it, and what's the budget? | Saved with the contact |
 | 4 | Name, email and phone | The contact goes to the CRM |
 
-The name and phone number come last on purpose. By then people have described the window their grandmother loved, and of course you'll need a way to reach them. On the first page, the same question feels nosy. We've written more about page order in our guide to [multi-step forms](/blog/multi-step-form).
+The name and phone number come last on purpose. By then people have described their project, and of course you'll need a way to reach them. On the first page, the same question feels nosy. We've written more about page order in our guide to [multi-step forms](/blog/multi-step-form).
 
 That's the test for each of your own pages. Does everyone get the same few questions, and does one person read the answers? Use Framer's form. If not, one of the next two sections is for you.
 
@@ -94,7 +94,7 @@ Your form stays exactly as you drew it, which is the reason to do it this way. B
 
 This time the form comes from another tool, and that tool does the talking to your CRM. You give up some control of the design, because you're choosing from the tool's styles.
 
-Any tool that gives you an embed code should work with Framer's **Embed** component. We'll show it with [Claritia](/), because it's ours and we know the steps.
+Any tool that gives you an embed code should work with Framer's **Embed** component. These are the steps with [Claritia](/), an AI marketing platform that includes forms.
 
 1. Describe the form in a sentence, or start from a template.
 2. Open the form's **Share** options, choose how it should show, and copy the snippet.
@@ -110,35 +110,35 @@ The first line fetches the form and the second marks the spot. The script loads 
 
 ![The share panel for a Claritia form, with a link, the embed code and a row of display choices](/assets/blog/ui/ui-forms-share.webp)
 
-Steps, conditional questions and follow-up emails are on every plan. HubSpot and ten other CRMs are on every paid plan and in the trial, and Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $59 a month or $47 billed yearly. The trial is 14 days, and after that you move to the Free plan, which takes 100 answers a month, shows our badge and doesn't send leads to a CRM.
+Steps, conditional questions and follow-up emails are on every plan. HubSpot and ten other CRMs are on every paid plan and in the trial, and Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $59 a month or $47 billed yearly. The trial is 14 days, and after that you move to the Free plan, which takes 100 answers a month, shows Claritia's badge and doesn't send leads to a CRM.
 
-There's also a middle way. If you love the form you've made in Framer, Claritia can receive its answers and send the follow-up, and you keep your design. There's more about that on our [Framer page](/integrations/framer).
+There's also a middle way. If you love the form you've made in Framer, Claritia can receive its answers and send the follow-up, and you keep your design. There's more about that on Claritia's [Framer page](/integrations/framer).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form for your Framer site, with steps and a reply that goes out after it.
 
 ## Write Back to Them
 
-The couple with the front door have sent four pictures and told a stranger what they can spend. It's Sunday. Did it arrive? Does anyone read these?
+The two founders have sent a diagram and told a company they don't know what they can spend. It's Sunday, and they can't tell whether it arrived or whether anyone reads these.
 
-An email that goes out by itself answers that. This is one the glass studio could use:
+An email that goes out by itself answers that. This is one the hosting company could use:
 
 :::copy After a project request
-**Subject:** Your window, and what happens next
+**Subject:** Your new database, and what happens next
 
 Hi {first name},
 
-Thank you, your message and your pictures are here, and we'll look at them properly this week.
+Thank you, your message and your diagram are here, and we'll look at them properly this week.
 
-You'll get an email from me by Thursday with a rough price and one or two questions. If it feels right, we'll come and measure. That takes about half an hour and you don't have to decide anything while we're there.
+You'll get an email from me by Thursday with a rough price and one or two questions. If it feels right, we'll have a call. That takes about half an hour and you don't have to decide anything while we're on it.
 
-One thing you could do before then: take a photo of the spot in the morning and another in the late afternoon. Glass looks completely different depending on the light, and it helps us choose the colors.
+One thing you could do before then: write down when your app will be busiest, and how many people might use it at that moment. That number matters more than the total amount of data, and it helps us choose the right size.
 
 {your name}
 :::
 
-You write that once. The photo idea is the best bit, because it gives them something nice to do while they wait, and you get a better first meeting out of it. Find the version of that for your own work.
+You write that once. The question about the busiest moment is the most useful part, because it gives them something to do while they wait, and the first call goes better for it. Find the version of that for your own work.
 
-The church shouldn't get this one. The church should get a phone call, and that's what the Slack message is for.
+The company with twelve databases shouldn't get this one. It should get a phone call, and that's what the Slack message is for.
 
 ## What Framer Forms Cost
 
@@ -152,7 +152,7 @@ Framer doesn't list a price for forms or embeds, or a limit on submissions. You 
 
 The free plan allows the most pages, which looks like a mistake until you read that it's meant for non-commercial sites and stays on a Framer address. A business wants its own domain, so that's Basic or Pro. Every extra person who edits the site is $20 a month.
 
-For the glass studio, with yearly prices all round:
+For the hosting company, with yearly prices all round:
 
 - **Framer's form, sending email:** $10
 - **Framer's form and Zapier, into a CRM:** about $30
@@ -204,7 +204,7 @@ Framer's forms page doesn't mention steps. If you know Framer well, you could bu
 
 ### Will an embedded form slow my site down?
 
-Any script adds a little. Ours loads after the page, so your content comes first. Whatever you embed, open the live page on your phone, off the wifi, and see how it feels.
+Any script adds a little. Claritia's loads after the page, so your content comes first. Whatever you embed, open the live page on your phone, off the wifi, and see how it feels.
 
 ### Can I embed Typeform or Tally in Framer?
 

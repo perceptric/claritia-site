@@ -14,7 +14,7 @@ This guide compares 8 tools on price, client approvals and reports. We worked ou
 
 ## What is a social media tool for agencies?
 
-A social media tool for agencies lets you plan, approve, publish and report on posts for several clients while keeping each client separate. A normal scheduler can also post to 20 accounts, but it may show them all in one calendar, and that's how the dentist's offer ends up on the brewery's page.
+A social media tool for agencies lets you plan, approve, publish and report on posts for several clients while keeping each client separate. A normal scheduler can also post to 20 accounts, but it may show them all in one calendar, and that's how the payroll app's offer ends up on the security company's page.
 
 There are four things to look for that a single business wouldn't need:
 
@@ -112,7 +112,7 @@ If your own logo has to be on everything, it's a harder choice, since removing M
 **What could be improved:**
 - **X is charged separately**: It's a small sum for one client and a large one for fifteen.
 - **White label needs a custom quote**: The Custom plan has no price on the page.
-- **Google locations use up brands**: A dental group with six offices would take six of your 15 places.
+- **Google locations use up brands**: An IT support company with six offices would take six of your 15 places.
 
 #### Metricool pricing
 
@@ -147,7 +147,7 @@ If you expect to go from three clients to five this year, SocialPilot's small st
 **Where Social Champ shines:**
 - **Cheap for the first three clients**: At $59, it's $21 a month below SocialPilot.
 - **Approvals by email link**: Clients who won't learn another tool can still say yes.
-- **Listening on the Agency plan**: It's useful for hotels, restaurants and other clients who get talked about.
+- **Listening on the Agency plan**: It's useful for popular apps, gadget makers and other clients who get talked about.
 
 **What could be improved:**
 - **The fourth client is expensive**: Moving up a plan costs $90 a month, even if that client has a single account.
@@ -176,7 +176,7 @@ Each client gets a workspace with room for six profiles. Colleagues can assign p
 
 Workspaces are sold in groups of 3, 7 and 15. In our example, eight clients is one too many for the $199 plan, so the agency pays $299 and has seven empty places. Look at how close you are to the next step before you sign up.
 
-Pinterest isn't on its list of networks. For interior designers, wedding venues and many shops, that will rule it out.
+Pinterest isn't on its list of networks. If a client gets visitors from there, as a design tool or a template library might, that will rule it out.
 
 #### Sendible pros and cons
 
@@ -213,9 +213,9 @@ These are the monthly [prices](https://www.sendible.com/pricing) for the plans w
 - **Pricing:** Agency $99 a month for 10 clients, Scale $199 for 30
 - **What stands out:** one client can have up to 11 accounts at the same price
 
-[Pallyy](https://pallyy.com/) is a scheduler, inbox and analytics tool that's priced by the client. Each client is a "social set" that holds up to 11 accounts, so a café with Instagram, TikTok, Facebook, Pinterest and a Google profile counts once.
+[Pallyy](https://pallyy.com/) is a scheduler, inbox and analytics tool that's priced by the client. Each client is a "social set" that holds up to 11 accounts, so a video editing app with Instagram, TikTok, Facebook, Pinterest and a Google profile counts once.
 
-The calendar can show an Instagram profile as a grid, so you see how the pictures will look next to each other before anything is published. That's a small feature, but clients in fashion, food or interiors tend to ask for exactly this. The inbox covers Instagram, Facebook, LinkedIn, TikTok and Google reviews.
+The calendar can show an Instagram profile as a grid, so you see how the pictures will look next to each other before anything is published. That's a small feature, but clients who sell design tools or good-looking hardware may ask for exactly this. The inbox covers Instagram, Facebook, LinkedIn, TikTok and Google reviews.
 
 Agency has ten sets and three people for $99. A fourth person adds $10, and so does each client after the tenth. In practice, you can grow from three clients to 15 while the bill goes from $109 to $159, without ever changing plans.
 
@@ -230,7 +230,7 @@ If you have more than four or five colleagues, the $10 seats start to matter, an
 **Where Pallyy shines:**
 - **Growth in $10 steps**: You always know what the next client will add, and it's less than SocialPilot's $16 in our example.
 - **Room for every network**: Eleven accounts per client means you won't have to choose between Threads and Pinterest.
-- **Google reviews in the inbox**: Handy for restaurants and salons, where reviews need an answer as much as comments do.
+- **Google reviews in the inbox**: Handy for hosting companies and IT support firms, where reviews need an answer as much as comments do.
 
 **What could be improved:**
 - **Three people included**: Most agencies will pay for at least one extra seat.
@@ -307,7 +307,7 @@ If you don't want to pay for a year in advance, it's harder to recommend, becaus
 
 **Where Kontentino shines:**
 - **Approvals are never an upgrade**: Even the €49 plan has them, for your team and for clients.
-- **Phone approvals**: A client can say yes from a train or a building site.
+- **Phone approvals**: A client can say yes from a train or between two conference talks.
 - **Unlimited accounts on Pro**: At €199 with analytics included, a large agency can stop counting.
 
 **What could be improved:**
@@ -397,7 +397,7 @@ A tool can send the reminder, but clients answer faster when you've agreed on th
 - **Send a week at a time, on the same day.** Clients get used to looking on Tuesdays.
 - **Name one person who decides.** With two approvers, each tends to wait for the other.
 - **Agree what happens if nobody answers.** The post can wait or go out. Either is fine if the client chose it.
-- **Ask a specific question.** "Is $45 still the right price?" gets a faster answer than "Any thoughts?"
+- **Ask a specific question.** "Is $45 a month still the right price?" gets a faster answer than "Any thoughts?"
 
 You can put this in your contract:
 
@@ -439,4 +439,4 @@ The client should. Ask to be added as an admin or partner, so that if you stop w
 
 ### Do my clients need social listening?
 
-Only if people talk about them without tagging them, as they might with a hotel or a food brand. Social Champ's Agency plan includes it, and so does [Vista Social](https://vistasocial.com/pricing/), which starts at $99 a month.
+Only if people talk about them without tagging them, as they might with a well-known app or a new gadget. Social Champ's Agency plan includes it, and so does [Vista Social](https://vistasocial.com/pricing/), which starts at $99 a month.

@@ -6,7 +6,7 @@ kind: workflow
 date: 2027-03-01
 ---
 
-The first client took you 30 hours, and you enjoyed all of them. You built the reply to new inquiries, the quote follow-up, the review request, and it worked.
+The first client took you 30 hours, and you enjoyed all of them. You built the reply to demo requests, the quote follow-up, the review request, and it worked.
 
 The second client took 30 hours too. That was less fun, because you were building nearly the same thing with different words. By the fifth you've got five accounts that are each a little different, and one of them has a step in it called "Wait 2 (new)." On a Friday afternoon that client calls to say the emails have stopped, and you open the account and can't remember why anything is where it is.
 
@@ -14,19 +14,19 @@ It's a good service to sell. Clients get it right away, and they pay every month
 
 To offer marketing automation as an agency, write one standard set of workflows and change only the words, the waits and the first question for each client. Test it together with the client before it goes live, and put the account in the client's name. Charge once for the setup and a monthly fee to look after it. In our example that's $1,000 and then $220 a month.
 
-- Five workflows cover most local service businesses.
+- Five workflows cover most small software and tech companies.
 - The first client takes about 30 hours. After that, plan on 10 each.
-- Start every new client with one workflow: the reply to a new inquiry.
+- Start every new client with one workflow: the reply to a new inquiry, such as a demo request.
 
 ## The Five Workflows, on One Page
 
-A heating company and a tailor don't have much in common until you look at what happens to their customers. Somebody asks for a price. They get a quote, or they just book. The work gets done. And some months later they need it again. At each of those points there's a message the business ought to send, and doesn't, because everyone's up a ladder.
+A hosting company and a security testing firm don't have much in common until you look at what happens to their customers. Somebody asks for a price or a demo. They get a quote, or they just sign up. Somebody sets them up. And some months later they renew, upgrade or order again. At each of those points there's a message the company ought to send, and doesn't, because everyone's busy with the product.
 
 Here's the whole set. Keep it in a document and not in a tool, so you can use it wherever a client happens to be. The brackets are what you'll change.
 
 :::copy Your master copy
 **1. New inquiry**
-Starts when: someone sends [the inquiry form].
+Starts when: someone sends [the demo or contact form].
 Reply right away with [what happens next, and when].
 At the same time, alert [the person on duty].
 If it's [urgent], show [the phone number] before anything else.
@@ -36,18 +36,18 @@ After 1 working day, ask whether somebody has been in touch.
 Starts when: a name goes on the "Quoted" list.
 Wait [3 days]. Ask if anything in the quote was unclear.
 Wait [7 more days]. Offer [something smaller].
-Before each email: if they're on "Booked," stop.
+Before each email: if they're on "Signed," stop.
 
-**3. Job done**
-Starts when: a name goes on the "Finished" list.
+**3. Setup done**
+Starts when: a name goes on the "Set up" list.
 Wait [1 day]. Say thank you, with [one tip].
 Wait [5 days]. Ask for a review.
 If they're on "Had a problem," hold it until that's fixed.
 
 **4. Time to come back**
-Starts when: a name goes on the "Finished" list.
-Wait [the usual time between visits, less a week].
-If they haven't booked, remind them of what they had done last time.
+Starts when: a name goes on the "Set up" list.
+Wait [the usual time before they renew, upgrade or order again, less a week].
+If they haven't done it yet, remind them of what they bought and what they've used it for.
 
 **5. New subscriber**
 Starts when: someone joins through [the sign-up form].
@@ -56,49 +56,49 @@ After 4 days, answer [the question everybody asks].
 Then move them to the newsletter.
 :::
 
-Three of the five start when a name goes on a list, which looks a bit old-fashioned. A big company would have a booking system that reports when a job is finished. Your clients have Dave, and Dave can type a name into a list before he drives home. So this works for nearly anyone, including the ones who still keep appointments in a paper diary.
+Three of the five start when a name goes on a list, which looks a bit old-fashioned. A big company would have a CRM that reports when a new customer's setup is finished. Your clients have Dave in customer success, and Dave can type a name into a list when a call ends. So this works for nearly anyone, including the ones who still keep their deals in a spreadsheet.
 
-Don't lose the small lines at the bottom. Without "if they're on Booked, stop," a customer who books on Tuesday gets an email on Wednesday asking whether anything was unclear. Now it is. And "Had a problem" is there so that somebody whose boiler is leaking all over the hall hears from a person first, and not from a cheerful email about reviews.
+Don't lose the small lines at the bottom. Without "if they're on Signed, stop," a customer who signs on Tuesday gets an email on Wednesday asking whether anything was unclear. Now it is. And "Had a problem" is there so that somebody whose data import failed hears from a person first, and not from a cheerful email about reviews.
 
 ### Why the inquiry comes first
 
-If a client can only have one, give them number 1. People who need something often write to several businesses, and your client is busy with a customer when the message comes in. A reply in the first minute with something useful in it puts them ahead of whoever answers that evening.
+If a client can only have one, give them number 1. People who are choosing software often write to several companies, and your client is on another call when the message comes in. A reply in the first minute with something useful in it puts them ahead of whoever answers that evening.
 
-It's also the easiest one to show off. The client fills in their own form, their phone buzzes, and there's an email in their own words. They'll tell their brother-in-law about it, and he owns a garage.
+It's also the easiest one to show off. The client fills in their own form, their phone buzzes, and there's an email in their own words. They'll tell the next founder they have coffee with, and that could be your next client.
 
 ## Make It Sound Like Them
 
 Here's what the same five workflows turn into for three made-up clients.
 
-| | A heating company | A window cleaner | A tailor |
+| | A hosting company | A video editing app | A security testing firm |
 |---|---|---|---|
-| First question on the form | "Is your heating off right now?" | "Roughly how many windows, and how high?" | "When do you need it by?" |
-| The first reply says | Call this number | A price range and the next free days | Whether that date is possible |
-| Wait after a quote | 2 days | There isn't a quote | 5 days, because somebody's mother has a say |
-| Time to come back | 11 months | 7 weeks | 6 months, when the seasons change |
-| Who gets the alert | Whoever's on call | The owner | The shop |
+| First question on the form | "Is your site down right now?" | "Roughly how many videos a month, and how long?" | "When do you need the report by?" |
+| The first reply says | Call this number | A price range and the next free demo times | Whether that date is possible |
+| Wait after a quote | 2 days | There isn't a quote | 5 days, because finance has a say |
+| Time to come back | 11 months, before the yearly renewal | 7 weeks, when many people need a bigger plan | 6 months, when the next test is due |
+| Who gets the alert | Whoever's on call | The founder | The sales team |
 
-Start with the first question, because it changes the most. A family with no heating in January shouldn't be filling in a form at all. So for the heating company the phone number sits right at the top, above the first field, and the form is for people who'd like a new boiler sometime this year.
+Start with the first question, because it changes the most. A company whose website is down shouldn't be filling in a form at all. So for the hosting company the phone number sits right at the top, above the first field, and the form is for people who'd like to move their site sometime this year.
 
-The tailor's customers have a wedding on a date that isn't going to move, so they don't care about your client's story or his cutting table. They want to know if the 14th is possible.
+The security firm's customers need a report for a big customer of their own, by a date that isn't going to move, so they don't care about your client's story. They want to know if the 14th is possible.
 
-:::copy First reply from the tailor
-**Subject:** Your suit, and the 14th
+:::copy First reply from the security firm
+**Subject:** Your security test, and the 14th
 
 Hi [First name],
 
-Thanks for writing. This is an automatic reply, and [Name] in the shop will confirm everything by [time] tomorrow.
+Thanks for writing. This is an automatic reply, and [Name] on our team will confirm everything by [time] tomorrow.
 
-For [alterations to a suit] we usually need [ten days], so [the 14th] should be fine if you can come in by [the 2nd]. Bring the shoes you'll be wearing. People forget the shoes.
+For [a test of one web app] we usually need [ten days], so [the 14th] should be fine if you can give us access by [the 2nd]. Please set up a test account with admin rights for us. People forget the test account.
 
-It normally costs between [$60 and $110], and we'll tell you exactly at the fitting.
+It normally costs between [$6,000 and $11,000], and we'll tell you exactly after a short call.
 
-Reply with a day that suits you.
+Reply with a time that suits you.
 
-[Business name]
+[Company name]
 :::
 
-You'd never guess that this came from the same page as the heating company's. That's what you're after. Rewrite the emails for every client, even two in the same trade, and especially two in the same town. Someone who's comparing tailors will write to both, and if both answers say "People forget the shoes," you've got two phone calls to make.
+You'd never guess that this came from the same page as the hosting company's. That's what you're after. Rewrite the emails for every client, even two that sell the same kind of software, and especially two that compete. Someone who's comparing security firms will write to both, and if both answers say "People forget the test account," you've got two phone calls to make.
 
 ## One Call Before You Build Anything
 
@@ -106,10 +106,10 @@ Everything that goes in the brackets is in your client's head. You can get it ou
 
 :::copy Questions for a new client
 1. Where do new inquiries come from, and who answers them?
-2. How fast do you usually reply? And on a Saturday?
+2. How fast do you usually reply? And on the weekend?
 3. Which ones are urgent?
-4. What does everybody ask before they book?
-5. How long is it before a customer needs you again?
+4. What does everybody ask before they buy?
+5. When do customers usually renew, upgrade or order again?
 6. What should we never say or promise?
 7. Do you have a list of past customers, and did they agree to get emails?
 8. Who can approve an email within one working day?
@@ -119,11 +119,11 @@ Everything that goes in the brackets is in your client's head. You can get it ou
 
 Seven, eight and nine can each hold up a whole project, so listen carefully there.
 
-**The list.** A client will offer you a thousand old customers with real pride. Don't import them until you know where they came from. In the US, marketing emails also need honest sender details and subject lines, a postal address and a working unsubscribe link, and the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) goes through each one. Agree in writing on which of you looks after that.
+**The list.** A client will offer you a thousand old trial sign-ups with real pride. Don't import them until you know where they came from. In the US, marketing emails also need honest sender details and subject lines, a postal address and a working unsubscribe link, and the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) goes through each one. Agree in writing on which of you looks after that.
 
 **The approvals.** If nobody can say yes within a day, nine short emails take six weeks. Get a name.
 
-**The domain.** You'll need it to send from the client's own address. It may belong to a cousin who built the website in 2016. Start looking for the cousin now.
+**The domain.** You'll need it to send from the client's own address. It may be in the account of a contractor who built the website in 2016. Start looking for the contractor now.
 
 ## How Long It Takes
 
@@ -150,11 +150,11 @@ Set all the waits to a few minutes, and go through it together:
 
 1. The client fills in the form on their own phone and reads the reply out loud. If they wince at a sentence, change it there and then.
 2. Check who got the alert.
-3. Put a test name on "Quoted," then on "Booked." The follow-ups should stop.
+3. Put a test name on "Quoted," then on "Signed." The follow-ups should stop.
 4. Put a name on "Had a problem." The review request should wait.
 5. Unsubscribe, and check it worked.
 
-It's usually number 2 that turns something up. The alert goes to the owner, because the owner answered your questions, and it's Priya at the front desk who deals with inquiries. In the room, that takes a minute to fix. If you miss it, the owner thinks Priya has seen them, Priya doesn't know they exist, and customers wait.
+It's usually number 2 that turns something up. The alert goes to the founder, because the founder answered your questions, and it's Priya in sales who deals with inquiries. In the room, that takes a minute to fix. If you miss it, the founder thinks Priya has seen them, Priya doesn't know they exist, and customers wait.
 
 ## Hand It Over Properly
 
@@ -175,9 +175,9 @@ You're done when the client could run it for a month without you. That may sound
 
 Workflows that start from a list have one weakness. When people stop adding names, everything stops, and there's no error message. Nothing's broken. The software is sitting there waiting for a name.
 
-So on day 30, look at when each list last got one. For the window cleaner you might find that "Booked" had a new name yesterday and "Finished" hasn't had one for 16 days. He's certainly cleaned some windows since then. Those people haven't been asked for a review, and in seven weeks nobody will remind them.
+So on day 30, look at when each list last got one. For the video editing app you might find that "Signed" had a new name yesterday and "Set up" hasn't had one for 16 days. The team has certainly set up some customers since then. Those people haven't been asked for a review, and in seven weeks nobody will write to them about a bigger plan.
 
-You can't fix that in the software. Call him, and find the moment in his day when he could do it. Perhaps it's while the customer looks for their wallet.
+You can't fix that in the software. Call whoever keeps the list, and find the moment in their day when they could do it. Perhaps it's right after each setup call, before they open the next one.
 
 ## What to Charge
 
@@ -195,9 +195,9 @@ You can also have the client pay for the software and charge them $160. You earn
 
 ## Which Tool to Build It In
 
-First decide what you're selling. Some agencies want to give clients a login to "our platform," with their own logo on it. Others do the work and only need the client to say yes to it. [HighLevel](https://www.gohighlevel.com/pricing) is made for the first kind. [Claritia](/solutions/agencies) is ours, and it's for the second.
+First decide what you're selling. Some agencies want to give clients a login to "our platform," with their own logo on it. Others do the work and only need the client to say yes to it. [HighLevel](https://www.gohighlevel.com/pricing) is made for the first kind. [Claritia](/solutions/agencies) is for the second.
 
-HighLevel's prices were read on December 22, 2026, and ours on December 29. Both are billed monthly.
+HighLevel's prices were read on December 22, 2026, and Claritia's on December 29. Both are billed monthly.
 
 | | [Claritia](/pricing) | [HighLevel](https://www.gohighlevel.com/pricing) |
 |---|---|---|
@@ -209,11 +209,11 @@ HighLevel's prices were read on December 22, 2026, and ours on December 29. Both
 | Reselling it as your own | No | $497 plan |
 | Sales pipeline and booking | No | Yes |
 
-Every client in Claritia needs a plan of its own, so it goes up by $59 each time. HighLevel goes up in steps: $97 covers up to three clients, and $297 has no limit. Before usage, that makes us cheaper for one client and for four, and HighLevel cheaper at two, at three and from six up. With five it's $295 against $297, so choose on something else.
+Every client in Claritia needs a plan of its own, so it goes up by $59 each time. HighLevel goes up in steps: $97 covers up to three clients, and $297 has no limit. Before usage, that makes Claritia cheaper for one client and for four, and HighLevel cheaper at two, at three and from six up. With five it's $295 against $297, so choose on something else.
 
-"Plus usage" needs a question before you quote anyone. HighLevel charges separately for emails, texts, phone numbers and AI, and the pricing page doesn't say how much an email or a text costs. If you promise a fixed monthly fee and the client's busy season arrives, the difference comes out of your $160.
+"Plus usage" needs a question before you quote anyone. HighLevel charges separately for emails, texts, phone numbers and AI, and the pricing page doesn't say how much an email or a text costs. If you promise a fixed monthly fee and the client has a big launch, the difference comes out of your $160.
 
-Go with HighLevel if your clients need a pipeline and appointments, or if selling the software is the plan. Go with us if you're writing the emails, posts and forms, and you want each client's brand kept well away from the others.
+Go with HighLevel if your clients need a pipeline and appointments, or if selling the software is the plan. Go with Claritia if you're writing the emails, posts and forms, and you want each client's brand kept well away from the others.
 
 ## Setting Up a Client in Claritia
 
@@ -223,7 +223,7 @@ This one waits two days, then goes one of two ways depending on whether the firs
 
 ![A follow-up workflow in Claritia with a 2-day wait, a branch based on whether the first email was opened, and a label that shows it's waiting for approval](/assets/blog/ui/ui-app-email.webp)
 
-A few things to know before you promise it to anyone. We don't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on our pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $199 a month. Campaigns do on every plan.
+A few things to know before you promise it to anyone. Claritia doesn't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on the pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $199 a month. Campaigns do on every plan.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and build one client's inquiry form and first reply. You don't need a card.
 
@@ -243,7 +243,7 @@ It's a service where you set up automatic messages for clients, like replies to 
 
 ### How many workflows should a new client start with?
 
-Two at most: new inquiry and job done. The first brings in work, and the second gets their team used to updating a list. Add the others after a month.
+Two at most: new inquiry and setup done. The first brings in work, and the second gets their team used to updating a list. Add the others after a month.
 
 ### Should every client have their own account?
 

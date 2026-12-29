@@ -29,19 +29,19 @@ It's good at these:
 
 - **Getting you started.** Ask for ten ideas and throw away eight. Saying no to an idea is much quicker than having one.
 - **Turning one thing into five.** A long newsletter has several posts hiding in it. We go through a whole one in our guide to [content repurposing](/blog/content-repurposing).
-- **Being your customer.** "You've never been here and you're a bit shy. What would stop you from coming?" You'll often hear about something you forgot to say.
+- **Being your customer.** "You've never heard of our app and you don't have much time. What would stop you from starting a trial?" You'll often hear about something you forgot to say.
 - **Cutting.** Paste in a paragraph and ask for half of it. It's nearly always better.
 
-It's not good at knowing things about you. It has read more about marketing than anybody alive, and it doesn't know you're closed on Mondays. If your request leaves out a price or a date, it may write one in, and it won't mention it.
+It's not good at knowing things about you. It has read more about marketing than anybody alive, and it doesn't know that your trial lasts 14 days. If your request leaves out a price or a date, it may write one in, and it won't mention it.
 
 You can prevent most of that by telling it who you are and what it may use. Write this once and keep it in a note:
 
 :::copy A prompt to start every marketing chat
-I run [business] in [town]. We sell [what] to [who]. We sound [two or three words], and we never say [words you can't stand].
+I do the marketing at [company]. We sell [what] to [who]. We sound [two or three words], and we never say [words you can't stand].
 
 This month I want [one goal, with a number].
 
-Facts you can use: [dates, prices, address, link].
+Facts you can use: [dates, prices, what's in each plan, link].
 
 Ask me about anything that's missing before you start. Don't make up reviews, numbers or deadlines.
 :::
@@ -50,21 +50,21 @@ The top stays the same all year. The goal and the facts change each month. And t
 
 ## What Changes When You Connect Your Tools
 
-Let's use a board game café. It's made up. It has one owner, around 900 people on its email list, an Instagram account, and a free evening every Thursday that nobody's coming to. She wants to start a beginners' tournament.
+Let's use a small company with a design app. It's made up. The founder does the marketing herself. She has around 900 people on the email list, an Instagram account, and a live session every Thursday that nobody's coming to. She wants to turn it into a design challenge for beginners.
 
 Here's what she gets if she asks for the same things with and without her tools connected:
 
 | She asks | ChatGPT by itself | ChatGPT connected |
 |---|---|---|
 | "Which posts did best last month?" | "Could you paste the numbers?" | It looks in her social tool and tells her |
-| "Write a post about the tournament" | A post in the chat | A post on her calendar, with a date |
+| "Write a post about the challenge" | A post in the chat | A post on her calendar, with a date |
 | "Make a sign-up form" | A list of questions | A form with a link |
 | "Email everyone about it" | An email to copy | A draft in her email tool, for a real list |
 | "How did Tuesday's email do?" | It has no idea | Clicks and sign-ups |
 
 The writing in both columns is about the same, since it's the same ChatGPT. Two other things are different.
 
-It knows something about her. Maybe it turns out that photos of people laughing do better than photos of games. That's a better reason for the next post than anything it could think of by itself.
+It knows something about her. Maybe it turns out that short screen recordings do better than finished designs. That's a better reason for the next post than anything it could think of by itself.
 
 And the work ends up where it's needed. A draft in a chat is one more thing to do later. A draft on the calendar only has to be read.
 
@@ -88,7 +88,7 @@ AWeber lists an official ChatGPT connection as well.
 
 Start with the one you already use. If it isn't here, search its help pages for "MCP."
 
-The café needs posts, a form and an email, and nothing in the table does all three from ChatGPT. So its owner connects two: Metricool for the posts and Claritia for the rest.
+The company in our example needs posts, a form and an email, and nothing in the table does all three from ChatGPT. So its founder connects two: Metricool for the posts and Claritia for the rest.
 
 ## How to Connect a Tool to ChatGPT
 
@@ -138,7 +138,7 @@ Nothing can go wrong here except the answer. And sometimes it does. ChatGPT may 
 
 ### 2. Drafting
 
-> Write two posts about our beginners' tournament and save them as drafts. Don't schedule anything.
+> Write two posts about our beginners' challenge and save them as drafts. Don't schedule anything.
 
 Now it leaves work in your tools, but nobody else can see it. Open the drafts there, with the picture and the line breaks, and fix them.
 
@@ -152,14 +152,14 @@ Read all four. A lovely post on the wrong Thursday is still wrong.
 
 Some tools put in a stop of their own. Mailchimp says it shows you each change and asks you to confirm it. In Claritia, an email waits until an owner of the workspace approves it. With others, that sentence you just typed may be the only thing standing there. Find out which kind you have before you get to this stage.
 
-## A Week With ChatGPT at the Board Game Café
+## A Week With ChatGPT at a Small Software Company
 
-The first tournament is on Thursday, July 8, 2027, and there are 24 seats. The owner has a ChatGPT plan that lets her add both of her tools. This is everything she asks for:
+The first challenge is on Thursday, July 8, 2027, and there are 24 places. The founder has a ChatGPT plan that lets her add both of her tools. This is everything she asks for:
 
 | Day | What she types | What happens |
 |---|---|---|
 | Mon, June 28 | "Which of our posts got the most saves this month?" | It only reads |
-| Mon | "Make a sign-up form: name, email, and have you played before?" | A form goes live. She fills it in once to test it |
+| Mon | "Make a sign-up form: name, email, and have you used a design app before?" | A form goes live. She fills it in once to test it |
 | Tue, June 29 | "Draft an email to our list with a link to the form. Send me a test." | One email, to her |
 | Tue | "Schedule it for Wednesday at 5 pm." | It waits for her yes in Claritia |
 | Wed, June 30 | "Write three Instagram posts for this. Show me a table first." | Nothing yet |
@@ -175,7 +175,7 @@ She also threw one of its three posts away and wrote it herself. That's about no
 
 One thing held her back. Metricool's free plan only goes back 30 days, so she could ask about June and not about the spring.
 
-The form came up right in the chat, with a link she could copy:
+A form comes up right in the chat, ready to check and change:
 
 ![ChatGPT building a sign-up form through Claritia, with the finished form shown under the reply](/assets/blog/ui/ui-mcp-chatgpt.webp)
 
@@ -202,7 +202,7 @@ ChatGPT doesn't replace the email tool, either. It doesn't keep your subscribers
 
 ## How Claritia Fits In
 
-ChatGPT is a good place to think and a bad place to keep things. In a month, the café's owner will want to see the email she sent in June, and it'll be somewhere in a chat called "tournament ideas 2."
+ChatGPT is a good place to think and a bad place to keep things. In a month, you'll want to see the email you sent in June, and it'll be somewhere in a chat called "launch ideas 2."
 
 [Claritia](/platform/ai) is our marketing platform for email, social posts and forms, and it's where that work can live. From ChatGPT, you can have it build and publish a form, read the answers and sum them up, write an email in your brand, send you a test, and tell you how an email did. It gets your colors and your tone from your website, so you don't have to explain them each time.
 

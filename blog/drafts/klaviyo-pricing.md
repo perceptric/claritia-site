@@ -13,7 +13,7 @@ Klaviyo is an email and text marketing platform, used mostly by online stores. I
 
 Those prices are easy to look up. What is harder to predict is the number of people you'll be charged for. Klaviyo counts everyone it can email, and that includes shoppers who bought once and never joined your list. A single giveaway or one busy season can add thousands of them, and the bill goes up even if none of them ever buys again.
 
-This guide explains what Klaviyo costs at each list size, who counts toward that size, and the four reasons a bill goes up. It then shows five ways to bring the cost down without leaving Klaviyo, and compares the price with our own product. It's written for people who run small online stores.
+This guide explains what Klaviyo costs at each list size, who counts toward that size, and the four reasons a bill goes up. It then shows five ways to bring the cost down without leaving Klaviyo, and compares the price with Claritia's. It's written for people who run small online stores.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see what email costs when you pay for what you send, with no limit on contacts.
 
@@ -50,16 +50,16 @@ Accounts with more than 150,000 profiles get a custom price from Klaviyo's sales
 
 The steps in this table aren't even, and that is worth knowing before you plan a promotion. Going from 5,000 to 10,000 profiles doubles your list and adds $50 a month. Going from 10,000 to 15,000 adds half as many people again, and the Email plan jumps from $150 to $350. The same number of new contacts can cost four times as much, depending on where you start.
 
-Here is what that means in practice. We'll use one example through the rest of this guide: an online plant shop, with illustrative details. It has 10,000 active profiles and pays $150 a month. In spring it runs a giveaway, and 5,000 people enter. The campaign looks like a success, because the list has grown by half in two weeks. Then the next bill arrives:
+Here is what that means in practice. Take an online store that sells mechanical keyboards, has 10,000 active profiles and pays $150 a month. In spring it runs a giveaway, and 5,000 people enter. The campaign looks like a success, because the list has grown by half in two weeks. Then the next bill arrives:
 
 :::stats
-title: What the giveaway does to the plant shop's bill
+title: What a giveaway does to a keyboard store's bill
 $150 | a month before, with 10,000 people
 $350 | a month after, with 15,000 people
 $2,400 | more over a year
 :::
 
-The shop pays the extra $200 every month, whether or not the newcomers ever buy a plant. Most of them entered to win something, so many never will. This doesn't mean that giveaways are a bad idea, but the higher bill is part of what they cost, and it should be in the budget next to the prize.
+The store pays the extra $200 every month, whether or not the newcomers ever buy a keyboard. Most of them entered to win something, so many never will. This doesn't mean that giveaways are a bad idea, but the higher bill is part of what they cost, and it should be in the budget next to the prize.
 
 To avoid the same surprise, look up three prices on [Klaviyo's pricing page](https://www.klaviyo.com/pricing) before your next big sign-up campaign: the price at your size today, the price one step up, and the price at the size you'd reach if the campaign goes well. The page also lists sizes between the ones in our table. The difference between the first price and the third tells you how much the new contacts need to bring in each month before the campaign pays for itself.
 
@@ -78,7 +78,7 @@ The Email plan covers sending: campaigns to your whole list, and the automated e
 | Social marketing | Up to 250 profiles | Your full list |
 | Customer Hub, where shoppers see orders and get help | Not for your full list | Your full list |
 
-The question is therefore whether you'd use those three tools. At 10,000 profiles, the Marketing plan costs the plant shop $45 more a month. If the shop collects reviews for its rarer plants and those reviews help people buy, $45 is a reasonable price. If nobody on the team has time to ask for reviews or answer them, the shop pays for a feature that sits empty.
+The question is therefore whether you'd use those three tools. At 10,000 profiles, the Marketing plan costs $45 more a month. If you sell headphones or keyboards, where shoppers read reviews before they spend $150, that is a reasonable price. If nobody on the team has time to ask for reviews or answer them, you'd pay for a feature that sits empty.
 
 Most small stores can start on Email. You can move up on any day of the month, so there is no reason to buy Marketing early in case you need it. Wait until you reach the 50-order limit on reviews, or until someone has time to work on the social tools.
 
@@ -88,26 +88,26 @@ Most small stores can start on Email. You can move up on any day of the month, s
 
 An active profile is [any contact Klaviyo can email](https://help.klaviyo.com/hc/en-us/articles/115000976672), whether or not they agreed to your marketing. This definition is where most unexpected costs come from, because store owners usually think in terms of subscribers. "My subscribers" and "everyone Klaviyo can email" can be two very different numbers.
 
-The gap comes from how a store collects addresses. Someone who fills in your newsletter form is a subscriber. But someone who buys a single gift gives you an address too, and so does someone who types it at checkout and then leaves. Neither asked for your newsletter. Klaviyo stores all three, it could email all three, and so you pay for all three.
+The gap comes from how a store collects addresses. Someone who fills in your newsletter form is a subscriber. But someone who buys a single charger gives you an address too, and so does someone who types it at checkout and then leaves. Neither asked for your newsletter. Klaviyo stores all three, it could email all three, and so you pay for all three.
 
 There is one way to keep a person in your records without paying for them, which is to **suppress** them. Suppressing someone tells Klaviyo to stop emailing them while keeping their history, so their past orders still show in your reports. People who unsubscribe from email are suppressed too, so they don't count.
 
-These five people from the plant shop's account show how the rule works:
+These five people from a keyboard store's account show how the rule works:
 
 :::board
 title: Who counts toward the bill
 columns: Contact | What they did | Active profile?
 Maya Cole | Joined the newsletter | +Counts
-Theo Brandt | Bought one cactus in 2024, never signed up | -Counts
+Theo Brandt | Bought one cable in 2024, never signed up | -Counts
 Priya Shah | Signed up, no opens in two years | -Counts
 Rosa Lim | Opted out of texts only | +Counts
 Owen Hale | Unsubscribed from email | #Suppressed, doesn't count
 pop: users | Theo and Priya cost money | Neither reads the emails
 :::
 
-Only Owen is free. Rosa still counts because she opted out of texts, and Klaviyo can still send her email. That is fair, since she's a customer who wants to hear from the shop.
+Only Owen is free. Rosa still counts because she opted out of texts, and Klaviyo can still send her email. That is fair, since she's a customer who wants to hear from the store.
 
-Theo and Priya are different. He bought once and never came back, and she stopped reading two years ago. The shop pays for both every month and gets nothing from it. In your own account, people like these two are where the savings are, and we'll come back to them in the section on paying less.
+Theo and Priya are different. He bought once and never came back, and she stopped reading two years ago. The store pays for both every month and gets nothing from it. In your own account, people like these two are where the savings are, and we'll come back to them in the section on paying less.
 
 ## Why does a Klaviyo bill go up?
 
@@ -121,18 +121,18 @@ You do get a notice as you approach the limit, and that notice is the moment to 
 
 ### 2. You send more emails than your plan includes
 
-Ten emails per profile is plenty in a normal month. A store that writes to everyone once a week uses fewer than half of them. The holidays are different, because several offers and deadlines fall in the same few days. This is what one December week could look like for the plant shop, with every email going to all 10,000 people:
+Ten emails per profile is plenty in a normal month. A store that writes to everyone once a week uses fewer than half of them. The holidays are different, because several offers and deadlines fall in the same few days. This is what one December week could look like for a store that sells keyboards, with every email going to all 10,000 people:
 
 :::week
-title: The plant shop's week before the holidays
+title: A keyboard store's week before the holidays
 Mon | mail | Gift guide | 10,000 emails
-Tue | mail | Plants for beginners | 10,000 emails
+Tue | mail | Keyboards for beginners | 10,000 emails
 Wed | mail | Last day to order | 10,000 emails
 Thu | mail | Order deadline extended | 10,000 emails
 Fri | mail | Gift cards | 10,000 emails
 :::
 
-That week uses 50,000 of the month's 100,000 emails. If the weeks before it were also busy, the shop could reach its limit before the month ends. What happens then depends on your [upgrade setting](https://help.klaviyo.com/hc/en-us/articles/4405883690651), which has three options:
+That week uses 50,000 of the month's 100,000 emails. If the weeks before it were also busy, the store could reach its limit before the month ends. What happens then depends on your [upgrade setting](https://help.klaviyo.com/hc/en-us/articles/4405883690651), which has three options:
 
 - **Automatic upgrade:** you move to the next plan. This is on when you first buy, so it's what happens if you've never looked at the setting.
 - **Flexible overages:** you pay a one-time fee for the extra emails and stay on your plan.
@@ -144,17 +144,17 @@ That week uses 50,000 of the month's 100,000 emails. If the weeks before it were
 
 Klaviyo moves your plan up automatically, but it doesn't move it down automatically. Removing people from your list changes your profile count, and your plan stays where it was until you choose the smaller one yourself or turn on a setting called auto-downgrade.
 
-Suppose the plant shop sees the $350 bill and does the sensible thing. It suppresses the 5,000 giveaway sign-ups who never opened an email, and its list is back to 10,000 people. The owner assumes that the problem is solved:
+Suppose the store from the giveaway example sees the $350 bill and does the sensible thing. It suppresses the 5,000 giveaway sign-ups who never opened an email, and its list is back to 10,000 people. The owner assumes that the problem is solved:
 
 :::steps
 title: How a clean list can still cost $350
 star | The giveaway ends | 15,000 people, $350 a month
-users | The shop suppresses 5,000 | Back to 10,000
+users | The store suppresses 5,000 | Back to 10,000
 lock | The plan stays the same | No setting told it to move
 chart | The next bill arrives | $350, when it could be $150
 :::
 
-Nothing in the account looks wrong, which is why this is easy to miss. The shop now has the list of a $150 customer and the bill of a $350 customer, and it pays $200 too much every month until someone compares the two.
+Nothing in the account looks wrong, which is why this is easy to miss. The store now has the list of a $150 customer and the bill of a $350 customer, and it pays $200 too much every month until someone compares the two.
 
 ### 4. You send texts on top of email
 
@@ -170,14 +170,14 @@ You can lower the bill without leaving Klaviyo, and most of the savings come fro
 
 ### 1. Suppress people who've gone cold
 
-Start with the people who cost money and don't respond, like Theo and Priya in the example. Find everyone who hasn't opened, clicked or bought in the last six to twelve months.
+Start with the people who cost money and don't respond, like Theo and Priya in the table above. Find everyone who hasn't opened, clicked or bought in the last six to twelve months.
 
 Before you suppress them, send one last email and ask whether they want to stay. A few of them will, and it would be a mistake to remove a customer who was only busy. Keep the message short and make the choice clear:
 
 :::email
-from: Your plant shop
+from: Your keyboard store
 subject: Do you still want our emails?
-Hi there, we haven't heard from you in a while. If you'd still like plant tips and offers, click below and we'll keep sending them.
+Hi there, we haven't heard from you in a while. If you'd still like news about new keyboards, switches and offers, click below and we'll keep sending them.
 If not, you don't need to do anything. We'll stop writing.
 button: Yes, keep me on the list
 pop: check | One question, one button | No answer means suppress
@@ -187,9 +187,9 @@ Then suppress everyone who didn't answer. It can feel wrong to make a list small
 
 ### 2. Pick the smaller plan afterward
 
-As the plant shop found out, the cleanup doesn't lower the bill until the plan changes. There is also a delay to plan for: after a large cleanup, your active profile count can take up to 72 hours to update. If you suppress people the night before your billing date, the old number may still be there when you're charged.
+As the third reason showed, the cleanup doesn't lower the bill until the plan changes. There is also a delay to plan for: after a large cleanup, your active profile count can take up to 72 hours to update. If you suppress people the night before your billing date, the old number may still be there when you're charged.
 
-The answer is to work backward from the billing date. With a billing date of June 20, the shop's cleanup looks like this:
+The answer is to work backward from the billing date. With a billing date of June 20, the cleanup after the giveaway looks like this:
 
 :::board
 title: Cleanup before the June 20 bill
@@ -201,7 +201,7 @@ June 19 | Pick the smaller plan | +$350 to $150
 pop: cal | Allow 72 hours | The count needs time to refresh
 :::
 
-People get two weeks to answer the last email, the count gets three days to refresh, and the plan changes the day before the bill. From then on, the shop saves $200 a month.
+People get two weeks to answer the last email, the count gets three days to refresh, and the plan changes the day before the bill. From then on, the store saves $200 a month.
 
 ***Pro tip:** Set a reminder five days before each billing date. It leaves enough time for the cleanup, the 72-hour wait and the plan change before the next charge.*
 
@@ -228,7 +228,7 @@ With both in place, a busy December costs one extra fee, and a cleanup lowers th
 
 A cleanup removes the inactive people you have today. New ones arrive every week, and most of them come from the checkout, where every shopper who types an address becomes an active profile.
 
-If you never email these shoppers, suppress them on a schedule. Once a month is enough for a small shop, and it stops the list from growing back between cleanups. Be careful about who is on that list, however. Suppressing a person stops every email to them, so leave out anyone who should still get a cart reminder or another automated message.
+If you never email these shoppers, suppress them on a schedule. Once a month is enough for a small store, and it stops the list from growing back between cleanups. Be careful about who is on that list, however. Suppressing a person stops every email to them, so leave out anyone who should still get a cart reminder or another automated message.
 
 ### 5. Stay on Email unless you use the Marketing extras
 
@@ -240,17 +240,17 @@ There is no yearly discount to look for. Klaviyo's standard plans are billed mon
 
 For many online stores, yes. The reason is the connection between email and store data. Klaviyo knows what each person viewed and bought, so it can send an email that fits one customer at the right moment, and it does this without anyone pressing send.
 
-The plant shop could use this to write to everyone who bought a fern, two weeks after delivery:
+A store that sells keyboards could use this to write to everyone who ordered a build-it-yourself kit, two weeks after delivery:
 
 :::email
-from: Your plant shop
-subject: How is your fern settling in?
-Hi Jo, your fern has been home for two weeks. If the tips are turning brown, move it somewhere more humid. A bathroom often works well.
-It will need feeding soon, and this is the food we use on ours.
-button: See the fern food
+from: Your keyboard store
+subject: How is your new keyboard?
+Hi Jo, you've had your keyboard kit for two weeks. If the space bar rattles, a little grease on the stabilizers usually fixes it.
+This is the grease we use on ours, and one tube is enough for several keyboards.
+button: See the switch and stabilizer grease
 :::
 
-The customer gets advice at the moment they need it, and the shop has a good chance of selling plant food. An ordinary newsletter can't do this, because most of the list never bought a fern. When emails like this one bring in steady sales, they can cover the bill, and the price stops being the main question.
+The customer gets advice at the moment they need it, and the store has a good chance of selling an accessory. An ordinary newsletter can't do this, because most of the list never bought a kit. When emails like this one bring in steady sales, they can cover the bill, and the price stops being the main question.
 
 The same reasoning shows when Klaviyo is more than you need. If you don't run an online store, there is no order data, so its strongest features have nothing to work with. If you email a big list once or twice a month, you pay for ten sends per person and use one or two. And if you also need social posts and forms, you'll pay for other tools next to it.
 
@@ -260,7 +260,7 @@ To judge it fairly, find out how much of last month's sales came from automated 
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. It's our product, so check these numbers against both pricing pages.
+[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. Before you decide, check these numbers against both pricing pages.
 
 The two tools charge for different things. Klaviyo charges for the people you could email, and Claritia charges for the emails you send. Your contact list in Claritia can be any size. This means that neither tool is cheaper for everyone, and the answer depends on how many people you have and how often you write to them.
 
@@ -278,25 +278,25 @@ series: Klaviyo Email | Claritia
 50,000 people: 720 | 499
 :::
 
-For a small list, Klaviyo costs less. The two cost about the same at 2,500 people, and after that the gap grows in Claritia's favor, because each new contact adds to Klaviyo's price and only the emails add to ours.
+For a small list, Klaviyo costs less. The two cost about the same at 2,500 people, and after that the gap grows in Claritia's favor, because each new contact adds to Klaviyo's price and only the emails add to Claritia's.
 
 Sending more often closes the gap and then turns it around. At ten emails per person, which is the most that Klaviyo's price includes, 25,000 people cost $400 with Klaviyo and $534 with Claritia. A store that writes that often should compare the two at its own numbers.
 
-For the plant shop, the giveaway would add nothing by itself. The 5,000 newcomers would cost money only when the shop emails them, so it could write to them once, see who responds and leave the others alone.
+In the giveaway example, the 5,000 newcomers would add nothing to a Claritia bill by themselves. They'd cost money only when the store emails them, so it could write to them once, see who responds and leave the others alone.
 
 Growth also includes social posts for five accounts, forms and landing pages, unlimited teammates, and [campaigns](/platform/campaigns), where you describe a goal in one line and Claritia drafts the pieces in your brand. When you ask for an email, it writes two versions to choose from:
 
 ![Claritia writing two versions of a holiday email in a coffee brand's colors](/assets/blog/ui/ui-email-write.webp)
 
-The emails, posts and form for a campaign share one calendar, and nothing goes out until you approve it. A spring campaign for the plant shop could look like this:
+The emails, posts and form for a campaign share one calendar, and nothing goes out until you approve it. A spring launch for a new keyboard could look like this:
 
 :::board
-title: Spring repotting week
+title: Launch week for a quiet keyboard
 columns: Piece | Date | Status
-Email: time to repot | April 6 | +Approved
-instagram: Three signs a pot is too small | April 7 | +Approved
-Form: ask our plant doctor | April 7 | ~Waiting for you
-facebook: Repotting day at the shop | April 9 | ~Waiting for you
+Email: the quiet keyboard is here | April 6 | +Approved
+instagram: Three things that make a keyboard loud | April 7 | +Approved
+Form: help me pick my switches | April 7 | ~Waiting for you
+facebook: Your questions about the new board | April 9 | ~Waiting for you
 pop: check | Two pieces need your approval | They stay unsent until then
 :::
 

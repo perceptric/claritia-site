@@ -59,19 +59,19 @@ Prices were read on December 22, 2026, except for Canva on December 28 and Clari
 
 [Claude](https://claude.com/) is an AI chat assistant that writes, plans and works through long files. You type a request in plain language, read the answer, and ask for changes in the same conversation. It can turn rough notes into a newsletter, find five post ideas in one customer question, or read last year's price list and point out what's confusing.
 
-We'd start here because the other tools on this list mostly expect you to arrive with an idea. Claude can help you find one, and it's just as handy for a poster as it is for an email.
+We'd start here because the other tools on this list mostly expect you to arrive with an idea. Claude can help you find one, and it's just as handy for a slide as it is for an email.
 
 People are often disappointed by their first request, and it's usually because they gave it nothing to work with. Claude doesn't know your business until you describe it. Give it the details you'd give a new employee, and the answer will be much more specific:
 
 :::compare
 left: A request with no details
 right: A request with your details
-"Write a post about our frames" | "Write a post about our three new oak frames"
-Nothing about the reader | "It's for people who still have a print in a tube"
+"Write a post about our reports" | "Write a post about our three new client report templates"
+Nothing about the reader | "It's for freelancers who still build reports in a spreadsheet"
 No example of your style | "Match the tone of the two emails below"
 :::
 
-It helps to keep your prices, your opening hours and two emails you like in one note, then paste them in at the start of a conversation.
+It helps to keep your prices, your main features and two emails you like in one note, then paste them in at the start of a conversation.
 
 #### Claude pros and cons
 
@@ -99,7 +99,7 @@ If you already use [ChatGPT](https://chatgpt.com/) or Google's Gemini, there's l
 
 ### 2. Canva for marketing design
 
-- **Best for:** people with no design training who need posters, posts and price cards
+- **Best for:** people with no design training who need posts, slides and event banners
 - **Pricing:** Free plan; Pro $18/month or $180/year for one person
 - **What stands out:** you start from a finished design and change it
 
@@ -113,7 +113,7 @@ That scheduler makes Pro a possible replacement for Buffer if you already design
 
 If you need something that looks tidy this afternoon, Canva is a sensible place to go. It works for printed material as well as posts, which none of the other tools here are made for.
 
-If you're a trained designer, you may find templates limiting and prefer to start from a blank page. If you only need a poster twice a year, stay on the free plan.
+If you're a trained designer, you may find templates limiting and prefer to start from a blank page. If you only need a banner twice a year, stay on the free plan.
 
 **Where Canva shines:**
 - **Good results without training**: The spacing and fonts in a template are hard to get badly wrong.
@@ -158,7 +158,7 @@ If your writing is already clean and what you're missing is ideas, it won't add 
 
 **What could be improved:**
 - **Rewrites need Pro**: The free plan points out problems in a sentence, but it won't change the tone for you.
-- **It can't know your business**: If you write that you open at nine when it's really ten, you have to notice that yourself.
+- **It can't know your business**: If you write that your trial lasts 14 days when it's really 7, you have to notice that yourself.
 - **The Pro price is hard to read**: The page didn't say whether the figure was for monthly or yearly billing.
 
 #### Grammarly pricing
@@ -181,14 +181,14 @@ There are [three plans](https://www.grammarly.com/plans):
 
 Starter begins at $9 a month for 5,000 emails and includes AI writing. If you have 450 people on your list, that's enough to email everyone 11 times a month, and once or twice is plenty for most small businesses.
 
-The AI can write a draft, but choosing the subject is still up to you. Try to keep each email to one topic, so the reader knows what to do next. This example is from a picture-framing shop:
+The AI can write a draft, but choosing the subject is still up to you. Try to keep each email to one topic, so the reader knows what to do next. This example is from a company that makes a time tracking app for freelancers and agencies:
 
 :::email
-from: Your framing shop
-subject: The print you never framed
-Hi Priya, you told us last spring about a print you hadn't got around to framing.
-We have three new oak frames in the shop, and one of them would suit it. Bring the print in any afternoon and we'll try them together.
-button: See the oak frames
+from: Your time tracking app
+subject: The client report you never set up
+Hi Priya, you told us last spring that you wanted to send clients a monthly report and hadn't got around to it.
+We've added three report templates, and one of them would suit you. Pick a client, and it fills in the hours you've already tracked.
+button: See the report templates
 :::
 
 The free plan sends up to [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan). A newsletter to 450 people would therefore take two days.
@@ -227,14 +227,14 @@ If you want the email planned together with social posts and a form, Claritia is
 
 [Buffer](https://buffer.com/) is a tool for planning and scheduling social media posts. You write several at once, give each one a time, and Buffer publishes them. It covers 12 networks, including TikTok, YouTube, Pinterest and Threads, and you can answer comments from it too.
 
-The AI Assistant takes one idea and suggests a version for each network. That's helpful because people read them differently. Regular customers may stop for a longer story on Facebook, while on Instagram the picture does most of the work and the text can be short:
+The AI Assistant takes one idea and suggests a version for each network. That's helpful because people read them differently. Someone on LinkedIn may stop for a longer story, while on Instagram the picture does most of the work and the text can be short:
 
 :::post instagram
-from: Your framing shop
+from: Your time tracking app
 when: Thursday at 5:30
 photo: sunset-snap
-Ten years on a phone. Now it's going on the wall.
-What's the oldest photo you still haven't printed?
+Your hours are tracked and the client report is ready, so you can stop for the day.
+What will you do with the evening?
 :::
 
 You pay per channel, and one channel is one account. Two channels on Essentials cost $12 a month. That's good value for a business on two or three networks, but it adds up if you manage a lot of accounts.
@@ -275,16 +275,16 @@ Paying yearly gives you [two months free](https://buffer.com/pricing):
 
 It has the most generous free plan in this guide. Forms and submissions are unlimited within fair use, and logic, calculations, file uploads and payments through Stripe are all included.
 
-Forms are easy to forget when you think about marketing, but a good one can save you a lot of messages. If someone emails "How much is a frame?", you have to ask what it's for and how big it is before you can answer. A quote form asks all of that at once:
+Forms are easy to forget when you think about marketing, but a good one can save you a lot of messages. If someone emails "How much is it for my team?", you have to ask how many people there are and what they use now before you can answer. A quote form asks all of that at once:
 
 :::form
-title: What would you like framed?
+title: What does your team need?
 text: We'll send you a price by tomorrow.
 Name | Priya Nair
 Email | priya@example.com
-What is it? | *A photo* / A painting / Something else
-Rough size | 16 by 20 inches
-Add a picture | honeymoon-beach.jpg
+What do you use now? | *A spreadsheet* / Another app / Nothing yet
+Team size | 40 people
+Add a sample report | march-hours.xlsx
 button: Get my price
 :::
 
@@ -301,7 +301,7 @@ If the form is part of a campaign and you want a series of follow-up emails afte
 
 **What could be improved:**
 - **The badge stays until Pro**: $29 a month is a lot if that's the only thing you want to remove.
-- **Uploads stop at 10 MB per file**: That may be too small for print files or video.
+- **Uploads stop at 10 MB per file**: That may be too small for design files or video.
 - **No teammates on the free plan**: You'd need Pro to work on forms with someone else.
 
 #### Tally pricing
@@ -364,13 +364,13 @@ If you've barely started, hold off. Answer your customers' ten most common quest
 
 Solo includes five social accounts and 1,250 AI credits a month. The credits only pay for images and videos, and AI writing is unlimited. If you like connecting tools, it also works with automation services such as n8n and Make.
 
-Before you subscribe, think about whether AI video suits your business. If you make or repair something, a short clip filmed on your phone shows customers how the work is really done. A generated scene of a workshop could belong to anyone.
+Before you subscribe, think about whether AI video suits your business. If you sell software, a short recording of your screen shows customers how it really works. A generated scene of an office could belong to anyone.
 
 #### Blotato pros and cons
 
 Blotato is a good fit if your content is tips, news or explanations, where it doesn't matter much who or what is on screen. It also saves time if you publish the same video to several networks.
 
-If you'd only make a video now and then, use your phone and post it through Buffer. You'd save $29 a month, and your customers would see your real shop.
+If you'd only make a video now and then, record your screen and post it through Buffer. You'd save $29 a month, and your customers would see your real product.
 
 **Where Blotato shines:**
 - **It covers every step of a video**: You don't need separate apps for footage, voice, captions and publishing.
@@ -378,7 +378,7 @@ If you'd only make a video now and then, use your phone and post it through Buff
 - **It fits into automations**: You can have videos made and posted as part of a longer workflow.
 
 **What could be improved:**
-- **AI footage looks generic**: It can't show your own place or people.
+- **AI footage looks generic**: It can't show your own product or people.
 - **The trial needs a card**: It lasts 7 days and only lets you publish 5 posts.
 - **No approval step is mentioned**: Check each video yourself before it's posted.
 
@@ -398,14 +398,14 @@ The [plans](https://www.blotato.com/pricing) are based on accounts and credits:
 - **Pricing:** Free for 500 emails a month, then $59, $199 or $499
 - **What stands out:** it starts from your goal and prepares every piece together
 
-[Claritia](/platform/ai) is an agentic marketing platform. The other tools here each do one job, while Claritia plans a campaign and drafts the emails, social posts and forms for it. You tell it something like "Tell past customers about our October framing week," and it lays the pieces out by day:
+[Claritia](/platform/ai) is an agentic marketing platform. The other tools here each do one job, while Claritia plans a campaign and drafts the emails, social posts and forms for it. You tell it something like "Tell customers they can book a free setup call in our October setup week," and it lays the pieces out by day:
 
 :::week
-title: The week before October framing week
-Mon | form | Reserve a framing slot | Live all week
-Tue | facebook | Framing week starts Monday | 12:00
-Wed | mail | An invitation to past customers | 10:00
-Fri | instagram | Three days left to reserve | 17:00
+title: The week before October setup week
+Mon | form | Book a setup call | Live all week
+Tue | linkedin | Setup week starts Monday | 12:00
+Wed | mail | An invitation to customers | 10:00
+Fri | instagram | Three days left to book | 17:00
 :::
 
 The form comes first because everything else asks people to fill it in. Each social post is worded for its network, so one piece of news becomes four different posts:
@@ -457,7 +457,7 @@ For most people, Claude plus one tool for the busiest channel is a good start. I
 
 ## What does a set of AI marketing tools cost?
 
-Here's what three different sets would cost a business of two people that has 450 email subscribers and posts to Instagram and Facebook:
+Here's what three different sets would cost a business of two people that has 450 email subscribers and posts to LinkedIn and Instagram:
 
 | | Free set | Comfortable set | Full set |
 |---|---|---|---|
@@ -473,7 +473,7 @@ Here's what three different sets would cost a business of two people that has 45
 The totals are before tax. Canva isn't included because its free plan is enough for occasional designs, and Pro would add $18.
 
 :::chart
-title: Three sets of AI tools for a two-person shop, per month
+title: Three sets of AI tools for a two-person company, per month
 unit: $
 Free set: 0
 Comfortable set: 41
@@ -485,8 +485,8 @@ The free set and the comfortable set do the same jobs. The $41 only gives you mo
 We'd use the free plans for a month before paying for anything. You can't tell from a pricing page which limit will get in your way, but after a month of normal work you'll know. It might look like this:
 
 :::board
-title: The shop's first month on free plans
-columns: Tool | Free limit | Where the shop ended up
+title: A first month on free plans
+columns: Tool | Free limit | Where the company ended up
 Buffer | 10 posts waiting per channel | -Reached in week 1
 Claude | Resets every five hours | ~Paused twice
 Grammarly | 100 AI prompts | 30 of 100
@@ -505,12 +505,12 @@ Keep separate tools if they already do what you need. On price alone, they win: 
 The extra $38 pays for less work between the tools. With three of them, one campaign means writing the email, rewriting it as posts, building the form, and then checking that all three have the same details. That last step is where mistakes happen. Suppose you move an event back by a week and forget the form:
 
 :::board
-title: Framing week, in three separate tools
+title: Setup week, in three separate tools
 columns: Tool | Dates shown | Status
 Brevo email | October 11 to 16 | +Up to date
 Buffer posts | October 11 to 16 | +Up to date
 Tally form | October 4 to 9 | -Old dates
-pop: flag | One form was missed | Customers reserve the wrong week
+pop: flag | One form was missed | Customers book the wrong week
 :::
 
 Whether avoiding that is worth $38 a month depends on how often you run campaigns:
@@ -522,7 +522,7 @@ If you're not sure, run one real campaign each way and write down how long each 
 
 ## When not to buy a tool
 
-List your marketing jobs and how often you do each one before you pay for anything. For a small shop, the list might look like this:
+List your marketing jobs and how often you do each one before you pay for anything. For a small software company, the list might look like this:
 
 :::board
 title: Which jobs need a tool?
@@ -530,9 +530,9 @@ columns: Job | How often | Decision
 Social posts | Three times a week | +Buffer
 Quote requests | Most days | +Tally
 Newsletter | Once a month | +Brevo's free plan
-Window poster | Twice a year | -By hand
+Conference banner | Twice a year | -By hand
 New web pages | Once a year | -Skip Surfer
-Videos | When there's time | -Film on a phone
+Videos | When there's time | -Record the screen
 :::
 
 The first three come up regularly, and all of them can start on a free plan. The others don't happen often enough to justify a monthly charge.

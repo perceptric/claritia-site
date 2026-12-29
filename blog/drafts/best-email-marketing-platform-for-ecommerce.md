@@ -14,7 +14,7 @@ We compared eight platforms on which stores they work with, what they do automat
 
 ## What is an ecommerce email marketing platform?
 
-It's an email tool that's connected to your online store and uses your order data to decide who gets which email. An ordinary newsletter tool knows someone's name and address. An ecommerce one also knows that she bought a tin of tea in March and another in May, which tells you when to write to her next.
+It's an email tool that's connected to your online store and uses your order data to decide who gets which email. An ordinary newsletter tool knows someone's name and address. An ecommerce one also knows that she bought a spool of 3D printer filament in March and another in May, which tells you when to write to her next.
 
 Most of them cover four things:
 
@@ -57,7 +57,7 @@ These are monthly prices before tax and without sales, read on December 22, 2026
 - **Pricing:** plans from $59/month for 10,000 emails, plus a small free plan and a 14-day trial of Pro
 - **What stands out:** emails, social posts and a sign-up page for the same launch, drafted together
 
-[Claritia](/) is an AI marketing platform that turns a short description of a launch into a campaign. If you type "our winter blends come out on Thursday, free shipping until Sunday," you get the emails, a sign-up page, and posts for Instagram, Facebook, LinkedIn and X, each with its own date. You edit whatever you don't like and approve the rest.
+[Claritia](/) is an AI marketing platform that turns a short description of a launch into a campaign. If you type "our new filament colors come out on Thursday, free shipping until Sunday," you get the emails, a sign-up page, and posts for Instagram, Facebook, LinkedIn and X, each with its own date. You edit whatever you don't like and approve the rest.
 
 That helps most in [stores with a small team](/solutions/ecommerce), because launch week is also when everyone is busy packing orders. The marketing often gets written late, or the emails go out and the social posts never do.
 
@@ -104,7 +104,7 @@ Begin with the reminder for unfinished checkouts, which [doesn't count toward yo
 
 At around 60 orders a month, detailed targeting wouldn't tell you much anyway, because there aren't enough shoppers to see a pattern. That's the main reason not to pay for a bigger tool in the first year.
 
-You'll notice its limits once you start asking for groups like "bought green tea twice but never black tea." At that point, you're ready for one of the two tools that follow.
+You'll notice its limits once you start asking for groups like "bought filament twice but never a spare nozzle." At that point, you're ready for one of the two tools that follow.
 
 #### Shopify Messaging pros and cons
 
@@ -138,7 +138,7 @@ You're charged for what you send, and there's no contract:
 
 [Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform that records what each shopper does in your store and lets you act on it. If you want emails that react to individual behavior, it's the strongest tool in this guide.
 
-It can [see which products a known visitor views](https://help.klaviyo.com/hc/en-us/articles/115005080407). Someone who reads about the same smoky tea twice in a week could get an email about it on Saturday. Another customer who orders every ten weeks could get a reminder in week nine. You build these automations once, and they keep running.
+It can [see which products a known visitor views](https://help.klaviyo.com/hc/en-us/articles/115005080407). Someone who reads about the same 3D printer twice in a week could get an email about it on Saturday. Another customer who orders every ten weeks could get a reminder in week nine. You build these automations once, and they keep running.
 
 It also estimates which customers are likely to spend more in the future, and connects to more than 400 other tools. Setting all of this up properly takes weeks rather than an evening, so plan for that.
 
@@ -176,7 +176,7 @@ For a store with fewer orders, or one where nobody has the time, it's a lot of m
 
 [Omnisend](https://www.omnisend.com/) is an email, text and web push tool made for online stores. It connects to WooCommerce, BigCommerce and Wix as well as Shopify, so it's the first place to look if most of the advice you've read assumed you were on Shopify.
 
-The automations you're likely to need are built already. For a cart reminder, a welcome email or a follow-up after an order, you change the words and the timing and then switch it on. You can also group customers by what they've bought and how they shop.
+The automations you're likely to need are built already. For a cart reminder, a welcome email or a follow-up after an order, you change the words and the timing and then switch it on. You can also group customers by what they've bought and how they browse.
 
 If you have an account somewhere else, Omnisend moves it over for free in up to five days. Support is open around the clock, which is reassuring when your store is small and you're the whole technical team.
 
@@ -255,9 +255,9 @@ Paying yearly takes 10% off these [monthly prices](https://www.mailerlite.com/pr
 - **Pricing:** Standard is $100/month for 5,000 contacts; free up to 250
 - **What stands out:** more than 300 integrations, including plenty that have nothing to do with stores
 
-[Mailchimp](https://mailchimp.com/) is a general email marketing tool, and its long list of integrations is the best reason to choose it for a shop.
+[Mailchimp](https://mailchimp.com/) is a general email marketing tool, and its long list of integrations is the best reason to choose it for a store.
 
-Say you sell tea online, but you also run a café, hold tasting evenings and have a stall at the Saturday market. Your customers come from a till, a booking page, a paper sign-up sheet and an online checkout. Mailchimp is good at being the place where all of those end up, so someone who came to a tasting can hear about a new tea.
+Say you sell 3D printers online, but you also supply offices on invoice, run training webinars and take a stand at trade shows. Your customers come from a sales inbox, a webinar sign-up page, a badge scanner and an online checkout. Mailchimp is good at being the place where all of those end up, so someone who came to a webinar can hear about a new printer.
 
 On the Standard plan you get up to 200 automations and AI help with writing. Essentials is cheaper, but its automations stop after four steps, which is tight for anything beyond a welcome and a reminder.
 
@@ -270,7 +270,7 @@ Choose Mailchimp if your contacts come from many places and you want one list fo
 If orders and carts are what you want to act on, Omnisend and Klaviyo both do that better at a similar or lower price.
 
 **Where Mailchimp shines:**
-- **It connects to nearly everything**: Booking tools, tills and event platforms can all feed the same list.
+- **It connects to nearly everything**: Booking tools, payment systems and event platforms can all feed the same list.
 - **Large automation limit**: 200 on Standard is more than most small businesses will ever build.
 - **A discount for bigger lists**: At the time of writing, 10,000 contacts or more brings 15% off for a year.
 
@@ -335,7 +335,7 @@ Email plans are separate from your Wix site plan:
 
 Products, blog posts and discount codes can be dropped straight into a campaign. There are ready-made automations for a welcome, a discount and an abandoned cart, and AI help with the writing.
 
-You can keep as many contacts as you like, because the price depends on the emails you send. That's good for a shop that writes to 6,000 people before Christmas and then stays quiet for months.
+You can keep as many contacts as you like, because the price depends on the emails you send. That's good for a store that writes to 6,000 people before Christmas and then stays quiet for months.
 
 It's less attractive if you write every week. A weekly email to 5,000 people is 20,000 emails a month, and the smallest plan covers 500. We could only read that first price, so move the slider on the page to your own number before you decide.
 
@@ -377,7 +377,7 @@ With that in mind:
 - You get hundreds of orders a month and have time for detailed targeting: **Klaviyo**
 - You're on WooCommerce, BigCommerce or a growing Wix store: **Omnisend**
 - You send a monthly newsletter and want to pay as little as possible: **MailerLite**
-- You also have a café, classes or a market stall: **Mailchimp**
+- You also sell at trade shows, through resellers or on invoice: **Mailchimp**
 - You've just opened on Wix: **Wix Email Marketing**
 - You're on Squarespace and write a few times a year: **Squarespace Email Campaigns**
 
@@ -401,18 +401,18 @@ Try the same sum with your own numbers before you sign up for any of the more ex
 
 ## A refill email you can copy
 
-If you sell something that runs out, such as tea, pet food or shampoo, set up a refill reminder once the cart and welcome emails are working. Find ten customers who bought the same product twice, count the days between their orders, take the middle number, and send this about a week earlier:
+If you sell something that runs out, such as filament, printer ink or air purifier filters, set up a refill reminder once the cart and welcome emails are working. Find ten customers who bought the same product twice, count the days between their orders, take the middle number, and send this about a week earlier:
 
 :::copy Refill reminder
 **Subject:** Running low on [product]?
 
 Hi [First name],
 
-You bought [product] in [month], and most people finish one in about [number] weeks. So this is your nudge, before you run out on a Sunday.
+You bought [product] in [month], and most people finish one in about [number] weeks. So this is your nudge, before you run out halfway through a job.
 
 **[Order it again]**
 
-Still got plenty? Then try this: [one short tip or recipe].
+Still got plenty? Then try this: [one short tip for getting more out of it].
 
 [Your name]
 [Store name]

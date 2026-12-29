@@ -29,12 +29,12 @@ The company makes its money on paid plans, so the free one always has a boundary
 A small sign-up form like this one is easy to build with any of the tools below:
 
 :::form
-title: Saturday pottery class
-text: Two hours, one wheel each. Clay and aprons are included.
+title: Thursday dashboard workshop
+text: Two hours, live on video, with our analytics team. Bring your own data.
 Your name | Leo Martins
 Email | leo@example.com
-Which class? | *Morning* / Afternoon
-Have you done this before? | *Never* / Once or twice / Often
+Which session? | *Morning* / Afternoon
+Have you built a dashboard before? | *Never* / Once or twice / Often
 button: Pay $50 and book
 :::
 
@@ -106,18 +106,18 @@ We read prices and limits on each company's own pages on December 22, 2026, and 
 
 [Claritia](/) is an AI marketing platform with a form builder inside it, alongside email, social posts and campaigns. That makes it different from most of this list, where the form is the main product and marketing emails happen somewhere else.
 
-You can describe the form you want in a sentence, start from one of 1,000 templates, or drag and drop the fields yourself. This coffee tasting sign-up came from one short request, and the phone field was added by asking for it:
+You can describe the form you want in a sentence, start from one of 1,000 templates, or drag and drop the fields yourself. The sign-up form in this picture came from one short request, and the phone field was added by asking for it:
 
 ![Claritia building a coffee tasting sign-up form from one sentence, with a phone field added on request](/assets/blog/ui/ui-forms-build.webp)
 
 Multi-page forms, conditional logic, calculations and file uploads are on every plan, the free one included, and there's no cap on how many forms you make. When the form is done, Claritia drafts an email to go with it and waits for you to approve it. After that, each new sign-up gets something like this without you having to remember:
 
 :::email
-from: The pottery studio
-subject: You're booked for Saturday morning
-Hi Leo, thanks for signing up. We've saved you a wheel in the morning class.
-We start at 10:00, and the door opens at 9:45. Wear old clothes and keep your nails short, because clay gets everywhere.
-button: See how to find us
+from: Your analytics app team
+subject: You're booked for Thursday morning
+Hi Leo, thanks for signing up. We've saved you a seat in the morning session.
+We start at 10:00, and the call opens at 9:45. Have your login ready, and pick one report you'd like to rebuild as a dashboard.
+button: See how to join
 pop: bolt | Sent after each sign-up | You approve the wording once
 :::
 
@@ -125,7 +125,7 @@ As a purely free form builder, it's one of the smaller offers here. After the tr
 
 ### Claritia pros and cons
 
-Claritia is worth a look if a form is the start of a conversation, such as a class booking, a quote request or a newsletter sign-up. You'd otherwise need a form tool, an email tool and something to connect the two.
+Claritia is worth a look if a form is the start of a conversation, such as a workshop booking, a quote request or a newsletter sign-up. You'd otherwise need a form tool, an email tool and something to connect the two.
 
 If you only need to collect answers and read them, you'd be paying for things you won't use. Tally or Fillout will take far more submissions for free, and both accept payments at $0.
 
@@ -166,7 +166,7 @@ The company hosts data in Europe and doesn't use cookies to track visitors, whic
 
 ### Tally pros and cons
 
-For a freelancer, a club or a small shop where one person looks after the forms, Tally is the best free plan on this list. A form can suddenly get popular and it won't cost you anything.
+For a freelancer or a founder who looks after the forms alone, Tally is the best free plan on this list. A form can suddenly get popular and it won't cost you anything.
 
 It's less convenient once a second person needs to log in. Fillout includes unlimited seats for free, so choose that if you're sharing the work and 1,000 answers a month is enough.
 
@@ -239,7 +239,7 @@ The [price](https://www.fillout.com/pricing) depends on how many responses you c
 
 [Google Forms](https://www.google.com/forms/about/) is the form tool most people have already used, often without choosing it. You sign in with your Google account, pick your question types, and share the form by email, by link or on a web page.
 
-Answers show up as charts straight away and can flow into Google Sheets, where you can sort them or work out totals. Several people can edit the same form at once. It can also grade a quiz for you, which is handy for teachers and for training new staff.
+Answers show up as charts straight away and can flow into Google Sheets, where you can sort them or work out totals. Several people can edit the same form at once. It can also grade a quiz for you, which is handy for training new staff.
 
 There's very little to run into as far as limits go. Google's help page lists 500,000 responses per form and 1 GB of storage in total, from September 2026. A small company won't get anywhere near that with a lunch order.
 
@@ -272,7 +272,7 @@ Forms doesn't have a price of its own:
 
 [![Microsoft Forms homepage](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-- **Best for:** schools and offices that already work in Microsoft 365
+- **Best for:** companies that already work in Microsoft 365
 - **Pricing:** Free with a Microsoft account; included in business and school versions of Microsoft 365
 - **What stands out:** answers open in Excel, and work accounts have very high limits
 
@@ -340,9 +340,9 @@ If three forms feels like too few, you can often combine them. Start with a ques
 :::board
 title: One form that does three jobs
 columns: "What is this about?" | Questions that appear
-#Saturday class | Morning or afternoon, experience
+#Live workshop | Morning or afternoon, experience
 #Waiting list | Preferred date, number of people
-#Birthday party | Date, number of children, ages
+#Team training | Date, number of people, roles
 pop: flow | Three forms become one | Two are left for everything else
 :::
 
@@ -374,7 +374,7 @@ Without the rest of Zoho, the case is weaker. Tally gives you unlimited forms an
 - **Pricing:** Free Starter plan; Bronze $34/month; Silver $39/month; Gold $99/month, billed yearly
 - **What stands out:** a very large template library that's open to free users
 
-[Jotform](https://www.jotform.com/) is a form builder with templates for nearly everything. If you need a safety agreement for a pottery kiln or a consent form for a school trip, you can probably find something close and change the wording.
+[Jotform](https://www.jotform.com/) is a form builder with templates for nearly everything. If you need a loan agreement for test devices or a consent form for recorded user interviews, you can probably find something close and change the wording.
 
 You can go well beyond simple questions too. Jotform does conditional logic, translations, prefilled fields and answer piping, and its widgets add special fields for things a normal question can't handle. Submissions can turn into PDFs, go through an approval, or be sent to a CRM or spreadsheet.
 
@@ -415,19 +415,19 @@ These [prices](https://www.jotform.com/pricing/) are for yearly billing. Bronze 
 
 [Cognito Forms](https://www.cognitoforms.com/) is good at forms with sums in them. A customer picks what they want, the form works out the price as they go, and they pay through Square, Stripe, PayPal or Cognito Pay before they submit. All of that is free.
 
-Here's a simple version. Someone books a class, adds two extras, and sees the total before paying:
+Here's a simple version. Someone books a workshop, adds two extras, and sees the total before paying:
 
 :::form
-title: Book your class and extras
-Class | *Wheel, $50* / Hand building, $40
-Extra bag of clay | *Yes, $10* / No
-Fire your pots | *Yes, $8* / No
+title: Book your workshop and extras
+Workshop | *Dashboards, $50* / Reports, $40
+Practice files | *Yes, $10* / No
+Recording | *Yes, $8* / No
 Your total | $68
 button: Pay $68 and book
 pop: check | $50 + $10 + $8 | The form does the sum
 :::
 
-Repeating sections are handy for the same kind of work. A person ordering for a group can add as many items or guests as they need, without you guessing the number of rows in advance.
+Repeating sections are handy for the same kind of work. A person ordering for a group can add as many items or seats as they need, without you guessing the number of rows in advance.
 
 You can build as many forms as you want, but the free plan stops at 100 entries a month across all of them. It's also for one user, and so is the first paid plan.
 
@@ -445,7 +445,7 @@ For a plain contact form, there's no real reason to accept a cap of 100 when Tal
 **What could be improved:**
 - **A second user is expensive**: You need the Team plan, at $49 a month billed yearly.
 - **100 entries is the total for all your forms**: A feedback form and an order form share the same allowance.
-- **HIPAA is only on Enterprise**: Clinics would need the most expensive plan, at $149 a month billed yearly.
+- **HIPAA is only on Enterprise**: If you handle health data, you'd need the most expensive plan, at $149 a month billed yearly.
 
 ### Cognito Forms pricing
 
@@ -465,7 +465,7 @@ For a plain contact form, there's no real reason to accept a cap of 100 when Tal
 - **Pricing:** Free plan; Pro $49/month; Business $124/month, billed yearly
 - **What stands out:** you write the form as a page, with text and pictures between the questions
 
-[Paperform](https://paperform.co/) feels closer to writing a web page than filling in a form template. You write your text, add photos, and place the questions where they make sense. A form for a weekend course could open with pictures of the venue and a short description before asking anyone to book.
+[Paperform](https://paperform.co/) feels closer to writing a web page than filling in a form template. You write your text, add photos, and place the questions where they make sense. A form for a customer conference could open with pictures of the venue and a short description before asking anyone to book.
 
 A free account includes a lot. You can take payments through Stripe, PayPal, Braintree and Square, accept bookings, and collect three signed documents a month. Users and forms are unlimited. If you prefer, you can show one question at a time, the way Typeform does.
 

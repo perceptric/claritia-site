@@ -1,205 +1,204 @@
 ---
-title: 12 Email Newsletter Examples From Small Brands
-description: 12 real email newsletter examples from a bookshop, a bike shop, two farms and other small brands, with links to the issues, what's in them and what to borrow.
+title: 12 Email Newsletter Examples From SaaS and Tech Companies
+description: 12 real email newsletter examples from software and tech companies, with links to the issues, what's in each one, how often it goes out and what to borrow.
 category: Email
 kind: email
 date: 2027-08-20
 ---
 
-Most lists of newsletter examples are full of companies that have a person whose whole job is the newsletter. You look at the airline and the sneaker brand, admire the photography, and go back to your own empty page feeling slightly worse.
+Most lists of newsletter examples show you a nice design from a very large brand. That doesn't help much when you're a marketing team of two at a software company, the next issue is due on Thursday, and you don't know what to put in it.
 
-These twelve are from the other end of the street. There's a bookshop, a bike shop, two farms, a nursery, a yarn store, a wine importer and some people who are very serious about pocket notebooks. Every one is real, and each has a link to an issue, an archive or the page where they describe it. One or two have grown into something bigger, and we'll say so. All of them write like somebody works there.
+These twelve come from companies that sell software or electronics, or that work for the people who build them. Some are written by one founder and some by an editorial team. Every one is real, and each has a link to an issue, an archive or the page where they describe it. We read them in December 2026.
 
 :::answer
-The best small-brand newsletters have a fixed idea that makes the next issue easy to write: the day in the shop, the state of the trails, what's in this week's box, five things one person likes. Choose an idea like that before you choose a design. Most of the twelve below could be made with a plain template and a phone.
+The best SaaS and tech newsletters have a fixed idea that makes the next issue easy to write: what the team worked on this week, the news in one field, one lesson from building the product, or what customers used most. Choose an idea like that before you choose a design. Most of the twelve below could be made with a plain template.
 :::
 
 ## The 12 Newsletters, and the Idea Behind Each
 
 | | Newsletter | How often | The idea |
 |---|---|---|---|
-| 1 | Receipt from the Bookshop | Weekly, usually a Friday | What happened today |
-| 2 | Shop Dog Diaries, Parnassus Books | Now and then | The dog writes it |
-| 3 | Staple Day, Field Notes | Monthly | Everything that doesn't fit elsewhere |
-| 4 | NOVA MTB Weekly Newspaper, AL's Bike Shop | Weekly | Are the trails open? |
-| 5 | News from the Farm, Full Belly Farm | Weekly | A letter with the vegetables |
-| 6 | Fox Creek Farm | Weekly in season | What's in the box, and why it costs that |
-| 7 | Acer Gardens | Four times a year | Jobs for the season |
-| 8 | Haus of Yarn | Weekly | What came in |
-| 9 | Kermit Lynch Wine Merchant | Monthly | A story, then the bottle |
-| 10 | Rancho Gordo Bean Club | Four times a year | How to use what you bought |
-| 11 | Rivendell Bicycle Works | Every week or two | As little selling as possible |
-| 12 | Ari's Top 5, Zingerman's | Weekly | Five things one person likes |
+| 1 | Weeknotes from Buttondown | Most weeks, up to January 2026 | What the founder worked on |
+| 2 | Val Town Newsletter | When there's enough to tell | What we shipped and wrote |
+| 3 | Jason Fried, 37signals | Now and then | One thought from the CEO |
+| 4 | Python on Microcontrollers, Adafruit | Weekly, on Mondays | All the news in one field |
+| 5 | Building the Open Home, Open Home Foundation | Monthly | One argument, then the updates |
+| 6 | The Overflow, Stack Overflow | Weekly | The community's best questions |
+| 7 | Buttondown's monthly update | Monthly | New features, explained by a person |
+| 8 | Wisereads, Readwise | Weekly | What customers used the product on |
+| 9 | Ahrefs' Digest | Weekly | Industry news and our best posts |
+| 10 | build mode, PostHog | Every week or two | One lesson from our own work |
+| 11 | Bytes | Twice a week | Developer news with jokes |
+| 12 | Changelog News | Weekly, by its own page | The week's software news, also as a podcast |
 
-## Newsletters That Tell You About the Place
+## Newsletters That Tell You About the Company
 
-### 1. Receipt from the Bookshop
+### 1. Weeknotes from Buttondown
 
-Katie Clapham has an independent bookshop in St. Annes-on-Sea, on the English coast. About once a week, when she opens up, she [starts an email](https://katieclapham.substack.com/about). Through the day she writes down who came in and what they bought, and before she goes home she sends it.
+Buttondown is an email newsletter tool, and Justin runs it. In his [weeknotes](https://weeknotes.buttondown.email/) he writes about how he plans features, what's happening with revenue, and bugs he found interesting. He calls it public journaling.
 
-That's the whole format, and over 11,000 people subscribe. It's been made into a book.
+In [the issue from January 4, 2026](https://weeknotes.buttondown.email/archive/growing-the-support-function/), he says the number of customers grew by more than 60% in a year while support tickets grew by 30%. That's good news, and he explains why it still felt exhausting, and how the team is splitting up the queue. [Another one](https://weeknotes.buttondown.email/archive/unshipping-things/) is about deleting old code that nobody needed anymore.
 
-In one issue, a man with an empty-looking rucksack [has been trying to visit all week](https://katieclapham.substack.com/p/receipt-from-the-bookshop-165). The first time he came, the shop was shut for book club. On the third try he gets in and leaves with a stack of paperbacks. In [the last one before Christmas 2026](https://katieclapham.substack.com/p/receipt-from-the-bookshop-171), someone goes home with the only signed copy of a book in the shop, and there's a reminder of the last day for posting online orders.
+**What to borrow:** he doesn't have to look for a topic, because the week's work is the topic. If you run a small product, keep a note open from Monday to Friday and write down each decision. By Friday you'll have the issue. Leave out customer names unless they've said yes.
 
-**What to borrow:** she doesn't have to think of a topic. The door opens and there it is. If you have a counter, you've got this newsletter already and you've been letting it go home every night. Try it for one day. Leave out names unless people have said yes, and be kind.
+The last one in the archive when we looked was from January 11, 2026. A weekly note takes time, so it's fine to plan for one season and then decide again.
 
-Notice where the selling is, too. It's in the receipts. You read about somebody buying a book and you want the book.
+### 2. Val Town Newsletter
 
-### 2. The Shop Dog Diaries
+Val Town is a place to write and run small pieces of code from your browser. Its newsletter doesn't follow a schedule. Number 25 came in the summer of 2025, 26 in March 2026 and 27 in September.
 
-Parnassus Books in Nashville, which the novelist Ann Patchett co-owns, has an online magazine called *Musing*. It has staff picks every month and interviews with authors. It also has [the Shop Dog Diaries](https://parnassusmusing.net/2024/03/20/the-shop-dog-diaries-auggie-finds-his-spark/), written by the dogs. In a 2024 one, Auggie, who's new, tries to find out what his job is.
+[Number 26](https://blog.val.town/newsletter-26) covers half a year of new features, starting with a new writer introducing himself: "Sorry I'm not Steve!" (Steve is the founder, and used to write them.) He asks people to reply with what they'd like to see, and promises an answer. [Number 27](https://blog.val.town/newsletter-27) is a list of ten posts the team wrote over the summer, each with a sentence or two on what it's about and who wrote it.
 
-**What to borrow:** the staff picks are the useful part, and they're good. *It's Not About the Horse* was [the heading for June 2026](https://parnassusmusing.net/2026/06/04/staff-picks-jun26/), with 38 books under it. But people remember the dog.
+**What to borrow:** the list of ten. If you've published a lot and emailed nobody, you don't need a clever theme. Say that you're behind, list the posts, and give each one a line in your own words.
 
-You may not have a dog. You might have a van with a name, a coffee machine with moods or a cactus that's been dying since you opened. Give it a paragraph every month and see who asks after it.
+### 3. Jason Fried on HEY World
 
-### 3. Staple Day
+Jason Fried is the co-founder and CEO of 37signals, which makes Basecamp and HEY. [His newsletter](https://world.hey.com/jason) has one thought in each email, usually a few paragraphs of plain text, and it goes out when he has something to say.
 
-Field Notes makes memo books. Every month it sends a letter signed by Jim, with what it calls [a variety of stuff that doesn't really fit anywhere else](https://fieldnotesbrand.com/dispatches/staple-day-38). Staple Day is their word for the moment you reach the exact middle of a notebook and find the staples.
+In August 2026 he wrote about a free breakfast event where people paid $100 to sign up and got a $100 bill back at the door. [The follow-up two days later](https://world.hey.com/jason/5300-in-100s-the-verdict-74c41080) gives the result: 50 of 55 people came, against 38 of 84 at the event before.
 
-Each one starts with a *Short Version*, a list of what's inside, so you can decide if you've got time. [The June 2026 issue](https://fieldnotesbrand.com/dispatches/staple-day-33) had a contest. You took a photo of your notebook near a river, and twelve people won a set of notebooks.
+**What to borrow:** the numbers, and the second email. Lots of companies announce that they're trying something. Very few write again to say how it went, and that's the one readers are waiting for.
 
-**What to borrow:** two things. The short version at the top is a kindness to busy people, and it'll fit on any newsletter that's longer than a page. And the name is a private joke that only customers would get. If there's a moment everybody who uses your product knows, it may be sitting there waiting to be a title.
+It also shows that a newsletter from a software company can have no template, no pictures and no buttons.
 
 ## Newsletters People Need
 
-### 4. NOVA MTB Weekly Newspaper
+### 4. Python on Microcontrollers
 
-AL's Bike Shop is in Northern Virginia, and a lot of its customers ride mountain bikes there. On a Thursday, what they'd like to know is whether the trails will be a swamp on Saturday. So the shop [tells them](https://alsbikeshopweekly.substack.com/).
+Adafruit sells electronics parts and kits. It also sends [a newsletter every Monday](https://www.adafruitdaily.com/category/circuitpython/) with everything that happened that week in one narrow field: running Python on very small computers.
 
-One issue is called [*Freeze Thaw Cycle Explained*](https://alsbikeshopweekly.substack.com/p/freeze-thaw-cycle-explained). It explains why the ground's muddy when it hasn't rained, and gives you a rule: if you're leaving tracks, turn back. Others say when the shop ride leaves, or [give away store credit](https://alsbikeshopweekly.substack.com/p/answer-mtb-trivia-to-win-als-bike) for getting trivia right.
+It has new software versions, new boards, projects people have made and dates of coming events, and plenty of it is about other companies' products. The first one went out on November 15, 2016, and [the 400th](https://www.adafruitdaily.com/2026/08/24/python-on-microcontrollers-newsletter-circuitpython-day-2026-wraps-400th-newsletter-bao-chip-magic-and-more/) came in August 2026, with a short letter signed by its editor, Anne Barela.
 
-**What to borrow:** find the thing your customers check every week anyway, and be where they check it. A fishing shop has the river, a surf shop has the wind, a garden center has the frost. A roofer has the storm that's coming on Tuesday.
+**What to borrow:** find the thing your customers have to keep up with anyway, and do it for them. A payroll tool has changes in tax rules. A security scanner has this week's vulnerabilities. An app for online stores has whatever Shopify changed. Include news that isn't about you, or people will stop relying on it.
 
-It started late in 2025, so it's young. The freeze and thaw one was issue number 7, and you'd never guess.
+### 5. Building the Open Home
 
-### 5. News from the Farm
+The Open Home Foundation looks after Home Assistant and other smart home software. Its [monthly newsletter](https://newsletter.openhomefoundation.org/) is written by Paulus Schoutsen, who founded Home Assistant.
 
-Full Belly Farm in California sends boxes of vegetables to its members, and [every Monday there's an email](https://fullbellyfarm.com/our-csa/) to go with them, with recipes and how to store things.
+Each issue starts with something he has an opinion about, and the project news comes after it. [December 2026](https://newsletter.openhomefoundation.org/a-gift-that-nobody-else-can-steal/) is about Samsung starting to charge people to connect their appliances. He says that he's furious, explains what users can do about it, and only then gets to new projects and the shop.
 
-[The one from June 15, 2026](https://fullbellyfarm.com/news-from-the-farm-june-15-2026/) is signed by Elaine Swiedler, who runs the box program. It covers a new website, a land trust, pizza nights, picking your own zinnias, and the date of the fall festival.
+**What to borrow:** the order. The opinion comes first and gives you a reason to care about the updates. If your company believes something about its field, one issue can be about that belief and what you built because of it.
 
-**What to borrow:** the letter arrives with the thing. You've got a kohlrabi, and here's somebody telling you what to do with it. If you deliver something every week, or see people on a schedule, let the newsletter keep the same rhythm.
+You'll want to be fair and check your facts before you name another company, as readers will forward it.
 
-It's also a good answer to "what if I have lots of small news?" A letter can carry five small things if one person is telling you about them.
+### 6. The Overflow
 
-### 6. Fox Creek Farm
+Stack Overflow's [weekly newsletter](https://stackoverflow.blog/newsletter/) is put together by Cassidy Williams and the company's own team. It has posts from the blog, links from around the web, and questions from the Stack Exchange sites.
 
-Another farm with weekly boxes, this one in New York State. Its members get [a newsletter](https://foxcreekfarmcsa.com/newsletters/) with the expected harvest, recipes and farm news.
+The questions are the best part. [Number 361](https://stackoverflow.blog/newsletter/issue-361-testing-the-ai-boundaries/), from December 24, 2026, has "What would happen to a potato if it was in outer space?" and answers it in one line: "Space, an extraterrestrial air fryer."
 
-We picked it for one issue. In [October 2023](https://us16.campaign-archive.com/?u=ef8ea1924a1b9846bfb064314&id=527ea47764) it explained the farm's prices. Members can choose from three levels. The basic one covers the year's running costs and pays the workers the legal minimum. The next one up pays the long-term workers more and puts money aside for equipment wearing out. The top one starts a fund for things like a bathroom for visitors. Everybody gets the same vegetables.
-
-**What to borrow:** the nerve. Hardly any business tells its customers what the money's for, and it's one of the few things they're truly curious about. You don't need three price levels to do it. "Here's where your $40 goes" is an issue all by itself, and if your prices are about to go up, it's the one to send first.
-
-### 7. Acer Gardens
-
-A nursery in Deep River, Connecticut, that writes [four newsletters a year](https://www.acergardens.com/newsletters), one for each season. Spring has a complete list of garden chores. Fall has the cleanup, the bulbs and the houseplants. They mention the workshops that are coming up and the plants that are in.
-
-**What to borrow:** four. If once a month makes you tired, try once a season, and make it the kind that goes on the fridge. A list of jobs for the next three months gets used, and people come back to buy what the list says they need.
-
-It suits anything with seasons: boilers, boats, taxes, skin.
+**What to borrow:** your customers have already written half of it. Take three questions from your support inbox or your community each week, with permission, and answer each in a sentence with a link to the full answer. It helps the people who had the same question and didn't ask.
 
 ## Newsletters That Sell, and Are Read Anyway
 
-### 8. Haus of Yarn
+### 7. Buttondown's monthly update
 
-This yarn store in Nashville has been numbering its weekly newsletters for years, and by mid-December 2026 [it had reached 960](https://www.hausofyarn.com/pages/newsletter). The archive goes back to 2016.
+This is the same company as number 1, with a different job. The weeknotes are for people who are curious about the business, and [the monthly update](https://buttondown.com/buttondown/archive/) is for people who use the product.
 
-They're about what's in the shop, and they sound like the shop. In [number 935](https://www.hausofyarn.com/blogs/2026/newsletter-935), a big soft cotton is being discontinued. It's 20% off until it's gone, and here are some projects you could make, each with a free pattern and how many balls you'd need. Then there's a wool that's *always* coming in, because "you folks simply cannot get enough of it".
+[The one for November 2026](https://buttondown.com/buttondown/archive/updates-from-november-5868/) announces that you can now save a snippet or create a survey while you're writing an email. It begins with the moment you'd want that: you're halfway through a sentence you've typed a dozen times and you promise yourself to save it later, and then you forget. At the end it lists two incidents from the past weeks, how long each lasted, and that they're fixed.
 
-**What to borrow:** nothing is just listed. The cotton comes with something to make out of it. If you sell materials, ingredients or parts, tell people what the last customer did with them.
+**What to borrow:** describe the annoying moment first and the feature second. "Create snippets from the editor" is a line in a changelog. The moment before it is what makes somebody try it.
 
-And number them. It's a small promise. Nobody wants to be the one who breaks a run at 961.
+And mention the incidents. The customers who noticed will be glad you said it, and the others will learn that you do.
 
-### 9. Kermit Lynch Wine Merchant
+### 8. Wisereads
 
-A wine importer and shop in Berkeley, going for more than fifty years. It has [a newsletter every month](https://shop.kermitlynch.com/newsletter/), and you can still get it as a PDF that looks like something printed.
+Readwise makes an app for saving articles and highlighting them. Its weekly newsletter, [Wisereads](https://wise.readwise.io/), lists what people highlighted most that week: articles, a video, a thread and a PDF, each with a good quote.
 
-In [February 2022](https://kermitlynch.com/newsletters/0222_february2022.pdf), one piece remembers driving up a river valley in the south of France to meet a winemaker. Another's about a grower in the Italian Alps. The wine comes after each story, with the price for a bottle and for a case. Sometimes they [reprint something from decades ago](https://shop.kermitlynch.com/newsletter/celebrating-50-years-1/).
+There's also a book of the week. [Volume 175](https://wise.readwise.io/issues/wisereads-vol-175/) has a preview that you can add to your Readwise account from the email, so reading the newsletter and using the product are the same thing.
 
-**What to borrow:** the order. First the road, the person and the kitchen table, then the bottle and what it costs. The price isn't hidden and it isn't shouted. By the time you reach it, you've met the man.
+**What to borrow:** your product knows something that nobody else does. A design tool can list the week's most copied templates, and a form builder can say which question people skip most. Use totals only, and never anything that points to one customer.
 
-Do this with anything you buy from somebody interesting. A cheese has a farm, and a chair has a carpenter.
+Then put something in each issue that opens in your product. It's a gentler reason to sign in than "we miss you."
 
-### 10. Rancho Gordo Bean Club
+### 9. Ahrefs' Digest
 
-They sell dried beans, in California, and they've become rather famous for it. Members of the Bean Club get a box four times a year, and [in the box is a newsletter](https://www.ranchogordo.com/products/the-rancho-gordo-bean-club) with recipes for what they've just been sent. The company keeps [a list of them going back to 2015](https://www.ranchogordo.com/pages/bean-club-archive), and there are videos where members can ask questions.
+Ahrefs makes tools for search marketing. Its [weekly digest](https://ahrefs.com/newsletter) has news from the industry, articles worth reading, and the newest posts from its own blog.
 
-**What to borrow:** it's for people who've already paid. Many businesses write to people until they buy and then go quiet, just when the customer is at home with a bag of something and no idea where to begin. A newsletter that helps them use it is also the reason they buy the next one.
+We picked it for the page where you sign up. It says that the digest is free, weekly and read by 284,000 people. It lists the four things you'll get, including "occasional memes," and it links to a few past issues, so you can read one before you give them your address.
 
-If yours goes by email, send it the day the parcel lands.
+**What to borrow:** the samples. "Subscribe to our newsletter" asks people to trust you. Two links to your best issues let them decide for themselves, and it takes five minutes to add them.
 
-## Newsletters With One Person's Voice
+## Newsletters With a Voice of Their Own
 
-### 11. Rivendell Bicycle Works
+### 10. build mode
 
-Rivendell makes steel bicycles, and it isn't in a hurry. It says its newsletter is [not a typical company one](https://www.rivbike.com/): useful tips, photos taken on film, project updates and the odd ride report.
+PostHog makes analytics and other tools for people who build products. Its newsletter, [build mode](https://newsletter.posthog.com/about), is written by the company's own team, and every issue teaches one thing they learned by doing it.
 
-Better still is how it asks people to join. On a page about when the next frames will arrive, it says they [try to keep the newsletters fun and "not too sales-y"](https://www.rivbike.com/pages/production-schedule-how-do-i-get-one), and that if you don't want any more email than you need, they understand and sympathize. In that case, they suggest signing up two months before the frame you want comes in.
+[Every product needs email](https://newsletter.posthog.com/p/every-product-needs-email), from December 2026, is a good one for anybody who's reading this. It says that PostHog sent about 5.5 million product emails in 30 days, how many were opened and clicked, and what they changed. Their first onboarding email waits an hour, for example, so that it doesn't interrupt someone who is still signing up.
 
-**What to borrow:** that sentence. They've told you how to get what you want with the least possible email, and it makes you want to stay for all of it. On your own form you could say what you send, how often, and when it'd be fine to leave.
+**What to borrow:** use your own numbers. Anyone can write "five tips for onboarding emails." Only you can write what happened when you changed yours. One real result, with what you'd do differently, is enough for an issue.
 
-### 12. Ari's Top 5
+### 11. Bytes
 
-Zingerman's is a deli in Ann Arbor that has turned into a group of food businesses, so it's the biggest name here. Every Wednesday its co-founder, Ari Weinzweig, sends [five things he's excited about](https://www.zingermanscommunity.com/e-news/aris-top-5/). One's a long essay, about work or hope or how to treat people, and [the other four are food](https://www.mlive.com/news/ann-arbor/2026/11/zingermans-co-founder-launches-site-to-share-weekly-essays-news.html).
+[Bytes](https://bytes.dev/archives) is about JavaScript, and it goes out twice a week. It covers the same releases as everyone else, and people read it for the jokes. Each issue says how long it takes to read, usually a couple of minutes.
 
-The pieces don't disappear afterwards. The deli puts some of them [on its own blog](https://www.zingermansdeli.com/category/staff-favorites/aris-favorites/), and in November 2026 he opened a website just for the newsletter.
+For [number 500](https://bytes.dev/archives/500), in July 2026, they counted what they'd written about over the years: the web platform 115 times, React 71 times, AI and agents 42 times.
 
-**What to borrow:** the number, and the person. "Five things" tells you when you're finished, whether you're reading it or writing it. And they're *his* five. A company saying it's excited about olive oil is an advertisement. A man who's been thinking about it since breakfast is somebody you'd listen to.
+**What to borrow:** the reading time at the top, and the look back. When you reach your 25th or 50th issue, count something. It's quick to write, and it's a good way to show new readers what they've missed.
 
-If five's too many, do three.
+Be careful with the humor. It works here because it sounds like one person who really talks that way. If nobody on your team does, plain and friendly is better.
+
+### 12. Changelog News
+
+Changelog makes podcasts for software developers. [Changelog News](https://changelog.com/news) is an email and a short podcast episode with the same stories. The page says that Jerod sends it each Monday, though the latest issue we found there was from April 2026.
+
+The sign-up page gives 29 reasons to subscribe, and a few of them are promises: people write every word, links aren't tracked, and every reply is read.
+
+**What to borrow:** the promises. Developers are careful about giving out an email address, and many other buyers are too. Say how often you'll write, who writes it and what you won't do with the address. Then keep to it.
 
 ## What the Good Ones Share
 
-You could lay all twelve on a table and they wouldn't look alike. Some are long, some are lists, one's by a dog. Here's what they have in common.
+These twelve look very different from each other. Some are long letters and some are lists of links. They do have four things in common.
 
-**The idea does the work.** Nobody at the bike shop asks what to write about. They look out of the window.
+**The idea does the work.** Nobody at Adafruit has to ask what Monday's issue is about. The week has already decided it.
 
-**You can tell who wrote it.** Jim, Elaine, Ari, Katie. Even where there's no name, there's a voice.
+**You can tell who wrote it.** Most of them have a name at the top or the bottom, and the others still have a voice.
 
-**They'd be worth reading if you bought nothing.** The mud rule is free, and so are the chores and the recipes. That's what keeps people there until they need a bike.
+**They're useful if you never buy.** You can read The Overflow without a paid account and build mode without using PostHog. People stay for that, and they're still there on the day they need the product.
 
-**They keep going.** 960 issues didn't come from talent. Somebody did one, and then the week after they did another.
+**They have an archive.** Every one has a public page where you can read at least a few issues before you sign up. New readers can check what they'd get, and you can link to an old issue when a customer asks about it.
 
-We should add what we can't tell you. We don't know how much any of these sell, because they haven't said. We chose them for how they're made.
+We don't know how much any of these sell, because we found no figures for it. We chose them for how they're made.
 
 ## Pick a Format You Could Keep Up
 
-| If your business has | Try | Like number | Time for one issue |
+| If your company has | Try | Like number | Time for one issue |
 |---|---|---|---|
-| People walking in all day | The day's diary | 1 | An hour, in bits |
-| Something customers check anyway | The weekly report | 4 | 30 minutes |
-| A regular delivery or class | A letter that goes with it | 5 | 45 minutes |
-| New stock every week | What came in, and what to do with it | 8 | An hour |
-| Suppliers with stories | One story, then the product | 9 | Two hours |
-| One person with opinions | Three or five things | 12 | An hour |
-| Very little time | Four a year, with jobs for the season | 7 | An afternoon each |
+| A founder who likes to write | Notes on the week | 1 or 3 | An hour, in bits |
+| A field that changes every week | The weekly report | 4 | Two hours |
+| A strong opinion about its field | One argument, then the updates | 5 | An afternoon |
+| A busy community or support inbox | Three questions, answered | 6 | 45 minutes |
+| New features every month | The moment you'd need each one | 7 | Two hours |
+| Usage data nobody else has | What customers used most | 8 | An hour |
+| Experiments with results | One lesson, with your numbers | 10 | An afternoon |
+| Very little time | A list of what you've published | 2 | 30 minutes |
 
 The times are our guesses, and the first few will take longer.
 
-Here's a plain one you can start with. It's a mix of numbers 1, 3 and 12, and it works for almost any shop.
+Here's a plain one you can start with. It's a mix of numbers 1, 6 and 7, and it works for almost any software company.
 
 :::copy The three things from this week
-**Subject:** [The oddest of the three]
+**Subject:** [The most useful of the three]
 **Preview:** Also [the second] and [the third].
 
 Hi [first name],
 
 The short version: [first thing], [second thing], [third thing].
 
-**Someone came in and asked** [a question you got this week, in their words]. [Your answer, in three or four sentences.]
+**A customer asked** [a question from support this week, in their words]. [Your answer, in three or four sentences, with a link to the help page.]
 
-**This arrived:** [one thing, what's good about it, and who it isn't for]. It's [price], and [how to get it].
+**This is new:** [one feature or fix]. [The moment when you'd need it.] [Who has it, and on which plan.]
 
-**What I keep thinking about:** [something you saw, read, ate, broke or fixed]. [Two sentences on why.]
+**What we're working on:** [something you decided, dropped or are unsure about]. [Two sentences on why.]
 
 That's this week. If you've got a question for the next one, just reply.
 
 [Your name]
-[Business, street, opening hours]
+[Company, and what it does in five words]
 :::
 
-For the setup, from the form to pressing send, follow our [seven steps to create a newsletter](/blog/how-to-create-a-newsletter). If you've got the format and need topics, there are [50 newsletter ideas](/blog/newsletter-ideas), and we've compared [the best newsletter platforms](/blog/best-newsletter-platforms) as well. Several of the twelve use Substack or Mailchimp, and you can start with either for nothing.
+For the setup, from the form to pressing send, follow our [seven steps to create a newsletter](/blog/how-to-create-a-newsletter). If you've got the format and need topics, there are [50 newsletter ideas](/blog/newsletter-ideas), and we've compared [the best newsletter platforms](/blog/best-newsletter-platforms) as well.
 
 ## If You'd Like Help Writing It
 
@@ -207,36 +206,36 @@ Claritia is what we make. You give its AI your three things in a few rough lines
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn three notes from your week into a newsletter you can check and send.
 
-It can't stand in your shop, though. It never saw the man with the rucksack. Keep a note on your phone during the week and you'll have what it needs. The Free plan covers 500 emails a month, and paid plans start at [$59 a month](/pricing). For a public archive with paid subscribers, like Katie Clapham's, Substack or beehiiv will suit you better.
+It can't know what happened in your company this week, though. Keep a note open while you work and you'll have what it needs. The Free plan covers 500 emails a month, and paid plans start at [$59 a month](/pricing). For a public archive with paid subscribers, Substack or beehiiv will suit you better.
 
 ## Conclusion
 
-If you only look at one of these, make it the first. It's a woman in a shop writing down what happens, and thousands of people wait for it.
+If you only look at two of these, make them numbers 1 and 10. One is a founder writing down his week and the other is a team teaching what it learned, and both use material that you already have at your own company.
 
-You don't have her shop, and she doesn't have yours. Something odd, funny or useful is going to happen in there this week. Write it down before you go home.
+So before you open a template, write down three things that happened at work this week. A question from a customer, a feature that's finished and a decision you made are enough for a first issue.
 
 ## FAQ
 
 ### What should an email newsletter include?
 
-One main thing people would miss if it weren't there, such as a story, an answer or a list of jobs. Then a line about what you're selling, your name, and the unsubscribe link and postal address every marketing email needs.
+One main thing people would miss if it weren't there, such as a lesson, an answer or the week's news. Then a line about your product, your name, and the unsubscribe link and postal address every marketing email needs.
 
 ### What makes a newsletter good?
 
-You'd read it if you weren't a customer, it comes when it said it would, and you can tell a person wrote it. Good design is nice, and none of these twelve depend on it.
+You'd read it if you weren't a customer, it comes when it said it would, and you can tell a person wrote it. Good design is nice, and few of these twelve depend on it.
 
-### How long should a small business newsletter be?
+### How long should a SaaS newsletter be?
 
-There's no right length. Katie Clapham's covers a whole day, and a bike shop's trail report can be read at a red light. For a first one, aim for something that takes two or three minutes.
+There's no right length. Jason Fried's are often a few paragraphs, and the Open Home newsletter gives its reading time as about 12 minutes. For a first one, aim for something that takes two or three minutes.
 
-### How often do small brands send newsletters?
+### How often do SaaS and tech companies send newsletters?
 
-Among these twelve, most are weekly or monthly, and a couple come four times a year. All three work. Choose the one you could still manage in your busiest month.
+Among these twelve, most are weekly or monthly, one goes out twice a week, and two come whenever there's something to say. Choose the one you could still manage in the month of a big launch.
 
 ### Where can I see more newsletter examples?
 
-Look for "newsletter archive" on the websites of shops you like. Many keep them public. Substack is searchable too, and has a good number of real shops among the writers.
+Look for "newsletter" or "archive" at the bottom of the websites of tools you use. Many companies keep past issues public, and some post them on their blog.
 
 ### Can a newsletter be only text?
 
-Yes, and for a letter or a diary it often feels more natural. Add a photo when there's something people would want to see.
+Yes, and for a letter from a founder it often feels more natural. Add a screenshot when there's something people need to see.

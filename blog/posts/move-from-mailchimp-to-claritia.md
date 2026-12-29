@@ -5,6 +5,7 @@ category: Email
 kind: switch
 logos: /assets/logos/mailchimp.svg
 date: 2026-12-26
+updated: 2026-12-29
 ---
 
 Moving from Mailchimp to Claritia takes two jobs: importing your contacts, and rebuilding the templates, forms and automations around them. The import takes a few minutes. The rebuild takes about an afternoon.
@@ -29,7 +30,7 @@ Move if you have a large list and email it a few times a month, or if you want e
 
 The main difference is what you pay for. Mailchimp charges by contacts, and [unsubscribed contacts count too](https://mailchimp.com/help/about-mailchimp-pricing-plans/) unless you archive them. Claritia charges by emails sent, with no contact limit.
 
-Here is how that changes the bill. Mailchimp's prices were read on December 22, 2026, and ours on December 29:
+Here is how that changes the bill. Mailchimp's prices were read on December 22, 2026, and Claritia's on December 29:
 
 | Contacts | Mailchimp Standard | Claritia, 4 emails a month to everyone |
 |---|---|---|
@@ -74,14 +75,14 @@ Your contacts transfer. Most of what you built for them does not. This is what h
 
 Custom fields are the easiest item to miss. If you use a field to decide who gets an email, create a tag for each value before you import, because tags transfer with the contact.
 
-Here is an example we'll follow through the guide. The details are illustrative. An independent cinema has 3,400 contacts, a monthly newsletter and a Mailchimp field called "Favorite kind of film." Before the move, the owner turns that field into three tags: Classics, Family films and Documentaries.
+Here is an example we'll follow through the guide. The details are illustrative. A company that sells a design tool has 3,400 contacts, a monthly newsletter and a Mailchimp field called "What do you design?" Before the move, its marketer turns that field into three tags: Websites, Mobile apps and Presentations.
 
 :::compare
 left: Stored as a field
 right: Stored as a tag
-Sam's favorite kind of film: Classics | Sam, tagged Classics
+What Sam designs: Websites | Sam, tagged Websites
 Stays behind in Mailchimp | Moves with Sam's contact record
-The cinema has to ask 3,400 people again | The cinema can email Classics fans on day one
+You have to ask 3,400 people again | You can email website designers on day one
 :::
 
 ## What you need to move from Mailchimp to Claritia
@@ -141,13 +142,13 @@ To import with the direct connection:
 
 The import runs in the background, so you can close the page. If the connection drops, press **Try again** and it continues from where it stopped, without creating duplicates.
 
-The cinema has three audiences in Mailchimp and still uses two of them, so it moves those two:
+The design tool company has three audiences in Mailchimp and still uses two of them, so it moves those two:
 
 :::board
 title: Choose what to move from Mailchimp
 columns: Audience | Contacts | Move it?
 Monthly newsletter | 3,150 | +Yes
-Film club | 250 | +Yes
+Beta testers | 250 | +Yes
 Test list from 2022 | 0 | -Leave behind
 pop: users | 3,400 contacts to move | The number to check afterward
 :::
@@ -161,7 +162,7 @@ A CSV upload asks you to confirm that everyone in the file agreed to receive you
 - **Contacts you can email:** upload these under **Audiences**, and check that each column matches the right field.
 - **Unsubscribed and bounced contacts:** paste these addresses into **Blocked addresses**. A blocked address receives nothing from Claritia, including receipts.
 
-The trial includes 1,000 emails. The cinema can test with one small group during the trial, and needs Growth to email all 3,400 contacts.
+The trial includes 1,000 emails. That's enough to test with one small group. To email all 3,400 contacts, you'd need Growth.
 
 ## Step 4: Check your Mailchimp unsubscribes in Claritia
 
@@ -171,17 +172,17 @@ Look up three kinds of contact:
 
 - **Someone who unsubscribed in Mailchimp.** They should show as unsubscribed, or as blocked if you uploaded a file.
 - **Someone whose address bounced.** They should show as blocked.
-- **Someone who opted out in another tool.** If your shop or ticket system keeps its own list, make sure those people are unsubscribed or blocked in Claritia too.
+- **Someone who opted out in another tool.** If your help desk or billing system keeps its own list, make sure those people are unsubscribed or blocked in Claritia too.
 
-This is what the cinema should see when it looks up four people it knows:
+This is what you should see when you look up four contacts you know:
 
 :::board
 title: Four contacts to check
 columns: Contact | Tag | Permission
-Sam Reed | #Classics | +Subscribed
-Ana Flores | #Family films | +Subscribed
-Leo Grant | #Documentaries | -Unsubscribed
-box-office@old-address.example | No tag | -Blocked
+Sam Reed | #Websites | +Subscribed
+Ana Flores | #Mobile apps | +Subscribed
+Leo Grant | #Presentations | -Unsubscribed
+billing@old-address.example | No tag | -Blocked
 pop: shield | Two people to leave alone | Leo opted out, and the last address bounced
 :::
 
@@ -199,14 +200,14 @@ Claritia drafts the workflow and the emails in your brand. Edit them, then switc
 
 ![A workflow in Claritia with a welcome email, a delay and a follow-up](/assets/blog/ui/ui-email-workflow.webp)
 
-Next, replace your sign-up forms. Create a new [form in Claritia](/platform/forms) and put it where the Mailchimp form is now. The cinema asks two questions, and the second one adds the right tag from the first day:
+Next, replace your sign-up forms. Create a new [form in Claritia](/platform/forms) and put it where the Mailchimp form is now. In this example the form asks two questions, and the second one adds the right tag from the first day:
 
 :::form
-title: Get the monthly film program
-text: One email a month, with every film and showtime.
+title: Get the monthly product newsletter
+text: One email a month, with new features and a design tip.
 Your email | sam@example.com
-What do you like to watch? | *Classics* / Family films / Documentaries
-button: Send me the program
+What do you design? | *Websites* / Mobile apps / Presentations
+button: Send me the newsletter
 :::
 
 Old forms are easy to overlook. Check these places before you move on:
@@ -214,7 +215,7 @@ Old forms are easy to overlook. Check these places before you move on:
 - The website footer
 - The checkout page
 - Link pages on your social profiles
-- QR codes on posters and receipts
+- QR codes on conference banners and slides
 
 Rebuild only the one or two templates you use often. Claritia reads your website for colors, fonts and tone, so new emails already match your brand.
 
@@ -237,14 +238,14 @@ Day 11 | mail | Everyone who hasn't had it yet | No tag
 
 Two groups are enough for a list under about 2,000.
 
-Keep the first email short, and ask for a reply. Replies are a good sign to inbox providers, and the answers are useful to you. The cinema's first send looks like this:
+Keep the first email short, and ask for a reply. Replies are a good sign to inbox providers, and the answers are useful to you. The first send could look like this:
 
 :::email
-from: Your cinema
+from: Your product team
 subject: Our newsletter has a new home
 Hi Sam, we've moved our newsletter to a new tool. You're still on the list, and you don't need to do anything.
-We're choosing next season's classics now. Which film would you like to see on the big screen? Reply and tell us.
-button: See this month's films
+We're planning the spring release now. Which part of designing a website takes you the longest? Reply and tell us.
+button: See what's new this month
 :::
 
 Expect lower open rates from the later groups. If bounces or spam complaints rise, pause and check the domain records from step 2 before you send again.
@@ -259,7 +260,7 @@ You are ready to close it when no new contact has joined your old Mailchimp list
 2. Download a full export of your Mailchimp audience and store it safely.
 3. Check your billing date, then downgrade or close the account.
 
-A new sign-up in the old list means one form still points to Mailchimp. Go back through the places from step 5 to find it. The cinema's check turns up one:
+A new sign-up in the old list means one form still points to Mailchimp. Go back through the places from step 5 to find it. In the example, the check turns up one:
 
 :::board
 title: Where people still sign up
@@ -267,8 +268,8 @@ columns: Place | Form in use | Status
 Website footer | Claritia | +Done
 Checkout page | Claritia | +Done
 Link page on Instagram | Claritia | +Done
-QR code on the lobby poster | Mailchimp | -Replace
-pop: flag | One late sign-up | It came from the lobby poster
+QR code on the conference banner | Mailchimp | -Replace
+pop: flag | One late sign-up | It came from the conference banner
 :::
 
 Replace that form, run **Move again**, then start the two weeks again.
@@ -303,8 +304,8 @@ Growth costs $59 a month with 10,000 emails, or $47 a month when you pay yearly.
 
 A move from Mailchimp comes down to sequence: clean up, connect the domain, import, check unsubscribes, rebuild, send in groups, and close the old account last.
 
-Start by writing down every automation that is live in Mailchimp today. The cinema has two, a welcome email and a film club reminder, and that list tells the owner how long the rebuild will take.
+Start by writing down every automation that is live in Mailchimp today. If you have two, such as a welcome email and a reminder for beta testers, that list tells you how long the rebuild will take.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and upload one small audience as a CSV to test the import.
 
-If you want help with the move, [book a demo](/#demo) and we'll go through it with you.
+If you want help with the move, [book a demo](/#demo) and the Claritia team will go through it with you.

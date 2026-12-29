@@ -314,11 +314,11 @@ The monthly email accounts for most of the volume. The other campaigns add up to
 
 Send the trade-in, battery and new arrival emails in place of the monthly one for the people who receive them. This keeps the total the same, and it means that no customer gets two general emails from you in the same month.
 
-This volume fits in the Growth plan of our own product, [Claritia](/pricing), which costs $59 a month for 10,000 emails. There is no limit on contacts or teammates, so the 6,000 past customers don't raise the price.
+This volume fits in the Growth plan of [Claritia](/pricing), which costs $59 a month for 10,000 emails. There is no limit on contacts or teammates, so the 6,000 past customers don't raise the price.
 
 ## How to automate test-drive emails with Claritia
 
-The test-drive reply is the campaign that people can't do by hand, because requests arrive in the evening and at weekends, when nobody is at a desk. [Claritia](/solutions/lead-follow-up) is our agentic marketing platform for email, social posts and forms, and it can answer those requests automatically. Customers then get a reply while they're still comparing cars.
+The test-drive reply is the campaign that people can't do by hand, because requests arrive in the evening and at weekends, when nobody is at a desk. [Claritia](/solutions/lead-follow-up) is an AI marketing platform for email, social posts and forms, and it can answer those requests automatically. Customers then get a reply while they're still comparing cars.
 
 Here is how it works:
 

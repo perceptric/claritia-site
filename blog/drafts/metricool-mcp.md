@@ -20,7 +20,7 @@ To connect the Metricool MCP to Claude, find Metricool in Claude's list of conne
 
 MCP is a shared standard that lets an AI chat use another app when you ask it to. On its own, Claude has no idea how your last Reel did. You'd have to copy the numbers over. With the MCP connected, it goes and looks.
 
-Think of it as giving somebody a key to the shop. It's very convenient. They can go in and check the stock while you're at home. And since it's a key, you'd want to know which doors it opens, and you'd want to be able to get it back. We'll do both of those further down.
+Think of it as giving somebody a key to your office. It's very convenient. They can go in and look something up while you're at home. And since it's a key, you'd want to know which doors it opens, and you'd want to be able to get it back. We'll do both of those further down.
 
 ## Before You Connect It
 
@@ -114,31 +114,31 @@ If you're wondering what's reading and what isn't, it's nearly all reading. On D
 
 The trick is to keep the talking and the doing apart. Ask, write, look at the plan, and only then let it touch the calendar.
 
-Let's do it with a made-up ice cream shop. It's been closed all winter. It opens again on Wednesday, March 10, there's a new rhubarb flavor, and the owner has a free Metricool account with Instagram and Facebook on it.
+Say you're the founder of a small photo editing app. You've posted very little all winter, because the team was rebuilding it. The new version comes out on Wednesday, March 10, with a tool that removes backgrounds, and you have a free Metricool account with Instagram and Facebook on it.
 
 ### 1. Ask What Worked
 
 > Look at our Instagram and Facebook posts from the last 30 days. Which two got the most comments, and what do they have in common? If there isn't enough to go on, say so.
 
-She adds the last sentence because the shop's been closed, and she's posted about six times. If you ask an AI for a pattern, it'll find you one, even in six posts. You have to tell it that "I don't know" is allowed.
+The last sentence is there because it's been a quiet winter, and you've posted about six times. If you ask an AI for a pattern, it'll find you one, even in six posts. You have to tell it that "I don't know" is allowed.
 
 ### 2. Ask When
 
 > Based on our own numbers, what are the two best times to post on Instagram in the middle of the week?
 
-Her own numbers, because the general advice on the internet is about other people's followers.
+Ask for your own numbers, because the general advice on the internet is about other people's followers.
 
 ### 3. Get the Words
 
-> Write two Instagram captions about opening again on March 10 with a new rhubarb ice cream. One for Tuesday, a peek at the first tub. One for Wednesday, come and try it. Friendly, under 50 words. Don't schedule anything yet.
+> Write two Instagram captions about the new version of our app, out on March 10, with a tool that removes backgrounds. One for Tuesday, a peek at the new tool. One for Wednesday, it's here, come and try it. Friendly, under 50 words. Don't schedule anything yet.
 
-For now, the captions only exist in the chat. This is the cheap moment to be fussy. If it's written "summer in a scoop," and it probably has, take it out here.
+For now, the captions only exist in the chat. This is the cheap moment to be fussy. If it's written "your photos, reimagined," and it probably has, take it out here.
 
 ### 4. Make It Show You the Plan
 
 > Before you schedule, show me a table with the brand, network, date, time, time zone and full text of each post.
 
-Read every column. The one that gets people is the time zone. It's a few letters at the end of a row, and if they're wrong, your followers get rhubarb at four in the morning.
+Read every column. The one that gets people is the time zone. It's a few letters at the end of a row, and if they're wrong, your followers hear about the launch at four in the morning.
 
 ### 5. Schedule One
 
@@ -148,7 +148,7 @@ Go to Metricool and look at it on the calendar. Is it the right text, the right 
 
 After a few weeks you'll be tempted to skip step 4, because it's been right every time. Keep it. It takes ten seconds, and it's the only step where somebody is checking.
 
-As for the free plan, there's room. It allows 20 posts a month, and two posts leave her 18.
+As for the free plan, there's room. It allows 20 posts a month, and two posts leave you 18.
 
 ## What You're Giving It Access To
 
@@ -164,7 +164,7 @@ The list of tools tells you what the chat can do today. The permissions you agre
 
 The help page compares it to signing in yourself, and it doesn't mention a read-only setting. So even if you only ever plan to ask about Reels, that's the key you're handing over.
 
-For a shop that uses Metricool to plan its posts, that may be perfectly all right. I'd think twice in two cases: when your ads run through it, because that's money, and when your inbox is full of private messages from customers. Talk to whoever's responsible for the account before you connect either of those.
+For a small company that uses Metricool to plan its posts, that may be perfectly all right. I'd think twice in two cases: when your ads run through it, because that's money, and when your inbox is full of private messages from customers. Talk to whoever's responsible for the account before you connect either of those.
 
 ## How to Take the Key Back
 
@@ -191,13 +191,13 @@ It's worth remembering when something fails. If you're on Free and you ask for a
 
 ## When a Post Isn't Enough
 
-The ice cream shop would like to do a tasting evening for its regulars. For that it needs a sign-up form and an email, and Metricool doesn't do those.
+A week after the launch, you might want to run a live session that shows users how the new tool works. For that you need a sign-up form and an email, and Metricool doesn't do those.
 
-[Claritia](/platform/mcp) does, and it's our product. It has an MCP server too, at `https://app.tryclaritia.com/api/mcp/workspace`, where you sign in to your Claritia account, and you can have both connected in the same chat. Then the owner could simply carry on:
+[Claritia](/platform/mcp) does. It has an MCP server too, at `https://app.tryclaritia.com/api/mcp/workspace`, where you sign in to your Claritia account, and you can have both connected in the same chat. Then you could simply carry on:
 
-> In Claritia, make a sign-up form for our tasting evening. Ask for name, email and any allergies. Then draft an email to our regulars with a link to it.
+> In Claritia, make a sign-up form for our live session on removing backgrounds. Ask for name, email and what kind of photos they edit. Then draft an email to our users with a link to it.
 
-The chat already knows about the rhubarb. The form gets a link she can share, so she should read the questions before she does. The email waits until an owner of the workspace approves it.
+The chat already knows about the launch. The form gets a link you can share, so read the questions before you do. The email waits until an owner of the workspace approves it.
 
 Two honest limits. You can't reach Claritia's own posts and campaigns from a chat yet, so Metricool does the posting here. And after the 14-day trial, Claritia is free only up to 500 emails and 100 form answers a month. The next plan is $59. If you never send email, you don't need it. Metricool on its own is plenty.
 

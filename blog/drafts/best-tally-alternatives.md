@@ -59,7 +59,7 @@ Prices come from the companies' own pages. We read Claritia's on December 29, 20
 
 [Claritia](/platform/forms) is an AI marketing platform that brings forms, email, social posts and campaigns together. It has its own form builder, but the more interesting part for a Tally user is what it does after someone presses submit.
 
-You set up a series of emails once, and each new answer starts it. Someone who asks about swimming lessons might get a reply straight away, a useful email two days later and a reminder after that. You approve the emails before any of them go out. On paid plans, contact details can also be passed to your CRM.
+You set up a series of emails once, and each new answer starts it. Someone who asks for a demo might get a reply straight away, a useful email two days later and a reminder after that. You approve the emails before any of them go out. On paid plans, contact details can also be passed to your CRM.
 
 You can do this without leaving Tally. [Connect the two](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact. The form your visitors see stays the same. The connection works on the Free plan, so you can test it with a live form before you decide on anything.
 
@@ -100,7 +100,7 @@ You can compare the [plans](/pricing) by how many answers and emails they includ
 
 [Fillout](https://www.fillout.com/) is an online form builder that's similar to Tally in what it gives away. Logic, calculations, payments and file uploads are all free. The two differences that matter are the number of people who can log in and the number of answers you can collect.
 
-On Tally, adding a second person means paying for Pro. Fillout lets you invite as many people as you like on the free plan. If you have six locations, each manager can edit their own form without asking you for a password.
+On Tally, adding a second person means paying for Pro. Fillout lets you invite as many people as you like on the free plan. If you have six products, each product manager can edit their own form without asking you for a password.
 
 It also connects directly to HubSpot for free. We couldn't find a HubSpot connection on Tally's pages, so if your sales team works there, this alone might be reason enough.
 
@@ -152,7 +152,7 @@ If you sell through your form and customers keep asking for other ways to pay, P
 If Stripe works for your customers, there's little reason to pay. Tally does calculations and takes payments without charging you.
 
 **Where Paperform shines:**
-- **More ways to pay**: You can offer PayPal or Square without connecting a separate shop.
+- **More ways to pay**: You can offer PayPal or Square without connecting a separate store.
 - **An easy switch**: The writing style is close to Tally's, so you won't have to relearn much.
 - **Users are free**: The whole team can log in on any plan, which Tally only offers on Pro.
 
@@ -178,15 +178,15 @@ Yearly billing brings the [cost](https://paperform.com/pricing/) to:
 - **Pricing:** Pro $19/month billed yearly; approvals from Team at $49/month
 - **What stands out:** an answer can move from person to person until it's decided
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with workflow. Take a sports club that offers free places to families who need them. A parent applies, a coordinator checks the details and the director makes the decision.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with workflow. Take a software company that offers free licenses to young startups. A founder applies, a partner manager checks the details and the head of finance makes the decision.
 
-Tally would collect the application, and then you'd forward emails until somebody replied. In Cognito Forms, the application stays in one place while each person does their part. The parent can log in to a portal to see how it's going.
+Tally would collect the application, and then you'd forward emails until somebody replied. In Cognito Forms, the application stays in one place while each person does their part. The founder can log in to a portal to see how it's going.
 
 You need the Team plan for approvals and the portal. The cheaper Pro plan covers 2,000 entries a month and removes the branding, but it's for a single user.
 
 #### Cognito Forms pros and cons
 
-Choose it if your answers really do go through several hands, for example scholarships, permits or refunds. Team includes five users and 10,000 entries a month.
+Choose it if your answers really do go through several hands, for example partner applications, security reviews or refunds. Team includes five users and 10,000 entries a month.
 
 If you read every answer and reply to it yourself, you won't benefit from any of that. Claritia or Tally Pro would do more to help you respond.
 
@@ -214,7 +214,7 @@ Its [pricing page](https://www.cognitoforms.com/pricing) lists five plans, shown
 
 [![The Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-- **Best for:** US clinics, and people who'd like a template for everything
+- **Best for:** US health apps, and people who'd like a template for everything
 - **Pricing:** Free plan; Bronze, Silver and Gold at $34, $39 and $99/month billed yearly
 - **What stands out:** HIPAA features, which Tally's pages don't mention
 
@@ -226,7 +226,7 @@ You'll have to get used to counting. Jotform limits forms, submissions, payments
 
 #### Jotform pros and cons
 
-Jotform suits a clinic with one person in charge of forms, or anyone who makes many different forms and wants a head start on each. It also connects to Salesforce, which we didn't find on Tally's pages.
+Jotform suits a telehealth company with one person in charge of forms, or anyone who makes many different forms and wants a head start on each. It also connects to Salesforce, which we didn't find on Tally's pages.
 
 Teams should look elsewhere, because every plan below Enterprise has one user. Fillout doesn't charge for users at all.
 
@@ -238,7 +238,7 @@ Teams should look elsewhere, because every plan below Enterprise has one user. F
 **What could be improved:**
 - **Limits everywhere**: The free plan alone caps you at 5 forms, 100 submissions and 10 payments a month.
 - **Nobody else can log in**: Tally charges for teammates, but at least the option is there at $24.
-- **HIPAA costs $99 even for a small form**: A clinic with 20 forms a month pays the same as one with thousands.
+- **HIPAA costs $99 even for a small form**: A health app that gets 20 forms a month pays the same as one that gets thousands.
 
 #### Jotform pricing
 
@@ -260,7 +260,7 @@ Here are the [plans](https://www.jotform.com/pricing/), at the price per month f
 
 [Typeform](https://www.typeform.com/) shows people one question at a time. Tally looks like a tidy document, whereas Typeform feels closer to a conversation, and its AI can ask for more detail when someone writes something interesting.
 
-That works very well for open questions. "Why did you stop coming?" is likely to get a more thoughtful answer when it's the only thing on the screen. For someone on a phone who just wants to know if there's a place on Tuesdays, it can feel slow.
+That works very well for open questions. "Why did you cancel your trial?" is likely to get a more thoughtful answer when it's the only thing on the screen. For someone on a phone who just wants to know if you have an Android app, it can feel slow.
 
 Be careful with the numbers. The free plan allows 10 responses a month across all of your forms. When you reach the limit on a paid plan, your forms go private until the next month unless you upgrade.
 
@@ -299,7 +299,7 @@ An add-on can take Plus up to 2,500 responses, but the page doesn't show what it
 - **Pricing:** $39/month for one person, or $30 per user from three users, billed yearly
 - **What stands out:** it helps you work out what the answers mean
 
-[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool, and its strength is analysis. Tally shows you what each person said. If 62% of customers are happy at one branch and 58% at another, SurveyMonkey's team plans can help you judge whether that's a real difference or just chance.
+[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool, and its strength is analysis. Tally shows you what each person said. If 62% of customers are happy on one of your plans and 58% on another, SurveyMonkey's team plans can help you judge whether that's a real difference or just chance.
 
 AI analysis on the team plans can also sort through written comments, which saves a lot of reading when there are several hundred of them.
 
@@ -350,7 +350,7 @@ SurveyMonkey Team Advantage: 90
 Typeform Business: 91
 :::
 
-All of these can collect the answers, and so can Tally. That means the monthly price is really what you're paying for the one feature you're missing. It helps to put it that way: is PayPal worth $49 a month to your business? For a shop that loses orders over it, the answer could easily be yes.
+All of these can collect the answers, and so can Tally. That means the monthly price is really what you're paying for the one feature you're missing. It helps to put it that way: is PayPal worth $49 a month to your business? For a company that loses orders over it, the answer could easily be yes.
 
 Look ahead a year as well. If your form is growing quickly, keeping it in Tally and connecting another tool behind it will usually cost less than moving the form itself.
 
@@ -358,28 +358,28 @@ Look ahead a year as well. If your form is growing quickly, keeping it in Tally 
 
 A slow reply is an easy problem to start fixing, whichever tool you use. Think about what people wonder after they press submit. At first it's whether you got the message, and later it's what happens next.
 
-Here are two emails a swimming school could send to parents who ask about lessons:
+Here are two emails a company that sells a help desk app could send to people who ask for a demo:
 
 :::copy Right away
-**Subject:** We've got your message about lessons for [child's name]
+**Subject:** We've got your demo request for [company]
 
 Hi [first name],
 
-Thanks for asking about [pool] on [day]. I'll check which groups have a place and write to you by tomorrow at 5.
+Thanks for asking to see [product]. I'll check the calendar and send you two possible times by tomorrow at 5.
 
-One thing that helps: has [child's name] had lessons before, or would this be the first time in the water? Just hit reply.
+One thing that helps: does your team use a help desk already, or do you all answer from one shared inbox? Just hit reply.
 
 [Your name]
 :::
 
 :::copy A few days later
-**Subject:** What the first lesson is like
+**Subject:** What happens in the demo
 
 Hi [first name],
 
-In case it's useful, here's how a first lesson goes. They sit on the edge and kick for a while. They get in when they're ready. Nobody gets pushed, and nobody has to put their face in the water in week one.
+In case it's useful, here's how the demo goes. It takes 25 minutes. I open the app with a few typical customer questions in it, and you tell me what you'd like to see answered, assigned or automated. There are no slides, and you don't have to decide anything on the call.
 
-You can watch from the benches the whole time. If you'd like to come and see a class before you decide, tell me which day.
+You're welcome to bring someone from your support team. If you'd like to look around on your own first, tell me and I'll set up a trial for you.
 
 [Your name]
 :::

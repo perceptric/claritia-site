@@ -4,6 +4,7 @@ description: Agentic marketing means an AI agent plans and builds your campaign 
 category: AI
 kind: campaign
 date: 2026-12-26
+updated: 2026-12-29
 ---
 
 Agentic marketing is the use of an AI agent to plan and carry out marketing work toward a goal you set. You describe the result you want. The agent works out the steps, drafts each piece and prepares it to send, and you approve the work before customers see it.
@@ -26,41 +27,41 @@ This guide explains how agentic marketing works, follows one campaign from goal 
 
 Agentic marketing gives a marketing goal to software that can decide on the steps by itself. "Agentic" comes from "agent," which means software that plans and completes a series of tasks to reach a goal, using the information and tools it has access to.
 
-Here is one campaign that we'll follow through the guide. The details are illustrative. A 40-seat restaurant has no marketing staff, and the owners want past customers to try the new spring menu. They type:
+Here is one campaign that we'll follow through the guide. The details are illustrative. A small company that makes invoicing software has no marketing staff, and the founders want existing customers to try their new recurring invoices. They type:
 
-> Launch our spring menu to past customers.
+> Launch recurring invoices to our existing customers.
 
-A writing assistant would return a paragraph about the menu. An agent returns a plan:
+A writing assistant would return a paragraph about the feature. An agent returns a plan:
 
-- **Monday:** a sign-up form for a free tasting night
-- **Tuesday:** a teaser post on Facebook
+- **Monday:** a sign-up form for a free live demo
+- **Tuesday:** a teaser post on LinkedIn
 - **Thursday:** an invitation email
-- **Friday:** a reminder on Instagram
+- **Friday:** a last reminder on X
 
-Once the owners approve the plan, the agent drafts all four pieces, places them on a calendar and waits for review.
+Once the founders approve the plan, the agent drafts all four pieces, places them on a calendar and waits for review.
 
 :::workflow
-title: A spring launch as an agentic marketing workflow
-goal: Launch our spring menu to past customers
+title: A feature launch as an agentic marketing workflow
+goal: Launch recurring invoices to our customers
 agent: Works out the steps by itself | From one line
-read: globe | Your website | Menu, colors, tone
-read: users | Your guest list | Who's been before
+read: globe | Your website | Features, colors, tone
+read: users | Your customer list | Who sends invoices
 read: chart | Past emails | What got opened
 plan: One week | Four pieces, in order
-make: form | Tasting night form | Monday
-make: facebook | Teaser post | Tuesday
+make: form | Live demo form | Monday
+make: linkedin | Teaser post | Tuesday
 make: mail | Invitation email | Thursday
-make: instagram | Reminder post | Friday
+make: x | Reminder post | Friday
 check: You review every piece | Nothing goes out until you approve it
 back: Ask for a change
 yes: Approve
 out: social | See your posts
 out: mail | Get your email
-out: form | Save a seat
-learn: You see which piece filled the most seats | That informs your next goal
+out: form | Save a place
+learn: You see which piece filled the most places | That informs your next goal
 :::
 
-What the example shows: the owners asked only for a launch. The agent suggested the tasting night, which they are free to reject, and added the form that the event would need. Working out those steps is what makes it an agent.
+What the example shows: the founders asked only for a launch. The agent suggested the live demo, which they are free to reject, and added the form that the event would need. Working out those steps is what makes it an agent.
 
 ## Agentic marketing vs other AI marketing
 
@@ -70,9 +71,9 @@ The three types of tool differ in when they need you. A writing assistant needs 
 |---|---|---|---|
 | **Writing assistant** | Request each piece, then place it yourself | Writes text | "Write a subject line" |
 | **Automation** | Build the rules in advance | Follows them the same way each time | "When someone signs up, send email 1" |
-| **Agent** | Set a goal and approve the work | Plans, drafts and prepares several pieces | "Fill our tasting night on March 12" |
+| **Agent** | Set a goal and approve the work | Plans, drafts and prepares several pieces | "Fill our live demo on March 12" |
 
-Most teams have work for all three. Use automation for tasks that never change, such as a welcome email. Use a writing assistant for a single piece, such as a dish description. Use an agent when the work is new each time and has several parts.
+Most teams have work for all three. Use automation for tasks that never change, such as a welcome email. Use a writing assistant for a single piece, such as a feature description. Use an agent when the work is new each time and has several parts.
 
 ## What an AI marketing agent can do
 
@@ -81,7 +82,7 @@ An agent can handle most of the production work in a campaign. The exact list de
 - **Learn your brand.** It reads your website and saves your colors, fonts and tone.
 - **Plan the campaign.** It proposes what to send, on which channel and on which day.
 - **Write and design.** It drafts emails, social posts, landing pages and forms.
-- **Select the audience.** You describe the group in plain language, such as "people who bought twice but not since summer."
+- **Select the audience.** You describe the group in plain language, such as "people who upgraded last year but haven't logged in since summer."
 - **Test versions.** It writes two subject lines for you to approve, then sends the stronger one to the rest of the list.
 - **Follow up.** It sends an approved email when someone completes a form.
 - **Report results.** It shows which piece brought in the most sign-ups.
@@ -104,24 +105,24 @@ Choose the two or three tasks that take most of your time before you compare too
 
 Keep any task that depends on judgment, on facts only you know, or on how a customer will feel. AI can state something false as confidently as something true, so it can't be the last check on its own work.
 
-Here is a draft the restaurant's agent might produce:
+Here is a draft the agent might produce for the invoicing company:
 
 :::email
-from: Your restaurant
-subject: You're invited: our spring tasting night
-Hi Priya, spring is on the menu, and we'd love you to try it first.
-Join us on Friday, March 12, from 6 to 8 pm. There's a full vegan menu too.
-button: Save my seat
-pop: x | There is no vegan menu | The agent guessed this line
+from: Your company
+subject: You're invited: see recurring invoices live
+Hi Priya, invoices can now send themselves every month, and we'd love to show you first.
+Join us on Friday, March 12, from 11 am to noon. It works with every currency too.
+button: Save my place
+pop: x | It only works in three currencies | The agent guessed this line
 :::
 
-The email reads well, and one line is wrong. This restaurant has no vegan menu. The agent added a detail that sounded plausible, and a guest who relied on it would find out at the table.
+The email reads well, and one line is wrong. The feature works in three currencies. The agent added a detail that sounded plausible, and a customer who relied on it would find out when an invoice failed.
 
 A company can be held responsible for a mistake like this. In February 2024, a Canadian tribunal ordered Air Canada to compensate a customer who had relied on wrong refund advice from the airline's website chatbot. The airline argued that the chatbot was responsible for its own actions, and [the tribunal disagreed](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/).
 
 Four tasks should stay with a person:
 
-- **The goal.** An agent can fill a calendar. Only you can decide whether ten loyal clients are worth more than a hundred sign-ups.
+- **The goal.** An agent can fill a calendar. Only you can decide whether ten loyal customers are worth more than a hundred sign-ups.
 - **The facts.** Check every price, date, quantity and promise.
 - **Sensitive messages.** Write apologies, complaint replies and bad news yourself.
 - **The final approval.** Review everything customers will see.
@@ -139,14 +140,14 @@ Yes, when setup work is what holds you back. An agent adds production capacity. 
 - **Strong fit:** one or two people handle all the marketing, campaigns stall because each piece lives in a different tool, and the team knows its customers well enough to judge a draft.
 - **Consider waiting:** you are still deciding what you sell and who it's for. Talk to customers first. An agent will help you say things faster, but it can't tell you whether they are the right things to say.
 
-Knowing your customers still makes the difference. An agent could draft most of the post below, but the first line had to come from an owner who knows the regulars:
+Knowing your customers still makes the difference. An agent could draft most of the post below, but the first line had to come from someone who reads the support inbox:
 
-:::post facebook
-from: Your restaurant
+:::post linkedin
+from: Your company
 when: Tuesday at 11:00
-photo: bright-cafe
-Table six has been asking about the lamb since October. It's finally back.
-We're opening early on Friday, March 12, for a free tasting of the spring menu. Save your seat with the link in our profile.
+photo: woman-glasses-laptop
+"Can it just send the same invoice every month?" You've been asking since October. Now it can.
+We're showing recurring invoices live on Friday, March 12, and it's free. Save your place with the link in the comments.
 :::
 
 There is also time to start carefully. In [McKinsey's 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), 22 percent of respondents at companies with under $1 billion in revenue said they were scaling AI agents, about the same share as a year earlier.
@@ -169,9 +170,9 @@ chart | Measure sign-ups | Then plan the next one
 
 ### Step 1: Set a goal with a number and a date
 
-Write a goal the agent can plan around. "Get 30 guests to our tasting night on March 12" works. "Grow our brand" doesn't.
+Write a goal the agent can plan around. "Get 30 customers to our live demo on March 12" works. "Grow our brand" doesn't.
 
-The number also tells you when to stop. If the restaurant has 30 guests by Thursday, it can cancel Friday's reminder.
+The number also tells you when to stop. If the company has 30 sign-ups by Thursday, it can cancel Friday's reminder.
 
 ### Step 2: Tell the agent what your website doesn't say
 
@@ -179,21 +180,21 @@ The agent can read your website. It can't read what only you and your team know,
 
 - Dates, times and prices
 - Who the offer is for, and who it isn't for
-- How many places or items you have
+- How many places you have, or which plans include the feature
 - Words you always use, and words you never use
 
-This is how the restaurant's information splits between the two:
+This is how the invoicing company's information splits between the two:
 
 :::board
 title: What the agent needs to know
 columns: Detail | Where it comes from | Status
 group: On the website
 Colors, fonts and tone | Home page | +Found
-Spring dishes and prices | Menu page | +Found
-group: Only the owners know
-Seats available | 40 | +Added
-Parking | Mill Street | +Added
-Vegan options | Not mentioned anywhere | -Missing
+Plans and prices | Pricing page | +Found
+group: Only the team knows
+Places available | 40 | +Added
+Recording | Sent the same day | +Added
+Currencies it works in | Not mentioned anywhere | -Missing
 pop: bell | Add this before it writes | A gap is where a guess gets in
 :::
 
@@ -203,23 +204,23 @@ The first list will miss something. When a draft shows a gap, add the fact then,
 
 Approve the plan before the agent writes anything. Removing a post from a plan takes seconds, and rewriting a finished one takes much longer.
 
-Here is a fuller plan the agent might propose for the week before the tasting night:
+Here is a fuller plan the agent might propose for the week of the live demo:
 
 :::week
-title: The week before the tasting night
-Mon | form | A form to save a seat | Live all week
-Tue | facebook | A teaser about the lamb | 11:00
-Wed | instagram | Takeout is back | 17:00
+title: The week of the live demo
+Mon | form | A form to save a place | Live all week
+Tue | linkedin | A teaser about recurring invoices | 11:00
+Wed | x | Our new mobile app | 17:00
 Thu | mail | You're invited | 10:00
-Fri | instagram | A reminder to save a seat | 12:00
-pop: flag | Wednesday sells takeout | It competes with the tasting night
+Fri | x | A reminder to save a place | 9:00
+pop: flag | Wednesday sells the app | It competes with the live demo
 :::
 
-Check each piece against the goal. Four of these lead people to save a seat. Wednesday's post promotes takeout, so it competes with the event. Move it to another week.
+Check each piece against the goal. Four of these lead people to save a place. Wednesday's post promotes the mobile app, so it competes with the event. Move it to another week.
 
 ### Step 4: Edit the first draft until it sounds like you
 
-Correct the first email closely, and explain each change. "We say guests, never diners" is an instruction the agent can apply to every later draft. "Make it better" is not.
+Correct the first email closely, and explain each change. "We say customers, never users" is an instruction the agent can apply to every later draft. "Make it better" is not.
 
 Make sure the tool stores those corrections where you can see them. In Claritia, they are kept on a page you can open and edit.
 
@@ -232,44 +233,44 @@ Send the first campaign to existing customers. They recognize your name, and the
 Before you approve the send, check three things:
 
 - The link opens the right form on a phone.
-- The date, time and place match in every piece.
+- The date, time and joining link match in every piece.
 - A test sign-up is recorded, and the reply arrives.
 
 :::form
-title: Save your seat at the spring tasting
-text: Friday, March 12, 6 to 8 pm. It's free, and parking is on Mill Street.
+title: Save your place at the live demo
+text: Friday, March 12, 11 am to noon. It's free, and we'll send you the recording.
 Name | Priya Nair
 Email | priya@example.com
-How many of you? | Just me / *Two* / Three or more
-Anything you don't eat? | Shellfish, please
-button: Save my seat
+How many invoices a month? | Under 10 / *10 to 50* / More than 50
+Anything we should show? | Sending one in euros
+button: Save my place
 :::
 
 ### Step 6: Look at which piece brought people in
 
 After the campaign ends, ask the agent which email or post produced the sign-ups. Keep what worked in the next plan and drop the rest.
 
-Measure sign-ups before likes. A post can be popular with people who live too far away to visit, and that tells you nothing about how to fill the room.
+Measure sign-ups before likes. A post can be popular with people who'd never use your product, and that tells you nothing about how to fill the demo.
 
-Here is what the restaurant might see. The numbers are illustrative:
+Here is what the company might see. The numbers are illustrative:
 
 :::board
 title: Where 30 sign-ups came from
 columns: Piece | Day | Sign-ups
 Invitation email | Thursday | 16 of 30
-facebook: Teaser post | Tuesday | 9 of 30
-instagram: Reminder post | Friday | 5 of 30
+linkedin: Teaser post | Tuesday | 9 of 30
+x: Reminder post | Friday | 5 of 30
 pop: mail | Over half came from the email | Start the next plan with it
 :::
 
 ### A prompt to copy
 
-This is the restaurant's full request. Replace the details with your own:
+This is the full request. Replace the details with your own:
 
-> Goal: 30 guests at our free tasting night on Friday, March 12, 6 to 8 pm.
-> Audience: people who bought from us in the last year.
+> Goal: 30 customers at our free live demo of recurring invoices on Friday, March 12, 11 am to noon.
+> Audience: customers who sent an invoice in the last three months.
 > Tone: warm, short, no hype.
-> Must say: it's free, places are limited to 40, parking is on Mill Street.
+> Must say: it's free, places are limited to 40, everyone gets the recording.
 > Plan the pieces first. Don't write anything until I approve the plan.
 
 Keep the last line. It gives you a decision to make while changes are still easy.
@@ -291,9 +292,9 @@ Ask these five questions:
 Use a trial to answer the first two. Give the tool a real campaign, leave out one important fact, and see what it does:
 
 :::chat
-You: Invite our regulars to a tasting night on March 12.
+You: Invite our customers to a live demo on March 12.
 Agent: I can do that. What time does it start? Your request doesn't say.
-You: 6 to 8 pm.
+You: 11 am to noon.
 Agent: Thanks. Here's a plan with five pieces. I'll start writing once you've approved it.
 :::
 
@@ -301,7 +302,7 @@ This is the right behavior. The agent found the gap, asked one question and wait
 
 ## How Claritia helps with agentic marketing
 
-[Claritia](/) is an agentic marketing platform for small teams. It's our product. You type one line, and it plans the campaign, drafts the emails and posts, builds the form and puts everything on one calendar for your approval.
+[Claritia](/) is an agentic marketing platform for small teams. You type one line, and it plans the campaign, drafts the emails and posts, builds the form and puts everything on one calendar for your approval.
 
 - **One workspace.** Email, [social](/platform/social) and [forms](/platform/forms) sit together, so you don't copy details between tools.
 - **Four social networks.** You can post to LinkedIn, Instagram, X and Facebook.

@@ -25,7 +25,7 @@ This guide helps you decide, and then takes you through the move in order: what 
 
 ## Should you move from beehiiv to Claritia?
 
-Move if your newsletter exists to sell something else, such as courses, bookings or products. Stay if the newsletter itself earns the money. beehiiv was made for publishers, and paid subscriptions, ads and recommendations between newsletters are the parts it does best. They're also the parts that Claritia doesn't have.
+Move if your newsletter exists to sell something else, such as software, a service or a course. Stay if the newsletter itself earns the money. beehiiv was made for publishers, and paid subscriptions, ads and recommendations between newsletters are the parts it does best. They're also the parts that Claritia doesn't have.
 
 [![beehiiv's home page](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
@@ -37,24 +37,23 @@ Most newsletters fit one of these descriptions. Find the row that sounds like yo
 | Sponsors or beehiiv's ads pay for it | Stay. Claritia has no ad network |
 | New readers mostly come from recommendations and referrals | Stay, or expect slower growth while you replace that source |
 | It's a hobby with fewer than 2,500 readers | Stay. beehiiv's free plan has unlimited sends |
-| It wins bookings, orders or clients for a business | Consider moving |
+| It wins trials, demos or customers for a company | Consider moving |
 | It's one part of your marketing, next to social posts and forms | Strong fit for a move |
 
 Some newsletters fit two rows. A consultant might have a few sponsors and also win clients through the letter. In that case, look at where your last ten customers or sponsors came from. If most of the money came from clients, the newsletter supports a business, and the sponsors are a small extra you could give up. If most of it came from sponsors, giving them up would cost you more than a new tool could return.
 
-To show how the move works in practice, the rest of this guide follows one example, with illustrative details. A language school has 10,000 readers and sends them a letter every Tuesday. Each issue has a phrase, a short lesson and the date of the next course:
+To show how the move works in practice, the rest of this guide follows one example, with illustrative details. A company that makes a database editor has 10,000 readers and sends them a letter every Tuesday. Each issue has a query, a short lesson and the date of the next live webinar:
 
 :::email
-from: Your language school
-subject: How to order a coffee in Italian
-photo: cappuccino
-Ciao Greta, this week's phrase is "un cappuccino, per favore." Italians order it in the morning and rarely after lunch.
-Our beginner course starts on Tuesday, and a few places are still open.
-button: Book a place
-pop: cal | The letter sells the course | Readers pay nothing for it
+from: Your database editor
+subject: How to find duplicate rows in MySQL
+Hi Greta, this week's query groups your table by email and shows every address that appears more than once. You can paste it in and change the names.
+Our beginner webinar is on Tuesday, and a few places are still open.
+button: Save my place
+pop: cal | The letter fills the webinar | Readers pay nothing for it
 :::
 
-Readers get the letter for free, and the school earns its income when some of them book a course. It has never used beehiiv's ad tools or charged for an issue, so it has nothing to lose there. It does have a different problem. The letter is in one tool, the booking request form for each course is in another, and the Instagram posts that announce a new term are in a third. When a course date changes, someone has to correct it in three places. Having all three together is what the school would gain, so it belongs in the last two rows of the table, and moving makes sense.
+Readers get the letter for free, and the company earns its income when some of them come to a webinar, start a trial and buy the editor. It has never used beehiiv's ad tools or charged for an issue, so it has nothing to lose there. It does have a different problem. The letter is in one tool, the registration form for each webinar is in another, and the LinkedIn posts that announce a new webinar series are in a third. When a webinar date changes, someone has to correct it in three places. Having all three together is what the company would gain, so it belongs in the last two rows of the table, and moving makes sense.
 
 ## What you can move from beehiiv to Claritia
 
@@ -84,27 +83,27 @@ The rows about automations, design and old issues are your to-do list. To find o
 - The tags you use to choose who receives what.
 - The issues that people still find and read.
 
-The school's list is short. It has one automation, a welcome email with two follow-ups, and six tags. When the owner looks at those tags, though, three of them turn out to mean the same thing.
+The software company's list is short. It has one automation, a welcome email with two follow-ups, and six tags. When the marketer looks at those tags, though, three of them turn out to mean the same thing.
 
 ### Tidy your tags before you move them
 
-Tags arrive in Claritia exactly as they are in beehiiv, including the mistakes. This matters because you use tags to choose who gets an email. If Spanish learners are spread over three tags and you send a course announcement to one of them, the others never hear about the course, and nothing tells you that they were left out.
+Tags arrive in Claritia exactly as they are in beehiiv, including the mistakes. This matters because you use tags to choose who gets an email. If Postgres users are spread over three tags and you send a webinar invitation to one of them, the others never hear about the webinar, and nothing tells you that they were left out.
 
-It's easier to fix this before the move, while you're still in the tool you know. Here is what the school decides about its six tags:
+It's easier to fix this before the move, while you're still in the tool you know. Here is what the company decides about its six tags:
 
 :::board
 title: Tags to tidy before the move
 columns: Tag in beehiiv | Readers | Keep as
-Spanish | 4,100 readers | #Spanish
-spanish | 620 readers | #Spanish
-ES-2024 | 380 readers | #Spanish
-Italian | 3,300 readers | #Italian
+Postgres | 4,100 readers | #Postgres
+postgres | 620 readers | #Postgres
+PG-2024 | 380 readers | #Postgres
+MySQL | 3,300 readers | #MySQL
 beginner | 2,450 readers | #Beginner
 old form test | 12 readers | -Delete
-pop: users | Three spellings, one group | 5,100 Spanish learners in one tag
+pop: users | Three spellings, one group | 5,100 Postgres users in one tag
 :::
 
-After the cleanup, one tag covers all 5,100 Spanish learners, and the next course announcement will reach every one of them.
+After the cleanup, one tag covers all 5,100 Postgres users, and the next webinar invitation will reach every one of them.
 
 While you're working on tags, add two new ones. Tag the readers who opened or clicked in the last two months as "Active", and those who last did so within six months as "Occasional". You need them because opens and clicks stay behind in beehiiv. After the move, Claritia won't know which readers were interested and which ones stopped reading a year ago. The tags carry that information across, and you'll use them when you send your first issues.
 
@@ -146,7 +145,7 @@ If a link expires while your account is still open, you haven't lost anything. L
 
 ## Moving paid subscribers from beehiiv
 
-If all your readers get the letter for free, as they do at the language school, you can skip to the import. If some of them pay you, settle this part first, because it's the part of the move that can cost you money.
+If all your readers get the letter for free, as they do in our example, you can skip to the import. If some of them pay you, settle this part first, because it's the part of the move that can cost you money.
 
 A paid reader is really two things: an email address, and a payment that beehiiv collects for you. The import moves the address. It can't move the payment, because Claritia doesn't offer paid subscriptions and can't take over charging anyone. If you imported these readers and then closed beehiiv, you would still be able to email them, but you'd have no way to keep charging them, and some of them would have paid for issues they hadn't received yet.
 
@@ -157,14 +156,14 @@ Before you downgrade or close a publication with paying readers, ask beehiiv's s
 
 Then tell those readers what will change, and when. They trusted you with a card number, so they should hear it from you before they notice it on a statement.
 
-Many newsletters don't have to choose between the two tools, because they send two kinds of email. The paid letter can stay on beehiiv while the business emails, such as course dates and offers, move to Claritia. The cost is that you pay for both. You need to keep a paid beehiiv plan, because paid subscriptions start on Lite, so check that the income from the paid letter covers it.
+Many newsletters don't have to choose between the two tools, because they send two kinds of email. The paid letter can stay on beehiiv while the business emails, such as webinar invitations and product news, move to Claritia. The cost is that you pay for both. You need to keep a paid beehiiv plan, because paid subscriptions start on Lite, so check that the income from the paid letter covers it.
 
 If you split the two, readers will want to know which part affects them. A reader on a yearly subscription might ask about it like this:
 
 :::chat
 Tomas: I paid for a full year in May. Do I lose the rest of it?
 You: No. Your paid letter and your subscription stay exactly where they are.
-Tomas: And the emails about courses?
+Tomas: And the emails about webinars?
 You: Those move to our new system this month. You'll keep getting both.
 :::
 
@@ -217,19 +216,19 @@ Leave out anyone who never confirmed their address. They didn't finish signing u
 
 Whichever way you imported, look up one reader of each type before you go on. It takes four searches, and it shows you whether permissions came across correctly while a mistake is still easy to fix.
 
-This is what the school should see after an API import:
+This is what the company should see after an API import:
 
 :::board
 title: The same four readers, before and after
 columns: Reader | In beehiiv | In Claritia
-Greta Lind | Active, tagged Italian | +Subscribed
-Paolo Neri | Active, tagged Spanish | +Subscribed
+Greta Lind | Active, tagged MySQL | +Subscribed
+Paolo Neri | Active, tagged Postgres | +Subscribed
 Noor Aziz | Unsubscribed in June | -Unsubscribed
 Ida Holm | Never confirmed | -No permission
 pop: shield | Noor stays unsubscribed | Her choice moved with her
 :::
 
-Noor is the one to check most carefully. If Greta's tag were missing, the school could add it later and nobody would be harmed. If Noor were marked as subscribed, she would get an email she had asked not to receive, which damages trust and can break the law.
+Noor is the one to check most carefully. If Greta's tag were missing, the company could add it later and nobody would be harmed. If Noor were marked as subscribed, she would get an email she had asked not to receive, which damages trust and can break the law.
 
 If all four look right, compare the size of the new list with the number of active readers in beehiiv. The two should be close. A large difference means that a group was left out or a file was only partly uploaded.
 
@@ -239,18 +238,18 @@ Your readers are now in Claritia, but new ones are still joining through beehiiv
 
 Start with the email, so that it's ready before anyone needs it. Describe the welcome series to Claritia in one sentence, such as "welcome new readers, then send two follow-ups a week apart." It drafts the workflow and the emails. Read them, edit what doesn't sound like you, and switch the workflow on.
 
-Next, replace the beehiiv sign-up form with a [Claritia form](/platform/forms). This is a good moment to think about what you ask. The school adds one question to its new form:
+Next, replace the beehiiv sign-up form with a [Claritia form](/platform/forms). This is a good moment to think about what you ask. The company adds one question to its new form:
 
 :::form
-title: One phrase a week, in your inbox
+title: One query a week, in your inbox
 text: It comes on Tuesdays and takes two minutes to read.
 First name | Greta
 Email | greta@example.com
-Which language? | Spanish / *Italian* / Not sure yet
+Which database do you use? | Postgres / *MySQL* / Not sure yet
 button: Send me the first one
 :::
 
-On the old form, the school only learned a name and an address, and every new reader got the same letter. With the answer to the third question, it knows which course to write to Greta about. It's one extra tap for her, and she's more likely to get emails she can use.
+On the old form, the company only learned a name and an address, and every new reader got the same letter. With the answer to the third question, it knows which webinar to invite Greta to. It's one extra tap for her, and she's more likely to get emails she can use.
 
 The form itself is quick to replace. Finding all the copies of the old one takes longer, because they collect in places you no longer think about. Check each of these:
 
@@ -273,20 +272,20 @@ You don't have to move everything, however. Most issues were about something tha
 2. Republish them as articles on your own site.
 3. If your publication uses a web address you own, check whether you can point the old links at the new pages.
 
-The school sorts its issues by asking whether each one would still help a reader next year:
+The company sorts its issues by asking whether each one would still help a reader next year:
 
 :::board
 title: Which old issues get a new page
 columns: Issue | Visits last month | Decision
-How to order coffee in Italian | 410 visits | +Republish
-Ten Spanish words you already know | 365 visits | +Republish
-What to say when you didn't catch that | 190 visits | +Republish
-Spring course dates | 6 visits | -Leave behind
-Closed on Monday | 2 visits | -Leave behind
-pop: search | Phrase guides bring the visits | Useful in any year
+How to find duplicate rows in MySQL | 410 visits | +Republish
+Ten Postgres shortcuts worth learning | 365 visits | +Republish
+What to check when a query is slow | 190 visits | +Republish
+Spring webinar dates | 6 visits | -Leave behind
+Support hours on Monday | 2 visits | -Leave behind
+pop: search | Query guides bring the visits | Useful in any year
 :::
 
-The visits agree with the question. The three phrase guides are useful in any year, and people are still reading them. The course dates and the closing notice were only useful in the week they went out. In future, those three guides will bring visitors to the school's own website, where they can also see the courses.
+The visits agree with the question. The three query guides are useful in any year, and people are still reading them. The webinar dates and the support hours were only useful in the week they went out. In future, those three guides will bring visitors to the company's own website, where they can also try the editor.
 
 If your archive brings in a steady stream of readers and moving it is too much work, you can also keep a small beehiiv publication open for it.
 
@@ -299,7 +298,7 @@ The two tools count different things, so neither is cheaper for everyone:
 
 This means that your sending schedule decides the answer. In beehiiv, a second issue in the same week costs nothing extra. In Claritia, it doubles the number of emails, and the price goes up.
 
-The chart shows both at 10,000 readers, for four schedules. The prices are for monthly billing. Claritia's figures are the cheapest plan that fits each schedule, plus the extra email packs it needs. That's Growth, at $59 with 10,000 emails, for the first row, Pro for the second and Scale for the last two. beehiiv's price was read on December 22, 2026, and ours on December 29.
+The chart shows both at 10,000 readers, for four schedules. The prices are for monthly billing. Claritia's figures are the cheapest plan that fits each schedule, plus the extra email packs it needs. That's Growth, at $59 with 10,000 emails, for the first row, Pro for the second and Scale for the last two. beehiiv's price was read on December 22, 2026, and Claritia's on December 29.
 
 :::chart
 title: Monthly cost for 10,000 readers, by how often you send
@@ -311,20 +310,20 @@ series: beehiiv Lite | Claritia
 22 issues a month: 139 | 513
 :::
 
-Four issues a month is the school's schedule, at one letter a week. It would pay $104 in Claritia and $139 for beehiiv Lite. That's the only schedule here where Claritia costs less. At 8 issues a month, which is about two a week, it costs $90 more than beehiiv. At 12 it costs $360 more, and at 22, which is every weekday, $374 more. If the school ever started a second weekly letter, beehiiv would be the cheaper choice.
+Four issues a month is the schedule in our example, at one letter a week. The company would pay $104 in Claritia and $139 for beehiiv Lite. That's the only schedule here where Claritia costs less. At 8 issues a month, which is about two a week, it costs $90 more than beehiiv. At 12 it costs $360 more, and at 22, which is every weekday, $374 more. If it ever started a second weekly letter, beehiiv would be the cheaper choice.
 
-A newsletter is rarely all you send, though. In beehiiv, a reminder about a course is free, so you may not have been counting them. In Claritia, every reminder adds to the total, so count them before you compare. This is the school's month when a new term opens:
+A newsletter is rarely all you send, though. In beehiiv, a reminder about a webinar is free, so you may not have been counting them. In Claritia, every reminder adds to the total, so count them before you compare. This is the company's month when a new webinar series opens:
 
 :::board
-title: Emails in a month with a new term
+title: Emails in a month with a new webinar series
 columns: Send | Readers | Emails
 Weekly letter, 4 issues | 10,000 readers | 40,000 emails
-Last places on the course | 600 who clicked | 600 emails
+Last places on the webinar | 600 who clicked | 600 emails
 Total | 5 sends | 40,600 emails
 pop: mail | 600 over the 40,000 mark | Too many for Growth, so Pro that month
 :::
 
-The four letters fit Growth and its three extra packs exactly. The reminder is small, because it only goes to the 600 people who clicked on the course, but it takes the school over the 40,000 mark. Growth can't add a fourth pack, so that month needs Pro, at $199, which is $60 more than beehiiv Lite. A month with five Tuesdays and no reminder costs the same. To stay on Growth in a four-letter month, the school could leave out 150 readers who never open, which saves the 600 emails.
+The four letters fit Growth and its three extra packs exactly. The reminder is small, because it only goes to the 600 people who clicked on the webinar, but it takes the company over the 40,000 mark. Growth can't add a fourth pack, so that month needs Pro, at $199, which is $60 more than beehiiv Lite. A month with five Tuesdays and no reminder costs the same. To stay on Growth in a four-letter month, the company could leave out 150 readers who never open, which saves the 600 emails.
 
 To compare the two for your own list, use [beehiiv's calculator](https://www.beehiiv.com/pricing) and Claritia's [pricing page](/pricing), which lists the plans and the extra email packs. Multiply your readers by the issues you send in a month, and add your reminders.
 
@@ -353,7 +352,7 @@ When you're ready to send, don't write to everyone at once. Send to small groups
 This is also why you begin with the readers most likely to open, and it's what the two tags from earlier are for:
 
 :::week
-title: The school's first two weeks in Claritia
+title: The first two weeks in Claritia
 Day 1 | mail | First issue, to "Active" | Tuesday
 Day 4 | mail | First issue, to "Occasional" | Friday
 Day 8 | mail | Second issue, to both groups | Tuesday
@@ -372,22 +371,22 @@ Opens can dip during these two weeks, and they usually recover. Bounces and spam
 
 Keep beehiiv open for one full month after the import. By the end of that month, the whole list should be reading the letter from Claritia, every form should be replaced, and problems that take a while to show up have had time to appear.
 
-There's no benefit in being early. Closing a publication may be impossible to undo, so a detail you forgot could be gone for good. Work through a list instead, and wait until every item is done. Here is where the school stands after three weeks:
+There's no benefit in being early. Closing a publication may be impossible to undo, so a detail you forgot could be gone for good. Work through a list instead, and wait until every item is done. Here is where the company stands after three weeks:
 
 :::board
 title: Ready to close beehiiv?
 columns: Check | Status
 Both export files saved, opened and backed up | +Done
 Paying readers told and payments settled | +None to settle
-Phrase guides live on the school's website | +Done
+Query guides live on the company's website | +Done
 No new sign-ups in beehiiv for two weeks | -One on Friday
 A full month since the import | ~One week to go
 pop: flag | One form still points to beehiiv | It was on a partner's website
 :::
 
-The interesting line is the fourth one. The school had replaced every form on its own website, and it would have said that this job was finished. Then one person signed up in beehiiv on Friday, through a form on a partner's site that nobody had remembered. If the account had already been closed, that reader would have been lost, and so would everyone after them.
+The interesting line is the fourth one. The company had replaced every form on its own website, and it would have said that this job was finished. Then one person signed up in beehiiv on Friday, through a form on a partner's site that nobody had remembered. If the account had already been closed, that reader would have been lost, and so would everyone after them.
 
-The school asks the partner to swap the link, runs **Move again** to bring over the late sign-up, and starts the two-week count again. If you imported by CSV, export the new sign-ups and upload them instead.
+The company asks the partner to swap the link, runs **Move again** to bring over the late sign-up, and starts the two-week count again. If you imported by CSV, export the new sign-ups and upload them instead.
 
 When everything on the list is done, check your billing date, and then downgrade or close the account. If the date falls before you're ready, pay for one more month. That costs far less than a lost archive. If you have a second list in Mailchimp, our [guide to leaving Mailchimp](/blog/move-from-mailchimp-to-claritia) follows the same order.
 

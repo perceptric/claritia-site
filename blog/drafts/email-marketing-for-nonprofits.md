@@ -251,15 +251,15 @@ If you're on Mailchimp and don't want to move, [ask for the discount](https://ma
 
 ### Where Claritia fits
 
-We make [Claritia](/solutions/nonprofits), and you'll have noticed it's at the bottom of the table for 2,500 people. If all you send is a newsletter, take one of the cheaper ones and spend the difference on fuel.
+[Claritia](/solutions/nonprofits) costs the most in the table for 2,500 people. If all you send is a newsletter, take one of the cheaper ones and spend the difference on fuel.
 
 It starts to make sense when one person writes the emails and does the Instagram and builds the donation form. On GivingTuesday that's the same number in about nine places, and then someone calls at noon to say it's 84 rides and not 90. In Claritia you'd type "GivingTuesday, 90 rides at $24 each," and it drafts the emails, the posts and the form together and puts them on one calendar. An owner has to approve each one, so nothing half-finished goes out.
 
-It keeps the jobs a computer can't do on the same list, like taking the photo or calling the sponsor, and you can give those to people. Logins for volunteers are free on paid plans. This one's from a restaurant, but a charity's looks the same:
+It keeps the jobs a computer can't do on the same list, like taking the photo or calling the sponsor, and you can give those to people. Logins for volunteers are free on paid plans. The jobs in this one are for another campaign, but a charity's list looks the same:
 
 ![A shared to-do list in Claritia, with two drafts finished and three jobs given to people](/assets/blog/ui/ui-campaigns-team.webp)
 
-Some details before you decide. Forms can take donations from the Growth plan, through your own Stripe, PayPal or Square account, and each one can start the thank-you. The newsletter goes out from your own domain on every plan, but the automatic thank-you after a form only does that on Pro, at $199. It isn't a donor database, so pledges, giving history and tax receipts stay where they are now. We don't have a nonprofit discount on our pricing page, but you can ask at hello@tryclaritia.com.
+Some details before you decide. Forms can take donations from the Growth plan, through your own Stripe, PayPal or Square account, and each one can start the thank-you. The newsletter goes out from your own domain on every plan, but the automatic thank-you after a form only does that on Pro, at $199. It isn't a donor database, so pledges, giving history and tax receipts stay where they are now. There's no nonprofit discount on its pricing page, but you can ask at hello@tryclaritia.com.
 
 The price follows what you send. With 5,000 people and our calendar, that's $59 in a normal month and $74 in November and December.
 
@@ -291,7 +291,7 @@ EmailOctopus is free up to 2,500 people and MailerLite up to 250. Those plans ar
 
 ### What is the best email platform for a nonprofit?
 
-EmailOctopus, GetResponse or MailerLite if you send a newsletter and money's tight. If you need to see who gave what and when, look for a donor system that has email built in. Claritia, which is ours, suits a small team that also does the posts and the forms.
+EmailOctopus, GetResponse or MailerLite if you send a newsletter and money's tight. If you need to see who gave what and when, look for a donor system that has email built in. Claritia suits a small team that also does the posts and the forms.
 
 ### Can we email people who gave years ago?
 

@@ -17,18 +17,18 @@ This guide compares seven tools by the plan that includes scoring, the kind of s
 
 Lead scoring software gives each lead a number based on how well they fit your ideal customer and how interested they seem. The number changes as you learn more about them, or as they open emails, visit pages and fill in forms. Your salespeople can then call the strongest leads first.
 
-Here's an example for a company that sells software to property managers. It gives 20 points for managing 20 or more buildings, 25 for asking for a demo and 10 for looking at the pricing page twice. It takes away 50 for a competitor's email address:
+Here's an example for a company that sells help desk software. It gives 20 points for a support team of 20 or more, 25 for asking for a demo and 10 for looking at the pricing page twice. It takes away 50 for a competitor's email address:
 
 :::board
 title: New leads, highest score first
 columns: Lead | Fit | Interest | Score
-Owner of 40 buildings, asked for a demo | 20 | 25 | +45, call today
-Manager of 25 buildings, read the pricing page | 20 | 10 | ~30, send useful emails
+Head of support, team of 40, asked for a demo | 20 | 25 | +45, call today
+Support lead, team of 25, read the pricing page | 20 | 10 | ~30, send useful emails
 Student | 0 | 0 | #0, newsletter only
 Competitor, read the pricing page | −50 | 10 | -−40, leave out
 :::
 
-The first two fit equally well. The owner comes first because of the demo request, while the manager is still looking around.
+The first two fit equally well. The head of support comes first because of the demo request, while the support lead is still looking around.
 
 If you haven't decided how to give points yet, read our guide to [what lead scoring is](/blog/what-is-lead-scoring) first.
 
@@ -80,13 +80,13 @@ We read the prices for Zoho CRM's yearly plans, ActiveCampaign and Marketing Hub
 
 [Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns. It isn't lead scoring software, so you'd use it alongside one of the CRMs below. What it does is collect the details your scoring rules depend on, and follow up with each lead by email.
 
-You describe a form in a sentence or pick one of 1,000 templates. Set choices work much better than open text here, because a rule can count "20 to 99" and can't do anything with "a few places downtown." For the property software company, the form might be:
+You describe a form in a sentence or pick one of 1,000 templates. Set choices work much better than open text here, because a rule can count "20 to 99" and can't do anything with "a fairly big team." For the help desk company, the form might be:
 
 :::form
-title: See your repair requests in one place
+title: See every customer question in one place
 text: Three questions, so we can show you the right parts.
-How many buildings do you manage? | 1 to 4 / 5 to 19 / *20 to 99* / 100 or more
-What's your role? | *Owner* / Property manager / Accountant
+How many people answer your customers? | 1 to 4 / 5 to 19 / *20 to 99* / 100 or more
+What's your role? | *Head of support* / Support agent / Founder
 When would you like to switch? | *This quarter* / This year / Just looking
 button: Ask for a demo
 :::
@@ -265,7 +265,7 @@ Phone, email and chat are built into every plan. When you see a high score, you 
 
 You need the Pro plan for scoring. It's $39 a user when you pay yearly, and it also includes sales sequences, which are planned series of emails and calls. The $9 Growth plan has pipelines and basic workflows, but no scoring is listed.
 
-In return for convenience, you give up some control. The AI decides the points, so if you want 20 buildings to be worth exactly 20 points, this isn't the tool for it.
+In return for convenience, you give up some control. The AI decides the points, so if you want a support team of 20 to be worth exactly 20 points, this isn't the tool for it.
 
 ### Freshsales pros and cons
 
@@ -346,7 +346,7 @@ The system is easy to understand. You choose criteria from the deal and its acti
 
 :::score
 title: One deal, a week after the demo
-20 or more buildings | +25
+Support team of 20 or more | +25
 Demo done this month | +10
 No reply to the last email | -10
 verdict: Worth another call
@@ -412,19 +412,19 @@ Before you pay for scoring, try your rules by hand. It takes about an hour and s
 3. Give each detail points, and add up the total for every lead.
 4. Compare the totals with the results, and change the rules that got it wrong.
 
-This is what the property software company might find:
+This is what the help desk company might find:
 
 :::board
 title: Past leads, scored by hand
 columns: Past lead | Points | What happened | Verdict
-Hillside Homes | 55 | Bought | +Right
-Oak Street Lettings | 45 | Bought | +Right
-Parkway Rentals | 30 | Bought | -Too low
-Harbor Holiday Lets | 45 | Wrong product for them | -Too high
+An analytics startup | 55 | Bought | +Right
+A payroll app | 45 | Bought | +Right
+A hosting company | 30 | Bought | -Too low
+A telesales team | 45 | Wrong product for them | -Too high
 A student | 0 | No sale | +Right
 :::
 
-Parkway was recommended by a customer, and no rule gave points for that. Harbor rents to vacationers, which the product doesn't cover. Both are easy to fix now, before the software repeats the same mistake on every new lead.
+The hosting company was recommended by a customer, and no rule gave points for that. The telesales team makes outgoing calls, which the product doesn't cover. Both are easy to fix now, before the software repeats the same mistake on every new lead.
 
 Make sure you're collecting the details your rules need, too. This demo request form already has set choices for team size and timing:
 

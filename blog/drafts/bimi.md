@@ -6,13 +6,13 @@ kind: email
 date: 2027-09-13
 ---
 
-Look at the inbox on your phone. The airline has its logo next to its email. So does the bank. The shop where you once bought socks has a small, crisp picture of a sock.
+Look at the inbox on your phone. The airline has its logo next to its email. So does the bank, and so does the music app you pay for every month.
 
-And then there's yours, with a gray circle and the letter P.
+Your own company's email may only have a gray circle with the letter P in it.
 
 It's natural to want that fixed, and it seems like something you'd find under Settings, next to "upload picture." It isn't there. The logo comes from a standard called BIMI, and depending on where your customers read their email, it costs either nothing or somewhere around $1,000 to $1,800 a year. Every year.
 
-So before the how-to, there's a short section to help you decide whether to bother. If you're a small business, the answer may well be no, or not yet.
+So before the how-to, there's a short section to help you decide whether to bother. If you're a small company, the answer may well be no, or not yet.
 
 :::answer
 BIMI is a DNS record that tells mailbox providers where to find your logo, so they can show it next to your emails. You need DMARC set to `quarantine` or `reject`, a square logo in a special SVG format, and, for Gmail and Apple Mail, a certificate that's renewed each year.
@@ -63,11 +63,11 @@ If you don't have a trademark and want the checkmark, there's that to pay as wel
 
 ### What that means for one small company
 
-Take a pest control company we've made up. It sends 3,000 emails a month, mostly reminders and a seasonal newsletter about ants. That's 36,000 a year.
+Take a small payroll software company that we've made up. It sends 3,000 emails a month, mostly payday reminders and a newsletter about new features. That's 36,000 a year.
 
 With the $1,416 certificate, the logo adds almost 4 cents to every email. And that's counting all of them. If half its readers use Gmail or Apple Mail, it's nearly 8 cents for each one that can show it.
 
-A larger shop sending 200,000 a month pays the same $1,416 for 2.4 million emails, and that's less than a tenth of a cent each. That's why you see so many airlines.
+A larger software company sending 200,000 a month pays the same $1,416 for 2.4 million emails, and that's less than a tenth of a cent each. That's why the logos you see mostly belong to big senders.
 
 ## Who Should Skip BIMI?
 
@@ -75,11 +75,11 @@ Skip it, for now, if any of these is you:
 
 - **DMARC isn't strict yet.** You can't have the logo without it, and it's worth more than the logo. Do that first. It's free, and we have a guide to [setting up DMARC](/blog/what-is-dmarc).
 - **Your emails land in spam.** A logo doesn't get you out. Start with [why your emails go to spam](/blog/why-are-my-emails-going-to-spam).
-- **You send a few thousand emails a month.** The same money buys a lot of better emails, or a photographer.
+- **You send a few thousand emails a month.** The same money buys a lot of better emails, or some of a designer's time.
 - **Your readers use Outlook.**
 - **You're about to change your logo.** The certificate is for the picture you have now.
 
-And it makes sense to go ahead if you send a lot to private people, if criminals like to pretend to be you, or if your name is hard to recognize in a list. Banks, shops, travel companies and charities asking for money all fit.
+And it makes sense to go ahead if you send a lot to private people, if criminals like to pretend to be you, or if your name is hard to recognize in a list. Banks, payment apps, large online stores and software with a lot of private users all fit.
 
 Will it make more people open? Sellers of certificates have numbers that say so. We haven't found a study from anyone who isn't selling something, so we'd treat more opens as a hope and recognition as the reason.
 
@@ -122,7 +122,7 @@ When it's right, the file starts like this:
 
 :::copy The first lines of a BIMI logo file
 <svg version="1.2" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<title>Example Pest Control</title>
+<title>Example Payroll</title>
 :::
 
 Look at it very small before you say yes. In an inbox it's about as wide as a fingernail and usually cut into a circle. If your logo is a long word, use the symbol or the first letter, as you would for a profile picture.
@@ -191,13 +191,13 @@ There are two worth trying first.
 
 **Apple Branded Mail.** Apple has its own way to show a logo in its Mail app, separate from BIMI. You sign up with [Apple Business](https://support.apple.com/guide/business/intro-to-branded-mail-abcb761b19d2/web), show that the domain is yours, and Apple checks your company and your logo. Your emails have to be signed with DKIM and meet DMARC. If most of your customers have iPhones, look at this before you spend anything.
 
-And there's the thing that's been there all along, which is your name. "Marsh Lane Pest Control" in the "From" line is recognized by everyone, in every inbox, including Outlook. If yours says "info," fix that this afternoon.
+With or without a logo, people also look at your name. "Example Payroll" in the "From" line is recognized by everyone, in every inbox, including Outlook. If yours says "info," fix that this afternoon.
 
 ## Does Your Email Tool Matter for BIMI?
 
 A little. The record is on your domain, so no email tool can add it for you, and you don't need a special one. What you do need is a tool that sends from your own domain and passes DMARC.
 
-[Claritia](/platform/email), our own tool, does that on every paid plan, and it shows you whether SPF, DKIM and DMARC pass. It doesn't make the SVG, sell certificates or check your BIMI record.
+[Claritia](/platform/email) does that on every paid plan, and it shows you whether SPF, DKIM and DMARC pass. It doesn't make the SVG, sell certificates or check your BIMI record.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send from your own domain and get the DMARC part right first. You have 14 days, and we don't ask for a card.
 

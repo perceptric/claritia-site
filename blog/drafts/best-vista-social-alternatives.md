@@ -61,7 +61,7 @@ Notice that Vista Social costs $199 even before X. Compared with SocialPilot, th
 - **Pricing:** one plan per client, from $59/month or $47/month billed yearly
 - **What stands out:** X is included, along with email and forms
 
-[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts [whole campaigns](/platform/campaigns). For an agency, that means one client's posts, emails and forms are all made in the same workspace. A campsite that wants to fill its September weekends could get posts for each network, an email to past guests and a booking request form from a single brief.
+[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts [whole campaigns](/platform/campaigns). For an agency, that means one client's posts, emails and forms are all made in the same workspace. A project management app that wants more demos booked in September could get posts for each network, an email to people whose trial ended and a demo request form from a single brief.
 
 Drafts follow the client's own colors and tone, which Claritia learns from their website. Clients can log in to look at the calendar, and nothing is published or sent before it's approved. X is one of its four networks, with no extra fee.
 
@@ -71,7 +71,7 @@ Each client needs a separate plan, so four clients come to $236 a month. If you 
 
 Claritia is worth considering if clients regularly ask you to take over their email as well. You could start with the one or two who've asked, and keep the rest on a cheaper scheduler.
 
-It's not a replacement for Vista Social's reputation features, because it doesn't collect reviews or track mentions. A restaurant or hotel client is better off staying where they are.
+It's not a replacement for Vista Social's reputation features, because it doesn't collect reviews or track mentions. A client who depends on either is better off staying where they are.
 
 **Where Claritia shines:**
 - **You don't pay extra for X**: It counts as one of the five social accounts on Growth.
@@ -146,14 +146,14 @@ It also brings in Google and Facebook reviews, which few of the cheaper tools do
 
 #### Pallyy pros and cons
 
-Pallyy is a good choice for agencies with a lot of local businesses, particularly if they care about Instagram and get most of their reviews on Google.
+Pallyy is a good choice for agencies with a lot of small clients, particularly if they care about Instagram and get most of their reviews on Google.
 
 If your clients expect detailed monthly reports, or you spend a lot of time replying to people on X, it's not ideal. Metricool has much stronger reports.
 
 **Where Pallyy shines:**
 - **Easy to quote for**: Ten clients cost the same as one, and each one after that adds $10.
 - **Basic review management**: You can handle Google and Facebook reviews next to your messages.
-- **Visual planning**: The grid preview helps restaurants, breweries and shops see how their page will look.
+- **Visual planning**: The grid preview helps clients who sell something visual, such as a design app or a hardware brand, see how their page will look.
 
 **What could be improved:**
 - **Reports leave out X**: If X is important enough to have started this search, that may be a problem.
@@ -179,7 +179,7 @@ Yearly billing saves up to 20% [on each plan](https://pallyy.com/pricing):
 
 [Metricool](https://metricool.com/) is an analytics and scheduling tool. It's the only other one in this guide that charges for X, but the fee is $10 instead of $29, and the plan underneath is cheaper too. With four clients on X the total is $107, about a third of what Vista Social costs.
 
-Reports are the main reason to choose it. You can save a template for each client and show their ads next to their ordinary posts. A dentist who spends $300 a month on Facebook ads can see what that money did compared with a free photo of the new receptionist.
+Reports are the main reason to choose it. You can save a template for each client and show their ads next to their ordinary posts. A booking software company that spends $300 a month on Facebook ads can see what that money did compared with an unpaid post about a new feature.
 
 Keep in mind that Metricool stores X results for 30 days only. If a client cares about those numbers, someone on your team will have to save them every month.
 
@@ -270,7 +270,7 @@ As you add accounts, Growth becomes expensive. From nine accounts it costs more 
 **Where Social Champ shines:**
 - **You pay for what you use**: The bill goes up and down with your accounts, so a quiet client doesn't cost you a whole block of space.
 - **Listening for much less**: The Agency plan is $149 with listening, unlimited people and 30 accounts.
-- **WhatsApp in the inbox**: It's available from Professional, which helps with clients who take bookings that way.
+- **WhatsApp in the inbox**: It's available from Professional, which helps with clients whose customers ask for support that way.
 
 **What could be improved:**
 - **Three workspaces on Professional**: The fourth client pushes you to a more expensive option.

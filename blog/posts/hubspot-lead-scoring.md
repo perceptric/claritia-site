@@ -20,7 +20,7 @@ Without a score, reps tend to open the newest record, so a lead who asked for a 
 - Contact scores need Marketing Hub, and deal scores need Sales Hub. Company scores work with either.
 - A score can use fit, engagement or both, with negative points, limits and decay to keep it accurate.
 - AI-built contact scores need Marketing Hub Enterprise. Likelihood to close, HubSpot's predictive score, needs Enterprise on either hub.
-- A fit rule can't score an empty field. A form tool such as [Claritia](/), our own product, can ask the question and send the answer to HubSpot, from $59 a month. Claritia doesn't score leads itself.
+- A fit rule can't score an empty field. A form tool such as [Claritia](/) can ask the question and send the answer to HubSpot, from $59 a month. Claritia doesn't score leads itself.
 
 ## How does HubSpot lead scoring work?
 
@@ -49,19 +49,19 @@ Thresholds turn the number into a label. The labels depend on the type of score:
 - **Fit and engagement scores** use High, Medium and Low.
 - **Combined scores** use A1 to C3. The letter is fit and the number is engagement, so C1 means a poor fit who is very engaged.
 
-We'll build a combined score for one example company, and its details are illustrative. It has 12 people and sells online safety training to construction firms. With the rules from steps 3 to 6 below, four of its contacts would look like this:
+We'll build a combined score for one example company, and its details are illustrative. It has 12 people and sells a help desk app to software companies. With the rules from steps 3 to 6 below, four of its contacts would look like this:
 
 :::board
 title: Four contacts with a combined score
 columns: Contact | Fit | Engagement | Label
-Luis, owner, 45 people | 50 | 35 | +A1
-Maria, safety manager, 60 people | 50 | 5 | ~A3
-Grace, foreman, 12 people | 10 | 35 | ~C1
+Luis, founder, 45 people | 50 | 35 | +A1
+Maria, head of support, 60 people | 50 | 5 | ~A3
+Grace, support agent, 12 people | 10 | 35 | ~C1
 Sam, student | −50 | 15 | -C2
 pop: users | Maria is as good a fit as Luis | She hasn't asked for anything yet
 :::
 
-The two-part label tells a rep how to act. Luis should get a call today, and Maria should get something useful by email. Grace is keen but works at a small firm, so a rep should ask a question or two first.
+The two-part label tells a rep how to act. Luis should get a call today, and Maria should get something useful by email. Grace is keen but works at a very small company, so a rep should ask a question or two first.
 
 ## HubSpot plans that include lead scoring
 
@@ -95,7 +95,7 @@ Marketing Hub Professional, 3 seats: 12600
 Marketing Hub Enterprise, 5 seats: 50200
 :::
 
-The training company wants to score contacts, so it needs Marketing Hub Professional, at $12,600 for the first year. If scoring is all you'd use, look at the cheaper CRMs further down first.
+The help desk company wants to score contacts, so it needs Marketing Hub Professional, at $12,600 for the first year. If scoring is all you'd use, look at the cheaper CRMs further down first.
 
 ## What is predictive lead scoring in HubSpot?
 
@@ -122,16 +122,16 @@ The plan and permissions take a minute to check. Your data takes longer. You'll 
 
 - **The right plan:** Marketing Hub to score contacts or Sales Hub to score deals, on Professional or Enterprise.
 - **Edit permissions for Lead Scoring:** view permissions only let you see and test scores.
-- **Clean properties:** job title, company size and region need real values on most records.
+- **Clean properties:** job title, company size and country need real values on most records.
 - **A list of your best customers:** ten or twenty won deals are enough to show what good leads share.
 
-To check the properties, count how many contacts have a value in each one you plan to score. The training company's records look like this:
+To check the properties, count how many contacts have a value in each one you plan to score. The help desk company's records look like this:
 
 :::board
 title: How complete the contact records are
 columns: Property | Filled in | What to do
 Job title | 92% | +Ready to score
-State/Region | 84% | +Ready to score
+Country/Region | 84% | +Ready to score
 Company size | 41% | -Ask on every form
 Industry | 37% | ~Leave out for now
 pop: form | Company size is the gap | It's worth 25 points in this score
@@ -151,11 +151,11 @@ check | Test it, then use it | Steps 7 and 8
 
 Agree with your sales team on what a good lead looks like before you open HubSpot. Reps trust a score more when they helped define it.
 
-Write three lists together. These are the training company's:
+Write three lists together. These are the help desk company's:
 
-- **Fit:** firms with 20 to 200 staff, in a state the company serves, where the contact is an owner, safety manager or operations manager.
+- **Fit:** software companies with 20 to 200 staff, in a country the company sells to, where the contact is a founder, head of support or operations manager.
 - **Interest:** a demo request, a booked meeting, a pricing page visit or a guide download.
-- **Bad signs:** students and job seekers. Yours might also include personal email addresses or a region you don't serve.
+- **Bad signs:** students and job seekers. Yours might also include personal email addresses or a country you don't sell to.
 
 ***Pro tip:** Ask each rep to name one lead who looked perfect and went nowhere, and one who looked wrong and bought. Those stories often point to a rule nobody has written down.*
 
@@ -171,7 +171,7 @@ With the lists ready, create an empty score:
 
 [![HubSpot Lead Scoring page listing scores with their scored object, score type and on or off status, with Create score with AI and Create score buttons](/assets/blog/vendor/hubspot-lead-scoring-04.webp)](https://knowledge.hubspot.com/scoring/lead-score-history-and-performance)
 
-The training company picks Contacts and a combined score. Build one score and work with it for a few weeks before you add another.
+The help desk company picks Contacts and a combined score. Build one score and work with it for a few weeks before you add another.
 
 ## Step 3: Add fit rules to a HubSpot lead score
 
@@ -183,20 +183,20 @@ Fit rules turn your first list into points:
 4. Choose whether the rule adds or subtracts points, and enter the number.
 5. Enter a group limit, so fit can't outweigh everything else.
 
-These are the training company's fit rules, in a group with a limit of 50. Set your own points from your own list:
+These are the help desk company's fit rules, in a group with a limit of 50. Set your own points from your own list:
 
 - 20 to 200 employees: add 25
-- Owner, safety manager or operations manager: add 15
-- In a state you serve: add 10
+- Founder, head of support or operations manager: add 15
+- In a country you sell to: add 10
 - Student or job seeker: take away 50
 
 The last rule is large enough to cancel every good sign in the group. Maria reaches the full 50 points on her first visit:
 
 :::score
-title: Maria, safety manager at a 60-person firm
+title: Maria, head of support at a 60-person software company
 20 to 200 employees | +25
-Owner, safety manager or operations manager | +15
-In a state you serve | +10
+Founder, head of support or operations manager | +15
+In a country you sell to | +10
 verdict: A strong fit
 :::
 
@@ -218,7 +218,7 @@ Engagement rules score what people do, with extra controls that stop small actio
 
 [![HubSpot event rule for Meeting booked filtered by form name, scoring two forms individually with different points](/assets/blog/vendor/hubspot-lead-scoring-06.webp)](https://knowledge.hubspot.com/scoring/build-lead-scores)
 
-To choose the points, ask what each action tells you. The training company uses two groups:
+To choose the points, ask what each action tells you. The help desk company uses two groups:
 
 - **Sales actions, limit 35:** a demo request adds 25 and a booked meeting adds 20. Both mean "I want to talk."
 - **Marketing actions, limit 15:** a pricing page visit adds 5, up to 10 points in total. A guide download adds 5, and a newsletter sign-up adds 2. These mean "I'm comparing" or "I'm curious."
@@ -257,7 +257,7 @@ The **Score limit** menu at the top of the editor sets the lowest and highest to
 
 [![HubSpot score editor with the Score limit dropdown at the top, above a scoring group with a group limit and an event rule](/assets/blog/vendor/hubspot-lead-scoring-07.webp)](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool)
 
-Next, open the **Settings** tab and click **Score thresholds**. A combined score needs two sets of cut-offs. The training company uses these:
+Next, open the **Settings** tab and click **Score thresholds**. A combined score needs two sets of cut-offs. The help desk company uses these:
 
 | Fit points | Letter | Engagement points | Number |
 |---|---|---|---|
@@ -275,16 +275,16 @@ Click **Test a contact** in the top right and search for someone you know. HubSp
 
 [![HubSpot score in test mode with a contact picked, showing which rules matched, points from each rule and a total score with a High label](/assets/blog/vendor/hubspot-lead-scoring-08.webp)](https://knowledge.hubspot.com/scoring/test-records-in-scoring-tools)
 
-Write down the label you expect before each test. Include a lead who is close to buying, a good fit who has done very little, and a clear mismatch. The training company tested four people:
+Write down the label you expect before each test. Include a lead who is close to buying, a good fit who has done very little, and a clear mismatch. The help desk company tested four people:
 
 :::board
 title: Test results for the inbound contact score
 columns: Contact | Expected | Result | Verdict
-Luis, owner | A1 | A1 | +As expected
-Maria, safety manager | A3 | A3 | +As expected
-Kevin, safety director | A3 | B3 | -Title isn't in the rule
+Luis, founder | A1 | A1 | +As expected
+Maria, head of support | A3 | A3 | +As expected
+Kevin, support director | A3 | B3 | -Title isn't in the rule
 Sam, student | Any C | C2 | +As expected
-pop: pen | Add "safety director" | Kevin's fit goes from 35 to 50
+pop: pen | Add "support director" | Kevin's fit goes from 35 to 50
 :::
 
 A surprise usually comes from a missing value, an empty property, or one rule with too many points. The list of matched rules shows you which.
@@ -338,11 +338,11 @@ With only positive rules, students and competitors climb the list because they r
 A fit rule can't score a blank field, so a great lead with no company size looks like a poor one. Ask for the detail on your forms and map each answer to a property. Luis's demo request covers all three fit rules:
 
 :::form
-title: See a safety course in action
+title: See the help desk with your own tickets
 Work email | luis@example.com
 How many people work at your company? | 1 to 19 / *20 to 200* / More than 200
-What's your role? | *Owner* / Safety manager / Operations manager / Something else
-Which state are you in? | Ohio
+What's your role? | *Founder* / Head of support / Operations manager / Something else
+Which country are you in? | Canada
 button: Show me a demo
 :::
 
@@ -350,7 +350,7 @@ Set choices match your rules exactly, so nobody has to clean up answers such as 
 
 ### 4. Mixing up AND and OR rules
 
-Criteria added to the same rule must all be true. If a rule says the role is Owner and the role is also Safety manager, nobody matches. For "any of these," choose several values in one criterion. The same three roles, set up in three ways, give Luis different results:
+Criteria added to the same rule must all be true. If a rule says the role is Founder and the role is also Head of support, nobody matches. For "any of these," choose several values in one criterion. The same three roles, set up in three ways, give Luis different results:
 
 :::board
 title: Three ways to score three roles
@@ -361,7 +361,7 @@ Three criteria in one rule | All three roles at once | -0 points
 pop: check | Use the first one | One rule is easier to edit later
 :::
 
-For a more complex mix, such as "owner in Ohio, or safety manager anywhere," build a segment and give points for belonging to it.
+For a more complex mix, such as "founder in Canada, or head of support anywhere," build a segment and give points for belonging to it.
 
 ### 5. Changing a live score without checking what uses it
 

@@ -23,7 +23,7 @@ For a marketing email, that's the first of four steps:
 - **Approve it**: someone responsible reads it before customers do.
 - **Send it**: to the right people, at a sensible time, with a way to unsubscribe.
 
-Some tools only do the first step, and that's plenty for a note to one supplier about a late delivery. An email to 900 customers needs all four, so somebody or something has to handle the other three.
+Some tools only do the first step, and that's plenty for a note to one customer about a late invoice. An email to 900 customers needs all four, so somebody or something has to handle the other three.
 
 ## What to look for in an AI email writer
 
@@ -59,7 +59,7 @@ Prices are the cheapest paid plan, billed monthly. We read them on each company'
 
 [Claritia](/) is an AI marketing platform, and email is one of the main things it does. You describe the email you need, and it comes back [fully designed](/platform/email) with a subject line, preview text, your logo and your colors. It gets all of that from your website, along with the tone you write in. To change something, you either click on it or ask for the change in plain words.
 
-The email then stays in one place while your team works on it. People can leave comments on it, so you don't end up with three copies called "final". An owner has to approve it before it can be sent, and it goes out to the group you picked at the time you picked. You can describe that group in a sentence too, such as "customers who haven't ordered since March".
+The email then stays in one place while your team works on it. People can leave comments on it, so you don't end up with three copies called "final". An owner has to approve it before it can be sent, and it goes out to the group you picked at the time you picked. You can describe that group in a sentence too, such as "customers who haven't opened an email since March".
 
 If your team already works in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) to either one and ask for emails from there. That gives you the chat you're used to, and the finished email lands where it can be checked and sent.
 
@@ -254,7 +254,7 @@ These are the [personal plans](https://claude.com/pricing), each for one person:
 
 [Gemini](https://gemini.google/subscriptions/) is Google's AI assistant. From the $4.99 Plus plan, it's built into Gmail, so you can get help with a reply in the same window where you're reading the message.
 
-That makes it useful for a different kind of email from the rest of this list. "Do you take cards?", "Can I bring my cat on Saturday?" and "Which entrance is it?" are all easy to answer, but forty of them will take up most of a morning. Having the first version of each reply ready saves more time than a better newsletter would.
+That makes it useful for a different kind of email from the rest of this list. "Where do I find my invoice?", "Can I add a second workspace?" and "Do you have a student discount?" are all easy to answer, but forty of them will take up most of a morning. Having the first version of each reply ready saves more time than a better newsletter would.
 
 It isn't made for campaigns. Gmail is for conversations, and you'd want an email marketing tool to send one designed message to 900 people with an unsubscribe link. Plenty of teams would get good use out of both.
 
@@ -333,11 +333,11 @@ There's no free plan, but you can test [either plan](https://www.jasper.ai/prici
 
 It belongs in this guide because some emails shouldn't be written by AI. If customers open your newsletter because it comes from you, keep writing it, and let Grammarly catch the typo in the second line. It runs in your browser, in Microsoft Office and Google Docs, and on phones, so you don't have to change how you work.
 
-The free plan includes 100 AI prompts a month, which helps when you're stuck on a sentence. Pro adds full-sentence rewrites and tone changes. Like any tool here, it won't know when a detail about your own business is wrong, so if you typed Friday and meant Saturday, that one is up to you.
+The free plan includes 100 AI prompts a month, which helps when you're stuck on a sentence. Pro adds full-sentence rewrites and tone changes. Like any tool here, it won't know when a detail about your own business is wrong, so if you typed Thursday and meant Friday, that one is up to you.
 
 #### Grammarly pros and cons
 
-Grammarly suits business owners and professionals who write well enough and want a second pair of eyes. It's also the least disruptive tool here, because nothing about your routine has to change.
+Grammarly suits founders and professionals who write well enough and want a second pair of eyes. It's also the least disruptive tool here, because nothing about your routine has to change.
 
 If a blank page is what stops you, it's the wrong pick. Start with ChatGPT or Claude for a first draft, and use Grammarly's free plan afterwards to tidy it up.
 
@@ -363,7 +363,7 @@ If a blank page is what stops you, it's the wrong pick. Start with ChatGPT or Cl
 
 Price lists leave out one thing: if your writing tool doesn't send, you also pay for a tool that does.
 
-To compare them fairly, take a small vet clinic with three people working on its emails and 900 pet owners on its list. For tools that don't send, we've added [MailerLite Comfort](https://www.mailerlite.com/pricing) at $19 a month, which covers up to 1,000 subscribers and has three logins.
+To compare them fairly, take a small company that makes a password manager for teams, with three people working on its emails and 900 customers on its list. For tools that don't send, we've added [MailerLite Comfort](https://www.mailerlite.com/pricing) at $19 a month, which covers up to 1,000 subscribers and has three logins.
 
 | AI email writer | For three people | With sending | Still done by hand |
 |---|---|---|---|
@@ -398,41 +398,40 @@ Pick two, give both the prompt below with your own news in it, and read the resu
 
 ## A prompt you can use in any of them
 
-Say the vet clinic is starting cats-only Saturday mornings. This is how it could ask for the email:
+Say the password manager is getting an import from the browser. This is how the company could ask for the email:
 
 :::copy A prompt for a marketing email
-You're writing for a small vet clinic.
+You're writing for a small company that makes a password manager for teams.
 
-**Reader:** cat owners who haven't been in for a check-up in over a year. Most of them have put it off because the waiting room is full of dogs and the cat hates it.
+**Reader:** customers who signed up over a year ago and never moved their team in. Most of them have put it off because they'd have to copy every password by hand.
 
-**News:** from June 19, Saturday mornings are for cats only. No dogs, 9 to 12.
+**News:** from June 17, you can import all the passwords saved in your browser in one go.
 
-**Details you can use:** a check-up takes about 20 minutes. The last one starts at 11:40. If you leave the carrier open at home the night before, most cats walk in by themselves. The vet on Saturdays is Dr. Hale.
+**Details you can use:** the import takes about 20 minutes for a team of ten. Nothing is deleted from the browser. Dana from support shows it live every Thursday at 11, and people can bring their questions.
 
-**What I want them to do:** choose a Saturday.
+**What I want them to do:** start the import.
 
 **Tone:** warm and a little dry. Don't make anyone feel guilty.
 
 Keep it under 110 words. If something's missing, leave a gap in brackets and tell me.
 :::
 
-Two parts of this prompt matter more than the rest. The first is the reason people have stayed away. Without it, you'd get a general email about new opening hours. With it, the email is about the reader's own cat.
+Two parts of this prompt matter more than the rest. The first is the reason people haven't finished setting up. Without it, you'd get a general email about a new feature. With it, the email is about the job the reader has been putting off.
 
 The second is the instruction to leave a gap. If you don't allow gaps, an AI will often fill them with something that sounds right, and you may not notice until a customer asks about it.
 
 Here's an example of the kind of email you're hoping for, so you have something to compare your drafts with:
 
 :::email
-from: Your vet clinic
-subject: Saturday mornings are just for cats now
-Hi Dominic, we know why Pickle hasn't been in for a while. It's the dogs.
-From June 19, Saturday mornings are cats only, 9 to 12. The waiting room will be quiet, and Dr. Hale will be in.
-A check-up takes about 20 minutes, and the last one starts at 11:40.
-If you leave the carrier open the night before, she might even walk in by herself.
-button: Choose a Saturday
+from: Your password manager
+subject: You won't have to copy them by hand
+Hi Dominic, we know why your team's passwords are still in the browser. Nobody wants to copy them one by one.
+From June 17, you can import them all in one go. It takes about 20 minutes for a team of ten, and nothing is deleted from the browser.
+If you'd like to see it first, Dana from support shows it live every Thursday at 11.
+button: Start the import
 :::
 
-When you check your own drafts, look for anything you didn't provide. A line like "most cats need a check-up every six months" sounds helpful, but if it didn't come from you, take it out. We have a list of [12 more things to check](/blog/ai-email-marketing) before an AI email goes out.
+When you check your own drafts, look for anything you didn't provide. A line like "most teams finish in five minutes" sounds helpful, but if it didn't come from you, take it out. We have a list of [12 more things to check](/blog/ai-email-marketing) before an AI email goes out.
 
 If a draft is accurate but dull, ask the tool which sentence could appear in any company's email, and have it replace that one with a detail from your notes.
 
@@ -458,4 +457,4 @@ Claritia and Brew can. The others only mention helping with the text, going by t
 
 ### Should I give it my customer list?
 
-You don't need to. A description such as "cat owners who haven't visited for a year" is enough for it to write to. Keep the names and addresses in the tool that sends your email.
+You don't need to. A description such as "customers who signed up a year ago and never invited their team" is enough for it to write to. Keep the names and addresses in the tool that sends your email.

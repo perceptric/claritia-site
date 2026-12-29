@@ -16,7 +16,7 @@ That's why we've added one extra number to this comparison. For each of the seve
 
 The $17 is only the invoice. The rest is time, and it's easy to overlook.
 
-Suppose you run a dog daycare with 2,500 contacts, and about 40 new customers join each month through a booking app that doesn't connect to Zoho. If copying each one over takes a minute and a half, that's an hour a month. At $30 an hour, the tool really costs you $47.
+Suppose you sell a time-tracking app and have 2,500 contacts, and about 40 new customers join each month through a billing tool that doesn't connect to Zoho. If copying each one over takes a minute and a half, that's an hour a month. At $30 an hour, the tool really costs you $47.
 
 A new tool that collected those names by itself could cost $47 a month and you'd be no worse off, with an hour of your time back.
 
@@ -24,7 +24,7 @@ To find your own number, spend a week writing down everything you do by hand bec
 
 ## What to look for in a Zoho Campaigns alternative
 
-- **Does it connect to the app where your customers are?** This is where most of the time goes, so check for your booking, shop or invoicing app by name.
+- **Does it connect to the app where your customers are?** This is where most of the time goes, so check for your billing, support or online store app by name.
 - **How many people need to log in?** Zoho Standard includes ten users, which is unusually generous. Several alternatives include one or three.
 - **Does it limit how much you send?** Zoho doesn't. Tools that charge by the email can become expensive if you write every week.
 - **What happens to your CRM?** If you're keeping Zoho CRM, make sure the new tool can work with it. If you're leaving that as well, choose the CRM first.
@@ -56,7 +56,7 @@ Prices are from December 22, 2026, and from December 29 for Claritia. Brevo's ar
 
 [Claritia](/platform/email) is an AI marketing platform for email, social posts and forms. Zoho Campaigns gives you an editor and some AI help with the text, and you still plan each campaign yourself. In Claritia you begin with a goal, and it does the planning and drafting.
 
-Take a quiet period that comes around every year. The owner of that dog daycare could type "fill our quiet weeks in January" at the end of November. She'd get a schedule with emails, social posts and a booking request form, all written in a style based on her website. She'd change what doesn't sound right and approve the rest.
+Take a quiet period that comes around every year. If demos always dry up after the holidays, you could type "fill our demo calendar in January" at the end of November. You'd get a schedule with emails, social posts and a demo request form, all written in a style based on your website. You'd change what doesn't sound right and approve the rest.
 
 You can keep Zoho's CRM if you like it. Claritia's forms can send new leads to [Zoho CRM](/integrations/zoho-crm), Pipedrive, Attio, HubSpot and monday CRM on a paid plan, so you'd only be replacing the email part.
 
@@ -99,7 +99,7 @@ What you send sets the [price](/pricing), and your number of contacts doesn't ma
 
 It's the smallest step up in price among the tools that charge by contacts. The difference is $16 a month, so it only has to save you about half an hour. A simpler editor could do that by itself if you send most weeks.
 
-It connects to more than 130 apps. If your booking or shop software is one of them, new customers can be added automatically and the copying stops. If it isn't, you'd be paying for a nicer editor alone, so look at the list before you sign up.
+It connects to more than 130 apps. If your billing or support software is one of them, new customers can be added automatically and the copying stops. If it isn't, you'd be paying for a nicer editor alone, so look at the list before you sign up.
 
 Compared with Zoho, you give up some room. Comfort has three users and lets you send about ten emails a month to each person, and we didn't see any option for texts.
 
@@ -178,7 +178,7 @@ Contacts you never email are free, and the [plans](https://www.hubspot.com/prici
 
 [ActiveCampaign](https://www.activecampaign.com/) is an email tool where automation comes first. Zoho Campaigns keeps its advanced workflows for the Professional plan, and ActiveCampaign gives you long, branching ones from the start.
 
-A dog daycare, for example, could set up a series about the first few weeks for puppy owners, another about shorter walks for people with older dogs, and a friendly message for anyone who hasn't booked in two months. Once those are running, they save you from sending different emails to different groups by hand.
+A company with a time-tracking app, for example, could set up a series about the first few weeks for new accounts, another about approvals and reports for bigger teams, and a friendly message for anyone who hasn't logged any hours in two months. Once those are running, they save you from sending different emails to different groups by hand.
 
 If you're wary of rebuilding things, the move is easier than most. They transfer your contacts for free, and there are over 250 templates to begin from.
 
@@ -219,7 +219,7 @@ At 2,500 contacts, with a year paid upfront, the [monthly price](https://www.act
 - **Pricing:** Essentials $45/month or Standard $60/month for 2,500 contacts
 - **What stands out:** more than 300 integrations
 
-[Mailchimp](https://mailchimp.com/) is one of the best-known email tools, and other software companies often connect to it before any of the others. If your booking app works with only one email tool, there's a good chance it's this one.
+[Mailchimp](https://mailchimp.com/) is one of the best-known email tools, and other software companies often connect to it before any of the others. If your billing app works with only one email tool, there's a good chance it's this one.
 
 That could be worth paying for. If the connection saves you an hour a month of copying names, it covers most of the price difference before you've even used the editor.
 

@@ -5,7 +5,7 @@ description: "How to create a HubSpot form, embed it on any site and add a pop-u
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 You can create a HubSpot form on any plan, including the free one. Go to **Marketing**, then **Forms**, click **Create form**, add your questions and publish. Every submission then creates or updates a contact in your HubSpot CRM.
@@ -35,7 +35,7 @@ You can place the form on a HubSpot page, embed it on any other website, or shar
 
 [![HubSpot forms homepage](/assets/blog/tools/hubspot-forms.webp)](https://www.hubspot.com/products/marketing/forms)
 
-This guide follows one illustrative example. You run an office cleaning company with eight people. Two of you, Marta and Paul, use HubSpot's free plan, and you want a "Request a site visit" form on your website.
+This guide follows one illustrative example. You run a payroll software company with eight people. Two of you, Marta and Paul, use HubSpot's free plan, and you want a "Request a demo" form on your website.
 
 ## What you need to create a HubSpot form
 
@@ -75,7 +75,7 @@ If you'd upgrade for one feature, check these details first:
 - **Which Hub you own.** Styling works on Marketing Hub, Content Hub or Service Hub Starter. The progress bar needs Marketing Hub. Conditional logic needs Marketing Hub or Content Hub Professional.
 - **Redirects to a scheduling page.** Sending people to one with conditional logic needs Sales Hub or Service Hub Enterprise.
 
-For the cleaning company, Free is enough for a first form with five questions. The full setup looks like this:
+For the payroll company, Free is enough for a first form with five questions. The full setup looks like this:
 
 :::steps
 title: The HubSpot form setup, step by step
@@ -107,17 +107,17 @@ Click the **+** icon in the top left, open **Fields**, and drag a field type ont
 
 The property decides where the answer is stored. A field tied to the company name property can also create or update a company and link it to the contact.
 
-Keep only the questions that change what you do next. The cleaning company needs to know who is asking, how big the office is and what work it needs:
+Keep only the questions that change what you do next. The payroll company needs to know who is asking, how many people they pay and what they want help with:
 
 :::form
-title: Request a site visit
+title: Request a demo
 text: We reply by the end of the next working day.
 First name | Nadia
 Work email | nadia@example.com
-Company name | Harbor Lane Dental
-How big is your office? | Up to 10 people / *11 to 50* / More than 50
-What do you need? | Regular cleaning / *One-off deep clean* / Something else
-button: Request a visit
+Company name | Harbor Lane Software
+How big is your team? | Up to 10 people / *11 to 50* / More than 50
+What do you need? | A first payroll setup / *A switch from another tool* / Something else
+button: Request a demo
 :::
 
 Before you build, write the matching property next to each question. Three of these already exist in HubSpot, and two are new:
@@ -128,8 +128,8 @@ columns: Question | HubSpot property | Type
 First name | First name | Single-line text
 Work email | Email | Email
 Company name | Company name | Single-line text
-How big is your office? | -Office size (new) | Dropdown
-What do you need? | -Service needed (new) | Radio select
+How big is your team? | -Team size (new) | Dropdown
+What do you need? | -Payroll need (new) | Radio select
 pop: list | Two properties to create | The other three are already in HubSpot
 :::
 
@@ -140,7 +140,7 @@ Four field rules can catch you out:
 - **Some property types don't work in forms.** These include calculation, rollup, rich text, URL, and date and time picker. For a date, use a date picker property.
 - **Phone fields show a country code** based on the visitor's location. You can't hide it on the default phone property, but a custom property can collect the number without one.
 
-***Pro tip:** Search for an existing property before you create one. If one form saves to "Office size" and another to "Number of employees," you'd have to check both every time you build a list.*
+***Pro tip:** Search for an existing property before you create one. If one form saves to "Team size" and another to "Number of employees," you'd have to check both every time you build a list.*
 
 ## Step 3: Add steps and logic to a HubSpot form
 
@@ -160,13 +160,13 @@ Each form can hold up to 200 rules with 10 conditions each. If you see **Skip to
 
 [![HubSpot Logic panel showing Rule 1 with an If field condition on Event Location set to New York](/assets/blog/vendor/hubspot-form-editor-03.webp)](https://knowledge.hubspot.com/forms/create-and-edit-forms)
 
-With logic, the cleaning company could ask each visitor one more useful question without making the form longer for everyone:
+With logic, the payroll company could ask each visitor one more useful question without making the form longer for everyone:
 
 :::board
 title: Three rules for one form
 columns: If they need | Then show | Keep hidden
-Regular cleaning | +How many days a week? | Date needed
-One-off deep clean | +What date do you need it by? | Days a week
+First payroll setup | +When is your first payday? | Current tool
+Switch from another tool | +Which tool do you use now? | First payday
 Something else | +Tell us what you need | Both of the above
 pop: flow | Logic needs Professional | On Free and Starter, everyone sees every question
 :::
@@ -197,7 +197,7 @@ left: A message that leaves questions
 right: A message that answers them
 Thanks for submitting the form. | Thanks, we have your request.
 No reply time | Marta or Paul will call you by the end of the next working day.
-No other way to reach you | Need a clean this week? Phone the office.
+No other way to reach you | Payday this week? Call us and we'll help today.
 :::
 
 To send every lead to a booking page, choose a meeting link here. To send people to different pages based on an answer, you need conditional logic.
@@ -212,19 +212,19 @@ Decide who hears about each submission, or leads will sit in the CRM unseen. Cli
 
 [![HubSpot form Settings on the Submission settings tab with Notify contact owner and Add users to notify checked](/assets/blog/vendor/hubspot-form-settings-01.webp)](https://knowledge.hubspot.com/forms/set-up-your-form-submission-notifications)
 
-New leads usually don't have an owner yet, so the first option on its own misses the people you most want to hear about. Compare who is alerted when a stranger and an existing client fill in the same form:
+New leads usually don't have an owner yet, so the first option on its own misses the people you most want to hear about. Compare who is alerted when a stranger and an existing customer fill in the same form:
 
 :::board
 title: Who gets the alert?
 columns: Submission from | Owner only | Owner and users
 Nadia, a new lead with no owner | -Nobody | +Marta and Paul
-Greg, a client owned by Paul | +Paul | +Marta and Paul
+Greg, a customer owned by Paul | +Paul | +Marta and Paul
 pop: bell | New leads have no owner | Add people by name
 :::
 
 Naming people is half of it. Each person also has to turn on **Form submissions** under **Notifications** in their own HubSpot settings. They must be active users too, so a pending invite won't receive anything.
 
-Use the free-provider block with care, because plenty of small offices still use a Gmail address.
+Use the free-provider block with care, because plenty of small companies still use a Gmail address.
 
 Two settings on the general tab affect your records:
 
@@ -266,13 +266,13 @@ Put two things in place before you embed on an outside site:
 
 On WordPress, HubSpot's plugin handles the tracking code and can insert forms for you. When you publish a change to the form in HubSpot later, the embedded version updates on its own.
 
-Then send one real test from a phone on mobile data, and check every place the lead should appear. The cleaning company's first test finds one gap:
+Then send one real test from a phone on mobile data, and check every place the lead should appear. The payroll company's first test finds one gap:
 
 :::board
 title: One test submission, five checks
 columns: Check | Expected | Result
 Contact in the CRM | Test name and email | +Created
-Office size property | 11 to 50 | +Filled in
+Team size property | 11 to 50 | +Filled in
 Spam submissions | None from your site | +Empty
 Alert to Marta | An email in her inbox | +Arrived
 Alert to Paul | An email in his inbox | -Missing
@@ -298,13 +298,13 @@ Timing matters more than the design. HubSpot can show the pop-up on a button cli
 
 [![HubSpot CTA targeting settings with triggers for button click, page scroll, exit intent, elapsed time and inactivity](/assets/blog/vendor/hubspot-cta-popup-02.webp)](https://knowledge.hubspot.com/ctas/create-calls-to-action)
 
-Match the trigger to what the visitor is doing on each page. For the cleaning company, that could mean:
+Match the trigger to what the visitor is doing on each page. For the payroll company, that could mean:
 
 :::board
 title: One pop-up form, three pages
 columns: Page | Trigger | Why it fits
 Prices | #Button click | They asked to see the form
-Services | #Page scroll | They've read half the page
+Features | #Page scroll | They've read half the page
 Blog posts | #Exit intent | They've finished reading
 pop: cal | Show again after 30 days | So regular readers aren't asked every visit
 :::
@@ -351,16 +351,16 @@ HubSpot Professional does far more than forms, so this is a fair comparison only
 
 ### 1. Claritia
 
-[Claritia](/) is our own agentic marketing platform, with forms, email, social posts and campaigns. It suits a team that's happy with HubSpot as a CRM and needs logic and a quick reply without paying for Professional.
+[Claritia](/) is an agentic marketing platform, with forms, email, social posts and campaigns. It suits a team that's happy with HubSpot as a CRM and needs logic and a quick reply without paying for Professional.
 
-You start from one sentence or one of 1,000 templates. Claritia also drafts follow-up emails in your brand's voice, with waits and branches based on the answers, and you approve them before any go out. When Nadia picks "One-off deep clean," she gets a different email from someone who wants regular cleaning:
+You start from one sentence or one of 1,000 templates. Claritia also drafts follow-up emails in your brand's voice, with waits and branches based on the answers, and you approve them before any go out. When Nadia picks "A switch from another tool," she gets a different email from someone who is setting up payroll for the first time:
 
 :::email
-from: Marta at your cleaning company
-subject: Your deep clean at Harbor Lane Dental
-Hi Nadia, thanks for asking about a one-off deep clean. Paul or I will call you by the end of the next working day to arrange a visit.
-To save time on the call, reply with the date you need it finished and the number of rooms.
-pop: flow | Chosen by her answer | Regular cleaning gets its own email
+from: Marta at your payroll company
+subject: Moving Harbor Lane Software's payroll
+Hi Nadia, thanks for asking about switching your payroll. Paul or I will call you by the end of the next working day to arrange a demo.
+To save time on the call, reply with the tool you use now and the date of your next payday.
+pop: flow | Chosen by her answer | First-time setups get their own email
 :::
 
 Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags and popup embeds are on every plan, the free one included. The [HubSpot integration](/integrations/hubspot) is on every paid plan and in the free trial. Paid plans start at $59 a month, or $47 billed yearly. The integration covers four jobs:

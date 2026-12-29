@@ -4,7 +4,7 @@ description: Fillout pricing for 2027, plan by plan. See if Fillout is free, wha
 category: Forms
 kind: form
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Fillout is free for up to 1,000 responses a month. Its paid plans cost $15, $40 and $75 a month billed yearly, and every plan, including the free one, has unlimited teammates and forms.
@@ -22,7 +22,7 @@ This guide covers what each plan costs and adds, where the free plan stops, whic
 - Responses go from 1,000 a month on Free to 2,000 on Starter, 5,000 on Pro and unlimited on Business.
 - All branding comes off on Pro. Partial submissions, drop-off rates and a custom domain start on Business.
 - Salesforce needs the Team bundle, at $250 a month billed yearly, or Enterprise.
-- [Claritia](/), our own product, costs more for forms alone. It makes sense when you also want the follow-up emails and social posts in the same tool.
+- [Claritia](/) costs more for forms alone. It makes sense when you also want the follow-up emails and social posts in the same tool.
 
 ## Is Fillout free?
 
@@ -87,17 +87,17 @@ For that price, you can describe a form for the AI to build or drag and drop it 
 
 You will also see the name Zite on Fillout's site. Zite is the platform behind Fillout, and the larger plans add its apps and databases.
 
-To compare the plans, take an illustrative tutoring company with six tutors. Parents describe what their child needs and book a trial lesson, and about 300 of them do it in a busy month:
+To compare the plans, take an illustrative company that makes a video editing app, with six people on its support team. New users describe what they make and book a free setup call, and about 300 of them do it in a busy month:
 
 :::form
-title: Book a free trial lesson
-text: Tell us about your child, then choose a time.
+title: Book a free setup call
+text: Tell us what you make, then choose a time.
 Your name | Grace Kim
 Email | grace@example.com
-Which grade? | 4th
-What would help most? | Reading / *Fractions* / A bit of everything
-Trial lesson | *Thursday, 4:30* / Saturday, 10:00
-button: Book the lesson
+What do you make? | Product tutorials
+What would help most? | Importing old projects / *Captions* / A bit of everything
+Setup call | *Thursday, 4:30* / Friday, 10:00
+button: Book the call
 :::
 
 The next sections test this form against each plan, so you can do the same with yours.
@@ -116,15 +116,15 @@ Along with unlimited forms, questions and seats, you can use:
 
 In return, every page shows a "Made with Fillout" badge. CAPTCHA, premium field types, login forms, custom themes, custom endings and redirects all need a paid plan.
 
-The tutoring company could run on this plan from day one. Here is what it needs and what Free covers:
+The video app company could run on this plan from day one. Here is what it needs and what Free covers:
 
 :::board
-title: The tutoring company on Free
+title: The video app company on Free
 columns: What it needs | On the free plan
-Logins for 6 tutors | +Included
+Logins for 6 support people | +Included
 300 responses a month | 300 of 1000
-Trial lesson booking | +Included
-Different questions for each grade | +Included
+Setup call booking | +Included
+Different questions for each kind of user | +Included
 Its own logo on the form | -Starter or higher
 Protection from spam bots | -Starter or higher
 pop: check | The essentials are free | Only looks and spam cost money
@@ -147,13 +147,13 @@ It costs $15 a month billed yearly, or $19 billed monthly. You get 2,000 respons
 
 Branding gets lighter and doesn't disappear. Fillout's help center says the "Made with Fillout" button still shows, and Fillout's name stays in email notifications. Your own fonts, CSS and favicon, the small icon in a browser tab, start on Pro.
 
-If you want to email the person who filled in the form, that alone is a good reason to choose Starter. The tutoring company writes it once, and every parent gets it after booking:
+If you want to email the person who filled in the form, that alone is a good reason to choose Starter. The company writes it once, and every new user gets it after booking:
 
 :::email
-from: Your tutoring company
-subject: Your trial lesson is on Thursday at 4:30
-Hi Grace, thank you for telling us about your 4th grader.
-The trial lesson takes 30 minutes. Please bring one recent fractions worksheet, so the tutor can see where to start.
+from: Your video editing app
+subject: Your setup call is on Thursday at 4:30
+Hi Grace, thank you for telling us about your product tutorials.
+The call takes 30 minutes. Please have one recent video open in the app, so we can add captions to it together.
 pop: mail | Sent after every booking | Needs Starter or higher
 :::
 
@@ -169,7 +169,7 @@ It costs $40 a month billed yearly, or $49 billed monthly. You get 5,000 respons
 - Custom fonts, favicon and CSS
 - A setting that prevents duplicate submissions
 
-This is what a parent would notice after the upgrade:
+This is what someone filling in the form would notice after the upgrade:
 
 :::compare
 left: The form on Starter
@@ -202,19 +202,19 @@ It costs $75 a month billed yearly, or $89 billed monthly. Responses are unlimit
 - Pre-fetching, which pulls data into the form before someone fills it in
 - Files of 1 GB or more, and priority support
 
-Drop-off rates tell you which part of the form to fix. Suppose the tutoring company starts running ads and adds a page about prices. In one month, 400 parents start the form and 300 finish:
+Drop-off rates tell you which part of the form to fix. Suppose the video app company starts running ads and adds a page about prices. In one month, 400 people start the form and 300 finish:
 
 :::board
-title: Where parents leave the form
+title: Where people leave the form
 columns: Page | Reached it | Left here
-Your child | 400 of 400 | 20
-Subject and grade | 380 of 400 | 12
+Your name and email | 400 of 400 | 20
+What you make | 380 of 400 | 12
 Prices | 368 of 400 | -60
 Pick a time | 308 of 400 | 8
 pop: chart | 60 of 100 leave at the prices | Fix this page first
 :::
 
-If each visit comes from an ad, recovering some of those 60 parents can cover the plan. Without paid traffic, the same company has little reason to leave Free or Starter.
+If each visit comes from an ad, recovering some of those 60 people can cover the plan. Without paid traffic, the same company has little reason to leave Free or Starter.
 
 Salesforce, granular permissions and required two-factor sign-in are still held back for the Team bundle and Enterprise.
 
@@ -280,10 +280,10 @@ The reset happens on the 1st in UTC time, even if your billing date is different
 :::board
 title: What uses up a response
 columns: What happened | Where | Counts?
-Grace books a lesson | Live form | -Yes
+Grace books a call | Live form | -Yes
 You send a test | Live form | -Yes
 You send a test | Preview mode | +No
-A parent leaves on page 3 | Live form | +No
+A visitor leaves on page 3 | Live form | +No
 pop: check | Test in preview mode | It never uses a response
 :::
 
@@ -296,7 +296,7 @@ The Conversion Kit cost $100 a month in November 2026, and you can only add it t
 - Email validation and address autocomplete
 - Lead routing by company data
 
-The kit is built for companies that sell to other businesses. The tutoring company writes to parents, so company data wouldn't help it.
+The kit is built for companies that sell to other businesses. The video app's users are mostly people working on their own, so company data wouldn't help it.
 
 ### 3. The jump to get Salesforce
 
@@ -332,13 +332,13 @@ Add the Conversion Kit only if you would use enrichment and abandonment recovery
 
 **Look elsewhere if** you need Salesforce on a budget. At $250 a month billed yearly, the Team bundle is a high price for one integration.
 
-For the tutoring company, Free is enough to launch, and Starter is worth $15 a month once it wants its logo and a confirmation email.
+For the video app company, Free is enough to launch, and Starter is worth $15 a month once it wants its logo and a confirmation email.
 
 ## The best Fillout alternatives
 
 If Fillout's plans don't fit, start with one of our two lists. [The best Typeform alternatives](/blog/best-typeform-alternatives) covers paid and free options, and [the best free form builders](/blog/best-free-form-builder) covers tools that cost nothing.
 
-[Claritia](/) is our own product, so weigh this part with that in mind. It suits teams that care as much about the emails after the form as the form itself. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. It can also send each lead to your CRM.
+[Claritia](/) suits teams that care as much about the emails after the form as the form itself. You describe what you need in a sentence, and it builds the form and drafts the follow-up emails for you to approve. It can also send each lead to your CRM.
 
 ![Claritia building a sign-up form from a one-sentence request, then adding a phone number field](/assets/blog/ui/ui-forms-build.webp)
 
@@ -368,10 +368,10 @@ Teammates are unlimited on all the paid plans. There, 10,000 more emails cost $1
 - **Booking:** Fillout has scheduling forms. Claritia has no built-in meeting booking, so you'd add a scheduling tool.
 - **Apps:** Claritia is newer, its marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 
-The tutoring company should stay with Fillout, because every request ends in a booking. If your forms lead to emails instead, look through [Claritia's form features](/products/forms).
+The video app company should stay with Fillout, because every request ends in a booking. If your forms lead to emails instead, look through [Claritia's form features](/products/forms).
 
 :::banner picture
-title: Do you want to test new students before the first lesson?
+title: Do you want to check what new users have learned?
 text: This short quiz scores itself, and you can swap in your own questions.
 button: Open the knowledge check
 link: /templates/education-knowledge-check

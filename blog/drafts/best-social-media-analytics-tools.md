@@ -6,7 +6,7 @@ kind: social
 date: 2027-09-09
 ---
 
-Likes are easy to count, but they don't always tell you which posts helped your business. Imagine you run an indoor go-kart track. A photo of an old kart might get 640 likes, many from people who live too far away to visit. A plain post that says "we still have 40 places on Tuesday" might get 19 likes and 26 bookings. If you only look at the likes, you'll plan next month around the wrong post.
+Likes are easy to count, but they don't always tell you which posts helped your business. Imagine you sell a customer survey tool. A photo of the team's first office might get 640 likes, many from people who'll never need the product. A plain post that says "we still have 40 places at Tuesday's demo" might get 19 likes and 26 bookings. If you only look at the likes, you'll plan next month around the wrong post.
 
 A good analytics tool helps you notice the second one. It collects numbers from all your networks, keeps them for longer than the apps do, and lets you compare one month with another. The better ones can also connect posts to visits and sales, or show how you compare with competitors.
 
@@ -68,7 +68,7 @@ Socialinsider and DashThis only report. The other five also publish posts. We re
 
 [Metricool](https://metricool.com/) is an analytics and scheduling tool. It brings together your social accounts, your website visits and your Meta, Google and TikTok ads, so you don't have to compare numbers across several browser tabs.
 
-You can choose two periods and compare them, sort your posts by reach or engagement, and see when your followers are online. It also tracks competitors. You can follow five on the free plan and up to 100 on Starter, which is more than you'd get from Buffer at any price. A local business can add the two or three others that compete for the same customers and see how often they post.
+You can choose two periods and compare them, sort your posts by reach or engagement, and see when your followers are online. It also tracks competitors. You can follow five on the free plan and up to 100 on Starter, which is more than you'd get from Buffer at any price. A software company can add the two or three others that come up most in its sales calls and see how often they post.
 
 The free plan [goes back 30 days](https://help.metricool.com/main-differences-between-free-and-paid-plans-bl0v9) and leaves out LinkedIn and X. It's a good way to find out whether you'll look at reports regularly before you pay for them.
 
@@ -183,7 +183,7 @@ There's also a Custom plan from $139 a month, with white label reports.
 
 [Agorapulse](https://www.agorapulse.com/) is a social media tool with an inbox, publishing and reports. It's on this list for its [ROI report](https://www.agorapulse.com/features/roi/), which connects to Google Analytics and shows how many visits, sign-ups and sales came from your posts.
 
-For the go-kart example at the start, this is the report that would show the plain post was the one that worked. It relies on tagged links, because that's how Google Analytics knows where a visitor came from. There are steps for that further down, and tagging is free whichever tool you use.
+For the survey tool example at the start, this is the report that would show the plain post was the one that worked. It relies on tagged links, because that's how Google Analytics knows where a visitor came from. There are steps for that further down, and tagging is free whichever tool you use.
 
 You pay for each person, and the reports improve as you move up. The more advanced ones are on the $199 Advanced plan, so ask which plan includes the ROI report before you sign up. History depends on the plan too, from 6 months on Standard to 24 on Advanced.
 
@@ -266,7 +266,7 @@ There are two things to plan for. It doesn't publish posts, so you'll need a sch
 
 Agencies and marketing teams who present results to clients will get good use out of Socialinsider. It gives context that your own numbers can't, and you can export it as a PDF, slides or a spreadsheet.
 
-If you just want to glance at a few local competitors now and then, Metricool's free plan covers five. Paying $99 a month only makes sense if you'll use the comparisons to make decisions.
+If you just want to glance at a few competitors now and then, Metricool's free plan covers five. Paying $99 a month only makes sense if you'll use the comparisons to make decisions.
 
 **Where Socialinsider shines:**
 - **Side-by-side comparisons**: This is available from the first plan, while Sprout Social keeps it for a $299 plan.
@@ -341,10 +341,10 @@ If you can't name a question yet, use the free pages in each app for a month. Yo
 
 ## How to find out which post brought in bookings
 
-You can do this with any tool on the list, or with none. The idea is to add a short piece of text to the end of your link, so Google Analytics knows where a visitor came from. These additions are called UTM tags. For a post about free places on a Tuesday, the link could look like this:
+You can do this with any tool on the list, or with none. The idea is to add a short piece of text to the end of your link, so Google Analytics knows where a visitor came from. These additions are called UTM tags. For a post about free places at Tuesday's demo, the link could look like this:
 
 :::copy A tagged link for one post
-https://www.example.com/tuesday?utm_source=facebook&utm_medium=social&utm_campaign=tuesday-places
+https://www.example.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=tuesday-demo
 :::
 
 The source is the network, the medium is the type of channel, and the campaign is a name you choose. [Google recommends](https://support.google.com/analytics/answer/10917952) always using all three. Capital letters count, so "Facebook" and "facebook" would appear as two different sources. It's easiest to use small letters everywhere.
@@ -357,7 +357,7 @@ Then follow these steps:
 4. Click the arrow next to the first column's name and choose **Session campaign**. To see the network as well, click the plus sign beside it and add **Session source**.
 5. Find your campaign and compare how many people came from each network.
 
-If you mark bookings as a key event in Google Analytics, they'll appear in the same row.
+If you mark demo bookings as a key event in Google Analytics, they'll appear in the same row.
 
 This won't catch everything. Someone might see a post on their phone and book on a laptop two days later. That's why it's worth asking new customers how they heard about you as well.
 

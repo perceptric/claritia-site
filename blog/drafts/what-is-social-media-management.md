@@ -9,7 +9,7 @@ date: 2027-08-29
 
 "You're good with your phone. Could you look after our Instagram?"
 
-A lot of social media managers got the job like that. You say yes, because it sounds like putting up a photo now and then. Three weeks later there's a comment asking about wheelchair access, a message from a man who wants a refund, a boss who'd like to know if it's working, and it's Thursday and you haven't got a photo.
+A lot of social media managers got the job like that. You say yes, because it sounds like putting up a photo now and then. Three weeks later there's a comment asking whether the app works offline, a message from a man who wants a refund, a boss who'd like to know if it's working, and it's Thursday and you haven't got a photo.
 
 So what did you say yes to?
 
@@ -31,7 +31,7 @@ You choose which networks to be on, who you're talking to and what you'll talk a
 
 ### 2. Making the Posts
 
-This is the writing, the photos, the video and the editing. It's usually the biggest part, and video is what makes it big. A photo of today's special takes five minutes. A 30-second video of somebody making it can take an afternoon, until you've done a few.
+This is the writing, the photos, the video and the editing. It's usually the biggest part, and video is what makes it big. A screenshot of a new feature takes five minutes. A 30-second video of somebody using it can take an afternoon, until you've done a few.
 
 ### 3. Publishing
 
@@ -41,15 +41,15 @@ You put the post up, at a sensible time, with the right link and the right pictu
 
 Comments, questions, complaints, messages. This is the part nobody mentions when they give you the job, and it's the only part that can't wait until Friday. In Sprout Social's 2025 survey, about [three quarters of people](https://sproutsocial.com/insights/social-media-customer-service-statistics/) said they expect a business to reply within a day.
 
-It's called *community management* in job ads. It means being the person behind the counter, online.
+It's called *community management* in job ads. It means being the person who answers for the company in public.
 
 ### 5. Seeing What Worked
 
-Once a month, you look at the numbers and decide what to do more of. What the numbers can also do is answer your boss. "We got 340 likes" is a weak answer. "Eleven people booked after seeing Tuesday's post" is a good one.
+Once a month, you look at the numbers and decide what to do more of. What the numbers can also do is answer your boss. "We got 340 likes" is a weak answer. "Eleven people started a trial after seeing Tuesday's post" is a good one.
 
 ### 6. Looking After the Accounts
 
-Passwords, who has access, the opening hours in the profile, the link that still goes to last year's event. It takes ten minutes a month, and it's a disaster when nobody does it. Plenty of businesses can't get into their own Facebook Page because it belongs to someone who left in 2021.
+Passwords, who has access, the description in the profile, the link that still goes to last year's event. It takes ten minutes a month, and it's a disaster when nobody does it. Plenty of businesses can't get into their own Facebook Page because it belongs to someone who left in 2021.
 
 ## What Isn't Included?
 
@@ -69,31 +69,31 @@ This is worth sorting out on the first day, because people have very different i
 
 ## Follow One Post From Start to Finish
 
-Let's say you work at the front desk of a small butterfly house, and you've just been given the Instagram and Facebook accounts. (The butterfly house is made up. The amount of work isn't.) One Monday, Ade, who looks after the insects, says the owl butterflies will hatch this week.
+Let's say you work in customer support at a small company that makes an online whiteboard, and you've just been given the LinkedIn and Instagram accounts. (The company is made up. The amount of work isn't.) One Monday, Ade, one of the engineers, says that offline mode will be ready this week.
 
-**Monday, the idea.** You ask him three questions. Which day? Can people see it happen? What do they always get wrong about them? He says Thursday or Friday, yes, and that the big eyes on the wings aren't for scaring owls. You write the last one down, because it's the interesting one.
+**Monday, the idea.** You ask him three questions. Which day? Who asked for it? What do people always get wrong about it? He says Thursday, that teachers and people who travel for work have asked for two years, and that nothing is lost when the connection drops. You write the last one down, because it's the interesting one.
 
-**Tuesday, the picture.** You film the row of chrysalises for 20 seconds, holding your phone still. You also take a photo of Ade's hand next to one, so people can see how big they are.
+**Tuesday, the picture.** You record your screen for 20 seconds while you draw on a board, turn the Wi-Fi off and keep drawing. You also take a photo of Ade at his desk with the feature open, so people can see who built it.
 
-**Wednesday, the words.** You write one caption for Instagram and a different one for Facebook. The people on Facebook are mostly parents, so theirs has the opening hours, the price and where to park. You show Ade. He corrects the Latin name. You schedule both.
+**Wednesday, the words.** You write one caption for Instagram and a different one for LinkedIn. The people on LinkedIn mostly run teams, so theirs says which plans have the feature, what it costs and how to turn it on. You show Ade. He corrects a detail about syncing. You schedule both.
 
-:::post facebook
-from: Your butterfly house
+:::post linkedin
+from: Your whiteboard app
 when: Thursday at 9:00
-Our owl butterflies are about to hatch, probably on Thursday or Friday morning. If you're very quiet you can stand right next to them. Open 10 to 4, children $6, and parking's free behind the garden center. Bring a camera and take your coat off, it's 80 degrees in there.
+Your boards now work without an internet connection. Open one before you get on the plane, keep drawing, and your changes sync when you're back online. It's on every plan, at no extra cost. To turn it on, open Settings and choose Offline mode.
 :::
 
-**Thursday, the answers.** It's up. By lunch there are nine comments. Four are hearts. One asks about strollers, one asks whether it's all right for a child who's scared of moths, and one says it was closed when they came last month. You answer the last one first.
+**Thursday, the answers.** It's up. By lunch there are nine comments. Six say thank you. One asks if it works on a tablet, one asks how long a board can stay offline, and one says they lost a drawing last month. You answer the last one first.
 
-**Friday, the surprise.** One of them hatches at 9:40 and Ade films it. That isn't in the plan. You post it anyway, and it does better than everything else that month.
+**Friday, the surprise.** At 9:40 a customer sends a video of her team using a board on a train with no signal. That isn't in the plan. You ask if you may post it, she says yes, and it does better than everything else that month.
 
-**The end of the month.** The hatching video reached the most people, by far. But when you ask at the desk, six families say they came because of the Facebook post with the parking in it. So next month you'll do more of both, and you'll know what each one's for.
+**The end of the month.** The train video reached the most people, by far. But when you look at the sign-up form, six new teams say they came because of the LinkedIn post with the instructions in it. So next month you'll do more of both, and you'll know what each one's for.
 
 That was one post, and it used every part of the job. It also needed Ade. If you're ever asked what would help you most, say it's somebody like him who tells you things on a Monday.
 
 ## How Long Does It Take?
 
-Here's a normal week for the same place, with two networks and three posts. These are our own estimates, so put your numbers in.
+Here's a normal week for the same company, with two networks and three posts. These are our own estimates, so put your numbers in.
 
 | What | When | Minutes |
 |---|---|---|
@@ -110,13 +110,13 @@ If somebody tells you it'll take "half an hour here and there," show them the ta
 
 ## Who Usually Does It?
 
-**The owner.** That's how most small businesses start. You know the answers to every question, and you're always too busy. It works if you stick to one network.
+**The founder.** That's how most small companies start. You know the answers to every question, and you're always too busy. It works if you stick to one network.
 
-**Somebody on the team who also does something else.** Like our person at the front desk. It's a good arrangement as long as the hours are real hours, written down somewhere, and someone covers for you when you're away.
+**Somebody on the team who also does something else.** Like our person in customer support. It's a good arrangement as long as the hours are real hours, written down somewhere, and someone covers for you when you're away.
 
-**A freelancer.** They bring experience and their own tools. They won't know that the owl butterflies are hatching unless you tell them, so plan a short call every week.
+**A freelancer.** They bring experience and their own tools. They won't know that offline mode is about to launch unless you tell them, so plan a short call every week.
 
-**An agency.** You get several people: a writer, a designer, somebody for the ads. It costs more, and it makes sense when there's a budget for ads or several locations.
+**An agency.** You get several people: a writer, a designer, somebody for the ads. It costs more, and it makes sense when there's a budget for ads or several products.
 
 **A full-time social media manager.** That's for businesses where social media brings in a good part of the sales, or where the comments alone would fill a day.
 
@@ -128,7 +128,7 @@ If you're thinking of doing this for a living, here's what people who do it say.
 
 It's varied. In the Metricool study, 92% handled the strategy, 91% made content, 78% did the analytics and 73% edited video. You'll never spend a whole day on one thing, which is either wonderful or awful, depending on you.
 
-It's also hard to switch off. [73% said they work outside their hours](https://metricool.com/social-media-well-being-report-2026/) at least sometimes, and 44% can't fully disconnect after work. People comment in the evening, because that's when they're on their phones. Agree early on what counts as urgent. A complaint about safety is. A question about parking can wait until nine.
+It's also hard to switch off. [73% said they work outside their hours](https://metricool.com/social-media-well-being-report-2026/) at least sometimes, and 44% can't fully disconnect after work. People comment in the evening, because that's when they're on their phones. Agree early on what counts as urgent. A report that nobody can log in is. A question about prices can wait until nine.
 
 As for pay in the US, [Indeed](https://www.indeed.com/career/social-media-manager/salaries) had an average of $67,034 a year in December 2026, from about 3,100 job ads. [PayScale](https://www.payscale.com/research/US/Job=Social_Media_Manager/Salary) had $61,083, from 2,285 people who told it what they earn. Expect less for a first job.
 
@@ -136,7 +136,7 @@ What you need to be good at, in order:
 
 1. **Writing short, clear sentences.** You'll do it every day.
 2. **Being calm and kind with strangers,** including the rude ones.
-3. **Noticing things.** The best posts are something a colleague said by the kettle.
+3. **Noticing things.** The best posts often start with something a colleague said in a meeting.
 4. **Being organized,** or having a calendar that is.
 5. **Basic photos and video,** which you can learn in a month.
 
@@ -147,7 +147,7 @@ Knowing every new feature of every app is further down the list than people thin
 | Part | To a tool | To another person | Keep it |
 |---|---|---|---|
 | Deciding what to post | AI can suggest ideas | A freelancer can plan with you | You say what matters this month |
-| Writing | AI can write a first draft | Yes | Somebody who knows the place reads it |
+| Writing | AI can write a first draft | Yes | Somebody who knows the product reads it |
 | Photos and video | Editing apps help | Yes | Somebody has to be there |
 | Publishing | Yes, completely | Yes | |
 | Answering people | Simple questions only | Yes, with a list of answers | Complaints, and anything sensitive |
@@ -159,13 +159,13 @@ Answering people is the last one to give away. You can get help with it, but som
 
 ### What Claritia does
 
-[Claritia](/platform/social) is our own tool, so take this as you will. You tell it what's going on ("the owl butterflies hatch this week") and it writes a post for each network, suggests when to publish, and waits for you to approve. The comments from all your accounts arrive in one inbox. It also shows how many people signed up through your forms after each post, which helps with that question from the boss.
+You tell [Claritia](/platform/social) what's going on ("offline mode launches on Thursday") and it writes a post for each network, suggests when to publish, and waits for you to approve. The comments from all your accounts arrive in one inbox. It also shows how many people signed up through your forms after each post, which helps with that question from the boss.
 
 ![Four drafts of the same announcement in Claritia, written for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-It posts to Instagram, Facebook, LinkedIn and X, so if you're on TikTok or YouTube, you'd need something else for those. It doesn't edit video, and it wasn't in the room when the butterfly hatched. Paid plans start at [$59 a month](/pricing), and that includes email. If you only have two accounts and three posts a week, the free tools above will do.
+It posts to Instagram, Facebook, LinkedIn and X, so if you're on TikTok or YouTube, you'd need something else for those. It doesn't edit video, and it won't hear about a customer's video from the train unless you tell it. Paid plans start at [$59 a month](/pricing), and that includes email. If you only have two accounts and three posts a week, the free tools above will do.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and give it one thing that's happening at your place this week.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and give it one thing that's happening at your company this week.
 
 ## Your First Week in the Job
 
@@ -180,13 +180,13 @@ flag | Agree on the goal | One number your boss cares about
 cal | Plan two weeks | Six posts, no more
 :::
 
-**Get your own access.** Don't share one password. On Facebook, the owner can [give you access to the Page](https://www.facebook.com/help/289207354498410) from their own account and take it back later. Make sure at least two people at the business have full control, so nobody gets locked out.
+**Get your own access.** Don't share one password. On Facebook, whoever controls the Page can [give you access to the Page](https://www.facebook.com/help/289207354498410) from their own account and take it back later. Make sure at least two people at the business have full control, so nobody gets locked out.
 
 **Read back three months.** You'll see which questions keep coming up. Write the ten most common answers in a document, and you've saved yourself hours. You've also got ten ideas for posts.
 
 **Find your Ade.** Ask, "Will you send me one thing every Monday?" A blurry photo with four words is plenty.
 
-**Agree on the goal.** If nobody can tell you what it's for, suggest something. Bookings, calls, job applications. If you'd like to do it properly, a social media plan comes next, but one number is enough to begin.
+**Agree on the goal.** If nobody can tell you what it's for, suggest something. It could be trials, demo requests or job applications. If you'd like to do it properly, a social media plan comes next, but one number is enough to begin.
 
 **Plan two weeks.** There's a free [content calendar](/blog/social-media-content-calendar) you can copy. Then start posting, and don't apologize for having been away. Nobody noticed.
 
@@ -212,7 +212,7 @@ Yes, and most do. Keep it to two networks if it's not your only job. Three is po
 
 ### Do you need a degree for it?
 
-No. Employers may ask for one, but an account you've run yourself is better proof. Run one for a club or a friend's shop for three months and keep the results.
+No. Employers may ask for one, but an account you've run yourself is better proof. Run one for a side project or a friend's app for three months and keep the results.
 
 ### Do you need a social media management tool?
 

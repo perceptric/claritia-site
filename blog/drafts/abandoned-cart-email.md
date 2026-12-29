@@ -6,13 +6,13 @@ kind: email
 date: 2027-05-03
 ---
 
-The lamp was $68. Then came the checkout page, and it was $82.
+The webcam was $68. Then came the checkout page, and it was $82.
 
-So somebody closed the tab. And a few hours later they got an email with a picture of the lamp in it, and the words "Oops! Did you forget something?"
+So somebody closed the tab. And a few hours later they got an email with a picture of the webcam in it, and the words "Oops! Did you forget something?"
 
 They hadn't forgotten. They'd seen the shipping cost and changed their mind, and the email took them right back to the page where it happened.
 
-Most abandoned cart emails are like this. They're written for one kind of shopper, the one who got distracted, and that person does exist. But other people left because the card didn't go through, or because they're between two sizes, or because $1,900 is a lot of money and they'd like to sleep on it. A reminder is no help to them. An answer might be.
+Most abandoned cart emails are like this. They're written for one kind of shopper, the one who got distracted, and that person does exist. But other people left because the card didn't go through, or because they don't know which size to order, or because $1,900 is a lot of money and they'd like to sleep on it. A reminder is no help to them. An answer might be.
 
 Here are eight emails, one for each of the reasons people usually have. You'll need two or three of them. We'll also cover how to find out which reasons are yours, when to send what, and which tools can do it, starting with the free one.
 
@@ -24,16 +24,16 @@ An abandoned cart email goes to a shopper who started an order, left an email ad
 
 You can't ask the people who left. But the people who nearly left wrote to you first.
 
-Open your inbox, your chat and your Instagram messages, and read the last 30 questions people asked before they bought something. It takes half an hour. Say you sell lamps, and it comes out like this:
+Open your inbox, your chat and your Instagram messages, and read the last 30 questions people asked before they bought something. It takes half an hour. Say you sell webcams, and it comes out like this:
 
 | What they asked about | Out of 30 | So send them |
 |---|---|---|
 | Shipping: how much, how long | 12 | The full cost in the first email, maybe free shipping in the last |
-| "What does it look like in a real room?" | 8 | Reviews |
-| Which size | 6 | Help with the size |
+| "What does the picture look like in a dark room?" | 8 | Reviews |
+| Whether it fits their monitor | 6 | Help with the fit |
 | Something went wrong when they paid | 4 | An offer to fix it |
 
-And that's your whole series planned. Shipping comes up most, so the first email says what shipping costs. The second shows what the lamp's like in somebody's living room. If you end with an offer, it's free shipping and not 10% off, because nobody here has complained about the price.
+And that's your whole series planned. Shipping comes up most, so the first email says what shipping costs. The second shows what the picture's like in somebody's home office. If you end with an offer, it's free shipping and not 10% off, because nobody here has complained about the price.
 
 If the biggest line in your table is people whose payment failed, close this page and fix your checkout. It'll bring back more orders than any email.
 
@@ -47,43 +47,43 @@ For most things under about $150, three emails in three days is plenty.
 | 2 | The next day | Answers a question |
 | 3 | Around day 3 | Makes a small offer, or says goodbye |
 
-Don't be too quick with the first. After ten minutes they may still be hunting for their wallet, and it feels as if someone's looking over their shoulder. Don't leave it until tomorrow, either, because by then they've found the same lamp somewhere else.
+Don't be too quick with the first. After ten minutes they may still be hunting for their wallet, and it feels as if someone's looking over their shoulder. Don't leave it until tomorrow, either, because by then they've found the same webcam somewhere else.
 
-Expensive things take longer. Nobody buys a $2,000 bike in an afternoon, and an email two hours later is only going to annoy them. Try one day, three days and seven days. For something that costs $12, one reminder and one follow-up will do. How much could there be to say?
+Expensive things take longer. Nobody buys a $2,000 3D printer in an afternoon, and an email two hours later is only going to annoy them. Try one day, three days and seven days. For something that costs $12, one reminder and one follow-up will do. How much could there be to say?
 
 And whatever you sell, all of it has to stop when they buy. "Still thinking about it?" is an awful thing to get the morning after you've paid.
 
 ## 8 Abandoned Cart Email Examples
 
-The shops here are made up. Your email tool can put in the name, the photo and the price for you, so the part to work on is everything else.
+The online stores here are made up. Your email tool can put in the name, the photo and the price for you, so the part to work on is everything else.
 
 ### 1. The plain reminder
 
 For people who really were interrupted. It doesn't try to persuade anybody. It holds the door.
 
 :::copy The plain reminder
-**Subject:** Your lamp's still here
+**Subject:** Your webcam's still here
 **Preview:** With the shipping cost, so there are no surprises.
 
 Hi [First name],
 
 You were partway through ordering this, so we've kept it for you:
 
-**The Hollis table lamp, in green:** $68
+**The Hollis webcam, in white:** $68
 **Shipping:** $14
 **Total:** $82, and it'll be with you in 3 to 5 working days
 
 **[Go back to your order]**
 
-If you were wondering about something, reply and ask. There are two of us here and we both know the lamps.
+If you were wondering about something, reply and ask. There are two of us here and we both know the cameras.
 
 Astrid
-Low Light Lamps
+Hollis Webcams
 :::
 
 Putting "Shipping: $14" in an email that's supposed to sell something may feel like a mistake. They're going to see it anyway, though. If it surprises them twice they'll leave twice, and this time you won't get another go.
 
-The button has to open their cart. If it opens your homepage, they've got to find the lamp again, and a lot of them won't.
+The button has to open their cart. If it opens your homepage, they've got to find the webcam again, and a lot of them won't.
 
 ### 2. The payment that didn't work
 
@@ -103,110 +103,110 @@ It's all still in your cart:
 **[Try again]**
 
 Sam
-Gooseneck Coffee Gear
+Outlet Nine Chargers
 :::
 
 Not many people will write back. Read the ones who do very carefully. If one person says the form wouldn't take their zip code, you've got one customer to help and probably dozens more who left at the same line and never said a word. Send every one of these to whoever looks after your website.
 
 ### 3. The wrong size
 
-If you sell clothes or shoes, this may be the only follow-up you need. A wrong guess means boxes, tape and a trip to the post office. That's what they're looking at when they close the tab.
+If you sell something people wear, such as smart rings or watch straps, this may be the only follow-up you need. A wrong guess means boxes, tape and a trip to the post office. That's what they're looking at when they close the tab.
 
 :::copy The wrong size
 **Subject:** Between two sizes? Take the bigger one
 
 Hi [First name],
 
-The boots in your cart come up a little small, so here's what we tell people on the phone:
+The smart ring in your cart comes up a little small, so here's what we tell people who write to us:
 
-- If you're usually a whole size, order your usual size.
-- If you're usually a half size, go up.
-- If you like thick socks, go up.
-- If you have wide feet, get the wide fit. It really is wider, it isn't only a label.
+- If your usual rings are a whole size, order your usual size.
+- If they're a half size, go up.
+- If your fingers swell when it's hot, go up.
+- If you're between two fingers, pick the index finger. The heart rate sensor works best there.
 
-If we've got it wrong, swap them within 60 days. There's a return label in the box, and we pay for it.
+If we've got it wrong, swap it within 60 days. There's a return label in the box, and we pay for it.
 
 **[Pick your size]**
 
 Fergus
-Bracken Boots
+Loopwell Smart Rings
 :::
 
-You could link to a size chart. But a chart hands the problem back to them, along with a job for the evening involving a tape measure. This gives them an answer. Whoever picks up your phone already says all of this five times a day, so have them write it.
+You could link to a size chart. But a chart hands the problem back to them, along with a job for the evening involving string and a ruler. This gives them an answer. Whoever answers your support messages already says all of this five times a day, so have them write it.
 
 ### 4. What other people think
 
-Some things are hard to buy from a photo. Is it a warm yellow or a sad yellow? Your own description won't settle it. Somebody who's got one at home can.
+Some things are hard to buy from a photo. Will the picture be sharp at nine in the evening, with one lamp on? Your own description won't settle it. Somebody who's got one on their desk can.
 
 :::copy What other people think
-**Subject:** What it's like to live with the Hollis lamp
-**Preview:** Including the bit about the cord.
+**Subject:** What it's like to use the Hollis webcam every day
+**Preview:** Including the bit about the cable.
 
 Hi [First name],
 
-If you're still deciding about the green one, here are two people who've had theirs for a while:
+If you're still deciding about the white one, here are two people who've had theirs for a while:
 
-"It's much warmer than I expected. My daughter does her homework under it and says it's 'the nice light.'"
-[Name, city]
+"It's much better in the evening than I expected. The first thing my team asked was whether I'd moved to a new office."
+[Name, job title]
 
-"Beautiful, but the cord is short. I had to move the table."
-[Name, city]
+"Great picture, but the cable is short. I had to move my computer."
+[Name, job title]
 
-The second one's right. The cord is five feet long. If your outlet's further away than that, tell us when you order and we'll put a longer one in the box. It doesn't cost extra.
+The second one's right. The cable is five feet long. If your computer's further away than that, tell us when you order and we'll put a longer one in the box. It doesn't cost extra.
 
-**[See the lamp]**
+**[See the webcam]**
 
 Astrid
-Low Light Lamps
+Hollis Webcams
 :::
 
-It's the short cord that sells the lamp. When every review is perfect, people assume you've hidden the others. When one of them has a complaint in it and you've dealt with it, they believe the nice one too.
+It's the short cable that sells the webcam. When every review is perfect, people assume you've hidden the others. When one of them has a complaint in it and you've dealt with it, they believe the nice one too.
 
-Use real reviews, from people who've said you may. (Ours are invented, because so is the lamp.)
+Use real reviews, from people who've said you may. (Ours are invented, because so is the webcam.)
 
 ### 5. There's only one
 
-If you sell vintage, handmade or secondhand things, somebody else can buy it while this person's thinking. They should know that. They'd also like to know what's wrong with it.
+If you sell refurbished computers or old tech, somebody else can buy it while this person's thinking. They should know that. They'd also like to know what's wrong with it.
 
 :::copy There's only one
 **Subject:** There's only one of these, and it's in your cart
 
 Hi [First name],
 
-You've got the walnut dresser in your cart. I should tell you that I can't hold it, and there's only the one.
+You've got the refurbished 14-inch laptop in your cart. I should tell you that I can't hold it, and there's only the one.
 
 A few things the photos don't show:
 
-- The second drawer sticks when it's humid. A bit of candle wax on the runners sorts it out.
-- There's a ring on the top from somebody's glass, about 1970 I'd guess. I left it.
-- The handles are original.
+- The battery is new. I put it in last week.
+- There's a scratch on the lid, about as long as a paper clip. I left it.
+- The keyboard is the original one, and the space bar is a bit shiny.
 
-Delivery is $60 anywhere in the city, up the stairs included.
+Shipping is $15, insured, and it leaves the day after you order.
 
 **[Have another look]**
 
 If it goes before you decide, reply and tell me what you're after. I find things.
 
 Odile
-Odile's Second Floor
+Second Boot Laptops
 :::
 
-Send this one sooner, within an hour or two. And only send it when it's true. If a shop says "only one left!" on Monday and again the next Monday, nobody will ever believe it about anything.
+Send this one sooner, within an hour or two. And only send it when it's true. If a store says "only one left!" on Monday and again the next Monday, nobody will ever believe it about anything.
 
 ### 6. The big one
 
-When something costs a lot, shipping isn't what's bothering people. They're afraid of choosing wrong. In a shop they'd ask somebody, so be the somebody.
+When something costs a lot, shipping isn't what's bothering people. They're afraid of choosing wrong. They'd like to ask somebody who knows, so be the somebody.
 
 :::copy The big one
-**Subject:** Two things people ask before they buy this bike
+**Subject:** Two things people ask before they buy this 3D printer
 
 Hi [First name],
 
-The long-tail cargo bike is a lot of money, and I'd have questions too. These are the two I hear most.
+The large-format printer is a lot of money, and I'd have questions too. These are the two I hear most.
 
-**Will I get up the hill with two kids on it?** With the motor, yes. Without it, you'd want to be very fit or live somewhere flat.
+**Can I run it in the room where we work?** With the cover on, yes. It's about as loud as a dishwasher. Without the cover, you'd want a door in between.
 
-**Where do I put it?** It's 6 feet 9 inches long. It'll stand on its end in a hallway, if the hallway likes you.
+**Where do I put it?** It's 2 feet 3 inches wide and it needs a table that doesn't wobble. A cheap folding table won't do.
 
 What would you be using it for? Tell me in a line or two and I'll say which of ours I'd get. It might be a cheaper one.
 
@@ -215,35 +215,35 @@ What would you be using it for? Tell me in a line or two and I'll say which of o
 Your cart's saved, so there's no rush.
 
 Bastian
-Two Wheels More
+Layerline 3D Printers
 :::
 
-Give it two or three days, so they've had time to come up with their questions. And mean it about the cheaper one. If someone has six flat miles to ride and one small child, tell them they don't need the motor. You'll make less today, and you won't be dealing with a return in a month.
+Give it two or three days, so they've had time to come up with their questions. And mean it about the cheaper one. If someone only prints small cases for circuit boards, tell them they don't need the large one. You'll make less today, and you won't be dealing with a return in a month.
 
 ### 7. Shipping's on us
 
-They've had a reminder and an answer, and they're still not back. If shipping is what people complain about in your shop, this is where you take it away.
+They've had a reminder and an answer, and they're still not back. If shipping is what people complain about in your store, this is where you take it away.
 
 :::copy Shipping's on us
 **Subject:** We'll cover the shipping until Sunday
 
 Hi [First name],
 
-The green lamp's still in your cart. If you'd still like it, order by Sunday night and we'll pay for the shipping. That's $68, all in.
+The white webcam's still in your cart. If you'd still like it, order by Sunday night and we'll pay for the shipping. That's $68, all in.
 
-Use **LAMPSHIP** at checkout.
+Use **CAMSHIP** at checkout.
 
 **[Get it for $68]**
 
 The code stops working at midnight on Sunday.
 
 Astrid
-Low Light Lamps
+Hollis Webcams
 :::
 
-We'd choose this over a percentage off nearly every time. A discount says the lamp wasn't worth $68 in the first place. Free shipping says it was, and takes away the bit everybody hates paying for.
+We'd choose this over a percentage off nearly every time. A discount says the webcam wasn't worth $68 in the first place. Free shipping says it was, and takes away the bit everybody hates paying for.
 
-Be a little careful with it. If a code turns up every time somebody leaves a cart, your regulars will work that out in about two orders. So only send it at the very end, and skip anybody who's had one in the last couple of months.
+Be a little careful with it. If a code turns up every time somebody leaves a cart, your regulars will work that out in about two orders. So only send it at the very end, and skip anybody who's had one in the last two months.
 
 ### 8. The last one
 
@@ -263,7 +263,7 @@ If you decided against it, would you tell me why? One word is plenty: price, siz
 Either way, this is the last email about it.
 
 Priya
-Plain Cotton
+Openback Headphones
 :::
 
 Look up how long your store really keeps a cart before you name a day. And do ask why. If "color" comes back four times in a month, the photos on that page are lying to people, and you can fix it for everyone who hasn't left yet.
@@ -274,7 +274,7 @@ A few lines turn up in these emails again and again, and none of them tell the s
 
 | Instead of | Try |
 |---|---|
-| "Oops, you forgot something!" | "Your lamp's still here" |
+| "Oops, you forgot something!" | "Your webcam's still here" |
 | "Hurry, almost gone!" | The day the cart gets cleared, if there is one |
 | "We noticed you were browsing" | The name of the thing |
 | "10% off if you order now" | The answer to their question |
@@ -283,7 +283,7 @@ If you aren't sure about a sentence, ask what somebody learns from it. If it's n
 
 ## Which Tools Can Send Abandoned Cart Emails?
 
-It has to be a tool that's connected to your checkout. A normal newsletter tool can write a lovely email, and it has no idea that anybody left. We read these prices on December 22, 2026, and ours on December 29.
+It has to be a tool that's connected to your checkout. A normal newsletter tool can write a lovely email, and it has no idea that anybody left. Claritia's prices are from December 29, 2026, and the other four tools' are from December 22.
 
 | Tool | What you get | Price |
 |---|---|---|
@@ -293,7 +293,7 @@ It has to be a tool that's connected to your checkout. A normal newsletter tool 
 | [GetResponse](https://www.getresponse.com/pricing) | Cart emails from the Marketer plan up | $59 a month at 1,000 people |
 | [Claritia](/pricing) | A workflow for unfinished Shopify checkouts | Free for 500 emails a month, then $59 with 10,000 |
 
-**If you're on Shopify, start with the free one.** These emails don't cost anything there, and they don't use up the 10,000 other emails Shopify includes each month. Paste in number 1, turn it on, and see what comes back over a few weeks. A small shop may never need more.
+**If you're on Shopify, start with the free one.** These emails don't cost anything there, and they don't use up the 10,000 other emails Shopify includes each month. Paste in number 1, turn it on, and see what comes back over a few weeks. A small store may never need more.
 
 **If you want a series, or different emails for different products,** it's usually Klaviyo or Omnisend. Klaviyo lets you be fussier about who gets what, and it can also [see which products people looked at](https://help.klaviyo.com/hc/en-us/articles/115005080407), so you can write to someone who never got as far as the cart. Omnisend is simpler and a bit cheaper: $81 against $100 a month at 5,000 people, and $132 against $150 at 10,000. If you're going to send everyone the same three emails, save the money.
 
@@ -301,11 +301,11 @@ One thing to know about Klaviyo. It charges for [everybody it can email](https:/
 
 ## Send Them With Claritia
 
-[Claritia](/solutions/ecommerce) is ours, and cart emails are one of the things it does. If your shop is on [Shopify](/integrations/shopify), a series can start when somebody begins a checkout and hasn't finished it an hour later. You tell it what you want, for example "remind them with the shipping cost, then answer the size question the next day," and it writes the emails in your brand's look and tone. You go through them, change things, and approve them. It works on the Free plan and in the free trial as well.
+Cart emails are one of the things [Claritia](/solutions/ecommerce) does. If your store is on [Shopify](/integrations/shopify), a series can start when somebody begins a checkout and hasn't finished it an hour later. You tell it what you want, for example "remind them with the shipping cost, then answer the size question the next day," and it writes the emails in your brand's look and tone. You go through them, change things, and approve them. It works on the Free plan and in the free trial as well.
 
 It's only for Shopify, though, and it only knows about people who started the checkout and typed in an email address. Putting something in the cart or looking at a page doesn't start anything. Texts need your own Twilio account.
 
-So if carts are your main worry, Klaviyo or Omnisend will give you more to work with. We're a better fit when the same two people also have to write the newsletter, plan the launches and post on Instagram, and would like it all in one place.
+So if carts are your main worry, Klaviyo or Omnisend will give you more to work with. Claritia is a better fit when the same two people also have to write the newsletter, plan the launches and post on Instagram, and would like it all in one place.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your cart reminder and the thank-you that follows it. It's 14 days, and you don't need a card.
 
@@ -327,9 +327,9 @@ Rules about writing to people who typed in an address but never subscribed are d
 
 ## And When They Do Buy
 
-The cart emails stop, and most shops go silent until the next sale. That's a shame, because someone who's just bought a lamp is about as interested in you as they'll ever be.
+The cart emails stop, and most stores go silent until the next sale. That's a shame, because someone who's just bought a webcam is about as interested in you as they'll ever be.
 
-You could send something useful the day after it arrives, such as which bulb to use and how to clean the shade. Two weeks later, when they've lived with it, ask for a review. That's also where the reviews for number 4 come from.
+You could send something useful the day after it arrives, such as how high to mount it and which settings to change for evening calls. Two weeks later, when they've lived with it, ask for a review. That's also where the reviews for number 4 come from.
 
 ## Conclusion
 
@@ -341,7 +341,7 @@ Then write one. Number 1, with your real shipping cost in it, turned on this wee
 
 ### What is an abandoned cart email?
 
-An automatic email to somebody who started an order in an online shop, typed in their email address and left before paying. It shows what they'd picked and links back to it.
+An automatic email to somebody who started an order in an online store, typed in their email address and left before paying. It shows what they'd picked and links back to it.
 
 ### How soon should I send an abandoned cart email?
 

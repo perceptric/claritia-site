@@ -77,9 +77,9 @@ If you run an online store, [Klaviyo's figures by product](https://www.klaviyo.c
 
 ### What the table tells you
 
-**The order is more reliable than the numbers.** All of the studies have causes and communities near the top and shops near the bottom. That makes sense. You open the email from your choir because you know the people. You're fond of the shop that sold you a kettle, but you've got a kettle now.
+**The order is more reliable than the numbers.** All of the studies have causes and communities near the top and shops near the bottom. That makes sense. You open the email from a cause you support because you care how it's going. You may like the store that sold you a pair of headphones, but you've got headphones now.
 
-**The numbers themselves move a lot.** A nonprofit with a 40% open rate is well behind in the first column and well ahead in the second. The nonprofit hasn't changed. It has walked into a different room.
+**The numbers themselves move a lot.** A nonprofit with a 40% open rate is well behind in the first column and well ahead in the second. The nonprofit hasn't changed. It's being compared with a different set of senders.
 
 ## Why Do the Studies Disagree?
 
@@ -137,36 +137,36 @@ It can be wrong in the other direction as well. Some people have pictures switch
 
 ## What Is a Good Open Rate for You?
 
-The honest answer is "a bit better than yours was." Here's how to find out what yours is, and it only takes one coffee.
+The honest answer is "a bit better than yours was." Here's how to find out what yours is, and it takes about 15 minutes.
 
 ### Step 1. Write down your last 10 emails
 
 Use normal newsletters or campaigns only, and leave out welcome emails and receipts. For each one, take the open rate from your tool. If you want to work it out yourself, it's opens from different people ÷ delivered emails × 100. If 1,900 emails arrived and 741 people opened, that's 39%.
 
-Patchwork Row is a quilt shop that we've invented. These are its last ten:
+As an example, we've invented a company that sells a password manager. These are its last ten:
 
 | Email | Open rate |
 |---|---|
-| New fabrics for fall | 38.2% |
-| How to square a block | 41.0% |
-| Shop news | 36.9% |
-| Three quilts for a baby | 39.5% |
-| Sale ends Sunday | 40.2% |
-| The blue one is back | 44.8% |
-| Machine service week | 37.7% |
-| A pattern for beginners | 39.1% |
+| New this month: shared vaults | 38.2% |
+| How to share a login safely | 41.0% |
+| Company news | 36.9% |
+| Three settings for new teams | 39.5% |
+| Yearly plan offer ends Sunday | 40.2% |
+| Offline mode is back | 44.8% |
+| Planned maintenance this week | 37.7% |
+| A setup guide for beginners | 39.1% |
 | September newsletter | 31.2% |
-| Which thread for which job | 40.6% |
+| Which login method for which job | 40.6% |
 
 ### Step 2. Find the middle
 
-Put them in order from low to high, and take the one in the middle. With ten there are two in the middle, 39.1 and 39.5, so go halfway: **39.3%**. That's the shop's normal.
+Put them in order from low to high, and take the one in the middle. With ten there are two in the middle, 39.1 and 39.5, so go halfway: **39.3%**. That's the company's normal.
 
 Now leave out the highest and the lowest. The other eight are all between 36.9% and 41.0%. So anything in that range is an ordinary day, and there's no need to celebrate 40 or worry about 37.
 
 ### Step 3. Look at the two odd ones
 
-This is where it gets useful. "The blue one is back" got 44.8%. "September newsletter" got 31.2%. The list was the same, and so were the Apple phones, so the difference came from something the shop did. One subject line tells people something they've been waiting for. The other tells them what month it is.
+This is where it gets useful. "Offline mode is back" got 44.8%. "September newsletter" got 31.2%. The list was the same, and so were the Apple phones, so the difference came from something the company did. One subject line tells people something they've been waiting for. The other tells them what month it is.
 
 You didn't need an industry average to find that out.
 
@@ -178,7 +178,7 @@ This depends on your tool, so look up what yours does:
 - **Klaviyo** leaves them in and marks them, with a property called [Apple Privacy Open](https://help.klaviyo.com/hc/en-us/articles/4416791883163) that you can filter by.
 - **If yours says nothing about it,** assume they're in. You can skip this step and still get a lot out of the others.
 
-Once you can tell them apart, only look at people who don't use Apple Mail. Say Patchwork Row delivers 1,900 emails, and 900 of those go to people outside Apple Mail. If 198 of them opened, that's **22%**. This is your most honest number. The closest thing to compare it with is the last column in our big table, though companies don't all take Apple out in the same way, so treat it as a rough guide. For retail that column says 16.7%, so the shop looks to be doing fine.
+Once you can tell them apart, only look at people who don't use Apple Mail. Say the company delivers 1,900 emails, and 900 of those go to people outside Apple Mail. If 198 of them opened, that's **22%**. This is your most honest number. The closest thing to compare it with is the last column in our big table, though companies don't all take Apple out in the same way, so treat it as a rough guide. For software and technology that column says 20.7%, so the company looks to be doing fine.
 
 ### Step 5. Compare with yourself from now on
 
@@ -206,17 +206,17 @@ If your number is lower than you'd like, these are worth trying, starting with t
 
 1. **Make sure the emails arrive.** Nobody opens what's in the spam folder. Setting up your domain properly takes an hour, and it's all in our guide to [email deliverability](/blog/email-deliverability).
 2. **Say what's inside.** Put the most interesting thing in the email into the subject line. If you can't find one, the subject line isn't the problem. We've collected [email subject lines](/blog/email-subject-lines) you can adapt.
-3. **Use a name people recognize.** "Marta at Patchwork Row" beats "Info."
+3. **Use a name people recognize.** "Marta at [your company]" beats "Info."
 4. **Stop writing to people who've gone.** A quiet list pulls the number down, and it hurts your chances of reaching the inbox. Try a [re-engagement email](/blog/re-engagement-email) first, then let them go.
 5. **Write when you've got something to say.** Two good emails a month train people to open. Eight dull ones train them not to.
 
 ## Open Rates in Claritia
 
-Claritia is our own product. It writes and sends your emails, and afterwards [you can see who opened, clicked and bought](/platform/email). You can ask it to write two subject lines and send one to each half of your list, then compare them. You can ask in plain words how an email did, and it'll tell you which links people clicked. Nothing is sent before you've approved it.
+Claritia is an AI marketing platform that writes and sends your emails, and afterwards [you can see who opened, clicked and bought](/platform/email). You can ask it to write two subject lines and send one to each half of your list, then compare them. You can ask in plain words how an email did, and it'll tell you which links people clicked. Nothing is sent before you've approved it.
 
 ![A result in Claritia, read from a chat: how many emails were delivered, the click rate, the sign-ups and the top link](/assets/blog/ui/ui-mcp-results.webp)
 
-No email tool can tell whether somebody using Apple Mail really read your email, and that includes ours. That's why we'd point you at clicks and sales first. If you want deep reports on an online store, Klaviyo goes further than we do. Claritia has a Free plan with 500 emails a month, and paid plans start at $59 a month.
+No email tool can tell whether somebody using Apple Mail really read your email, and that includes Claritia. That's why it's better to look at clicks and sales first. If you want deep reports on an online store, Klaviyo goes further. Claritia has a Free plan with 500 emails a month, and paid plans start at $59 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to test two subject lines on your next email. It's free for 14 days, without a card.
 

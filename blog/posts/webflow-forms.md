@@ -5,7 +5,7 @@ description: Learn what a Webflow form can and can't do, then add a multi-step f
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 A Webflow form collects answers on one page, saves each submission in your site settings and emails your team. That is enough for a contact form. Steps, conditional logic, HubSpot and follow-up emails each need an app, a script or another form tool.
@@ -20,7 +20,7 @@ This guide explains what Webflow's form block includes on each plan, shows how t
 
 - [Webflow](https://webflow.com/) forms sit on a single page. The free Starter plan includes 50 form submissions per site, and paid site plans have no limit.
 - The form block has no settings for steps, show-if logic or progress bars. Webflow's integrations directory points to apps and embeds for them.
-- You can replace the form with a [Claritia](/) form in one Embed element. Claritia is our own product, and pages, logic and follow-up emails are on every plan.
+- You can replace the form with a [Claritia](/) form in one Embed element. Pages, logic and follow-up emails are on every plan.
 - You can also keep your Webflow form. Claritia receives its submissions by webhook and follows up on each one.
 - To reach HubSpot, use the [HubSpot](https://www.hubspot.com/products/marketing/forms) app for Webflow, HubSpot's tracking code, Webflow's API or a form tool that connects to HubSpot.
 
@@ -52,17 +52,17 @@ Two details aren't on that page today, so we give them as we read them in Novemb
 
 Webflow's form block can't split a form into steps, hide questions or follow up with the person who wrote to you. None of that matters on a contact form with three fields. It matters on a longer one.
 
-Here is an example we'll use through the guide. The details are illustrative. A video studio with five people has its site on Webflow. Its project form asks 12 questions, because a quote depends on the budget, the deadline and the filming.
+Here is an example we'll use through the guide. The details are illustrative. A five-person company makes an analytics tool, sets it up for new customers, and has its site on Webflow. Its project form asks 12 questions, because a quote depends on the budget, the deadline and how much old data has to be moved.
 
-Marcus owns a climbing gym. He has already filmed everything himself and only needs editing. This is part of what he finds on the studio's form:
+Marcus runs operations at an HR software company. His data is already in one database, and he only needs dashboards. This is part of what he finds on the analytics company's form:
 
 :::board
-title: The studio's form, all on one page
+title: The project form, all on one page
 columns: Question | Does it apply to Marcus?
-What do you need from us? | +Yes, only editing
-How many filming days? | -No, but it's required
-Where will we film? | -No, but it's required
-When do you need the video? | +Yes
+What do you need from us? | +Yes, only dashboards
+How many tools are you moving from? | -None, but it's required
+How much old data is there? | -None, but it's required
+When do you need it live? | +Yes
 What is your budget? | +Yes
 pop: flag | Four of 12 don't apply | He has to guess, or leave
 :::
@@ -70,7 +70,7 @@ pop: flag | Four of 12 don't apply | He has to guess, or leave
 He is running into two of these five limits:
 
 - **No steps.** All 12 questions sit on one page. Apps in Webflow's directory, such as Formly and Inputflow, add multi-step flows and progress indicators to the form block.
-- **No conditional logic.** Someone who needs editing still sees questions about filming. Hiding them takes an app or custom code.
+- **No conditional logic.** Someone who only needs dashboards still sees questions about moving data. Hiding them takes an app or custom code.
 - **A small free limit.** Starter stops at 50 submissions per site.
 - **No CRM by default.** Submissions stay in Webflow and your inbox. HubSpot needs an app, a tracking script or a webhook.
 - **Nothing after submit.** The lead sees a thank-you message, then waits until someone replies.
@@ -99,13 +99,13 @@ Decide this first, because it tells you which steps to follow. The answers reach
 | Claritia plan | Any, Free included | Any, Free included |
 | Your next step | Steps 2 and 3 | Step 4 |
 
-The video studio replaces its form, because 12 questions on one page is the problem it wants to fix.
+The analytics company replaces its form, because 12 questions on one page is the problem it wants to fix.
 
 ## Step 2: Build a form for Webflow in Claritia
 
-Tell Claritia who the form is for and what you need to learn, and it drafts the questions and pages. The studio could type:
+Tell Claritia who the form is for and what you need to learn, and it drafts the questions and pages. The analytics company could type:
 
-> A project inquiry form for a video studio that asks about budget and timeline.
+> A project inquiry form for an analytics setup that asks about budget and timeline.
 
 You can also start from one of 1,000 [form templates](/templates) and change the questions. Then shape the draft in this order:
 
@@ -114,31 +114,31 @@ You can also start from one of 1,000 [form templates](/templates) and change the
 3. **Record where people came from.** Hidden fields save the page, the referrer and the UTM tags, which are the parts of a link that name the campaign.
 4. **Turn on the follow-up.** Each submission can start an email workflow, with waits and different paths for different answers.
 
-This is the first of the studio's three pages:
+This is the first of the form's three pages:
 
 :::form
-title: Tell us about your video
+title: Tell us about your project
 text: Page 1 of 3
 Your name | Marcus Bell
 Work email | marcus@example.com
-What do you need? | Filming and editing / *Only editing* / Not sure yet
-Where will people watch it? | *Our website* / Social ads / At an event
+What do you need? | Data move and dashboards / *Only dashboards* / Not sure yet
+Who will use the dashboards? | *Our whole team* / Managers / Our customers
 button: Next
-pop: flow | One answer sets the path | "Only editing" skips the filming page
+pop: flow | One answer sets the path | "Only dashboards" skips the data page
 :::
 
 The third question does the work. It decides whether page 2 appears, so two visitors see two different forms:
 
 :::board
 title: What each person is asked
-columns: Page | Filming and editing | Only editing
-1. You and your video | 4 questions | 4 questions
-2. Filming days and places | 4 questions | -Skipped
+columns: Page | Data move and dashboards | Only dashboards
+1. You and your project | 4 questions | 4 questions
+2. Tools and old data | 4 questions | -Skipped
 3. Budget and deadline | 4 questions | 4 questions
 Total | #12 questions | +8 questions
 :::
 
-Marcus answers eight questions, and the studio still learns everything it needs from someone who wants the full package.
+Marcus answers eight questions, and the company still learns everything it needs from someone who wants the full setup.
 
 ***Pro tip:** Say why you're asking for an email address, right under the field. "So we can send your quote" is enough, and people share details more easily when they know what they get.*
 
@@ -177,22 +177,22 @@ save | The answers are saved | And sent to your CRM, from Growth
 mail | A follow-up goes out | From the workflow you approved
 :::
 
-This route suits a short form that already looks the way you want. It adds nothing to the form itself, so the studio's 12 questions would still sit on one long page.
+This route suits a short form that already looks the way you want. It adds nothing to the form itself, so the analytics company's 12 questions would still sit on one long page.
 
 ## Step 5: Connect a Webflow form to HubSpot
 
 From Growth, or in the free trial, connect [HubSpot](/integrations/hubspot) to Claritia by signing in. Each submission then becomes a HubSpot contact, whether it came from an embedded form or your own Webflow form.
 
-Contacts are matched by email. When someone writes to you again, HubSpot updates the existing record. This is what the studio sees after Marcus sends his form on a Friday night:
+Contacts are matched by email. When someone writes to you again, HubSpot updates the existing record. This is what the analytics company sees after Marcus sends his form on a Friday night:
 
 :::board
 title: Marcus Bell in HubSpot
 columns: Property | Value
 Email | marcus@example.com
-Project type | #Only editing
+Project type | #Only dashboards
 Budget | $4,000
 Deadline | March 12
-Page | /video-editing
+Page | /dashboards
 pop: users | One record per person | His next request updates this contact
 :::
 
@@ -202,28 +202,28 @@ Google Sheets, Airtable, Notion, Slack, Microsoft Teams and email tools such as 
 
 Publish your Webflow site, then fill in the form yourself on the live page. Use your phone as well as your laptop, because a layout that looks roomy on a big screen can be cramped on a small one.
 
-Send one test for each path through the form. The studio sends two, one asking for filming and one for editing:
+Send one test for each path through the form. The analytics company sends two, one asking for the full setup and one for dashboards only:
 
 :::board
 title: Two test entries
-columns: Check | Filming test | Editing test
+columns: Check | Full setup test | Dashboards test
 Questions shown | +12 | +8
 Answers in Claritia | +Saved | +Saved
 Contact in HubSpot | +Created | +Created
 Follow-up email | +Arrived | -Not yet
-pop: search | One thing to fix | The editing path has no email
+pop: search | One thing to fix | The dashboards path has no email
 :::
 
 If both tests show the same questions, a rule is missing. If an email doesn't arrive, check the spam folder and then that path in the workflow.
 
-The follow-up is the part your lead remembers, so read it as they would. This is the one for people who only need editing:
+The follow-up is the part your lead remembers, so read it as they would. This is the one for people who only need dashboards:
 
 :::email
-from: Your video studio
-subject: Your editing request, and what happens next
-Hi Marcus, thanks for telling us about your video. Since the filming is done, the next thing we need is a look at your clips.
-Reply with a link to them, and one of us will send you a quote by Tuesday.
-button: See our editing work
+from: Your analytics team
+subject: Your dashboard request, and what happens next
+Hi Marcus, thanks for telling us about your project. Since your data is already in one place, the next thing we need is a look at the reports you use today.
+Reply with a few screenshots of them, and one of us will send you a quote by Tuesday.
+button: See example dashboards
 :::
 
 Once both tests come back clean, share the page with real visitors.
@@ -248,7 +248,7 @@ title: What the tracking code saves
 columns: Webflow field | HubSpot property | On the contact?
 Company | Single-line text | +Saved
 Budget | Dropdown | -Missing
-Filming days | None with that name | -Missing
+Tools to move | None with that name | -Missing
 pop: flag | Two answers left behind | Both need a matching text property
 :::
 
@@ -321,7 +321,7 @@ Its Webflow app adds the form without custom code and works on a free Webflow ac
 
 ### 4. Jotform
 
-[Jotform](https://www.jotform.com/) is a form builder for collecting more than contact details, such as payments, signatures and documents. It suits businesses, schools and nonprofits that run many kinds of form.
+[Jotform](https://www.jotform.com/) is a form builder for collecting more than contact details, such as payments, signatures and documents. It suits teams that run many kinds of form.
 
 [![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 

@@ -29,7 +29,7 @@ check | Test it | 20 minutes
 send | Send it, and book the next | 10 minutes
 :::
 
-We'll need somebody to do it with. Claire and Sandro run evening Italian classes in two rooms above a bakery. They don't exist, but the rooms above a bakery do in most towns. Their courses start in September and January. In between, people forget their Italian, and then they forget the school.
+The example in this guide is a newsletter from a small company that makes a monitoring tool for websites. The company is made up. It hosts live online workshops in September and January, and in between, many of the people who came forget about it.
 
 ## Step 1. Decide What It Is
 
@@ -37,11 +37,11 @@ Fill in one sentence:
 
 *Every [how often], [who] gets [what], and it takes them [how long].*
 
-Claire's first try was "Every month, our students get news from the school." That was honest, and it would have been finished by October. How much news can two rooms have?
+A first try might be "Every month, our users get news from the company." That's honest, but a small company runs out of news by October.
 
-Her second try: "On the first Tuesday of the month, people who like Italian get one word that doesn't translate, and it takes them two minutes."
+A better version is "On the first Tuesday of the month, web developers get one confusing error message explained, and it takes them two minutes."
 
-You can hear that this one can go on for years. It also tells you what to put on the form, and what to leave out of the email. The new coffee machine doesn't get in, unless Sandro is swearing at it.
+That one can go on for years. It also tells you what to put on the form, and what to leave out of the email. News about the new office doesn't get in.
 
 Check yours with three questions:
 
@@ -53,7 +53,7 @@ For six quick issues, borrow from our [newsletter ideas](/blog/newsletter-ideas)
 
 ### Give it a name
 
-It's nice to have one, and it doesn't need to be clever. A plain name that says what's inside does better than a pun you'll be explaining for five years. Claire's is called *One Italian Word*.
+It's nice to have one, and it doesn't need to be clever. A plain name that says what's inside does better than a pun you'll be explaining for five years. This one could be called *One Error Message*.
 
 ## Step 2. Pick a Tool
 
@@ -68,7 +68,7 @@ You can't do this from your normal inbox for long, since a newsletter needs an u
 
 We read these on December 28, 2026 for Kit, and December 22 for the others.
 
-If the newsletter *is* the thing, and you hope to be read by strangers, go for beehiiv or Kit. If it's there to help a business, MailerLite is an easy one to learn, and it's what Claire takes. She has 60 names to begin with, and the welcome email is included.
+If the newsletter *is* the thing, and you hope to be read by strangers, go for beehiiv or Kit. If it's there to help a business, MailerLite is an easy one to learn, and it's the one we'll use for the steps below. A list that starts with 60 names fits its free plan, and the welcome email is included.
 
 Don't spend a week on this. You can take your list with you when you leave any of them. If you'd still like to see more, here are [the best newsletter platforms](/blog/best-newsletter-platforms) compared.
 
@@ -76,7 +76,7 @@ Don't spend a week on this. You can take your list with you when you leave any o
 
 This is the step with the ugly words in it. It takes twenty minutes, once, and then you never have to look at it again.
 
-You want your newsletter to come from an address like claire@yourschool.com. Gmail and the other inboxes would like proof that you're allowed to use that address, because anybody can type anything in the "From" box. [Google asks all senders](https://support.google.com/mail/answer/81126) for it. The proof is a few lines of code, called *DNS records*, that you paste in at the company where you bought your web address.
+You want your newsletter to come from an address like claire@yourcompany.com. Gmail and the other inboxes would like proof that you're allowed to use that address, because anybody can type anything in the "From" box. [Google asks all senders](https://support.google.com/mail/answer/81126) for it. The proof is a few lines of code, called *DNS records*, that you paste in at the company where you bought your web address.
 
 In MailerLite [it goes like this](https://www.mailerlite.com/help/how-to-verify-and-authenticate-your-domain):
 
@@ -101,8 +101,8 @@ Two boxes at most: email, and first name if you're going to use it. Everything y
 What matters is the bit above the boxes. "Subscribe to our newsletter" asks for a favor. Your sentence from step 1 offers something.
 
 :::form
-title: One Italian word a month
-text: One word that doesn't translate, and what people really mean by it. First Tuesday of the month, two minutes.
+title: One error message a month
+text: One confusing error, what it really means and where to look first. First Tuesday of the month, two minutes.
 First name | Dana
 Email | dana@example.com
 button: Send me the next one
@@ -132,7 +132,7 @@ And if it's not for you, no hard feelings at all.
 [Your name]
 :::
 
-Old customers first, then people who've asked you a question, then the ones who always comment on what you post. Claire asked 60 former students, and 34 said yes. She's a bit disappointed. She shouldn't be: 34 people chose to get an email from her, and that's a full classroom and then some.
+Customers first, then people who've asked you a question, then the ones who always comment on what you post. If you ask 60 people who came to a workshop and 34 say yes, that can feel disappointing. It's a good start, because all 34 chose to get an email from you.
 
 Don't upload the address of everyone you've ever sent an invoice to. In [the UK and many other places](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/) you may not be allowed to, and anywhere at all it's how you get reported as spam in your first week.
 
@@ -148,38 +148,38 @@ Then write one thing. Here's a shape that works for almost any short newsletter:
 4. **One line about your business,** if there's something worth saying.
 5. **Your name,** and a question they could reply to.
 
-This is Claire's:
+For the monitoring tool, that could be:
 
-:::copy One Italian Word, issue 1
-**Subject:** Magari
-**Preview:** It means yes, no, and I wish.
+:::copy One Error Message, issue 1
+**Subject:** 502
+**Preview:** The server showing it is rarely the one that broke.
 
-I once asked a man at the station in Bologna if the train would be on time.
+Last spring our sign-up page showed "502 Bad Gateway" for eleven minutes, and I restarted the web server three times.
 
-"Magari," he said, and went back to his newspaper.
+Nothing was wrong with the web server.
 
-The dictionary says *magari* means "maybe". So I waited, hopefully, for an hour and ten minutes. What he meant was closer to "wouldn't that be nice".
+A 502 means that the server you reached passed your request on to another one, and got back an answer it couldn't use. So the server showing the error is only the messenger. The trouble is usually with the app behind it. It may have crashed, it may still be starting, or it may be listening on a different port from the one the web server is calling.
 
-Italians use it in two ways. In the middle of a sentence, it's a soft maybe: *magari ci vediamo domani*, perhaps we'll see each other tomorrow. By itself, as an answer, it's a sigh. Are you rich? *Magari.* Have you got the summer off? *Magari!*
+Its neighbor, 504, is about waiting. There, the answer from behind didn't arrive in time.
 
-You can hear which one it is. The sad one is longer in the middle: ma-gaaa-ri.
+In our case the app had run out of memory, and its log had said so from the first minute.
 
-**Try it this month.** Next time someone asks if your work is finished, look out of the window and say it slowly.
+**Try it this month.** Find out where your app writes its log, and save the path somewhere you can find it in a hurry. Next time you see a 502, open that before you restart anything.
 
-If you'd like some company while you practice, the beginners' course starts on Tuesday, September 14. There are five chairs left: [link to the course]
+If you'd like to practice, our live workshop on reading logs starts on Tuesday, September 14. There are five places left: [link to the workshop]
 
-Is there a word you've always wondered about? Reply and tell me. I'll do one of yours in October.
+Is there an error message you've never understood? Reply and tell me. I'll explain one of yours in October.
 
 Claire
 :::
 
-It's about 180 words. There's a story, a thing you can use, one link and a question. The course is in there too, and it gets two sentences, because after a story like that it's allowed to.
+It's about 200 words. There's a story, a thing you can use, one link and a question. The workshop is in there too, and it only gets two sentences.
 
 Look at what isn't there: a table of contents, a welcome from the founders, three articles, icons for five social networks. You can add things later. People hardly ever complain that a newsletter was too short.
 
 ### The subject line
 
-Write it last. Claire's is one word, which suits a newsletter about one word. For yours, look for the most interesting thing in the email and say that. We've got [120 subject lines](/blog/email-subject-lines) if you'd like to see how others might do it.
+Write it last. In the example it's only the number of the error, which suits a newsletter about one error. For yours, look for the most interesting thing in the email and say that. We've got [120 subject lines](/blog/email-subject-lines) if you'd like to see how others might do it.
 
 ### The bottom of the email
 
@@ -203,7 +203,7 @@ Send it to yourself. In MailerLite, that's **Send a test** on the page where you
 
 Two things to know. Test emails can land in spam even when the real one won't, because the tool [puts the word TEST in the subject line](https://www.mailerlite.com/help/everything-about-test-emails). And if you've got a lot in there, Gmail [cuts off emails over about 102 KB](https://mailerlite.com/help/why-gmail-clips-email-content), which can hide the unsubscribe link. That's code, not pictures. Two hundred words won't get anywhere near it.
 
-The last item on that list is the one people skip. Your own eyes slide right over the wrong date. Sandro's didn't: the first draft said September 15.
+The last item on that list is the one people skip. You've read your own draft too often to notice that September 14 says September 15, and a colleague will see it.
 
 ## Step 7. Send It, Then Book the Next One
 
@@ -219,7 +219,7 @@ Then leave it alone for a day. Everyone checks the numbers eleven times in the f
 
 Opens are in there too, but [Apple's Mail app counts some that never happened](https://mailchimp.com/help/apple-privacy-faq/), so don't build your mood on them.
 
-Claire gets six replies. Four are words people have always wondered about, so that's October to January written, more or less.
+Suppose six people reply, and four of them name an error they've always wondered about. That's October to January planned.
 
 And now, before you close the laptop, put the next one in the calendar with an alarm a week before. This is a proper part of step 7. The first issue runs on excitement. The second has to run on something else, and a date is the best substitute anyone's found.
 
@@ -228,7 +228,7 @@ And now, before you close the laptop, put the next one in the calendar with an a
 | When | What |
 |---|---|
 | Week 1 | Send issue 1. Reply to everybody |
-| Week 2 | Put the form where people already are: your website, your receipts, the end of your email signature |
+| Week 2 | Put the form where people already are: your website, your product, the end of your email signature |
 | Week 4 | Start issue 2 from something a reader said |
 | Week 5 | Send it, on the day you promised |
 | Month 3 | Send issue 3. Look at all three. Do more of whatever got replies |
@@ -239,9 +239,9 @@ To get past those first twenty people, see [how to build an email list](/blog/ho
 
 ## Creating a Newsletter With Claritia
 
-This is our own tool. You tell it what the issue's about, in the words you'd use to a friend, and the AI writes it in your voice and your colors, with a subject line and preview. You change what you like and approve it, and only then does it go out. It makes the form and the welcome email, and walks you through step 3 as well. There are also [112 email templates](/email-templates) you can start from.
+[Claritia](/platform/email) is an AI marketing platform. You tell it what the issue's about, in the words you'd use to a friend, and the AI writes it in your voice and your colors, with a subject line and preview. You change what you like and approve it, and only then does it go out. It makes the form and the welcome email, and walks you through step 3 as well. There are also [112 email templates](/email-templates) you can start from.
 
-The Free plan sends 500 emails a month, for one person, so one short newsletter to 34 people costs nothing. MailerLite or Kit will do just as nicely. Paid plans start at $59 a month, which is more than you need for that. It begins to make sense when the same person is also writing the social posts, the sign-up page and the emails for the January course.
+The Free plan sends 500 emails a month, for one person, so one short newsletter to 34 people costs nothing. MailerLite or Kit will do just as nicely. Paid plans start at $59 a month, which is more than you need for that. It begins to make sense when the same person is also writing the social posts, the sign-up page and the emails for the January workshop.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to write your first issue, with the form and the welcome email to go with it.
 

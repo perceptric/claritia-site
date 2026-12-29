@@ -26,7 +26,7 @@ Here are fifteen. They're all real, sent by real companies, and each has a link 
 | 4 | Casper | Abandoned cart | One product, one button |
 | 5 | Yellow Leaf Hammocks | Before a launch | Answering questions early |
 | 6 | Rose Anvil | Early access | Three numbered steps |
-| 7 | Little Jumbo | Event | A price and a reply |
+| 7 | Vimeo | Webinar | An offer for people who can't come |
 | 8 | CD Baby | Shipping notice | Effort where nobody expects it |
 | 9 | Grammarly | Weekly report | Making it about the reader |
 | 10 | charity: water | Follow-up | Showing where the money went |
@@ -52,13 +52,13 @@ Groove makes software for customer support. When someone signed up, they got a s
 
 **Worth copying:** the question, word for word if you like. You'll hear reasons you'd never have guessed. It only works if there's a person at the other end, so don't send it from a "no-reply" address.
 
-*A riding school might ask:* "What made you sign up today? One line's plenty. I read them all while the horses have breakfast."
+*A project planning app might ask:* "What made you sign up today? One line's plenty. I read them all before our Monday meeting."
 
 ### 3. Who Gives A Crap: say the odd thing out loud
 
 They sell toilet paper. The subject line was [*You're getting emails about toilet paper now*](https://emaillove.com/email-inspiration-from-who-gives-a-crap), and the preview text next to it said *How grown up of you.*
 
-**Worth copying:** they've noticed what you're thinking. If there's something slightly silly about being on your list, you can be the one who mentions it. It works for gutter cleaners, septic tanks and tax returns.
+**Worth copying:** they've noticed what you're thinking. If there's something slightly silly about being on your list, you can be the one who mentions it. It works for tax software, cookie banners and server backups.
 
 See how the two lines work together as well. The first sets it up and the second finishes it. Most people leave the preview text empty and get "View in browser".
 
@@ -88,17 +88,15 @@ Rose Anvil makes boots, and in October 2025 it was about to release a moccasin m
 
 **Worth copying:** the steps. When something sells out, people are nervous about doing it wrong. A time with a time zone, a link and a price take care of that.
 
-Six hours costs nothing to give. You could do it for the summer course dates, or the first strawberries.
+Six hours costs nothing to give. You could do it for the first places in a beta, or a small batch of a new gadget.
 
-### 7. Little Jumbo: one plain email, seventeen tickets
+### 7. Vimeo: come live, or get the recording
 
-This one's a restaurant with a wine dinner to fill. Five courses, $165 with tax and tip, not many seats. It sent one short email to 4,096 people and asked them to reply if they wanted to come.
+Vimeo sells video software, and this email invites training teams to a live session with questions at the end. The subject is [*Free demo: Scale your training program with video*](https://reallygoodemails.com/emails/vimeo-video-webinar-registration). It says what you'll see, names the two people from Vimeo who'll show it, and gives the start time in New York, California and the UK. Then it offers to send the recording to anyone who registers and can't be there.
 
-[According to the agency that wrote it](https://guestgetter.co/restaurant-email-marketing-case-study), 2,000 people opened it. Eleven bought by replying, and six more got in touch some other way after seeing it. That's 17 tickets and $2,805. The restaurant's Instagram posts reached 1,541 people in total.
+**Worth copying:** the recording. Many people who'd like to come are busy at that hour, and without another option they close the email. This way they still register, and you know who's interested in the subject.
 
-The agency also says it counts this as a failure, because the dinner didn't sell out and there should have been a second email. We'd like to see more write-ups like that.
-
-**Worth copying:** the reply. No booking page, no form. For a dinner with thirty chairs, "write back and I'll put you down" is easy for everybody. Then do what they didn't, and send another one to the people who haven't answered.
+The three start times are worth borrowing too, because nobody has to work out the time difference. If places are still free a few days before, send a second email to the people who haven't answered.
 
 ## Emails That Keep People Around
 
@@ -106,9 +104,9 @@ The agency also says it counts this as a failure, because the dinner didn't sell
 
 You've had the story. Here's the useful part of it: [he had about as much to work with as you do](https://sive.rs/cdbe). There was no design and no offer. It was one automatic email that every customer got, at the moment they were happiest with him, and he made it worth reading.
 
-**Worth copying:** look through the automatic emails your shop or booking system sends in your name. Read them as if you were a customer. There'll be one that says "Your transaction has been processed". Start with that.
+**Worth copying:** look through the automatic emails your store, app or billing system sends in your name. Read them as if you were a customer. There'll be one that says "Your transaction has been processed". Start with that.
 
-You don't need a jet. *A framing shop could write:* "It's wrapped, it's level, and Tom has stopped looking at it. You can pick it up any day before six."
+You don't need a jet. *A company that makes webcams could write:* "It's tested, it's packed, and Tom has stopped waving at it. It leaves us tomorrow before six."
 
 ### 9. Grammarly: the report about you
 
@@ -116,7 +114,7 @@ Grammarly checks your writing, and once a week it [emails you about it](https://
 
 **Worth copying:** the subject of the email is the reader. People will open nearly anything that has their own numbers in it.
 
-It sounds like something only software can do. But a gym knows how often someone came, a library knows how many books they took home, and a coffee shop with a loyalty card knows a frightening amount. Once a year is enough. "You had 61 coffees with us, and you were nice about the queue."
+Most software companies could send one. An invoicing app knows how many invoices someone sent, a help desk knows how many customers got an answer, and a screen recorder knows how many videos were watched. Once a year is enough. "You sent 61 invoices with us this year, and 58 were paid on time."
 
 ### 10. charity: water: what your $10 did
 
@@ -124,7 +122,7 @@ Somebody gave $10. Months later [they got an email](https://bloomerang.com/blog/
 
 **Worth copying:** going back. Plenty of businesses and charities say thank you on the day and are next heard from when they need something. This one had no reason to write except to tell you how it ended.
 
-If your customers paid for something that takes time, they'd like to know too. The builder can send a photo of the garden a year after, and the brewery can say what the crowdfunded tank is full of.
+If your customers paid for something that takes time, they'd like to know too. An analytics tool can show what it built from last year's feature requests, and a hardware startup can say how the crowdfunded prototype turned out.
 
 ### 11. Ugmonk: thanks, from the floor
 
@@ -152,13 +150,13 @@ Bloom & Wild delivers flowers in the UK, so Mother's Day is a very big week for 
 
 Other companies liked the idea, and more than 170 have since joined a group the company started for it.
 
-**Worth copying:** all of it, and at your size it's easy. You need one link, which puts a tag on the person, and then you leave that tag out when you send. Send it once, ahead of the season, and keep it short. Think about which day it is for your customers. For a baby shop, or a pet shop, it may not be Mother's Day.
+**Worth copying:** all of it, and at your size it's easy. You need one link, which puts a tag on the person, and then you leave that tag out when you send. Send it once, ahead of the season, and keep it short. Think about which day it is for your customers. For a photo storage app, it may be the "one year ago today" emails and not Mother's Day.
 
 ### 14. Front: "I'm the CEO, hello"
 
 Someone tried Front's software and drifted off. About six months later, an email came from Mathilde, the CEO. [It was just text](https://reallygoodemails.com/school/feedback-friday-baremetrics). She said who she was, offered to open the trial again for seven days, and added free training on setting it up.
 
-**Worth copying:** she didn't pretend they were old friends. Six months on, people have forgotten you, so tell them who you are. Then offer something that deals with the reason they left. For software, that's often that they never got round to setting it up. In your business it may be the price, or the parking.
+**Worth copying:** she didn't pretend they were old friends. Six months on, people have forgotten you, so tell them who you are. Then offer something that deals with the reason they left. For software, that's often that they never got round to setting it up. For your product it may be the price, or an integration that was missing.
 
 More of these are in our guide to [re-engagement emails](/blog/re-engagement-email).
 
@@ -178,7 +176,7 @@ Read them again without the names and a few things keep turning up.
 - **They came at a moment that made sense.** Just after you joined, three days before the launch, the week after the rush.
 - **Very few of them have a discount.** Graza's was four dollars.
 
-We'd be careful with one thing, though. You're looking at fifteen emails that people liked enough to write about. The same companies sent hundreds of others that nobody saved, and most of the results come from the companies or agencies themselves. Copy the idea, then see how your own list takes it.
+We'd be careful with one thing, though. You're looking at fifteen emails that people liked enough to write about. The same companies sent hundreds of others that nobody saved, and most of the results come from the companies themselves. Copy the idea, then see how your own list takes it.
 
 ## Which One Should You Copy First?
 
@@ -186,7 +184,7 @@ We'd be careful with one thing, though. You're looking at fifteen emails that pe
 |---|---|
 | New subscribers and no welcome email | Number 2. It's one question, and it's written |
 | An online shop | Number 8, then number 4 |
-| An event or a class to fill | Number 7, with a second email |
+| An event or a webinar to fill | Number 7, and offer the recording |
 | Something new coming out | Number 5, then number 6 |
 | A quiet list | Number 14 |
 | Something you should've said sorry for | Number 12. Today |
@@ -195,7 +193,7 @@ Then write it yourself, about something that happened to you. Our guide to [emai
 
 ## Making Yours With Claritia
 
-Claritia is our own marketing tool. You could tell it "write a shipping email that makes people smile, we make kites", and its AI will write two versions in your brand's voice. Tell it what's true about the kites and it'll do a better job. It can send the automatic ones as well, such as a welcome or a cart reminder for a Shopify store, once you've approved them. It has [112 email templates](/email-templates) if you'd rather begin with a layout.
+Claritia is an AI marketing platform for email, social posts and forms. You could tell it "write a shipping email that makes people smile, we make webcams", and its AI will write two versions in your brand's voice. Tell it what's true about the webcams and it'll do a better job. It can send the automatic ones as well, such as a welcome or a cart reminder for a Shopify store, once you've approved them. It has [112 email templates](/email-templates) if you'd rather begin with a layout.
 
 It won't come up with the jet. That was twenty minutes with a person who was enjoying himself, and we'd leave those twenty minutes to you.
 

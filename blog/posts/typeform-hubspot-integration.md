@@ -4,7 +4,7 @@ description: Set up the Typeform HubSpot integration step by step. See what it s
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Typeform has its own HubSpot integration. You connect it from your form's **Connect** panel, match each question to a HubSpot property, and every response then creates or updates a contact in your CRM. It can fill in a company and a deal too.
@@ -35,16 +35,16 @@ According to Typeform's integration page and its HubSpot listing, the app can:
 - **Update records you already have.** Contacts match on email and companies on their domain name. For deals, you pick the property that marks a match.
 - **Send older responses.** The listing says you can send all your data, including answers collected before you connected.
 
-The rest of this guide uses one illustrative example. You run a small translation agency, and Elena, who manages marketing for a skincare brand, fills in your quote form:
+The rest of this guide uses one illustrative example. Your company sells a support chatbot priced by the number of messages it answers, and Elena, who runs customer support at a payroll app, fills in your quote form:
 
 :::form
-title: Get a translation quote
+title: Get a chatbot quote
 text: Five questions, and we'll reply with a price.
 First name | Elena
 Work email | elena@example.com
-Your company website | skincare.example.com
-What should we call this project? | Spring product pages
-How many words need translating? | 12000
+Your company website | payroll.example.com
+What should we call this project? | Help center chat
+How many messages do you get a month? | 12000
 button: Get my quote
 :::
 
@@ -57,10 +57,10 @@ group: Contact
 First name | Elena
 Email | elena@example.com
 group: Company
-Company domain name | skincare.example.com
+Company domain name | payroll.example.com
 group: Deal
-Deal name | Spring product pages
-Word count | 12,000
+Deal name | Help center chat
+Monthly messages | 12,000
 pop: chat | Ready before you call | You know the project and its size
 :::
 
@@ -79,7 +79,7 @@ You need a Typeform account on any plan and a HubSpot account, which can be free
 
 We read the prices and response limits on [Typeform's pricing page](https://www.typeform.com/pricing/) on December 22, 2026. The last column comes from Typeform's pricing page and its HubSpot listing, read in November 2026.
 
-Choose your plan by responses. Ten a month is enough to test the connection. If the translation agency gets 60 quote requests a month, it needs Basic, which costs $336 a year at $28 a month. Our [Typeform pricing guide](/blog/typeform-pricing) covers each plan in detail.
+Choose your plan by responses. Ten a month is enough to test the connection. If the chatbot company gets 60 quote requests a month, it needs Basic, which costs $336 a year at $28 a month. Our [Typeform pricing guide](/blog/typeform-pricing) covers each plan in detail.
 
 On the HubSpot side, the listing shows every feature of the Typeform app as available with HubSpot Free. Have these ready before you start:
 
@@ -96,7 +96,7 @@ Budget for the last item before you commit. The integration is free, but Marketi
 
 List each question next to the HubSpot property it should fill, and note which record the property belongs to. This takes a few minutes and saves you from stopping halfway through the mapping to create a missing property.
 
-The translation agency's plan looks like this:
+The plan for the chatbot quote form looks like this:
 
 | Typeform question | HubSpot record | HubSpot property |
 |---|---|---|
@@ -104,7 +104,7 @@ The translation agency's plan looks like this:
 | Work email | Contact | Email |
 | Your company website | Company | Company domain name |
 | What should we call this project? | Deal | Deal name |
-| How many words need translating? | Deal | Word count (custom, a number) |
+| How many messages do you get a month? | Deal | Monthly messages (custom, a number) |
 | Hidden field: UTM source | Contact | Lead source tag (custom, single-line text) |
 
 Two of these are custom, so create them now:
@@ -141,7 +141,7 @@ Three rules keep the data clean:
 - **Map hidden fields too.** A UTM source shows which ad or post brought the lead.
 - **Treat gray properties as a warning.** Gray means the question type doesn't fit that kind of property, so choose another property or change the question.
 
-The type of question matters as much as the property. If the agency asks for the word count in a long text box, people write "about 12,000, maybe more," which HubSpot can't store as a number. These pairs work, based on [HubSpot's list of field types](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot):
+The type of question matters as much as the property. If the quote form asks for the number of messages in a long text box, people write "about 12,000, maybe more," which HubSpot can't store as a number. These pairs work, based on [HubSpot's list of field types](https://knowledge.hubspot.com/properties/property-field-types-in-hubspot):
 
 :::board
 title: Question types and the properties that suit them
@@ -151,7 +151,7 @@ An amount | +Number | Multi-line text
 One choice from a list | +Dropdown select | Date picker
 Several choices | +Multiple checkboxes | Radio select
 A deadline | +Date picker | Single-line text
-pop: list | Word count is a number | So you can sort deals by size
+pop: list | Monthly messages is a number | So you can sort deals by size
 :::
 
 ## Step 4: Match Typeform answers to HubSpot records
@@ -169,10 +169,10 @@ left: Email isn't mapped
 right: Email is mapped
 HubSpot has two Elenas | HubSpot has one Elena
 Each contact holds half the history | Her new answers join the old ones
-You ask what she needed last time | You ask how the spring pages worked out
+You ask what she needed last time | You ask how the help center chat is going
 :::
 
-Deals need a value that's different for each piece of work. The agency asks for a project name and matches on it, so "Spring product pages" and "Holiday campaign" become two deals. If every deal were named "Website lead," each new response would match the same one.
+Deals need a value that's different for each piece of work. The example form asks for a project name and matches on it, so "Help center chat" and "In-app chat" become two deals. If every deal were named "Website lead," each new response would match the same one.
 
 ## Step 5: Test the Typeform HubSpot integration
 
@@ -183,7 +183,7 @@ title: Two test responses, checked in HubSpot
 columns: Check | Test 1 | Test 2
 Contacts with the test email | 1 | +Still 1
 Deals with the test name | 1 | +Still 1
-Word count on the deal | 1,000 | +2,000
+Monthly messages on the deal | 1,000 | +2,000
 Company record | +Created | +Not doubled
 pop: search | Two contacts here? | Go back and map the email question
 :::
@@ -209,7 +209,7 @@ The integration is reliable at moving answers. Its limits are about what happens
 - **It can't map every question.** Properties that don't fit a question type are grayed out.
 - **It stops at your response limit.** At 100%, Typeform makes your forms private until the next month or an upgrade, so no new leads reach HubSpot.
 
-For the translation agency, the second point costs the most. Elena's details reach HubSpot right away, and then nothing happens until a person acts:
+For a sales team, the second point costs the most. Elena's details reach HubSpot right away, and then nothing happens until a person acts:
 
 :::board
 title: After Elena submits the form
@@ -247,7 +247,7 @@ Fix the mapping first, so no new duplicates arrive while you clean up. Then open
 
 People skipped those questions. Typeform's HubSpot listing suggests making the key ones required.
 
-Limit that to the answers you can't work without, because each required question gives someone another reason to leave. For the agency, those are the email and the word count.
+Limit that to the answers you can't work without, because each required question gives someone another reason to leave. On the chatbot quote form, those are the email and the number of messages.
 
 ### 4. A question won't map
 
@@ -263,7 +263,7 @@ Answers from before you connected may not be in HubSpot yet. Typeform's HubSpot 
 
 ## Claritia as an alternative to the Typeform HubSpot integration
 
-[Claritia](/) is an agentic marketing platform for forms, follow-up emails, social posts and campaigns. It's our product. It suits you if the reply is the missing step, because the form answer can start an email and send the contact to HubSpot at the same time.
+[Claritia](/) is an AI marketing platform for forms, follow-up emails, social posts and campaigns. It suits you if the reply is the missing step, because the form answer can start an email and send the contact to HubSpot at the same time.
 
 You describe the form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before they're switched on.
 
@@ -288,11 +288,11 @@ mail | Elena gets your email | The one you approved last week
 The email can be short. This one sets a deadline and asks one useful question:
 
 :::email
-from: Your translation agency
-subject: Your quote for Spring product pages
-Hi Elena, thanks for telling us about your project. We'll send a price for 12,000 words by noon tomorrow.
-Which languages do you need? Reply with a list and we'll include each one in the quote.
-pop: pen | Filled in from her answers | Name, project and word count
+from: Your chatbot company
+subject: Your quote for Help center chat
+Hi Elena, thanks for telling us about your project. We'll send a price for 12,000 messages a month by noon tomorrow.
+Which languages do your customers write in? Reply with a list and we'll include each one in the quote.
+pop: pen | Filled in from her answers | Name, project and message count
 :::
 
 The setup steps are on our [Typeform integration page](/integrations/typeform).
@@ -322,7 +322,7 @@ You can compare the rest on our [pricing page](/pricing).
 
 Typeform's own app is the better choice in some cases:
 
-- **You work from deals.** Claritia's HubSpot connection writes contacts, while Typeform's can also fill companies and deals. That includes the translation agency, which could keep Typeform's app for deals and add Claritia for the reply.
+- **You work from deals.** Claritia's HubSpot connection writes contacts, while Typeform's can also fill companies and deals. In the chatbot example, you could keep Typeform's app for deals and add Claritia for the reply.
 - **You rely on Zapier or Make.** Claritia is newer, with a smaller marketplace, and its apps for those two aren't listed yet.
 - **You want people to book a call in the form.** Claritia has no built-in meeting booking, so you'd link to a scheduling tool.
 

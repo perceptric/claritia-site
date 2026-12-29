@@ -37,13 +37,13 @@ Save it with today's date in the name and don't touch it again. Make a copy and 
 
 ## What's in the File
 
-Every person is a row, and everything Brevo knows about them is a column. We've made up a planetarium with a newsletter to show you. Your headings will be different, so look for the meaning and not the exact words.
+Every person is a row, and everything Brevo knows about them is a column. We've made up a maps API company with a newsletter to show you. Your headings will be different, so look for the meaning and not the exact words.
 
 | EMAIL | FIRSTNAME | LISTS | EMAIL_STATUS | SMS_STATUS |
 |---|---|---|---|---|
-| ana@example.com | Ana | Newsletter, Star club | subscribed | none |
+| ana@example.com | Ana | Newsletter, Beta testers | subscribed | none |
 | ben@example.com | Ben | Newsletter | unsubscribed | none |
-| chloe@example.com | Chloé | School visits | hard bounce | none |
+| chloe@example.com | Chloé | Webinar sign-ups | hard bounce | none |
 | dev@example.com | Dev | Newsletter | subscribed | unsubscribed |
 | eve@example.com | Eve | Newsletter | spam complaint | none |
 
@@ -70,7 +70,7 @@ The last two are where people start bargaining. It's 200 names, surely some of t
 
 The do-not-email file only needs one column, the address. The other one should keep names, lists and whatever else you use.
 
-**Then add it up.** Cutting and pasting rows is how people go missing. The planetarium's export has 6,240 rows, and after sorting it has:
+**Then add it up.** Cutting and pasting rows is how people go missing. The maps company's export has 6,240 rows, and after sorting it has:
 
 | Group | Rows | File |
 |---|---|---|
@@ -103,7 +103,7 @@ cal | Go back to Brevo weekly | For at least 30 days
 
 Look for something called a block list or a suppression list. It's different from leaving those people out. When an address is blocked, the tool refuses to email it even if somebody adds it again. That's what you want, because next spring somebody will find an old spreadsheet and upload it to be helpful.
 
-In Claritia, which is our own product, you'd do this:
+In Claritia, you'd do this:
 
 1. Open **Audiences**, then **Blocked addresses**.
 2. Choose **Block addresses** and paste in the column from your do-not-email file. Commas, spaces or new lines between them are all fine.
@@ -113,7 +113,7 @@ In Claritia, which is our own product, you'd do this:
 
 That box is for everybody in the file at once. If you've split it properly you can tick it with a clear conscience.
 
-Know this before step 2, though: a blocked address gets nothing from Claritia, and that includes receipts and order updates. Somebody can be tired of your newsletter and still buy tickets. If you're planning to send receipts from Claritia too, think about those people first.
+Know this before step 2, though: a blocked address gets nothing from Claritia, and that includes receipts and password resets. Somebody can be tired of your newsletter and still pay for your product every month. If you're planning to send receipts from Claritia too, think about those people first.
 
 ### Try to email someone you've blocked
 
@@ -161,9 +161,9 @@ Whichever it is, save these first: the untouched export, your last list of opt-o
 
 ## Is Claritia a Good Place to Move To?
 
-If you mostly send newsletters and Brevo does that fine, stay where you are. Both of us charge by the email. Brevo's Standard plan starts at [$18 a month for 5,000](https://www.brevo.com/pricing/), read on December 22, 2026, and our Growth plan is $59 for 10,000.
+If you mostly send newsletters and Brevo does that fine, stay where you are. Both tools charge by the email. Brevo's Standard plan starts at [$18 a month for 5,000](https://www.brevo.com/pricing/), read on December 22, 2026, and Claritia's Growth plan is $59 for 10,000.
 
-People move to [Claritia](/platform/email) for the work around the email. The planetarium has a meteor night coming up. That's a newsletter, a few posts and a sign-up form, made by one person in three different places. In Claritia you describe the night once and get all of it as drafts, and nothing goes out until you approve it.
+People move to [Claritia](/platform/email) for the work around the email. Say the maps company has a webinar on its new routing API coming up. That's a newsletter, a few posts and a sign-up form, made by one person in three different places. In Claritia you describe the webinar once and get all of it as drafts, and nothing goes out until you approve it.
 
 ![An email being written in Claritia, with the request on the left and the design on the right](/assets/blog/ui/ui-email-write.webp)
 
@@ -191,7 +191,7 @@ It doesn't start by itself. Look at the bell icon for a notification. A long lis
 
 ### Can I ask unsubscribed people if they'd like to come back?
 
-Not by email, since that's the thing they said no to. A sign-up form on your website or a card at the till is fine, because then they come to you.
+Not by email, since that's the thing they said no to. A sign-up form on your website or a link inside your app is fine, because then they come to you.
 
 ### Do my automations export too?
 

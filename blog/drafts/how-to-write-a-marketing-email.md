@@ -10,17 +10,17 @@ date: 2027-09-08
 Here's the first draft of a marketing email.
 
 :::email
-from: Low Tide Fossil Walks
-subject: Exciting Autumn News From Low Tide Fossil Walks!
+from: Site Speed Co.
+subject: Exciting Autumn News From Site Speed Co.!
 Dear Valued Customer,
-We hope this email finds you well! We are thrilled to announce that our highly anticipated autumn season is now open for bookings. As a family-run business with over 12 years of experience, we pride ourselves on delivering unforgettable coastal experiences for all ages and abilities.
-This season we are offering a range of walks, private group bookings, gift vouchers and school visits. We also have a new website! Don't miss out on this fantastic opportunity to discover the wonders of our coastline.
+We hope this email finds you well! We are thrilled to announce that our highly anticipated autumn program is now open for registration. As a founder-led company with over 12 years of experience, we pride ourselves on delivering unparalleled performance insights for businesses of all sizes.
+This season we are offering a range of live workshops, private audits, annual plans and agency partnerships. We also have a new website! Don't miss out on this fantastic opportunity to discover the power of speed.
 button: Learn More
 :::
 
 There's nothing wrong with the grammar. Everything in it is true. And if it turned up in your inbox you'd delete it before you got to the comma after *Customer*.
 
-Nell wrote it, and Nell isn't like that at all. She takes people along a beach under a crumbling cliff and shows them how to find things that died 180 million years ago. She's made up, along with her husband Arun and the 900 people on their list, but you'd like her. On the beach she'd never say "unforgettable coastal experiences". Give her an empty email, though, and out it comes. It happens to nearly everybody.
+We made it up, along with the company, but you've met its type. It sells a tool that shows which parts of a website are slow. Nell, who founded it, would never say "unparalleled performance insights" to a customer on a call. Give her an empty email and 900 people to send it to, though, and out it comes. It happens to nearly everybody.
 
 So let's fix it. We'll take this one email through four drafts, and you can do the same to yours on the way.
 
@@ -39,7 +39,7 @@ check | Read it aloud and test | 10 minutes
 
 ## Before the Draft: Four Lines
 
-Most bad emails were in trouble before anyone wrote a word. Nell's was, because she sat down to "send something about autumn". So the email has the walks in it, and the vouchers, and the schools, and the website, and there's no way for a reader to know which of those is for them.
+Most bad emails were in trouble before anyone wrote a word. This one was, because Nell sat down to "send something about autumn". So the email has the workshops in it, and the audits, and the annual plans, and the website, and there's no way for a reader to know which of those is for them.
 
 Answer these four first, on paper if you can:
 
@@ -50,84 +50,84 @@ Answer these four first, on paper if you can:
 **Why now?** [a date, a season, a number of places, or "no reason", in which case think again]
 :::
 
-Here are Nell's, after some thought:
+Here are the four lines for this email, after some thought:
 
-- **Who:** people who've been on a summer walk with us once.
-- **Do:** book the walk on Saturday, October 9.
-- **Why:** you find much more in autumn, because storms bring down fresh bits of cliff.
-- **Now:** there are 24 places, and the first big storm was last week.
+- **Who:** people who came to one of our summer webinars.
+- **Do:** book the live workshop on Thursday, October 7, where we look at everyone's slowest page together.
+- **Why:** you find much more in autumn, because every banner and pop-up for the holidays has just been added, and there's still time to fix them before Black Friday.
+- **Now:** there are 24 places, and the first holiday banners went live last week.
 
-Look at the third one. It's the most interesting thing about her whole business, and in the first draft it isn't there. When you ask people why they left out the best part, they usually say "oh, everyone knows that". Nobody knows that.
+Look at the third one. It's the most interesting thing the company knows, and in the first draft it isn't there. When you ask people why they left out the best part, they usually say "oh, everyone knows that". Nobody knows that.
 
-The vouchers and schools aren't gone forever. They each get their own email some other day. The new website doesn't get one. Nobody has ever booked a walk because of a new website.
+The audits and annual plans aren't gone forever. They each get their own email some other day. The new website doesn't get one. Nobody has ever booked a workshop because of a new website.
 
 ## Draft 2: Say It Like You'd Say It
 
-Now write it as if a customer from the summer has just walked past and asked how things are going. Don't stop to fix anything. If you can't get started, say it into your phone and type up what comes out.
+Now write it as if a customer from the summer has just joined a call early and asked how things are going. Don't stop to fix anything. If you can't get started, say it into your phone and type up what comes out.
 
 :::copy Draft 2
 Hi Dana,
 
-I hope you had a nice summer. It's been busy here, we had lots of families in August and the weather was mostly kind to us. Now it's getting quieter and I wanted to tell you about the autumn walks, because honestly they're my favorite. A lot of people think fossil hunting is a summer thing but actually autumn is much better. The storms knock down bits of the cliff, and what falls down is new, nobody's looked through it yet. We had the first proper storm last week and Arun went down the morning after and found an ammonite the size of a dinner plate just lying there. In summer thousands of people have been over the beach before you.
+I hope you had a nice summer. It's been busy here, we had lots of new sign-ups in August and the servers were mostly kind to us. Now it's getting quieter and I wanted to tell you about the autumn workshop, because honestly it's my favorite. A lot of people think you should check your site's speed after the holidays but actually autumn is much better. Everybody's adding banners and pop-ups for Black Friday, and what gets added is new, nobody's checked it yet. The first ones went live last week and Arun looked at an online store the morning after and found a photo of a stapler that was 41 MB, just sitting there on the checkout page. In January you find these things too, but by then the customers have left.
 
-We've got a walk on Saturday October 9 at 10am and there are 24 places. It's $18 for adults and $9 for kids. You'll need boots and a warm coat, we've got hammers and goggles you can borrow. It takes about two and a half hours. There's a café at the end which does good soup.
+We've got a live workshop on Thursday October 7 at 10am Eastern and there are 24 places. It's $18, or $9 if you're on a paid plan. You'll need the address of your slowest page and someone who can edit it, we've got the testing tools and you don't need an account. It takes about two and a half hours. The slowest page wins a mug.
 
 Let me know if you want to come!
 
 Nell
 :::
 
-It rambles, and it's already ten times better than the first. A person wrote it. There's a dinner plate in it.
+It rambles, and it's already ten times better than the first. A person wrote it. There's a stapler in it.
 
-Notice what happened to the words. "Highly anticipated autumn season" has turned into "autumn is much better". "Unforgettable coastal experiences" is now an ammonite just lying there. She didn't look for better adjectives. She said what happened, and the adjectives had nothing left to do.
+Notice what happened to the words. "Highly anticipated autumn program" has turned into "autumn is much better". "Unparalleled performance insights" is now a 41 MB stapler sitting on a checkout page. She didn't look for better adjectives. She said what happened, and the adjectives had nothing left to do.
 
 If your second draft still sounds like the first, this may help:
 
 | If you've written | Ask yourself | You might end up with |
 |---|---|---|
-| High-quality service | What did we do last week that was good? | We went back on Sunday because the tap still dripped |
-| A wide range of products | Which one would I give a friend? | Start with the small one. It does everything the big one does, slower |
-| We are passionate about coffee | What do we do that a sane person wouldn't? | We've driven four hours for a bag of beans |
-| Don't miss out | What happens if they do? | The next course is in March |
-| We're excited to announce | What is it? | You can bring the dog now |
+| High-quality service | What did we do last week that was good? | We stayed on the call until nine because the import was still wrong |
+| A wide range of products | Which one would I give a friend? | Start with the small plan. It does everything the big one does, for fewer people |
+| We are passionate about security | What do we do that a sane person wouldn't? | We pay strangers to try to break in every month |
+| Don't miss out | What happens if they do? | The next workshop is in March |
+| We're excited to announce | What is it? | You can log in with your fingerprint now |
 
 ## Draft 3: Cut It, and Move the Good Part Up
 
-Read draft 2 and put a mark next to the first line that made you want to go on. For most people it's Arun and the ammonite, and it's in the middle of the first paragraph, after the weather and the families in August.
+Read draft 2 and put a mark next to the first line that made you want to go on. For most people it's Arun and the stapler, and it's near the end of the first paragraph, after the servers and the sign-ups in August.
 
 That's normal. The first few lines of a draft are you warming up. Your reader wasn't there for the warm-up and doesn't need it. **Find the interesting line, move it to the top, and delete whatever was in front of it.**
 
 Then go through the rest with one question: *would this help Dana decide?*
 
 - *I hope you had a nice summer.* No.
-- *We had lots of families in August.* No.
-- *Honestly they're my favorite.* It's nice, but the plate says it better.
-- *What falls down is new, nobody's looked through it yet.* Yes. That's the reason to come.
-- *$18 for adults, $9 for kids.* Yes. She'd wonder.
-- *Boots and a warm coat.* Yes, but it can be shorter. The rest can wait for the email she gets after booking.
-- *There's a café with good soup.* It isn't needed. Keep it. It's October, and it might be the thing that decides it.
+- *We had lots of new sign-ups in August.* No.
+- *Honestly it's my favorite.* It's nice, but the stapler says it better.
+- *What gets added is new, nobody's checked it yet.* Yes. That's the reason to come.
+- *$18, or $9 if you're on a paid plan.* Yes. She'd wonder.
+- *The address of your slowest page and someone who can edit it.* Yes, but it can be shorter. The rest can wait for the email she gets after booking.
+- *The slowest page wins a mug.* It isn't needed. Keep it. Everybody secretly wants to know if they'd win.
 
-That last one matters. If you cut everything that isn't strictly necessary, you get a parking notice. Leave one thing in because you like it.
+That last one matters. If you cut everything that isn't strictly necessary, you get a terms of service update. Leave one thing in because you like it.
 
 :::copy Draft 3
 Hi Dana,
 
-The morning after last week's storm, Arun walked down to the beach and found an ammonite the size of a dinner plate. It was just lying there.
+The morning after an online store put up its first Black Friday banner, Arun opened the checkout page and found a photo of a stapler that weighed 41 MB. On the screen it was the size of a stamp.
 
-This is what happens in autumn. Storms bring down pieces of the cliff, and what's in them hasn't been seen by anyone for 180 million years. In summer, a few thousand people have been over the beach before you. In October, you could be the first.
+This is what happens in autumn. Everyone adds banners and pop-ups for the holidays, and most of them haven't been looked at by anyone since the day they went up. In January you'll find them too, but the customers will have gone. In October, there's still time.
 
-Our next walk is on **Saturday, October 9 at 10 a.m.** It takes two and a half hours, and it's $18, or $9 for children. We'll lend you a hammer and goggles. Bring boots, a warm coat, and some change for the soup at the end.
+Our next live workshop is on **Thursday, October 7 at 10 a.m. Eastern.** It takes two and a half hours, and it's $18, or $9 if you're on a paid plan. We'll bring the testing tools. Bring the address of your slowest page. The slowest one wins a mug.
 
 There are 24 places.
 
 Nell
 :::
 
-188 words have become 126, and you wouldn't miss any that went. The paragraphs are shorter, so it reads easily on a phone. The date's in bold, because it's the one thing people will come back to look for.
+230 words have become 142, and you wouldn't miss any that went. The paragraphs are shorter, so it reads easily on a phone. The date's in bold, because it's the one thing people will come back to look for.
 
 ### Is it all right to be this short?
 
-Yes, and it can be long too, if every line earns it. A mattress needs more explaining than a walk. What people can't stand is having to dig. If you're not sure, send the short one and see what they ask you. Then you'll know what was missing.
+Yes, and it can be long too, if every line earns it. A payroll system needs more explaining than a morning online. What people can't stand is having to dig. If you're not sure, send the short one and see what they ask you. Then you'll know what was missing.
 
 ## The Button
 
@@ -135,56 +135,56 @@ The first draft had *Learn More*. About what? Which of the five things? When the
 
 - **Learn More** (homework)
 - **Book Now** (fine, a bit of a shove)
-- **Book a place on October 9** (you know exactly what you'll get)
+- **Book a place on October 7** (you know exactly what you'll get)
 
-Use one button, and send it straight to the page where people can do the thing. That's the booking page for October 9 and not the homepage. Every extra page loses somebody.
+Use one button, and send it straight to the page where people can do the thing. That's the booking page for October 7 and not the homepage. Every extra page loses somebody.
 
 Why a button and not only a link? Campaign Monitor tested it in its own emails and got [28% more clicks from a button](https://www.campaignmonitor.com/email/use-buttons-in-email-campaigns/) than from the same words as a text link. That was in 2014 and on their own list, so don't expect the same number. It does make sense, though. People skim, and a button is easy to see. If you like, you can have the same link once in the text as well.
 
 ## The Subject Line, Last
 
-Nell's first one was *Exciting Autumn News From Low Tide Fossil Walks!* If you see it on a phone, the end's cut off, and what's left is "exciting autumn news", which is a phrase that has never once been followed by any.
+The first one was *Exciting Autumn News From Site Speed Co.!* If you see it on a phone, the end's cut off, and what's left is "exciting autumn news", which is a phrase that has never once been followed by any.
 
-She writes five, quickly, and doesn't judge them until she's finished:
+Write five, quickly, and don't judge them until you've finished:
 
-1. *Autumn fossil walks now booking*
-2. *Why October is the best month for fossils*
-3. *Arun found this the morning after the storm*
-4. *The size of a dinner plate*
-5. *24 places on October 9*
+1. *Autumn speed workshops now booking*
+2. *Why October is the best month to test your site*
+3. *Arun found this on a checkout page*
+4. *A 41 MB stapler*
+5. *24 places on October 7*
 
 The first is a leaflet. The second's good, and would suit a newsletter. The fifth tells you there's a limit before you know why you'd care. It's between three and four.
 
-She takes number 4, because you can't help wondering what is. Then she uses the preview text, the gray line that comes after it, to stop it being a trick: *It fell out of the cliff last week. There are more in there.*
+Number 4 wins, because you can't help wondering what that is. Then the preview text, the gray line that comes after it, stops it being a trick: *It was on a store's checkout page. Yours might have one too.*
 
-A subject line can be curious as long as the first sentence pays it off. If you have to scroll to find out what was the size of a dinner plate, that's cheating. There are [120 more examples here](/blog/email-subject-lines) when you get stuck.
+A subject line can be curious as long as the first sentence pays it off. If you have to scroll to find out about the stapler, that's cheating. There are [120 more examples here](/blog/email-subject-lines) when you get stuck.
 
 ## Draft 4: Read It Aloud
 
-Out loud, properly, at the speed you'd talk. You'll trip over something. Nell trips over "hasn't been seen by anyone for 180 million years", because of course it hasn't been, there wasn't anyone. She changes it.
+Out loud, properly, at the speed you'd talk. You'll trip over something. Here it's "haven't been looked at by anyone since the day they went up", because of course they have. Thousands of shoppers looked at them, slowly. What nobody did was check them, so that's what it should say.
 
-She also asks Arun to read it and tell her what he'd do next. He says, "Can I bring my nephew, he's five?" So that goes in. One person who hasn't seen the drafts will find the hole you can't.
+Then ask a colleague to read it and tell you what they'd do next. Here, somebody in sales asked, "Do I have to know how to code?" So the answer goes in. One person who hasn't seen the drafts will find the hole you can't.
 
-Here's the one she sends:
+Here's the one that goes out:
 
 :::email
-from: Nell at Low Tide Fossil Walks
-subject: The size of a dinner plate
+from: Nell at Site Speed Co.
+subject: A 41 MB stapler
 Hi Dana,
-The morning after last week's storm, Arun walked down to the beach and found an ammonite the size of a dinner plate. It was just lying there.
-This is what happens in autumn. Storms bring down pieces of the cliff, and with them things that have been in there for 180 million years. In summer, a few thousand people have been over the beach before you. In October, you could be the first to look.
-Our next walk is on Saturday, October 9 at 10 a.m. It takes two and a half hours, and it's $18, or $9 for children (six and up, please, the rocks are slippery). We'll lend you a hammer and goggles. Bring boots, a warm coat, and some change for the soup at the end.
+The morning after an online store put up its first Black Friday banner, Arun opened the checkout page and found a photo of a stapler that weighed 41 MB. On the screen it was the size of a stamp.
+This is what happens in autumn. Everyone adds banners and pop-ups for the holidays, and nobody checks what they weigh. In January you'll find them too, but the customers will have gone. In October, there's still time.
+Our next live workshop is on Thursday, October 7 at 10 a.m. Eastern. It takes two and a half hours, and it's $18, or $9 if you're on a paid plan. We'll bring the testing tools, and you don't need to know how to code. Bring the address of your slowest page. The slowest one wins a mug.
 There are 24 places.
 Nell
-P.S. Did you find something in the summer and never work out what it was? Send me a photo. I'll tell you.
-button: Book a place on October 9
+P.S. Is there a page on your site that's always felt slow, and nobody knows why? Send me the address. I'll tell you.
+button: Book a place on October 7
 :::
 
 Go back up and look at the first one again.
 
-The two are for the same walks on the same beach. This one has a photo of the ammonite at the top as well, in Arun's hand so you can see how big it is. You can take a picture like that with your phone, and it'll do more than anything bought from a photo library.
+The two are for the same workshop from the same company. This one has a screenshot of the checkout page at the top as well, with the stapler circled so you can see how small it is. You can take a picture like that in a few seconds, and it'll do more than anything bought from a photo library.
 
-The P.S. isn't there to sell. It gives people who can't come on the 9th a reason to write back, and people who write back tend to remember you.
+The P.S. isn't there to sell. It gives people who can't come on the 7th a reason to write back, and people who write back tend to remember you.
 
 ## Before You Send It
 
@@ -193,7 +193,7 @@ The P.S. isn't there to sell. It gives people who can't come on the 9th a reason
 - The button goes to the right page. You've pressed it, on a phone
 - It still makes sense if the first name is missing
 - The preview text is one you wrote
-- You've picked who gets it: only people who came in the summer
+- You've picked who gets it: only people who came to a summer webinar
 - The people who've already booked are left out
 - Your postal address and an unsubscribe link are at the bottom
 - Someone will be reading the replies
@@ -205,13 +205,13 @@ Then send it on a morning when you're around, and leave it alone.
 
 ### A few days later
 
-Look at bookings first. Nell had 24 places to fill, so she knows exactly how it went. Then clicks: across all its users, Mailchimp sees [about 2.62% of people click](https://mailchimp.com/resources/email-marketing-benchmarks/), which on a list of 900 would be around 24. If a lot of people clicked and few booked, the trouble is on the booking page. If hardly anyone clicked, it's the email or the offer.
+Look at bookings first. With 24 places to fill, you know exactly how it went. Then clicks: across all its users, Mailchimp sees [about 2.62% of people click](https://mailchimp.com/resources/email-marketing-benchmarks/), which on a list of 900 would be around 24. If a lot of people clicked and few booked, the trouble is on the booking page. If hardly anyone clicked, it's the email or the offer.
 
-If there are still places a week later, write again, to the ones who didn't book. Don't send the same email with "Reminder:" in front. Tell them something else. The soup, perhaps.
+If there are still places a week later, write again, to the ones who didn't book. Don't send the same email with "Reminder:" in front. Tell them something else. The mug, perhaps.
 
 ## The Template
 
-Here's the shape of the final draft, with the fossils taken out.
+Here's the shape of the final draft, with the stapler taken out.
 
 :::copy A marketing email about one thing
 **Subject:** [the most interesting detail in the email, in under 40 characters]
@@ -234,21 +234,21 @@ Hi [first name],
 P.S. [Something for people who aren't buying today.]
 :::
 
-It suits plenty of things besides walks. Two quick ones, both made up:
+It suits plenty of things besides a live workshop. Two quick ones, both made up:
 
-**A man who tunes chainsaws:** *Eleven chainsaws came in last week, and nine of them only needed a clean filter. Here's how to check yours in two minutes. If it still won't start, bring it in before the 20th and you'll have it back for firewood season.* Button: *See how to check the filter*.
+**A video meeting app:** *Eleven people wrote to us about an echo last week, and nine of them only had the meeting open in two tabs. Here's how to check yours in two minutes. If it's still there, reply before the 20th and we'll look at your setup before your next all-hands.* Button: *See how to stop the echo*.
 
-**A bookkeeper who works with cafés:** *One of my cafés found out in August that it had been paying for two milk deliveries and getting one. It had been going on since March. I've made a one-page list of the six bills worth checking.* Button: *Get the list*.
+**An expenses tool:** *One of our customers found out in August that it had been paying for the same design app twice. It had been going on since March. We've made a one-page list of the six subscriptions worth checking.* Button: *Get the list*.
 
 Same shape. Something happened, here's why you'd care, here's what to do.
 
 ## Can AI Write It for You?
 
-It can write draft 2 in a few seconds, and it's good at cutting. It can also produce the very first draft on this page, by the yard, if you ask it for "a marketing email about our autumn season". It only knows what you tell it, and it's never met Arun.
+It can write draft 2 in a few seconds, and it's good at cutting. It can also produce the very first draft on this page, by the yard, if you ask it for "a marketing email about our autumn program". It only knows what you tell it, and nobody's told it about the stapler.
 
-So give it your four lines and the thing that happened. That makes all the difference. With Claritia, which is ours, you could type:
+So give it your four lines and the thing that happened. That makes all the difference. With Claritia, an AI marketing platform that writes and sends email, you could type:
 
-*"Write to people who came on a summer walk. Get them to book October 9, 10 a.m., 24 places, $18 and $9. The morning after the storm Arun found an ammonite the size of a dinner plate. Autumn's better because the storms bring down fresh cliff. Short, no hype."*
+*"Write to people who came to a summer webinar. Get them to book the live workshop on October 7, 10 a.m. Eastern, 24 places, $18, or $9 on a paid plan. Arun found a 41 MB photo of a stapler on a store's checkout page. Autumn's better because the holiday banners are new and there's time to fix them. Short, no hype."*
 
 You get two versions in your brand's voice with a subject line and a preview for each, and you can ask for changes in plain words. It doesn't send anything until you've approved it. Then do draft 4 yourself. Reading it aloud is still your job.
 
@@ -258,7 +258,7 @@ If you'd like to compare a few tools first, we've looked at the [best AI email w
 
 ## Conclusion
 
-It's the same email all the way through. The storm and the ammonite were there before Nell typed *Dear Valued Customer*. She just thought they weren't what an email was supposed to sound like.
+It's the same email all the way through. The stapler was there before anyone typed *Dear Valued Customer*. It just didn't seem like what an email was supposed to sound like.
 
 So when yours comes out stiff, don't polish it. Ask yourself what happened lately that you'd tell a friend, and start there.
 
@@ -278,7 +278,7 @@ One main button, and perhaps the same link again in the text. Newsletters can ha
 
 ### What's the difference between a marketing email and a newsletter?
 
-A newsletter comes regularly and is worth reading by itself. A marketing email usually has one job, such as filling a walk or selling a coat, and goes out when there's a reason. We cover the regular kind in [how to create a newsletter](/blog/how-to-create-a-newsletter).
+A newsletter comes regularly and is worth reading by itself. A marketing email usually has one job, such as filling a webinar or announcing a feature, and goes out when there's a reason. We cover the regular kind in [how to create a newsletter](/blog/how-to-create-a-newsletter).
 
 ### Should a marketing email have pictures?
 

@@ -60,7 +60,7 @@ Prices come from each company's pricing page, read on December 22, 2026 (Clariti
 - **Pricing:** Free for one person; paid plans at $59, $199 and $499 a month; 14-day trial of Pro
 - **What stands out:** the social posts that lead people to the page are part of the same plan
 
-[Claritia](/platform/forms) is an AI marketing platform that covers campaigns, email, social posts, and forms with landing pages. You type in what you're promoting, for example "fill the sunrise paddle on June 12," and it drafts the page, the form and the email people get after they sign up. The drafts use the colors, fonts and tone it picked up from your website.
+[Claritia](/platform/forms) is an AI marketing platform that covers campaigns, email, social posts, and forms with landing pages. You type in what you're promoting, for example "fill the beginner workshop on June 10," and it drafts the page, the form and the email people get after they sign up. The drafts use the colors, fonts and tone it picked up from your website.
 
 It can also write posts for Instagram, Facebook, LinkedIn and X from the same plan, and puts everything on one calendar. That's the clearest difference from the other seven tools, which leave social media to you. You can change any draft, and nothing is sent or published before you approve it.
 
@@ -190,7 +190,7 @@ The catch is automation. Starter gives you a welcome series and one automation o
 
 #### GetResponse pros and cons
 
-GetResponse is worth a close look if you teach, coach or sell through live sessions. Creator costs $79 and saves you from paying for a separate webinar tool.
+GetResponse is worth a close look if you train customers or sell through live sessions. Creator costs $79 and saves you from paying for a separate webinar tool.
 
 Without webinars, it's harder to recommend past Starter. Moosend has unlimited automations for $32, so it's a better pick if reminders are what you're after.
 
@@ -222,7 +222,7 @@ For 2,500 contacts, these are the monthly [prices](https://www.getresponse.com/p
 
 [Moosend](https://moosend.com/) is an email marketing tool with a strong focus on automation. It's now part of Constant Contact. You get landing pages and sign-up forms alongside ready-made automation recipes, so you can pick a common sequence and change the wording instead of building it from nothing.
 
-A tour company, for example, could send everyone a note two days before each trip with the meeting point and what to bring. Set that up once and it runs for every booking.
+A company that sells invoicing software, for example, could write to everyone two days before their trial ends with the price and how to keep their data. Set that up once and it runs for every trial.
 
 There's only one plan with a public price, which makes comparing easy. Pro includes unlimited emails, automations, pages and forms, plus A/B tests, an AI writer and five team members.
 
@@ -260,7 +260,7 @@ If you depend on unusual integrations, check the list first, since it has about 
 - **Pricing:** Free plan for forms and pages; Email $46/month; Everything $99/month
 - **What stands out:** the price stays the same however many subscribers you have
 
-[Flodesk](https://flodesk.com/) makes emails, forms, landing pages and checkout pages, with a clear emphasis on looking good. The templates suit photographers, stylists, florists and other businesses whose customers notice typography. An AI builder can also draft a design from a sentence.
+[Flodesk](https://flodesk.com/) makes emails, forms, landing pages and checkout pages, with a clear emphasis on looking good. The templates suit design tools, consumer apps and other products whose customers notice typography. An AI builder can also draft a design from a sentence.
 
 Its pricing is unusual. You pay $46 a month whether your list has 200 people or 200,000. At 2,500 contacts, that's more than MailerLite, but the two are nearly level by 5,000, and at 10,000 MailerLite's Comfort costs $89.
 
@@ -386,38 +386,38 @@ Before you commit, build one real page for something that's coming up, and sign 
 
 ## A page and an email you can copy
 
-A new tool won't decide what your page says. Here's a short example for a kayak company that you can adapt:
+A new tool won't decide what your page says. Here's a short example for a company that sells a maps API, which you can adapt:
 
 :::copy The page
-**See the sun come up from the water**
+**Put your first live map in an app**
 
-A two-hour paddle for people who've never been in a kayak. We bring the boats, the life jackets and the coffee.
+A two-hour online workshop for developers who've never used a maps API. We bring the sample code, the test keys and the location data.
 
-Saturday, June 12, 5 to 7 am. Eight places. $65, and that's everything.
+Thursday, June 10, 5 to 7 pm Eastern. Eight places. $65, and that's everything.
 
 Your name
 Your email
-Have you been in a kayak before? (Yes / No)
+Have you used a maps API before? (Yes / No)
 
 **[Save my place]**
 :::
 
-The headline describes what you'd see on the trip. The lines below it answer what a nervous beginner would ask: whether they need experience, what to bring, when it is, and whether anything costs extra.
+The headline describes what you'd have built by the end. The lines below it answer what a beginner would ask: whether they need experience, what's provided, when it is, and whether anything costs extra.
 
-The third question is there because the guide will use the answer to choose a boat. If you add a question to your own form, make sure you'd do something with the reply. Otherwise, leave it out.
+The third question is there because the trainer will use the answer to choose the first exercise. If you add a question to your own form, make sure you'd do something with the reply. Otherwise, leave it out.
 
 :::copy The email, a minute later
-**Subject:** You're coming on Saturday, Ana
+**Subject:** Your workshop place on Thursday, Ana
 
 Hi Ana,
 
-Your place is saved for June 12 at 5 am. Yes, it's early. It's worth it.
+Your place is saved for June 10 at 5 pm Eastern. Here's your link to join: [link]
 
-Wear something that can get wet and bring a warm layer for the first half hour. We meet at the north ramp, behind the boathouse, and there's free parking there before 8.
+Please install a code editor before we start. We'll send your test key that morning, and the call opens ten minutes early in case you need help setting it up.
 
-If something comes up, reply by Thursday and we'll give your boat to the next person in line.
+If something comes up, reply by Tuesday and we'll give your place to the next person in line.
 
-See you on the water,
+See you on the call,
 Jo
 :::
 
@@ -458,9 +458,9 @@ Carrd, at $19 a year, if you only need the page. For pages and email with a list
 
 Usually, but check the plan. Claritia puts the page on your website, Systeme.io includes one custom domain for free, and ClickFunnels Launch has five.
 
-### Which alternative is best for real estate or local services?
+### Which alternative is best for a SaaS company?
 
-You'll want a page for each listing or offer and a fast reply to anyone who asks. Claritia and MailerLite both work well for that. These [lead capture form examples](/blog/lead-capture-form-examples) can help you decide what to ask.
+You'll want a page for each product or launch and a fast reply to anyone who asks for a demo. Claritia and MailerLite both work well for that. These [lead capture form examples](/blog/lead-capture-form-examples) can help you decide what to ask.
 
 ### Will leaving Leadpages hurt my Google ranking?
 

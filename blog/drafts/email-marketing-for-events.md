@@ -8,7 +8,7 @@ date: 2027-03-29
 
 Event emails get written in two different moods.
 
-The invitation is written six weeks ahead, by somebody cheerful with a cup of tea. It gets a nice photo and three rounds of changes. Everything after it is written on the Thursday before, late, by the same person, who has just found out about the chairs.
+The invitation is written six weeks ahead, by somebody with plenty of time. It gets a nice photo and three rounds of changes. Everything after it is written on the Thursday before, late, by the same person, who has just found out that the projector doesn't work.
 
 You can tell which is which when you're a guest. The invitation is lovely. The one about parking arrives at 10 pm, has no address in it, and starts with "Hi all."
 
@@ -24,7 +24,7 @@ For a one-day event, plan about ten emails: four invitations, four for people wh
 - Have somebody at the door tick off who came. The last two emails depend on it.
 :::
 
-To have some real dates to work with, we've invented an event: a beekeeping day in a town hall on Saturday, September 18, 2027. There are 120 places at $55 with lunch, and 2,000 people on the mailing list. Of those, 400 have been before.
+To have some real dates to work with, we've invented an event: a one-day conference about building APIs, run by a company that makes an API testing tool, on Saturday, September 18, 2027. There are 120 places at $55 with lunch, and 2,000 people on the mailing list. Of those, 400 have been before.
 
 ## The Whole Schedule
 
@@ -45,9 +45,9 @@ Start at the day itself and count backward.
 
 The ones in bold are written out below.
 
-Ten sounds like a lot of email about bees. But nobody gets all ten. Somebody who signs up on August 10 gets a confirmation that afternoon and then hears nothing for a month.
+Ten sounds like a lot of email about one day. But nobody gets all ten. Somebody who signs up on August 10 gets a confirmation that afternoon and then hears nothing for a month.
 
-That only works with two lists, the people you've invited and the people who are coming. When someone signs up, they move from one to the other. If you skip this, a woman who bought her ticket in August gets an email in September saying there are only a few left and she'd better hurry, and she calls you in a panic to check that hers went through.
+That only works with two lists, the people you've invited and the people who are coming. When someone signs up, they move from one to the other. If you skip this, somebody who bought a ticket in August gets an email in September saying there are only a few left, and writes to support to check that the order went through.
 
 Six weeks suits a Saturday and $55. A free hour online is a smaller decision, so three weeks is fine. If people need a hotel or a day off work, start several months ahead.
 
@@ -56,15 +56,15 @@ Six weeks suits a Saturday and $55. A free hour online is a smaller decision, so
 People open an invitation with three questions, nearly always in this order. When is it? What happens there? Is it for somebody like me?
 
 :::copy Event invitation
-Subject: September 18: a day with bees, and lunch
+Subject: September 18: a day about APIs, and lunch
 
 Hi [first name],
 
-On Saturday, September 18, 120 people who keep bees, or would like to, are spending the day at [the town hall]. We'll open a hive in the morning, eat together, and spend the afternoon on getting through the winter.
+On Saturday, September 18, 120 people who build APIs, or work with people who do, are spending the day at [venue]. We'll test a live API together in the morning, have lunch, and spend the afternoon on staying online when traffic jumps.
 
 10 am to 4 pm
 $55, and that includes lunch
-You don't need to own any bees. About a third of the people who come don't.
+You don't need to write code. About a third of the people who come don't.
 
 [Save my place]
 
@@ -72,13 +72,13 @@ You don't need to own any bees. About a third of the people who come don't.
 [Your organization]
 :::
 
-The date's in the subject line, so people can look at the calendar before they've even opened it. Then it says what they'll do, in things you could take a photo of. "Join us for an inspiring day of learning and connection" could be bees or tax.
+The date's in the subject line, so people can look at the calendar before they've even opened it. Then it says what they'll do, in words people can picture. "Join us for an inspiring day of learning and connection" could be about anything.
 
-The line about not owning any bees is doing the most for you. For every event there's one worry that keeps people at home, and they hardly ever write to ask about it. At a writing workshop, they're afraid they'll have to read aloud. At a networking evening, they won't know anyone. Find yours and answer it in the invitation. If you aren't sure what it is, ask three people who came last time what nearly stopped them.
+The line about not writing code is doing the most for you. For every event there's one worry that keeps people at home, and they hardly ever write to ask about it. At a coding workshop, they're afraid they'll have to share their screen. At a networking evening, they won't know anyone. Find yours and answer it in the invitation. If you aren't sure what it is, ask three people who came last time what nearly stopped them.
 
 ### The other three
 
-Most people don't sign up from the first email, including people who'd love to come. They have to ask somebody at home, and then the pasta boils over. That's why there are more invitations.
+Most people don't sign up from the first email, including people who'd love to come. They have to ask their manager or check the calendar at home, and then something else comes up. That's why there are more invitations.
 
 Just don't send the same one again. The **early one** to past guests can be two lines: the date, and that they're hearing it a week before anyone else. The **second reason** can be the person who's teaching in the afternoon, or a photo from last year, or a question somebody sent in, with the answer. And the **last one** can say how many places are left, if it's true.
 
@@ -86,7 +86,7 @@ By September 7 in our example, 101 of the 120 places have gone. "19 places left"
 
 ## The Sign-Up Form
 
-Ask only for what you'll use on the day. For the bee day, that's four things: a name for the list at the door, an email for the confirmation, any allergies for the kitchen, and how many tickets.
+Ask only for what you'll use on the day. For the API day, that's four things: a name for the list at the door, an email for the confirmation, any allergies for the lunch order, and how many tickets.
 
 "How did you hear about us?" is interesting, but nobody will need it on September 18. Ask in a later email. Our [event registration form](/templates/events-registration) is a decent start, and you can delete whatever you don't need.
 
@@ -108,9 +108,9 @@ Hi [first name],
 Your place is booked, and we're looking forward to it. This has everything you need:
 
 When: Saturday, September 18. Doors open at 9:30, and we start at 10.
-Where: [venue and address]. Come in by the [side entrance on Church Street].
-Bring: [a hat, and shoes you don't mind getting dirty]
-Lunch: [soup, bread, cheese, and more cake than is sensible]. If you have an allergy you didn't mention, reply and tell us.
+Where: [venue and address]. Come in by the [side entrance on Mill Street].
+Bring: [a laptop and its charger, if you want to follow along]
+Lunch: [soup, sandwiches and a salad]. If you have an allergy you didn't mention, reply and tell us.
 Parking: [where, and how long the walk is]
 By bus or train: [line and stop]
 
@@ -120,7 +120,7 @@ Can't make it after all? Tell us by [date] and you'll get your money back: [link
 [Phone number]
 :::
 
-You'll repeat half of this later, and that's fine. Think of the person who signs up on Thursday the 16th. The email about lunch and shoes went out on Monday. If those details are also in the confirmation, it doesn't matter when anyone books.
+You'll repeat half of this later, and that's fine. Think of the person who signs up on Thursday the 16th. The email about lunch and laptops went out on Monday. If those details are also in the confirmation, it doesn't matter when anyone books.
 
 It's also why you write this before registration opens. Your first guest might sign up in ten minutes.
 
@@ -135,11 +135,11 @@ Hi [first name],
 
 See you tomorrow! Three things to know:
 
-The main entrance is closed for repairs. Come in by [Church Street], under the green sign.
+The main entrance is closed for repairs. Come in by [Mill Street], under the green sign.
 
 Park at [place]. It's a four-minute walk. [The 12 bus] stops right outside.
 
-When you get here, there's coffee on the left. Help yourself and sit anywhere.
+When you get here, there are drinks on the left. Help yourself and sit anywhere.
 
 Here's the map: [link]
 
@@ -149,7 +149,7 @@ If you can't come, just reply "can't make it." We've got people waiting, and one
 [Phone number]
 :::
 
-"There's coffee on the left, sit anywhere" sounds too obvious to write down. It isn't obvious to somebody coming alone who's about to walk into a room of 120 strangers. Now they know what to do with their hands for the first five minutes.
+"There are drinks on the left, sit anywhere" sounds too obvious to write down. It isn't obvious to somebody coming alone who's about to walk into a room of 120 strangers. Now they know what to do for the first five minutes.
 
 And people who aren't coming usually know by Friday. They feel bad about it, so they say nothing. If all it takes is three words, many of them will tell you.
 
@@ -162,7 +162,7 @@ Subject: Today: doors open at 9:30
 
 Good morning [first name],
 
-Doors open at 9:30 and we start at 10. Use the side door on [Church Street].
+Doors open at 9:30 and we start at 10. Use the side door on [Mill Street].
 
 Running late? Come in anyway, there are seats at the back. Can't find us? Call [phone number].
 
@@ -194,7 +194,7 @@ Hi [first name],
 
 We missed you on Saturday, and I hope everything's all right.
 
-Here are [the notes on getting a hive through the winter], so you've got the most useful part: [link]
+Here are [the notes on handling a traffic spike], so you've got the most useful part: [link]
 
 The next one is on [date]. We'll write to you a week before we tell everybody else.
 
@@ -202,24 +202,24 @@ The next one is on [date]. We'll write to you a week before we tell everybody el
 [Your organization]
 :::
 
-Don't write "you didn't attend" or "your seat was empty." It's accurate, and it sounds like a letter from school.
+Don't write "you didn't attend" or "your seat was empty." It's accurate, and it sounds like a complaint.
 
 Send it on the Monday. They've been feeling guilty since Saturday, and this lets them off.
 
 ### For the people who came
 
-Within a week, while they can still smell the smoke. Thursday gives you time to choose the photos and type up what was on the whiteboard.
+Within a week, while they still remember the talks. Thursday gives you time to choose the photos and type up what was on the whiteboard.
 
 :::copy Event recap
 Subject: Notes and photos from Saturday
 
 Hi [first name],
 
-Thank you for coming. [106 of us got through 14 loaves of bread, and only one person was stung.]
+Thank you for coming. [106 of us tested 14 live APIs, and only one demo broke.]
 
-Here are the notes, the photos and [the list of plants everyone asked about]: [link]
+Here are the notes, the photos and [the list of tools everyone asked about]: [link]
 
-One question. What's one thing we should do differently next time? Just reply. [Last year somebody asked for a longer lunch, and that's why you had time for a second helping.]
+One question. What's one thing we should do differently next time? Just reply. [Last year somebody asked for a longer lunch, and that's why you had a full hour this time.]
 
 The next one is on [date], and you'll hear about it a week before anyone else does.
 
@@ -239,11 +239,11 @@ The schedule stays the same. What people worry about changes.
 
 Nobody's looking for a side door. They're wondering whether the link will work, and whether 2 pm means their 2 pm. So put the link and the time zone in every single email. Move the last reminder much closer, to an hour before, and send one more as you start. An email at 7:30 about something at 2 is forgotten by lunch.
 
-Expect more people not to show up, especially if it was free. If you're recording it, tell them that. And when you send it, don't only send the link to an hour of video. Say "start at 23:40, that's where she explains the mite thing." Hardly anyone will watch an hour. Plenty will watch four minutes, and some of them won't stop.
+Expect more people not to show up, especially if it was free. If you're recording it, tell them that. And when you send it, don't only send the link to an hour of video. Say "start at 23:40, that's where she explains rate limits." Hardly anyone will watch an hour. Plenty will watch four minutes, and some of them won't stop.
 
 ## How Many Emails Is That, and What Does It Cost?
 
-Work this out before you choose a tool, since most of them charge by emails or by people. For the bee day, assuming it sells out and 14 people don't come:
+Work this out before you choose a tool, since most of them charge by emails or by people. For the API day, assuming it sells out and 14 people don't come:
 
 | Email | People |
 |---|---|
@@ -260,15 +260,15 @@ Nine out of ten are invitations. The ones that decide how Saturday goes, for peo
 
 ## Planning the Emails in Claritia
 
-[Claritia](/solutions/webinar) is our own product, and events are a good example of why we made it. You type a sentence, such as "beekeeping day, September 18, 120 places at $55, tell past guests first," and it drafts the emails, the posts and the sign-up form, and puts a date on each. You read them, change them and approve them. Nothing goes out until an owner has said yes.
+[Claritia](/solutions/webinar) can plan and write this whole series. You type a sentence, such as "API conference, September 18, 120 places at $55, tell past guests first," and it drafts the emails, the posts and the sign-up form, and puts a date on each. You read them, change them and approve them. Nothing goes out until an owner has said yes.
 
-This one's a restaurant tasting that takes a week. An event with six weeks to fill looks the same, only longer:
+The plan below covers one week. An event with six weeks to fill looks the same, only longer:
 
 ![A five-day plan for a tasting in Claritia, with a form on Monday and emails and posts after it](/assets/blog/ui/ui-campaigns-calendar.webp)
 
 One setting is worth getting right, here or in any other tool. The confirmation should go out automatically when someone signs up. The reminders should be scheduled for a date. If you set up a reminder as "30 days after they register," each guest gets it on a different day, and hardly any of them on the Friday.
 
-On a paid plan the form can take the money through [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square), straight into your own account. Growth is $59 a month with 10,000 emails, so the bee day fits with room to spare. It runs from August 3 to September 23, which is two months, or $118. That's about 98 cents a guest.
+On a paid plan the form can take the money through [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square), straight into your own account. Growth is $59 a month with 10,000 emails, so the API day fits with room to spare. It runs from August 3 to September 23, which is two months, or $118. That's about 98 cents a guest.
 
 It isn't a ticketing service, so there are no barcodes, seat numbers or scanning, and refunds happen in Stripe or whichever one you use. Invitations and reminders go out from your own domain on every plan, but the automatic confirmation only does from Pro, at $199. The free trial has 1,000 emails in it and takes payments, but the Free plan you move to afterwards doesn't. Use the trial to write everything, and pick a plan when you're ready to invite people.
 
@@ -292,7 +292,7 @@ Two for most events, one the day before and one that morning. Add one about five
 
 ### What's a good subject line for an event invitation?
 
-The date and what people will do, like "September 18: a day with bees, and lunch." They'll know whether they're free and whether they're interested before they open it.
+The date and what people will do, like "September 18: a day about APIs, and lunch." They'll know whether they're free and whether they're interested before they open it.
 
 ### What do I say to people who didn't turn up?
 

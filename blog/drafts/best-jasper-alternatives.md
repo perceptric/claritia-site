@@ -58,7 +58,7 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 - **Pricing:** a Free plan, then $59/month for Growth or $199/month for Pro
 - **What stands out:** what it writes goes out from the same place, once you approve it
 
-[Claritia AI](/platform/ai) is the AI agent inside [Claritia](/), a marketing platform for campaigns, email, social posts and forms. You can use it like Jasper and ask for a single piece of copy, but it works best when you give it a goal. If a company that runs ghost tours types "fill the October tours," it plans the emails, the posts and a booking form that a campaign like that needs, and drafts all of them.
+[Claritia AI](/platform/ai) is the AI agent inside [Claritia](/), a marketing platform for campaigns, email, social posts and forms. You can use it like Jasper and ask for a single piece of copy, but it works best when you give it a goal. If a company that makes an online whiteboard types "get 300 people to our October launch webinar," it plans the emails, the posts and a sign-up form that a campaign like that needs, and drafts all of them.
 
 The agent is called Tia. It reads your website to learn your tone, colors and fonts, and keeps notes on what it finds. Jasper asks you to set up brand voices yourself, while here you check what was picked up and correct it.
 

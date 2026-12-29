@@ -23,7 +23,7 @@ The basics are similar across all of them. You can expect conditional logic, som
 
 ## What to look for in a Typeform alternative
 
-Look at your busiest month first. A yearly average hides the problem, as you can see with a wedding planner whose inquiries jump after the holidays:
+Look at your busiest month first. A yearly average hides the problem, as you can see with a company that sells a payments API and launches a new product in January:
 
 :::board
 title: Inquiries on a plan with 100 responses
@@ -32,7 +32,7 @@ November | 48 | +Form stays open
 December | 92 | ~Nearly full
 January | 140 | -Closes around January 22
 February | 71 | +Form stays open
-pop: lock | 40 couples can't get through | They arrive after the 100th response
+pop: lock | 40 people can't get through | They arrive after the 100th response
 :::
 
 The average over those four months is 88, so a plan with 100 responses seems fine. It fails in the one month that matters most.
@@ -104,14 +104,14 @@ Jotform isn't on the board because it doesn't allow a second user below Enterpri
 
 [Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns. Its forms can show one question at a time, so you can keep the part of Typeform that people like.
 
-What it adds comes afterwards. With Typeform, a person sees a thank-you screen and then waits. In Claritia, their answer can start a series of emails, with pauses in between and different messages for different answers. The AI writes the drafts and nothing goes out before you approve it. A couple who writes to a wedding planner at 11 at night could get this a minute later:
+What it adds comes afterwards. With Typeform, a person sees a thank-you screen and then waits. In Claritia, their answer can start a series of emails, with pauses in between and different messages for different answers. The AI writes the drafts and nothing goes out before you approve it. A founder who writes to a payments API company at 11 at night could get this a minute later:
 
 :::email
-from: Your wedding studio
-subject: June 14 and what happens next
-Hi Nora and Sam, thank you for telling us about your wedding. A celebration of 50 to 120 guests is the size we plan most often.
-One of our three planners will write to you by noon tomorrow. This page explains how we work and what each package includes.
-button: See the packages
+from: Your payments API team
+subject: Your test account and what happens next
+Hi Nora, thank you for telling us about your app. A product that takes 50 to 120 payments a day is the size we set up most often.
+One of our three integration engineers will write to you by noon tomorrow. This page explains how setup works and what each plan includes.
+button: See the plans
 :::
 
 Writing the follow-up in your own words and choosing when it goes out starts on the Growth plan.
@@ -215,9 +215,9 @@ Pro adds a drop-off report, which shows where people stop. Often it's one questi
 :::board
 title: How far people get in an inquiry form
 columns: Question | Still there
-Your names | 100%
-Do you have a date? | 96%
-How many guests? | 91%
+Your name | 100%
+Do you have a launch date? | 96%
+How many payments a day? | 91%
 Your budget | 62%
 pop: down | The budget question loses the most | Try offering wider ranges
 :::
@@ -254,13 +254,13 @@ If design is a big part of what you sell, you may miss Typeform's polish. Paperf
 - **Pricing:** Free plan; Pro at $49/month and Business at $124/month with yearly billing
 - **What stands out:** one form can also be your landing page
 
-[Paperform](https://paperform.co/) is the most design-minded option here apart from Typeform itself. You write a page with your own text and photos and put the questions in between. A wedding planner could take a couple all the way from first look to deposit:
+[Paperform](https://paperform.co/) is the most design-minded option here apart from Typeform itself. You write a page with your own text and photos and put the questions in between. A company that sells guided setup could take a buyer all the way from first look to deposit:
 
 :::steps
 title: One Paperform page, from top to bottom
-heart | Photos of past weddings | Couples picture their own
+page | Screens from past projects | Buyers picture their own
 list | Three packages | What's included, and the price
-form | The questions | Date, guests and budget
+form | The questions | Start date, team and budget
 check | The deposit | Paid by card on the same page
 :::
 
@@ -270,7 +270,7 @@ Bookings and payments are free, through Stripe, PayPal, Braintree or Square. Pro
 
 ### Paperform pros and cons
 
-It's a good match for photographers, planners, course creators and anybody else whose customers need to see something before they'll share a budget. You may find you no longer need a separate landing page.
+It's a good match for design agencies, course platforms, hardware startups and anybody else whose customers need to see something before they'll share a budget. You may find you no longer need a separate landing page.
 
 It isn't the way to save money, since Pro costs $21 a month more than Typeform Basic. For a plain inquiry form, use Tally or Fillout.
 
@@ -301,7 +301,7 @@ These [prices](https://paperform.com/pricing/) are for yearly billing, and every
 
 Typeform does a few kinds of form very well. [Jotform](https://www.jotform.com/) tries to do all of them. Its library has a starting point for most jobs, and widgets fill in when a normal question isn't enough.
 
-You can use a card-style layout with fewer questions on the screen, which is the nearest it gets to Typeform's look. Beyond that, it handles one-time and recurring payments, PDFs, forms in other languages, approvals, e-signatures and reports. There are mobile apps too, so you can check answers while you're out at a venue or a job.
+You can use a card-style layout with fewer questions on the screen, which is the nearest it gets to Typeform's look. Beyond that, it handles one-time and recurring payments, PDFs, forms in other languages, approvals, e-signatures and reports. There are mobile apps too, so you can check answers while you're at a conference or on the road.
 
 If you're leaving Typeform because Basic only allows one person, stop here. Jotform has the same rule on every plan below Enterprise, however much you pay.
 
@@ -342,7 +342,7 @@ Jotform's [plans](https://www.jotform.com/pricing/) differ mainly in how much yo
 
 You give up some design in exchange, though there's a card-style layout if you like the way Typeform looks. AI can build a first version from a prompt, and the fields include subforms and payments.
 
-It's also useful away from the office. The mobile app works offline, so you could collect details at a wedding fair with no signal and send them later. It can read business cards and IDs into the right fields, and turn a PDF or a photo of an old paper form into an online one.
+It's also useful away from the office. The mobile app works offline, so you could collect details at a conference with no signal and send them later. It can read business cards and IDs into the right fields, and turn a PDF or a photo of an old paper form into an online one.
 
 ### Zoho Forms pros and cons
 
@@ -376,12 +376,12 @@ If you don't, the advantages shrink. A small team gets more from Fillout's free 
 [Cognito Forms](https://www.cognitoforms.com/) is less about style and more about getting the numbers right. If you currently use Typeform to collect details and then write back with a price, this could save you a few emails. The customer picks quantities, sees the total change, and pays:
 
 :::form
-title: Rent chairs and lanterns
+title: Choose your seats
 text: The total updates as you choose.
-White chairs at $4 | 80
-Paper lanterns at $6 | 20
+Viewer seats at $4 | 80
+Editor seats at $6 | 20
 Your total | $440
-button: Pay and reserve
+button: Pay for the first month
 :::
 
 Repeating sections let people add as many items as they want, and payments go through Square, Stripe, PayPal or Cognito Pay. All of that works on the free plan, which takes 100 entries a month. That's the number you'd pay $28 for at Typeform.
@@ -390,7 +390,7 @@ From the Team plan, entries can go through an approval or pull in details you've
 
 ### Cognito Forms pros and cons
 
-It's a good fit for rental companies, caterers and anyone who sends a lot of quotes. You'd save money compared with Typeform, and you'd spend less time on sums.
+It's a good fit for companies that sell by the seat, rent out equipment or send a lot of quotes. You'd save money compared with Typeform, and you'd spend less time on sums.
 
 The forms look functional, so for a first impression you might prefer Paperform, which can also take payments and calculate prices on its Pro plan.
 
@@ -479,14 +479,14 @@ Move your busiest form first and leave the others where they are for a week. You
 3. Check where the answer ends up, and read the email or thank-you page that follows.
 4. Swap the link on your website, in your emails and on your social profiles. Export the old answers before you cancel anything.
 
-If you happen to need a wedding inquiry form, this one is already written:
+If people ask you about prices before they buy, this form is already written:
 
 :::banner photo
-title: Start from a finished wedding inquiry form
-text: It asks for the date, the guests, the budget and the style. Change the questions to fit your studio.
-button: Open the wedding inquiry form
-link: /templates/events-wedding-planner-inquiry
-show: flower-buckets
+title: Start from a finished pricing inquiry form
+text: It asks for the plan, the add-ons and how they'd like to be billed. Change the questions to fit your product.
+button: Open the pricing inquiry form
+link: /templates/saas-pricing-lead
+show: woman-glasses-laptop
 :::
 
 There are more [form templates](/templates) for other businesses.

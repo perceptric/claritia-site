@@ -19,14 +19,14 @@ A form builder is a tool for making online forms without code. You add questions
 
 Most also have templates, conditional logic (questions that only appear when they apply) and extras like payments, file uploads or booking.
 
-A good form is short and gets you to the next step. For a bookkeeping firm, four questions are enough to set a price:
+A good form is short and gets you to the next step. For a company that sells invoicing software, four questions are enough to set a price:
 
 :::form
-title: Get a bookkeeping quote
+title: Get a price for your invoicing
 text: Four questions. We'll send your price by the end of the next working day.
-Your business | Webb's Bike Repair
-Transactions in a normal month | Under 50 / *50 to 200* / More than 200
-Do you need payroll? | Yes / *No*
+Your company | Webb Design Systems
+Invoices in a normal month | Under 50 / *50 to 200* / More than 200
+Do you need API access? | Yes / *No*
 When would you like to start? | *January* / This spring / Not sure yet
 button: Get my price
 pop: check | Enough to set a price | No second email needed
@@ -85,13 +85,13 @@ The prices were checked on December 22, 2026, on each company's website, and on 
 
 ![Claritia reading acme.com to pick up its colors, font, button style and field style for a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-The reason to choose it is what comes next. When someone submits a form, an email workflow can start by itself. It can reply straight away, wait a few days, and take a different path depending on what the person answered. Claritia drafts those emails in your brand's voice, and you approve them once before they're used. If a bike shop owner fills in the quote form on a Sunday evening, he could have this a minute later:
+The reason to choose it is what comes next. When someone submits a form, an email workflow can start by itself. It can reply straight away, wait a few days, and take a different path depending on what the person answered. Claritia drafts those emails in your brand's voice, and you approve them once before they're used. If the owner of a small agency asks for a price on a Sunday evening, he could have this a minute later:
 
 :::email
-from: Your bookkeeping firm
+from: Your invoicing software company
 subject: Your quote, and three things we'll need
-Hi Marcus, thanks for telling us about the bike shop. You'll have your price by the end of Monday.
-To get started faster, have these ready: your last bank statement, your latest sales report, and the name of the software you use for invoices.
+Hi Marcus, thanks for telling us about your agency. You'll have your price by the end of Monday.
+To get started faster, have these ready: a recent invoice, a list of your customers, and the name of the accounting software you use.
 button: See how we work
 pop: check | You approved this once | Every new request now gets it
 :::
@@ -140,7 +140,7 @@ The trial lasts 14 days without a card and includes 250 submissions and 1,000 em
 [Typeform](https://www.typeform.com/) is an online form builder that shows one question at a time. It makes a form feel more like a short conversation, and it works nicely on a phone, where a long page of fields can be off-putting. This is roughly how a single step looks:
 
 :::form
-title: How many transactions do you have in a normal month?
+title: How many invoices do you send in a normal month?
 text: Question 2 of 4. A rough number is fine.
 Choose one | Under 50 / *50 to 200* / More than 200
 button: Next
@@ -184,7 +184,7 @@ The Typeform logo comes off your forms from Plus.
 - **Pricing:** Free plan; then $34, $39 or $99 a month, billed yearly
 - **What stands out:** one of the largest template libraries you can find
 
-[Jotform](https://www.jotform.com/) is a form builder with a ready-made form for most jobs and widgets for nearly every kind of field. If you're asked for a leave request on Monday and a volunteer sign-up on Tuesday, you'll appreciate not having to start from scratch each time.
+[Jotform](https://www.jotform.com/) is a form builder with a ready-made form for most jobs and widgets for nearly every kind of field. If you're asked for a leave request on Monday and a beta sign-up on Tuesday, you'll appreciate not having to start from scratch each time.
 
 It also takes on a good part of the office work around forms. A submission can become a PDF, wait for somebody's approval, or fill a row in Jotform's own tables. Payments can be one-time or recurring, e-signatures are part of the account, and there are mobile apps for filling in and managing forms on the go.
 
@@ -192,7 +192,7 @@ For a team, though, there's a catch. All the plans below Enterprise are for a si
 
 ### Jotform pros and cons
 
-Jotform is a good home for an office manager, a school administrator or anyone else who's the "forms person." It can do nearly everything, and you'll rarely need a second tool.
+Jotform is a good home for an office manager, an operations lead or anyone else who's the "forms person." It can do nearly everything, and you'll rarely need a second tool.
 
 If several people build forms where you work, choose Fillout or Paperform. Both have unlimited users on each plan, including the free one.
 
@@ -228,14 +228,14 @@ If you'd rather pay month by month, Bronze was $39 when we checked in November 2
 
 You can drag a form together or describe it and let the AI write a first version. Logic, payments and scheduling forms are free too, and so are direct links to HubSpot, Airtable, Google Sheets, Notion and Mailchimp. It can make PDFs from the answers and run a workflow after someone submits.
 
-To give you an idea of the space you'd have, here's a month at a five-person firm with three forms:
+To give you an idea of the space you'd have, here's a month at a five-person software company with three forms:
 
 :::board
-title: One firm's forms in January
+title: One company's forms in January
 columns: Form | Managed by | Responses
 Quote request | Amara | 42
-Document checklist | Joel | 46
-Client feedback | Amara | 12
+Setup checklist | Joel | 46
+Customer feedback | Amara | 12
 Total | 5 logins | #100
 pop: chart | 900 responses left | Fillout's free plan allows 1,000 a month
 :::
@@ -309,13 +309,13 @@ Paying yearly costs the same as ten months:
 
 [![Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.co/)
 
-- **Best for:** service businesses that explain, quote and book in one go
+- **Best for:** companies that explain, quote and book in one go
 - **Pricing:** Free plan; Pro $49/month and Business $124/month with yearly billing
 - **What stands out:** a form that doubles as a landing page
 
 [Paperform](https://paperform.co/) lets you write a page with text and pictures and place your questions wherever they make sense. For a small company without a separate page for each service, that can save some work.
 
-One form can take a customer a long way. It can describe the service, work out a price with spreadsheet-style formulas, take a booking and a payment, and then send an agreement to sign through Papersign. A bookkeeper could use that last step for the engagement letter clients sign before work begins. Afterwards, the details can go to your CRM, email tool or spreadsheet.
+One form can take a customer a long way. It can describe the service, work out a price with spreadsheet-style formulas, take a booking and a payment, and then send an agreement to sign through Papersign. A software company could use that last step for the data agreement customers sign before their setup begins. Afterwards, the details can go to your CRM, email tool or spreadsheet.
 
 Every plan has unlimited users, so the whole team can work in it. The free plan's limit is elsewhere, at 30 submissions a month. New accounts also start with seven days of the paid features, which is a good time to test the formulas.
 
@@ -389,23 +389,23 @@ Both paid prices are for yearly billing, and larger plans are on the [Zoho Forms
 - **Pricing:** Free plan; Pro $19/month; Team $49/month (billed yearly)
 - **What stands out:** repeating sections with a running total
 
-[Cognito Forms](https://www.cognitoforms.com/) is made for forms where the answer is a number. Prices and totals update as people type, and a section can be repeated as often as needed. Someone with three businesses can add each one to the same quote request and see what the total comes to. At an example rate of $1.50 a transaction, it would look like this:
+[Cognito Forms](https://www.cognitoforms.com/) is made for forms where the answer is a number. Prices and totals update as people type, and a section can be repeated as often as needed. Someone who runs three companies can add each one to the same quote request and see what the total comes to. At an example rate of $1.50 an invoice, it would look like this:
 
 :::board
-title: One quote, three businesses
-columns: Business | Transactions a month | Monthly price
-Bike repair shop | 120 | $180
-Second shop | 80 | $120
-Café | 140 | $210
+title: One quote, three companies
+columns: Company | Invoices a month | Monthly price
+Web agency | 120 | $180
+Hosting company | 80 | $120
+Plugin business | 140 | $210
 Total | 340 | +$510
-pop: plus | Add another business | The total updates as he types
+pop: plus | Add another company | The total updates as he types
 :::
 
 You can take payments on all plans through Square, Stripe, PayPal or Cognito Pay. The Team plan is where it becomes useful for a group, with five users, approval steps, a client portal, and lookups that pull details from another form.
 
 ### Cognito Forms pros and cons
 
-It's an excellent choice if you quote by the item, the hour or the head, and you're tired of working out prices by hand. The free plan can even take the payment.
+It's an excellent choice if you quote by the item, the hour or the user, and you're tired of working out prices by hand. The free plan can even take the payment.
 
 The builder is aimed at detailed forms, so it's slower for a short, stylish one. Typeform or Tally will suit you better there. And since the first two plans have a single user, a team should compare its $49 plan with what others charge for five people.
 
@@ -453,7 +453,7 @@ Where it falls behind is with customers. The design options are few, and there a
 
 ### Google Forms pros and cons
 
-Keep Google Forms for internal questions, class quizzes and event polls. It costs nothing, and you won't have to train anybody.
+Keep Google Forms for internal questions, training quizzes and event polls. It costs nothing, and you won't have to train anybody.
 
 It's less convincing on a business website, where people expect to see your brand. Fillout and Tally are free too, and either will give you a form that looks like yours.
 
@@ -501,14 +501,14 @@ If one confirmation is enough, stay with Fillout Starter. The higher price only 
 
 Open your sent folder and look at your last three inquiries. Write down everything you did by hand for each one, such as asking for a missing detail, copying a name into a sheet or suggesting a time. Anything that shows up all three times is a job for your form.
 
-Then start from a template in your own field if you can, because the right questions are already there. For an accounting or bookkeeping firm, this is a good base:
+Then start from a template in your own field if you can, because the right questions are already there. If you sell software and talk to people before they buy, this is a good base:
 
 :::banner picture
-title: Start from a finished tax intake form
-text: It asks for what a preparer needs before the first meeting, and you can change every question.
-button: Open the tax intake form
-link: /templates/accounting-tax-intake
-show: /assets/blog/ui/tpl-accounting-tax-intake-cover.webp
+title: Start from a finished demo request form
+text: It asks for the team size, company and job title, and you can change every question.
+button: Open the demo request form
+link: /templates/saas-demo-request
+show: /assets/blog/ui/tpl-saas-demo-request-cover.webp
 :::
 
 Send yourself a test answer before you share the form, and check that everything after it works:

@@ -54,7 +54,7 @@ The last column is the one to use in your proposals. If a tool costs more for ea
 - **Pricing:** $59 a month per client on Growth, $199 on Pro; less if you pay yearly
 - **What stands out:** a client's emails, posts and sign-up form are drafted together
 
-[Claritia](/solutions/agencies) is an AI marketing platform that plans a client's campaign and drafts the emails, posts and form in it. Imagine a swim school opens a class for nervous adults. You'd normally write an email, rework it for Instagram, make it more formal for LinkedIn, and then build a sign-up page. Claritia drafts all of that from one request, using the tone it learned from the swim school's website.
+[Claritia](/solutions/agencies) is an AI marketing platform that plans a client's campaign and drafts the emails, posts and form in it. Imagine a client that sells HR software is running a webinar on its new time-off tracker. You'd normally write an email, shorten it for X, make it more formal for LinkedIn, and then build a sign-up page. Claritia drafts all of that from one request, using the tone it learned from the client's website.
 
 You edit the drafts, and the client can log in and approve them. There's no charge for client logins, and nothing is sent until someone says yes. After that, workflows can take care of follow-up emails when a person fills in the form.
 
@@ -97,9 +97,9 @@ These are the [prices](/pricing) for one client:
 
 You could make a space for each client, with a list of tasks for the month and a due date and owner for each one. The same tasks can be shown as a list, a board or a calendar. The Core plan adds 1,000 automations a month for repetitive steps, and guest permissions so you can invite clients.
 
-The free plan is generous with people and tight on storage. You get 60 MB in total, and an agency will fill that with photos quickly. Core has unlimited storage.
+The free plan is generous with people and tight on storage. You get 60 MB in total, and an agency will fill that with screenshots and videos quickly. Core has unlimited storage.
 
-ClickUp won't publish or send anything. When a task says "post the new menu", someone still has to open another tool and do it, so think of it as the base you add the others to.
+ClickUp won't publish or send anything. When a task says "post the release notes", someone still has to open another tool and do it, so think of it as the base you add the others to.
 
 #### ClickUp pros and cons
 
@@ -214,7 +214,7 @@ The [plans](https://www.sendible.com/pricing) agencies would look at, billed mon
 
 You can keep the design under control as well. Premier has section locking, which stops a client from changing parts of a template that you'd rather they left alone. Every plan includes unlimited users.
 
-Lite allows five emails a month per contact. That covers a weekly newsletter, but a newsletter plus a three-email sale would go over it, and you'd need Essentials. The page doesn't show what agencies pay, so our totals use the normal prices.
+Lite allows five emails a month per contact. That covers a weekly newsletter, but a newsletter plus a three-email product launch would go over it, and you'd need Essentials. The page doesn't show what agencies pay, so our totals use the normal prices.
 
 Since you pay for contacts, a growing list costs more. When a client goes from 2,500 to 5,000 people, Lite rises from $47 to $75. If your fee is fixed, that comes out of your pocket, so it's worth a line in the contract. Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) goes into packages and prices.
 
@@ -226,7 +226,7 @@ If the same clients want social posts, you'd need a scheduler on top. With Clari
 
 **Where Campaign Monitor shines:**
 - **Billing through the tool**: Clients can pay for what they send without you writing a separate invoice.
-- **Connections to other software**: It lists more than 250 integrations, which helps when every client uses a different shop or CRM.
+- **Connections to other software**: It lists more than 250 integrations, which helps when every client uses a different CRM or billing tool.
 - **Your whole team can use it**: No plan limits the number of users.
 
 **What could be improved:**
@@ -248,7 +248,7 @@ If the same clients want social posts, you'd need a scheduler on top. With Clari
 - **Pricing:** Starter $97, Unlimited $297 and Founder $497 a month, plus usage
 - **What stands out:** one flat price, however many clients you have
 
-[HighLevel](https://www.gohighlevel.com/pricing), also called GoHighLevel, is a CRM and marketing platform built for agencies. It combines contacts, sales pipelines, funnels, websites, forms, email and text messages. For a local business like a locksmith or a dentist, that's often more useful than a content calendar.
+[HighLevel](https://www.gohighlevel.com/pricing), also called GoHighLevel, is a CRM and marketing platform built for agencies. It combines contacts, sales pipelines, funnels, websites, forms, email and text messages. For a client that sells over the phone, like an IT support firm or a reseller of phone systems, that's often more useful than a content calendar.
 
 A typical setup would send a text message as soon as someone fills in a form, then put that person in a pipeline so the client can see who still needs an answer. We've written about [which automations to build first](/blog/marketing-automation-for-agencies) if you want examples.
 
@@ -329,13 +329,13 @@ The [price](https://planable.io/pricing/) is for each client, billed monthly:
 
 It opens more than 1,200 types of file, including Adobe files and live websites, and compares two versions pixel by pixel. You also get a record of who said what, which helps when a client disputes a change after printing.
 
-Only the people who upload and manage proofs count as users. Everyone who just reviews is free. The free plan has two users, one review stage and 2 GB of storage, and that's enough for a small studio.
+Only the people who upload and manage proofs count as users. Everyone who just reviews is free. The free plan has two users, one review stage and 2 GB of storage, and that's enough for a two-person design team.
 
 After that the price goes straight to $199 a month. There's no cheaper step for a third person, so it's sensible to stay on the free plan for as long as you can.
 
 #### Ziflow pros and cons
 
-Ziflow is the best option here for design and video work, and the free plan is a good reason to try it even if you only have the occasional poster.
+Ziflow is the best option here for design and video work, and the free plan is a good reason to try it even if you only have the occasional trade show banner.
 
 If all you approve is social posts, Planable is a better match, since Ziflow doesn't publish anything.
 
@@ -345,7 +345,7 @@ If all you approve is social posts, Planable is a better match, since Ziflow doe
 - **A clear history**: Standard keeps the record for 90 days and Pro for a year.
 
 **What could be improved:**
-- **Nothing between free and $199**: That's a big step for a studio of three.
+- **Nothing between free and $199**: That's a big step for a team of three.
 - **Reminders are manual**: Automatic ones for late clients are only on Enterprise.
 
 #### Ziflow pricing

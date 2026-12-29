@@ -30,14 +30,14 @@ These forms are most useful for booking deposits, classes and workshops, donatio
 
 ## What to look for in a payment form
 
-- **Does it support your processor?** If you already use Square in your shop, a form that only knows Stripe means a second account and two sets of payouts to check.
+- **Does it support your processor?** If you already use Square to sell at trade shows, a form that only knows Stripe means a second account and two sets of payouts to check.
 - **How many payments are included?** Look for a payment limit as well as a submission limit, because they can be very different.
 - **Can you pay for one month?** That matters if most of your sales come in a single season. Some prices here are only shown for a full year.
 - **What does the customer see afterwards?** They should get a clear confirmation, and ideally an email. Check which plan sends it.
 
 ## The 7 best online forms with payment in 2027
 
-The prices are for an example florist who takes 8 deposits in a normal month and 120 workshop orders in December. Each price is the smallest plan that covers the month:
+The prices are for an example hardware startup that builds custom keyboards. It takes 8 deposits in a normal month and 120 orders in December. Each price is the smallest plan that covers the month:
 
 | Tool | Best for | 8 payments | 120 payments | Processors it names |
 |---|---|---|---|---|
@@ -61,9 +61,9 @@ We checked the pricing pages on December 22, 2026, and [Claritia's](/pricing) a 
 - **Pricing:** Growth $59/month, or $47 billed yearly; no payments on the Free plan
 - **What stands out:** a payment can start a series of emails
 
-[Claritia](/platform/forms) is an AI marketing platform with a form builder, email campaigns and social posts. Its forms can work out a price from someone's answers, then charge all of it or a part. A caterer's form could add up dinner for 40 and a bar, for example, and ask for 20% today.
+[Claritia](/platform/forms) is an AI marketing platform with a form builder, email campaigns and social posts. Its forms can work out a price from someone's answers, then charge all of it or a part. A software training company's form could add up a course for 40 people and their exam fees, for example, and ask for 20% today.
 
-Once the payment is in, an email workflow can take over. Customers might get a thank-you straight away, directions two days before, and a request for feedback the week after. You write or edit those emails once and approve them, and every new booking gets the same set.
+Once the payment is in, an email workflow can take over. Customers might get a thank-you straight away, joining instructions two days before, and a request for feedback the week after. You write or edit those emails once and approve them, and every new booking gets the same set.
 
 There are ready-made templates for a [deposit request](/templates/general-deposit-request) and an [event registration](/templates/events-registration). Payments go directly to your own [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square) account.
 
@@ -81,7 +81,7 @@ If you only want a payment button, $59 a month is far too much. Use Tally with S
 - **The price is the same in a busy month**: Growth includes 2,500 submissions, so 120 orders don't change what you pay.
 
 **What could be improved:**
-- **You can't try a payment for free**: Plan to run a small test as soon as you upgrade.
+- **The Free plan can't take payments**: Run a small test during the 14-day trial, because after that you'd need Growth.
 - **It doesn't close a form when you're full**: For a workshop with limited places, you'd have to watch the number yourself.
 - **It's the most expensive one in a quiet month**: Four of the other tools cost nothing for eight deposits.
 
@@ -104,7 +104,7 @@ Every paid plan can take payments:
 
 [Tally](https://tally.so/) is an online form builder where you type your form like a document. Payments through Stripe are [part of the free plan](https://tally.so/pricing), together with logic and calculations. As long as you stay within fair use, there's no limit on how many people can pay.
 
-For a fixed price, such as a $65 class, setup is simple. If you want to charge a percentage of a total that changes, test that first. Tally can calculate on the free plan, but the page doesn't say whether a payment can use the result.
+For a fixed price, such as a $65 online course, setup is simple. If you want to charge a percentage of a total that changes, test that first. Tally can calculate on the free plan, but the page doesn't say whether a payment can use the result.
 
 The missing part is the confirmation email. The free plan can show a thank-you page, but emailing the customer needs Pro. Someone who has just paid $300 will expect a message, so either upgrade or check whether Stripe can send a receipt.
 
@@ -140,7 +140,7 @@ You only need a paid plan for the extras:
 - **Pricing:** free up to 30 orders a month, then $588 a year for Pro
 - **What stands out:** four payment processors, even on the free plan
 
-[Paperform](https://paperform.com/) is a form builder that looks more like a web page. You can put photos and paragraphs between the questions, which makes a real difference for something like a craft workshop. People decide because of the picture and the description, then pay on the same page.
+[Paperform](https://paperform.com/) is a form builder that looks more like a web page. You can put photos and paragraphs between the questions, which makes a real difference for something like a new pair of headphones. People decide because of the picture and the description, then pay on the same page.
 
 It's also the simplest way to start with PayPal or Square. Both work on [the free plan](https://paperform.com/pricing/), along with Stripe and Braintree, and Paperform says it doesn't add a transaction fee.
 
@@ -148,7 +148,7 @@ You get 30 submissions a month before you have to upgrade. Pro removes that limi
 
 #### Paperform pros and cons
 
-Small shops, studios and teachers with fewer than 30 orders a month can use Paperform for free and get a much better-looking form than most.
+Small hardware makers, course creators and trainers with fewer than 30 orders a month can use Paperform for free and get a much better-looking form than most.
 
 If your orders come in one short burst, Cognito Forms lets you pay for a single month. If you have to calculate a total but don't want to pay, look at Tally.
 
@@ -192,7 +192,7 @@ One person who takes a steady number of small orders can run this for free for a
 If several people need to see the orders, it stops being cheap. Free and Pro are for one user, and Team costs $62 a month. Tally Pro includes unlimited teammates for $29.
 
 **Where Cognito Forms shines:**
-- **A low cost for a short rush**: Our florist would pay $24 for December and nothing in the other months.
+- **A low cost for a short rush**: Our keyboard maker would pay $24 for December and nothing in the other months.
 - **A useful free plan**: One hundred paid orders a month is more than many small businesses take.
 - **You can test Pro properly**: Paid plans have a 14-day trial.
 
@@ -339,10 +339,10 @@ The usual misunderstanding is simple. A customer sees "$300", thinks that's the 
 To avoid that, show the full price first and the deposit under it. Put the exact amount on the button:
 
 :::form
-title: Reserve your wedding date
-text: We take one wedding a day.
-Date | *Sat, May 15* / Sat, May 22 / Sat, June 5
-Flowers, from your quote | $1,200
+title: Reserve your team's training day
+text: We train one team a day.
+Date | *Tue, May 18* / Thu, May 27 / Thu, June 3
+On-site training, from your quote | $1,200
 Deposit today, 25% | $300
 button: Pay $300 deposit
 :::
@@ -350,16 +350,16 @@ button: Pay $300 deposit
 Your terms should be above the button as well. People will accept a strict rule if they see it before they pay, and they'll be annoyed if it turns up in an email the next day. Here's some wording to adapt:
 
 :::copy Deposit terms
-**You're paying a [$300] deposit today** to hold [Saturday, May 15].
+**You're paying a [$300] deposit today** to hold [Tuesday, May 18].
 
-**The other [$900]** is due by [May 1]. We'll email you a link.
+**The other [$900]** is due by [May 4]. We'll email you a link.
 
-**If you cancel before [April 15],** you get the deposit back. After that we keep it, because [your flowers have been ordered from the grower].
+**If you cancel before [April 15],** you get the deposit back. After that we keep it, because [your trainer's travel has been booked].
 
 **Questions?** Reply to your receipt and [name] will answer.
 :::
 
-Giving the reason helps. "Deposits are non-refundable" sounds harsh, while an explanation that you've already ordered the materials is easy to understand.
+Giving the reason helps. "Deposits are non-refundable" sounds harsh, while an explanation that you've already paid for the travel is easy to understand.
 
 To collect the rest, make a second form with a single price and send the link about a week before it's due. If your tool can't calculate a percentage, charge everyone the same fixed deposit.
 

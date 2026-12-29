@@ -15,7 +15,7 @@ Below, we compare what each tool's AI does, where it stops, and what you'd pay f
 
 ## What is an AI form builder?
 
-An AI form builder is a form tool that writes the first version for you. You type something like "a quote request for a home cleaning company," and the AI picks the questions and the right kind of field for each. You correct whatever it got wrong and share the form as usual.
+An AI form builder is a form tool that writes the first version for you. You type something like "a quote request for a website security scanner," and the AI picks the questions and the right kind of field for each. You correct whatever it got wrong and share the form as usual.
 
 Many of these tools use AI in other places too:
 
@@ -24,13 +24,13 @@ Many of these tools use AI in other places too:
 - **Writing help** with translations, formulas and answer choices
 - **Reading answers**, such as finding the common themes in open replies
 
-The quality of the draft depends a lot on what you ask for. The AI can guess that a cleaning company needs a name and an address, but it has no way of knowing that you price by the room. If you tell it what you need to decide, you get much more useful questions back:
+The quality of the draft depends a lot on what you ask for. The AI can guess that a security company needs a name and an email address, but it has no way of knowing that you price by the website. If you tell it what you need to decide, you get much more useful questions back:
 
 :::compare
-left: Prompt: "a cleaning form"
+left: Prompt: "a security form"
 right: Prompt that names the decision
-Name, phone, address, "How can we help?" | Rooms, frequency, pets and start week
-"Hi, how much do you charge?" | "5 rooms, every two weeks, one cat"
+Name, phone, company, "How can we help?" | Websites, scan schedule, logins and start week
+"Hi, how much do you charge?" | "5 websites, every two weeks, one with a login"
 Three more questions by email | A price the same day
 :::
 
@@ -41,7 +41,7 @@ Three more questions by email | A price the same day
 - **How much AI is in the plan?** Look for a number of credits or uses a month. If the page doesn't give one, ask before you pay.
 - **Is the form tool itself any good?** You'll use the AI for an afternoon and the form for years, so check the logic, payments and integrations as carefully as you would without the AI.
 
-It's also worth asking how often you'll make a new form. If you build three this month and then leave them alone, the number of answers a plan accepts matters far more than its AI credits. A bigger AI allowance pays off when you make a form for every client or event, have a stack of paper forms to convert, or need the same form in several languages.
+It's also worth asking how often you'll make a new form. If you build three this month and then leave them alone, the number of answers a plan accepts matters far more than its AI credits. A bigger AI allowance pays off when you make a form for every customer or webinar, have a stack of paper forms to convert, or need the same form in several languages.
 
 ## The 8 best AI form builders in 2027
 
@@ -85,17 +85,17 @@ Keep in mind that these plans cover different things. Typeform Basic includes 10
 
 [Claritia](/) is a marketing platform with an AI form builder in it, alongside email, social posts and campaigns. You can start a form by describing it in a sentence, by letting Claritia read your website and suggest one that matches, or by picking one of 1,000 templates.
 
-Once there's a draft, you keep asking for changes in the same plain language. Here's a coffee shop's sign-up form, with a phone number being added on request:
+Once there's a draft, you keep asking for changes in the same plain language. Here's a sign-up form with a phone number being added on request:
 
 ![A sign-up form built by Claritia from one sentence, with a phone field added by chat](/assets/blog/ui/ui-forms-build.webp)
 
-The bigger difference from the other tools here is what happens after someone presses submit. Claritia can draft an email that goes out right away, wait a few days, and then send something different depending on the answers. You approve the wording before any of it goes live. A cleaning company, for instance, could have this ready for every quote request:
+The bigger difference from the other tools here is what happens after someone presses submit. Claritia can draft an email that goes out right away, wait a few days, and then send something different depending on the answers. You approve the wording before any of it goes live. A company that scans websites for security holes, for instance, could have this ready for every quote request:
 
 :::email
-from: Your cleaning company
+from: Your security scanning company
 subject: We have your request, and here is what happens next
-Hi Nora, thanks for the details: 5 rooms, every two weeks, one cat.
-You'll have your price by noon tomorrow. If it suits you, we can start the week of the 9th.
+Hi Nora, thanks for the details: 5 websites, a scan every two weeks, one site with a login.
+You'll have your price by noon tomorrow. If it suits you, your first scan can run the week of the 9th.
 button: Ask us a question
 pop: cal | A clear deadline | Nora knows when to expect a price
 :::
@@ -153,9 +153,9 @@ Where it gets interesting is the AI inside the form itself. A feature called Cla
 
 :::chat
 Your form: What can we help you with?
-Customer: I need a big clean
-Your form: What makes it a big one? For example, a move, an event, or a long gap since the last clean.
-Customer: We're moving out on Friday
+Customer: We need a big scan
+Your form: What makes it a big one? For example, a new website, an audit, or a long gap since the last scan.
+Customer: Our security audit starts on Friday
 :::
 
 When the answers are in, Typeform sorts open replies into themes, and a feature called Ask AI answers questions about your data and draws charts. If you've ever read through 200 survey comments with a highlighter, you'll see the appeal. The result might look something like this:
@@ -163,11 +163,11 @@ When the answers are in, Typeform sorts open replies into themes, and a feature 
 :::board
 title: 40 answers to "How could we do better?"
 columns: Theme | Answers | A typical reply
-Arrival time | 18 of 40 | "Text me when you're close"
-Same cleaner each visit | 12 of 40 | "I liked having Rosa"
-Product smells | 6 of 40 | "Something milder, please"
+Report length | 18 of 40 | "Put the urgent fixes first"
+False alarms | 12 of 40 | "Two of these weren't real"
+Scan times | 6 of 40 | "Run it overnight, please"
 Other | 4 of 40 | "All good"
-pop: chat | Start with arrival times | Nearly half of the answers mention them
+pop: chat | Start with the reports | Nearly half of the answers mention them
 :::
 
 The catch is volume. The free plan stops at 10 responses a month and Basic at 100, which are the tightest limits on this list. The AI analysis also needs the Business plan, so the feature you came for costs $91 a month.
@@ -254,8 +254,8 @@ Uploading a PDF is a real time-saver if your intake form has lived in a shared f
 :::board
 title: What to keep from the old PDF
 columns: Question on paper | Used last year? | Online form
-Number of rooms | +Every quote | Keep
-Pets in the home | +Every quote | Keep
+Number of websites | +Every quote | Keep
+Sites with a login | +Every quote | Keep
 Fax number | -Never | Remove
 Where did you hear about us? | ~Rarely | Make it optional
 pop: pen | Edit first, then upload | Fewer questions to fix later
@@ -304,11 +304,11 @@ Prices are per month with yearly billing:
 The AI can write a complete form from a prompt, or rebuild one from a screenshot or a PDF. It also has an "Ask AI" button inside the editor for single changes, and Tally says those edits leave everything else as it was. That sounds minor until a form is live. If the AI quietly rewords a question halfway through the month, your earlier and later answers no longer match. A careful edit looks like this:
 
 :::board
-title: "Make pets a yes or no question"
+title: "Make logins a yes or no question"
 columns: Question | Before | After
-How many rooms? | Number | Number
-Do you have pets? | Long text | +Yes or no
-Which week should we start? | Date | Date
+How many websites? | Number | Number
+Do any need a login? | Long text | +Yes or no
+When should scans start? | Date | Date
 pop: check | One question changed | The other two are untouched
 :::
 
@@ -351,24 +351,24 @@ You pay for extra features, since responses aren't limited on any plan:
 
 A prompt can build a form or an automated workflow on any plan, the free one included. From Pro, you also get an assistant that helps you write calculations and AI insights in your reports.
 
-The calculations assistant is the reason to look at Paperform over a cheaper tool. Say you charge $25 a room and $20 extra for homes with pets. You explain that to the assistant, and your customer sees an estimate before they've even sent the form:
+The calculations assistant is the reason to look at Paperform over a cheaper tool. Say you sell security scans at $25 a website each month, plus $20 if any of them have pages behind a login. You explain that to the assistant, and your customer sees an estimate before they've even sent the form:
 
 :::form
-title: What would it cost to clean your home?
+title: What would it cost to scan your websites?
 text: The estimate updates as you answer.
-Rooms | 5
+Websites | 5
 How often? | Once / *Every two weeks* / Every week
-Any pets? | No / *Yes*
-Estimated price | $145 a visit
+Any pages behind a login? | No / *Yes*
+Estimated price | $145 a month
 button: Send me the full quote
 pop: grid | 5 × $25, plus $20 | The formula behind the estimate
 :::
 
-People who find the price too high will leave at that point, which saves you writing a quote they'd never accept. If you'd like to see a finished example, this [house cleaning price form](/templates/construction-house-cleaning-price) works out a price from rooms, visit type and extras, and you can put in your own rates.
+People who find the price too high will leave at that point, which saves you writing a quote they'd never accept. If you'd like to see a finished example, this [usage bill estimator](/templates/saas-usage-bill-estimator) is made for software, and this [price form with extras](/templates/construction-house-cleaning-price) comes from another trade but adds things up in the same way. You can put in your own rates.
 
 ### Paperform pros and cons
 
-Paperform fits service businesses that give quotes, take deposits or fill a calendar. It has enough in one place that you might be able to cancel a booking tool or a signature app.
+Paperform fits companies that give quotes, take deposits or book a lot of calls. It has enough in one place that you might be able to cancel a booking tool or a signature app.
 
 For a plain contact form, it's more than you need and the price reflects that. Tally includes calculations for free, so if you're comfortable writing the formula yourself, you could save the $49.
 
@@ -453,7 +453,7 @@ After that, you're on your own. Google says the tool can't edit an existing form
 
 ### Google Forms pros and cons
 
-Google Forms is a good fit when you're asking people you already know, such as colleagues, students or club members. Everyone recognizes it, and nobody will mind how it looks.
+Google Forms is a good fit when you're asking people you already know, such as colleagues, beta testers or members of a user group. Everyone recognizes it, and nobody will mind how it looks.
 
 It's not the one to pick for long forms or for changing a form by chat, since the AI stops at the first draft. Tally does both on its free plan.
 
@@ -493,7 +493,7 @@ Nearly every tool does well on the first request, so pay attention to the second
 :::steps
 title: A short test for any AI form builder
 pen | Ask for a form | One sentence, with the decision in it
-chat | Ask for one change | "Make pets a yes or no question"
+chat | Ask for one change | "Make logins a yes or no question"
 search | Read the whole form | Did anything else move?
 check | Fill it in | On a phone, as a customer would
 :::
@@ -501,7 +501,7 @@ check | Fill it in | On a phone, as a customer would
 For the prompt, say who the form is for and what you need to decide. This one gives the AI enough to work with, and you can swap in your own business:
 
 :::copy A prompt that gets you a useful form
-A quote request for a home cleaning company. I need the number of rooms, how often they want cleaning, whether there are pets, and the start week, so I can send a price without asking anything else.
+A quote request for a website security scanner. I need the number of websites, how often they want a scan, whether any pages need a login, and the start week, so I can send a price without asking anything else.
 :::
 
 Whichever tool you end up with, read every question before you share the form. The AI wrote it, but customers will see your name at the top.

@@ -58,7 +58,7 @@ We read these prices on the companies' own pages on December 22, 2026, and Clari
 - **Pricing:** $59/month for 10,000 emails on Growth; there's a small free plan and a 14-day trial of Pro
 - **What stands out:** it covers the social posting HubSpot saves for Professional, on every plan
 
-[Claritia](/) is an AI marketing platform that plans and drafts campaigns. You describe what you want to happen, for example "fill our March open day," and it prepares a sign-up form, an email to past customers, a few social posts and a reminder. Everything appears on one calendar as a draft, and it's only sent once you've approved it.
+[Claritia](/) is an AI marketing platform that plans and drafts campaigns. You describe what you want to happen, for example "fill our March webinar on the new reporting features," and it prepares a sign-up form, an email to your trial users, a few social posts and a reminder. Everything appears on one calendar as a draft, and it's only sent once you've approved it.
 
 Before it writes anything, its AI agent Tia reads your website and picks up your colors, fonts and the way you write. The first drafts therefore look like your company, which saves some of the time you'd otherwise spend setting up templates.
 
@@ -101,11 +101,11 @@ All [plans](/pricing) include email, social posts and forms:
 
 [ActiveCampaign](https://www.activecampaign.com/) is an email marketing tool with very good automation, and it also handles texts and WhatsApp. If HubSpot's ten-action limit is what made you start looking, this is the most direct fix.
 
-Here's the kind of thing it's good at. Someone visits your showroom, likes what they see and goes home to think about it. They get a thank-you and a price guide the same day, and a week later the next email depends on whether they opened the guide:
+Here's the kind of thing it's good at. Someone joins a demo of your software, likes what they see and wants to think about it. They get a thank-you and a price guide the same day, and a week later the next email depends on whether they opened the guide:
 
 :::steps
-title: After a showroom visit
-home | Omar visits on Saturday | He leaves his email
+title: After a product demo
+cal | Omar joins a demo on Tuesday | He leaves his email
 mail | Thank-you and price guide | The same day
 cal | Wait one week | No email
 flow | Did he open the guide? | Yes: an offer. No: a shorter summary
@@ -150,7 +150,7 @@ These [prices](https://www.activecampaign.com/pricing) are for 2,500 contacts, p
 
 [Brevo](https://www.brevo.com/) is an email and text marketing tool with a simple sales CRM. It charges for sending, so past customers don't add much to the bill until you write to them.
 
-Think of a company that sells something people buy once, such as a garden sauna. Last year's customers won't order another, but they do talk to their neighbors, and two friendly emails a year would be about right. Most tools in this guide would charge you for those people every month.
+Think of a company that sells something people buy once, such as a video editor with a lifetime license. Last year's customers won't buy it again, but they do recommend it to colleagues, and two friendly emails a year would be about right. Most tools in this guide would charge you for those people every month.
 
 For anything automated you'll want the Standard plan. It adds unlimited automations, A/B tests and one landing page, and it takes Brevo's logo off your emails. Newsletters and transactional emails, such as receipts, come out of the same monthly allowance.
 
@@ -191,7 +191,7 @@ If you publish a lot of landing pages, or several people need to work in it, loo
 
 [Mailchimp](https://mailchimp.com/) is probably the best-known email marketing tool there is. The editor is friendly, there's a guide for nearly everything, and a new colleague can often find their way around on the first day.
 
-It connects to more than 300 other apps, so your website, booking tool or shop is likely to be covered. There are forms and landing pages, and a text message add-on if you need it.
+It connects to more than 300 other apps, so your website, billing tool or help desk is likely to be covered. There are forms and landing pages, and a text message add-on if you need it.
 
 Be careful about which plan you choose. Essentials stops an automation at four steps, which is fewer than the ten you have in HubSpot now. Standard removes that problem and adds AI writing, so it's the one to compare.
 
@@ -271,7 +271,7 @@ These are the [prices](https://www.mailerlite.com/pricing) for 2,500 subscribers
 - **Pricing:** Email $60/month or Marketing $80/month for 2,500 profiles
 - **What stands out:** it uses what each shopper viewed and bought to decide who gets what
 
-[Klaviyo](https://www.klaviyo.com/) is an email, text and WhatsApp marketing tool built around store data. Once it's connected to your shop, someone who has looked at the same boots three times in a week can get an email about those boots.
+[Klaviyo](https://www.klaviyo.com/) is an email, text and WhatsApp marketing tool built around store data. Once it's connected to your store, someone who has looked at the same headphones three times in a week can get an email about those headphones.
 
 One automation can mix email and texts, so a customer who doesn't open the first message can get a short text a day later. The Marketing plan adds product reviews and social marketing for your whole list.
 
@@ -286,12 +286,12 @@ For a store that's been trying to make HubSpot work, Klaviyo will feel like a mu
 Companies that sell services, or anything with a long sales conversation, should choose ActiveCampaign or stay with HubSpot.
 
 **Where Klaviyo shines:**
-- **Store data and messages in one place**: You can write to people based on what they did in your shop today.
+- **Store data and messages in one place**: You can write to people based on what they did in your store today.
 - **Email and texts together**: Both can be steps in the same automation.
 - **Reviews are included**: You can collect them on the Email plan for up to 50 orders a month, and without a limit on Marketing.
 
 **What could be improved:**
-- **It needs a store**: A consultancy or a local service won't get its money's worth.
+- **It needs a store**: A software company or a consultancy won't get its money's worth.
 - **Big lists are expensive**: It goes from $150 a month at 10,000 people to $350 at 15,000.
 
 #### Klaviyo pricing
@@ -312,7 +312,7 @@ Companies that sell services, or anything with a long sales conversation, should
 
 [GetResponse](https://www.getresponse.com/) is an email marketing platform that also runs webinars, online courses and sales funnels. Those are usually separate tools, and somebody has to copy the list of sign-ups from one to the other.
 
-With everything in one account, the invitation, the reminder and the follow-up all use the same list. If you hosted an online evening about choosing a product like yours, people who came could get one email afterwards and those who missed it could get another.
+With everything in one account, the invitation, the reminder and the follow-up all use the same list. If you hosted a webinar about choosing a product like yours, people who came could get one email afterwards and those who missed it could get another.
 
 Every plan includes landing pages and unlimited emails. What changes is the automation: Starter only allows one of your own, so plan on Marketer if you want proper follow-ups, or Creator if you want webinars.
 

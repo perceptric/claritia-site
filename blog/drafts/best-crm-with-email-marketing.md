@@ -6,7 +6,7 @@ kind: integration
 date: 2027-04-21
 ---
 
-If your sales notes are in one program and your newsletter goes out from another, sooner or later a customer gets the wrong email. Someone pays a deposit on Tuesday, and on Thursday your newsletter asks if they've thought about booking. It's a small embarrassment, and it's worse for the person who's still waiting for a quote.
+If your sales notes are in one program and your newsletter goes out from another, sooner or later a customer gets the wrong email. Someone signs up for a yearly plan on Tuesday, and on Thursday your newsletter asks if they've thought about booking a demo. It's a small embarrassment, and it's worse for the person who's still waiting for a quote.
 
 A CRM with email marketing keeps both in one place, so you can see who has an open quote and write to exactly those people. There are plenty of them, but most are strong at one half and only acceptable at the other. The question to ask is which half matters more to you.
 
@@ -143,7 +143,7 @@ The [first two plans](https://www.brevo.com/pricing/) start at 5,000 emails a mo
 
 [ActiveCampaign](https://www.activecampaign.com/) is an email automation tool that you can add a CRM to. The email side is what it's known for, and it's particularly good when a decision takes time.
 
-Imagine you restore old pianos, and someone asks what theirs would cost. They get the quote, then photos of a similar piano a week later. In week three they get an honest answer to "is it even worth it?" and in week five an invitation to come and hear one that's finished. ActiveCampaign can run all of that by itself once you have set it up.
+Imagine you sell payroll software, and a company with 80 employees asks what it would cost. They get the quote, then a story from a customer of a similar size a week later. In week three they get an honest answer to "is it even worth switching?" and in week five an invitation to watch a full pay run in a live demo. ActiveCampaign can run all of that by itself once you have set it up.
 
 The CRM is the weaker half. Pipelines are a paid add-on from the Plus plan up, and the pricing page doesn't say how much they cost. Plus also includes only one user, so a team needs Pro, which has three.
 
@@ -176,11 +176,11 @@ For 2,500 contacts, the page shows these [monthly rates with yearly billing](htt
 
 ### 4. HighLevel
 
-- **Best for:** local businesses whose customers reply to texts
+- **Best for:** teams whose customers reply to texts sooner than emails
 - **Pricing:** Starter $97/month; Unlimited $297/month; both plus usage; 14-day trial
 - **What stands out:** unlimited users and contacts at a flat price
 
-[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform that brings texts, calls, emails and deals together. It's a good fit for roofers, clinics, gyms and similar businesses, where five emails might get no answer and one text gets a "yes, Tuesday works."
+[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform that brings texts, calls, emails and deals together. It's a good fit if your buyers are rarely at a desk, as they are for a company that sells a field service app. Five emails might get no answer there, and one text gets a "yes, Tuesday works for the demo."
 
 All the messages with a customer sit next to their deal, whichever way they were sent. You also get funnels, websites, forms and automated workflows, and it can manage social media posts and reviews.
 
@@ -232,7 +232,7 @@ You'll notice the low price on the CRM side. If people read your page and buy, t
 
 #### Systeme.io pros and cons
 
-For online sellers, coaches and anyone with a small budget, Systeme.io offers a lot for $17 a month. It's the cheapest option on this list for our example company.
+For online sellers, course creators and anyone with a small budget, Systeme.io offers a lot for $17 a month. It's the cheapest option on this list for our example company.
 
 If you sell through conversations and quotes, it isn't the right tool, however attractive the price. Zoho CRM costs more and will save you a lot of confusion.
 
@@ -430,11 +430,11 @@ Here's an email you can use for the test:
 
 Hi [First name],
 
-You have our quote for [the job], and I'd guess you have one or two others. These three questions make them easier to compare:
+You have our quote for [the plan and number of users], and I'd guess you have one or two others. These three questions make them easier to compare:
 
-- Is [collection and delivery] in the price?
-- What happens if you find [something worse] once you've started?
-- How long is the work guaranteed?
+- Is [setup and importing your data] in the price?
+- What happens to the price if you [add ten more users] halfway through the year?
+- How do you get your data out if you leave?
 
 Our answers are on page [number]. If anything's unclear, reply here and I'll call you.
 

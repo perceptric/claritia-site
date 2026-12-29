@@ -243,7 +243,7 @@ An email about one stay goes to one person. A seasonal one goes to hundreds, and
 - **People who are already coming.** If someone's booked for September and you invite them for October, they'll call to ask whether the first booking went through. Leave them out.
 - **People who are waiting for an answer.** If there's a complaint open and an offer arrives, it looks like nobody read it. Sort that out first.
 - **People who are on there twice.** Keep the address they use.
-- **People who live down the road.** They won't book a room, but they might come for dinner. Give them a list of their own, and have a look at our [restaurant email guide](/blog/email-marketing-for-restaurants).
+- **People who live down the road.** They won't book a room, but they might come for dinner. Give them a list of their own. Our [guide to emails about dinner and tables](/blog/email-marketing-for-restaurants) covers what to send them.
 
 Check the photo, too. If it's an October email, it should be an October picture.
 
@@ -255,7 +255,7 @@ You'll probably use two tools, and you've got one of them.
 
 **An email tool** keeps your groups and who said yes. That's for the seasonal ones.
 
-Only count the people you're allowed to write to. The Larch has had 4,200 guests, and 2,600 of them agreed to hear from it, so 2,600 is the number to take shopping. We read MailerLite's prices on December 22, 2026, and Claritia is our own product.
+Only count the people you're allowed to write to. The Larch has had 4,200 guests, and 2,600 of them agreed to hear from it, so 2,600 is the number to compare prices with. We read MailerLite's prices on December 22, 2026.
 
 | | [MailerLite](https://www.mailerlite.com/pricing) Comfort | [Claritia](/pricing) Growth |
 |---|---|---|
@@ -269,7 +269,7 @@ So at this size MailerLite is $10 a month cheaper. If you were just under 2,500 
 
 [Claritia](/solutions/small-business) makes sense when filling November means an email to past guests and also a few posts for people who've never heard of you, all with the same dates and price. You upload your guest list as a CSV file and describe who you want in plain words: "stayed in October and said yes to our letter." It drafts the email and the posts in the way your hotel talks, and nothing goes out until an owner approves it.
 
-This group was made from a shop's customers. Guests work the same way, as long as what you're asking about is in the file:
+This group was made from an online store's customers. Guests work the same way, as long as what you're asking about is in the file:
 
 ![A group of past customers in Claritia, found by describing them in one sentence](/assets/blog/ui/ui-email-segment.webp)
 
@@ -301,7 +301,7 @@ Three days before a short stay. For a longer trip, send one about two weeks ahea
 
 ### What is the best email marketing software for hotels?
 
-Your own booking system for anything tied to an arrival date, if it can do it. For seasonal emails, a general tool such as MailerLite is fine. We'd suggest ours, Claritia, if you also want the social posts done.
+Your own booking system for anything tied to an arrival date, if it can do it. For seasonal emails, a general tool such as MailerLite is fine. Claritia makes sense if you also want the social posts done.
 
 ### Do we have to offer returning guests a discount?
 

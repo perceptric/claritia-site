@@ -4,10 +4,10 @@ description: Google Forms is free and suits people who know you. Typeform costs 
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
-Google Forms is the better choice for people who already know you, such as staff, students and members. It's free, and they won't judge you by the design. Typeform is the better choice for strangers on your website, because its one-question layout looks more polished and its logic goes further.
+Google Forms is the better choice for people who already know you, such as your team, beta testers and customers. It's free, and they won't judge you by the design. Typeform is the better choice for strangers on your website, because its one-question layout looks more polished and its logic goes further.
 
 The main risk with Typeform is its response limit. The free plan takes 10 answers a month and Basic takes 100, so a form that does well can push you to a $56 plan.
 
@@ -54,10 +54,10 @@ You drag your questions into order and share the form by email, link or embed. O
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-Consider a small language school with six teachers. We'll use it as the example from here on, and its details are illustrative. Each term, the director asks the teachers which evenings they can work. Google Forms turns the six replies into a chart as they come in:
+Consider a small company that makes reporting software, with six people who give demos. We'll use it as the example from here on, and its details are illustrative. Each quarter, the sales lead asks the six which afternoons they can take demos. Google Forms turns the six replies into a chart as they come in:
 
 :::chart
-title: Which evenings can you teach? (6 responses)
+title: Which afternoons can you give demos? (6 responses)
 unit:
 Monday: 3
 Tuesday: 5
@@ -65,7 +65,7 @@ Wednesday: 2
 Thursday: 4
 :::
 
-The director can schedule classes on Tuesday and Thursday without calling anyone. For a question like this, Google Forms does the whole job at no cost.
+The sales lead can open demo times on Tuesday and Thursday without asking anyone twice. For a question like this, Google Forms does the whole job at no cost.
 
 ## What is Typeform?
 
@@ -82,21 +82,21 @@ Check the plan before you count on Salesforce. The pricing page lists it under G
 
 [![Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-The language school has a job for this tool too. Its website offers a free trial lesson, and the people who ask for one have never met the school. This is the form they fill in:
+The software company has a job for this tool too. Its website offers a free demo, and the people who ask for one have never spoken to the company. This is the form they fill in:
 
 :::form
-title: Your free trial lesson
-text: Thirty minutes with one teacher, online or in class.
+title: Your free demo
+text: Thirty minutes on a video call, with your own numbers.
 What should we call you? | Amara
-Which language? | *Spanish* / Italian / Portuguese
-How much do you know already? | None yet / *A little* / I get by
-When suits you? | Mornings / *Evenings*
+What do you want to report on? | *Sales* / Support / Website traffic
+How do you do it today? | By hand / *In spreadsheets* / In another tool
+When suits you? | Mornings / *Afternoons*
 Where should we write? | amara@example.com
-button: Ask for my lesson
-pop: globe | Amara's first contact with the school | She found it through search
+button: Ask for my demo
+pop: globe | Amara's first contact with the company | She found it through search
 :::
 
-The staff survey only has to work. The trial lesson form also has to persuade, and that is what you pay Typeform for.
+The team survey only has to work. The demo form also has to persuade, and that is what you pay Typeform for.
 
 ## Google Forms vs Typeform pricing
 
@@ -116,19 +116,19 @@ The responses column decides your bill:
 - **It covers all your forms together.** On the free plan, two forms with five answers each use up the month.
 - **Your forms close when you reach it.** Typeform emails you at 90% and at 100%. At 100%, forms go private until the next month starts or you upgrade.
 
-To estimate your own plan, add up every form in your busiest month. September is the school's busiest, with three forms live:
+To estimate your own plan, add up every form in your busiest month. September is the software company's busiest, with three forms live:
 
 :::board
 title: Answers in September
 columns: Form | Answers | Share
-Trial lesson request | 320 | 75%
+Demo request | 320 | 75%
 Newsletter sign-up | 60 | 14%
-Course feedback | 45 | 11%
+Onboarding feedback | 45 | 11%
 #All forms | 425 | 100%
 pop: flag | 425 answers, one shared limit | Basic includes 100
 :::
 
-The safe choice for 425 answers is Plus, which comes to $672 for a year at $56 a month. The school needs it even with only one person building the forms.
+The safe choice for 425 answers is Plus, which comes to $672 for a year at $56 a month. The company needs it even with only one person building the forms.
 
 The alternative is to stay on Basic and add responses, up to 750 a month. The pricing page doesn't show what the extra ones cost, so get that price before you choose Basic for its lower rate.
 
@@ -156,13 +156,13 @@ This is what you can change in each tool:
 - **Typeform:** Themes and your logo. Plus also takes Typeform's branding off and adds a custom subdomain.
 - **Google Forms:** The theme color, the font and the header image. You can also place images or videos between questions.
 
-Even with those changes, a Google Form still looks like a Google Form. The larger difference is how the questions are presented. In Typeform, the school's trial lesson form becomes five short screens:
+Even with those changes, a Google Form still looks like a Google Form. The larger difference is how the questions are presented. In Typeform, the company's demo form becomes five short screens:
 
 :::steps
-title: The trial lesson form on Amara's phone
+title: The demo form on Amara's phone
 pen | What should we call you? | Screen 1
-globe | Which language? | Screen 2
-chart | How much do you know? | Screen 3
+chart | What do you want to report on? | Screen 2
+page | How do you do it today? | Screen 3
 cal | When suits you? | Screen 4
 mail | Where should we write? | Screen 5
 :::
@@ -171,8 +171,8 @@ Amara only ever has one thing to answer, so the form feels short. In Google Form
 
 Whether that is worth paying for depends on the person answering:
 
-- **A teacher filling in the term survey** wants to finish it. The design makes no difference.
-- **A stranger asking for a trial lesson** is deciding whether the school is any good. The form is part of the evidence.
+- **A colleague filling in the team survey** wants to finish it. The design makes no difference.
+- **A stranger asking for a demo** is deciding whether the software is any good. The form is part of the evidence.
 
 ## Logic and question types
 
@@ -185,7 +185,7 @@ Google Forms has the question types most forms need:
 - **Ratings:** Linear scale, rating and grids
 - **Other:** Date, time and file upload
 
-Its logic works through sections: the answer to a choice question decides which section comes next. That's enough to ask "Are you a new or returning student?" and give each group its own page.
+Its logic works through sections: the answer to a choice question decides which section comes next. That's enough to ask "Are you a new or existing customer?" and give each group its own page.
 
 Typeform can react to smaller details:
 
@@ -193,20 +193,20 @@ Typeform can react to smaller details:
 - **Hidden fields** pass in data such as a name or a campaign tag.
 - **Scores** add up points and show each person their own result.
 
-With scores, the school could build a "Which course suits you?" quiz. Each answer adds points, and the total decides which course the person sees at the end. This is one student's result:
+With scores, the company could build a "Which plan suits you?" quiz. Each answer adds points, and the total decides which plan the person sees at the end. This is one visitor's result:
 
 :::score
-title: Which course suits Tomas?
-Can order dinner in Spanish | +20
-Follows a film with subtitles | +25
-Can write a short email | +10
-Wants to talk more than write | +5
-verdict: 40 to 69 points: evening conversation class
+title: Which plan suits Tomas?
+Builds ten reports a month | +20
+Pulls numbers from three tools | +25
+Shares reports with one team | +10
+Wants them sent by email | +5
+verdict: 40 to 69 points: the Team plan
 :::
 
-Someone with 10 points would see the beginners' course. The quiz sorts people by level before anyone picks up the phone, although the points take some testing to get right.
+Someone with 10 points would see the smallest plan. The quiz sorts people by what they need before anyone picks up the phone, although the points take some testing to get right.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to reply to every new student automatically, including while you're teaching.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to reply to every demo request automatically, including after working hours.
 
 ## File uploads, payments and quizzes
 
@@ -216,18 +216,18 @@ Typeform is better for payments and customer uploads. Google Forms is better for
 - **Payments:** Google Forms has no payment question. Typeform takes payments through Stripe and PayPal on paid plans.
 - **Quizzes:** Google Forms gives you answer keys, points, automatic grading and feedback. Typeform offers knowledge quizzes and outcome quizzes.
 
-The school's placement test, with 30 grammar questions, belongs in Google Forms. It marks each test for free, and the director only has to match scores to levels:
+The company's product test for new support staff, with 30 questions, belongs in Google Forms. It marks each test for free, and the support lead only has to match scores to next steps:
 
 :::board
-title: Spanish placement test
-columns: Student | Score | Class
-Amara | 9 of 30 | #Beginner
-Tomas | 21 of 30 | #Intermediate
-Ines | 28 of 30 | #Advanced
-pop: check | Marked by Google Forms | The school set the score for each level
+title: Product test for new support staff
+columns: New hire | Score | Next step
+Lena | 9 of 30 | #More training
+Marco | 21 of 30 | #Answers with a colleague
+Ines | 28 of 30 | #Answers on her own
+pop: check | Marked by Google Forms | The support lead set the score for each step
 :::
 
-If the course needs a deposit, use Typeform or another tool with payments.
+If you sell a paid workshop or setup package, use Typeform or another tool with payments.
 
 ## Team features
 
@@ -276,40 +276,40 @@ Cons:
 
 Start with who fills in the form, because that usually settles it:
 
-- **Choose Google Forms** if they are your team, students or members and already trust you.
+- **Choose Google Forms** if they are your team, beta testers or customers and already trust you.
 - **Choose Google Forms** if you need graded quizzes, or you collect many answers with no budget.
 - **Choose Typeform** if the form sits on your website and has to win over strangers.
 - **Choose Typeform** if you want scores and calculations in a form that looks like your brand.
 
-You can also use both. The language school would keep Google Forms for the teacher schedule and the placement test. It would pay for Typeform only if the trial lesson form brings in enough students to cover $672 a year.
+You can also use both. The software company would keep Google Forms for the demo schedule and the product test. It would pay for Typeform only if the demo form brings in enough customers to cover $672 a year.
 
-Neither choice covers what happens after the form. Amara asks for her lesson at 5:50 in the evening, when every teacher is in class. The next few hours can go two ways:
+Neither choice covers what happens after the form. Amara asks for her demo at 5:50 in the evening, when the sales team has stopped for the day. The next few hours can go two ways:
 
 :::compare
 left: No reply until morning
 right: A reply within minutes
 Amara wonders if the form worked | Amara knows her request arrived
-She asks a second school that evening | She sees which evenings have places
-The director writes back at 9:00 | The director only has to confirm the time
+She asks a second company that evening | She sees which afternoons are free
+The sales lead writes back at 9:00 | The sales lead only has to confirm the time
 :::
 
 If your form brings in customers, plan the reply before you pay for a better form.
 
 ## Claritia as an alternative to Google Forms and Typeform
 
-[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. We make it, so weigh this section accordingly. It fits when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
+[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. It fits when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Claritia drafts the emails, and they wait until you approve them. For the language school, the first one could reach Amara while the teachers are still in class:
+Claritia drafts the emails, and they wait until you approve them. For the software company, the first one could reach Amara while she's still at her desk:
 
 :::email
-from: Your language school
-subject: Your Spanish trial lesson
-Hi Amara, thanks for asking about a trial lesson. You said evenings suit you, and our Spanish teachers have places on Tuesdays and Thursdays.
-You don't need a book or any preparation. Reply with the day you prefer, and we'll confirm the time tomorrow morning.
-button: See how a trial lesson works
-pop: check | Approved once by the director | It answers every new request
+from: Your reporting software
+subject: Your sales reporting demo
+Hi Amara, thanks for asking about a demo. You said afternoons suit you, and we have free times on Tuesdays and Thursdays.
+You don't need to prepare anything, though a recent sales spreadsheet helps. Reply with the day you prefer, and we'll confirm the time tomorrow morning.
+button: See how a demo works
+pop: check | Approved once by the sales lead | It answers every new request
 :::
 
 You can see the rest on the [Claritia Forms](/products/forms) page. What helps you most depends on your current tool:
@@ -333,10 +333,10 @@ Consider these gaps before you decide:
 - Its Free plan is small next to Google Forms, which has no monthly plan to run out of.
 
 :::banner drawing
-title: Start from a finished trial lesson form
-text: It asks for a name, an email, a subject and the best time. Change any question to suit your school.
-button: Open the trial lesson form
-link: /templates/education-trial-lesson
+title: Start from a finished demo request form
+text: The questions are written for software companies, and you can change any of them.
+button: Open the demo request form
+link: /templates/saas-demo-request
 show: build
 :::
 

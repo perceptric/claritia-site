@@ -41,7 +41,7 @@ One tool in this list, Formspree, only does the right-hand side. You write the f
 
 Changing tools later means replacing the code on every page, so spend a few minutes on these questions first.
 
-- **Will the free limit survive a busy month?** A plan with 100 answers looks generous in January. For a bike repair shop that gets 30 requests in winter and 140 in May, it's too small by spring.
+- **Will the free limit survive a busy month?** A plan with 100 answers looks generous in January. For a company with a time tracking app that gets 30 requests in a quiet month and 140 after a big release, it's too small when it matters most.
 - **What does it cost to remove the badge?** Most free forms show the tool's name. It rarely matters on an internal form, but it can look unfinished on a page where people decide whether to trust you.
 - **How does the form sit in the page?** Open one of the tool's sample forms on your phone. Text should be readable without zooming, and you shouldn't have to scroll inside a small box.
 - **Is there spam protection on the free plan?** A public form attracts junk, and on a plan that counts answers the junk can use up your limit.
@@ -63,13 +63,13 @@ Jotform's pricing page doesn't make it clear. Formspree has no badge on the form
 Spam is worth a closer look too. The usual defenses are a background check, a hidden field that only bots fill in, and a filter for throwaway email addresses. Together they can clear up an inbox like this one:
 
 :::board
-title: Monday morning at a bike shop
+title: Monday morning at a small app company
 columns: Sender | Message | Result
-Leo Marsh | Brakes squeal downhill | +Real request
+Leo Marsh | The export button does nothing | +Real request
 bot-4471 | Cheap website traffic | -Background check failed
 John John | Win a prize today | -Hidden field filled in
 qwerty | Test test | -Throwaway address
-Mia Torres | Flat rear tire, photo added | +Real request
+Mia Torres | Timer stops early, screenshot added | +Real request
 pop: shield | Three junk messages stopped | Two requests left to answer
 :::
 
@@ -117,19 +117,19 @@ Because the script loads after your page does, visitors see your content first. 
 
 You can make the form by describing it in a sentence, dragging fields into place, or picking one of 1,000 templates. Logic, calculations and spam protection are all free. The spam part combines Cloudflare Turnstile, a hidden trap for bots, and a block on disposable email addresses.
 
-Then there's the reply. Claritia drafts follow-up emails in your brand's voice and holds them until you approve them. After that, a repair request sent in the evening is answered within moments:
+Then there's the reply. Claritia drafts follow-up emails in your brand's voice and holds them until you approve them. After that, a bug report sent in the evening is answered within moments:
 
 :::email
-from: Your bike shop
-subject: We got your request about the brakes
-Hi Leo, thanks for writing. Squealing on downhills is usually a quick fix.
-We'll email you a price before noon tomorrow. If you bring the bike in, please bring the key for any lock that is still on the frame.
-button: See our address and hours
+from: Your time tracking app
+subject: We got your report about the export
+Hi Leo, thanks for writing. An export that won't start is usually a quick fix.
+We'll email you an answer before noon tomorrow. If you can, reply with the name of your browser and the project you were exporting.
+button: See the status page
 :::
 
 ### Claritia pros and cons
 
-It's a good choice if the form on your site brings in work and you can't always answer right away. A repair shop, a photographer or a small agency would get something from the emails as well as the form.
+It's a good choice if the form on your site brings in work and you can't always answer right away. A small software company, a freelance developer or an agency would get something from the emails as well as the form.
 
 If you only want answers in your inbox, choose Tally or Fillout. Their free plans take many more, and Claritia's 100 a month will be tight for a busy site.
 
@@ -164,13 +164,13 @@ You can have 14 days of the Pro plan for free, with no card, before you decide. 
 
 [Tally](https://tally.so/) is where most people should begin. You write the form as if it were a short document, press publish, and copy the code. It can sit in the page like normal content, open as a popup, or fill the whole page, and Tally's help pages say you don't need to pay for any of them.
 
-The free plan doesn't cap forms or submissions within fair use. It also covers logic, calculations, hidden fields, signatures and Stripe payments. File uploads are included up to 10 MB each, which is plenty if you want people to add a photo of the thing that's broken.
+The free plan doesn't cap forms or submissions within fair use. It also covers logic, calculations, hidden fields, signatures and Stripe payments. File uploads are included up to 10 MB each, which is plenty if you want people to add a screenshot of the thing that's broken.
 
 Answers can go to Google Sheets, Notion or Airtable, or through Zapier, Make and webhooks to nearly anything else. That's useful if you know a developer, because a webhook can pass each answer to your own code.
 
 ### Tally pros and cons
 
-If your form needs to be free, look decent and stay up in a busy month, use Tally. It fits hobby sites and small businesses equally well.
+If your form needs to be free, look decent and stay up in a busy month, use Tally. It fits side projects and company sites equally well.
 
 If you want it to look like the rest of your website, you'll reach the edge of the free plan sooner. Custom CSS and removing the badge both need Pro, so a developer might be happier with Formspree.
 
@@ -254,7 +254,7 @@ For a website form, the limit is what counts. The free plan takes 100 submission
 
 ### Jotform pros and cons
 
-It's a good match if you need an unusual form for your site and don't expect many people to use it, such as a wholesale application or a volunteer sign-up.
+It's a good match if you need an unusual form for your site and don't expect many people to use it, such as a reseller application or a speaker sign-up.
 
 For a main contact form, there's a real risk of reaching 100 in a good month. Tally does the same job without counting.
 
@@ -285,12 +285,12 @@ You pay for [higher limits](https://www.jotform.com/pricing/). With yearly billi
 - **Pricing:** Free plan; Pro at $24/month or $19 billed yearly; Team at $62 or $49
 - **What stands out:** calculations, payments and two kinds of embed code, all free
 
-[Cognito Forms](https://www.cognitoforms.com/) is the one to use when your form has to add something up. You write a calculation once, and visitors see the price change as they choose. A repair shop could let people put together their own tune-up:
+[Cognito Forms](https://www.cognitoforms.com/) is the one to use when your form has to add something up. You write a calculation once, and visitors see the price change as they choose. The time tracking company could let customers put together their own setup help:
 
 :::form
-title: Book your spring tune-up
-Tune-up | Basic, $45 / *Full, $80*
-New brake pads | None / Front, $15 / *Front and back, $30*
+title: Book your setup
+Setup | Basic, $45 / *Full, $80*
+Import old timesheets | None / One file, $15 / *Up to five files, $30*
 Your total | $110
 button: Send my order
 :::
@@ -301,13 +301,13 @@ It's also thoughtful about embedding. There are two codes to choose from. One pu
 
 ### Cognito Forms pros and cons
 
-If people keep emailing to ask what something costs, a form like this can answer them before they write. It works for repairs, rentals, catering and small shops.
+If people keep emailing to ask what something costs, a form like this can answer them before they write. It works for setup help, training, device rentals and small add-ons.
 
 It's less convincing as a simple contact form. The free plan stops at 100 entries for one user, so Tally or Fillout make more sense there.
 
 **Where Cognito Forms shines:**
 - **Visitors get a price straight away**: You get an order in return, not a question.
-- **You can sell from a plain HTML page**: There's no need for a full online shop if you only have a few things to sell.
+- **You can sell from a plain HTML page**: There's no need for a full online store if you only have a few things to sell.
 - **Removing the badge is cheap**: At $19 a month billed yearly, Pro is the least expensive way in this guide to get a clean form.
 
 **What could be improved:**
@@ -331,13 +331,13 @@ Every plan [allows unlimited forms](https://www.cognitoforms.com/pricing) and pa
 
 [![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-- **Best for:** club sign-ups, staff surveys and other forms where looks don't matter much
+- **Best for:** meetup sign-ups, staff surveys and other forms where looks don't matter much
 - **Pricing:** Free with a Google account; from $7/user a month in Google Workspace
 - **What stands out:** you probably know how to use it already
 
 [Google Forms](https://www.google.com/forms/about/) isn't really made for websites, but you can use it on one. Open the More menu, choose Embed HTML, and copy the code. The form appears in a small window on your page.
 
-It will still look like a Google Form when it gets there, with its own spacing and its own scrollbar if the window is too short. On a club page or an internal site, nobody will mind. On the front page of a shop, it can feel out of place.
+It will still look like a Google Form when it gets there, with its own spacing and its own scrollbar if the window is too short. On a user group page or an internal site, nobody will mind. On the front page of a product site, it can feel out of place.
 
 Behind the form, everything is as reliable as you'd expect. Answers become charts as they arrive and can go to Google Sheets, quizzes are graded for you, and questions can follow from earlier answers in a simple way.
 
@@ -375,7 +375,7 @@ For customers, any other tool in this guide will look more like part of your web
 If you're comfortable with code, this is the cleanest solution. There's nothing to embed and no style to override, because the form is part of your page. You can use any HTML, CSS or scripts you like, and there's a React library too. If a friend looks after your site, the conversation is a short one:
 
 :::chat
-You: Could you add a repair form to our site? It should email us.
+You: Could you add a bug report form to our site? It should email us.
 Kim: Yes. Make a Formspree account and send me the address it gives you.
 You: Is that all you need?
 Kim: That's all. The address goes in one line, and the form will match the page.
@@ -440,17 +440,17 @@ Think about how many answers you expect and what should happen to them:
 - A few of you look after the website: **Fillout**
 - You'd like a form that's nearly finished when you open it: **Jotform**
 - Your form has to show a price: **Cognito Forms**
-- It's for a club or your own staff: **Google Forms**
+- It's for a user group or your own staff: **Google Forms**
 - You write your own HTML: **Formspree**
 - You want visitors to get an email back: **Claritia**
 
-If you can't decide, compare the few things a normal business form needs. This table does it for a repair shop that gets 140 requests in its busiest month:
+If you can't decide, compare the few things a normal business form needs. This table does it for the time tracking company and its 140 requests in the busiest month:
 
 :::board
-title: What a small shop needs, on three free plans
+title: What a small app company needs, on three free plans
 columns: Need | Tally | Fillout | Formspree
 140 requests in a month | +No cap | +1,000 a month | -50 a month
-Photo of the problem | +Up to 10 MB | +Up to 20 MB | -Paid plans
+Screenshot of the problem | +Up to 10 MB | +Up to 20 MB | -Paid plans
 No coding | +Yes | +Yes | -Needs HTML
 No badge on the form | -From $24 | -From $40 | +Your own design
 pop: check | Tally or Fillout | Both cover the busiest month

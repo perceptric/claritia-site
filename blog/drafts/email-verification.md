@@ -49,7 +49,7 @@ Probably not as often as the people who sell it suggest.
 | Your list | Check it? |
 |---|---|
 | You haven't written to it for a year or more | Yes, before the first send |
-| Addresses copied from paper, a till, or a guest book | Yes. Handwriting has a lot to answer for |
+| Addresses copied from business cards or a sign-up sheet at a conference | Yes. Handwriting has a lot to answer for |
 | You're moving to a new email tool and don't have the old bounces | Yes |
 | Your last email had more than 2% bounces | Yes, and then find out where they came from |
 | You email it at least once a month | No. Dead addresses bounce once and your tool removes them |
@@ -63,13 +63,13 @@ If that's your list, the slower way is the quicker one. We've written about [how
 
 ## How to Clean an Email List in 6 Steps
 
-Our example is a shop that sells saddles and bridles. It's invented, and so are its numbers. The spreadsheet with 6,200 customers is theirs.
+Our example is a company that sells backup software. It's invented, and so are its numbers. The spreadsheet with 6,200 customers is theirs.
 
 ### Step 1. Make a copy and keep the original
 
 Export the list as a CSV file, which is a plain spreadsheet that every tool can read. Save it, make a copy, and work on the copy. You'll want to look something up in the old one later.
 
-If the people on it are in more than one place, such as your till, your shop and an old Mailchimp account, put them all in one file now. Paying to check the same address three times is no fun.
+If the people on it are in more than one place, such as your billing tool, your help desk and an old Mailchimp account, put them all in one file now. Paying to check the same address three times is no fun.
 
 ### Step 2. Do the free part yourself
 
@@ -84,7 +84,7 @@ And take out everybody who ever unsubscribed. If you have an old email tool, exp
 
 ### Step 3. Decide who's too old to write to
 
-A checked address can still belong to someone who's forgotten you. If you have a date for the last purchase, use it. The saddle shop keeps everyone who bought something in the last three years and leaves the rest in the old file.
+A checked address can still belong to someone who's forgotten you. If you have a date for the last purchase, use it. The backup company keeps everyone who bought or renewed a license in the last three years and leaves the rest in the old file.
 
 There's a legal side to this too. In some countries, permission runs out or has to be proved, and in others you need it in writing from the start. If your customers are in Canada or the EU, look at how you got each address before you send anything.
 
@@ -110,7 +110,7 @@ Every tool has its own words for these. They come down to the same five groups:
 
 You may also see a note saying **role** next to addresses such as info@ and office@. Those work, but nobody in particular reads them, and nobody in particular signed up. Keep the ones you know.
 
-For the saddle shop, it looked like this:
+For the backup company, it looked like this:
 
 | Result | Addresses |
 |---|---|
@@ -141,7 +141,7 @@ How risky are they? [Hunter tested it](https://hunter.io/email-verification-guid
 
 Take the 27% anyway, to be careful:
 
-| If the saddle shop sends to | Expected bounces | Bounce rate |
+| If the backup company sends to | Expected bounces | Bounce rate |
 |---|---|---|
 | All 4,650 valid and all 610 catch-all | 165 | 3.1% |
 | All 4,650 valid and 200 catch-all | 54 | 1.1% |
@@ -162,7 +162,7 @@ You pay per address, usually by buying credits. These are the prices we found on
 | [ZeroBounce](https://www.zerobounce.net/pricing) | About $129 | 100 a month with a business address | You buy at least 2,000, for $39. Doesn't charge for unknown |
 | [Hunter](https://hunter.io/pricing) | A monthly plan, from $49 | 100 a month | Made for finding addresses. Handy if you only want to look up a few |
 
-For the saddle shop's 6,200, the cheapest here is $39. If you have 1,000 addresses, Bouncer and NeverBounce are both $8, and the difference between them is not worth an evening of your life.
+For the backup company's 6,200, the cheapest here is $39. If you have 1,000 addresses, Bouncer and NeverBounce are both $8, and the difference between them is not worth an evening of your life.
 
 We haven't run the same list through all five, so we can't tell you which is most accurate, and we'd be wary of anyone who can. Each of them publishes its own accuracy, and each of them is, by its own account, excellent.
 
@@ -170,7 +170,7 @@ We haven't run the same list through all five, so we can't tell you which is mos
 
 Sometimes. Look before you pay somewhere else.
 
-[Claritia](/platform/email) is ours. It marks addresses as valid, risky or invalid, leaves the invalid ones out when you send, and looks for duplicates every night. An address that's been blocked stays blocked. It isn't a separate cleaning service, though. You can't drop in a file and download a cleaned one to use somewhere else, so if that's what you need, use one of the five above.
+[Claritia](/platform/email) marks addresses as valid, risky or invalid, leaves the invalid ones out when you send, and looks for duplicates every night. An address that's been blocked stays blocked. It isn't a separate cleaning service, though. You can't drop in a file and download a cleaned one to use somewhere else, so if that's what you need, use one of the five above.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to import your list and see which addresses it would leave out. The 14-day trial includes 1,000 emails and doesn't ask for a card.
 

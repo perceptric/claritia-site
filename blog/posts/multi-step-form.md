@@ -5,7 +5,7 @@ description: What is a multi-step form? Learn when it beats a single page, how t
 category: Forms
 kind: form
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 A multi-step form is a form split into several short pages, with a **Next** button between them. It can ask the same questions as a single long page, but people see only a few at a time and skip the pages that don't apply to them.
@@ -34,16 +34,16 @@ A multi-step form shows one group of questions at a time. You answer the group, 
 
 It's also called a multi-page form, a step form or a wizard. A close relative shows a single question on each screen, the style [Typeform](https://www.typeform.com/) is known for.
 
-We'll follow one example through this guide, and its details and numbers are illustrative. You run a four-person tax office, and every new client gets the same intake form each January. It has 32 questions, and on one long page it looks like an afternoon's work. Split by topic, it becomes seven pages, and two of them appear only for some clients:
+Most of the examples below use one form, and its details and numbers are illustrative. Say you work at a small payroll software company, and every new customer fills in the same setup form before their first payday. It has 32 questions, and on one long page it looks like an afternoon's work. Split by topic, it becomes seven pages, and two of them appear only for some customers:
 
 :::board
-title: A 32-question intake form in seven pages
+title: A 32-question setup form in seven pages
 columns: Page | Questions | Who sees it
-About you | 7 | +Everyone
-Dependents | 4 | ~With dependents
-Income | 4 | +Everyone
+Your company | 7 | +Everyone
+Contractors | 4 | ~With contractors
+Pay schedule | 4 | +Everyone
 Deductions | 4 | +Everyone
-Business income | 6 | ~Self-employed
+Current provider | 6 | ~Switching tools
 Uploads | 4 | +Everyone
 Review and sign | 3 | +Everyone
 pop: flow | Two pages are optional | An earlier answer decides
@@ -54,19 +54,19 @@ pop: flow | Two pages are optional | An earlier answer decides
 Use one when the form is long, or when people need different questions. These are the signs:
 
 - **You need more than six or seven answers.** Intake forms, applications and quote requests feel lighter in small groups.
-- **Different people need different questions.** Someone with a family law case and someone with a workplace issue should each see only their own details page.
+- **Different people need different questions.** Someone reporting a bug and someone asking about an invoice should each see only their own details page.
 - **You want an easy start.** One or two simple choices on the first page get people going before they hesitate.
 - **The form ends with a result.** A price or a score makes a satisfying last step.
 
 Keep a newsletter sign-up, an RSVP or a three-field contact form on one page. Splitting those adds a click and gives people nothing in return.
 
-Your tax office has four forms, and only two of them need steps:
+The payroll company has four forms, and only two of them need steps:
 
 :::board
 title: Which forms to split
 columns: Form | Questions | Layout
-New client intake | 32 | +Several pages
-Fee quote request | 8 | +Several pages
+New customer setup | 32 | +Several pages
+Price quote request | 8 | +Several pages
 Ask us a question | 3 | One page
 Newsletter sign-up | 1 | One page
 :::
@@ -83,18 +83,18 @@ Five things happen from the first page to the last:
 
 The check in step 2 saves frustration. On a long single page, people often learn about a typo only after they press the button at the bottom, and then they have to search for it.
 
-One of your new clients is Leo, a self-employed electrician with no children. This is his first page:
+Take a new customer who's switching from another payroll tool and doesn't pay any contractors. This is the first page they see:
 
 :::form
-title: About you
-text: About 10 minutes. Have last year's return nearby.
+title: Your company
+text: About 10 minutes. Have your last payroll report nearby.
 Name | Leo Marsh
-Email | leo@example.com
-Phone | 555 0117
-Filing status | *Single* / Married / Head of household
-Do you have dependents? | Yes / *No*
+Work email | leo@example.com
+Company | Example Labs
+How many people do you pay? | 1–10 / *11–50* / 51–200
+Do you pay contractors? | Yes / *No*
 button: Next
-pop: flow | One answer skips a page | No dependents, so Income is next
+pop: flow | One answer skips a page | No contractors, so Pay schedule is next
 :::
 
 ## How to split questions into steps in a multi-step form
@@ -109,7 +109,7 @@ Start with a simple choice, such as what someone needs or how big their team is.
 
 A page feels focused when its questions belong together: contact details, the project, the budget, the timeline. If a page title needs the word "and", as in "Your budget and your address", you probably have two pages.
 
-Give each page a title that says what it covers, such as "Your income". It tells people why you're asking and gives the progress bar meaning.
+Give each page a title that says what it covers, such as "Your pay schedule". It tells people why you're asking and gives the progress bar meaning.
 
 ### 3. Aim for three to five questions a page
 
@@ -120,21 +120,21 @@ That's short enough to take in at a glance. A page of familiar details, such as 
 The right place depends on how sure the person is that they'll finish:
 
 - **On a lead form,** name and email often work better on a later page, after people have put in a little time.
-- **On an intake form,** they can go first, because the person already plans to finish.
+- **On a setup or intake form,** they can go first, because the person already plans to finish.
 
-Leo has already hired you, so asking for his name on page one won't put him off. Someone who only wants a fee quote is less committed.
+A customer who has already signed up won't be put off by a page that asks for their name. Someone who only wants a price is less committed.
 
 ### 5. Save the harder questions for the end
 
 Long written answers and file uploads take more effort. People are more willing to do them once most of the form is behind them. If you need documents, say so on the first page, so people have them ready.
 
-Together, the five habits give your 8-question fee quote form this order:
+Together, the five habits give the 8-question price quote form this order:
 
 :::steps
-title: Page order for the fee quote form
+title: Page order for the price quote form
 check | What do you need? | 1 question, answered with a tap
-list | Your situation | 3 questions on income and family
-cal | Timing | 2 questions, including the deadline
+list | Your team | 3 questions on size, countries and tools
+cal | Timing | 2 questions, including the first payday
 mail | Where to send the quote | 2 questions, name and email
 :::
 
@@ -142,18 +142,18 @@ mail | Where to send the quote | 2 questions, name and email
 
 People are more patient when they can see the end. Without a progress bar, someone on page three can't tell whether two pages are left or ten.
 
-The bar has to be accurate. When logic skips a page, the bar should jump ahead too, so people see they're closer to the finish. Leo's does, because he has no dependents:
+The bar has to be accurate. When logic skips a page, the bar should jump ahead too, so people see they're closer to the finish. This is what the customer with no contractors would see:
 
 :::board
-title: Leo's progress through the intake form
-columns: Page Leo sees | Progress
-About you | 1 of 7
-Income | 3 of 7
+title: Progress through the setup form with no contractors
+columns: Page they see | Progress
+Your company | 1 of 7
+Pay schedule | 3 of 7
 Deductions | 4 of 7
-Business income | 5 of 7
+Current provider | 5 of 7
 Uploads | 6 of 7
 Review and sign | 7 of 7
-pop: bolt | Straight from 1 to 3 | The dependents page is skipped
+pop: bolt | Straight from 1 to 3 | The contractors page is skipped
 :::
 
 For a very long form, a step count such as "Step 2 of 5" can be clearer than a bar alone.
@@ -164,19 +164,19 @@ In Claritia, multi-page forms come with a progress bar on every plan, including 
 
 Add a skip rule, which reads an answer and jumps past the pages that don't fit. In an onboarding survey, for example, someone who plans to set up your tool on their own can skip the page about a setup call.
 
-Your intake form needs two rules, one for dependents and one for self-employment. Together they give you four versions of the form without building four forms. The counts are the most each client could be asked:
+The setup form needs two rules, one for contractors and one for switching from another tool. Together they give you four versions of the form without building four forms. The counts are the most each customer could be asked:
 
 :::board
-title: What two skip rules do for each client
-columns: Client | Dependents | Business | Questions
-One salary, no children | Skipped | Skipped | 22
-Leo, self-employed | Skipped | +Shown | 28
-One salary, two children | +Shown | Skipped | 26
-Self-employed, one child | +Shown | +Shown | 32
+title: What two skip rules do for each customer
+columns: Customer | Contractors | Provider | Questions
+First payroll tool, employees only | Skipped | Skipped | 22
+Switching, employees only | Skipped | +Shown | 28
+First payroll tool, with contractors | +Shown | Skipped | 26
+Switching, with contractors | +Shown | +Shown | 32
 pop: check | Four paths to test | One test answer for each
 :::
 
-The dependents page holds 4 questions and the business page holds 6, so a client who needs neither answers 10 fewer.
+The contractors page holds 4 questions and the current provider page holds 6, so a customer who needs neither answers 10 fewer.
 
 Keep the rules simple, and test each path before you share the form. Our guide to [form builders with conditional logic](/blog/best-form-builder-with-conditional-logic) compares what different tools can do.
 
@@ -189,13 +189,13 @@ Turn on partial answers in your form builder, if your plan includes them. Some p
 - **You can fix the form.** You see which page loses the most people.
 - **You can follow up.** If the person already gave an email address, you can offer help.
 
-Suppose 40 clients start the intake form in January. The page-by-page count shows you where to look first. The two optional pages are left out, because nobody stopped on them:
+Suppose 40 customers start the setup form in January. The page-by-page count shows you where to look first. The two optional pages are left out, because nobody stopped on them:
 
 :::board
-title: Where 40 clients stopped
+title: Where 40 customers stopped
 columns: Page | Reached it | Left here
-About you | 40 of 40 | 1
-Income | 39 of 40 | 2
+Your company | 40 of 40 | 1
+Pay schedule | 39 of 40 | 2
 Deductions | 37 of 40 | 1
 Uploads | 36 of 40 | -16
 Review and sign | 20 of 40 | 0
@@ -204,14 +204,14 @@ pop: flag | Fix the uploads page first | 16 of the 20 who left stopped here
 
 Nearly half of the people who reach the uploads page stop there, most likely because they don't have their documents at hand. You can make the uploads optional, or let people come back to them later.
 
-You can also write to the people who stopped. Add a short note near the form that says you save unfinished answers, and follow up only when your privacy policy allows it. Amara stopped at the uploads page on Sunday evening, and this is what she could receive:
+You can also write to the people who stopped. Add a short note near the form that says you save unfinished answers, and follow up only when your privacy policy allows it. Someone who stopped at the uploads page on Tuesday could receive this:
 
 :::email
-from: Your tax office
-subject: Your tax intake form is nearly done
-Hi Amara, you got as far as the uploads page on Sunday, so most of the form is finished.
-If you can't find last year's return, send what you have. We'll work out the rest with you.
-button: Finish my form
+from: Your payroll app
+subject: Your payroll setup is nearly done
+Hi Amara, you got as far as the uploads page on Tuesday, so most of the setup is finished.
+If you can't find your last payroll report, send what you have. We'll work out the rest with you.
+button: Finish my setup
 :::
 
 A related feature, usually called save and finish later, puts the visitor in charge. They ask for a link by email, and it opens the form where they stopped. It suits long forms where people need to go and find a document.
@@ -287,7 +287,7 @@ Everyone then describes what happened, adds any documents, and finishes with con
 
 ### 5. Multi-step tax prep intake form
 
-The [tax prep intake](/templates/accounting-tax-intake) form is the one your tax office uses in this guide. Two of its 7 pages depend on earlier answers:
+The [tax prep intake](/templates/accounting-tax-intake) form is built the same way as the payroll setup form in this guide, with one topic on each page. Two of its 7 pages depend on earlier answers:
 
 - **Dependents:** people with no dependents skip it.
 - **Business income:** only people with self-employment or business income see it.
@@ -295,7 +295,7 @@ The [tax prep intake](/templates/accounting-tax-intake) form is the one your tax
 It holds 32 questions in all, and it ends with file uploads and a signature, so the slow parts come last.
 
 :::banner picture
-title: Walk through the tax form as Leo
+title: See a page get skipped
 text: Answer "No" to dependents, and the form skips that page.
 button: Open the tax prep form
 link: /templates/accounting-tax-intake
@@ -318,7 +318,7 @@ Four fields across four pages is just extra clicks. Keep short forms on one page
 
 ### 2. Starting with a hard step
 
-A long text box or a file upload at the start can stop people before they begin. If you asked for last year's return on page one, Leo would leave to look for it and might not come back.
+A long text box or a file upload at the start can stop people before they begin. If you ask for the last payroll report on page one, people will leave to look for it and might not come back.
 
 ### 3. Leaving out a back button
 
@@ -326,7 +326,7 @@ People often want to correct an earlier answer. If they can't go back without lo
 
 ### 4. Sharing the form before testing every path
 
-A skip rule that sends people to the wrong page affects everyone in that group, and they rarely write in to tell you. Fill in the form once for each kind of visitor. Your intake form has four, one for each row of the skip rules above.
+A skip rule that sends people to the wrong page affects everyone in that group, and they rarely write in to tell you. Fill in the form once for each kind of visitor. The payroll setup form has four, one for each row of the skip rules above.
 
 ### 5. Ending with no next step
 
@@ -337,8 +337,8 @@ Check your own form against this comparison:
 :::compare
 left: A form that loses people
 right: A form that people finish
-"Upload last year's return" on page one | "What's your filing status?" on page one
-Everyone sees the dependents page | Only clients with dependents see it
+"Upload your last payroll report" on page one | "How many people do you pay?" on page one
+Everyone sees the contractors page | Only customers with contractors see it
 No way back to page two | A back button that keeps every answer
 "Submitted" | "We'll call you by Friday"
 :::
@@ -359,7 +359,7 @@ If partial answers are the main thing you need, Gravity Forms and Tally cost the
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It's our product. You start from a sentence or from one of 1,000 templates, and Claritia drafts follow-up emails that wait for your approval.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. You start from a sentence or from one of 1,000 templates, and Claritia drafts follow-up emails that wait for your approval.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 

@@ -109,7 +109,7 @@ Two things in there are sneakier than they look.
 
 ## Find a Missing Email in Five Messages
 
-Here's the thing it's best at. The company is made up: a small app that lets people book pottery wheels by the hour at a shared studio. It runs on Resend's free plan. A customer called Dana writes to say she booked a wheel on Tuesday and never got a confirmation.
+Here's the thing it's best at. Say you run a small app that lets developers book time on real phones, so they can test their software on them. It's on Resend's free plan. A customer called Dana writes to say she booked a phone on Tuesday and never got a confirmation.
 
 ### 1. Was It Sent?
 
@@ -138,9 +138,9 @@ This is the message that people forget to send. Dana wrote to you. The other 13 
 :::board
 title: Confirmations that never went out on Tuesday
 columns: Meant for | Booking | Status
-dana@example.com | Wheel 2, Thursday 6 pm | -Refused
-sam@example.com | Wheel 5, Friday 10 am | -Refused
-lee@example.com | Wheel 1, Saturday 2 pm | -Refused
+dana@example.com | Android phone 2, Thursday 6 pm | -Refused
+sam@example.com | iPhone 5, Friday 10 am | -Refused
+lee@example.com | Android phone 1, Saturday 2 pm | -Refused
 :::
 
 Compare the list with the bookings in your own app before you do anything with it. An AI can skip a row. Your database knows who paid.
@@ -153,7 +153,7 @@ Up to here, you've only been reading. The next message sends an email, so the fi
 
 > Send the booking confirmation to me@example.com only, using Dana's details. Show me the final text before you send it.
 
-Open it on your phone. Is it the right wheel, on the right day, at the right time? A confirmation with the wrong time in it is worse than no confirmation.
+Open it on your phone. Is it the right phone, on the right day, at the right time? A confirmation with the wrong time in it is worse than no confirmation.
 
 ### 5. Send Dana's, Then Stop
 
@@ -199,7 +199,7 @@ If you need to be sure that an old connection is really gone, when somebody leav
 
 Sooner or later, somebody who doesn't write code will see you do this and ask if they can have it. They won't want the logs, though. They want to make a sign-up form, write the newsletter and find out how the last one did.
 
-We make [Claritia](/platform/mcp), which is a marketing platform with an MCP server for that. It works from Claude, ChatGPT and Cursor.
+[Claritia](/platform/mcp) is a marketing platform with an MCP server for that. It works from Claude, ChatGPT and Cursor.
 
 ![Cursor connected to Claritia, answering a question about how Tuesday's email did](/assets/blog/ui/ui-mcp-results.webp)
 
@@ -211,7 +211,7 @@ We make [Claritia](/platform/mcp), which is a marketing platform with an MCP ser
 | Write a newsletter | Yes | Yes |
 | Have a person approve before it sends | Up to you and your AI app | An owner has to say yes |
 
-If all you send is receipts and login codes, stay with Resend. It's very good at that, and it costs less than the $59 a month our paid plans start at. If your marketer keeps asking you to "just quickly" send something, theirs is `https://app.tryclaritia.com/api/mcp/workspace`, and they'll stop asking.
+If all you send is receipts and login codes, stay with Resend. It's very good at that, and it costs less than Claritia's paid plans, which start at $59 a month. If your marketer keeps asking you to "just quickly" send something, theirs is `https://app.tryclaritia.com/api/mcp/workspace`, and they'll stop asking.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give your marketer their own forms and emails while you look after the app.
 

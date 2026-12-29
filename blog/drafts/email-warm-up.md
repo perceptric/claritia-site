@@ -6,11 +6,11 @@ kind: email
 date: 2027-09-20
 ---
 
-You changed the name of the shop. The sign is up, the website has moved, and you've bought the new domain. The only thing left is to tell the 2,400 people on your list, and you'd like to do that tomorrow at ten.
+Your software company has a new name. The logo is done, the website has moved, and you've bought the new domain. The only thing left is to tell the 2,400 people on your list, and you'd like to do that tomorrow at ten.
 
 Please don't.
 
-You know that it's the same shop. Gmail doesn't. All it sees is a domain that has never sent a single email in its life, suddenly writing to 2,400 people at once. The other domains that behave like that are mostly run by criminals. So there's a fair chance that your happy announcement goes straight to spam, and that your new domain starts life with a bad name.
+You know that it's the same company, but Gmail doesn't. All it sees is a domain that has never sent a single email in its life, suddenly writing to 2,400 people at once. The other domains that behave like that are mostly run by criminals. So there's a fair chance that your happy announcement goes straight to spam, and that your new domain starts life with a bad name.
 
 What you need is an introduction. You write to a few people first, the ones who like you best, then a few more, and after a month you can write to everybody. That's called warming up. Below is a schedule for 30 days, once for a list of 2,400 and once for 40,000. You can follow it with your own numbers.
 
@@ -65,11 +65,11 @@ The sorting is what makes the plan work. Export the list from your old tool with
 
 You'll write to them in this order. If the fourth group is large or very old, leave it out for the month and [check the addresses](/blog/email-verification) before you add it.
 
-About the name: for the first two months, sign as "Corner Map Shop (was Old Harbor Maps)." It looks clumsy in the inbox, and it stops people from asking who you are and pressing the wrong button.
+About the name: for the first two months, sign as "Corner Timesheets (was Old Harbor Timesheets)." It looks clumsy in the inbox, and it stops people from asking who you are and pressing the wrong button.
 
 ## The 30-Day Email Warm-Up Schedule
 
-Both lists here are made up. The small one belongs to the map shop, with 2,400 people. The large one belongs to an online shop for fossils, with 40,000.
+Both lists here are made up. The small one belongs to a time-tracking app that has changed its name, with 2,400 people. The large one belongs to a design tool, with 40,000.
 
 Day 1 is a Monday. Nothing goes out on weekends, so days 6, 7, 13, 14, 20, 21, 27 and 28 are for resting.
 
@@ -131,17 +131,17 @@ A bit. You want to look like somebody with a routine. It's better to send 200 on
 
 Send something people would open anyway. For once, the point isn't to sell. You want opens, clicks and replies, and a discount code for a stranger gets fewer of those.
 
-For the map shop, the first newsletter is the announcement, and it asks an easy question at the end:
+For the time-tracking app, the first newsletter is the announcement, and it asks an easy question at the end:
 
 :::email
-from: Corner Map Shop (was Old Harbor Maps)
-subject: We've changed our name. The maps are the same
+from: Corner Timesheets (was Old Harbor Timesheets)
+subject: We've changed our name. Your timesheets are the same
 Hi Peter,
-Old Harbor Maps is now Corner Map Shop. Same two people, same drawers, same smell of paper. We've only moved around the corner, and the old name was starting to send people to the harbor.
-You're getting this because you've bought a map from us or signed up in the shop. If you'd rather not hear from us, the link at the bottom works right away.
-One question, and I read all the answers: which place would you like to see on a map in our window this fall?
+Old Harbor Timesheets is now Corner Timesheets. It's the same team, the same app and the same price. Your login hasn't changed either, and links to the old address will bring you to the new one.
+You're getting this because you have an account with us or signed up for our emails. If you'd rather not hear from us, the link at the bottom works right away.
+One question, and I read all the answers: which report would you like us to build next?
 Hannah
-button: See the new shop
+button: See the new site
 :::
 
 A reply is the best thing that can happen to you this month. It tells the mailbox provider that you two know each other. So use an address that can receive answers, and answer them.
@@ -173,25 +173,25 @@ Take a day or two off and find out why.
 - **Spam reports** come from people who don't know you anymore. Go back to the group that opened in the last 30 days.
 - **"Try again later"** or a code such as [421 4.7.28](https://support.google.com/mail/answer/3726730) means it was too much at once. Go down by a quarter or a third and send there for a few days. [Postmark suggests a similar cut](https://postmarkapp.com/guides/how-to-warm-up-a-domain).
 
-Say the fossil shop has a bad day 12. It sends 3,000 and 2.6% bounce, which is 78 addresses. It finds out that the slice was full of people from an old trade fair. It takes the rest of the trade fair out, sends 2,400 again on day 15 and day 16, sees 0.5%, and goes on with 3,000. It's lost three days. Nobody outside the fossil shop will ever know.
+Say the design tool has a bad day 12. It sends 3,000 and 2.6% bounce, which is 78 addresses. It finds out that the slice was full of people from an old conference list. It takes the rest of that list out, sends 2,400 again on day 15 and day 16, sees 0.5%, and goes on with 3,000. It's lost three days. None of its readers will have noticed.
 
 ## Should You Use an Email Warm-Up Service?
 
 There are services that connect to your inbox and send emails back and forth between thousands of accounts that belong to the service. These open each other's emails, reply to them and pull them out of spam, all by themselves.
 
-We wouldn't use one for a newsletter. It teaches the mailbox providers how robots feel about you, and on the day you write to real people, the numbers change. [Resend advises against them](https://resend.com/docs/knowledge-base/warming-up) as well. You already have something better, which is a few hundred people who like maps.
+We wouldn't use one for a newsletter. It teaches the mailbox providers how robots feel about you, and on the day you write to real people, the numbers change. [Resend advises against them](https://resend.com/docs/knowledge-base/warming-up) as well. You already have something better, which is a few hundred people who use your product.
 
 ## After Day 30
 
-The map shop's last slice was 1,400, and its whole list is 2,400. That's more than half again. So it sends newsletter number four in two halves once more, and after that everybody can get it on the same morning. The fossil shop, at 22,000, needs a step or two in between before it writes to all 40,000 at once: 30,000 and then the lot.
+The time-tracking app's last slice was 1,400, and its whole list is 2,400. That's more than half again. So it sends newsletter number four in two halves once more, and after that everybody can get it on the same morning. The design tool, at 22,000, needs a step or two in between before it writes to all 40,000 at once: 30,000 and then the lot.
 
 Then keep a routine. A domain that goes quiet for months cools down again. And be careful in November. If you normally send 2,400 a week and plan 15,000 for Black Friday, start raising the amount in October, in the same way as above.
 
 ## Warming Up a Domain in Claritia
 
-[Claritia](/platform/email) is the tool we make. It has a warm-up built in: a new domain can send 500 emails a day in the first week, and the limit doubles each week after that. You'd have 1,000 a day in week two, 2,000 in week three and 4,000 in week four.
+[Claritia](/platform/email) has a warm-up built in: a new domain can send 500 emails a day in the first week, and the limit doubles each week after that. You'd have 1,000 a day in week two, 2,000 in week three and 4,000 in week four.
 
-The map shop's schedule fits inside that on every day. The fossil shop's doesn't. Its fourth day is already 650. With Claritia's limits, it could send 3,500 in the first week, 7,000 in the second and 14,000 in the third, if it sent every day, and it would finish the first newsletter on day 25 instead of day 19. If you have a large list and a fixed date, plan for that.
+The small schedule fits inside that on every day. The large one doesn't. Its fourth day is already 650. With Claritia's limits, the design tool could send 3,500 in the first week, 7,000 in the second and 14,000 in the third, if it sent every day, and it would finish the first newsletter on day 25 instead of day 19. If you have a large list and a fixed date, plan for that.
 
 You can also pick "opened in the last 30 days" as a ready-made group. On the Pro plan, at $199 a month, you see bounces and complaints for each mailbox provider as well. The limit only controls how much you send. Who gets it first is up to you, and you can describe the group in a sentence.
 

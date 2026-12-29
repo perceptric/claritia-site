@@ -6,7 +6,7 @@ kind: campaign
 date: 2027-07-13
 ---
 
-Ask an AI campaign generator to "create a campaign for our open day" and you could get back very different things. One tool gives you ten captions. Another gives you a plan with dates, a set of emails, some social posts and a page where people can sign up.
+Ask an AI campaign generator to "create a campaign for our user conference" and you could get back very different things. One tool gives you ten captions. Another gives you a plan with dates, a set of emails, some social posts and a page where people can sign up.
 
 Both can be useful, but only the second is a campaign. The problem is that they're sold under the same name, and it's easy to pay for the full set and end up with a few captions and a lot of work still to do.
 
@@ -27,14 +27,14 @@ An AI campaign generator takes a short description of what you're selling and cr
 
 The plan is the most useful item on that list. Without one, the emails tend to repeat each other, because the tool doesn't know what each message is for.
 
-Here's an example of a good plan. It's for an orchard that wants to sell 200 tickets, at $18 each, to a cider pressing day on Saturday, October 9:
+Here's an example of a good plan. It's for a company that makes an analytics tool and wants to sell 200 tickets, at $18 each, to a day of workshops for its users on Thursday, October 7:
 
 :::week
-title: Cider pressing day, four weeks out
-Sep 14 | mail | Last year's visitors get first pick | 9:00
+title: User workshop day, first email to last call
+Sep 14 | mail | Last year's guests get first pick | 9:00
 Sep 16 | mail | Everyone else hears about it | 9:00
-Sep 16 | instagram | The press, from 1951, still leaking | 12:00
-Sep 28 | mail | What if it rains? (You'll be in the barn) | 9:00
+Sep 16 | linkedin | The dashboard we'll build together | 12:00
+Sep 28 | mail | New to dashboards? There's a beginner session | 9:00
 Oct 5 | mail | A few tickets left | 9:00
 :::
 
@@ -115,7 +115,7 @@ There's also a 14-day trial of Pro that doesn't ask for a card.
 
 [GetResponse](https://www.getresponse.com/) is an email marketing tool with landing pages, sales funnels, webinars and online courses. Its [AI campaign feature](https://www.getresponse.com/help/what-are-ai-campaigns.html) asks you a few questions about your offer, then creates a landing page, a welcome email and a newsletter that go together.
 
-For $19 a month, that covers a good part of a small campaign. You pay by the size of your list, and you can send as many emails as you want. An extra message, such as a note about parking or the weather, costs nothing, so there's no reason to leave it out.
+For $19 a month, that covers a good part of a small campaign. You pay by the size of your list, and you can send as many emails as you want. An extra message, such as a note about a changed speaker or start time, costs nothing, so there's no reason to leave it out.
 
 The limit on Starter is automation. You get a welcome series and one automation of your own. If you want people who clicked to receive a different email from people who didn't, along with abandoned cart emails and funnels, you'll need Marketer at $59.
 
@@ -154,7 +154,7 @@ At 5,000 contacts, Starter goes up to $54 a month.
 - **Pricing:** Lite is free for 500 contacts; Pro $99/month; Max by quote
 - **What stands out:** people can fill in a form without leaving the email
 
-[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that puts working forms inside the message. Normally, someone reads your email, clicks a link, waits for a page and then fills in a form, and you lose a few people at each step. With Mailmodo, they can choose "two adults, two children" in the email itself.
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that puts working forms inside the message. Normally, someone reads your email, clicks a link, waits for a page and then fills in a form, and you lose a few people at each step. With Mailmodo, they can choose "I'm coming, with one colleague" in the email itself.
 
 It has AI tools for templates, campaigns, segments and automations, and they're included on every plan. You could describe your event and get the emails, then add a form to collect replies.
 
@@ -162,7 +162,7 @@ The free plan is generous for a small list. It covers 500 contacts and 2,000 sen
 
 #### Mailmodo pros and cons
 
-Mailmodo is a very good choice for a small group that needs answers, such as a club asking who's coming or a business collecting feedback. For fewer than 500 contacts, you may never need to pay.
+Mailmodo is a very good choice for a small group that needs answers, such as beta testers choosing a time for a call or new customers giving feedback on a feature. For fewer than 500 contacts, you may never need to pay.
 
 If you expect your list to grow, check the price for the size you'll have next year before you build a lot in it. GetResponse charges $19 for 1,000 contacts and may be the safer choice.
 
@@ -192,7 +192,7 @@ If you expect your list to grow, check the price for the size you'll have next y
 - **Pricing:** Core $32/month; Rise $79/month; Enterprise+ $249/month; 3-day trial with a card
 - **What stands out:** images, carousels and videos from one description
 
-[Predis.ai](https://predis.ai/) turns a written description into social posts, ads and short videos, and writes the caption and hashtags to match. For a bakery, a clothing shop or a vacation rental, the images do most of the selling, so it makes sense to start with a tool that's good at them.
+[Predis.ai](https://predis.ai/) turns a written description into social posts, ads and short videos, and writes the caption and hashtags to match. For a mobile game, a photo editing app or a new pair of headphones, the images do most of the selling, so it makes sense to start with a tool that's good at them.
 
 It can also track what your competitors post. The number of checks you can run each month depends on your plan, from 60 on Core to 600 on Enterprise+.
 
@@ -318,7 +318,7 @@ It also has AI agents, which use a monthly allowance of credits. We couldn't wor
 
 HubSpot is a sensible investment for a company with a sales team and customers worth thousands of dollars each. You get one system for the campaign and the follow-up.
 
-For an event, a course or a small shop, it's far too much. If you pay monthly, Professional comes to $13,680 in the first year, and you can't cancel partway through. GetResponse would cost $228 for the same 12 months.
+For a single event, a webinar or a small startup, it's far too much. If you pay monthly, Professional comes to $13,680 in the first year, and you can't cancel partway through. GetResponse would cost $228 for the same 12 months.
 
 **Where HubSpot shines:**
 - **Nothing is lost between marketing and sales**: Form answers go straight to the person who'll make the call.
@@ -340,7 +340,7 @@ For an event, a course or a small shop, it's far too much. If you pay monthly, P
 
 ## What one campaign would cost with each tool
 
-Here's the orchard campaign again as an example. The list has 450 people, and 70 of them came last year. The four emails add up to 1,350 sends: 70 to last year's visitors, 380 to the others, and two more to all 450. The campaign also needs one social post and a form that takes the $18.
+Here's the workshop day again as an example. The list has 450 people, and 70 of them came last year. The four emails add up to 1,350 sends: 70 to last year's guests, 380 to the others, and two more to all 450. The campaign also needs one social post and a form that takes the $18.
 
 | Tool | Cost for one month | What it makes | What you'd still need |
 |---|---|---|---|
@@ -349,7 +349,7 @@ Here's the orchard campaign again as an example. The list has 450 people, and 70
 | Ocoya Starter | $29 | The social post | The emails and the form |
 | Predis.ai Core | $32 | The image and caption | Publishing, emails and the form |
 | Anyword Starter | $49 | The text | Everything after the writing |
-| [Claritia](/) Growth | $59 | The emails, the post and a form that takes payment | A photo |
+| [Claritia](/) Growth | $59 | The emails, the post and a form that takes payment | A screenshot or photo |
 | HubSpot Professional | $890, plus $3,000 once | It has tools for each part | Ask in the demo |
 
 If you run one event a year with a small list, Mailmodo's free plan and a post you write yourself are enough. The $59 is easier to justify when you do this every month, or when tickets bring in real money. Two hundred tickets at $18 come to $3,600.
@@ -370,14 +370,14 @@ A useful prompt has six facts: what you're offering, who it's for, when it happe
 
 You can replace the details in this one with your own:
 
-:::copy The orchard's prompt
-Sell 200 tickets for our cider pressing day on Saturday, October 9, from 10 to 4. Tickets are $18 each.
+:::copy The workshop day prompt
+Sell 200 tickets for our user workshop day on Thursday, October 7, from 10 to 4. Tickets are $18 each.
 
-It's for families within an hour's drive, and for people who came last year. 70 of them did.
+It's for marketers and analysts who use our analytics tool, and for people who came last year. 70 of them did.
 
-Tell last year's visitors on September 14 and everyone else on September 16. Everything should lead to one ticket form.
+Tell last year's guests on September 14 and everyone else on September 16. Everything should lead to one ticket form.
 
-Sound like a farmer who's happy to see you. Don't say "autumnal," "curated" or "magical."
+Sound like a colleague who's good at explaining things. Don't say "cutting-edge," "immersive" or "data-driven."
 :::
 
 ## How to check what it gives you
@@ -385,19 +385,19 @@ Sound like a farmer who's happy to see you. Don't say "autumnal," "curated" or "
 AI tools fill gaps in your prompt with guesses, and the guesses usually sound right. Here's an example of the kind of email you could get back from the prompt above:
 
 :::email
-from: The orchard
-subject: You're first in line for the 9th
-Hi Amara, you came to press apples with us last October, so you're hearing about this two days before everybody else.
-We're doing it again on Saturday, October 9, from 10 to 4. The press is from 1951 and it still leaks. Bring boots. There's free parking behind the barn, and every ticket comes with a bottle to take home.
+from: The analytics team
+subject: You're first in line for the 7th
+Hi Amara, you came to our workshop day last October, so you're hearing about this two days before everybody else.
+We're doing it again on Thursday, October 7, from 10 to 4. You'll build a dashboard with your own data, so bring a laptop. Lunch is included, and every ticket comes with three free months of the Team plan.
 It's $18 each and there are 200 tickets.
 button: Get our tickets
 :::
 
-The prompt never mentioned a bottle to take home. The parking, the boots and the age of the press weren't in there either. The bottle is the expensive mistake, because 200 people would arrive expecting one.
+The prompt never mentioned free months of the Team plan. The lunch, the laptop and the dashboard weren't in there either. The free months are the expensive mistake, because 200 people would arrive expecting them.
 
 To catch this, go through each draft and ask where every fact came from. If it isn't in your prompt or on your website, check it or delete it.
 
-Then test how the tool handles a correction. Ask it to remove the bottle everywhere, and look at the reminder email and the form as well. If all of them were updated, the tool treats your campaign as one project. If only one changed, you'll need to fix every piece yourself when a detail moves.
+Then test how the tool handles a correction. Ask it to remove the free months everywhere, and look at the reminder email and the form as well. If all of them were updated, the tool treats your campaign as one project. If only one changed, you'll need to fix every piece yourself when a detail moves.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own six facts, and check the plan before it writes the emails.
 
@@ -413,11 +413,11 @@ Yes. Mailmodo is free for up to 500 contacts, with its AI tools included, and Cl
 
 ### Can AI plan a whole campaign?
 
-It can suggest what to send and when. It doesn't know about your holidays, your stock or the wedding you're catering that weekend, so compare the dates with your own calendar.
+It can suggest what to send and when. It doesn't know about your holidays, your release dates or the conference your team is at that week, so compare the dates with your own calendar.
 
 ### How long should a campaign run?
 
-For a class, an event or a small offer, three or four weeks and five to eight pieces is usually enough. Our [marketing campaign examples](/blog/marketing-campaign-examples) include several you can borrow from.
+For a webinar, an event or a small offer, three or four weeks and five to eight pieces is usually enough. Our [marketing campaign examples](/blog/marketing-campaign-examples) include several you can borrow from.
 
 ### Is an AI campaign generator the same as an AI marketing agent?
 

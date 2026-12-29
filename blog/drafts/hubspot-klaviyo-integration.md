@@ -6,7 +6,7 @@ kind: integration
 date: 2027-05-05
 ---
 
-Your sales rep has spent three weeks getting a shop in Portland to place its first big order. This morning the owner got an email from you: "New here? Take 10% off your first ball of yarn!"
+Your sales rep has spent three weeks getting an electronics reseller in Portland to place its first big order. This morning the owner got an email from you: "New here? Take 10% off your first keyboard!"
 
 That came from Klaviyo. Klaviyo had no idea, because the three weeks are in HubSpot.
 
@@ -24,11 +24,11 @@ To connect HubSpot and Klaviyo, install the KAV Labs app from HubSpot's marketpl
 
 Export the email addresses from HubSpot. Export them from Klaviyo. Put both in one spreadsheet and count the ones that appear twice.
 
-That number tells you nearly everything. We'll use a yarn company to show how. (We made it up.) It sells to 4,800 knitters through its online store, and they're in Klaviyo. It also sells by the box to 700 yarn shops, and they're in HubSpot.
+That number tells you nearly everything. We'll use a company that makes mechanical keyboards to show how. (We made it up.) It sells to 4,800 people through its online store, and they're in Klaviyo. It also sells by the box to 700 resellers, and they're in HubSpot.
 
 **If hardly anyone is in both**, say 40 people, you've got two businesses that happen to share a name. Leave the tools apart. Go through the 40 by hand, take them off whichever list annoys them, and keep your $29.
 
-**If a good part of them are in both**, connect the tools. For the yarn company that would happen if shop owners also order for themselves, which they do, because nobody opens a yarn shop without a knitting habit. Then the rep would like to see that an owner has just read about the new merino, and marketing would like to stop offering beginner discounts to a shop with four thousand balls of the stuff.
+**If a good part of them are in both**, connect the tools. For the keyboard company that would happen if resellers also order for themselves, which many do, because people who sell keyboards tend to collect them. Then the rep would like to see that a reseller has just read about the new wireless model, and marketing would like to stop offering beginner discounts to a company with four hundred keyboards in its warehouse.
 
 **If almost everyone is in both**, you've got one list and you're paying to store it twice. A connection would keep the two copies tidy, and you'd be paying a third company for that. Pick one tool. We'll get to which.
 
@@ -40,12 +40,12 @@ This comes from [the app's page in HubSpot's marketplace](https://ecosystem.hubs
 
 | What | Which way | What it's good for |
 |---|---|---|
-| Contacts, all of them or chosen lists | HubSpot to Klaviyo | Writing to shops from the same tool as everyone else |
-| Contact details, like the type of business | HubSpot to Klaviyo | Keeping shops out of the "10% off your first ball" email |
-| Changes to a deal's stage | HubSpot to Klaviyo | Starting a welcome series when a shop signs up |
-| Opens, clicks and campaigns | Klaviyo to HubSpot | Seeing what a shop has read before you call |
+| Contacts, all of them or chosen lists | HubSpot to Klaviyo | Writing to resellers from the same tool as everyone else |
+| Contact details, like the type of business | HubSpot to Klaviyo | Keeping resellers out of the "10% off your first keyboard" email |
+| Changes to a deal's stage | HubSpot to Klaviyo | Starting a welcome series when a reseller signs up |
+| Opens, clicks and campaigns | Klaviyo to HubSpot | Seeing what a reseller has read before you call |
 
-The deal stage is the one we'd do this for. Today, when a shop says yes, the rep has to remember to tell whoever does the emails. On a good day, they do. With the app, the rep moves the deal to "won", which they were going to do anyway, and the welcome emails start.
+The deal stage is the one we'd do this for. Today, when a reseller says yes, the rep has to remember to tell whoever does the emails. On a good day, they do. With the app, the rep moves the deal to "won", which they were going to do anyway, and the welcome emails start.
 
 [![HubSpot's home page](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
@@ -57,7 +57,7 @@ Before you install, look at the marketplace page for the HubSpot and Klaviyo pla
 
 ## What It Costs to Run Both
 
-The $29 is the small part. For the yarn company, with two people in sales and 5,000 people on the marketing side, a month looks like this:
+The $29 is the small part. For the keyboard company, with two people in sales and 5,000 people on the marketing side, a month looks like this:
 
 | | HubSpot, Klaviyo and the app | Only Klaviyo | HubSpot for sales, Claritia for marketing |
 |---|---|---|---|
@@ -67,25 +67,25 @@ The $29 is the small part. For the yarn company, with two people in sales and 5,
 | Claritia Growth, 4 emails a month to 5,000 people | none | none | $74 |
 | **Total a month** | **$169** | **$100** | **$114** |
 
-Everything is billed monthly and leaves out short sales. We read the prices on December 22, 2026, and Claritia is our own product.
+Everything is billed monthly and leaves out short sales. We read the prices on December 22, 2026.
 
 So running both costs $55 to $69 a month more than the simpler setups. If you've got real wholesale customers and a store that lives on Klaviyo's emails, that's money well spent. If you connected them because you happened to have both, it's $660 to $828 a year for something you don't need.
 
 Two things can push it up:
 
-- **Klaviyo charges for everyone it can email.** The yarn company has 4,800 knitters and pays for 5,000. Copy in all 700 shops and it's past 5,000, so the price goes up a step. Only bring over the shops you'll write to.
+- **Klaviyo charges for everyone it can email.** The keyboard company has 4,800 store customers and pays for 5,000. Copy in all 700 resellers and it's past 5,000, so the price goes up a step. Only bring over the resellers you'll write to.
 - **The app has steps as well.** Above 1,000 HubSpot contacts you need its Growth size, for up to 5,000, or Pro, for up to 15,000. The page doesn't show those prices. Ask before you plan around $29.
 
 ## How to Connect HubSpot and Klaviyo Without Emailing Everyone
 
-Klaviyo has automatic emails, called flows, and some of them start the moment a person joins a list. They can't tell a new knitter from a shop you've supplied for nine years. So if 700 shops land in Klaviyo on a Tuesday afternoon, 700 shops may get "Welcome! We're so glad you found us."
+Klaviyo has automatic emails, called flows, and some of them start the moment a person joins a list. They can't tell a new customer from a reseller you've supplied for nine years. So if 700 resellers land in Klaviyo on a Tuesday afternoon, all 700 may get "Welcome! We're so glad you found us."
 
 Do it in this order:
 
 1. **Save both lists.** Export contacts and unsubscribes from HubSpot and from Klaviyo, and put the date in the file names. If it all goes wrong, this is how you find your way back.
-2. **Decide which tool writes to whom.** One sentence is enough: "Klaviyo writes to knitters, HubSpot writes to shops." If somebody is both, choose one for them.
+2. **Decide which tool writes to whom.** One sentence is enough: "Klaviyo writes to store customers, HubSpot writes to resellers." If somebody is both, choose one for them.
 3. **Pause every Klaviyo flow that starts when someone joins a list.** Klaviyo gives [this same advice for importing files](https://help.klaviyo.com/hc/en-us/articles/360039708512), and an app can set them off just as well.
-4. **Install the app and sync one tiny list.** Twenty shops you know by name.
+4. **Install the app and sync one tiny list.** Twenty resellers you know by name.
 5. **Look at three people on both sides.** Someone who has unsubscribed, someone with an open deal, and someone who was already in both. If anything's going to be wrong, it'll be one of these.
 6. **Add the rest. Then turn the flows back on.** In that order, please.
 
@@ -97,7 +97,7 @@ A week later, look at how many people Klaviyo can email and compare it with the 
 
 ## How to Move Contacts by Hand
 
-If you sign five new shops a month, you don't need an app. You need fifteen minutes and a reminder in your calendar.
+If you sign five new resellers a month, you don't need an app. You need fifteen minutes and a reminder in your calendar.
 
 1. **Bring the unsubscribes first.** In HubSpot, export the people who've opted out. In Klaviyo, go to **Audience**, then **Profiles**, then **View suppressed profiles**, and import them there. Now Klaviyo knows who to leave alone, even if they turn up in the next file.
 2. **Export only the people who agreed to marketing.** Someone who once asked for a price list hasn't asked for a newsletter. Klaviyo's guide is clear about that.
@@ -115,7 +115,7 @@ When nearly everybody is in both, the question becomes how you make your money.
 
 **Keep HubSpot** if you sell by talking to people and your newsletter is simple. Starter is $20 a seat, with 1,000 marketing contacts and up to ten automated actions.
 
-**Keep HubSpot for sales and swap the marketing tool** if your reps need the CRM and one busy person does all the marketing. That's what we made [Claritia](/integrations/hubspot) for. It brings your contacts in from HubSpot and keeps them current, and every new lead from a Claritia form goes to HubSpot. The marketing person types something like "a fall offer for shops that haven't reordered since spring" and gets the email, a LinkedIn post and an order form as drafts. Nothing goes out until somebody approves it.
+**Keep HubSpot for sales and swap the marketing tool** if your reps need the CRM and one busy person does all the marketing. [Claritia](/integrations/hubspot) fits here. It brings your contacts in from HubSpot and keeps them current, and every new lead from a Claritia form goes to HubSpot. The marketing person types something like "a fall offer for resellers that haven't reordered since spring" and gets the email, a LinkedIn post and an order form as drafts. Nothing goes out until somebody approves it.
 
 It works with Shopify as well. A new customer, an order or a checkout left unfinished for an hour can start an email. It can't react to somebody who only looked at a product, and it won't predict what they'll buy next. If a lot of your income comes from that sort of email, keep Klaviyo.
 
@@ -123,9 +123,9 @@ HubSpot is on every paid Claritia plan, from $59 a month, and in the free trial,
 
 ## Conclusion
 
-Count the overlap first. A handful, and you fix them by hand. A good part, and you start the app's trial with twenty shops. Nearly everyone, and you choose one.
+Count the overlap first. A handful, and you fix them by hand. A good part, and you start the app's trial with twenty resellers. Nearly everyone, and you choose one.
 
-And whatever you decide, go and look at your welcome flow today, with its cheerful 10% off, and see who's getting it. There may be a shop in Portland you should call.
+And whatever you decide, go and look at your welcome flow today, with its cheerful 10% off, and see who's getting it. There may be a reseller in Portland you should call.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, without a card, and draft a campaign for the HubSpot contacts you already have.
 

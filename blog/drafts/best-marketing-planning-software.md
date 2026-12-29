@@ -14,9 +14,9 @@ This guide compares 7 tools, four that write the plan with you and three that he
 
 ## What is marketing planning software?
 
-It's software that takes you from an idea like "we should do something about the summer" to a list of tasks, each with an owner and a date. Whatever tool you use, a workable plan has five parts:
+It's software that takes you from an idea like "we should get more people to our conference" to a list of tasks, each with an owner and a date. Whatever tool you use, a workable plan has five parts:
 
-- **A number.** "180 more runners" is a goal you can check. "More runners" isn't.
+- **A number.** "180 more attendees" is a goal you can check. "More attendees" isn't.
 - **A deadline.**
 - **The tasks** that will get you there.
 - **One owner for each task.** With two names, each person may assume the other is doing it.
@@ -39,7 +39,7 @@ You can do all of this in a spreadsheet, and for one campaign at a time that's f
 |---|---|---|---|---|
 | [Claritia](#1-claritia) | Email and social campaigns | Claritia, and you edit | Claritia, and you edit | $47 |
 | [Averi](#2-averi) | Being found through search | Averi | Averi, mostly articles | $199 |
-| [Blaze](#3-blaze) | Local businesses on social media | Blaze | Blaze, posts only | $99 |
+| [Blaze](#3-blaze) | Regular posts on many networks | Blaze | Blaze, posts only | $99 |
 | [Okara](#4-okara) | Software founders | Okara | Its agents, on X | $108 |
 | [ClickUp](#5-clickup) | Tasks that depend on each other | You | You | $36 |
 | [Asana](#6-asana) | Several campaigns at once | You | You | $99.96 |
@@ -57,13 +57,13 @@ These are prices with yearly billing or a 12-month term, except for Averi, which
 - **Pricing:** Growth is $59 a month, or $47 billed yearly, for any number of people
 - **What stands out:** the plan arrives with first drafts of everything in it
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. You type your goal, for example "fill 180 more places in our September race," and it returns emails, posts and a sign-up form on a calendar, along with tasks for people on your team. You approve the plan first, and then each piece.
+[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. You type your goal, for example "fill 180 more places at our September user conference," and it returns emails, posts and a sign-up form on a calendar, along with tasks for people on your team. You approve the plan first, and then each piece.
 
 The drafts are the main difference between this and a project tool. A task called "write email 1" looks small on a board, but it needs a quiet hour, and in a busy team it can wait for weeks while everything after it waits too. Here there's already a version to work on. It won't be perfect, but editing is much quicker than starting from nothing.
 
 Once the campaign is running, workflows can follow up with people who fill in your form, and the results show which email or post brought them in. That gives you the number you need for your halfway check.
 
-It only knows what you tell it, so mention the things that matter, such as a local holiday in the second week. It also only handles marketing. Permits, suppliers and staff rotas for the same event would need to be planned somewhere else.
+It only knows what you tell it, so mention the things that matter, such as a public holiday in the second week. It also only handles marketing. The venue, the speakers and the travel for the same event would need to be planned somewhere else.
 
 #### Claritia pros and cons
 
@@ -132,11 +132,11 @@ Averi shows monthly [prices](https://www.averi.ai/pricing) only:
 
 [![Blaze's homepage](/assets/blog/tools/blaze.webp)](https://www.blaze.ai/)
 
-- **Best for:** local businesses that have to post regularly
+- **Best for:** teams that have to post regularly on a lot of networks
 - **Pricing:** Creator $49 a month for one person; Growth $149, or $99 on a 12-month term
 - **What stands out:** it plans, writes and publishes to 19 platforms
 
-[Blaze](https://www.blaze.ai/) is AI marketing software that creates a social strategy, writes the posts and publishes them. For a hair salon or a bakery, that covers most of what people look at before they visit. It can also edit photos, make short videos and draft replies to comments.
+[Blaze](https://www.blaze.ai/) is AI marketing software that creates a social strategy, writes the posts and publishes them. For a mobile app that finds its users on social media, that covers most of what people see before they download it. It can also edit photos, make short videos and draft replies to comments.
 
 A team of four needs Growth, because Creator only allows one user. Growth also adds web pages, blog posts and Google reviews.
 
@@ -178,7 +178,7 @@ Both Creator and Growth begin with a free week, and the [price](https://www.blaz
 
 [Okara](https://okara.ai/) describes itself as an AI CMO, short for chief marketing officer. It reads your website, looks at your competitors and writes a marketing strategy for 30 days. Then several AI agents begin on the tasks, including search improvements for your site, posts on X, and Google and Meta ads.
 
-That goes well beyond planning, and it suits a business whose customers are online all day. Changes to your website arrive as GitHub pull requests, which a developer can review like any other code. For a local event or a shop, much of this won't apply.
+That goes well beyond planning, and it suits a business whose customers are online all day. Changes to your website arrive as GitHub pull requests, which a developer can review like any other code. If your product is sold through demos and partners, much of this won't apply.
 
 Clear up one thing before you connect your accounts. The pricing page raises the question of whether posts wait for your approval, but we couldn't find the answer. Since the agents write in your company's name, ask.
 
@@ -188,7 +188,7 @@ For more on this kind of tool, see our guide to [AI CMO tools](/blog/best-ai-cmo
 
 Okara is a reasonable choice for a small software company with a budget for ads and no marketing person.
 
-If your customers are local, or you reach them by email, you'd pay for channels that don't help you. Look at Blaze for local social media, or Claritia for email.
+If you reach your customers by email or on networks like Instagram, you'd pay for channels that don't help you. Look at Blaze for social media, or Claritia for email.
 
 **Where Okara shines:**
 - **It gives you a direction**: You start with a strategy based on your own website and competitors, which the planning boards below can't offer.
@@ -219,7 +219,7 @@ There are two [plans](https://okara.ai/pricing) you can buy online, and a custom
 
 [ClickUp](https://clickup.com/) is a work app with tasks, boards, calendars and Gantt charts. For planning, the Gantt chart is the most useful part. It shows tasks as bars on a timeline, with the links between them.
 
-Suppose the photographer moves from Wednesday to Friday. The web page needs the photos, and the email needs the page. In a list, you'd see one late task. In the chart, you can see that all three will be late, while there's still time to use last year's picture instead.
+Suppose the demo video slips from Wednesday to Friday. The web page needs the video, and the email needs the page. In a list, you'd see one late task. In the chart, you can see that all three will be late, while there's still time to use screenshots instead.
 
 ClickUp starts empty, and there's a lot you could set up. It's better to begin with tasks, names and dates for a single campaign, and add goals or automations later. You'll write the plan and all the content yourself.
 
@@ -347,26 +347,26 @@ If you mainly want to see what goes out on which day, that's a calendar, and we'
 
 ## How to turn a goal into a weekly number
 
-A goal like "180 runners by September 3" is clear, but it doesn't tell you on a Monday morning whether you're doing well. Work backward until you have something you can count each week.
+A goal like "180 attendees by September 3" is clear, but it doesn't tell you on a Monday morning whether you're doing well. Work backward until you have something you can count each week.
 
-Here's an example. A town has a 10K race with 300 places. 120 of last year's runners have signed up again, so four volunteers need to find 180 more in six weeks. Last year, about one in six people who opened the race page signed up:
+Here's an example. A company that makes a testing tool for developers runs a one-day user conference with 300 places. 120 of last year's attendees have signed up again, so a marketing team of four needs to find 180 more in six weeks. Last year, about one in six people who opened the event page signed up:
 
-- 180 runners × 6 = 1,080 visits to the page
+- 180 attendees × 6 = 1,080 visits to the page
 - The first week goes into building the page, which leaves five
 - 1,080 ÷ 5 = 216 visits a week
 
-This already changes the plan. The team has 700 past runners on its email list, and even if every one of them clicked, they'd still be 380 visits short. So they also need posters, the local running club and social posts, and it's much better to know that in July than in late August.
+This already changes the plan. The team has 700 past attendees on its email list, and even if every one of them clicked, they'd still be 380 visits short. So they also need partner newsletters, developer communities and social posts, and it's much better to know that in July than in late August.
 
-Then they set the halfway check. By Friday, August 20, three of the five weeks have passed, so there should be about 108 new runners. If there are only 60, they have two weeks left to do something about it.
+Then they set the halfway check. By Friday, August 20, three of the five weeks have passed, so there should be about 108 new sign-ups. If there are only 60, they have two weeks left to do something about it.
 
 :::board
 title: The first four tasks
 columns: Task | Who | By | Status
-Photo of last year's start line | Lars | Jul 28 | -Not found yet
-Race page and sign-up form | Rosa | Jul 30 | +On track
-Email to 700 past runners | Imani | Aug 3 | ~Needs the page
-Posters at the gym and the school | Bea | Aug 6 | +On track
-pop: flag | August 20 | 108 new runners by then
+Video clips from last year's talks | Lars | Jul 28 | -Not found yet
+Event page and sign-up form | Rosa | Jul 30 | +On track
+Email to 700 past attendees | Imani | Aug 3 | ~Needs the page
+Text for the partner newsletters | Bea | Aug 6 | +On track
+pop: flag | August 20 | 108 new sign-ups by then
 :::
 
 ## A one-page marketing brief to copy
@@ -374,24 +374,24 @@ pop: flag | August 20 | 108 new runners by then
 Fill this in before you try any of the tools. It takes about twenty minutes, and it will improve the results you get from an AI tool as well as the plan you make yourself.
 
 :::copy One-page marketing brief
-**The number:** [180 more runners]
+**The number:** [180 more attendees]
 
 **The deadline:** [Friday, September 3]
 
-**Who we want:** [people within 30 minutes who've run a 5K and wonder about a 10K]
+**Who we want:** [developers within two hours who use the free plan and have never been to one of our events]
 
-**Why they'd say yes:** [flat course, and cake at the end]
+**Why they'd say yes:** [practical talks, and an hour with the people who build the tool]
 
-**What's stopping them:** ["I'll come last"]
+**What's stopping them:** ["I won't know anyone there"]
 
-**What we want them to do:** [sign up on the race page]
+**What we want them to do:** [sign up on the event page]
 
 **Who does what:** [Rosa, Lars and Imani, and Bea on Thursdays]
 
 **The halfway check:** [August 20. We should have 108]
 :::
 
-"What's stopping them" is the line most people leave blank, and it's often the most useful. Pictures of a flat course won't convince someone who's afraid of finishing last, but a post about how friendly the finish line is might. If you don't know what holds your customers back, ask three of them.
+"What's stopping them" is the line most people leave blank, and it's often the most useful. A longer list of speakers won't convince someone who's worried about spending the day alone, but a post about the small group tables at lunch might. If you don't know what holds your customers back, ask three of them.
 
 If you can't finish the brief, wait before you buy software. It usually means the team doesn't agree on the goal yet, or doesn't know its customers well enough, and a conversation will help more than a tool.
 
@@ -401,7 +401,7 @@ If you can't finish the brief, wait before you buy software. It usually means th
 
 ### Can AI write a marketing plan?
 
-Yes, it can write a decent first version if you give it a number, a deadline and what holds people back. Check every date yourself, because it won't know about local holidays or your team's vacations.
+Yes, it can write a decent first version if you give it a number, a deadline and what holds people back. Check every date yourself, because it won't know about public holidays or your team's vacations.
 
 ### Is there a free marketing planning tool?
 

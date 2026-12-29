@@ -30,14 +30,14 @@ A sales follow-up email is a message you send to a lead after they've taken a st
 
 Inbound leads contacted you first, so you can be warm and direct. You don't need to explain who you are. You need to make saying yes take less than a minute.
 
-Here is the lead we'll write to in this guide. The details are illustrative. You work at a small company that makes booking software for yoga studios. Marcus runs three studios, and he asked for a demo between two classes:
+Here is the lead we'll write to in this guide. The details are illustrative. You work at a small company that makes on-call scheduling software for engineering teams. Marcus runs three teams at a payments startup, and he asked for a demo between two meetings:
 
 :::form
-title: See it with your own class schedule
+title: See it with your own on-call schedule
 Name | Marcus Bell
 Email | marcus@example.com
-How many studios do you run? | 1 / *2 to 5* / 6 or more
-What would you like to fix first? | Double bookings at our three studios
+How many teams will use it? | 1 / *2 to 5* / 6 or more
+What would you like to fix first? | Missed alerts across our three teams
 button: Ask for a demo
 pop: pen | Save his exact words | They go into the first email
 :::
@@ -60,9 +60,9 @@ Their own words make the biggest difference. Compare two versions of the same em
 :::compare
 left: Could have gone to anyone
 right: Could only have gone to Marcus
-"I wanted to touch base about your scheduling needs" | "You said you want to stop double bookings"
+"I wanted to touch base about your scheduling needs" | "You said you want to stop missed alerts"
 "Let me know your thoughts" | "Does Thursday at 11 work?"
-Subject: "Following up" | Subject: "Your demo request for your three studios"
+Subject: "Following up" | Subject: "Your demo request for your three teams"
 :::
 
 ***Pro tip:** Read the email on your own phone before you send it. If the link or the question is below the first screen, cut something above it.*
@@ -103,9 +103,9 @@ The parts in curly brackets are for your own details. Change any line that doesn
 With the blanks filled in, this is what Marcus reads on his phone:
 
 :::email
-from: Lena at your booking software company
-subject: Your demo request for your three studios
-Hi Marcus, thanks for asking for a demo yesterday. You said you want to stop double bookings at your three studios.
+from: Lena at your on-call software company
+subject: Your demo request for your three teams
+Hi Marcus, thanks for asking for a demo yesterday. You said you want to stop missed alerts across your three teams.
 The quickest way to see if we can help is a 30-minute call. Pick any time that suits you:
 button: Pick a time
 pop: pen | One line from his form | It takes ten seconds to add
@@ -136,9 +136,9 @@ Do most of the work while you're still on the call. Write down four things, and 
 :::board
 title: Notes from the call with Marcus
 columns: What to write down | From the call | Goes into
-The problem, in his words | "Every Monday starts with double bookings" | #Recap
+The problem, in his words | "Every Monday starts with a missed alert" | #Recap
 What he uses today | A shared spreadsheet | #Recap
-Anything you promised | Pricing for three studios | #Link
+Anything you promised | Pricing for three teams | #Link
 The next step and its date | A demo, Thursday at 11 | #Last line
 :::
 
@@ -205,12 +205,12 @@ If it's the last one, send the summary the same day, while they still plan to sh
 >
 > {your name}
 
-**Why it works:** A one-word reply is easy to send. Even "later" tells you where the lead stands and when to write again. For Marcus, the honest answer is about the season:
+**Why it works:** A one-word reply is easy to send. Even "later" tells you where the lead stands and when to write again. For Marcus, the honest answer is about timing:
 
 :::chat
-You: Still working on those double bookings?
-Marcus: Later. January is our busiest month.
-You: Makes sense. I'll write again in March. Good luck with the rush.
+You: Still working on those missed alerts?
+Marcus: Later. We have a big release in February.
+You: Makes sense. I'll write again in March. Good luck with the release.
 Marcus: Thank you, please do.
 :::
 
@@ -254,15 +254,15 @@ If they asked several questions, answer the most important one in the email and 
 
 **Why it works:** It gives your contact something to forward, so your pitch doesn't depend on what they remember from the call.
 
-Keep the summary to four parts. Marcus has a business partner who missed the demo, and this is the page he can send her:
+Keep the summary to four parts. Marcus's CTO missed the demo, and this is the page he can send her:
 
 :::board
-title: One page for Marcus's business partner
+title: One page for Marcus's CTO
 columns: Part | What it says
-The problem | Double bookings at all three studios
-What changes | One live schedule for every front desk
-The price | $180 a month for three studios
-The first week | We move the classes, then train the staff
+The problem | Missed alerts in all three teams
+What changes | One live schedule that always shows who's on call
+The price | $180 a month for three teams
+The first week | We import the schedules, then train the teams
 pop: link | Made to be forwarded | She can follow it without the demo
 :::
 
@@ -335,7 +335,7 @@ A few habits keep your emails welcome:
 - **Stop when they book or reply.** A "just checking in" to someone who booked yesterday shows you weren't paying attention.
 - **Space them out.** Two or three follow-ups and one last email are plenty for most inbound leads.
 - **Send from a person.** A reply then reaches someone who can answer it.
-- **Write in their working hours.** Check your lead's time zone before you schedule anything. Marcus teaches in the early morning and the evening, so 11 a.m. suits him better than 6 p.m.
+- **Write in their working hours.** Check your lead's time zone before you schedule anything. Marcus's teams meet first thing and he signs off at five, so 11 a.m. suits him better than 6 p.m.
 
 ***Pro tip:** After a call or a quote, reply in the same email thread each time. Your lead can scroll down to see what you discussed, and you don't have to explain it again.*
 

@@ -8,9 +8,9 @@ date: 2027-01-11
 
 "Do you do newsletters as well?"
 
-It's usually a client you like. You built their website two years ago, it went fine, and now they're standing in your office doorway asking a perfectly reasonable question. You say yes. Of course you say yes. Then they ask what it costs, and you hear yourself say "about five hundred a month?" in the voice of someone guessing the weight of a cake.
+It's usually a client you like. You built their website two years ago, it went fine, and now they're asking a perfectly reasonable question at the end of a call. You say yes. Then they ask what it costs, and you hear yourself say "about five hundred a month?" without having worked anything out.
 
-It's a good service to sell. The work comes back every month, clients already trust you with everything else, and most of them have a list of past customers they've never once written to. Agencies don't get into trouble because nobody wants it. They get into trouble around month four, when the five hundred has quietly turned into eleven hours of work and nobody wrote down what it was supposed to be.
+It's a good service to sell. The work comes back every month, clients already trust you with everything else, and most of them have a list of old trials and past customers they've never once written to. Agencies don't get into trouble because nobody wants it. They get into trouble around month four, when the five hundred has quietly turned into eleven hours of work and nobody wrote down what it was supposed to be.
 
 So this guide starts with the boring half: what's in the package, what it costs you to make, and what the agreement says. Then we'll get to finding the first client, running several at once without mixing them up, and choosing a tool.
 
@@ -22,7 +22,7 @@ To sell email marketing as an agency, charge once for the setup and then a fixed
 - Start with a client whose website you already built.
 :::
 
-The numbers below belong to a made-up studio of three people who design websites and logos in a mid-sized town. Their first email client is Marta, who runs a boarding kennel. Swap in your own figures as you go. The sums are short.
+The numbers below are an example: a three-person agency that designs websites for software companies. Its first email client is a small company that makes a time-tracking app. Swap in your own figures as you go. The sums are short.
 
 ## What Goes in the Package
 
@@ -30,7 +30,7 @@ Sell two things: a setup that happens once, and a month that repeats.
 
 ### The setup
 
-Before anybody's dog gets a newsletter, somebody has to open an account, connect the domain so the emails come from the client and not from you, sort out a spreadsheet called "contacts NEW (2)", and design something that looks like the brand. Clients don't see any of this, so agencies are shy about charging for it.
+Before the first newsletter goes out, somebody has to open an account, connect the domain so the emails come from the client and not from you, sort out a spreadsheet called "contacts NEW (2)", and design something that looks like the brand. Clients don't see any of this, so agencies are shy about charging for it.
 
 | Setup | Hours |
 |---|---|
@@ -60,7 +60,7 @@ Offer two sizes. With one, the client's only choice is yes or no. With five, the
 
 Of those 7 hours, 3 go on writing. Planning, building, changes and the report take about an hour each. It's worth knowing, because the day a client asks for "something a bit cheaper," you can say what would have to go.
 
-Everything in that table can be counted, and that's on purpose. "Ongoing email support" sounds warmer than "two emails a month," but to you it means two emails and to Marta it might mean a quick reply on Sunday night.
+Everything in that table can be counted, and that's on purpose. "Ongoing email support" sounds warmer than "two emails a month," but to you it means two emails and to the client it might mean a quick reply on Sunday night.
 
 ## What to Charge
 
@@ -68,9 +68,9 @@ You may have come here for the going rate. We looked for one and didn't find an 
 
 Yours takes ten minutes to work out.
 
-**1. What does your agency cost in a month?** Everything, whether there's work or not. The studio pays three people $13,500 and spends $2,100 on rent, software and insurance. That's $15,600.
+**1. What does your agency cost in a month?** Everything, whether there's work or not. The example agency pays three people $13,500 and spends $2,100 on rent, software and insurance. That's $15,600.
 
-**2. How many hours can you bill?** This is where people fool themselves. Three people at their desks full time sounds like close to 500 hours. But some of that goes on invoices, on quotes for jobs you didn't get, on the printer. The studio looks back at its last three months and finds it bills about 260. So each of those hours has to carry $15,600 ÷ 260, which is **$60**.
+**2. How many hours can you bill?** This is where people fool themselves. Three people at their desks full time sounds like close to 500 hours. But some of that goes on invoices, internal meetings and quotes for jobs you didn't get. The agency looks back at its last three months and finds it bills about 260. So each of those hours has to carry $15,600 ÷ 260, which is **$60**.
 
 **3. Add a margin.** At $60 you'd break even, and one slow month would hurt. They'd like to keep a quarter of what they charge, so the $60 has to be the other three quarters. $60 ÷ 0.75 is **$80 an hour**.
 
@@ -82,7 +82,7 @@ Yours takes ten minutes to work out.
 | Two emails | 7 | $560 a month | $420 | $140 |
 | Four emails | 15 | $1,200 a month | $900 | $300 |
 
-Now you can see why the setup needs its own line. Give it away to win the client, and that's $960 of work you're earning back at $140 a month. It takes seven months. If Marta leaves after five, she was very pleasant and you paid for the privilege.
+Now you can see why the setup needs its own line. Give it away to win the client, and that's $960 of work you're earning back at $140 a month. It takes seven months, so if the client leaves after five, you've lost money on them.
 
 ### What one more little change costs
 
@@ -97,19 +97,19 @@ The client pays $560 whatever happens. Only your hours move.
 
 It doesn't take a difficult client to get to nine. Two nice long phone calls will do it. That's the trouble with "unlimited revisions": it costs nothing on the day you type it into the proposal.
 
-So track the hours while the month is still going, somewhere everyone can see. If you're at six and the report isn't done, and Marta would like the photo of the spaniel changed again, you can say so in a friendly way before anyone's started. "Happy to. That's outside the two rounds, so it'd be $80, shall I go ahead?" Most people don't mind a limit at all. They mind finding out about it on an invoice.
+So track the hours while the month is still going, somewhere everyone can see. If you're at six and the report isn't done, and the client would like the screenshot changed again, you can say so in a friendly way before anyone's started. "Happy to. That's outside the two rounds, so it'd be $80, shall I go ahead?" Most people don't mind a limit at all. They mind finding out about it on an invoice.
 
 ### Is it worth it?
 
-One client leaves $140 a month, which won't buy anyone a boat. But say the studio gets three clients on two emails and two clients on four. That's 51 hours of work and $4,080 coming in, and they keep $1,020 of it. It takes up about a fifth of the hours they can sell. And unlike a website, it's there again next month.
+One client leaves $140 a month, which isn't much. But say the agency gets three clients on two emails and two clients on four. That's 51 hours of work and $4,080 coming in, and they keep $1,020 of it. It takes up about a fifth of the hours they can sell. And unlike a website, it's there again next month.
 
-Just don't sign all five in March. Five setups is 80 hours, nearly a third of everything the studio can do in a month, and the website clients haven't gone anywhere. One or two new ones a month is plenty.
+Just don't sign all five in March. Five setups is 80 hours, nearly a third of everything the agency can do in a month, and the website clients haven't gone anywhere. One or two new ones a month is plenty.
 
 ### Other ways to charge
 
 **By the email** works for a one-off launch. For regular clients it goes wrong slowly: they start skipping months to save money, the list goes cold, and then they tell you email doesn't work.
 
-**A share of the sales** sounds wonderfully fair until you try to agree on which sales were yours. She saw an ad, then she searched, then she opened your email, then she called. If you go this way, write down how a sale is counted before the first one happens.
+**A share of the sales** sounds wonderfully fair until you try to agree on which sales were yours. Someone saw an ad, then searched, then opened your email, then booked a demo. If you go this way, write down how a sale is counted before the first one happens.
 
 ## Who Pays for the Tool?
 
@@ -132,7 +132,7 @@ What we need from you. Answers to three short questions within two working days,
 
 Changes. One round for each email. More rounds are [$80] an hour, and we'll always tell you before we start.
 
-What costs extra. Photography, new automatic emails, moving to another tool, and lists over [5,000] people.
+What costs extra. Video and illustration, new automatic emails, moving to another tool, and lists over [5,000] people.
 
 What's yours. Your contacts, your email account, your domain and every email we've made for you.
 
@@ -141,26 +141,26 @@ Stopping. Either of us can stop with 30 days' notice. We'll hand over all the fi
 
 "The email waits" is the sentence that'll save your evenings. Without it, a client who answers a week late still expects Thursday, and you're the one working on Wednesday night.
 
-"What's yours" is the one that gets signatures. A surprising number of small businesses have been locked out of their own website by whoever made it, and they've been careful ever since.
+"What's yours" is the one that gets signatures. Clients who've once been locked out of their own website by whoever made it are careful about this.
 
 Have a lawyer look over your final version before you use it.
 
 ## Finding the First Client
 
-Don't start with strangers. Go through the websites you've built and look for a business with lots of past customers, a contact form that gets used, and no newsletter.
+Don't start with strangers. Go through the websites you've built and look for a company with lots of old trial accounts, a demo form that gets used, and no newsletter.
 
-Then write to them about their own business. A pitch that opens with "We're excited to announce our new email services" is about you. This one is about October:
+Then write to them about their own business. A pitch that opens with "We're excited to announce our new email services" is about you. This one is about the client's trials:
 
 :::copy Pitch to a past client
-Subject: 340 dogs, and October
+Subject: 340 trials, and October
 
 Hi Marta,
 
-When we did your website, you told me you turn dogs away every August and then half the runs are empty in October.
+When we did your website, you told me trials go up every August, when teams plan their autumn projects, and then most of them have gone quiet by October.
 
-You've also had about 340 dogs stay over the years, and their owners have only ever heard from you when they booked.
+About 340 companies have tried the app over the years without subscribing, and they've only ever heard from you when their trial ran out.
 
-I'd like to write to them twice a month for you. One email with a dog who's staying and a bit of kennel news, one that answers something people ask, like whether two dogs can share. In September we'd remind everyone that October weekends are quiet and easy to book.
+I'd like to write to them twice a month for you. One email with a new feature and how a team uses it, one that answers something people ask, like whether contractors need a paid seat. In September we'd invite the old trials back to see what's changed.
 
 You'd see everything before it goes out. It's $1,280 to set up, then $560 a month, and you can stop with 30 days' notice.
 
@@ -169,7 +169,7 @@ Can I send you a sample of the first one? It'll take you two minutes to read.
 Jonah
 :::
 
-Her number is first and the price is near the end, but the price is there. She doesn't have to ask, and by the time she writes back she already knows whether she can afford it. And all she's agreeing to is reading something.
+The client's own number comes first and the price is near the end, but the price is there. Marta doesn't have to ask, and by the time she writes back she already knows whether she can afford it. And all she's agreeing to is reading something.
 
 If you want to go one better, write the sample first and attach it. It beats a slide deck, and it's quicker to make.
 
@@ -177,7 +177,7 @@ If you want to go one better, write the sample first and attach it. It beats a s
 
 ## Running Five Clients Without Mixing Them Up
 
-With one client you can keep it all in your head. With five, everything's due in the last week of the month, everyone's late with their answers, and you've just told the florist's customers to bring a vaccination card.
+With one client you can keep it all in your head. With five, everything's due in the last week of the month, everyone's late with their answers, and it's easy to send the payroll client's news to the time-tracking client's list.
 
 What helps is running the same ten working days for everybody, in the month before the emails go out:
 
@@ -190,9 +190,9 @@ What helps is running the same ten working days for everybody, in the month befo
 | 9 | Approval is due |
 | 10 | Test and schedule |
 
-The three questions are: What's new? What are people asking you? What would you like to sell more of? Marta writes "new outdoor run, can two dogs share, October," and that's both emails right there. You didn't have to invent a topic about kennels.
+The three questions are: What's new? What are people asking you? What would you like to sell more of? If the answer is "calendar sync, do contractors need a seat, yearly plans," that's both emails right there. You didn't have to invent a topic about time tracking.
 
-Then start each client on a different day. Marta on the 1st working day, the florist on the 4th, the plumber on the 7th. The waiting overlaps, but the writing doesn't, so on any given day you're only pretending to be one business.
+Then start each client on a different day. The time-tracking app starts on the 1st working day, the payroll tool on the 4th, the hosting company on the 7th. The waiting overlaps, but the writing doesn't, so on any given day you're only writing in one company's voice.
 
 ### Getting a yes in time
 
@@ -205,8 +205,8 @@ Hi Marta,
 
 Both September emails are ready. They take about six minutes to read.
 
-1. September 9: Biscuit and the new outdoor run. Is his owner happy for us to use the photo?
-2. September 23: "Can my two dogs share?" I've said yes, up to 60 pounds together. Is that right?
+1. September 9: the new calendar sync. Is the customer in the example happy for us to use their name?
+2. September 23: "Do contractors need a paid seat?" I've said no, up to five contractors on each account. Is that right?
 
 [See both emails]
 
@@ -215,37 +215,37 @@ If they're good, just reply "yes to both." If something's wrong, tell me which l
 Jonah
 :::
 
-She can answer that from the parking lot. And if the limit is 50 pounds, you've found out now, and not from somebody who's driven an hour with two Labradors.
+She can answer that between two meetings. And if the limit is three, you've found out now, and not from a customer who has just invited five.
 
 ### The report
 
 A client who pays $560 a month has one question, and it's whether it was worth $560. A page of open rates leaves them to work that out by themselves.
 
 :::copy Monthly report
-Subject: October: 14 booking requests, and one email that flopped
+Subject: October: 14 demo requests, and one email that flopped
 
 Hi Marta,
 
 October in short.
 
-What worked: the one about quiet weekends in November. 14 people clicked through and asked for a weekend.
+What worked: the one about planning next year's projects. 14 people clicked through and asked for a demo.
 
-What didn't: the one about our food. Hardly anyone clicked. I think it was too long, and too much about protein.
+What didn't: the one about our security audit. Hardly anyone clicked. I think it was too long, and too much about encryption.
 
-What we'll do: next month we'll show what a day looks like for a dog who's never been away before.
+What we'll do: next month we'll show what the first week looks like for a team that's never tracked its time before.
 
-One question for you: how many of those 14 actually booked? I can see the clicks, but only you can see the calendar.
+One question for you: how many of those 14 became customers? I can see the clicks, but only you can see the subscriptions.
 
 Jonah
 :::
 
-It's a bit uncomfortable to put a flop in the subject line. But she'd noticed. And when you're straight about the bad one, she believes you about the 14.
+It's a bit uncomfortable to put a flop in the subject line. But the client has probably noticed it already, and when you're straight about the bad one, they'll believe you about the 14.
 
-Keep her answers to that last question in a file. When it's time to renew, "31 bookings since the first email" is a better argument than any percentage.
+Keep the answers to that last question in a file. When it's time to renew, "31 new customers since the first email" is a better argument than any percentage.
 
 ## Email Marketing Tools for Agencies
 
-It depends on what else you do for your clients. These are monthly prices from each tool's own page, read on December 22, 2026, and on December 29 for ours.
+It depends on what else you do for your clients. These are monthly prices from each tool's own page, read on December 22, 2026, and on December 29 for Claritia.
 
 | Tool | Pick it if | Price |
 |---|---|---|
@@ -255,29 +255,29 @@ It depends on what else you do for your clients. These are monthly prices from e
 | [HighLevel](https://www.gohighlevel.com/pricing) | You also sell a CRM, funnels and texts | $97 for three client accounts, $297 for unlimited. Emails and texts are extra |
 | [Claritia](/pricing) | You write the clients' posts and forms too | $59 for each client, 10,000 emails a month, any number of contacts |
 
-**MailerLite** is the one Marta could learn to use herself, which some clients like. The posts and the planning happen somewhere else.
+**MailerLite** is the one a client could learn to use without you, which some of them like. The posts and the planning happen somewhere else.
 
 **Campaign Monitor** has private labeling, client billing and templates you can share between clients. The bill follows each list, so a client with thousands of names who never open anything gets expensive.
 
 [![Campaign Monitor's homepage](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
 
-**Klaviyo** goes deeper for online stores than anything else here. If shops are most of your clients, learn it properly, and use our [Klaviyo pricing guide](/blog/klaviyo-pricing) to explain the bill to them. A kennel would never touch most of it.
+**Klaviyo** goes deeper for online stores than anything else here. If online stores are most of your clients, learn it properly, and use our [Klaviyo pricing guide](/blog/klaviyo-pricing) to explain the bill to them. A software company would never touch most of it.
 
 **HighLevel** makes sense when email is the smallest part of what you're selling. If it's only newsletters, you'd be paying for a CRM to sit there.
 
-**Claritia** is ours, so weigh this accordingly. [We made it](/solutions/agencies) for people who spend most of the week writing. It reads a client's website and remembers how they sound, so you can type "two emails for Marta, the new outdoor run and then can two dogs share," and start from drafts that already sound like a kennel. It'll do the posts and the form for the same news. These are the notes it keeps on a coffee brand:
+**Claritia** is [for agencies](/solutions/agencies) that spend most of the week writing. It reads a client's website and remembers how they sound, so you can type "two emails for the time-tracking app, one on calendar sync and one on whether contractors need a seat," and start from drafts in that company's voice. It'll do the posts and the form for the same news. Its saved notes on a brand look like this:
 
 ![Claritia's saved notes about how a coffee brand sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
 
 Each client gets their own workspace, with their own brand, people and sending domain, and you can invite the client in for nothing. Nothing goes out until an owner of the workspace has said yes.
 
-Before you quote with it, know these four things. Each client needs their own plan, so three clients on Growth is $177 a month, or $141 paid yearly. There's no white label, so Marta would see our name when she logs in. Newsletters go out from her own domain on any plan, but the automatic emails after a form only do that from Pro, at $199. And there's no agency discount on our pricing page. If you'd be bringing several clients, write to hello@tryclaritia.com and ask.
+Before you quote with it, know these four things. Each client needs their own plan, so three clients on Growth is $177 a month, or $141 paid yearly. There's no white label, so your client would see Claritia's name after logging in. Newsletters go out from the client's own domain on any plan, but the automatic emails after a form only do that from Pro, at $199. And there's no agency discount on the pricing page. If you'd be bringing several clients, write to hello@tryclaritia.com and ask.
 
 ## Four Ways to Regret It
 
-**Promising a number of sales.** You control the emails. You don't control how fast Marta calls people back. Promise the work and an honest report.
+**Promising a number of sales.** You control the emails. You don't control how fast the client answers a demo request. Promise the work and an honest report.
 
-**Importing "our list" without asking.** Before it goes in, ask where each group came from. People who booked, fine. People who asked for a price, fine. If any of it was bought, leave that part out. Those people have never heard of your client, some of them will press "spam," and it'll happen in your first month with your name on it.
+**Importing "our list" without asking.** Before it goes in, ask where each group came from. People who signed up for a trial, fine. People who asked for a demo, fine. If any of it was bought, leave that part out. Those people have never heard of your client, some of them will press "spam," and it'll happen in your first month with your name on it.
 
 **Sending everyone's emails from your own domain.** It's quicker, and it means one client's bad idea hurts the other four. Every client should send from their own.
 
@@ -285,7 +285,7 @@ Before you quote with it, know these four things. Each client needs their own pl
 
 ## Conclusion
 
-Do the four sums before anyone else stands in your doorway. You'll come out with a number per hour that you can say in a normal voice, and you won't have to defend it, because you know where it came from.
+Do the four sums before the next client asks. You'll come out with a number per hour that you can say in a normal voice, and you won't have to defend it, because you know where it came from.
 
 Then pick one past client you like, whose business you understand, and write them a sample. If they've never sent a newsletter in their life, our [small business email guide](/blog/email-marketing-for-small-business) is a decent thing to send along with it.
 
@@ -303,7 +303,7 @@ Yes, nearly always. Open it together in their name, with their card, and have th
 
 ### What's the best email marketing platform for agencies?
 
-MailerLite for small clients who only need newsletters, Campaign Monitor if you want your own name on it, Klaviyo for online stores, HighLevel if you sell a CRM as well. Ours, Claritia, is for when you write a client's emails, posts and forms.
+MailerLite for small clients who only need newsletters, Campaign Monitor if you want your own name on it, Klaviyo for online stores, HighLevel if you sell a CRM as well. Claritia is for when you write a client's emails, posts and forms.
 
 ### How many email clients can one person handle?
 

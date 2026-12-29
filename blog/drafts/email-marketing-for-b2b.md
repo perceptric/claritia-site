@@ -22,16 +22,16 @@ In B2B email marketing, the person who reads your email usually can't say yes on
 
 If you buy yourself a coat, you pick it, you pay for it and you wear it. In a company those are three different people, and at least one of them thinks the old coat is fine.
 
-We'll use one example all the way through. It's a made-up company that sells phone systems to groups of dental clinics. A deal takes about seven months. Martina is the operations manager for six clinics, and this is who she has to bring along:
+We'll use one example all the way through. It's a made-up company that sells cloud phone software to customer support teams. A deal takes about seven months. Martina is the support operations manager at a software company with six support teams, and this is who she has to bring along:
 
 | Who | What keeps them up at night | What would help |
 |---|---|---|
 | Martina, your contact | It goes wrong and it was her idea | Talking to someone like her who's done it |
 | Finance | Costs that grow after signing | Everything over three years, on one page |
 | IT | Another thing to look after | Plain answers on logins, updates and data |
-| The receptionists | The phones being dead on a Monday morning | A plan for the day, hour by hour |
+| The support agents | The phones being dead on a Monday morning | A plan for the day, hour by hour |
 
-Not one of these is about call quality. And don't laugh at the fourth row. If the woman who's run the front desk for nineteen years says it won't work, it won't work.
+Not one of these is about call quality. And don't laugh at the fourth row. If the team lead who's been answering those phones for nine years says it won't work, it won't work.
 
 You only find these people by asking. "Who else will want to see this?" is a perfectly normal question, and most people are relieved to get it. You'll learn how the company decides, you'll know whose questions to prepare for, and you'll have a second name. Seven months is a long time. People change jobs.
 
@@ -48,7 +48,7 @@ Here's the whole thing on one page. The middle column is what matters, because t
 | 5. On hold | "Maybe next year" | A goodbye with a date in it | Once a quarter at most |
 | 6. Signed | "Please let this have been a good idea" | What happens next, and when | On set dates |
 
-Marketing can usually handle the first three, since one email suits a lot of people. From the fourth on, it should come from a salesperson. By then it's about these six clinics and this budget.
+Marketing can usually handle the first three, since one email suits a lot of people. From the fourth on, it should come from a salesperson. By then it's about these six teams and this budget.
 
 People go backwards as well. A company that was a week from signing gets its budget frozen, and it's back at five. Write for where they are today.
 
@@ -59,10 +59,10 @@ This is most of your list, and many of them will be here for a year. You can't e
 For that, your monthly email has to have been worth opening. So write about her job, whether or not you sell the answer. For our phone company, that might be:
 
 - What to do in the first ten minutes when the lines go dead
-- How to handle the patients who all call at 8:01
-- A question a clinic asked last month, and the complete answer
+- How to handle the customers who all call at once when your app is down
+- A question a support team asked last month, and the complete answer
 
-She can use the second one tomorrow without buying a thing. After six of those, she's decided that you know what it's like at a front desk.
+She can use the second one tomorrow without buying a thing. After six of those, she's decided that you know what it's like on a support team.
 
 Leave out the news about your new office. You get twelve chances a year with this person.
 
@@ -77,7 +77,7 @@ Hi [first name],
 
 Here it is: [link]
 
-It's [number] questions and takes about [number] minutes. It works best if you do it [where and when, for example at the front desk on a Monday morning].
+It's [number] questions and takes about [number] minutes. It works best if you do it [where and when, for example next to the support team on a Monday morning].
 
 If you can say yes to everything, you're in good shape and you don't need to change anything.
 
@@ -104,7 +104,7 @@ Hi [first name],
 
 If you're looking at a few options, this might save you some time.
 
-We're a good fit if you have [number] to [number] [locations / users] and you want [main benefit].
+We're a good fit if you have [number] to [number] [teams / users] and you want [main benefit].
 
 We're not a good fit if [situation]. [A simpler or cheaper option] will cost you less. We also don't do [missing feature].
 
@@ -116,11 +116,11 @@ Tell me how many [units] you have and I'll send you a closer number today.
 [Company]
 :::
 
-Some people will cross you off after reading this. They'd have done it anyway, three calls later. For the ones who stay, it changes how they hear everything else. If you've told somebody with one clinic to buy something cheaper, somebody with six will believe you when you say it suits her.
+Some people will cross you off after reading this. They'd have done it anyway, three calls later. For the ones who stay, it changes how they hear everything else. If you've told somebody with one small team to buy something cheaper, somebody with six will believe you when you say it suits her.
 
-If you really can't publish prices, give a range or what a typical project comes to. She isn't after a quote. She wants to know if she's in the right shop.
+If you really can't publish prices, give a range or what a typical project comes to. She isn't after a quote. She wants to know if you're within her budget at all.
 
-When a reply comes back with real details in it, like "48 phones, six clinics, we're meeting on Thursday," turn off the automatic emails. A person takes it from here.
+When a reply comes back with real details in it, like "48 agents, six teams, we're meeting on Thursday," turn off the automatic emails. A person takes it from here.
 
 ### 4. Convincing Other People
 
@@ -137,17 +137,17 @@ Hi Martina,
 
 You said Finance will ask about cost and IT will ask about security, so this is written for them. Forward it as it is, or change whatever you like.
 
-What we'd do: replace the phones at all six clinics, 48 in total.
+What we'd do: replace the phone system for all six support teams, 48 agents in total.
 
-Why now: in March the lines were down for two mornings, and your team had to call back 140 patients.
+Why now: in March the lines were down for two mornings, and your team had to call back 140 customers.
 
 What it costs: $12,000 to set up, then $20,160 a year for service. Over three years that's $72,480, and there are no other charges.
 
-What could go wrong: moving your phone numbers can take longer than planned. The old phones stay on until the new ones ring.
+What could go wrong: moving your phone numbers can take longer than planned. The old system stays on until the new one rings.
 
 For IT: people log in with the accounts they already have. Two pages on security and data are here: [link]
 
-For the front desks: each clinic is switched over after closing time, and one of us is there when you open.
+For the support teams: each one is switched over after its last shift, and one of us is on a call with you when the lines open.
 
 What we need from you: a decision by July 30, so we're finished in September.
 
@@ -157,19 +157,19 @@ If something comes up in the meeting that isn't here, call me while you're in it
 [Company]
 :::
 
-Go back to the table of people and check. Finance gets three years on one line. IT hears that there's nothing new to log in to. The receptionists know who'll be standing there on Monday morning. Everyone finds their own line, and Martina doesn't have to say "I'd have to check."
+Go back to the table of people and check. Finance gets three years on one line. IT hears that there's nothing new to log in to. The agents know who'll be there to help on Monday morning. Everyone finds their own line, and Martina doesn't have to say "I'd have to check."
 
 Finance will do the sum again, so show your working underneath:
 
-- 48 phones × $250 to set up: **$12,000**
-- 48 phones × $35 a month × 36 months: **$60,480**
+- 48 agents × $250 to set up: **$12,000**
+- 48 agents × $35 a month × 36 months: **$60,480**
 - Three years together: **$72,480**
 
 Somebody at your company will want to take out "what could go wrong." Don't let them. It'll be asked in the room anyway. If the answer's on the page, it's a risk with a plan. If it isn't, it's a reason to talk about it again next month.
 
 ### 5. On Hold
 
-Then sometimes it stops, and it has nothing to do with you. The money went to a new roof. The person who signs is on leave. Martina hasn't told you, because there's nothing to tell and she feels a bit bad about it.
+Then sometimes it stops, and it has nothing to do with you. The money went to a security audit. The person who signs is on leave. Martina hasn't told you, because there's nothing to tell and she feels a bit bad about it.
 
 After about five weeks of silence, another "just checking in" only makes her feel worse. Let her off the hook, and name a date.
 
@@ -196,7 +196,7 @@ Put the date in your calendar before you press send, because this only works if 
 
 ### 6. Signed
 
-She did it. She stood up in that room and got everyone to agree. Now nothing happens for three weeks, because you're ordering parts, and every time she walks past Finance she gets a look.
+She did it. She stood up in that room and got everyone to agree. Now nothing happens for three weeks, because you're setting up accounts, and every time she walks past Finance she gets a look.
 
 Write on the first day:
 
@@ -209,8 +209,8 @@ Thank you for choosing us. From now on, [name] is your person. You can reach the
 
 Here's what's coming:
 
-[Date]: [name] visits all [number] locations.
-One week before we start: each location gets a plan for the day.
+[Date]: [name] has a first call with all [number] teams.
+One week before we start: each team gets a plan for the day.
 30 days after: I'll call to hear how it's going.
 
 You don't need to do anything this week.
@@ -248,13 +248,13 @@ You can use lead scoring for this, where every click adds points until somebody'
 
 A click on your prices might just be nosiness, so let the salesperson know and leave it at that. A form that says "by September" is a different thing. She's waiting for the phone to ring.
 
-That does mean your form has to ask. Lots of B2B forms want a job title, a phone number and the size of the company, and never once ask when you need it. For our phone company, four questions would do: work email, how many phones, how many clinics, and when. With that, the salesperson can walk into the first call with a price range.
+That does mean your form has to ask. Lots of B2B forms want a job title, a phone number and the size of the company, and never once ask when you need it. For our phone company, four questions would do: work email, how many agents, how many teams, and when. With that, the salesperson can walk into the first call with a price range.
 
 ## Setting It Up With Your CRM
 
 All of this depends on knowing who's at which stage, and that belongs in your CRM. Your email tool only needs a few things from it: name, company, job title, stage. If somebody copies those over by hand, they'll be wrong by the second week, so connect the two.
 
-[Claritia](/solutions/b2b-services) is our tool. You describe a campaign in a sentence, and it drafts the emails, the form and the LinkedIn posts, then waits for an owner to approve them. It doesn't have a CRM of its own, so it connects to yours:
+In [Claritia](/solutions/b2b-services), you describe a campaign in a sentence, and it drafts the emails, the form and the LinkedIn posts, then waits for an owner to approve them. It doesn't have a CRM of its own, so it connects to yours:
 
 | CRM | What happens | Plan |
 |---|---|---|
@@ -268,7 +268,7 @@ Some things to know before you try it:
 
 - **There's no lead scoring.** If you need it, [HubSpot Marketing Hub](https://www.hubspot.com/pricing/marketing) has it from Professional, which is $890 a month plus a required $3,000 for onboarding (December 22, 2026).
 - **Salesforce is only on Scale,** and it isn't in the trial. HubSpot and the others are. If Salesforce is what you're really here for, read [email marketing for Salesforce](/blog/best-email-marketing-tools-for-salesforce) first, because other tools may suit you better.
-- **It isn't for cold email.** Our terms only allow writing to people who've agreed to hear from you.
+- **It isn't for cold email.** Its terms only allow writing to people who've agreed to hear from you.
 
 A year of Growth, paid monthly, is $708. The setup on one deal in our example is $12,000. At those numbers the price isn't what decides it. What you want to know is whether you'd still be writing the monthly email in month five without some help. We've put more tools side by side in our list of [B2B email marketing software](/blog/best-b2b-email-marketing-software).
 

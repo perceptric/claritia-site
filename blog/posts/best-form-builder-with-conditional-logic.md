@@ -8,7 +8,7 @@ date: 2026-11-05
 updated: 2026-12-29
 ---
 
-Nobody likes answering questions that have nothing to do with them. If you run a pet boarding business and ask a cat owner how the cat gets along with other dogs, that person starts to wonder whether you read these things. Conditional logic fixes this by changing the form as someone fills it in, so each person only sees what applies to them.
+Nobody likes answering questions that have nothing to do with them. If you sell a help desk app and ask a brand-new team how many old tickets they want to move, they start to wonder whether you read these things. Conditional logic fixes this by changing the form as someone fills it in, so each person only sees what applies to them.
 
 Almost every form builder now lists conditional logic as a feature, but the words cover a wide range. In one tool it means showing one extra question. In another, the same answer can skip a page, work out a price, pick the thank-you message and decide which email goes out the next day.
 
@@ -16,30 +16,30 @@ This guide compares eight form builders on how far their logic goes, which rules
 
 ## What is conditional logic in a form builder?
 
-Conditional logic is a set of "if this, then that" rules. If someone picks "Dog," show the question about size. If they pick "Cat," skip that page. You set the rules when you build the form, and visitors never see them.
+Conditional logic is a set of "if this, then that" rules. If someone picks "Moving from another tool," show the questions about their old data. If they pick "Starting fresh," skip that page. You set the rules when you build the form, and visitors never see them.
 
-Here's what that could look like on a booking request form for a pet boarding business:
+Here's what that could look like on a pricing request form for a help desk app:
 
-| When the owner answers | The form does this |
+| When the buyer answers | The form does this |
 |---|---|
-| "Cat" | Skips the page of dog questions |
-| "Dog" | Asks how big the dog is and whether it likes other dogs |
-| "Yes, takes medicine" | Shows a box for the name and the dose |
-| How many nights | Works out an estimated total |
-| "It's our first stay" | Ends with an invitation to visit |
+| "Starting fresh" | Skips the page about old data |
+| "Moving from another tool" | Asks how many old tickets there are and whether they can be exported |
+| "Yes, we need single sign-on" | Asks which login provider they use |
+| How many seats | Works out an estimated total |
+| "We're new to the app" | Ends with an invitation to a live demo |
 
-And this is the form as the owner of a large dog would see it. Somebody with a healthy cat would go straight from the pet's name to the dates:
+And this is the form as a team with a lot of old tickets would see it. Somebody starting fresh would go straight from the first question to single sign-on:
 
 :::form
-title: Ask for a stay
-Who's coming? | Cat / *Dog*
-What's your dog's name? | Biscuit
-How big is Biscuit? | Small / Medium / *Large*
-Does Biscuit like other dogs? | *Yes* / Some of them / Prefers people
-Any medicine? | No / *Yes*
-Name and dose | One tablet with breakfast
-button: Next: your dates
-pop: flow | Opened by "Dog" | Cat owners skip the size question
+title: Ask for a price
+How are you starting? | Starting fresh / *Moving from another tool*
+What do you use now? | A shared inbox
+How many old tickets would you move? | Under 1,000 / Up to 50,000 / *More than 50,000*
+Can you export them? | *Yes* / Some of them / Not sure
+Single sign-on? | No / *Yes*
+Login provider | Google Workspace
+button: Next: your seats
+pop: flow | Opened by "Moving" | New teams skip the old tickets question
 :::
 
 You may not need all of this. For a contact form with one extra question, any tool below will do.
@@ -56,10 +56,10 @@ The last point is easy to overlook, because the form itself seems finished. This
 
 :::steps
 title: What one answer can do
-form | The owner picks "first stay" | One tap in the form
-flow | The ending changes | An invitation to visit
-mail | The email changes too | It suggests a time to come by
-check | Staff are prepared | They know it's a first stay
+form | A buyer picks "new to the app" | One tap in the form
+flow | The ending changes | An invitation to a live demo
+mail | The email changes too | It suggests a time for the demo
+check | Sales is prepared | They know it's a new customer
 :::
 
 ## The 8 best form builders with conditional logic in 2027
@@ -105,15 +105,15 @@ Where it goes further than the rest of this list is after the submit button. An 
 
 ![A Claritia workflow that starts from a form, branches on an answer, and takes different steps on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
-A boarding business could do the same with "first stay." Regulars would get a short note confirming the dates, and a new customer might get this instead:
+A help desk company could do the same with "new to the app." Existing customers would get a short note confirming the extra seats, and a new customer might get this instead:
 
 :::email
-from: Your pet boarding team
-subject: Would you and Biscuit like to look around first?
-Hi Theo, thanks for asking about 5 nights in July. We'd be glad to meet Biscuit.
-Since it's your first stay with us, you're welcome to come by any weekday after 3 and see the kennels.
-button: See photos of the kennels
-pop: flow | Sent for "first stay" | Returning customers get another email
+from: Your help desk software team
+subject: Would your team like to look around first?
+Hi Theo, thanks for asking about 5 seats. We'd be glad to help you move your old tickets too.
+Since your team is new to the app, you're welcome to join a live demo any weekday at 3 and ask us anything.
+button: Pick a day for the demo
+pop: flow | Sent for "new to the app" | Existing customers get another email
 :::
 
 Claritia writes the first version of these emails, and they stay off until you approve them. Forms can also carry hidden fields, which record details like the campaign someone came from or the page they were on.
@@ -156,18 +156,18 @@ Extra emails come in packs of 10,000, at $15 on Growth, $10 on Pro and $7 on Sca
 
 [Typeform](https://www.typeform.com/) shows a single question on the screen, and the next one depends on the answer. That format suits conditional logic very well. On an ordinary page, questions appear and disappear as you type, which can feel odd. Here, someone who skips four questions has no idea they existed.
 
-Logic is part of the free plan, and so are scores and calculations. A score is useful when you need to compare people and not only sort them. If the boarding business had a few kennels left for a holiday week, it could give each request some points:
+Logic is part of the free plan, and so are scores and calculations. A score is useful when you need to compare people and not only sort them. If the help desk company could only take on a few guided setups this month, it could give each request some points:
 
 :::score
-title: Is this stay a good fit?
-The dates fall in a slower week | +40
-Gets on with other dogs | +30
-Has stayed before | +20
-Needs medicine twice a day | -10
+title: Is this team ready for a guided setup?
+Wants to start later in the month | +40
+Can export its old tickets | +30
+Has used the app before | +20
+Needs a custom integration | -10
 verdict: Send to the booking page
 :::
 
-Requests above a certain score could go to the booking page, while the rest get a message suggesting a call. Just keep safety questions out of the score. Up-to-date vaccinations should be a rule of their own, so that points elsewhere can't make up for a missing one.
+Requests above a certain score could go to the booking page, while the rest get a message suggesting a call. Just keep must-haves out of the score. A signed data agreement should be a rule of its own, so that points elsewhere can't make up for a missing one.
 
 Answers can go to HubSpot, Google Sheets or Notion, and people can reply with video or audio. Payments and file uploads are for paid plans.
 
@@ -215,9 +215,9 @@ The part you'll miss on the free plan is the ending. Everyone gets the same good
 :::board
 title: Three endings for one form
 columns: Answer | Ending page | Fillout plan
-First stay | Come and see the kennels | ~Starter
-Returning customer | We're checking your dates | ~Starter
-No vaccination record | Please send the vet's note | ~Starter
+New to the app | Join a live demo | ~Starter
+Returning customer | We're adding your seats | ~Starter
+No data agreement | Please send the signed copy | ~Starter
 pop: page | One ending on the free plan | Everyone gets the same goodbye
 :::
 
@@ -261,12 +261,12 @@ Prices are for yearly billing, with responses counted per month:
 With that much freedom, a form can get messy quickly. Short, clear question names make a big difference, since you'll be reading them in a list of rules:
 
 :::board
-title: Rules for a pet boarding form
+title: Rules for a help desk pricing form
 columns: If | Then | Type
-Pet type is Dog | Show the dog page | #Page
-Medicine is Yes | Show the dose box | #Field
-First stay is Yes | Show the visit page at the end | #Thank-you page
-Nights is over 14 | Email the manager | #Email
+Start is Moving | Show the old data page | #Page
+Single sign-on is Yes | Show the login provider box | #Field
+New to the app is Yes | Show the demo page at the end | #Thank-you page
+Seats is over 14 | Email the sales manager | #Email
 pop: pen | Short names help | "If Question 14 is Yes" explains nothing
 :::
 
@@ -274,7 +274,7 @@ You can also prefill fields, translate the form, reuse an earlier answer in a la
 
 ### Jotform pros and cons
 
-If you're building an admissions form, a medical intake form or anything else that runs to several pages, Jotform has the widest choice of rules among the hosted tools here. HIPAA features are available on Gold and Enterprise, which matters for health data.
+If you're building a partner application, a security questionnaire or anything else that runs to several pages, Jotform has the widest choice of rules among the hosted tools here. HIPAA features are available on Gold and Enterprise, which matters if your product handles health data.
 
 For a team, the single login is a real drawback. Complicated logic is easier to maintain when more than one person can open it, and Fillout, Paperform and Claritia all allow that at a lower tier.
 
@@ -284,7 +284,7 @@ For a team, the single login is a real drawback. Complicated logic is easier to 
 - **Room for big forms**: The field limit is 100 per form on Starter and rises to 1,000 on Gold.
 
 **What could be improved:**
-- **100 free submissions a month**: A seasonal business could pass that in a single busy month.
+- **100 free submissions a month**: A product launch could pass that in a single week.
 - **One user below Enterprise**: Your colleagues can't have a login of their own.
 
 ### Jotform pricing
@@ -311,9 +311,9 @@ These are monthly prices when you pay for the year:
 Conditional logic, calculations, hidden fields and answer piping are all on the free plan. Answer piping means a question can use something the person has already told you, which makes a form feel a lot less like paperwork:
 
 :::chat
-Your form: Who's coming to stay with you?
-Customer: Miso
-Your form: How many nights will Miso be here?
+Your form: Which team is this for?
+Customer: Billing support
+Your form: How many seats does Billing support need?
 Customer: Four
 :::
 
@@ -321,7 +321,7 @@ You can embed the form or show it as a popup, and answers can go to Notion, Airt
 
 ### Tally pros and cons
 
-For one person, this is the best value on the list. The boarding form above, with its dog page, its nightly total and all of its busy months, would fit the free plan within the fair use rules.
+For one person, this is the best value on the list. The pricing form above, with its page about old data, its total per seat and all of its busy months, would fit the free plan within the fair use rules.
 
 The free plan doesn't include team members, though, and it won't tell you where people give up. If either of those is important and you'd like to stay at $0, Fillout at least gives your colleagues a login.
 
@@ -350,9 +350,9 @@ Paying by the year takes off two months:
 - **Pricing:** Free plan; Pro $49 and Business $124 a month, billed yearly
 - **What stands out:** the form reads like a web page, with rules running underneath
 
-[Paperform](https://paperform.co/) lets you mix questions with text and pictures on one page. A boarding business could show photos of the kennels, explain what a stay includes, and ask for dates further down. If that's more than you want, the form can switch to one question at a time.
+[Paperform](https://paperform.co/) lets you mix questions with text and pictures on one page. A software company could show screenshots of the product, explain what each plan includes, and ask for the number of seats further down. If that's more than you want, the form can switch to one question at a time.
 
-Conditional logic is on every plan. The formulas that work out prices and scores are like the ones in a spreadsheet, and they start on Pro, where you also get an AI assistant that helps you write them. So you can test your branches for free, but a form that adds up a nightly rate means paying.
+Conditional logic is on every plan. The formulas that work out prices and scores are like the ones in a spreadsheet, and they start on Pro, where you also get an AI assistant that helps you write them. So you can test your branches for free, but a form that adds up a price per seat means paying.
 
 It's well equipped for taking bookings too. There's an appointment field that syncs with Google Calendar, payments through Stripe, PayPal, Braintree and Square, and contracts to sign through Papersign.
 
@@ -363,7 +363,7 @@ Paperform is a good choice when people have questions before they're ready to an
 If your form is short and needs no introduction, you'd be paying for layout you don't use. Tally and Fillout both include calculations on their free plans.
 
 **Where Paperform shines:**
-- **Explanations sit beside the questions**: People don't have to open another tab to find out what a "standard stay" means.
+- **Explanations sit beside the questions**: People don't have to open another tab to find out what a "guided setup" means.
 - **Bookings and payments come free**: Both work on the free plan, within its 30 submissions.
 - **Nobody is left out**: Every plan has unlimited users.
 
@@ -392,12 +392,12 @@ The logic is detailed. Zoho lists field rules, form rules, page rules and "set v
 What you can count on is a good review process once the form is in. A request can pass through more than one person, which is useful when some answers need a second look:
 
 :::board
-title: Stays waiting for approval
-columns: Pet | Request | Step
-Miso | 4 nights | +Approved
-Biscuit | 5 nights, medicine | ~With the manager
-Rocky | 21 nights | ~Needs a second approval
-pop: users | Long stays get two checks | Short ones move faster
+title: Quotes waiting for approval
+columns: Team | Request | Step
+Billing support | 4 seats | +Approved
+IT support | 5 seats, single sign-on | ~With the manager
+Field support | 21 seats | ~Needs a second approval
+pop: users | Large orders get two checks | Small ones move faster
 :::
 
 It can also create a form from a prompt, a PDF or a photo, and its mobile app collects entries offline.
@@ -435,7 +435,7 @@ We read these prices in November 2026, and they're for yearly billing:
 
 [Gravity Forms](https://www.gravityforms.com/) is a paid plugin for WordPress. You build forms in a visual editor inside your dashboard, and it handles short contact forms as well as long ones with several pages, calculations, and a button to save and come back later.
 
-Conditional logic comes with every license, and it works in more places than you might expect. You can use it on fields, on the notifications sent to your team and on the message people see at the end. Dog requests could go to one person and cat requests to another, for example. If you need rules that mix AND with OR, there's an add-on called Advanced Conditional Logic.
+Conditional logic comes with every license, and it works in more places than you might expect. You can use it on fields, on the notifications sent to your team and on the message people see at the end. Requests from new teams could go to sales and requests from customers to support, for example. If you need rules that mix AND with OR, there's an add-on called Advanced Conditional Logic.
 
 If you or your developer know WordPress well, there's more to explore, such as registering users, creating posts from entries and a REST API.
 
@@ -476,36 +476,36 @@ Start with what should happen once the rules have done their work:
 - You need approvals, or you already use Zoho CRM: **Zoho Forms**
 - You run WordPress and want to keep the entries yourself: **Gravity Forms**
 
-For a small business like the pet boarding one, Tally's free plan is a sensible start. If you later find that you spend your evenings writing to first-time customers, that's the point where a tool like Claritia starts to pay for itself.
+For a small software company, Tally's free plan is a sensible start. If you later find that you spend your evenings writing to people who've just asked for a price, that's the point where a tool like Claritia starts to pay for itself.
 
 ## How to test your rules before the form goes live
 
 Write your rules on paper first, as "If they say X, show Y." You'll know how many you need, and you can try the same list in every tool. Then note what should happen on each path and check it yourself:
 
 :::board
-title: Testing a pet boarding form
+title: Testing a help desk pricing form
 columns: Answer | What should happen | Result
-Cat | Jumps to the dates | +Works
-Dog, large | Asks about other dogs | +Works
-Yes, takes medicine | Opens the dose box | -Box stays hidden
-Dog, then back to cat | Clears the dog answers | ~Still to test
-pop: search | One broken rule | A dose could go missing
+Starting fresh | Jumps to single sign-on | +Works
+Moving, over 50,000 tickets | Asks about the export | +Works
+Yes to single sign-on | Opens the login provider box | -Box stays hidden
+Moving, then back to fresh | Clears the old data answers | ~Still to test
+pop: search | One broken rule | The login setup could get missed
 :::
 
 The last line of that test is the one people tend to skip. Visitors change their minds, and if someone goes back to alter the first answer, details from the wrong branch can stay behind. Go back at least once on every path.
 
-If your form shows a price, check the math in the same way. At $48 a night for a large dog and $5 a night for giving medicine, five nights should come to $265:
+If your form shows a price, check the math in the same way. At $48 a seat for the plan and $5 a seat for single sign-on, five seats should come to $265 a month:
 
 :::board
-title: An estimate for 5 nights
-columns: Item | Rate a night | Total
-Large dog | $48 | $240
-Medicine given by staff | $5 | $25
+title: A monthly estimate for 5 seats
+columns: Item | Rate a seat | Total
+Help desk plan | $48 | $240
+Single sign-on | $5 | $25
 Estimate | $53 | #$265
-pop: grid | 5 nights × $53 | Shown before the form is sent
+pop: grid | 5 seats × $53 | Shown before the form is sent
 :::
 
-If you charge by the night, this [dog boarding calculator](/templates/pets-dog-boarding-calculator) already adds up nights, dogs, size, room and extras. You only need to put in your own rates.
+If you charge per person, this [managed IT quote form](/templates/it-managed-it-quote) already works out a monthly price per user. For a price with more parts, this [usage bill estimator](/templates/saas-usage-bill-estimator) shows how a plan, a contact count and monthly growth fit into one bill. In both, you put in your own rates.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to test a form with rules, page skips and totals.
 
@@ -515,7 +515,7 @@ To see how the rules and the emails fit together, have a look at [forms in Clari
 
 ### What is conditional logic in a form?
 
-It's a rule that changes the form based on an answer, such as showing a question about size only to people who picked "Dog." Everyone else never sees it.
+It's a rule that changes the form based on an answer, such as showing a question about old tickets only to people who picked "Moving from another tool." Everyone else never sees it.
 
 ### Which form builders have conditional logic on the free plan?
 

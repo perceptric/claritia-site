@@ -33,17 +33,17 @@ If you only need to follow up with somebody you've already met, you don't need s
 
 ## The example we'll use
 
-Say a couple runs weekend courses for beginner beekeepers. They have 2,500 people on their list, and about 300 new people a month download a checklist called "What you need for your first hive." Each of them then gets this sequence:
+Say a small company sells a help desk app. It has 2,500 people on its list, and about 300 new people a month download a checklist called "What to do before you switch help desks." Each of them then gets this sequence:
 
 | Email | When | What it's for |
 |---|---|---|
 | 1 | Right away | Here's the checklist |
-| 2 | Day 2 | "Will I get stung?" |
-| 3 | Day 5 | The beginner weekend, hour by hour |
-| 4 | Day 9 | The next three dates |
-| 5 | Day 14, only if they haven't booked | "Want to talk it over first?" |
+| 2 | Day 2 | "Will we lose our old tickets?" |
+| 3 | Day 5 | The first week after switching, day by day |
+| 4 | Day 9 | The next three demo dates |
+| 5 | Day 14, only if they haven't booked a demo | "Want to talk it over first?" |
 
-Three hundred people times five emails is 1,500 a month. They also send two newsletters to all 2,500 people, which adds 5,000. So they need a tool that can send 6,500 emails a month to a list of 2,500. Do the same sum with your own numbers before you compare prices.
+Three hundred people times five emails is 1,500 a month. The company also sends two newsletters to all 2,500 people, which adds 5,000. So it needs a tool that can send 6,500 emails a month to a list of 2,500. Do the same sum with your own numbers before you compare prices.
 
 ## The 7 best email sequence tools in 2027
 
@@ -69,7 +69,7 @@ Prices are per month and were read on December 22, 2026, on the companies' own s
 
 [Claritia](/platform/email) is an AI marketing platform that can write a sequence as well as send it. Many sequences are never finished. You plan five emails, write two on a quiet afternoon, and something else comes up, so nothing goes live and new people keep hearing nothing.
 
-With Claritia, you type a request like "five emails for people who downloaded our first hive checklist, ending with an offer to call." It drafts all five using what it knows about your brand and sets the days between them. You edit the parts that aren't right, which usually takes less time than starting from scratch, and approve the sequence before anyone receives it.
+With Claritia, you type a request like "five emails for people who downloaded our checklist about switching help desks, ending with an offer to call." It drafts all five using what it knows about your brand and sets the days between them. You edit the parts that aren't right, which usually takes less time than starting from scratch, and approve the sequence before anyone receives it.
 
 It can also make the form that starts the sequence, and social posts that send people to the form. Sequences can begin with a form, a Shopify order or an unfinished checkout, and they can branch and wait.
 
@@ -112,7 +112,7 @@ If you try [Pro](/pricing) for 14 days first, you don't need a card. The plans a
 
 Our example would fit completely. The free plan holds 2,500 subscribers and sends 15,000 emails a month, more than twice what the sequence and newsletters need. You also get forms, popups and ten landing pages, so you could build the download page in the same tool.
 
-The limits are mostly about the team and the finish. One person can log in, your emails carry the Sender logo, and you can't run A/B tests to compare two subject lines. None of that stops you from finding out whether your sequence brings in bookings.
+The limits are mostly about the team and the finish. One person can log in, your emails carry the Sender logo, and you can't run A/B tests to compare two subject lines. None of that stops you from finding out whether your sequence brings in demo bookings.
 
 You're also quite close to the edge at 2,500 people. The pricing page we read only shows the cost for 500 subscribers, so look up the next size before your list gets there.
 
@@ -148,15 +148,15 @@ The paid [prices](https://www.sender.net/pricing/) are for 500 subscribers, befo
 - **Pricing:** Starter $29, Marketer $69 and Creator $79 a month for 2,500 contacts
 - **What stands out:** webinars, courses and email follow-up in one account
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform that also does landing pages, webinars and online courses. If a free class or talk is how you find customers, it saves you from connecting several tools.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform that also does landing pages, webinars and online courses. If a free webinar is how you find customers, it saves you from connecting several tools.
 
-Take an online evening about keeping bees. People need an invitation and a reminder, and afterwards the ones who came should get a different email from the ones who missed it. In GetResponse the sign-ups, the webinar and the follow-up are all together, so nobody has to export a guest list.
+Take a webinar about moving to a new help desk. People need an invitation and a reminder, and afterwards the ones who came should get a different email from the ones who missed it. In GetResponse the sign-ups, the webinar and the follow-up are all together, so nobody has to export a list of names.
 
-Count your sequences before you choose a plan, though. Starter includes a welcome series and one automation of your own. That's enough for our example today. If you'd like a second sequence for people who've finished the course, you need Marketer at $69, more than twice the price. Webinars need Creator, at $79.
+Count your sequences before you choose a plan, though. Starter includes a welcome series and one automation of your own. That's enough for our example today. If you'd like a second sequence for people who've started a trial, you need Marketer at $69, more than twice the price. Webinars need Creator, at $79.
 
 #### GetResponse pros and cons
 
-It's a strong choice for coaches, trainers and anyone who sells after a live session. You'd otherwise pay for a webinar tool on top of your email tool.
+It's a strong choice for software companies that run webinars, course creators and anyone else who sells after a live session. You'd otherwise pay for a webinar tool on top of your email tool.
 
 If you don't run webinars, ActiveCampaign gives you more flexible automation for a lower price than Marketer, provided you can pay for a year.
 
@@ -189,7 +189,7 @@ These [prices](https://www.getresponse.com/pricing) are for 2,500 contacts, and 
 
 [ActiveCampaign](https://www.activecampaign.com/) is an email marketing tool best known for its automation. It's the one to look at if your sequence isn't a straight line.
 
-For example, someone who clicks the May course date can get emails about May. Someone who doesn't open the first email can be sent it again with another subject line, and someone who books leaves the sequence. All of that is possible on Starter, along with more than 250 email templates.
+For example, someone who clicks a link about importing old tickets can get more emails about that. Someone who doesn't open the first email can be sent it again with another subject line, and someone who books a demo leaves the sequence. All of that is possible on Starter, along with more than 250 email templates.
 
 It can get complicated quickly. Every yes-or-no question splits your sequence in two, so three of them can leave you with eight different paths, and you'd have to write emails for each one. Draw your sequence on paper before you build it. If it's mostly one line, a simpler tool will do.
 
@@ -228,7 +228,7 @@ There's a 14-day trial without a card. For 2,500 contacts, the [plans](https://w
 - **Pricing:** Lite is free for 500 contacts; Pro is $99/month for the same number
 - **What stands out:** people can fill in a form without leaving the email
 
-[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that makes interactive emails. You could ask "Which weekend suits you?" with three dates underneath, and people would choose one right there in their inbox. With fewer steps, you're likely to get more answers.
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that makes interactive emails. You could ask "Which demo suits you?" with three dates underneath, and people would choose one right there in their inbox. With fewer steps, you're likely to get more answers.
 
 This uses a technology called AMP, which some inboxes don't support. People using those will see an ordinary version of the email, so you should always check that version and include a normal link.
 
@@ -272,7 +272,7 @@ The [price](https://www.mailmodo.com/pricing/) increases with your contacts. For
 
 [Customer.io](https://customer.io/) is a messaging platform that reacts to how people use your product. For sequences, that means you can start one from almost any behavior your app can report.
 
-If the couple in our example had an app for hive notes, Customer.io could notice someone who made notes every week in April and hasn't opened the app in May. That person has a reason to hear from you, and a sequence triggered by it will feel much more relevant than a general reminder. If they don't open the email, the next step could be a push notification or a text.
+The help desk company in our example could notice a customer who answered tickets every day in April and hasn't opened the app in May. That person has a reason to hear from you, and a sequence triggered by it will feel much more relevant than a general reminder. If they don't open the email, the next step could be a push notification or a text.
 
 A developer has to send those events from your app first. Decide together which ones matter before anybody starts building.
 
@@ -318,7 +318,7 @@ A sequence can start from a sign-up, an event in your app, or someone joining a 
 
 The free plan has every feature, so you won't build half a sequence and then discover that the next step costs money. You start paying when you go over 1,000 contacts or want to remove the Loops footer. From then on, emails are unlimited.
 
-It would work for a business like the one in our example, at $49 a month. Much of what makes it good is about software, though, and a course business would never use that part.
+It would work for the company in our example, at $49 a month. The checklist sequence could start when someone joins a list, and a second one could help new trial users set up their account. The page where people download the checklist would have to come from another tool.
 
 #### Loops pros and cons
 
@@ -332,7 +332,7 @@ If you don't sell software, choose one of the others. GetResponse has landing pa
 - **Less to manage**: There's only email to think about, so a founder can look after it alone.
 
 **What could be improved:**
-- **Made for one type of company**: Shops, schools and service businesses will find it a strange fit.
+- **Made for one type of company**: Online stores, agencies and consultants will find it a strange fit.
 - **Free emails show the Loops name**: The footer goes away on the paid plan.
 - **No help with getting sign-ups**: Landing pages, social posts and texts aren't mentioned.
 
@@ -348,7 +348,7 @@ Drip and Encharge would have been good candidates for this list, but we couldn't
 
 ## What each tool would charge for the example
 
-This is the beekeeping example from the start: 2,500 contacts and 6,500 emails a month, with one five-email sequence.
+This is the help desk example from the start: 2,500 contacts and 6,500 emails a month, with one five-email sequence.
 
 | Tool | Monthly bill | How many sequences? | Can you try it for free? |
 |---|---|---|---|
@@ -388,25 +388,25 @@ The first two matter most. If a booking doesn't stop the emails, find out why be
 
 ## How to write the email people are waiting for
 
-Look at the second email in the example, "Will I get stung?" It's the question every beginner has and few people like to ask. Most businesses have one like it, and answering it honestly does more to build trust than another list of benefits. Here's how the couple could write theirs:
+Look at the second email in the example, "Will we lose our old tickets?" It's the question that worries most people about switching, and many of them never ask it. Most businesses have one like it, and answering it honestly does more to build trust than another list of benefits. Here's how that company could write theirs:
 
-:::copy "Will I get stung?"
-**Subject:** Will I get stung?
+:::copy "Will we lose our old tickets?"
+**Subject:** Will we lose our old tickets?
 
 Hi [First name],
 
-Maybe. Most people ask us this in the first five minutes, so here's the honest answer.
+Maybe a few. Most people ask us this in the first five minutes of a demo, so here's the honest answer.
 
-You'll wear a full suit with a veil and gloves, and we check every zip before we go near a hive. The bees we teach with are a calm lot. Even so, most beekeepers get stung now and then, and it's sore for a day.
+Your tickets, customers and attachments come across, and we do a test import first so you can check them. Even so, a few very old tickets usually arrive with something missing, such as a tag. Your saved replies don't move at all, so you'd copy those over by hand.
 
-If you've ever had a bad reaction to a sting, talk to your doctor before you book, and tell us too.
+If another tool reads data from your current help desk, tell us before you switch, and we'll look at that connection first.
 
 Is there something else you're wondering about? Reply to this and I'll answer you myself.
 
 [Your name]
 :::
 
-It works because it admits that the answer is "maybe." Someone who gets a straight answer here is more likely to believe the emails that follow.
+It works because it admits that the answer is "maybe a few." Someone who gets a straight answer here is more likely to believe the emails that follow.
 
 To find your own version, think of the question you've heard most often in the past week. Write down the answer the way you'd say it to a customer, and you'll have most of the email.
 

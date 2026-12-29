@@ -4,7 +4,7 @@ description: Typeform wins on design and team seats. Jotform costs less up to 2,
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Choose Typeform for short, branded forms and for teams of two to five people. Choose Jotform for long forms, signed documents and a lower bill for up to 2,500 answers a month.
@@ -105,13 +105,13 @@ series: Typeform | Jotform
 
 At 2,500 answers, Jotform costs less than half as much. At 10,000, the order reverses by $8 a month.
 
-To see what this means in practice, take a small summer camp that receives 400 sign-ups in March, when registration opens. The camp is an illustrative example. On submissions alone, Jotform Bronze covers it for $34 a month. Typeform Plus covers it for $56, or the camp can stay on Basic and add responses.
+To see what this means in practice, take an analytics software company that holds a user conference and gets 400 sign-ups in March, when registration opens. The company is an illustrative example. On submissions alone, Jotform Bronze covers it for $34 a month. Typeform Plus covers it for $56, or the team can stay on Basic and add responses.
 
 ### What happens when you reach the limit
 
 On Typeform, your forms stop taking answers. Its pricing page says that at 100% of your responses, forms go private until the next month starts or you upgrade.
 
-That tends to happen in the busiest week of the year. If the camp stayed on Basic without adding responses, registration week would look like this:
+That tends to happen in the busiest week of the year. If the team stayed on Basic without adding responses, registration week would look like this:
 
 :::week
 title: Registration week on Typeform Basic
@@ -119,8 +119,8 @@ Mon | form | 38 sign-ups | 38 of 100 used
 Tue | form | 41 sign-ups | 79 of 100 used
 Wed | mail | Typeform sends a warning | 90 of 100 used
 Wed | lock | The form goes private | 100 of 100 used
-Thu | page | Parents find a closed form | Until April 1
-pop: flag | 300 families still to register | The limit arrived in three days
+Thu | page | Customers find a closed form | Until April 1
+pop: flag | 300 people still to register | The limit arrived in three days
 :::
 
 You can prevent this by adding responses, up to a maximum for each plan:
@@ -146,18 +146,18 @@ Jotform's advantage is a choice of two layouts:
 
 It has many design settings as well, so there are more menus to learn. Forms on the free plan carry Jotform's branding.
 
-Let the length of the form decide. The camp has three forms, and they don't all want the same layout:
+Let the length of the form decide. A conference needs at least three forms, and they don't all want the same layout:
 
 :::board
-title: The camp's three forms
+title: Three forms for one conference
 columns: Form | Questions | Better layout
-Which week suits your child? | 4 | #One at a time
+Which track suits you? | 4 | #One at a time
 Ask us a question | 3 | #One at a time
-Camp registration | 22 | #One page
-pop: page | 22 separate screens feel long | Parents want to see what's coming
+Conference registration | 22 | #One page
+pop: page | 22 separate screens feel long | People want to see what's coming
 :::
 
-A parent registering two children has names, dates, contacts and a pickup list to fill in. Most of that is quicker on one page, where they can look ahead and go back.
+Someone registering two colleagues has names, job titles, sessions, meals and invoice details to fill in. Most of that is quicker on one page, where they can look ahead and go back.
 
 ## Logic and question types
 
@@ -173,21 +173,21 @@ Both tools include logic on the free plan, so choose by the kind of form you're 
 - Change the thank-you page
 - Send emails to different people
 
-The camp's "Which week suits your child?" quiz is a typical Typeform job. Its registration form is a better match for Jotform, because a second set of fields opens when a parent adds a sibling:
+The "Which track suits you?" quiz is a typical Typeform job. The registration form is a better match for Jotform, because a second set of fields opens when somebody adds a colleague:
 
 :::form
-title: Camp registration
-text: You can register brothers and sisters together.
-Parent's name | Marcus Bell
-Email | marcus@example.com
-First camper | Ruby, 8
-Are you registering a sibling too? | *Yes* / No
-Second camper | Theo, 6
-button: Save our spots
+title: Conference registration
+text: You can register a colleague at the same time.
+Your name | Marcus Bell
+Work email | marcus@example.com
+Your track | Dashboards for beginners
+Are you registering a colleague too? | *Yes* / No
+Colleague's name and track | Ruby Osei, Data modeling
+button: Save our places
 pop: flow | One more field appeared | Because Marcus chose Yes
 :::
 
-A parent with one child never sees the last field, and the camp maintains one form instead of two.
+Somebody who's coming alone never sees the last field, and the team maintains one form instead of two.
 
 ## Payments, files and signatures
 
@@ -203,20 +203,20 @@ The numbers for signed documents were read in November 2026.
 
 Jotform goes further with documents. Jotform Sign sends agreements and waivers for e-signature, and submissions can become PDFs. HIPAA features start on Gold, while Typeform keeps them for Enterprise.
 
-Now return to the camp's 400 sign-ups. If each one includes a deposit, they also count as 400 payments. That is more than Bronze (100) or Silver (250) allows, so the camp would need Gold:
+Now return to the 400 conference sign-ups. If everyone pays for a ticket in the form, they also count as 400 payments. That is more than Bronze (100) or Silver (250) allows, so you'd need Gold:
 
 :::chart
 title: What 400 sign-ups in a month cost, billed yearly
 series: Typeform | Jotform
-Without a deposit: 56 | 34
-With a deposit: 56 | 99
+Free tickets: 56 | 34
+Paid tickets: 56 | 99
 :::
 
-The deposit turns Jotform from the cheaper tool into the more expensive one, by $43 a month. We found no separate payment cap on Typeform's pricing page. Confirm that with Typeform before a large registration month, and check the payment fees for both.
+Selling tickets turns Jotform from the cheaper tool into the more expensive one, by $43 a month. We found no separate payment cap on Typeform's pricing page. Confirm that with Typeform before a large registration month, and check the payment fees for both.
 
-***Pro tip:** On Jotform, count payments before submissions. If every sign-up includes a deposit, the free plan is full after 10 of them, long before you reach 100 submissions.*
+***Pro tip:** On Jotform, count payments before submissions. If every sign-up includes a payment, the free plan is full after 10 of them, long before you reach 100 submissions.*
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send every parent who asks a question a reply right away.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send everyone who asks a question a reply right away.
 
 ## Team features
 
@@ -229,7 +229,7 @@ Typeform is easier to share, because the number of users grows with the plan:
 
 Every Jotform plan below Enterprise is for one user. If several people build or manage forms, you need Enterprise, which has a custom price.
 
-One user is enough while the camp director looks after every form. Once two coordinators want to edit as well, Typeform Plus covers all three for $56 a month.
+One user is enough while a single event manager looks after every form. Once two colleagues want to edit as well, Typeform Plus covers all three for $56 a month.
 
 ## Integrations
 
@@ -238,15 +238,15 @@ Both tools connect to the usual apps, so check the one or two you can't work wit
 - **Typeform** lists HubSpot, Google Sheets, Slack, Calendly, Pipedrive, Mailchimp and Airtable, and reaches more apps through Zapier. Its pricing page lists Salesforce under Growth Flow, while its help center describes an older app that works from Business.
 - **Jotform** features Google Sheets, Salesforce, HubSpot, Slack, Stripe, PayPal, Square and Zapier.
 
-The HubSpot connections differ. Jotform can create contacts, deals and tickets from a submission. Typeform lets you match any question to a HubSpot property, which is a field on the contact. For a question sent to the camp, the matching could look like this:
+The HubSpot connections differ. Jotform can create contacts, deals and tickets from a submission. Typeform lets you match any question to a HubSpot property, which is a field on the contact. For a question about the conference, the matching could look like this:
 
 :::board
 title: One Typeform answer in HubSpot
 columns: Question | Answer | HubSpot property
 What's your email? | leila@example.com | #Email
-How old is your child? | 8 | #Camper age
-Which week? | Week 2 | #Camp week
-pop: users | One contact, ready to filter | Everyone who asked about week 2
+How long have you used our app? | 8 months | #Months as a customer
+Which track? | Beginner | #Conference track
+pop: users | One contact, ready to filter | Everyone who asked about the beginner track
 :::
 
 If you want a deal created for each sign-up, choose Jotform. If you want detailed contact records to filter later, Typeform's matching is enough.
@@ -296,36 +296,36 @@ Volume, payments and team size settle it for most people:
 - **Choose Jotform** if you collect up to 2,500 answers a month, no more than 250 of them with a payment, and one person manages the forms.
 - **Choose Jotform** if you need long forms, signed documents or HIPAA features without an Enterprise plan.
 
-For the summer camp, the answer depends on what the form has to do:
+For the conference, the answer depends on what the form has to do:
 
 :::board
-title: What the camp should choose
+title: What the conference team should choose
 columns: What it needs | Choose | Price a month
-400 sign-ups, no deposit | +Jotform Bronze | $34
-400 sign-ups with deposits | +Typeform Plus | $56
+400 sign-ups, free tickets | +Jotform Bronze | $34
+400 sign-ups, paid tickets | +Typeform Plus | $56
 Three people editing | +Typeform Plus | $56
 Under 100 inquiries | +Typeform Basic | $28
-pop: lock | Deposits change the answer | Jotform would need Gold, at $99
+pop: lock | Payments change the answer | Jotform would need Gold, at $99
 :::
 
-The first row is the best fit if the camp can collect deposits and waivers outside the form, because long registrations work better on one page. In the second row, the camp saves money and accepts a registration form with one question on each screen.
+The first row is also the best fit if you can collect ticket payments outside the form, because long registrations work better on one page. In the second row, you save money and accept a registration form with one question on each screen.
 
 The last row is about design, since Jotform's free plan also covers 100 submissions. An inquiry needs a prompt answer as well, which is where a third option comes in.
 
 ## Claritia as an alternative to Typeform and Jotform
 
-[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It's our product, so compare it as critically as the others. It fits when each answer is a person you want to write back to, because an answer can set off a series of follow-up emails.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It fits when each answer is a person you want to write back to, because an answer can set off a series of follow-up emails.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Suppose Leila asks the camp about week two late one evening. The office is closed, and she still gets a reply:
+Suppose Leila asks about the beginner track late one evening. The office is closed, and she still gets a reply:
 
 :::email
-from: Your summer camp
-subject: Your question about week two
-Hi Leila, thanks for asking about camp. Week two is for ages 6 to 10, and each day runs from 9:00 to 3:30.
-You can see the daily schedule and the packing list below. To talk it through, reply to this email and it comes straight to us.
-button: See a day at camp
+from: Your conference team
+subject: Your question about the beginner track
+Hi Leila, thanks for asking about the conference. The beginner track is for people in their first year with the app, and each day runs from 9:00 to 3:30.
+You can see the schedule and the speakers below. To talk it through, reply to this email and it comes straight to us.
+button: See the beginner track
 pop: mail | Leila hears back tonight | The office opens at 9:00 tomorrow
 :::
 
@@ -336,20 +336,20 @@ The [Claritia Forms](/products/forms) page explains how the forms work. If you'r
 - **Your Typeform can keep running:** On every plan, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
 - **Payments and signatures:** You need Growth or higher for Stripe payments and e-signatures.
 
-Growth costs $59 a month ($47 billed yearly) and includes 2,500 submissions a month. The Free plan has 100 a month. The other plans are on our [pricing](/pricing) page.
+Growth costs $59 a month ($47 billed yearly) and includes 2,500 submissions a month. The Free plan has 100 a month. The other plans are on the [pricing](/pricing) page.
 
 Typeform and Jotform have been around longer, and it shows in a few places:
 
-- We have a smaller app marketplace and community, and nothing listed on Zapier or Make yet.
-- We have 1,000 templates, far fewer than Jotform.
-- Claritia doesn't book meetings, so you would need a separate scheduling tool.
-- Our free plan is small. It covers one person and 100 submissions a month, with a Claritia badge on the form.
+- Claritia has a smaller app marketplace and community, and nothing listed on Zapier or Make yet.
+- It has 1,000 templates, far fewer than Jotform.
+- It doesn't book meetings, so you would need a separate scheduling tool.
+- The free plan is small. It covers one person and 100 submissions a month, with a Claritia badge on the form.
 
 :::banner drawing
-title: Start from a finished camp sign-up form
-text: It covers weeks, campers and a deposit. Card payments start on Growth.
-button: Open the summer camp form
-link: /templates/education-summer-camp
+title: Start from a finished conference form
+text: It covers passes, add-ons and payment. Card payments start on Growth.
+button: Open the conference form
+link: /templates/events-conference-registration
 show: build
 :::
 

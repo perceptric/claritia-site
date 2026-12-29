@@ -6,7 +6,7 @@ kind: workflow
 date: 2027-03-09
 ---
 
-GetResponse's Starter plan comes with a welcome series and one automation of your own. That's a fine place to begin, but automations tend to lead to more automations. Once the welcome email works, you'll want a reminder, a follow-up after an event, or a message to people who've gone quiet.
+GetResponse's Starter plan comes with a welcome series and one automation of your own. That's a fine place to begin, but automations tend to lead to more automations. Once the welcome email works, you'll want a reminder, a follow-up after a demo, or a message to users who've gone quiet.
 
 For a second one you need the Marketer plan. At 2,500 contacts, Starter costs $29 a month and Marketer costs $69, so you'd pay $40 a month more for it. Marketer does include other things, such as sales funnels and abandoned cart emails, and if you'd use those it can be worth the price.
 
@@ -52,7 +52,7 @@ Every tool is cheaper than Marketer at 2,500 contacts. At 10,000 that's no longe
 - **Pricing:** Free plan; Growth from $59/month with no set number of workflows; 14-day free trial of Pro
 - **What stands out:** you describe the follow-up and get the workflow back with its emails written
 
-[Claritia](/platform/email) is an AI marketing platform for email, social posts, and forms with landing pages. Say you run a sailing school with eight places left on the June course. A follow-up email alone probably won't fill them. You'd also want an announcement, a few posts and a sign-up form that isn't from last year. In Claritia you can ask for all of that in one sentence, and it drafts the pieces and puts dates on them.
+[Claritia](/platform/email) is an AI marketing platform for email, social posts, and forms with landing pages. Say you sell help desk software and have 80 places left in a June webinar about your new chat feature. A follow-up email alone probably won't fill them. You'd also want an announcement, a few posts and a sign-up form that isn't from last year. In Claritia you can ask for all of that in one sentence, and it drafts the pieces and puts dates on them.
 
 Workflows can begin when someone fills in a form, joins a list, clicks a link or pays through Stripe, and there are extra ones for Shopify stores. They can wait, branch and send different emails to different people. No plan limits how many you build, and each one stays a draft until you approve it.
 
@@ -62,13 +62,13 @@ It also has no webinars or courses, so it can't stand in for GetResponse's Creat
 
 #### Claritia pros and cons
 
-Claritia is a good match if the writing holds you back more than the automation builder does. It helps most when each course, class or sale needs emails, posts and a form.
+Claritia is a good match if the writing holds you back more than the automation builder does. It helps most when each launch, webinar or beta needs emails, posts and a form.
 
 If you just want to add one more automated email, MailerLite will do it for $26 a month less at 2,500 contacts.
 
 **Where Claritia shines:**
 - **You get finished drafts**: GetResponse has AI writing as well, but here the sequence, the timing and the emails come back together.
-- **Social posts are included**: You can plan the announcement on Instagram next to the email that goes to your list.
+- **Social posts are included**: You can plan the announcement on LinkedIn next to the email that goes to your list.
 - **Nobody pays for a login**: Paid plans have unlimited teammates, and GetResponse's page doesn't say how many users you get.
 
 **What could be improved:**
@@ -88,7 +88,7 @@ There's no charge for contacts on any of the [plans](/pricing), only for sending
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-- **Best for:** most small businesses that need a few more automations
+- **Best for:** most small teams that need a few more automations
 - **Pricing:** Comfort $33/month at 2,500 subscribers; Power $49/month; free plan and 14-day trial
 - **What stands out:** 50 automations for $4 a month more than GetResponse Starter
 
@@ -130,7 +130,7 @@ Based on 2,500 active subscribers, the [two main plans](https://www.mailerlite.c
 
 [Moosend](https://moosend.com/) is an email marketing tool with automations, landing pages, forms and A/B tests on one plan. If unlimited sending is what you like most about GetResponse, Moosend lets you keep it and takes away the limit on automations as well.
 
-It can also react to what people do on your website. If someone reads your course page twice in a week and doesn't sign up, an automation can send them the next dates. There are ready-made recipes for common cases like this, so you don't have to work out the steps yourself.
+It can also react to what people do on your website. If someone reads your pricing page twice in a week and doesn't sign up, an automation can offer them a demo. There are ready-made recipes for common cases like this, so you don't have to work out the steps yourself.
 
 At 3,000 contacts it costs $32 a month, only $3 more than you'd pay for GetResponse Starter at 2,500. Check the integrations before you move, though. GetResponse has more than 150, and Moosend has about 80.
 
@@ -173,7 +173,7 @@ Compare prices at your own size before you switch. With 3,000 contacts, Standard
 
 Omnisend is the best choice here for a small or medium store that wants its main emails running this week.
 
-If you don't have a store, you'd get little from it. Moosend gives a service business the same everyday features for $18 a month less at 3,000 contacts.
+If you don't have a store, you'd get little from it. Moosend gives a software company the same everyday features for $18 a month less at 3,000 contacts.
 
 **Where Omnisend shines:**
 - **The hard part is done**: Store workflows come prepared, so you mostly change the wording and the pictures.
@@ -200,11 +200,11 @@ If you don't have a store, you'd get little from it. Moosend gives a service bus
 - **Pricing:** Starter $39/month, Plus $95 and Pro $149 at 2,500 contacts, billed yearly; 14-day free trial
 - **What stands out:** detailed, multi-step automation on the cheapest plan
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email and automation tool, and automation is the reason to choose it. Imagine three people ask a sailing school for prices: a parent, a couple planning a holiday, and a company that wants a day out for 40 staff. ActiveCampaign can send each of them down a different path for weeks, based on what they click and answer.
+[ActiveCampaign](https://www.activecampaign.com/) is an email and automation tool, and automation is the reason to choose it. Imagine three people ask a help desk software company for prices: a solo founder, a support manager with a team of six, and a company that wants to move 40 agents from another tool. ActiveCampaign can send each of them down a different path for weeks, based on what they click and answer.
 
 All its plans have multi-step automations, so even Starter fixes the limit you've hit. At 2,500 contacts it costs $39 a month when you pay for a year.
 
-You'd lose a couple of things on the way, however. GetResponse Starter includes landing pages and AI writing. ActiveCampaign's Starter has no landing pages and no generative AI, and you'd need Plus at $95 to get them back.
+You'd lose two things on the way, however. GetResponse Starter includes landing pages and AI writing. ActiveCampaign's Starter has no landing pages and no generative AI, and you'd need Plus at $95 to get them back.
 
 #### ActiveCampaign pros and cons
 
@@ -247,7 +247,7 @@ Live teaching is where the two differ. Systeme.io's webinars are recordings that
 
 #### Systeme.io pros and cons
 
-For a coach or trainer with recorded lessons, Systeme.io offers the best value on this list. You may be able to drop your course platform along with GetResponse.
+If you sell recorded lessons, Systeme.io offers the best value on this list. You may be able to drop your course platform along with GetResponse.
 
 If your emails are the main thing, its editor and segments will feel limited. Go for MailerLite or Moosend, and keep courses separate.
 
@@ -274,11 +274,11 @@ Unusually, the [price](https://systeme.io/pricing) covers contacts, funnels and 
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-- **Best for:** businesses that sell with photos and have a growing list
+- **Best for:** people who care about how their emails look and have a growing list
 - **Pricing:** Email $46/month; Everything $99/month; free plan for forms and pages; 14-day free trial
 - **What stands out:** the price stays at $46 however many contacts you have
 
-[Flodesk](https://flodesk.com/) is an email tool with forms, landing pages and checkout pages, known for its attractive templates. If your business depends on good photographs, as a florist, a hotel or a sailing school does, it's easy to make them look their best here.
+[Flodesk](https://flodesk.com/) is an email tool with forms, landing pages and checkout pages, known for its attractive templates. If your product sells on how it looks, as a design tool or a new gadget often does, it's easy to give the pictures plenty of room here.
 
 The Email plan has unlimited subscribers, emails and automations. Workflows can have several triggers and split into different paths, so it covers a lot more than a simple welcome.
 
@@ -314,7 +314,7 @@ Both [paid plans](https://flodesk.com/pricing) have no limits on contacts or ema
 - **Pricing:** Free plan; Starter from $9/month; Standard, with automations, from $18/month
 - **What stands out:** storing contacts doesn't raise the price
 
-[Brevo](https://www.brevo.com/) is an email and text platform with automations, a small CRM and transactional email. It charges for the emails you send. A hotel with 15 years of past guests could keep all of them and write twice a year. GetResponse would charge for the whole list every month, including the months when nothing goes out.
+[Brevo](https://www.brevo.com/) is an email and text platform with automations, a small CRM and transactional email. It charges for the emails you send. A software company with 15 years of past customers could keep all of them and write twice a year. GetResponse would charge for the whole list every month, including the months when nothing goes out.
 
 You'd need the Standard plan for automations, and it doesn't limit how many you have. It starts at $18 a month for 5,000 emails. If you send more, use the slider on its site, because the page we read only showed the starting price.
 
@@ -327,7 +327,7 @@ Brevo fits businesses whose list is much bigger than their sending. It's also ha
 If you email everyone each week, the volume adds up fast. Moosend's unlimited plan will probably be cheaper, and it's easier to predict.
 
 **Where Brevo shines:**
-- **Quiet months cost little**: Your bill is tied to what you send, so a seasonal business isn't charged for a list it's resting.
+- **Quiet months cost little**: Your bill is tied to what you send, so you aren't charged for a list between two launches.
 - **Automations aren't capped**: Standard includes as many as you want from $18 a month.
 - **You can buy credits**: One-off credits don't expire, which suits a yearly campaign.
 
@@ -356,26 +356,26 @@ The [starting prices](https://www.brevo.com/pricing/) all include 5,000 emails, 
 
 ## An example follow-up you can copy
 
-The most useful second automation for many small businesses is a follow-up for people who tried something and didn't buy. Here's one for a sailing school, written for people who came to a taster day and didn't book the course. It has three emails over 12 days and stops as soon as someone books. Change the details to fit your business.
+The most useful second automation for many small software companies is a follow-up for people who tried the product and didn't buy. Here's one for help desk software, written for people whose free trial ended without them choosing a plan. It has three emails over 12 days and stops as soon as someone subscribes. Change the details to fit your product.
 
-:::copy Day 1: the morning after
-**Subject:** How are your arms?
+:::copy Day 1: the day after the trial ends
+**Subject:** Your trial ended yesterday
 
 Hi [first name],
 
-Thanks for coming out with us yesterday. If your arms hurt, that's the mainsheet, and it gets better by the second week.
+Thanks for trying [product]. Your trial ended yesterday, but your tickets, saved replies and settings are still there, and we'll keep them until [date].
 
-The beginners' course starts on [date]. There are six evenings, and you'd have the same instructor all the way through. If you'd like a place, reply to this and I'll hold one for you.
+If you'd like to carry on, you can choose a plan here: [link]. If you ran out of time to test it properly, reply to this and I'll give you another week.
 
 [Your name]
 :::
 
 :::copy Day 4: the thing they're worried about
-**Subject:** Do I need my own gear?
+**Subject:** Do we have to move our old tickets ourselves?
 
 Hi [first name],
 
-Nearly everyone asks this, so I'll save you the email. You don't. We have life jackets and waterproofs in every size. Bring shoes that can get wet and something warm for afterwards.
+Nearly everyone asks this before they switch, so I'll save you the email. You don't. Send us an export from your old help desk and we'll import it for you. Your support address stays the same, so your customers won't have to change anything.
 
 Is there anything else you were wondering about?
 
@@ -383,28 +383,28 @@ Is there anything else you were wondering about?
 :::
 
 :::copy Day 12: the last one
-**Subject:** Maybe next year?
+**Subject:** Maybe next quarter?
 
 Hi [first name],
 
-I haven't heard from you, so I'll stop here. If this summer's too full, reply with "next year" and I'll write to you in March, before the places go.
+I haven't heard from you, so I'll stop here. If now's a bad time to change tools, reply with "next quarter" and I'll write to you again in [month].
 
 [Your name]
 :::
 
-The middle email usually matters most, because it answers the question that's stopping people. To write yours, ask whoever answers the phone what customers want to know before they book, and use that question as the subject line.
+The middle email usually matters most, because it answers the question that's stopping people. To write yours, ask your sales or support team what people want to know before they pay, and use that question as the subject line.
 
-Don't leave out the last one either. Some people who don't book really do mean "not this year," and their reply tells you who to contact next season.
+Don't leave out the last one either. Some people who don't buy really do mean "not yet," and their reply tells you who to contact in three months.
 
 ## When to stay with GetResponse
 
-If you run live webinars, stay on Creator. The sign-up page, the class and the follow-up are all in one account, and you'd need two or three tools to replace it.
+If you run live webinars, stay on Creator. The sign-up page, the live session and the follow-up are all in one account, and you'd need two or three tools to replace it.
 
 Starter is still a good plan if one automation is all you want, since unlimited emails to 2,500 people for $29 is a fair price.
 
 Charities should ask about the discount before leaving. GetResponse takes 50% off its monthly plans, which brings Marketer to $34.50 a month at this size, close to what MailerLite charges at full price.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and give it your next course, class or open day to fill.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and give it your next webinar, beta or launch to fill.
 
 ## GetResponse alternatives FAQs
 

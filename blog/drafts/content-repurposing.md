@@ -6,7 +6,7 @@ kind: social
 date: 2027-06-07
 ---
 
-On Tuesday you wrote a really nice email. It had a good tip in it and a story about a customer, and you rewrote the ending twice. It went out at ten. By Wednesday afternoon it's gone, the way a birthday cake is gone.
+On Tuesday you wrote a really nice email. It had a good tip in it and a story about a customer, and you rewrote the ending twice. It went out at ten. By Wednesday afternoon hardly anybody is opening it anymore.
 
 And there you are on Wednesday afternoon, looking at Instagram, with nothing to post.
 
@@ -22,171 +22,171 @@ It's easier to show than to explain, so we'll do one from start to finish. First
 
 ## The Email We'll Take Apart
 
-It's from a small knife sharpening shop we made up, with 1,100 people on its email list. It went out on Tuesday, June 8. Read it the way you'd read any email, half paying attention.
+It's from a small company that sells a tool for checking website speed. We made it up, and gave it 1,100 people on its email list. The email went out on Tuesday, June 8. Read it the way you'd read any email, half paying attention.
 
 :::copy The email
-Subject: Try this on a tomato tonight
+Subject: Try this on your phone tonight
 
 Hi there,
 
-Put a ripe tomato on the board and rest your knife on top. Now pull it back without pushing down. If it goes through the skin, your knife's fine. If it slides off, or you get tomato soup, it's dull.
+Turn off the Wi-Fi on your phone, open your own homepage and count to three. If you can read the headline by then, your site's fine. If you're still looking at a white screen, it's slow.
 
-It's worth knowing, because a dull knife is the one that hurts you. You have to push, and then it slips.
+It's worth knowing, because a slow page is the one that loses you sign-ups. People don't write in to complain. They close it.
 
-Nobody notices it happening, either. It gets a tiny bit worse every day.
+Nobody notices it happening, either. It gets a tiny bit slower with every new script and picture.
 
-Last month Ana brought in a kitchen knife that her grandmother bought with her first wages, in 1958. It had been in a drawer for eleven years because it didn't cut anymore. It took us twenty minutes. That night she sent us a photo of an onion.
+Last month Ana showed us a sign-up page she'd built the night before her launch, in 2019. It was the first page she'd ever coded, and she hadn't dared to touch it since. It took eleven seconds to load. Fixing it took us twenty minutes. That night she sent us a screenshot of a sign-up from somebody on a train.
 
-Come by on Saturday. From 9 to noon on June 12 we'll sharpen one knife per person, for free. Wrap it in a kitchen towel and put it at the bottom of your bag.
+Join us on Monday. From 9 to noon Eastern on June 14 we'll check one page per company, live and for free. Bring the address of your slowest page.
 
-What's the worst thing you've ever done with a kitchen knife? Reply and tell us. We've already heard about the paint can.
+What's the worst thing you've ever put on your own website? Reply and tell us. We've already heard about the dog video.
 
 [Your name]
-[Shop name], [address]
+[Company name], [address]
 :::
 
 It's a friendly little email, and it's also five separate things. There's a test, a warning, a story, an offer and a question. You could cut any of them out, hand it to a stranger, and they'd understand it.
 
-They're different from each other, too. One's useful, one's touching, one wants something from you. That's why this email can be a week of posts without anybody getting sick of knives. If all five had been reasons to come on Saturday, you'd have eight ads.
+They're different from each other, too. One's useful, one's touching, one wants something from you. That's why this email can be a week of posts without anybody getting sick of loading times. If all five had been reasons to come on Monday, you'd have eight ads.
 
 ## Which Line Became Which Post
 
 | In the email | Becomes | Where | When |
 |---|---|---|---|
 | "Nobody notices it happening" | A thought about work | LinkedIn | Wednesday |
-| The tomato test | A tip in three sentences | X | Wednesday |
-| The tomato test again | Five pictures | Instagram | Thursday |
-| "What's the worst thing you've done?" | The same question | Facebook | Thursday |
-| Ana's knife | A photo and a short story | Instagram | Friday |
-| Free sharpening on Saturday | An invitation with the details | Facebook | Friday |
-| Free sharpening on Saturday | "We're open until noon" | X | Saturday |
-| Nothing. It hasn't happened yet | How it went | LinkedIn | Monday |
+| The phone test | A tip in three sentences | X | Wednesday |
+| The phone test again | Five pictures | Instagram | Thursday |
+| "What's the worst thing you've put on your site?" | The same question | Facebook | Thursday |
+| Ana's page | A photo and a short story | Instagram | Friday |
+| Free checks on Monday | An invitation with the details | Facebook | Friday |
+| Free checks on Monday | "We're live until noon" | X | Monday |
+| Nothing. It hasn't happened yet | How it went | LinkedIn | Tuesday |
 
-Two parts get used twice, and each time they do something different. The last row is the gap we mentioned. The shop doesn't know on Tuesday how Saturday will go, but it knows there'll be a Monday.
+Two parts get used twice, and each time they do something different. The last row is the gap we mentioned. When the email goes out, nobody knows how Monday's session will go, but there'll be something to say the day after it.
 
 ## The Eight Posts
 
-### 1. LinkedIn: What the Knife Has to Do With Work
+### 1. LinkedIn: What a Slow Page Has to Do With Work
 
-Nobody opens LinkedIn hoping to read about knives. So look for the part of the email that's true outside a kitchen. Here it's half a line that you might have skipped: nobody notices it happening.
+Few people open LinkedIn hoping to read about loading times. So look for the part of the email that's true for any kind of work. Here it's half a line that you might have skipped: nobody notices it happening.
 
 :::copy LinkedIn, Wednesday
-Nobody has ever walked into our shop and said "my knife went dull on Thursday."
+Nobody has ever written to us and said "our website got slow on Thursday."
 
-It gets a tiny bit worse every day, so you push a tiny bit harder, and you don't notice. Then somebody hands you a sharp one and you can't believe you lived like that.
+It gets a tiny bit slower with every new script, so you wait a tiny bit longer, and you don't notice. Then somebody shows you a fast one and you can't believe you lived like that.
 
-I think most small businesses have a dull knife somewhere. Ours is the order book. It's an actual book. It takes us half an hour every evening, and we've stopped seeing it.
+I think most small companies have a slow page somewhere, and it isn't always on the website. Ours is the customer list. It's a spreadsheet. It takes us half an hour every evening, and we've stopped seeing it.
 
 What's yours?
 :::
 
-The order book is what makes this work. If a business asks people to admit something and doesn't go first, it gets silence. There's also no link anywhere, because the point is to get people talking, and a link sends them off somewhere else.
+The spreadsheet is what makes this work. If a company asks people to admit something and doesn't go first, it gets silence. There's also no link anywhere, because the point is to get people talking, and a link sends them off somewhere else.
 
-### 2. X: Just the Tomato
+### 2. X: Just the Test
 
 There's no room on X for a warm-up, so the post is the tip and nothing else.
 
 :::copy X, Wednesday
-Is your kitchen knife dull? Try it on a tomato.
+Is your website slow? Try it on your phone.
 
-Rest the blade on top and pull back without pushing. If it cuts the skin, you're fine. If it slides off, it's dull, and that's the one that'll slip and get your finger.
+Turn off the Wi-Fi, open your homepage and count to three. If you can read the headline, you're fine. If the screen's still white, it's slow, and that's when people close it.
 :::
 
-Somebody can read that and walk over to their kitchen. "We've written about how to test your knives, read our newsletter!" is about as long, and it gives them nothing. When the whole tip is in the post, people pass it on, with your name still on it.
+Somebody can read that and pick up their phone. "We've written about how to test your website, read our newsletter!" is about as long, and it gives them nothing. When the whole tip is in the post, people pass it on, with your name still on it.
 
 ### 3. Instagram: The Same Test in Five Pictures
 
-In the email you had to imagine the pulling back. Instagram can show it.
+In the email you had to imagine the white screen. Instagram can show it.
 
 | Slide | Words on it | Picture |
 |---|---|---|
-| 1 | Is your knife dull? Ask a tomato | A tomato on a board, looking innocent |
-| 2 | Rest the blade on top | Knife on tomato, hand relaxed |
-| 3 | Pull back. Don't push | The movement |
-| 4 | It cut the skin? You're fine | A clean slice |
-| 5 | It slid off? Get it sharpened | A squashed tomato |
+| 1 | Is your website slow? Ask your phone | A phone lying on a desk |
+| 2 | Turn off the Wi-Fi | The settings screen, with the switch off |
+| 3 | Open your homepage. Count to three | A thumb on the browser |
+| 4 | You can read the headline? You're fine | A page that has loaded |
+| 5 | Still white? Get it checked | A page that hasn't |
 
 The caption doesn't have to go through it all again. It can say what the slides couldn't:
 
 :::copy Instagram caption, Thursday
-Save this one for the next time you're fighting with an onion.
+Save this one for the next time you add something to your homepage.
 
-A dull knife is more dangerous than a sharp one, because you push harder and then it slips.
+A slow page loses more sign-ups than an ugly one, because people close it before they've seen it.
 
-If yours failed the test, bring it in on Saturday between 9 and noon. We'll sharpen one per person for free. Directions are in our bio.
+If yours failed the test, bring it to our live session on Monday between 9 and noon Eastern. We'll check one page per company for free. The link to join is in our bio.
 :::
 
-"Save this" is a sensible thing to ask on Instagram. Nobody has a tomato in their hand right now. And the directions are in the bio because links don't work in Instagram captions.
+"Save this" is a sensible thing to ask on Instagram. Most people aren't working on their website while they scroll. And the link to join is in the bio because links don't work in Instagram captions.
 
 ### 4. Facebook: The Question
 
 This was the last line of the email, and some people never got that far. On Facebook it can be the whole thing.
 
 :::copy Facebook, Thursday
-What's the worst thing you've ever done with a kitchen knife?
+What's the worst thing you've ever put on your own website?
 
-We'll start. One of us, who will not be named, opened a can of paint with a chef's knife. It was a good knife.
+We'll start. One of us, who will not be named, put a two-minute video of the office dog on the pricing page. It played by itself. With sound.
 
 Tell us yours. We've seen everything and we don't judge.
 :::
 
-Again, the shop goes first. It shows people how silly their answer is allowed to be. Then read the answers, because if six people say "dishwasher," that's your next email.
+Again, the company goes first. It shows people how silly their answer is allowed to be. Then read the answers, because if six people say "pop-ups," that's your next email.
 
-### 5. Instagram: Ana's Knife
+### 5. Instagram: Ana's Page
 
-In the email, Ana had four sentences in the middle. Here she's the whole post, and it starts with the thing that makes you care.
+In the email, Ana had a few sentences in the middle. Here she's the whole post, and it starts with the thing that makes you care.
 
 :::copy Instagram, Friday
-Ana's grandmother bought this knife with her first wages, in 1958.
+Ana built this page the night before her launch, in 2019.
 
-It had been in a drawer for eleven years because it didn't cut anymore. It took us twenty minutes.
+It was the first page she'd ever coded, and she hadn't dared to touch it since. It took eleven seconds to load. Fixing it took us twenty minutes.
 
-That night Ana sent us a photo of an onion.
+That night she sent us a screenshot of a sign-up from somebody on a train.
 
 Thank you, Ana, for letting us tell this.
 :::
 
-Saturday isn't mentioned. You could add it, and it would only be one line, and the whole post would turn into an ad. Let this one be a story.
+Monday's session isn't mentioned. You could add it, and it would only be one line, and the whole post would turn into an ad. Let this one be a story.
 
 And ask Ana again. She said yes to an email that went to 1,100 people. A public page is something else, and people who know her will see it.
 
 ### 6. Facebook: The Invitation
 
-Friday is when people work out what they're doing on Saturday.
+Friday is when people look at what's in their calendar for Monday.
 
 :::copy Facebook, Friday
-Free knife sharpening tomorrow, 9 to noon, at our shop on [street].
+Free website speed checks on Monday, 9 to noon Eastern, live on video: [link]
 
-One knife per person. It takes about ten minutes, and you can watch. Wrap it in a kitchen towel and put it at the bottom of your bag.
+One page per company. It takes about ten minutes, and you can watch us do it. Bring the address of your slowest page.
 
-There's parking behind the building. You don't have to buy anything.
+There's nothing to install. You don't have to buy anything.
 :::
 
-The email could keep this short, since most people on the list have been to the shop. On Facebook they may never have heard of it. They're wondering where it is, if they can park, and what the catch is. Those three lines are what gets them there.
+The email could keep this short, since most people on the list have used the tool. On Facebook they may never have heard of it. They're wondering how it works, if they need to install something, and what the catch is. Those lines are what gets them to join.
 
 ### 7. X: It's Happening Now
 
-:::copy X, Saturday at about 10:30
-We're sharpening knives for free until noon. [Number] so far, and one pair of garden shears that we couldn't say no to.
+:::copy X, Monday at about 10:30
+We're checking websites live and for free until noon. [Number] so far, and one online résumé that we couldn't say no to.
 
-[Address]. Just walk in.
+[Link]. Just join.
 :::
 
-Write it on Tuesday and fill in the number on Saturday. That number is what makes it good. Anyone could have scheduled "come to our free sharpening!" weeks ago. "Twenty-three so far" was written this morning by somebody with wet hands.
+Write it when you write the email, and fill in the number on Monday. That number is what makes it good. Anyone could have scheduled "come to our free session!" weeks ago. "Twenty-three so far" was clearly written this morning, by somebody who's in the middle of it.
 
 ### 8. LinkedIn: How It Went
 
-:::copy LinkedIn, Monday
-We sharpened [number] knives for free on Saturday.
+:::copy LinkedIn, Tuesday
+We checked [number] websites for free yesterday.
 
-[Number] were fine and only needed cleaning. We told people so and sent them home.
+[Number] were fine and didn't need us. We told people so and let them get back to work.
 
-The one we'll remember is [the knife, and whose it was].
+The one we'll remember is [the page, and whose it was].
 
 Someone asked how we make money doing this. [Your honest answer.]
 :::
 
-Write this one on Tuesday as well, with the gaps in it. Now you know what you're looking for: two numbers, one good knife and a photo of it. If you sit down on Monday with an empty page instead, you'll remember that it was "really busy" and "a lovely morning."
+Write this one ahead as well, with the gaps in it. Now you know what you're looking for: two numbers, one good page and a screenshot of it. If you start on Tuesday with an empty page instead, you'll remember that it was "really busy" and "a great session."
 
 It's also the opening of your next email. Which has five things in it.
 
@@ -194,17 +194,17 @@ It's also the opening of your next email. Which has five things in it.
 
 Open the last email you sent. Not the best one. The last one.
 
-**1. Find the parts that stand up on their own.** Go through it and ask, for each bit, whether it would make sense to someone who hasn't read the rest. "That night she sent us a photo of an onion" doesn't, by itself. The whole paragraph about Ana does. That tells you how big a part needs to be. Make a list and leave the networks for later. If you start with "we need something for LinkedIn," you'll try to squeeze the entire email into it.
+**1. Find the parts that stand up on their own.** Go through it and ask, for each bit, whether it would make sense to someone who hasn't read the rest. "That night she sent us a screenshot" doesn't, by itself. The whole paragraph about Ana does. That tells you how big a part needs to be. Make a list and leave the networks for later. If you start with "we need something for LinkedIn," you'll try to squeeze the entire email into it.
 
-**2. Decide where each part goes.** Ask what the reader gets out of it. If it's something to do at home, it's good for Instagram, where people save things. If it's a question, Facebook. If it's a lesson that works outside your trade, LinkedIn. If you can say it in three sentences, X.
+**2. Decide where each part goes.** Ask what the reader gets out of it. If it's something to try later, it's good for Instagram, where people save things. If it's a question, Facebook. If it's a lesson that works outside your industry, LinkedIn. If you can say it in three sentences, X.
 
-**3. Change the beginning and the end.** The middle can often stay nearly as it was. You found a clear way to explain the tomato, so there's no need to find another. But somebody who opens an email has decided to read it, and somebody scrolling hasn't decided anything. "Hi there" becomes "Is your kitchen knife dull?" And "reply and tell us" becomes "tell us below," because that's what a person can do from where they are.
+**3. Change the beginning and the end.** The middle can often stay nearly as it was. You found a clear way to explain the phone test, so there's no need to find another. But somebody who opens an email has decided to read it, and somebody scrolling hasn't decided anything. "Hi there" becomes "Is your website slow?" And "reply and tell us" becomes "tell us below," because that's what a person can do from where they are.
 
 **4. Give each part its own day.** Useful things first, the invitation close to the date, and the story just before it. If all eight went out on Tuesday, your most loyal follower would see you four times before lunch and then not again for a week.
 
 If you only have time for one change, make it the first line. The best paragraph in the world is no use under "We're excited to share our latest newsletter."
 
-Some emails only have one or two posts in them. If you've written to say you're closed on Monday, that's one post, and it says you're closed on Monday. Next time, put a tip or a small story in as well. The email will be better for it anyway.
+Some emails only have one or two posts in them. If you've written to say the app will be down for an hour on Sunday, that's one post, and it says the app will be down for an hour on Sunday. Next time, put a tip or a small story in as well. The email will be better for it anyway.
 
 ## Won't People Get Tired of It?
 
@@ -213,20 +213,20 @@ This is what everybody worries about, and hardly anyone needs to. Plenty of your
 What does get tiring:
 
 - **The same words everywhere on the same day.** People who follow you in three places will notice, and it looks like a machine did it.
-- **Every post wanting something.** In our week, three of the eight mention coming on Saturday. The other five are worth reading if you live four hundred miles away.
-- **Asking a question and then vanishing.** If someone tells you about the paint can, answer them.
+- **Every post wanting something.** In our week, three of the eight ask people to come on Monday. The other five are worth reading if you never join a live session in your life.
+- **Asking a question and then vanishing.** If someone tells you about their own dog video, answer them.
 
 The time of day matters less than all of this. Once you're posting regularly, you can look at the studies on the best time to post on [Instagram](/blog/best-time-to-post-on-instagram) and [Facebook](/blog/best-time-to-post-on-facebook).
 
 ## Letting Claritia Do the Rewriting
 
-By hand, this takes about an hour the first time, and a good part of that is photos. Finding the parts is the interesting bit. Rewriting the tomato for the third time, then opening the fourth app to schedule it, is the bit that makes people stop.
+By hand, this takes about an hour the first time, and a good part of that is photos. Finding the parts is the interesting bit. Rewriting the phone test for the third time, then opening the fourth app to schedule it, is the bit that makes people stop.
 
-[Claritia](/platform/campaigns) is our product, and it does that bit. You give it an email or a report and ask for posts. It drafts one for each network, puts them on a calendar next to the email, and waits. You change the words or the days, and nothing's published until you approve it. Afterwards you can see how many sign-ups each piece brought in.
+[Claritia](/platform/campaigns) does that bit. You give it an email or a report and ask for posts. It drafts one for each network, puts them on a calendar next to the email, and waits. You change the words or the days, and nothing's published until you approve it. Afterwards you can see how many sign-ups each piece brought in.
 
 ![A request in Claritia to turn a report into posts for three networks, with the week's posts on a calendar beside it](/assets/blog/ui/ui-app-social.webp)
 
-It only knows what you've told it. There was nothing in that email about parking or the order book, and those were two of the best lines, so you'd have to add them. It also can't ask Ana. And it posts to LinkedIn, Instagram, X and Facebook, but not to TikTok, YouTube, Pinterest or Threads.
+It only knows what you've told it. There was nothing in that email about having nothing to install or about the spreadsheet, and those were two of the best lines, so you'd have to add them. It also can't ask Ana. And it posts to LinkedIn, Instagram, X and Facebook, but not to TikTok, YouTube, Pinterest or Threads.
 
 Paid plans start at [$59 a month](/pricing), or $47 a month if you pay for the year, for emails and posts together. If you send one email a month, save your money and do it by hand. [Buffer's free plan](https://buffer.com/pricing) schedules posts for three accounts (we checked on December 22, 2026), and you can do the fourth yourself.
 
@@ -248,7 +248,7 @@ It's using something you've made again in a different form. An email becomes a f
 
 ### How many social media posts can you get from one email?
 
-Usually three to eight from about 200 words. Count the parts that make sense by themselves. You can use one twice if it's different each time, like the tomato on X and on Instagram.
+Usually three to eight from about 200 words. Count the parts that make sense by themselves. You can use one twice if it's different each time, like the phone test on X and on Instagram.
 
 ### Should you write the email or the posts first?
 

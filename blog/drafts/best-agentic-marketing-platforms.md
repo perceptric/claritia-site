@@ -6,9 +6,9 @@ kind: workflow
 date: 2027-05-20
 ---
 
-Many email and marketing tools now call themselves "agentic" or "autonomous." In practice, it usually means you can type a goal, such as "win back people who haven't ordered since spring," and the software will suggest who to write to, what to say and when to send it.
+Many email and marketing tools now call themselves "agentic" or "autonomous." In practice, it usually means you can type a goal, such as "win back people whose trial ended this spring," and the software will suggest who to write to, what to say and when to send it.
 
-How good that suggestion is depends mostly on what the software knows. If your orders are in Shopify, your wholesale customers are in a spreadsheet and your biggest client is only in your inbox, the AI will plan a campaign around whichever part it can see.
+How good that suggestion is depends mostly on what the software knows. If your sign-ups are in your app's database, your resellers are in a spreadsheet and your biggest customer is only in your inbox, the AI will plan a campaign around whichever part it can see.
 
 So this guide compares seven platforms on three things: what each one knows about your customers, how much of the planning its AI does, and what you'd pay at 10,000 and 15,000 contacts. The second size is there because some of these bills rise much faster than others as a list grows.
 
@@ -18,7 +18,7 @@ If you'd like the short answer, online stores should start with Klaviyo, compani
 
 An agentic marketing platform is marketing software where the AI starts from a goal and prepares the campaign for you, using the contacts and results it already has. You check the work and decide whether it goes out.
 
-That's more than an AI writing tool does. If you ask a writing tool for an email, you get one email. If you ask an agentic platform to sell the last of your winter stock, it should come back with a group of customers, two or three emails and some dates. Our [guide to agentic marketing](/blog/agentic-marketing) goes through that process step by step.
+That's more than an AI writing tool does. If you ask a writing tool for an email, you get one email. If you ask an agentic platform to move monthly customers to a yearly plan, it should come back with a group of customers, two or three emails and some dates. Our [guide to agentic marketing](/blog/agentic-marketing) goes through that process step by step.
 
 Most of these platforms include:
 
@@ -58,9 +58,9 @@ The Claritia figures are for Growth and then Pro, with extra emails added. Klavi
 - **Pricing:** free for 500 emails a month; paid plans at $59, $199 and $499; 14 days of Pro to try, without a card
 - **What stands out:** one request produces the emails, the posts and the form
 
-[Claritia](/) is an AI marketing platform for email, social posts, and forms with landing pages. You describe the result you're after, such as "launch the merino sock on September 9," and it plans a set of emails, posts and a sign-up form around that day and puts them on a calendar.
+[Claritia](/) is an AI marketing platform for email, social posts, and forms with landing pages. You describe the result you're after, such as "launch the new webcam on September 9," and it plans a set of emails, posts and a sign-up form around that day and puts them on a calendar.
 
-What it knows about your customers comes from your forms, the contacts you upload, and the store or CRM you connect. You can then ask for a group in plain words, like "people who asked about wholesale," and use it for an email. With Shopify connected, a workflow can also start when someone becomes a customer, places an order, or leaves a checkout unfinished for an hour.
+What it knows about your customers comes from your forms, the contacts you upload, and the store or CRM you connect. You can then ask for a group in plain words, like "people who asked about bulk orders," and use it for an email. With Shopify connected, a workflow can also start when someone becomes a customer, places an order, or leaves a checkout unfinished for an hour.
 
 The AI agent, Tia, learns your colors, fonts and tone from your website. [It drafts the work](/platform/ai) and then waits, because nothing sends or posts until you've approved it.
 
@@ -68,7 +68,7 @@ The biggest gap is sales. Claritia has no pipeline or deal tracking, so it can't
 
 #### Claritia pros and cons
 
-Claritia suits a business whose marketing comes in bursts, with a launch one month and a sale the next. Each of those usually needs emails, posts and a form at the same time, and it's easier to keep the dates and the offer consistent when they're made together.
+Claritia suits a tech company whose marketing comes in bursts, with a launch one month and a webinar the next. Each of those usually needs emails, posts and a form at the same time, and it's easier to keep the dates and the message consistent when they're made together.
 
 If you have salespeople who call accounts every day, you'll want a CRM first, and HubSpot covers both jobs. If almost all your income is repeat orders from an online store, Klaviyo can work from much deeper order history.
 
@@ -103,9 +103,9 @@ Paying yearly brings those down to $47, $159 and $399 a month.
 
 [Klaviyo](https://www.klaviyo.com/) is an email, text and WhatsApp marketing platform built around customer data, mostly for online stores and other consumer brands. Its AI agent, Composer, looks through your store's data and plans campaigns from it. Klaviyo says you approve each step.
 
-Order history makes a real difference here. An AI that only has a list of addresses will send your winter sock promotion to everybody. Klaviyo can find the people who bought winter socks last November and haven't been back, and write to them. It can also predict how much a customer is likely to spend, which helps you decide who's worth a discount.
+Order history makes a real difference here. Say you sell webcams and microphones. An AI that only has a list of addresses will send your microphone offer to everybody. Klaviyo can find the people who bought a webcam last November and haven't been back, and write to them. It can also predict how much a customer is likely to spend, which helps you decide who's worth a discount.
 
-It knows much less about customers who don't buy through your website. If you also sell to shops by invoice, those buyers would only be names on a list.
+It knows much less about customers who don't buy through your website. If you also sell to resellers or IT departments by invoice, those buyers would only be names on a list.
 
 The price depends on active profiles, meaning anyone in your account you're able to market to. That's reasonable up to 10,000 people, at $150 a month. At 15,000 it becomes $350, so a list that grows by half costs more than twice as much.
 
@@ -113,7 +113,7 @@ The price depends on active profiles, meaning anyone in your account you're able
 
 For a store on Shopify or a similar platform, Klaviyo is the best starting point in this guide. The AI has something useful to work with from the first day, and the automated flows cover the usual store emails.
 
-If you sell services, or mostly to other businesses, you'd be paying for order data you don't have. ActiveCampaign or HubSpot would suit you better.
+If you sell software subscriptions, or mostly to other businesses, you'd be paying for order data you don't have. ActiveCampaign or HubSpot would suit you better.
 
 **Where Klaviyo shines:**
 - **Groups based on real purchases**: You can target people by what they bought and when. That tends to be more useful than who opened your last email.
@@ -152,7 +152,7 @@ The cost is the hard part. Full automation, social media and A/B tests start on 
 
 HubSpot makes sense when each customer is worth a lot and several people deal with them before they buy. In that situation, one missed deal can cost more than the software.
 
-A small shop or a two-person team would be paying for a sales system it doesn't need. Mailchimp or Claritia would handle the email for a fraction of the price.
+A two-person startup without salespeople would be paying for a sales system it doesn't need. Mailchimp or Claritia would handle the email for a fraction of the price.
 
 **Where HubSpot shines:**
 - **One history per customer**: Emails, calls, deals and form answers are kept together, so you don't have to ask sales who has already been contacted.
@@ -183,7 +183,7 @@ A small shop or a two-person team would be paying for a sales system it doesn't 
 
 [ActiveCampaign](https://www.activecampaign.com/) is an email marketing platform best known for automation, with texts, WhatsApp and a CRM alongside. Its AI can now build both campaigns and automations from a description.
 
-That saves the most time on the jobs people keep putting off. "Remind anyone who hasn't ordered in 60 days" used to mean opening a builder and connecting each step by hand. Now you can write that sentence, then read through the result and correct it. It also checks your account every week and suggests improvements, and the site says "Nothing changes until you approve it."
+That saves the most time on the jobs people keep putting off. "Write to anyone who hasn't opened an email in 60 days" used to mean opening a builder and connecting each step by hand. Now you can write that sentence, then read through the result and correct it. It also checks your account every week and suggests improvements, and the site says "Nothing changes until you approve it."
 
 What it knows is mostly who's on your list and how they respond to your emails. It doesn't start from orders the way Klaviyo does, so its plans lean on things like who opened and who clicked.
 
@@ -274,12 +274,12 @@ Brevo knows your list and the segments you set up, which are included on every p
 
 #### Brevo pros and cons
 
-Brevo is the sensible choice for an organization with a long list and little to send, such as a club, a charity or a seasonal business. Paying by contact would cost those senders much more.
+Brevo is the sensible choice for a company with a long list and little to send, such as an app with thousands of free users who only get an occasional product update. Paying by contact would cost those senders much more.
 
 If the reason you're reading this is to hand over the planning, you'd be disappointed. Claritia also charges by email and does the planning as well, though its paid plans begin at $59.
 
 **Where Brevo shines:**
-- **Quiet contacts are free**: People who only hear from you at Christmas don't raise your monthly price.
+- **Quiet contacts are free**: People who only hear from you once or twice a year don't raise your monthly price.
 - **A very low starting price**: Automation and A/B tests are available from $18 a month, as long as 5,000 emails is enough for you.
 - **It sends order emails too**: Receipts and password resets come out of the same monthly allowance as your campaigns, so you don't need a second service.
 
@@ -307,7 +307,7 @@ The page we read only gave the 5,000-email price for Standard, so we can't tell 
 
 [HighLevel](https://www.gohighlevel.com/pricing), also called GoHighLevel, is a CRM and marketing platform made mainly for agencies. Every client gets a sub-account with its own contacts, funnels, website, forms, email and texts, and you can open any of them from the same login.
 
-Its AI does a different job from the others here. It answers messages, takes phone calls and handles reviews. For a client like a plumber or a dentist who misses calls during the day, that could bring in more business than a well-planned email campaign.
+Its AI does a different job from the others here. It answers messages, takes phone calls and handles reviews. For a client that sells by phone and misses calls during the day, such as an IT support company, that could bring in more business than a well-planned email campaign.
 
 It knows each client's customers and keeps them apart from everyone else's. The page also says its AI needs setup and "ongoing human oversight," so plan for someone at your agency to spend time on that for every client.
 
@@ -315,12 +315,12 @@ Costs add up per client. Three clients with the $50 AI option come to $247 a mon
 
 #### HighLevel pros and cons
 
-An agency that already sets up funnels and follow-up for local businesses will get a lot from HighLevel. It replaces several tools per client, and contacts and users are unlimited.
+An agency that already sets up funnels and follow-up for its clients will get a lot from HighLevel. It replaces several tools per client, and contacts and users are unlimited.
 
 If your clients mainly need campaigns, with emails and posts planned around a date, a separate [Claritia plan for each client](/solutions/agencies) is easier to budget. If you're a single business, the client accounts won't help you, and any of the other six would be simpler.
 
 **Where HighLevel shines:**
-- **Clients stay separate**: Contacts, messages and pages don't mix between accounts, which matters when two clients are in the same trade.
+- **Clients stay separate**: Contacts, messages and pages don't mix between accounts, which matters when two clients sell competing software.
 - **It answers the phone**: Voice AI and message replies help clients who lose work because nobody picked up.
 - **A flat plan price**: Your bill for the plan stays the same whether a client has 500 contacts or 15,000.
 
@@ -342,7 +342,7 @@ There are three plans you can sign up for, and billing starts automatically afte
 
 Think about which customers bring in most of your income, then choose the platform that knows them best:
 
-- You run launches and sales across email, social and forms: **Claritia**
+- You run launches and offers across email, social and forms: **Claritia**
 - You sell online and most income is repeat orders: **Klaviyo**
 - You have salespeople and high-value customers: **HubSpot**
 - You want a lot of automatic follow-up, run by one person: **ActiveCampaign**
@@ -354,17 +354,17 @@ Claritia is the cheapest of the platforms we could price at 10,000 contacts, but
 
 ## Check where your data is before you decide
 
-Write down three campaigns you'd hand to an agent next month. Next to each one, note where the information it needs is kept. For a company that sells socks online and to outdoor shops, the list might look like this:
+Write down three campaigns you'd hand to an agent next month. Next to each one, note where the information it needs is kept. For a company that sells webcams online and through resellers, the list might look like this:
 
 | Campaign | Where the information is |
 |---|---|
-| New winter socks for last winter's buyers | Shopify |
-| A reminder to shops that haven't ordered in 60 days | A spreadsheet |
-| Launch of a new merino sock | Nowhere yet, because it's new |
+| A microphone offer for last winter's webcam buyers | Shopify |
+| A reminder to resellers that haven't ordered in 60 days | A spreadsheet |
+| Launch of the new 4K webcam | Nowhere yet, because it's new |
 
 Those three point to different platforms, so go with the campaign that's worth the most money to you.
 
-If the answer is a spreadsheet, tidy that up first. The AI can't remind the right shops if the file doesn't say when each one last ordered. It might take an afternoon, and it will help you whichever tool you pick.
+If the answer is a spreadsheet, tidy that up first. The AI can't remind the right resellers if the file doesn't say when each one last ordered. It might take an afternoon, and it will help you whichever tool you pick.
 
 ## How to test one during the trial
 

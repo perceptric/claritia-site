@@ -17,7 +17,7 @@ To make it easier, this guide works out the cost of the same event in all seven 
 It's a tool for making the page where people sign up for your event. At its simplest, that's a form with a link you can share. The ones made specially for events can also give you:
 
 - An event page with the date, a map and a photo
-- Several ticket types, such as adult and child
+- Several ticket types, such as early bird and standard
 - Card payments
 - A limit on places, sometimes with a waiting list
 - Tickets with a code, and an app to scan them at the door
@@ -60,7 +60,7 @@ We read these fees on December 28, 2026, and Claritia's prices on December 29.
 | [Eventbrite](#2-eventbrite) | Public events that need to be found | About 3 days after the event | 3.7% + $1.79, plus 2.9% |
 | [Luma](#3-luma) | Free meetups and regular gatherings | As tickets sell | 5%, or $69 a month |
 | [Ticket Tailor](#4-ticket-tailor) | Low ticket fees | As tickets sell | $0.85 a ticket |
-| [Humanitix](#5-humanitix) | Schools and charities | 2 to 5 business days after the event | 5% + $1.29, cards included |
+| [Humanitix](#5-humanitix) | Events that support a cause | 2 to 5 business days after the event | 5% + $1.29, cards included |
 | [RSVPify](#6-rsvpify) | Private guest lists | Not listed, so ask | 1.95% + $0.90 |
 | [Tally](#7-tally) | A small event that only needs a form | As people sign up | $0 |
 
@@ -74,7 +74,7 @@ Card fees come on top, except with Humanitix, which includes them, and Eventbrit
 - **Pricing:** free for up to 100 sign-ups a month; card payments from $59/month
 - **What stands out:** the invitation, reminders and posts are created along with the form
 
-[Claritia](/platform/forms) is an AI marketing platform. You type something like "Quilting day, Saturday October 16, 80 places, $45 with lunch, beginners welcome," and it drafts a registration form with a page around it, an invitation email, a reminder for the week before, and posts for Facebook and Instagram. You edit the drafts and approve the ones you want to use.
+[Claritia](/platform/forms) is an AI marketing platform. You type something like "API workshop, Thursday October 14, 80 places, $45 with lunch, beginners welcome," and it drafts a registration form with a page around it, an invitation email, a reminder for the week before, and posts for LinkedIn and X. You edit the drafts and approve the ones you want to use.
 
 The form can change with the answers. It might ask about lunch, then ask for details only if someone mentions an allergy. People can pay in the same form through Stripe, PayPal or Square, and Claritia doesn't take a percentage of the ticket price.
 
@@ -86,7 +86,7 @@ It isn't a ticketing system, though. Guests don't get a ticket with a code, and 
 
 Claritia works well when events are part of how your business finds customers. You keep everyone who came as a contact, so you can write to them about the next one.
 
-If this is your only event of the year, a monthly plan is more than you need, and Tally or Ticket Tailor will be simpler. For a festival or a large public event, choose one of the ticketing tools.
+If this is your only event of the year, a monthly plan is more than you need, and Tally or Ticket Tailor will be simpler. For a big conference or a large public event, choose one of the ticketing tools.
 
 **Where Claritia shines:**
 - **Promotion is included**: The form, invitations, reminders and social posts all have the same dates and details, because they come from the same description.
@@ -95,7 +95,7 @@ If this is your only event of the year, a monthly plan is more than you need, an
 
 **What could be improved:**
 - **No scannable tickets**: You'd check people in from a list, which gets slow with a big crowd.
-- **Payments need a paid plan**: Neither the Free plan nor the 14-day trial can charge a card, so a single paid event costs you a full month.
+- **Payments need a paid plan**: The Free plan can't charge a card. You can sell tickets during the 14-day trial, but a paid event after that costs you at least a month of Growth.
 - **It won't bring in strangers**: There's no public list of events for people to browse.
 
 #### Claritia pricing
@@ -115,7 +115,7 @@ What matters for events is how many sign-ups and emails each [plan](/pricing) al
 
 [Eventbrite](https://www.eventbrite.com/) is a ticketing service with a public marketplace. You create an event page, choose your ticket types and share the link. Your event is also listed where people in your area browse for plans, and that's something the other tools here don't offer on the same scale.
 
-If you're new in town or trying a new kind of event, those extra visitors can be worth paying for. Buyers are likely to know the name as well, which makes them more comfortable entering their card details.
+If you're holding your first event in a new city or trying a new kind of event, those extra visitors can be worth paying for. Buyers are likely to know the name as well, which makes them more comfortable entering their card details.
 
 The price for that is the highest in this guide. Fees on a $45 ticket come to nearly $5, and by default the buyer pays them, so your guest sees $49.86 at checkout. Cheap tickets suffer most. A $10 ticket has about $2.50 in fees, which is a quarter of the price.
 
@@ -224,7 +224,7 @@ These are the US fees, before card processing:
 
 ### 5. Humanitix
 
-- **Best for:** schools, charities, and organizers who'd like their fees to help someone
+- **Best for:** nonprofits, and organizers who'd like their fees to help someone
 - **Pricing:** 5% + $1.29 a ticket with card fees included; 3.9% + $1.29 for nonprofits and schools
 - **What stands out:** its booking-fee profits go to charity
 
@@ -236,7 +236,7 @@ The fee looks similar to the others until you notice that card processing is alr
 
 #### Humanitix pros and cons
 
-A school fair, a fundraiser or a community concert is a natural fit. Schools and nonprofits pay a lower rate, and it's easy to explain to guests where the fee goes.
+A charity hackathon, a fundraiser or a conference for nonprofits is a natural fit. Schools and nonprofits pay a lower rate, and it's easy to explain to guests where the fee goes.
 
 If your only aim is the lowest cost, Ticket Tailor is cheaper, and it doesn't hold your money until after the event either.
 
@@ -268,7 +268,7 @@ If you connect your own Stripe account, card fees are added to these.
 
 [RSVPify](https://rsvpify.com/) begins with a list of names, where most of these tools begin with a public page. You invite people, they reply, and they tell you who they're bringing and what everyone would like to eat. You can then seat them on a table plan.
 
-That's ideal for a company dinner, a fundraising gala or a big family party. For a workshop that anyone can book, most of it would go unused.
+That's ideal for a customer dinner, an awards evening or an event for investors. For a workshop that anyone can book, most of it would go unused.
 
 If you sell tickets, there's no monthly plan to pay. RSVPify takes [1.95% and 90 cents](https://rsvpify.com/ticket-fee-calculator/) for each one, with card fees added, and check-in with codes is included. Our example comes to $270.60, slightly less than Humanitix.
 
@@ -281,7 +281,7 @@ For public events, Luma is easier for guests and Ticket Tailor is cheaper. And i
 **Where RSVPify shines:**
 - **It knows about guests of guests**: Plus-ones and their meals are part of the reply, so you don't have to chase anyone.
 - **Seating is built in**: You can plan the tables from the same list, without moving names into a spreadsheet.
-- **Small events are free**: A hundred guests covers most private parties.
+- **Small events are free**: A hundred guests covers most customer dinners.
 
 **What could be improved:**
 - **Business prices are unclear**: One RSVPify page listed the first plan at $39 a month and another said $24.
@@ -314,7 +314,7 @@ After someone signs up, the rest is up to you. Tally won't give them a ticket, s
 
 #### Tally pros and cons
 
-For a workshop, a class or a club dinner, Tally does the essential parts for free. You'll have a tidy list of names that you can print.
+For a workshop, a training day or a small user meetup, Tally does the essential parts for free. You'll have a tidy list of names that you can print.
 
 Once you find yourself copying addresses into an email program for every event, it's time for something bigger. Luma sends reminders for free, and Claritia can handle the invitations too.
 
@@ -375,7 +375,7 @@ It's also worth writing your emails before you open registration. Our guide to [
 - You need people who don't know you yet: **Eventbrite**
 - Your event is free and you'd like a nice page: **Luma**
 - You sell tickets to your own audience: **Ticket Tailor**
-- You're a school or a charity: **Humanitix**
+- You're a nonprofit, or you'd like your fees to help a cause: **Humanitix**
 - You have a private guest list with meals and seating: **RSVPify**
 - You want a paid sign-up at the lowest cost: **Tally**
 
@@ -397,7 +397,7 @@ The ticketing tools here let you set the number of tickets. Google Forms and Tal
 
 ### Can people register and pay in the same form?
 
-Yes, in all seven tools. In Claritia it works on the paid plans, but not on the Free plan or during the trial.
+Yes, in all seven tools. In Claritia it works on the paid plans and during the 14-day trial, but not on the Free plan.
 
 ### Do I need tickets with QR codes?
 

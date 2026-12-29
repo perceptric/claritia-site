@@ -4,7 +4,7 @@ description: What is lead scoring? Learn how fit and interest scores work, copy 
 category: Forms
 kind: logic
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Lead scoring ranks your leads by giving each one points for who they are and what they do. The total tells you who to call now, who to keep in touch with, and who to leave alone.
@@ -335,7 +335,7 @@ Many CRMs include lead scoring, often on their higher plans, so check the one yo
 
 ### 1. Claritia
 
-[Claritia](/) is our own agentic marketing platform, and it covers forms, email, social posts and campaigns. It has no built-in lead scoring, so it doesn't replace the tools below. It collects the answers a score needs and passes them to your CRM.
+[Claritia](/) is an AI marketing platform for forms, email, social posts and campaigns. It has no built-in lead scoring, so it doesn't replace the tools below. It collects the answers a score needs and passes them to your CRM.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 

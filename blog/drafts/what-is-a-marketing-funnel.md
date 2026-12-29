@@ -10,7 +10,7 @@ date: 2027-09-04
 
 A marketing funnel is mostly holes. You start with thousands of people who've seen your name, and by the end you have six customers. Everybody else left somewhere along the way, and nearly always for a reason you could find out.
 
-That's what makes the idea useful. It gives you a way to look at your marketing one step at a time and ask, "Where did they go?" We'll explain the stages, fill in the numbers for one small business, find its biggest hole, and then you can draw your own on the back of an envelope.
+That's what makes the idea useful. It gives you a way to look at your marketing one step at a time and ask, "Where did they go?" We'll explain the stages, fill in the numbers for one small software company, find its biggest hole, and then you can draw your own on a sheet of paper.
 
 :::answer
 A marketing funnel describes the steps people take from first hearing about you to becoming a customer. The usual stages are awareness, interest, decision and action, and many people add loyalty at the end. There are fewer people at each step, which is why it's drawn wide at the top and narrow at the bottom.
@@ -23,9 +23,9 @@ A marketing funnel describes the steps people take from first hearing about you 
 
 ## What Is a Marketing Funnel?
 
-Nobody sees a business for the first time and buys from it a second later. (All right, somebody has. It was probably an umbrella, and it was probably raining.)
+Hardly anybody sees a business for the first time and buys from it a second later.
 
-Usually it goes more slowly. A person sees a post. A few weeks later they need the thing, and they remember you, so they look at your website. They sign up for something, or save the page, or ask a friend. They compare you with somebody else. Then they buy, and if it's good, they come back.
+Usually it goes more slowly. A person sees a post. A few weeks later they need the thing, and they remember you, so they look at your website. They sign up for something, or save the page, or ask a colleague. They compare you with somebody else. Then they buy, and if it's good, they come back.
 
 A marketing funnel is that story written down as a list of steps, with a number next to each one.
 
@@ -39,11 +39,11 @@ So treat the funnel as a map. It leaves out most of what's really there, and you
 
 ## The 5 Stages of a Marketing Funnel
 
-You'll see versions with three stages, four, or seven. They're all cutting the same cake. Here are five, with what the person is thinking at each one, because that's what tells you what to say.
+You'll see versions with three stages, four, or seven. They all describe the same steps, divided up differently. Here are five, with what the person is thinking at each one, because that's what tells you what to say.
 
 | Stage | What they're thinking | What helps them |
 |---|---|---|
-| 1. Awareness | "Oh, that exists." | Posts, ads, search results, posters, a friend |
+| 1. Awareness | "Oh, that exists." | Posts, ads, search results, conference talks, a colleague |
 | 2. Interest | "Tell me more." | A useful page, a short guide, a newsletter |
 | 3. Decision | "Is it right for me? Is it worth it?" | Prices, reviews, answers, a trial, a comparison |
 | 4. Action | "OK, let's do it." | A clear button, a short form, a quick reply |
@@ -53,7 +53,7 @@ You'll see versions with three stages, four, or seven. They're all cutting the s
 
 They find out you're there. They may not need you at all today, so don't ask for much. A post that makes someone smile or teaches them something has done its job if they remember you a month later.
 
-Most people will leave here, and that's as it should be. If you teach skating, there are plenty of people in your town who will never put on a pair of skates, however good your posts are.
+Most people will leave here, and that's as it should be. If you sell payroll software, plenty of the people who see your posts will never run a payroll, however good the posts are.
 
 ### 2. Interest
 
@@ -77,77 +77,77 @@ You may hear people say **TOFU**, **MOFU** and **BOFU**. They mean top, middle a
 
 ## A Marketing Funnel Example With Numbers
 
-Late Skaters is a made-up school that teaches grown-ups to ice skate. The people who come are 30, 45, 61. They all say the same thing on the phone: "I'm probably too old for this."
+Take a small software company that makes a video editor for people who've never edited a video. (It's made up.) The customers work in marketing, support or HR, and they often say the same thing on a first call: "I'm probably not technical enough for this."
 
-A first lesson costs $25, with skates included. If people like it, they can book a course of ten lessons for $280. Rosalind, who runs it, wants to know why the courses aren't full, so she writes down last month:
+A two-week pass costs $25, with every feature included. If people like it, they can move to the yearly plan for $280. The founder wants to know why there aren't more yearly customers, so she writes down last month:
 
 | Step | People | How many went on from the step before |
 |---|---|---|
-| Saw a post or a poster (roughly) | 8,000 | |
+| Saw a post or a talk (roughly) | 8,000 | |
 | Visited the website | 400 | 5% |
-| Asked for the "What happens in your first lesson" email | 40 | 10% |
-| Came to a first lesson | 10 | 25% |
-| Booked the course | 6 | 60% |
+| Asked for the "How to make your first video" email | 40 | 10% |
+| Bought a two-week pass | 10 | 25% |
+| Moved to the yearly plan | 6 | 60% |
 
 That's the funnel. It brought in 10 × $25 and 6 × $280, which is $250 + $1,680 = **$1,930**.
 
 :::chart
-title: Late Skaters, last month
+title: The video editor's funnel, last month
 unit:
 Visited the website: 400
 Asked for the email: 40
-Came to a first lesson: 10
-Booked the course: 6
+Bought a two-week pass: 10
+Moved to the yearly plan: 6
 :::
 
 ### Where's the hole?
 
-Her first thought is the one most of us would have: more people need to hear about us. More posts, more posters, maybe an ad.
+Her first thought is the one most of us would have: more people need to hear about us. That means more posts, more talks, maybe an ad.
 
-Look at the table again, though. Of the ten people who came to a lesson, six booked the course. That's very good. Rosalind can clearly teach. And 400 people went to the website, so somebody out there is curious. But 360 of them looked at it and left without doing anything.
+Look at the table again, though. Of the ten people who bought a pass, six moved to the yearly plan. That's very good, so the product clearly works for them. And 400 people went to the website, so somebody out there is curious. But 360 of them looked at it and left without doing anything.
 
-Now for a bit of arithmetic. Suppose she gets half as many people again to see her posts, 12,000 where it was 8,000, and everything else stays the same. She'd have 600 visitors, 60 emails, 15 first lessons and 9 courses. That's 15 × $25 + 9 × $280 = **$2,895**.
+Now for a bit of arithmetic. Suppose she gets half as many people again to see the posts, 12,000 where it was 8,000, and everything else stays the same. The company would have 600 visitors, 60 emails, 15 two-week passes and 9 yearly plans. That's 15 × $25 + 9 × $280 = **$2,895**.
 
-Suppose instead that the number of posts stays the same, and she gets the website from 10% to 15%. She has 400 visitors, 60 emails, 15 first lessons and 9 courses. It's **$2,895** again.
+Suppose instead that the number of posts stays the same, and she gets the website from 10% to 15%. There are 400 visitors, 60 emails, 15 passes and 9 yearly plans. It's **$2,895** again.
 
 Both give the same result, because every step multiplies the next one. So she can pick whichever is easiest. Reaching 4,000 more people every month means more work or more money, forever. Fixing the page takes a weekend.
 
 ### Fixing it
 
-She opens the website on her phone and pretends to be 58. The first thing she sees is a photo of a teenager in the middle of a jump. The text says "Classes for all levels." The email sign-up is at the bottom, under the opening hours.
+She opens the website on her phone and pretends she's never edited anything. The first thing she sees is a screenshot of a timeline with 14 tracks. The text says "Editing for all levels." The email sign-up is at the bottom, under the list of file formats.
 
 So she changes three things:
 
-1. **The photo.** It's now a man in a wool hat holding on to the side of the rink, laughing.
-2. **The first line.** "Never skated? Good. Most people here hadn't either." Under it: "Your first lesson is $25, and the skates are included."
-3. **The sign-up.** It goes right underneath, and says what they'll get: *What happens in your first lesson: what to wear, how it feels, and how to fall over.*
+1. **The picture.** It's now a simple video of a colleague saying hello, with three buttons under it.
+2. **The first line.** "Never edited a video? Most people here hadn't either." Under it: "Your first two weeks are $25, and every feature is included."
+3. **The sign-up.** It goes right underneath, and says what they'll get: *How to make your first video: what to record, which buttons to press, and how to undo a mistake.*
 
 None of this is clever. She looked at the step where most people were leaving and asked what they'd wanted to know. If you have a page like that, our guide to [what a landing page is](/blog/what-is-a-landing-page) takes one apart in more detail.
 
 ### What she sends at each stage
 
-Once the page is better, there's a second step to look at: only 10 of the 40 people who asked for the email came to a lesson. They're interested and they're nervous, so the emails should be about being nervous.
+Once the page is better, there's a second step to look at: only 10 of the 40 people who asked for the email bought a pass. They're interested, but they doubt they can do it, so the emails should be about that doubt.
 
 :::steps
-title: From "maybe" to a course
-mail | Right away | What happens in your first lesson, minute by minute
-chat | 3 days later | "Am I too old?" Three answers, and the age of the oldest person in the Tuesday class
-cal | 7 days later | The next four dates, how many places are left, and one button
-heart | The evening after the lesson | How did it feel? Here's what lesson two is about
-star | After the course | Bring a friend to a first lesson for free
+title: From "maybe" to a yearly plan
+mail | Right away | How to make your first video, minute by minute
+chat | 3 days later | "Am I technical enough?" Three answers, and a first video made by someone in HR
+cal | 7 days later | The next four live setup sessions, how many places are left, and one button
+heart | The day after they start | How did your first video go? Here's an idea for the second one
+star | After they choose the yearly plan | Give a colleague a two-week pass for free
 :::
 
-The first three are for people who are deciding. The fourth is for people who've just been on the ice and are deciding again. The fifth is loyalty, and it brings somebody new into the funnel at the bottom, where it's cheap.
+The first three are for people who are deciding. The fourth is for people who've just started and are deciding again. The fifth is loyalty, and it brings somebody new into the funnel at the bottom, where it's cheap.
 
 ## Three More Funnels
 
 The steps have different names depending on what you sell. These are made up too, and shorter.
 
-**An online shop that sells fountain pens.** Someone sees a video of ink drying, visits the shop, puts a pen in the basket, pays, and comes back for ink. The big hole in most online shops is between the basket and the payment, so that's where the first email should go. We've got a guide to [abandoned cart emails](/blog/abandoned-cart-email). The best part of this funnel is at the bottom, though. A pen lasts for years, and ink runs out.
+**An online store that sells mechanical keyboards.** Someone sees a video of a keyboard being typed on, visits the store, puts one in the basket, pays, and comes back for new keycaps. The big hole in most online stores is between the basket and the payment, so that's where the first email should go. We've got a guide to [abandoned cart emails](/blog/abandoned-cart-email). The best part of this funnel is at the bottom, though. A keyboard lasts for years, and people like to change the keys.
 
-**A company that services elevators.** The people who run a building find it through a search or a recommendation, read about it, ask for a quote, have a visit, get approval from their own boss, and sign for three years. There may be only 30 people in this funnel at a time. It's narrow all the way down, and it's slow. Percentages mean little with numbers this small, so you're better off knowing all 30 by name.
+**A company that tests other companies' software for security holes.** The people who run a software team find it through a search or a recommendation, read about it, ask for a quote, have a call, get approval from their own boss, and sign for three years. There may be only 30 people in this funnel at a time. It's narrow all the way down, and it's slow. Percentages mean little with numbers this small, so you're better off knowing all 30 by name.
 
-**A neighborhood ice cream place.** People walk by, see the line, and join the line. That's awareness and action in about 40 seconds. It doesn't need a funnel with emails in the middle. It might need a good reason to come back in October, and that's stage five.
+**A free browser extension.** People see it in the extension store, read one line about it and add it. That's awareness and action in about 40 seconds. It doesn't need a funnel with emails in the middle. It might need a good reason to open it again next month, and that's stage five.
 
 ## Marketing Funnel vs. Sales Funnel
 
@@ -161,7 +161,7 @@ There's also the phrase "building a funnel," which usually means something more 
 
 You need a pen and about half an hour.
 
-**1. Start at the end.** What does somebody do when they become a customer? They pay for an order, sign a contract, come to a first class. Write that at the bottom.
+**1. Start at the end.** What does somebody do when they become a customer? They start a paid plan, sign a contract, pay for an order. Write that at the bottom.
 
 **2. Walk backwards.** What did they do just before that? And before that? Ask your last three customers how it went if you're not sure. You'll usually end up with four or five steps.
 
@@ -172,8 +172,8 @@ You need a pen and about half an hour.
 | People who saw you | The statistics in Instagram, Facebook or LinkedIn |
 | Website visitors | Google Analytics or your website builder |
 | Sign-ups | Your email or form tool |
-| Inquiries, trials, first orders | Your inbox, your calendar, your shop |
-| Customers who came back | Your shop or your invoices |
+| Inquiries, trials, first orders | Your inbox, your calendar, your product's own numbers |
+| Customers who came back | Your billing tool or your invoices |
 
 Guess when you have to, and mark it as a guess. The top number is always a bit soft, since the same person can see four of your posts.
 
@@ -195,15 +195,15 @@ For the fourth one, there's help in our [sales follow-up emails](/blog/sales-fol
 
 ## When a Funnel Is the Wrong Tool
 
-It's good at showing you where people leave. It's less good at telling you why, and it can't see anything that happens out of sight. If your best customers come because their sister told them to, the funnel will show someone who appeared from nowhere and bought right away.
+It's good at showing you where people leave. It's less good at telling you why, and it can't see anything that happens out of sight. If your best customers come because an old colleague told them to, the funnel will show someone who appeared from nowhere and bought right away.
 
 It also makes it easy to forget that these are people. If you catch yourself writing "push leads down the funnel," go and talk to one of them. They'd be very surprised to hear that they were in it.
 
-And with small numbers, don't read too much into a single month. Six bookings and nine bookings can be the same month with different weather.
+And with small numbers, don't read too much into a single month. Six new customers one month and nine the next can happen without anything having changed.
 
 ## Where Claritia Fits
 
-Claritia is ours, and it covers the middle of the funnel best. You tell it what you'd like to happen, for example "get more people to a first lesson in October," and it drafts [a campaign](/platform/campaigns): the page with the form, the emails that follow, and posts for LinkedIn, Instagram, Facebook and X. You approve each piece before it goes out. Afterwards it shows you which email or post brought in the sign-ups.
+Claritia covers the middle of the funnel best. You tell it what you'd like to happen, for example "get more people to try the video editor in October," and it drafts [a campaign](/platform/campaigns): the page with the form, the emails that follow, and posts for LinkedIn, Instagram, Facebook and X. You approve each piece before it goes out. Afterwards it shows you which email or post brought in the sign-ups.
 
 ![Campaign results in Claritia: 214 sign-ups in 14 days, with a bar for each email and post that brought them in](/assets/blog/ui/ui-campaigns-results.webp)
 
@@ -225,7 +225,7 @@ The most common ones are awareness, interest, decision and action, with loyalty 
 
 ### What is an example of a marketing funnel?
 
-Someone sees a post about skating lessons for adults, visits the website, asks for an email about the first lesson, comes to a trial lesson and books the course. Each of those is a stage, and some people leave at each one.
+Someone sees a post about a video editor for beginners, visits the website, asks for an email about making a first video, buys a two-week pass and moves to the yearly plan. Each of those is a stage, and some people leave at each one.
 
 ### What's the difference between a marketing funnel and a customer journey?
 

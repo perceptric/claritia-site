@@ -68,7 +68,7 @@ The prices were read on December 22 and 28, 2026, and Claritia's on December 29.
 
 [Claritia](/) is an AI marketing platform for email, social posts and forms. In Kit, launching a workshop means writing some emails. In practice you also need a page where people can sign up and two weeks of posts to tell them about it, and those are usually made somewhere else, late in the evening.
 
-With Claritia you'd type something like "Fill 20 places on my spring course by April 10." It plans the emails, posts and page, puts them on a calendar and writes a first version of each in a tone it picked up from your website. You rewrite the parts that don't sound like you and approve the ones you want to use. On the Growth plan, the form can take the course fee through Stripe as well.
+With Claritia you'd type something like "Fill 20 places on my spring SQL course by April 10." It plans the emails, posts and page, puts them on a calendar and writes a first version of each in a tone it picked up from your website. You rewrite the parts that don't sound like you and approve the ones you want to use. On the Growth plan, the form can take the course fee through Stripe as well.
 
 It can run a [welcome series](/blog/welcome-email) too, with waits and different paths depending on what a reader does. That's the feature people usually leave Kit's free plan for.
 
@@ -86,7 +86,7 @@ If you send one letter a week and little else, it's more than you need, and Emai
 - **Your list comes over intact**: Tags and unsubscribes can be brought across from Kit.
 
 **What could be improved:**
-- **No creator storefront**: There's no shop for files, no paid subscriptions and no network of creators recommending each other.
+- **No creator storefront**: There's no storefront for files, no paid subscriptions and no network of creators recommending each other.
 - **YouTube and TikTok aren't supported**: If your audience is mostly there, the social side won't help you much.
 - **Much less for free than Kit**: The Free plan has 500 emails a month, where Kit's has no limit under 10,000 subscribers.
 
@@ -126,7 +126,7 @@ So with fewer than 2,500 readers, you can have a welcome series without paying a
 
 If your list is under 2,500, that's a good trade. You could build a five-email welcome series this week, the same one Kit would charge you at least $39 a month for. If your list is bigger, Sender is still cheap. At 5,000 subscribers it's $39 a month, about $50 less than Kit Creator, and that includes 60,000 emails.
 
-It was designed mostly for online shops, and you'll notice it. There are countdown timers and spin-to-win popups, and some of the menus won't mean much to a writer. We couldn't find a way to sell a PDF or take tips, so you'd keep your products somewhere else and link to them.
+It was designed mostly for online stores, and you'll notice it. There are countdown timers and spin-to-win popups, and some of the menus won't mean much to a writer. We couldn't find a way to sell a PDF or take tips, so you'd keep your products somewhere else and link to them.
 
 #### Sender pros and cons
 
@@ -206,7 +206,7 @@ The paid plan stays cheap as you grow. It's $31.50 at 5,000 subscribers and $44.
 
 #### EmailOctopus pros and cons
 
-EmailOctopus fits a writer who already sells through another shop, or doesn't sell anything, and wants the smallest possible bill.
+EmailOctopus fits a writer who already sells through another website, or doesn't sell anything, and wants the smallest possible bill.
 
 It's a poor swap if your income depends on Kit's checkout or on readers who come from other creators. You'd save on the subscription and lose the things that were earning you money.
 
@@ -233,11 +233,11 @@ There's one free plan and one paid plan:
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-- **Best for:** illustrators, photographers and other creators with visual work
+- **Best for:** designers, illustrators and other creators with visual work
 - **Pricing:** Email $46/month at any list size; Everything $99/month
 - **What stands out:** designed templates and a price that never depends on your subscribers
 
-[Flodesk](https://flodesk.com/) is an email tool that people mainly choose for its design. A typical Kit email looks like a letter from a friend, and that suits a lot of writers. If you share illustrations or photographs, you might prefer something closer to a page in a magazine, and Flodesk's templates get you there without much work.
+[Flodesk](https://flodesk.com/) is an email tool that people mainly choose for its design. A typical Kit email looks like a letter from a friend, and that suits a lot of writers. If you share interface designs or illustrations, you might prefer something closer to a page in a magazine, and Flodesk's templates get you there without much work.
 
 Before you switch for that reason, look at Kit again. Its [email designer and templates](https://kit.com/features) are on every plan now, including the free one, so if you wrote it off a few years ago, it's worth making one email to see how it compares.
 
@@ -247,11 +247,11 @@ The flat price is the other attraction. Flodesk costs $46 a month with 1,000 rea
 
 Flodesk is a strong option for a visual creator with several thousand readers who works alone. The larger your list gets, the better the price looks.
 
-If you sell downloads, the sums change. Checkout pages need the $99 plan here, while Kit lets you sell on its free plan for a fee per sale. MailerLite would also be cheaper for a small shop.
+If you sell downloads, the sums change. Checkout pages need the $99 plan here, while Kit lets you sell on its free plan for a fee per sale. MailerLite would also be cheaper if you only have a few products.
 
 **Where Flodesk shines:**
 - **It's easy to make something attractive**: You can start from a template or describe the email in a sentence.
-- **Growth doesn't cost more**: A guest appearance that doubles your list won't change what you pay.
+- **Growth doesn't cost more**: A podcast interview that doubles your list won't change what you pay.
 - **Automations on both paid plans**: Your welcome series can be as well designed as your newsletter.
 
 **What could be improved:**

@@ -26,7 +26,7 @@ To outsource email marketing, list what happens each month, estimate the hours a
 
 Nearly all of the work, and none of the knowing.
 
-A good writer can make your Saturday session sound like the best part of anybody's week. Only you know that it's canceled on the 14th. That's how it divides:
+A good writer can make your new reporting feature sound like the best news of anybody's week. Only you know that it isn't on the cheapest plan. That's how it divides:
 
 | Job | Who |
 |---|---|
@@ -39,7 +39,7 @@ A good writer can make your Saturday session sound like the best part of anybody
 | Checking prices, dates and names | You |
 | Saying yes | You |
 
-The three rows with "you" in them are where these arrangements go wrong. The writer asks which day the course starts. You're busy, you'll answer tomorrow. A week later the email still hasn't gone out, and you're paying somebody to wait for you. Decide now who answers those questions, and if it's you, put an hour in the calendar every second week.
+The three rows with "you" in them are where these arrangements go wrong. The writer asks which day the beta opens. You're busy, you'll answer tomorrow. A week later the email still hasn't gone out, and you're paying somebody to wait for you. Decide now who answers those questions, and if it's you, put an hour in the calendar every second week.
 
 Look at the two that only happen once, too. Even if you'd like to write your own newsletters, you could pay somebody for one afternoon to set up the domain and the template, and never call them again.
 
@@ -47,7 +47,7 @@ Look at the two that only happen once, too. Even if you'd like to write your own
 
 There isn't an average we'd trust enough to print here. It depends where the person lives, how long they've been at it and what you're asking for. But you can work out what *your* emails should cost, and that's the number you need when a quote lands.
 
-We'll use a made-up fencing school. (Swords, not garden fences. This will come up again.) It has two coaches and 1,900 people on its list, and it wants four emails a month. Both coaches can write. Neither has, since September.
+As an example, take a small company that makes HR software. It has two founders and 1,900 people on its list, and it wants four emails a month. Both founders can write, and neither has since September.
 
 **Count the hours.** Go through one month and guess at each part.
 
@@ -62,15 +62,15 @@ We'll use a made-up fencing school. (Swords, not garden fences. This will come u
 
 People are often surprised that the writing is less than half. When a quote seems too good, it's normally because the other five hours aren't in it.
 
-**Multiply.** A freelancer who charges $60 an hour would cost the school 9 × $60, so $540 a month.
+**Multiply.** A freelancer who charges $60 an hour would cost the company 9 × $60, so $540 a month.
 
-**Add the start.** There's no template yet, the school would like three welcome emails for new subscribers, and the domain needs setting up. Say that's 6 hours, or $360. The first month comes to $900 and every month after that to $540. Ask for those as two separate numbers. If all you hear is "$900," you might say no to something you'd only pay once.
+**Add the start.** There's no template yet, the company would like three welcome emails for new trial users, and the domain needs setting up. Say that's 6 hours, or $360. The first month comes to $900 and every month after that to $540. Ask for those as two separate numbers. If all you hear is "$900," you might say no to something you'd only pay once.
 
-**Add what isn't on the quote.** The email tool is usually billed separately, and most of them charge by the size of your list. And there are your own two hours, for answering questions and reading drafts. Nobody sends you an invoice for those, but you won't be teaching anyone to fence in them.
+**Add what isn't on the quote.** The email tool is usually billed separately, and most of them charge by the size of your list. And there are your own two hours, for answering questions and reading drafts. Nobody sends you an invoice for those, but you won't be working on the product during them.
 
 ### Use your hours to read a quote
 
-Say the school asks around and gets three prices for its four emails: $180, $540 and $1,080. It looks as if somebody's robbing them, or somebody's terrible. Divide each one by the 9 hours.
+Say the company asks around and gets three prices for its four emails: $180, $540 and $1,080. It looks as if one of them is far too expensive, or one of them is very bad. Divide each one by the 9 hours.
 
 | Quote | A month | An hour | What to ask |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Now they make some sense. At $20 an hour, something has been left out, or the sa
 
 Before you write to anyone, put the other two choices next to it. You could do it yourself, or you could have an AI agent write the drafts and spend your time correcting them.
 
-Both look free. They aren't, because your hour is worth something. Say the coach who'd do it values hers at $45.
+Both look free. They aren't, because your hour is worth something. Say the founder who'd do it values hers at $45.
 
 | | Yourself | A freelancer | An AI agent |
 |---|---|---|---|
@@ -94,9 +94,9 @@ Both look free. They aren't, because your hour is worth something. Say the coach
 | Email tool | Extra | Extra | $59 (Claritia) |
 | **A month** | **$405 and a tool** | **$630 and a tool** | **$194** |
 
-We make Claritia, so be a little suspicious of the last column and put your own hours in. It all hangs on the editing. If fixing a draft takes you as long as writing it would have, there's nothing left of the saving.
+Put your own hours in before you trust the last column, because it all depends on the editing. If fixing a draft takes you as long as writing it would have, there's nothing left of the saving.
 
-Money isn't the only thing in it, though. The freelancer costs the most here and gives the coach the most time back, and a freelancer will call you on a Wednesday and say "I still need that date." Software waits very politely for as long as you like. If you know you're the kind of person who needs the phone call, pay for the phone call.
+Money isn't the only thing in it, though. The freelancer costs the most here and gives the founder the most time back, and a freelancer will call you on a Wednesday and say "I still need that date." Software waits very politely for as long as you like. If you know you need that phone call, a person is worth paying for.
 
 And sometimes the hours don't matter much, because the job needs somebody who's done it before:
 
@@ -113,7 +113,7 @@ If you explain it to three people on the phone, you'll explain it three ways. Th
 
 Hello [Name],
 
-We're a [fencing school] with [1,900] people on our email list, and we'd like help with:
+We're a [company that makes HR software] with [1,900] people on our email list, and we'd like help with:
 
 1. [Four] emails a month. We give you the topics and the facts. You write them, build them and schedule them.
 2. A welcome series of [three] emails, once.
@@ -140,15 +140,15 @@ Putting your hours in the subject line feels like showing your cards. It works i
 
 When the answers come in, work out the hourly rate for each and then put the numbers aside for a minute. Open the two samples.
 
-The question is whether you'd be happy to send that to your own customers with your name at the bottom. You'll know very quickly. If the fencing school gets a sample newsletter about treating a cedar fence before winter, that tells them how closely the brief was read.
+The question is whether you'd be happy to send that to your own customers with your name at the bottom. You'll know very quickly. If you sell HR software to small companies and the sample is a sale email for sneakers, that tells you how closely the brief was read.
 
 Ask who wrote it, particularly at an agency. The lovely person on the call may not be the person who writes. That's normal, but you want to see samples from the one who does.
 
 ## Try It for Two Months
 
-One month isn't a fair test. Everybody's first drafts are off, because they don't know yet that you'd never say "unleash your inner musketeer."
+One month isn't a fair test. Everybody's first drafts are off, because they don't know yet that you'd never say "supercharge your people operations."
 
-Keep one shared document of corrections, with the reason next to each. "We say *beginners*, never *novices*, because novices sounds like a convent." Then in the second month, look at whether you're still making the same ones. If they've stopped, you've found your person. If you're explaining the musketeer thing again, you've found that out after eight weeks and not after a year.
+Keep one shared document of corrections, with the reason next to each. "We say *people*, never *human resources*, because our customers do." Then in the second month, look at whether you're still making the same ones. If they've stopped, you've found your person. If you're explaining the same word again, you've found that out after eight weeks and not after a year.
 
 ## Keep the Keys
 
@@ -164,7 +164,7 @@ If the freelancer opened the email account in their own name, they've also got y
 - The final yes, from one named person.
 :::
 
-Check the domain today, before you've hired anyone. In a lot of small businesses it's registered to whoever built the website, and he moved to Portugal in 2021. The freelancer can't finish the very first job without it, and tracking someone down takes longer than you'd think.
+Check the domain today, before you've hired anyone. In a lot of small companies it's registered to whoever built the first website, and that person may have left years ago. The freelancer can't finish the very first job without it, and tracking someone down takes longer than you'd think.
 
 Then there's the law. In the US, [the CAN-SPAM rules](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) ask for an honest sender and subject line, a postal address, a working unsubscribe link, and unsubscribes dealt with within 10 business days. Ask your lawyer who's responsible when somebody else presses send for you, and put it in the contract.
 
@@ -172,21 +172,21 @@ Then there's the law. In the US, [the CAN-SPAM rules](https://www.ftc.gov/busine
 
 You may have come across this one, because it has a fixed price, which is refreshing after all of the above. [AWeber's Done For You plan](https://www.aweber.com/pricing.htm) is an email tool with some setup work included. Their team makes you a template, a sign-up form, a welcome series and one or two landing pages (the page gives both numbers). It takes 7 days, and you get 30 days of edits.
 
-When we read the page on December 22, 2026, the setup was $79 on sale, normally $599, with no end date for the sale. After that it's $20 a month, billed yearly, for up to 500 subscribers. The fencing school has 1,900, so it would have to ask what it'd pay.
+When we read the page on December 22, 2026, the setup was $79 on sale, normally $599, with no end date for the sale. After that it's $20 a month, billed yearly, for up to 500 subscribers. The company in our example has 1,900, so it would have to ask what it'd pay.
 
 It covers the six hours at the start and none of the nine that come back every month. If you're happy to write and only want someone to get you going, it's a good deal at the sale price. If writing is the thing you never get to, you'll have a beautiful template and still no newsletter.
 
 ## If You'd Like to Try the AI Way First
 
-[Claritia](/solutions/small-business) is our own AI marketing platform. You tell it what the month is about, and it plans the dates, writes the emails and designs them in your colors. Here's where the 3 hours in our table come from, for the school's four emails in April:
+[Claritia](/solutions/small-business) is an AI marketing platform. You tell it what the month is about, and it plans the dates, writes the emails and designs them in your colors. Here's where the 3 hours in our table come from, for the HR software company's four emails in April:
 
-1. **Say what's happening (40 minutes).** "Four emails in April. One on what to wear to a first lesson, one on our new Saturday hours, one reader question, and one about the beginners' course that starts on the 20th." Then the facts: prices, times, what's included.
-2. **Fix the drafts (90 minutes).** Correct the details, and get the other coach to read the bit about footwork.
+1. **Say what's happening (40 minutes).** "Four emails in April. One on what to prepare for a new hire's first day, one on our new time-off calendar, one customer question, and one about the webinar on the 20th." Then the facts: prices, dates, which plans it's on.
+2. **Fix the drafts (90 minutes).** Correct the details, and get the other founder to read the part about the new calendar.
 3. **Approve, and answer people (50 minutes).** Each email waits for a yes before its date. Then you reply to whoever writes back.
 
-Half of that is editing, and it's the half you'll want to skip, because the drafts read well. Don't. Suppose the coach forgets to mention when Saturday ends. The draft might say "9 to 5," in the same confident voice as everything else, and somebody drives across town with two children and arrives at three to a locked door. An AI doesn't know what it hasn't been told, so somebody who works there has to read every line.
+Half of that is editing, and it's the half you'll want to skip, because the drafts read well. Don't. Suppose the founder forgets to mention that the time-off calendar is only on the bigger plan. The draft might say "available to everyone," in the same confident voice as everything else, and customers on the small plan go looking for it and write to support. An AI doesn't know what it hasn't been told, so somebody who works there has to read every line.
 
-That's also why nothing leaves until an owner approves it. This is the card you'd see, here for a coffee company:
+That's also why nothing leaves until an owner approves it. This is the card you'd see:
 
 ![Claritia asking for approval, with the subject, the audience and the send time on one card](/assets/blog/ui/ui-ai-approval.webp)
 

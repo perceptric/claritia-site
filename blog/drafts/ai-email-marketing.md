@@ -6,11 +6,11 @@ kind: email
 date: 2027-05-10
 ---
 
-Ask an AI to write an email about your campground and it'll mention the hot showers.
+Ask an AI to write an email about your invoicing app and it'll mention the round-the-clock support.
 
-Do you have hot showers? It doesn't know. It has read a great many emails about campgrounds, and they tend to have hot showers in them. So in they go, right between the stars and the crackling fire, and it all reads beautifully.
+Do you have round-the-clock support? It doesn't know. It has read a great many emails about software, and they tend to have round-the-clock support in them. So in it goes, right between the powerful features and the peace of mind, and it all reads beautifully.
 
-That's most of what you need to know about AI email marketing. It writes well and quickly, and it has never been to your business. If you tell it enough before it starts and check it properly when it's done, it can take most of the typing off you. If you don't, you'll be explaining to a family of five why the showers are cold.
+That's most of what you need to know about AI email marketing. It writes well and quickly, and it has never used your product. If you tell it enough before it starts and check it properly when it's done, it can take most of the typing off you. If you don't, you'll be explaining to a customer why nobody answered the chat at 2 a.m.
 
 This guide covers which jobs to give it, how to write a prompt that leaves nothing to guess, what to check before you press send, and which email tools have AI in them and on what plan.
 
@@ -32,7 +32,7 @@ A weak subject line costs you nothing, because you pick another one. A price tha
 | Planning a series of emails | Yes, then edit | It knows the usual order, and you know your customers |
 | Choosing who gets it | Yes, then check | Describe the group, then open it and look at ten people |
 | Explaining your results | Carefully | Compare every number with the report |
-| Prices, dates, what's in stock | No | It only knows what you've told it |
+| Prices, dates, what's in each plan | No | It only knows what you've told it |
 | Customer quotes and stories | No | It'll make up a lovely one |
 | Apologies and bad news | No | People can tell, and they mind |
 
@@ -40,33 +40,33 @@ If you've never done this before, start with number three. Take an email you've 
 
 ## What Goes Wrong in an AI Email
 
-Let's stay with the campground. It's one we made up: 40 pitches and 6 cabins by a lake, run by a couple and their daughter. The daughter does the emails. On a busy morning she types "write an email about our cabins being open for summer," and gets this:
+Let's stay with the invoicing app. It's one we made up, from a company of three people who sell to freelancers and small agencies. The marketer does the emails. On a busy morning she types "write an email about our recurring invoices being out this summer," and gets this:
 
 :::email
-from: Your campground
-subject: Re: your summer booking
+from: Your invoicing app
+subject: Re: your upgrade request
 Dear {{first_name}},
-Escape to nature this summer! Our cozy lakeside cabins, loved by thousands of happy families, have hot showers, fast Wi-Fi and room for everyone, including your dog.
-Book by Friday, June 12 and get free firewood for your whole stay.
-button: Reserve my cabin
+Get paid faster this summer! Our powerful recurring invoices, loved by thousands of happy businesses, come with round-the-clock support, instant payouts and every currency, including yours.
+Upgrade by Friday, June 12 and get free setup for your whole team.
+button: Upgrade my plan
 :::
 
-It's a perfectly good email. Read it quickly and you'd send it. Now read it as the person who has to clean those cabins:
+It's a perfectly good email. Read it quickly and you'd send it. Now read it as the person who has to answer the support tickets:
 
 | What it says | What's wrong |
 |---|---|
-| "Re: your summer booking" | Nobody booked anything. It pretends to be a reply, and US law says a subject line has to be honest |
+| "Re: your upgrade request" | Nobody asked for an upgrade. It pretends to be a reply, and US law says a subject line has to be honest |
 | "Dear {{first_name}}" | People with no name on the list see a gap, or the code itself |
-| "Thousands of happy families" | It made that up |
-| Cabins that "have hot showers" | The showers are in a block, two minutes' walk away |
-| "Fast Wi-Fi" | There's Wi-Fi at the reception desk, on a good day |
-| "Including your dog" | Dogs can stay on the pitches. They can't stay in the cabins |
+| "Thousands of happy businesses" | It made that up |
+| "Round-the-clock support" | Support answers by email, on weekdays |
+| "Instant payouts" | A payout takes two working days |
+| "Every currency, including yours" | Recurring invoices work in US dollars and euros. Pounds aren't ready yet |
 | "Friday, June 12" | June 12, 2027 is a Saturday |
-| "Free firewood" | Firewood is $8 a bundle |
+| "Free setup" | Help with the setup costs $80 |
 
 The first two are easy to spot, because they look odd. The other six don't look like anything. A sentence the AI invented sounds exactly like a sentence that's true, and nothing on the page tells you which is which.
 
-They all have the same cause, too. Her request didn't mention the showers, the dogs or a deadline. Emails like this usually have those things, so the AI put them in. It wasn't being careless. It was filling a gap, and she left the gap.
+They all have the same cause, too. Her request didn't mention support, currencies or a deadline. Emails like this usually have those things, so the AI put them in. It wasn't being careless. It was filling a gap, and she left the gap.
 
 ## How to Write a Prompt for a Marketing Email
 
@@ -79,7 +79,7 @@ Here's that conversation as a prompt:
 :::copy A prompt for one marketing email
 Write one marketing email.
 
-**Who gets it:** [for example, people who stayed with us last summer]
+**Who gets it:** [for example, customers who tried the beta last summer]
 **The one thing they should know:** [your news]
 **Facts you can use:** [prices, dates, what's included, what isn't, the deadline]
 **The button says:** [a few words]
@@ -90,42 +90,42 @@ Use only the facts above. If something is missing, ask me before you write.
 Then suggest five subject lines that say what's in the email.
 :::
 
-"What isn't included" is the line people skip, and it's the one that keeps the dog out of the cabin.
+"What isn't included" is the line people skip, and it's the one that stops a customer in London from upgrading to bill in pounds.
 
-The last bit matters even more. However careful you are, you'll forget something. Without that sentence the AI fills in the hole. With it, you get a question back. It might ask the campground what happens if the lake's too cold to swim in, and that's a thing worth having an answer to.
+The last bit matters even more. However careful you are, you'll forget something. Without that sentence the AI fills in the hole. With it, you get a question back. It might ask what happens to a recurring invoice when the customer's card has expired, and that's a thing worth having an answer to.
 
-Here's what the daughter could get when she fills it in:
+Here's what the marketer could get when she fills it in:
 
-:::copy The campground's email, with real facts in it
-**Subject:** The cabins open on June 18
+:::copy The invoicing app's email, with real facts in it
+**Subject:** Recurring invoices open on June 18
 
 Hi [First name],
 
-The six cabins by the lake are open again from Friday, June 18. We've put in new mattresses, which everyone who slept on the old ones will be glad to hear.
+You'll have recurring invoices in your account from Friday, June 18. Write an invoice once, pick a day of the month, and it goes out by itself. We've also made the app ask "are you sure?" before the first one, which everyone who has ever billed the wrong client will be glad to hear.
 
-A cabin sleeps four and costs $95 a night. Bring your own sheets. There's a stove, a porch and no Wi-Fi, and the shower block is a two-minute walk away.
+They're part of the Plus plan, at $29 a month. Support answers by email on weekdays, and payouts still take two working days.
 
-Dogs are welcome on the pitches, but not in the cabins.
+You can bill in US dollars and euros, but not in pounds yet.
 
-We open bookings to everyone on Monday. Until then they're just for people who've stayed with us before.
+We open them to everyone on Monday. Until then they're just for people who helped us test.
 
-**[Choose your dates]**
+**[Set up your first one]**
 
-See you by the water,
+Thanks for testing,
 [Your name]
 :::
 
-There isn't a single beautiful phrase in it. But you know what it costs, what to pack and why you should book this weekend, and the line about the mattresses could only have come from somebody who was there. The AI put it in order. She supplied everything that's good about it.
+There isn't a single beautiful phrase in it. But you know what it costs, what it can't do yet and when you get it, and the line about billing the wrong client could only have come from somebody who works there. The AI put it in order. She supplied everything that's good about it.
 
 ### Make the Second One Easier
 
 Keep the prompt. Next time you only change the facts.
 
-Two things will improve it more than any clever wording. The first is pasting in two emails you wrote yourself. "Warm but professional" could be anybody, and two real emails show how you say hello and how long you go on. The second is your list of banned words. Whenever you find yourself deleting "nestled" again, add it.
+Two things will improve it more than any clever wording. The first is pasting in two emails you wrote yourself. "Warm but professional" could be anybody, and two real emails show how you say hello and how long you go on. The second is your list of banned words. Whenever you find yourself deleting "powerful" again, add it.
 
 ## How to Check an AI Email Before You Send It
 
-Everybody starts with the sentences, because that's the enjoyable part. You swap a word, you move a comma, and by the end you're rather fond of a paragraph about free firewood.
+Everybody starts with the sentences, because that's the enjoyable part. You swap a word, you move a comma, and by the end you're rather fond of a paragraph about free setup.
 
 So check what's true first, and fix the wording of whatever survives. Allow ten minutes the first time.
 
@@ -154,15 +154,15 @@ By the third time you read a draft, you've stopped seeing it. This helps. Paste 
 List every fact, number, date, promise and claim in this email. Next to each one, write "you told me" or "I added this."
 :::
 
-For another draft of the cabin email, the answer might be:
+For another draft of the recurring invoices email, the answer might be:
 
 :::board
 title: What's in the draft, and where it came from
 columns: Claim | Source | What to do
-$95 a night | You told me | +Keep
+$29 a month | You told me | +Keep
 Open from Friday, June 18 | You told me | +Keep
-Our most peaceful spot | I added this | -Take out
-Free cancellation | I added this | -Take out
+Our most requested feature | I added this | -Take out
+Refunds within 30 days | I added this | -Take out
 :::
 
 Look at the last one. In the email, it would have been four words near the bottom. In a list, you can't miss it.
@@ -179,18 +179,18 @@ To compare the clicks fairly, send your version to half of a group and the AI's 
 
 ![An A/B test in Claritia comparing the clicks on two subject lines](/assets/blog/ui/ui-email-ab-test.webp)
 
-The campground's month could look like this, with 200 people in each half:
+The invoicing company's month could look like this, with 200 people in each half:
 
 | Email | Clicks, written by her | Clicks, written with AI | Time saved |
 |---|---|---|---|
-| Cabins are open | 21 of 200 | 17 of 200 | 40 minutes |
-| Midweek offer | 11 of 200 | 15 of 200 | 25 minutes |
-| Stargazing night | 24 of 200 | 25 of 200 | 30 minutes |
+| Recurring invoices are open | 21 of 200 | 17 of 200 | 40 minutes |
+| Offer on yearly plans | 11 of 200 | 15 of 200 | 25 minutes |
+| Webinar on late payments | 24 of 200 | 25 of 200 | 30 minutes |
 | **Total** | **56 of 600** | **57 of 600** | **95 minutes** |
 
 These numbers are made up, but it's a common sort of result to have to think about. She won one, the AI won one, and one was nearly even. A single click between them after 1,200 emails tells you nothing about who writes better. The 95 minutes does tell you something. She got an hour and a half back and it didn't cost her any clicks.
 
-There's one thing the clicks won't show, which is how many people write back. If you used to get a few "see you in July!" replies and they've stopped, your emails have probably gone a bit smooth. Put the mattresses back in.
+There's one thing the clicks won't show, which is how many people write back. If you used to get a few "finally, thank you!" replies and they've stopped, your emails have probably gone a bit smooth. Put a detail like the wrong client back in.
 
 ## Which Email Tools Have AI?
 
@@ -213,21 +213,21 @@ So if your tool has AI already, stay put and use it. For a plain newsletter on a
 
 ## How AI Email Works in Claritia
 
-[Claritia](/platform/ai) is our own product, so here's what it does and what it doesn't.
+Here's what [Claritia](/platform/ai) does and what it doesn't.
 
 It reads your website first and keeps notes on how you sound, who you write to and what your colors are. You can open those notes and correct them. That's the "how we sound" part of the prompt, and you only do it once:
 
 ![Claritia's notes page, listing how a brand sounds, who it writes for and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
 
-Then you type your news, with the facts in it, and it writes the email. You can change the draft yourself or ask for changes. When it's ready, a card shows the subject, how many people will get it and when, and an owner has to say yes. Until then it isn't sent. We built that in because of the firewood.
+Then you type your news, with the facts in it, and it writes the email. You can change the draft yourself or ask for changes. When it's ready, a card shows the subject, how many people will get it and when, and an owner has to say yes. Until then it isn't sent. That's the moment to catch something like the free setup.
 
-It can still make mistakes. Claritia doesn't know if your cabins allow dogs unless your website says so, and you need the checklist with it as much as with anything else. The Free plan stops at 500 emails and 100 AI credits a month, and the next one up is Growth. If you send one newsletter a month and ChatGPT does the job, keep your $59.
+It can still make mistakes. Claritia doesn't know which currencies your product supports unless your website says so, and you need the checklist with it as much as with anything else. The Free plan stops at 500 emails and 100 AI credits a month, and the next one up is Growth. If you send one newsletter a month and ChatGPT does the job, keep your $59.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next bit of news into an email, and read it through with the checklist before you say yes.
 
 ## Conclusion
 
-Let the AI do the part you've been putting off, which is turning five notes on the back of an envelope into something with a beginning and an end. Give it every fact, including the disappointing ones, and don't let anything out that you couldn't say to a customer at the front desk.
+Let the AI do the part you've been putting off, which is turning five notes on the back of an envelope into something with a beginning and an end. Give it every fact, including the disappointing ones, and don't let anything out that you couldn't say to a customer on a call.
 
 Your welcome email is a good first one to try. It goes to everybody who signs up and hardly ever changes, so you check it once and it works for months. We've collected some [welcome emails](/blog/welcome-email) you can start from.
 
@@ -247,7 +247,7 @@ Not because an AI wrote them. Inbox providers look mostly at who's sending, how 
 
 ### Is it safe to give an AI tool my customer list?
 
-Read its data terms first, and give it less than you think it needs. "People who stayed twice last year" is plenty to write a good email. It doesn't need their names.
+Read its data terms first, and give it less than you think it needs. "Customers who upgraded last year" is plenty to write a good email. It doesn't need their names.
 
 ### Can AI write in my brand's voice?
 

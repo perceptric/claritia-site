@@ -6,30 +6,30 @@ kind: campaign
 date: 2027-09-19
 ---
 
-Gwen fixes furnaces. Last Tuesday she sent a customer this text:
+A customer of a small backup company got a worrying report last Tuesday. She wrote to support, and the founder answered:
 
-> Good news, it's the thermostat, not the furnace. That's the cheap one. I can come Thursday at 8. You're welcome to stay in your robe.
+> Good news, it's the report that's broken, not your backup. That's the easy one. I'll have it fixed by Thursday at 8. You don't need to do anything.
 
-And this is the first line of her website:
+And this is the first line of the company's website:
 
-> At Ridgeline Heating Solutions, we are committed to delivering best-in-class comfort solutions tailored to your unique needs.
+> At Ridgeline Data Solutions, we are committed to delivering best-in-class data protection solutions tailored to your unique needs.
 
-Which of the two would you call when your house is cold?
+Which of the two would you trust with your files?
 
-Gwen's made up, but nearly every small business has these two people in it. One writes to customers all day and is warm, quick and sometimes funny. The other one comes out when it's time to write something "for the website," and puts on a tie.
+The company's made up, but nearly every small business writes in both of these voices. One is for customers, all day long, and it's warm, quick and sometimes funny. The other one comes out when it's time to write something "for the website," and puts on a tie.
 
 Your brand voice is the first one. You don't have to invent it, and you don't need a workshop with sticky notes. You've been writing in it for years, and nobody has collected it yet. This guide shows you how to do that in an afternoon, what to do with it afterward, and what it looks like in seven kinds of message.
 
 ## What Is a Brand Voice?
 
-A brand voice is how your business sounds in writing. It's the words you choose, how long your sentences are, how formal you are, and whether you'd ever make a joke. When it's consistent, a customer can read an email from you, then a post, then the sign on your door, and feel that it's the same people.
+A brand voice is how your business sounds in writing. It's the words you choose, how long your sentences are, how formal you are, and whether you'd ever make a joke. When it's consistent, a customer can read an email from you, then a post, then an error message in your app, and feel that it's the same people.
 
 It gets mixed up with two other things:
 
 - **Tone** is your mood in a particular moment. Your voice stays the same, but you'd tell someone about a sale differently from how you'd tell them their order is lost. Mailchimp, whose [writing guide](https://styleguide.mailchimp.com/voice-and-tone/) is public, puts it just that way: one voice, and a tone that changes.
 - **Branding** is everything else people see, such as your logo and your colors. Those get a lot of attention. The words often get whatever's left at the end of the day.
 
-Does it matter for a small business? We think it does, for a plain reason. Most of your competitors sound like Gwen's website. They're all committed, all passionate, all tailored to your needs. If you sound like a person, you're easy to tell apart, and it doesn't cost anything.
+Does it matter for a small business? We think it does, for a plain reason. Most of your competitors sound like that website. They're all committed, all passionate, all tailored to your needs. If you sound like a person, you're easy to tell apart, and it doesn't cost anything.
 
 ## Step 1: Collect Ten Things You Wrote Without Trying
 
@@ -37,12 +37,12 @@ You're looking for writing that you did quickly, to one person, about something 
 
 Copy ten of these into one document:
 
-- Texts to customers about when you're coming, or what you found
+- Messages to customers about when something will be fixed, or what you found
 - Replies to questions in your inbox, especially the ones you wrote fast
 - An answer to a complaint that ended well
 - Replies to reviews and comments
 - A message that a customer forwarded or said thank you for
-- Notes you've left on an invoice, a parcel or a counter
+- Notes you've left on an invoice, in a changelog or in a support ticket
 - The way you explained your job to somebody at a party (write it down as you'd say it)
 
 Leave out your website, your brochure and anything a designer has touched. Also leave out anything that AI wrote for you. It'll be tidy, and it won't be you.
@@ -53,26 +53,26 @@ Leave out your website, your brochure and anything a designer has touched. Also 
 
 ## Step 2: Underline the Lines Nobody Else Would Write
 
-Read all ten in one sitting. Underline any line that sounds like you and couldn't have come from another company in your trade. Then look at what the underlined ones have in common.
+Read all ten in one sitting. Underline any line that sounds like you and couldn't have come from one of your competitors. Then look at what the underlined ones have in common.
 
-These are five of Gwen's:
+These are five from the founder of the backup company:
 
 | What she wrote | What you can hear in it |
 |---|---|
-| "It's the thermostat, not the furnace. That's the cheap one." | She gives the answer first, and then says what it means for you |
-| "You don't need a new one. It's ugly, but it's got five years in it." | She'll talk herself out of a sale |
-| "I'll be there between 8 and 9. If it's 9:05 you may start being cross." | Exact times, and she jokes about herself |
-| "I don't know yet. I'll know when I've got the back off." | She says when she isn't sure |
-| "Turn the dial to 62, go to bed, and call me if it's still doing it at 7." | Short orders, in the right order. Kind, though |
+| "It's the report, not the backup. That's the easy one." | She gives the answer first, and then says what it means for you |
+| "You don't need the bigger plan. You're using a third of this one." | She'll talk herself out of a sale |
+| "I'll write again between 8 and 9. If it's 9:05 you may start being cross." | Exact times, and she jokes about herself |
+| "I don't know yet. I'll know when I've read the log." | She says when she isn't sure |
+| "Plug the laptop in, go to bed, and write to me if it still says 'stuck' at 7." | Short orders, in the right order. Kind, though |
 
 Look for the same things in yours:
 
 - Do you give the answer first, or lead up to it?
 - Are your sentences short or long?
-- Do you use the trade words, or translate them?
+- Do you use the technical words, or translate them?
 - When you joke, who's the joke about?
 - How do you say no? How do you say sorry?
-- What do you call the people you work for? Customers, clients, guests, folks?
+- What do you call the people you work for? Customers, clients, users, members?
 
 You may be surprised. People who think they're "professional and friendly" find out that they're blunt and very funny. People who think they're funny find out that they're reassuring. Go with what's on the page.
 
@@ -80,16 +80,16 @@ You may be surprised. People who think they're "professional and friendly" find 
 
 Now give it words. The trouble with words like "friendly" is that everybody uses them, and nobody could write a sentence from them. So write each one as a pair: what you are, and how far you'd go. Then put a real line next to it as proof.
 
-Gwen's came out like this:
+For the backup company, it came out like this:
 
 | We're | But we're not | For example |
 |---|---|---|
-| Plain | Rude | "It's ugly, but it's got five years in it." |
+| Plain | Rude | "You don't need the bigger plan." |
 | Exact | Fussy | "Between 8 and 9." |
 | Dry | Jokey about your problem | "If it's 9:05 you may start being cross." |
-| Honest about what we don't know | Vague | "I'll know when I've got the back off." |
+| Honest about what we don't know | Vague | "I'll know when I've read the log." |
 
-The middle column does a lot of work. If you tell a new colleague that the company is funny, they'll put a pun in an email about a gas leak. If you tell them the jokes are only ever about the company and never about the customer's trouble, they'll be all right.
+The middle column does a lot of work. If you tell a new colleague that the company is funny, they'll put a pun in an email about lost files. If you tell them the jokes are only ever about the company and never about the customer's trouble, they'll be all right.
 
 If you've got more than four, you've got too many to remember. If you can't find a real line to prove one of them, it's what you'd *like* to sound like. Cross it out, or start doing it.
 
@@ -100,13 +100,13 @@ Go through your ten messages again, and then through your website. On the left g
 | Say | Don't say |
 |---|---|
 | Fix | Provide a solution |
-| Your house is cold | Heating issue |
-| $180, including the part | Competitive pricing |
-| I'll call you | A member of our team will be in touch |
-| It'll be loud for an hour | Minimal disruption |
+| Your files are safe | Data integrity is maintained |
+| $18 a month for five computers | Competitive pricing |
+| I'll write to you | A member of our team will be in touch |
+| It'll be slow for an hour | Minimal disruption |
 | Sorry | We apologize for any inconvenience |
 
-Ten on each side is enough. Add spelling and small habits if they matter to you, such as "we write *furnace*, never *unit*" or "we use first names."
+Ten on each side is enough. Add spelling and small habits if they matter to you, such as "we write *files*, never *assets*" or "we use first names."
 
 It's the most useful part of the whole job, by the way. People forget adjectives. They remember that nobody here says "solution."
 
@@ -114,39 +114,39 @@ It's the most useful part of the whole job, by the way. People forget adjectives
 
 So what does it look like when you use it? Here are seven messages from seven made-up businesses. In each, the first version is how companies tend to write, and the second is the same message in that company's own voice. They all sound different from one another, which is the idea.
 
-### 1. The first line of a website (a furnace repairer: plain and exact)
+### 1. The first line of a website (a backup company: plain and exact)
 
-**Before:** *At Ridgeline Heating Solutions, we are committed to delivering best-in-class comfort solutions tailored to your unique needs.*
+**Before:** *At Ridgeline Data Solutions, we are committed to delivering best-in-class data protection solutions tailored to your unique needs.*
 
-**After:** *Is your house cold? Call before noon and we'll usually be there the same day. We'll tell you what's wrong and what it costs before we pick up a tool.*
+**After:** *One day your laptop won't start. If it's backed up here, you'll have your files on another one the same afternoon. Try it with a single folder today and time it, before you pay us anything.*
 
-The first one is about the company. The second starts with the reader standing in a cold kitchen, and there's a promise in it that she could check.
+The first one is about the company. The second starts with the reader looking at a dead laptop, and there's a promise in it that she could check.
 
-### 2. A price increase (a violin teacher: warm, a little formal)
+### 2. A price increase (a one-person invoicing app: warm, a little formal)
 
 **Before:** *Due to rising operational costs, we regret to inform you that our rates will be adjusted effective January 1.*
 
-**After:** *From January 1, a lesson will cost $48 instead of $44. I haven't changed the price in three years, and my rent has changed twice. If that makes things difficult, please talk to me before you decide anything. I would much rather find a way than lose a student.*
+**After:** *From January 1, the app will cost $48 a year instead of $44. I haven't changed the price in three years, and my hosting bill has changed twice. If that makes things difficult, please write to me before you decide anything. I would much rather find a way than lose a customer.*
 
 Nobody "adjusts" a price downward, so people spot that word at once. She says the number first, gives one true reason, and leaves the door open.
 
-### 3. An order that's late (a hot sauce company: loud and cheerful, but not now)
+### 3. An order that's late (a keyboard maker: loud and cheerful, but not now)
 
 **Before:** *We apologize for any inconvenience caused by the delay to your order. Your satisfaction is important to us.*
 
-**After:** *Your order's late, and it's our fault. We ran out of the small bottles and didn't notice until Monday. It ships tomorrow, and there's an extra bottle in the box. If you needed it for this weekend, reply and we'll sort something out.*
+**After:** *Your order's late, and it's our fault. We ran out of the short cables and didn't notice until Monday. It ships tomorrow, and there's a spare set of keycaps in the box. If you needed it for this weekend, reply and we'll sort something out.*
 
 This company normally uses three exclamation points and calls people "friends." In this email it doesn't. The voice is still there in the short sentences and the "sort something out," but the volume's down.
 
-### 4. A post on Instagram (a yoga studio: gentle, no mysticism)
+### 4. A post on Instagram (a meditation app: gentle, no mysticism)
 
-**Before:** *Elevate your practice and embark on a journey of mindful transformation. New classes now available!*
+**Before:** *Elevate your practice and embark on a journey of mindful transformation. New sessions now available!*
 
-**After:** *There's a new class on Tuesdays at 7. It's slow, there's a lot of lying down, and nobody will correct your breathing. Bring socks.*
+**After:** *There's a new session for Sunday nights. It's ten minutes long, most of it is quiet, and nobody will correct your breathing. Headphones help.*
 
 You can decide whether you'd like it after the second one. After the first, you only know there's something available.
 
-### 5. A reminder about an unpaid invoice (a graphic designer: direct, friendly)
+### 5. A reminder about an unpaid invoice (a translation platform: direct, friendly)
 
 **Before:** *This is a courtesy reminder that your account is past due. Please remit payment at your earliest convenience to avoid further action.*
 
@@ -154,21 +154,21 @@ You can decide whether you'd like it after the second one. After the first, you 
 
 It's friendlier and also firmer. "At your earliest convenience" could be next spring. "Could you check?" is something Paul can do in the next five minutes.
 
-### 6. A job ad (a bakery: busy, fond of people)
+### 6. A job ad (a hosting company: busy, fond of people)
 
 **Before:** *We are seeking a dynamic, self-motivated team player to join our fast-paced environment.*
 
-**After:** *We need somebody from 4 to 11 in the morning, Wednesday to Sunday. It's hot, it's early and we sing. You don't have to be able to bake. You do have to be nice at 4 in the morning, which is harder.*
+**After:** *We need somebody on support from 4 to 11 in the morning, Wednesday to Sunday. It's early, it's busy and we sing on calls. You don't have to know anything about servers yet. You do have to be nice at 4 in the morning, which is harder.*
 
-"Fast-paced environment" is what people write when they mean it's stressful. The bakery just tells you the hours, and the right person is already smiling.
+"Fast-paced environment" is what people write when they mean it's stressful. The hosting company just tells you the hours, and the right person is already smiling.
 
-### 7. A reply to a bad review (a hotel: courteous, a bit old-fashioned)
+### 7. A reply to a bad review (a video meeting app: courteous, a bit old-fashioned)
 
 **Before:** *Thank you for your feedback. We strive for excellence and take all comments seriously.*
 
-**After:** *You're right about the noise, Ms. Farrow, and I'm sorry. The ice machine is directly behind that wall. We've since moved it to the ground floor, which we should have done years ago. If you ever give us another try, please ask for me and I'll find you a room at the back.*
+**After:** *You're right about the echo, Ms. Farrow, and I'm sorry. The app was picking up your speakers as well as your voice. We've since fixed that, which we should have done years ago. If you ever give us another try, please ask for me and I'll set up the first call with you.*
 
-She may not come back. Everyone else who reads the review will know that the ice machine has moved.
+She may not come back. Everyone else who reads the review will know that the echo is gone.
 
 ## Step 5: Put It on One Page
 
@@ -201,7 +201,7 @@ The last line matters more than all the others. If somebody new has five minutes
 Don't rewrite everything. You'll be tired by the second page and the tie will creep back on. Do these three, in this order:
 
 1. **The first screen of your website.** Say it the way you'd answer the phone.
-2. **Your automatic messages.** That means the booking confirmation, the "thanks for getting in touch" and the voicemail. Someone switched them on years ago, and they talk to every single customer.
+2. **Your automatic messages.** That means the sign-up confirmation, the "thanks for getting in touch" and the trial reminder. Someone switched them on years ago, and they talk to every single customer.
 3. **Your social media bios.** They're short, so it's an easy win.
 
 Everything else can wait until you'd be changing it anyway. When you write something new, from an ad to a [marketing email](/blog/how-to-write-a-marketing-email), have the page open next to you.
@@ -210,14 +210,14 @@ Everything else can wait until you'd be changing it anyway. When you write somet
 
 Once you've got a voice, it's tempting to turn it up to full all the time. Think about how you'd speak to the same friend at a birthday party and at a hospital. You're the same person in both places, but you wouldn't shout.
 
-This is Gwen in four moments:
+This is the backup company's founder in four moments:
 
 | The moment | What she writes | What changed |
 |---|---|---|
-| A customer says thanks | "That's kind. Tell your neighbor, she's got the same one." | Relaxed, a small joke |
-| The part is delayed | "The part's stuck in Ohio. It'll be Friday, not Wednesday. I'll bring you two heaters tonight." | Facts first, no joke |
-| There's a gas smell | "Go outside now. Call the gas company from the street, then me." | Orders only |
-| She's too expensive for someone | "I understand. If you get another quote, make sure it includes the permit." | Kind, still helpful |
+| A customer says thanks | "That's kind. Tell your accountant, she's got the same laptop." | Relaxed, a small joke |
+| The fix is delayed | "I haven't found it yet. It'll be Friday, not Wednesday. I'll copy your files by hand tonight." | Facts first, no joke |
+| A customer's laptop is stolen | "Change your email password now, from another computer. Then call me." | Orders only |
+| She's too expensive for someone | "I understand. If you pick another one, make sure it lets you test getting a file back." | Kind, still helpful |
 
 You can hear her in all four. She's plain and exact each time, and the jokes only turn up in the first.
 
@@ -235,15 +235,15 @@ Take the format from them and not the voice. The internet has had enough compani
 
 - **Cover the logo.** Print one of your emails and one of a competitor's, with the names cut off. Can a regular customer tell which is yours?
 - **Read it out loud.** If you feel your face changing, the tie is back on. Rewrite that sentence.
-- **Have two people write the same message.** Take something simple, like "we're closed on Monday." If the two versions sound like colleagues, your page works. If they sound like strangers, add an example.
+- **Have two people write the same message.** Take something simple, like "support is closed on Monday." If the two versions sound like colleagues, your page works. If they sound like strangers, add an example.
 
 ## Keeping Your Voice When AI Writes the First Draft
 
-An AI tool will write in the average voice of everything it has read, and that's very close to Gwen's website. If you say "make it friendly," you'll get the average of friendly.
+An AI tool will write in the average voice of everything it has read, and that's very close to the website at the top of this page. If you say "make it friendly," you'll get the average of friendly.
 
 What helps is to give it your page and the three whole messages. Then ask for a draft and correct it as you'd correct a new colleague, by saying what's wrong: "we don't say *solution*," "give the answer first," "no joke in this one." Our [guide to using ChatGPT for marketing](/blog/chatgpt-for-marketing) goes into this.
 
-In [Claritia](/platform/ai), which is our own product, this is built in to some extent. It reads your website and saves what it learns about how you sound as a note, and it uses that note for emails, posts and forms. You can open the note and change it.
+In [Claritia](/platform/ai), this is built in to some extent. It reads your website and saves what it learns about how you sound as a note, and it uses that note for emails, posts and forms. You can open the note and change it.
 
 Do that on the first day, please. If your website is the one with the tie on, that's the voice it'll learn. Paste your page over it. It still won't know what you're like at 9:05 with a customer waiting, so read each draft before you approve it. Nothing goes out until you do. There's a small Free plan, paid plans cost from [$59 a month](/pricing), and you don't need it for anything in this guide.
 
@@ -251,7 +251,7 @@ Do that on the first day, please. If your website is the one with the tie on, th
 
 ## Conclusion
 
-You've already got a voice, and customers already like it. They hear it on the phone, in your texts and across the counter. They just lose it when they get to your website.
+You've already got a voice, and customers already like it. They hear it on calls, in your chat replies and in your support emails. They just lose it when they get to your website.
 
 So tonight, open the last message you sent a customer. Put it next to the first line of your home page. If you'd rather hear from the person who sent the message, you know who should write the home page.
 
@@ -259,7 +259,7 @@ So tonight, open the last message you sent a customer. Put it next to the first 
 
 ### What is an example of a brand voice?
 
-"Plain, exact and a bit dry" is one. In a text it sounds like, "It's the thermostat, not the furnace. That's the cheap one." The words that describe a voice only make sense next to a sentence that shows it, so always write down both.
+"Plain, exact and a bit dry" is one. In a support email it sounds like, "It's the report, not the backup. That's the easy one." The words that describe a voice only make sense next to a sentence that shows it, so always write down both.
 
 ### What's the difference between brand voice and tone?
 

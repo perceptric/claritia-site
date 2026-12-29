@@ -55,11 +55,11 @@ Prices and ratings come from the App Store and each company's own pages, read be
 
 [Claritia](/integrations/shopify) is an AI marketing platform that connects to your Shopify store. It has its own website and login, so you won't be working inside the Shopify admin.
 
-Say you run a kite shop and a new kite has just arrived. You type "our new two-line kite is here, beginners can fly it, $48," and Claritia drafts the newsletter, an Instagram post, a Facebook post and a sign-up form for a free lesson. You edit the drafts and approve them, and they go out on the dates in your calendar.
+Say your store sells smart lights and a new desk lamp has just arrived. You type "our new smart desk lamp is here, it works without a hub, $48," and Claritia drafts the newsletter, an Instagram post, a Facebook post and a sign-up form for a live setup demo. You edit the drafts and approve them, and they go out on the dates in your calendar.
 
-Your store can also start automatic emails. A new customer can get a welcome, an order can be followed by care tips five days later, and a checkout left unfinished for an hour can bring a reminder and then a second one.
+Your store can also start automatic emails. A new customer can get a welcome, an order can be followed by setup tips five days later, and a checkout left unfinished for an hour can bring a reminder and then a second one.
 
-It can't tell that someone has looked at the same kite three times without buying. Klaviyo and Omnisend both can, so if those browsing emails are what you're after, choose between those two.
+It can't tell that someone has looked at the same lamp three times without buying. Klaviyo and Omnisend both can, so if those browsing emails are what you're after, choose between those two.
 
 #### Claritia pros and cons
 
@@ -134,7 +134,7 @@ You pay by the email, on top of your normal Shopify plan:
 
 [Klaviyo](https://www.klaviyo.com/) is an email, text and WhatsApp tool built around customer data. It sees each order, each cart and each page a known customer looks at, and you can use any of that to decide who gets an email.
 
-For example, you could write to people who bought a beginner's kite last summer and haven't ordered since. You could also use its estimate of what each customer is likely to spend in the future. No other app in this guide goes that deep.
+For example, you could write to people who bought a smart lighting starter kit last summer and haven't ordered since. You could also use its estimate of what each customer is likely to spend in the future. No other app in this guide goes that deep.
 
 All of this needs somebody's attention, though. A store with a person who can spend a day a week on email will get a lot from Klaviyo. An owner who also packs the orders and answers the phone may end up paying $60 a month for what is really a newsletter.
 
@@ -289,7 +289,7 @@ There's no annual contract on either [plan](https://www.privy.com/pricing):
 
 [Mailchimp](https://apps.shopify.com/mailchimp) is a general email marketing tool with a Shopify app. It isn't made for stores in particular, and that's a plus if the store is only one part of what you do.
 
-Imagine you sold at craft fairs for six years and wrote to your customers from Mailchimp, and then you opened an online store. You can connect the two, and orders will appear next to the names you already have. Nobody has to be imported, and your old newsletters stay where they are.
+Imagine a hardware startup that sold through preorders and trade shows for six years, wrote to those customers from Mailchimp, and then opened an online store. You can connect the two, and orders will appear next to the names you already have. Nobody has to be imported, and your old newsletters stay where they are.
 
 The editor is easy, and plenty of people have used it before, which helps if you hire someone to take over the newsletter. You'll build most of the automations yourself, though, and on the Essentials plan each one stops at four steps.
 
@@ -297,7 +297,7 @@ For a store starting from scratch, it's hard to see a reason to choose it. Stand
 
 #### Mailchimp pros and cons
 
-Mailchimp makes sense if you're already using it and your business does more than sell online, such as events, wholesale or workshops.
+Mailchimp makes sense if you're already using it and your business does more than sell online, such as selling wholesale, exhibiting at trade shows or running a paid app alongside the hardware.
 
 If you don't have an account yet, Omnisend gives a store more for less money. Even if you do have one, archive the people who've unsubscribed before you compare prices, because Mailchimp keeps charging for them until you do.
 
@@ -326,7 +326,7 @@ With 2,000 subscribers you'd pay for the 2,500 step. These are the monthly [pric
 - **Pricing:** $39/month for up to 2,500 people; 14-day trial without a card
 - **What stands out:** one plan with every feature in it
 
-[Drip](https://apps.shopify.com/drip) is an email automation app for online stores, and it's at its best when an automation has several branches. You lay out what should happen: if someone buys a kite, wait eight days, then check whether they've bought string, and send a different email depending on the answer.
+[Drip](https://apps.shopify.com/drip) is an email automation app for online stores, and it's at its best when an automation has several branches. You lay out what should happen: if someone buys a starter kit, wait eight days, then check whether they've bought extra bulbs, and send a different email depending on the answer.
 
 You can have up to 50 of these workflows, and the app includes popups for collecting sign-ups. Emails are unlimited.
 

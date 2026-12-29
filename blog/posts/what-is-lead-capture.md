@@ -4,7 +4,7 @@ description: Lead capture turns website visitors into leads you can follow up wi
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 Lead capture is how a business collects contact details from people who visit its website, usually a name and an email, in exchange for something they want. A visitor who leaves without sharing anything can't be contacted again. One who fills in a short form can.
@@ -34,14 +34,14 @@ Lead capture is the process of collecting contact details from a website visitor
 
 Once you have those details, the visitor is a lead, and you can write to them.
 
-A small kitchen remodeling company will be our example throughout, and its details are illustrative. Dana reads the company's page about cabinets, wonders what a new kitchen would cost, and fills in the "Get a quote" form. This is what the company knows about Dana before and after that form:
+The examples in this guide come from a made-up company that sells an analytics tool for apps. Dana, a product manager, reads its page about funnel reports, wonders what the tool would cost for her team, and fills in the "Get a quote" form. This is what the company knows about Dana before and after that form:
 
 :::board
 title: One visitor, before and after the form
 columns: What you know | Before | After
-Page they read | Cabinets | Cabinets
+Page they read | Funnel reports | Funnel reports
 Name | -Unknown | +Dana Reyes
-Project | -Unknown | +Full kitchen
+What they need | -Unknown | +Web and mobile
 Start date | -Unknown | +By spring
 How to reply | -No way to | +By email
 :::
@@ -59,16 +59,16 @@ Before typing anything, most visitors want to know four things:
 - Will someone call me?
 - Why do they need this information?
 
-A good form answers those questions on the page. The remodeling company's form covers the first two in the line under the title, and it doesn't ask for a phone number:
+A good form answers those questions on the page. The analytics company's form covers the first two in the line under the title, and it doesn't ask for a phone number:
 
 :::form
-title: Get a quote for your kitchen
-text: It takes about a minute, and you'll have a first estimate by Thursday.
+title: Get a quote for your team
+text: It takes about a minute, and you'll have a price by Thursday.
 Name | Dana Reyes
 Email | dana@example.com
-What are you planning? | *Full kitchen* / Only cabinets / Not sure yet
-Rough budget | Under $25k / *$25k to $50k* / Over $50k
-When would you like it done? | This winter / *By spring*
+What do you want to track? | *Web and mobile* / Only web / Not sure yet
+Yearly budget | Under $25k / *$25k to $50k* / Over $50k
+When would you like to start? | This winter / *By spring*
 button: Get my quote
 pop: cal | One clear promise | Dana knows when to expect an answer
 :::
@@ -86,7 +86,7 @@ It takes six steps to get from a first visit to a first reply:
 5. **The lead goes somewhere useful.** That might be your CRM, a sales rep, an email list or a Slack channel.
 6. **You follow up.** Ideally this happens right away, while the person still remembers you.
 
-Steps 1 to 3 get most of the attention because they're visible, but leads are easily lost in steps 5 and 6. If the quote form only sends an email to a shared inbox, everything depends on someone opening that inbox in time, and Dana has probably asked two other companies for a quote as well.
+Steps 1 to 3 get most of the attention because they're visible, but leads are easily lost in steps 5 and 6. If the quote form only sends an email to a shared inbox, everything depends on someone opening that inbox in time, and Dana has probably asked two other vendors for a price as well.
 
 Here is the second half of the process when it works:
 
@@ -95,7 +95,7 @@ title: What happens after Dana hits send
 form | Dana sends the form | 9:14 in the evening
 save | The details are saved | With the ad and page
 mail | Dana gets a reply | A minute later
-users | An estimator sees it | At 8 the next morning
+users | A sales rep sees it | At 8 the next morning
 :::
 
 ***Pro tip:** Fill in your own form today with a personal email address. In five minutes you'll know what comes back, how long it takes, and where leads get stuck.*
@@ -111,11 +111,11 @@ There are six common types, and each one fits a different moment in a visit:
 - **Booking pages** show a calendar where people pick a time and leave their details. They suit leads who already want to talk.
 - **Gated content** is a guide, report or template that people get in return for their email.
 
-Start with an embedded form on the page where visitors are closest to a decision. For the remodeling company, that's a quote form on the kitchen page. Add a popup to the blog later, once the first form is working.
+Start with an embedded form on the page where visitors are closest to a decision. For the analytics company, that's a quote form on the pricing page. Add a popup to the blog later, once the first form is working.
 
 ## Examples of lead capture forms
 
-A form is easier to plan when you start from what happens after it. These are six common ones for a small business, with what each usually asks and what the lead gets next:
+A form is easier to plan when you start from what happens after it. These are six common ones for a software company, with what each usually asks and what the lead gets next:
 
 | Form | What it asks | Next step after submit |
 |---|---|---|
@@ -148,16 +148,16 @@ These six practices decide whether a form brings in good leads. You can work thr
 
 Every extra question gives someone another reason to leave. For each one, ask what you would do with the answer this week. If there's no clear use, cut the question or save it for the call.
 
-The remodeling company's next step is a first estimate, so that decides which questions stay:
+The analytics company's next step is a price for Dana's team, so that decides which questions stay:
 
 :::board
 title: Which questions stay on the quote form
 columns: Question | What it's for | Decision
-Name and email | Sending the estimate | +Keep
-Type of project | Choosing the price list | +Keep
-Rough budget | Suggesting materials | +Keep
-Start date | Checking the calendar | +Keep
-Street address | The home visit | ~Ask on the call
+Name and email | Sending the quote | +Keep
+Web, mobile or both | Choosing the plan | +Keep
+Yearly budget | Suggesting add-ons | +Keep
+Start date | Planning the setup | +Keep
+Billing address | The contract | ~Ask on the call
 Fax number | Nothing | -Cut
 :::
 
@@ -171,18 +171,18 @@ You can't decide which campaign deserves more budget if your leads arrive withou
 - The page the form was on
 - The referrer, which is the site the person came from
 
-Suppose the remodeling company gets 20 quote requests in a month. Sorted by source, and matched with the home visits that followed, they look like this:
+Suppose the company gets 20 quote requests in a month. Sorted by source, and matched with the demos that followed, they look like this:
 
 :::board
 title: 20 quote requests by source
-columns: Source | Requests | Booked a home visit
+columns: Source | Requests | Booked a demo
 Google search | 9 of 20 | 4 of 9
-instagram: Instagram post | 7 of 20 | 1 of 7
+linkedin: LinkedIn post | 7 of 20 | 1 of 7
 Paid ad | 4 of 20 | 3 of 4
-pop: chart | The smallest source did best | 3 of its 4 leads booked a visit
+pop: chart | The smallest source did best | 3 of its 4 leads booked a demo
 :::
 
-Instagram looked like a strong source until the visits were counted. The paid ad brought the fewest requests and the most serious ones, so it's the first place to test a larger budget. Four leads is a small sample, so check the numbers again next month.
+LinkedIn looked like a strong source until the demos were counted. The paid ad brought the fewest requests and the most serious ones, so it's the first place to test a larger budget. Four leads is a small sample, so check the numbers again next month.
 
 ### 3. Reply while the lead is still thinking about it
 
@@ -195,10 +195,10 @@ Instagram looked like a strong source until the visits were counted. The paid ad
 An automatic email covers the hours when nobody is at a desk. Dana's arrives a minute after the form and repeats the next step:
 
 :::email
-from: Your kitchen company
-subject: Your kitchen quote, and when you'll have it
-Hi Dana, thanks for telling us about your kitchen. A full remodel by spring is realistic if we start planning this month.
-You'll have a first estimate from us by Thursday. If you'd rather talk it through first, pick a time below.
+from: Your analytics company
+subject: Your quote, and when you'll have it
+Hi Dana, thanks for telling us about your app. Tracking web and mobile by spring is realistic if we plan the setup this month.
+You'll have a price from us by Thursday. If you'd rather talk it through first, pick a time below.
 button: Pick a time to talk
 pop: check | Repeats the form's promise | Thursday, as the form said
 :::
@@ -207,21 +207,21 @@ pop: check | Repeats the form's promise | Thursday, as the form said
 
 When a lead lands in a shared inbox, each person can assume someone else is handling it. Give every lead one named owner. You can split them in several ways:
 
-- **By service:** kitchens go to one estimator and bathrooms to another.
-- **By place:** each person covers the towns closest to them.
-- **By size:** larger budgets go to whoever handles your larger projects.
+- **By product:** mobile projects go to one rep and web projects to another.
+- **By place:** each person covers the time zones closest to them.
+- **By size:** larger budgets go to whoever handles your larger accounts.
 - **In turn:** each new lead goes to the next person on the list.
 
-Keep the owner's name next to the lead, in your CRM or in a shared sheet, so gaps are easy to spot. The remodeling company splits its leads by service:
+Keep the owner's name next to the lead, in your CRM or in a shared sheet, so gaps are easy to spot. Here, the analytics company splits its leads by product, and Dana goes to the mobile rep because the app is the bigger part of her setup:
 
 :::board
 title: Who owns each new lead
-columns: Lead | Project | Owner | Next step
-Dana | #Kitchen | +Maria | Estimate by Thursday
-Omar | #Bathroom | +Joel | Home visit on Friday
-Grace | #Bathroom | +Joel | Call back today
-Lee | #Both | -No owner yet | Nothing planned
-pop: flag | Lee is the lead at risk | Decide who takes mixed projects
+columns: Lead | Product | Owner | Next step
+Dana | #Mobile | +Maria | Quote by Thursday
+Omar | #Web | +Joel | Demo on Friday
+Grace | #Web | +Joel | Call back today
+Lee | #Not sure yet | -No owner yet | Nothing planned
+pop: flag | Lee is the lead at risk | Decide who takes unsure leads
 :::
 
 Then make sure the owner finds out. Many form tools can add the lead to a CRM and post an alert in Slack.
@@ -240,7 +240,7 @@ Bots fill in public forms, and every fake lead costs your team time. Three measu
 
 People share an email more willingly when they know what they'll get for it. One or two lines near the button are enough. Cover:
 
-- What you'll send, and when, such as "We'll email your estimate by Thursday"
+- What you'll send, and when, such as "We'll email your quote by Thursday"
 - Whether you'll call
 - Your privacy policy, with a link
 
@@ -258,15 +258,15 @@ These five mistakes are common on forms that were set up long ago and never chec
 - **Losing the campaign data.** Without a source on each lead, you can't tell which ads to keep.
 - **Showing a popup too soon.** Wait until people have scrolled for a while and know what the page is about.
 
-Here is the remodeling company's quote form with four of those mistakes, and after they were fixed:
+Here is the quote form with four of those mistakes, and after they were fixed:
 
 :::compare
 left: The form people close
 right: The form people finish
 Twelve questions, and one is a fax number | Five questions the team will use
-"Thanks, we'll be in touch" | "You'll have your estimate by Thursday"
+"Thanks, we'll be in touch" | "You'll have a price by Thursday"
 No record of the ad or page | Hidden fields save both
-Pops up as the page loads | Sits on the kitchen page
+Pops up as the page loads | Sits on the pricing page
 :::
 
 If more than one sounds familiar, fix the follow-up plan first. A long form still brings in a few leads, but a lead nobody answers is lost.
@@ -279,7 +279,7 @@ These five each suit a different job. We read the plans for OptinMonster and Typ
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform for forms, emails, social posts and campaigns. It's our product, so weigh this section accordingly. It suits small teams that want the form and the follow-up in one place.
+[Claritia](/) is an AI marketing platform for forms, emails, social posts and campaigns. It suits small teams that want the form and the follow-up in one place.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 

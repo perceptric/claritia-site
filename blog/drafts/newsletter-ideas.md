@@ -6,13 +6,13 @@ kind: email
 date: 2027-02-22
 ---
 
-Somebody asked you a question this week. You probably answered it at the counter, or in four quick lines from your phone, and then you forgot about it.
+Somebody asked you a question this week. You probably answered it in the support chat, or in four quick lines from your phone, and then you forgot about it.
 
 That was a newsletter. You wrote it, sent it to one person and moved on.
 
-Most businesses that run out of things to send are in this situation. They're waiting for news, and news comes about twice a year. Meanwhile an ordinary week goes by with a question in it, a small disaster, a customer with a good story and a delivery that turned up purple.
+Most businesses that run out of things to send are in this situation. They're waiting for news, and news comes about twice a year. Meanwhile an ordinary week goes by with a question in it, a small bug, a customer with a good story and a release that didn't go to plan.
 
-Here are 50 newsletter ideas made out of weeks like that. Every one has a subject line, written for a made-up business so you can see how specific it should be. Three of them are written out in full, and there's an order to send them in at the end, so you won't have to decide again next month.
+Here are 50 newsletter ideas made out of weeks like that. Every one has a subject line, written for a made-up software or tech company so you can see how specific it should be. Three of them are written out in full, and there's an order to send them in at the end, so you won't have to decide again next month.
 
 :::answer
 If you need a newsletter idea today, open your sent folder, find the last question you answered for a customer, take out their name and send the answer to your whole list. For the months after that, take turns: answer a question, show something from behind the scenes, write about a customer, then sell something.
@@ -25,12 +25,12 @@ Fifty is a lot to choose from when you only need one. Start with what you've got
 | What you've got | Go to |
 |---|---|
 | A question from a customer | Ideas 1 to 10 |
-| A photo on your phone, or a story you've told twice this week | Ideas 11 to 20 |
+| A screenshot, or a story you've told twice this week | Ideas 11 to 20 |
 | A customer who said something nice, or something not so nice | Ideas 21 to 30 |
 | Something you'd like people to buy | Ideas 31 to 40 |
 | Nothing at all | Ideas 41 to 50 |
 
-Pick one and stick to it. A newsletter with one thing in it gets read. A newsletter with a new product, a staff birthday, a parking notice and a recipe gets scrolled.
+Pick one and stick to it. A newsletter with one thing in it gets read. A newsletter with a new feature, a staff birthday, a pricing notice and a webinar gets scrolled past.
 
 ## Newsletter Ideas That Answer a Question
 
@@ -38,89 +38,89 @@ You know a hundred things your customers don't, and you've stopped noticing most
 
 ### 1. The last question somebody asked you
 
-Use their words as the subject line, not yours. Nobody types "roof ventilation guidance." They say the thing they'd say to you.
+Use their words as the subject line, not yours. Nobody writes "folder permission guidance." They write the question the way they'd say it out loud.
 
-A roofer could send: *"Is it normal for the attic to smell like that?"*
+A file-sharing app could send: *"Can my client see the whole folder?"*
 
 ### 2. The question people are embarrassed to ask
 
-Every trade has one. People whisper it, or they ask it on the way out. Answer it kindly in an email and you'll hear a few hundred quiet sighs of relief.
+Every product has one. People ask it in a private message, or at the very end of a call. Answer it kindly in an email and a lot of readers will be relieved they didn't have to ask.
 
-A massage therapist could send: *No, you don't have to shave your legs first*
+An accounting app could send: *No, you're not the only one still using a spreadsheet*
 
 ### 3. This one or that one?
 
 Take two things people always get stuck between and say who each one is for. Include the case where the cheaper one is plenty. You may lose a sale to that line, and everyone will believe the rest of it.
 
-A paint shop could send: *Matte or eggshell? It depends who lives with you*
+A hosting company could send: *Shared hosting or your own server? It depends who visits*
 
 ### 4. What it costs, and what changes the price
 
-If you don't put prices on your website, this is the email people have been waiting for. Give a real range and explain what moves a job from the bottom of it to the top.
+If you don't put prices on your website, this is the email people have been waiting for. Give a real range and explain what moves a customer from the bottom of it to the top.
 
-A tree service could send: *What it costs to take down a big old tree*
+A CRM company could send: *What it costs to move 40,000 old contacts*
 
 ### 5. The mistake you see every week
 
 Say what people do, what it leads to and what to do instead. Write it as if everybody does it, because they do, and nobody likes being told off by a newsletter.
 
-A bike shop could send: *Please put the WD-40 down*
+A password manager could send: *Please take the passwords out of the spreadsheet*
 
 ### 6. How to make it last
 
 This one is for people who already bought from you, and they rarely get anything but offers. Tell them how to look after the thing.
 
-A knife shop could send: *Your knives hate the dishwasher*
+A webcam maker could send: *Your webcam hates window cleaner*
 
 ### 7. When you don't need us
 
-Describe a small job people can do on their own. It feels like giving work away. In practice, the person who fixed the small leak with your help knows exactly who to call about the big one.
+Describe a small job people can do on their own. It feels like giving work away. In practice, the person who fixed a small problem with your help knows exactly who to ask about the big one.
 
-A plumber could send: *Your toilet is running. You can fix this one yourself*
+A website monitoring tool could send: *Your pricing page is slow. You can fix this one yourself*
 
 ### 8. A word you use all day
 
 Pick one your customers nod at without understanding. Two sentences to explain it, then an example with real numbers. The example does most of the work.
 
-An optician could send: *What the numbers on your prescription mean*
+An analytics tool could send: *What the numbers on your retention chart mean*
 
 ### 9. A list for something people do once a year
 
-They did it last year and they've forgotten all of it. Keep it short enough to print, and somebody will stick it on a fridge.
+They did it last year and they've forgotten all of it. Keep it short enough to fit on one screen, and people will save it for next year.
 
-A camper van rental could send: *Nine things to check before the first trip of spring*
+A payroll tool could send: *Nine things to check before the first payroll of the year*
 
 ### 10. The date everyone forgets
 
 Send it while there's still time to do something. A reminder two days before a deadline is only a way to spread panic.
 
-A travel agent could send: *Flying in July? Look at your passport tonight*
+A domain registrar could send: *Does your domain renew in July? Check the card on file tonight*
 
-Here's number 7 written out, for our plumber. You can swap in any small job from your own trade.
+Here's number 7 written out, for the website monitoring tool. You can swap in any small job your own customers could do without you.
 
 :::copy When you don't need us
-**Subject:** Your toilet is running. You can fix this one yourself
-**Preview:** All you need is food coloring and 15 minutes.
+**Subject:** Your pricing page is slow. You can fix this one yourself
+**Preview:** All you need is Chrome and 15 minutes.
 
 Hi [First name],
 
-If your toilet keeps making a quiet hissing sound, or fills itself up when nobody's been near it, here's how to find out why.
+If one page on your website takes much longer to load than the others, here's how to find out why.
 
-Take the lid off the tank and put in a few drops of food coloring. Don't flush. Come back in 15 minutes. If there's color in the bowl, the rubber flap at the bottom of the tank isn't closing properly. (Flush afterwards, so it doesn't stain.)
+Open the page in Chrome, right-click anywhere and choose Inspect. Go to the Network tab and reload the page. You'll get a list of everything the page loads. Click the Size column to put the biggest files at the top. If the first few are pictures, and any of them is over 1 MB, you've probably found the problem.
 
-To replace it, turn off the water at the valve behind the toilet, flush once to empty the tank, and unhook the old flap. Take it with you to the hardware store so you get the same size. The new one hooks on the same way.
+To fix it, resize each picture to the width it's shown at, save it as a WebP file and upload it again in place of the old one. Reload the page and look at the list once more.
 
-If the bowl stays clear and it's still hissing, it's probably the valve that fills the tank. That's a slightly bigger job. Reply to this email with a photo of the inside of the tank, and I'll tell you if it's worth having us out.
+If the pictures are small and the page is still slow, it's probably a script or the server. That's a slightly bigger job. Reply to this email with the address of the page, and I'll tell you where I'd look first.
 
 [Your name]
-[Business name] · [phone number]
+[Company name]
 :::
 
-There's no offer in it and no discount. It also puts the phone number of a helpful plumber in several hundred inboxes, where people can search for it the next time something drips.
+There's no offer in it and no discount. It also puts the name of a helpful company in several hundred inboxes, where people can search for it the next time a page is slow.
 
 ## Newsletter Ideas From Behind the Scenes
 
-Customers see the finished cake. They don't see the four in the morning part, and they're more curious about it than you'd think.
+Customers see the finished feature. They don't see the three versions you threw away first, and they're more curious about them than you'd think.
 
 These are also quick to write. You were there, so there's nothing to look up.
 
@@ -128,83 +128,84 @@ These are also quick to write. You were there, so there's nothing to look up.
 
 What happened, why, and what you do differently now. It takes a bit of nerve to send. People tend to trust a business that says "we got this wrong" more than one that has apparently never made a mistake.
 
-A candle maker could send: *We melted sixty of your candles*
+An invoicing app could send: *We sent sixty of your invoices twice*
 
 ### 12. A morning with one person
 
-Follow somebody for a couple of hours and take four photos. Choose the person customers never see.
+Follow somebody for an hour or two and take four photos. Choose the person customers never see.
 
-A bakery could send: *What Luis does between 3 and 6 a.m.*
+A cloud backup company could send: *What Luis does when a server fails at 3 a.m.*
 
-### 13. Something you decided not to sell
+### 13. Something you decided not to build
 
-You say no to things all the time. Tell people about one of them and why. They'll look at what's on your shelves a bit differently afterwards.
+You say no to things all the time. Tell people about one of them and why. They'll understand the choices behind the rest of your product a bit better afterwards.
 
-A toy store could send: *The best-selling toy we won't stock*
+An AI notetaker could send: *The feature you ask for most, and why we won't build it*
 
 ### 14. How one thing gets made
 
-Start to finish, one photo for each stage. If it takes a surprisingly long time, put that in the subject line.
+Start to finish, one picture for each stage. If it takes a surprisingly long time, put that in the subject line.
 
-A frame shop could send: *One picture frame, five hours*
+A design tool could send: *One toolbar icon, five hours*
 
 ### 15. Your first month in business
 
-Not the whole history of the company. Only the first few weeks: what you sold, where you were and what nearly sank you. Find the worst photo from that time and use it.
+Not the whole history of the company. Only the first few weeks: what you sold, where you were and what nearly sank you. Find the worst screenshot from that time and use it.
 
-A coffee roaster could send: *We started in a garage with a popcorn machine*
+A help desk app could send: *We started with four customers and one shared inbox*
 
 ### 16. The tool you'd save in a fire
 
 People love to know what the professionals use. It doesn't matter if you sell it or not.
 
-A gardener could send: *I've had this $15 trowel for eleven years*
+A developer tool could send: *I've used this $15 text editor for eleven years*
 
 ### 17. Someone you buy from
 
-Call them, ask five questions, get a photo of them at work. They may well send it on to their own customers, which is a nice way to meet some new ones.
+Call a supplier or a freelancer, ask five questions and get a photo of them at work. They may well send it on to their own customers, which is a nice way to meet some new ones.
 
-A deli could send: *She has 40 goats and a name for each of them*
+A video editor could send: *She recorded all 40 door slams in our sound library*
 
 ### 18. Something that isn't finished yet
 
-If you're moving, building or repainting, tell people what the mess is going to turn into. They'll step around the ladder more happily.
+If you're rebuilding or redesigning something, tell people what the half-finished version is going to turn into. They'll be more patient with it in the meantime.
 
-A gym could send: *Yes, the locker room looks terrible. Here's the plan*
+A project management app could send: *Yes, the settings page looks terrible. Here's the plan*
 
 ### 19. Last month in three numbers
 
 Skip the impressive ones and pick the odd ones. Give each a sentence of explanation, because the sentence is the fun part.
 
-A vet could send: *212 dogs, 96 cats and one very angry goose*
+A form builder could send: *212 bug reports, 96 feature requests and one poem*
 
 ### 20. The new person
 
-A photo, what they do, and one thing that isn't on their résumé. The next time a customer walks in, they'll already know who that is.
+A photo, what they do, and one thing that isn't on their résumé. The next time a customer writes in, they'll already know who's answering.
 
-A dog groomer could send: *Meet Ines. She'll remember your dog's name before yours*
+An HR platform could send: *Meet Ines. She'll be answering your next support ticket*
 
 Number 11 is the one people hesitate over, so here it is in full:
 
 :::copy Something that went wrong
-**Subject:** We melted sixty of your candles
-**Preview:** And we've changed the days we ship because of it.
+**Subject:** We sent sixty of your invoices twice
+**Preview:** And we've changed the days we release because of it.
 
 Hi [First name],
 
-Two weeks ago we sent out sixty orders on a Friday, during the hottest weekend of the summer. They sat in a delivery warehouse until Monday. You can guess the rest.
+Two weeks ago we released an update late on a Friday. It had a bug in it, and sixty invoices went out to your customers a second time. Most of us had gone home, so nobody noticed until Monday.
 
-If one of them was yours, you should have a new candle by now. If you don't, reply to this and I'll send one today.
+If one of them was yours, we've already canceled the duplicate and written to you about it. If you haven't heard from us, reply to this and I'll check your account today.
 
-We should have thought of it sooner. So from June to September we now ship on Mondays, Tuesdays and Wednesdays only, and nothing spends a weekend in a hot building. If you order on a Thursday, it leaves the following Monday.
+We should have thought of it sooner. So we now release on Mondays, Tuesdays and Wednesdays only, and nothing new goes out before a weekend. If a feature is ready on a Thursday, it waits until the following Monday.
 
-And if you ever do open a box and find a puddle: let it cool, put the jar in the fridge for an hour, and it'll set again. It won't be pretty, but it'll burn just fine.
+And if you ever do send an invoice twice yourself: open the second one, choose Cancel, and tick the box that lets your customer know. It takes the extra invoice out of your reports, and it saves you an awkward phone call.
 
 [Your name]
-[Shop name]
+[Company name]
 :::
 
-Everyone on the list gets something from it, including the people who have never ordered in July. They know when their next order will ship, and they know what happens if it goes wrong.
+Everyone on the list gets something from it, including the people whose invoices were fine. They know when updates will come out, and they know what to do if they ever send a duplicate.
+:::
 
 ## Newsletter Ideas About Your Customers
 
@@ -214,61 +215,61 @@ When you say your work is good, that's advertising. When it comes from somebody 
 
 What they needed, what happened, how it turned out. Let them read it first. They'll usually correct one detail, and the correction is often the best bit.
 
-A wedding tailor could send: *He called us four days before the wedding*
+An e-signature tool could send: *He called us four days before the deal closed*
 
-### 22. A photo somebody sent you
+### 22. Something a customer made
 
-Customers send pictures of the thing in its new home. Share one and say what's going on in it.
+Customers send you links to what they've made with your product. Share one and say what's going on in it.
 
-A plant shop could send: *Remember the tiny fig? Look at it now*
+A website builder could send: *Remember the empty homepage? Look at it now*
 
 ### 23. A complaint that changed something
 
 Say what the person told you and what's different now. Everybody who had the same complaint and kept it to themselves finds out that it's fixed.
 
-A café could send: *You said the chairs were awful. You were right*
+A calendar app could send: *You said dark mode was awful. You were right*
 
 ### 24. A decision you'll let them make
 
 Only ask about things you'd truly be happy with either way. Give two choices, not an open question, and let people answer with one word.
 
-An ice cream shop could send: *Pistachio or fig? One of them gets a summer*
+A note-taking app could send: *Tables or templates? One of them gets built this summer*
 
 ### 25. What they decided
 
 Send this one! People who voted want to know how it ended, and they'll be less likely to vote next time if you never say.
 
-The same ice cream shop could send: *It was very close. Fig won*
+The same note-taking app could send: *It was very close. Templates won*
 
 ### 26. A trick a customer taught you
 
-Regulars find uses for your product that you never thought of. Put their name on it.
+Long-time customers find uses for your product that you never thought of. Put their name on it.
 
-A fabric store could send: *Mrs. Adeyemi's way to thread a needle*
+A spreadsheet app could send: *Mrs. Adeyemi's way to clean up a messy column*
 
-### 27. Three questions for a regular
+### 27. Three questions for a long-time customer
 
 Keep the same three questions every time and you've got a series you can pull out whenever you're stuck.
 
-A climbing gym could send: *Walt started climbing at 71*
+A platform for learning to code could send: *Walt built his first app at 71*
 
 ### 28. A review, answered properly
 
-Pick one with a doubt in it, the four-star kind. Quote it with permission, then give the long answer you didn't have room for on Google.
+Pick one with a doubt in it, the four-star kind. Quote it with permission, then give the long answer you didn't have room for on the review site.
 
-A bed and breakfast could send: *"Lovely, but the stairs are steep." Let's talk about the stairs*
+A data connector could send: *"Great, but setup took a day." Let's talk about setup*
 
-### 29. What everyone bought this month
+### 29. What everyone used this month
 
-It's a small thing and people always read it. We all like knowing what the neighbors are up to.
+It's a small thing and people always read it. We all like knowing what other teams are doing.
 
-A seed shop could send: *What the whole town planted in April*
+An integration platform could send: *What everyone connected to Slack in April*
 
 ### 30. A thank-you with nothing attached
 
-No offer at the bottom. As soon as there's a discount code, the thank-you turns into the wrapping paper.
+Leave out the offer at the bottom. As soon as there's a discount code, the email reads like an ad with a thank-you on top.
 
-A bookstore could send: *Ten years. That's down to you*
+A maps API could send: *Ten years. That's down to you*
 
 ## Newsletter Ideas That Sell
 
@@ -280,84 +281,84 @@ What makes these work is that somebody who isn't buying today still learns somet
 
 Lead with the person, not the product. The right people will open it, and everyone else can skip it without feeling shouted at.
 
-A pottery studio could send: *A class for people who say they aren't creative*
+An analytics tool could send: *A report builder for people who don't write SQL*
 
 ### 32. Which one is right for you?
 
-If you sell six versions of something, people leave because they can't choose. Ask them two or three questions and send each answer to one product.
+If you have several plans, people leave because they can't choose. Ask them two or three questions and send each answer to one plan.
 
-A running store could send: *Two questions and we'll tell you which shoe*
+An email API could send: *Two questions and we'll tell you which plan*
 
 ### 33. Dates that are filling up
 
-If you sell time and not things, your calendar is the news. Say what's free.
+If you offer setup calls, training or live sessions, your calendar is the news. Say what's free.
 
-A wedding photographer could send: *Three Saturdays left next summer*
+A payroll tool could send: *Three setup calls left before January*
 
 ### 34. The season before the season
 
-Count backwards from when people will need you. By the time they think of it themselves, you're booked.
+Count backwards from when people will need you. By the time they think of it themselves, there's no time left to set it up.
 
-A chimney sweep could send: *It's August. This is the time to call me*
+An inventory app could send: *It's August. This is the time to get ready for Black Friday*
 
 ### 35. Subscribers go first
 
-Open the booking or the sale to your list a day early. It costs you nothing, and it's a good reason to stay on a list that has nothing to do with discounts.
+Open the beta or the sign-up page to your list a day early. It costs you nothing, and it's a good reason to stay on a list that has nothing to do with discounts.
 
-A theater could send: *Tickets open tomorrow. For you, they're open now*
+A video call app could send: *The beta opens tomorrow. For you, it's open now*
 
 ### 36. The last few
 
 Give the exact number, and only when it's true. If the "last three" are still there in a month, nobody will believe the next email either.
 
-A furniture maker could send: *Four oak stools left, then none until fall*
+A keyboard maker could send: *Four walnut keyboards left, then none until fall*
 
-### 37. What happens on a first visit
+### 37. What happens on a first call
 
-Lots of people never book because they don't know what they'd be walking into. Tell them everything, including where to park.
+Lots of people never book a demo because they don't know what they'd be walking into. Tell them everything, including how long it takes and who'll be on the call.
 
-A tattoo studio could send: *Your first tattoo, from the front door to the bandage*
+A security scanner could send: *Your first demo, minute by minute*
 
 ### 38. The worry that stops people
 
 You know what it is. They've told you, usually in the form of "I'll think about it." Name it and answer it.
 
-A driving school could send: *What if I'm too old to learn?*
+A no-code app builder could send: *What if I'm not technical enough?*
 
 ### 39. Everything for one job, in one go
 
 Put together the five things people would otherwise have to work out for themselves.
 
-A hardware store could send: *Hanging a shelf this weekend? It's all in this box*
+A webinar platform could send: *Hosting your first webinar? It's all in this kit*
 
 ### 40. Gifts for one particular person
 
-"Gifts for everyone" helps no one. Choose somebody difficult and suggest three things at three prices.
+If you sell something people can unwrap, "gifts for everyone" helps no one. Choose somebody difficult and suggest three things at three prices.
 
-A wine shop could send: *For the father-in-law who has everything, including opinions*
+A headphone maker could send: *For the coworker who has everything, including opinions*
 
-This is number 31, for the pottery studio:
+This is number 31, for the analytics tool:
 
 :::copy A new thing and who it's for
-**Subject:** A class for people who say they aren't creative
-**Preview:** Four Tuesdays, eight people, and nobody has to show their bowl.
+**Subject:** A report builder for people who don't write SQL
+**Preview:** Pick a question, pick a date range, and you've got a chart.
 
 Hi [First name],
 
-A lot of people come to our open evenings, stand near the door and say "oh, I'm not creative, I'm just here with my friend."
+A lot of people open our reports page, see a box asking for a query, and close it again. Then they message the one person on the team who knows SQL, and wait until Thursday.
 
-We've made a class for the ones by the door.
+We've made a new report builder for everyone else.
 
-It's four Tuesday evenings, from 6:30 to 8:30, starting on [date]. There are eight places. You'll make one mug, one bowl and one thing that was supposed to be a bowl. Everything's included: the clay, the glaze, the firing and an apron you don't mind ruining.
+You choose what you want to count, such as sign-ups, upgrades or cancellations. Then you choose the dates and how to split them up. The chart appears as you click, and you can share it with a link. There are eight ready-made reports to start from, and you can't break anybody else's by changing yours.
 
-It costs [price] for all four evenings. If you miss one, you can catch up on a Thursday.
+It's included in [plan name] from today. You'll find it under Reports, then New.
 
-**[Save a place]**
+**[Build your first report]**
 
-If you're not sure, reply and tell me what you're worried about. It's usually the wheel. The wheel is fine.
+If you're not sure it can answer your question, reply and tell me what the question is. I'll build that report and send it back to you.
 
 [Your name]
-[Studio name]
+[Company name]
 :::
 
 ## Newsletter Ideas for When Nothing Happened
@@ -368,55 +369,55 @@ Some months are quiet. You can skip one, and nobody will write in to complain. T
 
 Three links with a sentence about each. The sentence is what people came for, so say what you really thought.
 
-A physiotherapist could send: *Three good things about bad backs*
+A single sign-on tool could send: *Three good reads about bad passwords*
 
-### 42. What's on near you
+### 42. What's on this month
 
-It doesn't have to be your event. Give the date, the address and the price so nobody has to look anything up.
+It doesn't have to be your event. Give the date, the link and the price so nobody has to look anything up.
 
-A gallery could send: *Where to see free art this month*
+A code review tool could send: *Free online meetups for developers this month*
 
 ### 43. This week, a few years ago
 
 Scroll back through your photos to the same week in another year. There's nearly always something there you'd forgotten.
 
-A florist could send: *Six years ago today we lost a wedding arch in the river*
+A status page tool could send: *Six years ago today our own status page went down*
 
 ### 44. Your best old newsletter, again
 
 Most of your list wasn't there the first time. Read it through, fix what's changed, and say that it's a repeat.
 
-An accountant could send: *Our most-read email, with one correction*
+A tax app could send: *Our most-read email, with one correction*
 
 ### 45. A small thing that's useful this week
 
-A recipe, a playlist, a printable. It should fit your business loosely and take people five minutes.
+A checklist, a shortcut, a template. It should fit your product loosely and take people five minutes.
 
-A fish market could send: *Tuesday's dinner, 15 minutes, one pan*
+A time tracker could send: *Friday's wrap-up: 15 minutes, one page*
 
 ### 46. A guess about next year
 
 Say what you think will change in your field. It hardly matters if you're right. Put a note in your calendar to check, and you've got December's newsletter as well.
 
-A kitchen designer could send: *I think everyone's going to want doors on their shelves again*
+A prototyping tool could send: *I think everyone's going to want buttons that look like buttons again*
 
 ### 47. A quiz with one question
 
-Two photos: which is the real one? Put the answer in the next newsletter.
+Two pictures: which is the real one? Put the answer in the next newsletter.
 
-A jeweler could send: *One of these is glass*
+An AI image tool could send: *One of these photos is generated*
 
 ### 48. Something you've changed your mind about
 
 It's honest, it's short and people reply to it.
 
-A dog trainer could send: *I used to say never on the sofa*
+A team chat app could send: *I used to say every message needs an answer*
 
 ### 49. What you're looking forward to
 
-The first tomatoes, the new oven, the week you're closing to go to the beach. Three lines is plenty, and it also tells people about the week you're closed.
+The next big release, a conference, the week the whole team takes off. Three lines is plenty, and it also tells people when support will be slower.
 
-A farm shop could send: *Eleven days until strawberries*
+A podcast editor could send: *Eleven days until version 4*
 
 ### 50. A letter
 
@@ -440,38 +441,36 @@ If you choose on the day, you'll be back here next month. So choose twelve now. 
 | 8 | The worry that stops people (38) |
 | 9 | When you don't need us (7) |
 | 10 | Someone you buy from (17) |
-| 11 | Three questions for a regular (27) |
+| 11 | Three questions for a long-time customer (27) |
 | 12 | The season before the season (34) |
 
 Once a month, that's a year. Every other week, it's nearly six months. Pick the pace you could manage in your busiest month, because that's the month when newsletters stop.
 
-And break the order whenever something better happens. If a goose gets loose in the waiting room, the newsletter about suppliers can wait.
+And break the order whenever something better happens. If a customer sends your support team a poem, the newsletter about suppliers can wait.
 
-It helps to have somewhere to put these things as they happen. A note on your phone is enough. "Goose." "Lady asked about the attic smell." By the end of the month you won't remember either, and there they are.
+It helps to have somewhere to put these things as they happen. A note on your phone is enough. "Support poem." "Client folder question, third time." By the end of the month you'd have forgotten both.
 
 ## Get More Than One Use Out of It
 
 You've found the story and worked out how to tell it, which was the hard part. A lot of the people who follow you online aren't on your list, so let them have it too.
 
-Don't paste the whole newsletter into a post. Take one piece of it. From the melted candles you'd get:
+Don't paste the whole newsletter into a post. Take one piece of it. From the duplicate invoices you'd get:
 
-- **Instagram:** a photo of the puddle, with "This was supposed to be a candle. Here's what we do differently now."
-- **Facebook:** the fridge trick, since it's useful to anyone who owns a candle
-- **LinkedIn:** what it cost to replace sixty orders, and the one-line change to the shipping days that fixed it
+- **LinkedIn:** why you stopped releasing on Fridays, and what the sixty duplicates taught you
+- **X:** the new rule in one line, "We only release Monday to Wednesday now," with a link to the full story
+- **Facebook:** how to cancel an invoice you've sent twice, since it's useful to anyone who sends them
 
 If social posts are the part you're stuck on, we have a guide to [social media marketing for small businesses](/blog/social-media-marketing-for-small-business) and another on [the best time to post on Instagram](/blog/best-time-to-post-on-instagram).
 
 ## Write Your Newsletter in Claritia
 
-This is our product, so here's what it does and doesn't do for you.
-
-You tell [Claritia](/platform/email) what happened, in your own words. "Sixty candles melted because we shipped on a Friday. We only ship Monday to Wednesday in summer now. Tell people about the fridge trick." It writes the newsletter in your colors and your tone, and it can write the posts for LinkedIn, Instagram, Facebook and X from the same few lines. You change what doesn't sound like you. Nothing is sent or posted until you approve it.
+[Claritia](/platform/email) can do the writing and the sending, but not the finding. You tell it what happened, in your own words. "Sixty invoices went out twice because we released on a Friday. We only release Monday to Wednesday now. Tell people how to cancel a duplicate." It writes the newsletter in your colors and your tone, and it can write the posts for LinkedIn, Instagram, Facebook and X from the same few lines. You change what doesn't sound like you. Nothing is sent or posted until you approve it.
 
 ![Four social posts written in Claritia from one sentence about a holiday blend](/assets/blog/ui/ui-social-posts.webp)
 
-It can't find the story for you. If you type "write something about candles," you'll get something about candles, and it'll be as dull as that sounds.
+It can't find the story for you. If you type "write something about invoices," you'll get a general email about invoices that any company could have sent.
 
-The Free plan sends 500 emails a month, enough to write to 125 people every week. Growth is $59 a month for 10,000 emails, which covers 2,500 people every week. If you only want to send a newsletter and your list is somewhere in between, look at the free newsletter tools first. When we read their pages on December 22, 2026, [beehiiv](https://www.beehiiv.com/pricing) was free up to 2,500 subscribers and [MailerLite](https://www.mailerlite.com/pricing) up to 250. Our [email templates](/email-templates) can be copied into any of them.
+The Free plan sends 500 emails a month, enough to write to 125 people every week. Growth is $59 a month for 10,000 emails, which covers 2,500 people every week. If you only want to send a newsletter and your list is somewhere in between, look at the free newsletter tools first. When we read their pages on December 22, 2026, [beehiiv](https://www.beehiiv.com/pricing) was free up to 2,500 subscribers and [MailerLite](https://www.mailerlite.com/pricing) up to 250. Claritia's [email templates](/email-templates) can be copied into any of them.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one idea from this list into a newsletter and the posts that go with it.
 
@@ -493,12 +492,12 @@ Once or twice a month suits most small teams. Go with a pace you can keep up whe
 
 ### How long should a newsletter be?
 
-Long enough for one idea. The three examples above are between about 130 and 170 words. If you've got more to say, put the first part in the email and link to the rest.
+Long enough for one idea. The three examples above are between about 150 and 170 words. If you've got more to say, put the first part in the email and link to the rest.
 
 ### What makes a good newsletter subject line?
 
-Something only you could have written. "April newsletter" could come from anyone. "We melted sixty of your candles" could only come from one shop, and you want to know what happened.
+Something only you could have written. "April newsletter" could come from anyone. "We sent sixty of your invoices twice" could only come from one company, and you want to know what happened.
 
 ### Do newsletters need pictures?
 
-No. Use one when it shows something that's hard to describe, like a puddle that used to be a candle. A plain email with no pictures at all works well for a letter or a quick answer.
+No. Use one when it shows something that's hard to describe, like a new screen in your app. A plain email with no pictures at all works well for a letter or a quick answer.

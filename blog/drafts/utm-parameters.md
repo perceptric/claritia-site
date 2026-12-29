@@ -36,43 +36,43 @@ Email is harder. If a person opens your newsletter in an app on their phone and 
 |---|---|---|
 | `utm_source` | Where was the link? | `newsletter`, `instagram`, `linkedin` |
 | `utm_medium` | What kind of channel is that? | `email`, `social`, `qr` |
-| `utm_campaign` | What was it for? | `moonlight-2027-10` |
+| `utm_campaign` | What was it for? | `offline-maps-2027-10` |
 | `utm_content` | Which link was it, if there were several? | `top-button`, `photo` |
-| `utm_term` | Which keyword was it? (For search ads) | `zipline-gift-card` |
+| `utm_term` | Which keyword was it? (For search ads) | `offline-map-api` |
 
 Google says to [always use the first three](https://support.google.com/analytics/answer/10917952). The fourth is optional and quite handy. The fifth you can forget about, unless you're tagging search ads by hand.
 
-The two that people mix up are source and medium. Think of a letter: the medium is "the mail," and the source is "Aunt Vera." Instagram is a source, and social is its medium. Your newsletter is a source, and email is its medium.
+The two that people mix up are source and medium. The source is the particular place, and the medium is the type of place. Instagram is a source, and social is its medium. Your newsletter is a source, and email is its medium.
 
 ## Build a Link, Piece by Piece
 
-High Wire Farm is a zipline park we've invented for this. In October it opens at night, with lamps in the trees, and calls it Moonlight Rides. The park will tell people about it in the newsletter, on Instagram, Facebook and LinkedIn, in a local hiking club's Facebook group, and on a poster.
+Northline Maps is a company we've invented for this. It sells an API that puts maps in other people's apps, and in October it opens the beta of a new feature, offline maps. The company will tell people about it in the newsletter, on Instagram, Facebook and LinkedIn, in the Slack group of a mobile developer community, and on a poster at a conference.
 
 We'll make the link for the button at the top of the newsletter.
 
 **1. Start with the page.** Copy the address of the page where people should arrive:
 
-`https://www.highwirefarm.example/moonlight`
+`https://www.northlinemaps.example/offline`
 
 **2. Add a question mark and the source.** The question mark tells the browser that the address is finished and the notes begin:
 
-`https://www.highwirefarm.example/moonlight?utm_source=newsletter`
+`https://www.northlinemaps.example/offline?utm_source=newsletter`
 
 **3. Add the medium.** From now on, each new piece starts with an `&`:
 
-`https://www.highwirefarm.example/moonlight?utm_source=newsletter&utm_medium=email`
+`https://www.northlinemaps.example/offline?utm_source=newsletter&utm_medium=email`
 
 **4. Add the campaign.** It's the thing you're promoting, and when:
 
-`https://www.highwirefarm.example/moonlight?utm_source=newsletter&utm_medium=email&utm_campaign=moonlight-2027-10`
+`https://www.northlinemaps.example/offline?utm_source=newsletter&utm_medium=email&utm_campaign=offline-maps-2027-10`
 
 **5. Add which link it is.** There are three links to the page in this email, so it's worth telling them apart:
 
-`https://www.highwirefarm.example/moonlight?utm_source=newsletter&utm_medium=email&utm_campaign=moonlight-2027-10&utm_content=top-button`
+`https://www.northlinemaps.example/offline?utm_source=newsletter&utm_medium=email&utm_campaign=offline-maps-2027-10&utm_content=top-button`
 
 That's a finished link. Paste it behind the button in your email. Nobody has to see it.
 
-There are two small traps. If your address already has a question mark in it, such as `/tickets?month=october`, don't add another. Start with `&` instead. And if it ends in something like `#prices`, the tags go **before** the `#`.
+There are two small traps. If your address already has a question mark in it, such as `/pricing?plan=yearly`, don't add another. Start with `&` instead. And if it ends in something like `#prices`, the tags go **before** the `#`.
 
 If you'd rather not type any of this, Google has a free [Campaign URL Builder](https://ga-dev-tools.google/campaign-url-builder/). You fill in the boxes, and it puts the link together with the right punctuation.
 
@@ -87,7 +87,7 @@ Google Analytics takes your names literally. [`SpringSale` and `Spring_Sale`](ht
 1. **Everything in lowercase.** Always. This one rule prevents about half of the mess.
 2. **Hyphens between words.** No spaces, no underscores in the values.
 3. **Source is the place. Medium is the kind.** Pick both from the tables below, and don't make up new ones on the day.
-4. **Campaign is what, then when:** `moonlight-2027-10`. With the year first and the month after it, this year's rides and last year's don't get mixed up.
+4. **Campaign is what, then when:** `offline-maps-2027-10`. With the year first and the month after it, this year's launch and last year's don't get mixed up.
 5. **Nothing private.** Never put a name or an email address in a link. Google [doesn't allow personal information](https://support.google.com/analytics/answer/6366371) in Analytics, and people forward links.
 
 ### Medium: only these
@@ -99,7 +99,7 @@ Google sorts visits into channels, such as Email and Organic Social, and it uses
 | `email` | Every email you send | Email |
 | `social` | Every normal post | Organic Social |
 | `paid-social` | Ads on Facebook, Instagram, LinkedIn or X | Paid Social |
-| `qr` | Posters, flyers, packaging | Unassigned, but you can still find it by name |
+| `qr` | Posters, conference stands, packaging | Unassigned, but you can still find it by name |
 | `partner` | Links other people share for you | Unassigned, same again |
 
 ### Source and content: pick from the list
@@ -108,15 +108,15 @@ Google sorts visits into channels, such as Email and Organic Social, and it uses
 |---|---|---|---|
 | Newsletter | `newsletter` | `email` | `top-button`, `photo`, `bottom-button` |
 | Automatic welcome email | `welcome` | `email` | `email-1`, `email-2` |
-| Your email signature | `signature` | `email` | a team name, such as `bookings` |
+| Your email signature | `signature` | `email` | a team name, such as `support` |
 | Instagram bio | `instagram` | `social` | `bio` |
 | Instagram story | `instagram` | `social` | `story` |
 | Facebook post | `facebook` | `social` | `post` |
 | LinkedIn post | `linkedin` | `social` | `post` or `first-comment` |
 | X post | `x` | `social` | `post` |
 | Facebook or Instagram ad | `facebook` or `instagram` | `paid-social` | the name of the ad |
-| Poster or flyer | `poster` | `qr` | the place: `library`, `cafe` |
-| A club that shares your link | the club's name | `partner` | `group`, `newsletter` |
+| Poster or flyer | `poster` | `qr` | the place: `conference`, `office` |
+| A community that shares your link | the community's name | `partner` | `group`, `newsletter` |
 
 Change it to suit you, and then leave it alone. A dull list that everybody uses is worth much more than a clever one that only you understand.
 
@@ -130,7 +130,7 @@ Make a spreadsheet with these columns: **Page**, **Source**, **Medium**, **Campa
 
 Then you only ever type the short words, and the sheet does the punctuation. It also remembers every link you've made, which is a relief when somebody asks in spring what you did last October.
 
-Here's High Wire Farm's sheet for Moonlight Rides. The page and the campaign are the same in every row:
+Here's Northline Maps' sheet for the offline maps beta. The page and the campaign are the same in every row:
 
 | Where | Source | Medium | Content |
 |---|---|---|---|
@@ -139,9 +139,9 @@ Here's High Wire Farm's sheet for Moonlight Rides. The page and the campaign are
 | Newsletter, button at the end | `newsletter` | `email` | `bottom-button` |
 | Instagram bio | `instagram` | `social` | `bio` |
 | Facebook page | `facebook` | `social` | `post` |
-| LinkedIn, for company outings | `linkedin` | `social` | `post` |
-| Hiking club's Facebook group | `hiking-club` | `partner` | `group` |
-| Poster at the library | `poster` | `qr` | `library` |
+| LinkedIn, for engineering leads | `linkedin` | `social` | `post` |
+| Mobile developer community's Slack group | `mobile-devs` | `partner` | `group` |
+| Poster at the conference | `poster` | `qr` | `conference` |
 
 That's eight links, and it takes about ten minutes.
 
@@ -163,7 +163,7 @@ After a couple of days, go and look:
 
 1. Open Google Analytics and click **Reports** on the left.
 2. Open **Acquisition**, then [Traffic acquisition](https://support.google.com/analytics/answer/12923437).
-3. The table starts with channels: Direct, Organic Search, Email and so on. Click the drop-down at the top of the first column and choose **Session campaign**. There's your `moonlight-2027-10`.
+3. The table starts with channels: Direct, Organic Search, Email and so on. Click the drop-down at the top of the first column and choose **Session campaign**. There's your `offline-maps-2027-10`.
 4. To split it up, click the **plus** next to that drop-down and choose **Session source / medium**. Now each row is a campaign with the place it came from.
 
 To see `utm_content`, there's a [separate report](https://support.google.com/analytics/answer/14264492). Go to **Acquisition**, then **Overview**, find the card called "Sessions by Session manual source" and click **View Manual campaigns** at the bottom. "Manual" is what Google calls tags you've added yourself, and your content labels are under **Session manual ad content**.
@@ -172,24 +172,24 @@ If you can't find a report in your menu, someone may have taken it out. Anyone w
 
 ### See who did something, as well as who came
 
-Visits are only half of the story. You'd like to know who bought a ticket. In Google Analytics, an action that matters to you is called a **key event**. You choose it under **Admin**, then **Data display**, then **Events**, by [clicking the star](https://support.google.com/analytics/answer/13128484) next to it. After that, the traffic reports have a column for it.
+Visits are only half of the story. You'd like to know who signed up. In Google Analytics, an action that matters to you is called a **key event**. You choose it under **Admin**, then **Data display**, then **Events**, by [clicking the star](https://support.google.com/analytics/answer/13128484) next to it. After that, the traffic reports have a column for it.
 
-Here's what High Wire Farm sees when October is over. These numbers are invented:
+Here's what Northline Maps sees when October is over. These numbers are invented:
 
-| Source / medium | Visits | Tickets bought | Share |
+| Source / medium | Visits | Beta sign-ups | Share |
 |---|---|---|---|
 | newsletter / email | 310 | 41 | 13.2% |
 | instagram / social | 190 | 9 | 4.7% |
-| hiking-club / partner | 120 | 22 | 18.3% |
+| mobile-devs / partner | 120 | 22 | 18.3% |
 | linkedin / social | 40 | 2 | 5% |
 | poster / qr | 25 | 1 | 4% |
 | **Total** | **685** | **75** | **10.9%** |
 
-(The Facebook page isn't in there. Somebody pasted the plain link into that post, without the tags. It happens to everyone.)
+(The Facebook page isn't in there, because somebody pasted the plain link into that post, without the tags.)
 
-The newsletter did well, and they expected it to. The surprise is the hiking club. One post in a group they don't even run brought in 22 tickets, and they'd nearly not asked. So for the winter season, they'll write to the climbing club and the scouts as well.
+The newsletter did well, and they expected it to. The surprise is the developer community. One post in a group they don't even run brought in 22 sign-ups, and they'd nearly not asked. So for the next launch, they'll write to two more developer communities as well.
 
-In the other report they can see that, of the newsletter's 41 tickets, 26 came from the top button, 4 from the photo and 11 from the bottom button. The bottom one stays, then.
+In the other report they can see that, of the newsletter's 41 sign-ups, 26 came from the top button, 4 from the photo and 11 from the bottom button, so the bottom one is worth keeping.
 
 ## Do You Need to Tag Every Link?
 
@@ -197,14 +197,14 @@ Nearly every link that points **to** your website from somewhere else, if it's y
 
 There are some you should leave alone:
 
-- **Links inside your own website.** If you put tags on a button that leads from your homepage to your ticket page, you're telling Analytics that the visitor came from the button. You'd lose where they really came from.
+- **Links inside your own website.** If you put tags on a button that leads from your homepage to your pricing page, you're telling Analytics that the visitor came from the button. You'd lose where they really came from.
 - **Google Ads,** if auto-tagging is on, which it normally is. Google adds its own tag.
 - **Links to other people's websites.** The tags would land in their reports.
 - **Links your email tool already tags.** Many can do it for you. In Mailchimp, for example, it's [a setting called Google Analytics link tracking](https://mailchimp.com/help/integrate-google-analytics-with-mailchimp/). Use either the tool's tags or your own. Send yourself a test, click a link, and look at the address bar to see which you've got.
 
 ## Common UTM Mistakes
 
-- **Mixed names.** `Facebook`, `facebook` and `fb` are three sources. If it's happened already, you can't repair the old visits. Pick one, write it down and go on from here.
+- **Mixed names.** `Facebook`, `facebook` and `fb` are three sources. If it's happened already, you can't fix the old visits. Pick one, write it down and go on from here.
 - **Long links in plain sight.** A tagged link in the middle of a post looks like a wire hanging out of a wall. Put it behind a button or words where you can. LinkedIn, Facebook and X show a preview card, so check how it looks before you post.
 - **Link shorteners that lose the tags.** They're fine if they pass everything on. Click on your short link and check the address bar.
 - **One link for everything.** If the same tagged link goes into the email, the bio and the poster, you're back where you started.
@@ -214,11 +214,11 @@ And they won't tell you everything. Somebody may see your post on Monday, hear a
 
 ## UTM Tags in Claritia
 
-Claritia is ours. When you send emails and posts for a campaign with it, [the links carry the campaign's UTM tags](/solutions/growth-teams) already, so there's no sheet to fill in for those. If the link leads to a form you made in Claritia, the form reads the tags too, and you can see which email or post brought in each answer.
+When you send emails and posts for a campaign with Claritia, [the links carry the campaign's UTM tags](/solutions/growth-teams) already, so there's no sheet to fill in for those. If the link leads to a form you made in Claritia, the form reads the tags too, and you can see which email or post brought in each answer.
 
 ![Results of a campaign in Claritia, with a bar for each email and post showing how many sign-ups it brought](/assets/blog/ui/ui-campaigns-results.webp)
 
-It can't read your Google Analytics, though. It can [send form views, starts and answers to it](/integrations/google-analytics), but if you want to know what people did on the rest of your website, you'll look that up in Google Analytics yourself. And it doesn't know about your posters. For those, for your signature and for anything the hiking club shares, you'll still want the sheet. The Free plan covers 500 emails a month and one social account, and after that it costs $59 a month. If tagged links are all you're after, Google's free builder is the better deal.
+It can't read your Google Analytics, though. It can [send form views, starts and answers to it](/integrations/google-analytics), but if you want to know what people did on the rest of your website, you'll look that up in Google Analytics yourself. And it doesn't know about your posters. For those, for your signature and for anything another community shares, you'll still want the sheet. The Free plan covers 500 emails a month and one social account, and after that it costs $59 a month. If tagged links are all you're after, Google's free builder is the better deal.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send a campaign with its links already tagged. There's no card to enter.
 

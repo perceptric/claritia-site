@@ -103,7 +103,7 @@ Emails, texts, phone numbers and AI are charged separately on all of them.
 
 [Claritia](/solutions/agencies) is an AI marketing platform for email, social posts and forms. It isn't a white label product, because the app shows Claritia's name and no plan changes that. It's on this list for agencies whose clients only ever see the finished work.
 
-You begin by giving it the client's website. Claritia learns their colors, fonts and way of writing from it, and keeps notes that you can correct. Then you describe what you need, such as "get people to book their driving test before the summer," and it drafts an email, some posts and a form that look like they belong to that business. You edit them, the client approves, and the campaign goes out from the client's own domain.
+You begin by giving it the client's website. Claritia learns their colors, fonts and way of writing from it, and keeps notes that you can correct. Then you describe what you need, such as "get people to try the new reporting dashboard before their trial ends," and it drafts an email, some posts and a form that look like they belong to that company. You edit them, the client approves, and the campaign goes out from the client's own domain.
 
 So the client's customers see only the client's brand. If you invite the client in to approve something, however, they'll see Claritia in the app. If you want clients to believe the software is yours, choose HighLevel instead.
 
@@ -145,7 +145,7 @@ With yearly billing, six clients on Growth come to $282 a month.
 
 [Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with features made for agencies. You can manage several clients, share templates between them, and set what each one pays. The client is billed through the tool with your markup already included, so you have fewer small invoices to send and chase.
 
-It's also good at keeping designs intact. On the Premier plan you can lock sections of a template, so a client can change a date or a photo without moving the logo or picking a new font. If your clients like to edit things themselves, that will save you some repairs.
+It's also good at keeping designs intact. On the Premier plan you can lock sections of a template, so a client can change a date or a photo without moving the logo or picking a new font. If your clients like to edit things themselves, that will save you some fixing.
 
 The pricing page [lists private labeling](https://www.campaignmonitor.com/pricing/) as well, but it doesn't explain what's included. It might mean your logo on the login page, or only an email footer without Campaign Monitor's name. It doesn't show what agencies pay either, so you'll need to ask about both.
 
@@ -181,7 +181,7 @@ Agency accounts need a quote. For comparison, a single business with up to 2,500
 - **Pricing:** Free for 2,000 contacts; paid plans at $17, $47 and $97 a month
 - **What stands out:** unlimited sub-accounts on every plan, including the free one
 
-[Systeme.io](https://systeme.io/) is an all-in-one tool for sales funnels, email, websites and online courses. If your clients are coaches or trainers, it could replace several tools for each of them.
+[Systeme.io](https://systeme.io/) is an all-in-one tool for sales funnels, email, websites and online courses. If your clients teach online, for example with a paid course on data analysis or coding, it could replace several tools for each of them.
 
 [Its pricing page](https://systeme.io/pricing) lists unlimited sub-accounts and unlimited emails on all four plans. No other tool here gives you a separate space for each client at no charge, so it's a very cheap way for a new agency to get started.
 
@@ -303,9 +303,9 @@ For one client sending up to 5,000 emails a month:
 - **Pricing:** Starter $35/month and Professional $110/month, for 50,000 emails
 - **What stands out:** ten client domains on the Starter plan
 
-[MailerSend](https://www.mailersend.com/) is a transactional email service. It sends the messages a website or app triggers by itself, such as booking confirmations, receipts and password resets. If you built the client's website, you're probably the one they call when those emails don't arrive.
+[MailerSend](https://www.mailersend.com/) is a transactional email service. It sends the messages a website or app triggers by itself, such as sign-up confirmations, receipts and password resets. If you built the client's website, you're probably the one they call when those emails don't arrive.
 
-On the $35 Starter plan you can manage ten client domains, and none of the emails carry MailerSend's logo. There's a drag-and-drop editor on every plan, so you can design a booking confirmation that matches the client's site without writing HTML.
+On the $35 Starter plan you can manage ten client domains, and none of the emails carry MailerSend's logo. There's a drag-and-drop editor on every plan, so you can design a receipt that matches the client's site without writing HTML.
 
 The company describes the $110 Professional plan as [for agencies and white-label resellers](https://www.mailersend.com/pricing). We couldn't find what a reseller gets to rebrand. Since it costs about three times as much, ask what the difference is before you choose it for that reason.
 

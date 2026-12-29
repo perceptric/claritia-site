@@ -6,9 +6,9 @@ kind: campaign
 date: 2027-02-05
 ---
 
-Imagine you own a bike shop and you type this into an AI marketing agent:
+Imagine you do the marketing for a help desk app and you type this into an AI marketing agent:
 
-> Fill our bike repair class. Tuesday, March 16 at 6:30 pm, 16 places, $45 each. Tell people who've bought a bike here first.
+> Fill our live workshop on ticket automation. Tuesday, March 16 at 11 am, online, 16 places, $45 each. Tell paying customers first.
 
 It's an ordinary request, but the results vary a lot between tools. Some will write you a nice announcement and leave the rest to you. Others will design an email, or plan three weeks of messages with a sign-up form. All of them are sold as marketing agents.
 
@@ -18,19 +18,19 @@ If you're in a hurry, Claritia covers a complete campaign, Omnisend is the best 
 
 ## What is an AI marketing agent?
 
-An AI marketing agent is software that takes a goal, works out the steps, and either does them or prepares them for you. "Fill the class" is a goal. "Write me a caption" is a single task, and you don't need an agent for that.
+An AI marketing agent is software that takes a goal, works out the steps, and either does them or prepares them for you. "Fill the workshop" is a goal. "Write me a caption" is a single task, and you don't need an agent for that.
 
 Two other kinds of tool are often sold under the same name:
 
-- **Chat tools** answer the question you ask. You'd get a good announcement for the class, but you'd still have to decide who receives it, build the form and send it.
-- **Automations** follow a rule you set up once, such as sending the address to everyone who books. They're reliable, but they won't plan anything new.
+- **Chat tools** answer the question you ask. You'd get a good announcement for the workshop, but you'd still have to decide who receives it, build the form and send it.
+- **Automations** follow a rule you set up once, such as sending the video link to everyone who books. They're reliable, but they won't plan anything new.
 
-Most small businesses end up using all three. The agent plans the class, the automation confirms each booking, and the chat tool helps with odd bits of writing.
+Most small teams end up using all three. The agent plans the workshop campaign, the automation confirms each booking, and the chat tool helps with odd bits of writing.
 
 ## What to look for in an AI marketing agent
 
 - **Does it plan, or only write?** Ask for a campaign and see if you get dates and audiences along with the text.
-- **Does it know your customers?** The request above depends on knowing who bought a bike. An agent that can't see your list can't separate those people from everyone else.
+- **Does it know your customers?** The request above depends on knowing who's a paying customer. An agent that can't see your list can't separate those people from everyone else.
 - **Will it wait for you?** Look for a clear statement that you approve things first. If you can't find one, ask before you connect your accounts.
 - **What does the price count?** It could be people, contacts, emails, channels or credits. The cheapest tool today may not be the cheapest when your list doubles.
 
@@ -52,28 +52,28 @@ We read the prices on December 22, 2026. Where the table says "not mentioned," t
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams with an event, a launch or a sale that needs more than one email
+- **Best for:** small teams with a launch, a webinar or an event that needs more than one email
 - **Pricing:** $0 for 500 emails a month; Growth $59/month, Pro $199/month, Scale $499/month
 - **What stands out:** it plans who hears what, and when, before you approve anything
 
-[Claritia](/platform/campaigns) is an AI marketing platform with an agent called Tia. From the bike shop's request, it would plan the whole campaign: a sign-up form, an email to people who bought a bike, a second email to everyone else, and posts for LinkedIn, Instagram, X and Facebook. Each piece has a date and a first draft in your brand's colors and tone.
+[Claritia](/platform/campaigns) is an AI marketing platform with an agent called Tia. From the workshop request, it would plan the whole campaign: a sign-up form, an email to paying customers, a second email to everyone else, and posts for LinkedIn, Instagram, X and Facebook. Each piece has a date and a first draft in your brand's colors and tone.
 
-After that, it waits. For each email or post, you can see what will go out, when, and who'll receive it. Check the audience as carefully as the text. A small typo won't do much harm, but thanking 840 people for a bike they never bought would be awkward.
+After that, it waits. For each email or post, you can see what will go out, when, and who'll receive it. Check the audience as carefully as the text. A small typo won't do much harm, but thanking 840 people for a subscription they never bought would be awkward.
 
-The form can take the $45 through Stripe on any paid plan, so people can book and pay in one step. Once the class is running, a workflow can send the address to everyone who booked and a thank-you to everyone who came.
+The form can take the $45 through Stripe on any paid plan, so people can book and pay in one step. Once people are booking, a workflow can send the video link to everyone who booked and a thank-you to everyone who came.
 
-What's left for you is a photo of the workshop, any corrections and the final approval.
+What's left for you is a screenshot for the posts, any corrections and the final approval.
 
 #### Claritia pros and cons
 
-If your marketing is mostly launches, classes, events or seasonal sales, Claritia covers more of the work than anything else in this guide. The other six each handle one part, usually email or social.
+If your marketing is mostly launches, webinars, events or limited offers, Claritia covers more of the work than anything else in this guide. The other six each handle one part, usually email or social.
 
 It's a weaker choice for a store that lives on repeat orders, because Omnisend has more ready-made emails for that. If you're happy with your current email tool and only want nicer designs, Brew is simpler to add.
 
 **Where Claritia shines:**
-- **Different people get different messages**: You can describe a group in plain words, and the plan can treat past buyers and new people separately.
+- **Different people get different messages**: You can describe a group in plain words, and the plan can treat customers and new people separately.
 - **Sign-ups are part of the plan**: The emails and posts lead to a form made for the same campaign. With Brew, Jasper or Copy.ai, you'd have to build one elsewhere.
-- **The whole shop can use it**: Paid plans don't charge for extra teammates, while Jasper costs $69 for each seat.
+- **The whole team can use it**: Paid plans don't charge for extra teammates, while Jasper costs $69 for each seat.
 
 **What could be improved:**
 - **No video networks**: It doesn't post to TikTok or YouTube, so it won't help much if your customers are mainly there.
@@ -109,7 +109,7 @@ You also have a choice about sending. Brew can send from your own domain, or you
 
 Brew suits a company that sends a lot of email and isn't happy with how it looks. With 50,000 emails on the Growth plan, it also gives you plenty of room to send.
 
-It only handles email, so the bike shop would still need posts, a form and someone to check that the details match. Claritia covers those for $59, although with fewer emails included.
+It only handles email, so the help desk company would still need posts, a form and someone to check that the details match. Claritia covers those for $59, although with fewer emails included.
 
 **Where Brew shines:**
 - **Very little design work**: Your brand is applied from the start, so you spend your time on the message.
@@ -142,7 +142,7 @@ New customers were being offered half price [on Growth](https://brew.new/pricing
 
 The point of that setup is consistency. When five people write for the same company, customers can often tell. Jasper gives everyone the same voice and the same facts to start from, and it can rework one piece for several channels.
 
-A small business gets less from it. If one person writes everything, the voice is already consistent. Several of the best features, including custom agents, a style guide and document collaboration, are only on the Business plan, which doesn't have a public price.
+A small team gets less from it. If one person writes everything, the voice is already consistent. Several of the best features, including custom agents, a style guide and document collaboration, are only on the Business plan, which doesn't have a public price.
 
 #### Jasper pros and cons
 
@@ -151,7 +151,7 @@ Jasper is worth a demo if you have a marketing team, several writers and enough 
 For a single owner or a two-person team, it's hard to recommend at $69 a seat. It doesn't mention sending emails or publishing posts, so you'd still need tools for both. Copy.ai gives you five seats for $29 if you mainly want help with drafts.
 
 **Where Jasper shines:**
-- **A saved brand voice**: Pro includes two, so you could keep one for customers and one for the trade.
+- **A saved brand voice**: Pro includes two, so you could keep one for customers and one for developers.
 - **Text and images in one tool**: You can write the copy, create a picture and remove its background without switching apps.
 - **Languages**: The pricing page says it writes in more than 30.
 
@@ -183,9 +183,9 @@ Simplified says that you approve what the agents make before it goes out. The Pr
 
 #### Simplified pros and cons
 
-For a café, a salon or a clothing brand with an active Instagram account, Simplified offers a lot for a low price. We'd start with pay as you go and move to Pro if you use it every week.
+For a consumer app, a mobile game or a gadget brand with an active Instagram account, Simplified offers a lot for a low price. We'd start with pay as you go and move to Pro if you use it every week.
 
-It isn't built for managing a customer list, so it couldn't tell the bike buyers apart from everyone else. Claritia or Omnisend would handle that part.
+It isn't built for managing a customer list, so it couldn't tell the paying customers apart from everyone else. Claritia or Omnisend would handle that part.
 
 **Where Simplified shines:**
 - **You approve first**: The website says so clearly, which several tools here don't.
@@ -217,7 +217,7 @@ It isn't built for managing a customer list, so it couldn't tell the bike buyers
 
 The workflows are what make it different. You save a sequence, such as "read this company's website, find three things to mention, then write a first message," and run it again for the next company. If you contact 20 businesses a week, that could save you most of a day.
 
-It's less useful for work that changes each time. A bike shop might run a repair class in March and a group ride in April, so there wouldn't be much to repeat. The page is also unclear about cost here: workflows run on credits, and it doesn't say whether the Chat plan includes any.
+It's less useful for work that changes each time. A help desk company might run a workshop in March and launch an integration in April, so there wouldn't be much to repeat. The page is also unclear about cost here: workflows run on credits, and it doesn't say whether the Chat plan includes any.
 
 #### Copy.ai pros and cons
 
@@ -242,7 +242,7 @@ There's [one self-serve plan](https://www.copy.ai/prices), and paying yearly sav
 - **Chat**: $29/month. 5 seats, unlimited words in chat and unlimited projects.
 - **Enterprise**: custom pricing, with guided setup and connections to your sales tools.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it a request like the bike shop's, with your own date and price.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it a request like the workshop one, with your own date and price.
 
 ### 6. Omnisend
 
@@ -254,13 +254,13 @@ There's [one self-serve plan](https://www.copy.ai/prices), and paying yearly sav
 
 It also comes with ready-made versions of the emails most stores need, including welcome messages, abandoned cart reminders and thank-you notes after a purchase. If you haven't set those up yet, they're usually a better place to start than a new campaign.
 
-It depends on that store data, though. If a bike shop sells most of its bikes over the counter, those buyers may never appear in the online store, and Omnisend couldn't write to them as past customers.
+It depends on that store data, though. A software company that bills subscriptions through its own app has no store orders to read, so Omnisend couldn't use them to pick out paying customers.
 
 #### Omnisend pros and cons
 
 If you sell online, Omnisend should be near the top of your list. It has the lowest starting price of the seven for a plan billed monthly, and the ready-made workflows cover the emails that tend to bring in sales.
 
-For a class, a service or an event, most of its features won't apply. It also doesn't cover social posts, so you'd need Simplified or Claritia for those.
+For software, a service or an event, most of its features won't apply. It also doesn't cover social posts, so you'd need Simplified or Claritia for those.
 
 **Where Omnisend shines:**
 - **Suggestions based on orders**: You can target people by what they've bought, which works better than guessing from email opens.
@@ -298,7 +298,7 @@ Because it's open source, you can read the code or run it on your own server. Se
 
 Postiz is a good choice for someone technical who's already happy with their AI assistant and only needs a place to schedule and publish.
 
-If you'd rather sign up and start straight away, Simplified includes its own AI and costs less on yearly billing. Postiz doesn't do email or forms, so it won't fill a class by itself.
+If you'd rather sign up and start straight away, Simplified includes its own AI and costs less on yearly billing. Postiz doesn't do email or forms, so it won't fill a workshop by itself.
 
 **Where Postiz shines:**
 - **No second AI to pay for**: It works with the assistant you have, through a direct connection on every plan.
@@ -333,26 +333,26 @@ If you already pay for Klaviyo or HubSpot, try their built-in agents before you 
 
 ## What a good campaign plan looks like
 
-Most agents will show you a plan that looks organized, so it helps to know what a good one contains. Here's an example for the bike repair class. The shop has 1,100 people on its email list, and 260 of them have bought a bike there.
+Most agents will show you a plan that looks organized, so it helps to know what a good one contains. Here's an example for the ticket automation workshop. The help desk company has 1,100 people on its email list, and 260 of them are paying customers.
 
 | Date | What goes out | Who gets it |
 |---|---|---|
 | Thu, February 25 | Sign-up form with payment | Anyone with the link |
-| Tue, March 2 | Email: "You get first pick" | The 260 who bought a bike |
-| Thu, March 4 | Email: "Never fixed a puncture? Good" | The other 840 |
-| Thu, March 4 | Instagram and Facebook post | Followers |
-| Tue, March 9 | Post: "What to wear (not that)" | Followers |
-| Sat, March 13 | Reminder, if there are places left | People who clicked and didn't book |
-| Mon, March 15 | Address, parking, bring your bike | The 16 who booked |
+| Tue, March 2 | Email: "You get first pick" | The 260 paying customers |
+| Thu, March 4 | Email: "Never automated a ticket? Start here" | The other 840 |
+| Thu, March 4 | LinkedIn and X post | Followers |
+| Tue, March 9 | Post: "Three ticket rules we'll build" | Followers |
+| Fri, March 12 | Reminder, if there are places left | People who clicked and didn't book |
+| Mon, March 15 | Video link, start time, what to set up first | The 16 who booked |
 | Wed, March 17 | Thanks, and the date of the next one | The 16 who came |
 
 A few things make this plan work:
 
 - **The form is ready first**, because every message links to it.
-- **The two groups get different emails.** Regular customers want to hear they have first choice, while beginners may be worried they'll be the only one who can't fix a puncture.
-- **It continues after the class.** People who enjoyed this one are the easiest to invite to the next.
+- **The two groups get different emails.** Customers want to hear they have first choice, while people who are new to the app may worry that they'll be the only beginner.
+- **It continues after the workshop.** People who enjoyed this one are the easiest to invite to the next.
 
-It would still need a person to check it. The agent might not know that Saturday is the shop's busiest day, or that a sign on the counter would reach people who never open emails. And if the class sells out by March 10, somebody should cancel the reminder.
+It would still need a person to check it. The agent might not know that a big release is planned for March 9, or that a message inside the app would reach people who never open emails. And if the workshop sells out by March 10, somebody should cancel the reminder.
 
 Read the plan before you read the drafts. Once you start correcting sentences, it's easy to miss that an email is going to the wrong people or on the wrong day.
 
@@ -364,13 +364,13 @@ Choose two from the table and give both the same request on the same day. Use a 
 - Do different groups of people get different messages?
 - Does every message lead to the same place to sign up?
 - Can you see what goes out, when, and to whom?
-- Does it tell you what you still need to do, like taking a photo?
+- Does it tell you what you still need to do, like making a screenshot?
 
 If one has the better plan and the other has the better writing, choose the better plan. A flat sentence takes a minute to fix. A schedule that emails the same person three times in two days is harder to spot.
 
 ## Is an AI marketing agent worth the money?
 
-A full class in this example brings in 16 × $45, which is $720. Two places are worth $90, so if an agent helps you fill two that would have stayed empty, a $59 plan has paid for itself that month.
+A full workshop in this example brings in 16 × $45, which is $720. Two places are worth $90, so if an agent helps you fill two that would have stayed empty, a $59 plan has paid for itself that month.
 
 You won't know in advance whether it will, since some people would have come anyway. Use a link you can track in each message and count the bookings at the end.
 
@@ -378,7 +378,7 @@ Check the sending limits too. The plan above comes to about 1,130 emails plus a 
 
 ## When a simple automation is enough
 
-If something should happen the same way every time, use an automation. Everyone who books needs the same address and the same receipt, and there's no benefit in having an AI write a new version for each person. It only adds a chance of getting the start time wrong.
+If something should happen the same way every time, use an automation. Everyone who books needs the same video link and the same receipt, and there's no benefit in having an AI write a new version for each person. It only adds a chance of getting the start time wrong.
 
 Set those messages up once, test them, and use the agent for work that's new each time.
 

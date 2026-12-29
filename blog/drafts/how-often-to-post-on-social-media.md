@@ -150,20 +150,20 @@ Keep the number the same for two months. Then look at your reach for the whole w
 
 ## You Don't Need the Same Number All Year
 
-This is something the studies can't tell you, because they mix everybody together. Lots of businesses have a season.
+This is something the studies can't tell you, because they mix everybody together. Lots of tech companies have a season.
 
-Take a corn maze, which we've made up. It's open for eight weeks, from the middle of September to early November. The rest of the time it's a field. Posting three times a week in February would be a struggle, and nobody's looking for a maze.
+Take an app for filing your own taxes, which we've made up. Its customers are busy for eight weeks, from the middle of February to the middle of April. The rest of the time they'd rather not think about it. Posting three times a week in August would be a struggle, and nobody's looking for a tax app.
 
 | When | Posts a week | What about |
 |---|---|---|
-| December to June | 1 | The field, the tractor, choosing this year's design |
-| July to mid-September | 2 | The corn's growing. Someone's lost already |
-| Mid-September to early November | 5 | Opening hours, mud report, lost dads, last weekends |
-| Rest of November | 1 | Thank you, and the drone photo of the whole design |
+| May to November | 1 | One tip on keeping receipts, one new feature, the people on the team |
+| December to mid-February | 2 | What's changed for this year, what to collect, when the forms arrive |
+| Mid-February to mid-April | 5 | Deadlines, common mistakes, support hours, how to get more time |
+| Rest of April | 1 | Thank you, and how many returns people filed |
 
-Over the year, that comes to about 95 posts, or fewer than two a week. About 40 of them go out in the eight weeks that count. And the quiet months still have one a week, so when September comes, people haven't forgotten them.
+Over the year, that comes to about 95 posts, or fewer than two a week. About 40 of them go out in the eight weeks that count. And the quiet months still have one a week, so when February comes, people haven't forgotten the app.
 
-If you've got a season, put your posts there. An accountant's is before the tax deadline. A florist has February and May.
+If you've got a season, put your posts there. A tool for online stores has the weeks before Black Friday. A budgeting app has January.
 
 ## When Is It Too Much?
 
@@ -192,13 +192,13 @@ chat | Answer | Ten minutes a day
 
 **Do the week in one go.** Writing three posts in a row takes less time than writing one on three different days. You don't have to get started three times.
 
-**Keep two spare.** Posts that could go out any week: an answer to a common question, a photo of how something's made. When someone's ill or the van breaks down, you're covered.
+**Keep two spare.** Posts that could go out any week: an answer to a common question, a screenshot of a feature people miss. When someone's ill or a release goes wrong, you're covered.
 
 **Reuse the good ones.** Most of your followers didn't see it in March. Change the first line, take a new photo and post it again in June.
 
 **Let something else press the button.** Every scheduling tool can put up a week's posts for you. [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) does Facebook and Instagram for free, and [Buffer](https://buffer.com/pricing) was free for three accounts with ten posts waiting on each when we looked on December 22, 2026. At three a week, that's three weeks ahead. There are more in our list of [free social media schedulers](/blog/best-free-social-media-schedulers).
 
-[Claritia](/platform/social) is ours. It has a queue: you set your days, say three a week, and new posts take the next free place. If you've run out of ideas, you can ask for a week of posts and it'll draft them for LinkedIn, Instagram, Facebook and X, and wait for you to change and approve them. It doesn't post to TikTok, YouTube or Pinterest. The Free plan has one social account, so look at that first if posting three times a week on one network is the whole plan. The paid plans start at [$59 a month](/pricing), and they make more sense if you send emails as well.
+[Claritia](/platform/social) has a queue: you set your days, say three a week, and new posts take the next free place. If you've run out of ideas, you can ask for a week of posts and it'll draft them for LinkedIn, Instagram, Facebook and X, and wait for you to change and approve them. It doesn't post to TikTok, YouTube or Pinterest. The Free plan has one social account, so look at that first if posting three times a week on one network is the whole plan. The paid plans start at [$59 a month](/pricing), and they make more sense if you send emails as well.
 
 ![A month of posts for four networks in Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
 
