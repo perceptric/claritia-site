@@ -80,7 +80,7 @@ It's the one nearly everybody starts with. We've got [ten examples of welcome em
 
 **When** somebody asks a kitchen fitter for a quote and ticks "this month," **then** the owner gets a message on her phone. If they tick "just looking," they get a price guide and nobody calls.
 
-This is a condition doing something useful. Two people filled in the same form, and they need very different things. The word for looking after the second one until they're ready is [lead nurturing](/blog/lead-nurturing-software).
+This is a condition doing something useful. Two people filled in the same form, and they need very different things. The word for looking after the second one until they're ready is [lead nurturing](/blog/best-lead-nurturing-software).
 
 ### 3. The basket
 

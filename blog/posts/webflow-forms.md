@@ -345,7 +345,7 @@ Jotform Bronze: 34
 Claritia Growth: 47
 :::
 
-For more tools that work on any site, see our list of [free HTML form builders](/blog/free-html-form-builder).
+For more tools that work on any site, see our list of [free HTML form builders](/blog/best-free-html-form-builders).
 
 ## FAQs about Webflow forms
 

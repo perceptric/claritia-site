@@ -312,7 +312,7 @@ Most lead magnets stop at the delivery email, and that's a pity, because you've 
 - **Three days later:** ask if it helped, or answer the question people usually have next. For the boots, that's "How much does a new heel cost?"
 - **A couple of weeks later:** tell them how to take the next step with you, with the price.
 
-After that they get your normal newsletter. If what you sell takes months to decide on, you'll want something longer, and our comparison of [lead nurturing software](/blog/lead-nurturing-software) has a plan for a kitchen fitter you can borrow.
+After that they get your normal newsletter. If what you sell takes months to decide on, you'll want something longer, and our comparison of [lead nurturing software](/blog/best-lead-nurturing-software) has a plan for a kitchen fitter you can borrow.
 
 ## Doing This in Claritia
 

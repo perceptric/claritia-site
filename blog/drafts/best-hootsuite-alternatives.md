@@ -452,7 +452,7 @@ There are good reasons to stay, and it's worth checking them before you cancel:
 - **You're one person with a very large number of accounts.** Hootsuite Professional doesn't limit them, and most of its competitors do.
 - **You use the inbox automation and message routing.** If those save you several hours a week, a cheaper tool could cost you more in time.
 - **You work in a regulated industry.** Compliance tools are part of Hootsuite Enterprise, so ask any replacement for the same thing in writing.
-- **You're a nonprofit.** [Hootsuite's nonprofit discount](https://www.hootsuite.com/about/hootgiving) brings Standard down to $39 a person. We compare more options in our guide to [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits).
+- **You're a nonprofit.** [Hootsuite's nonprofit discount](https://www.hootsuite.com/about/hootgiving) brings Standard down to $39 a person. We compare more options in our guide to [social media tools for nonprofits](/blog/best-social-media-management-tools-for-nonprofits).
 
 If one unused seat is the main problem, look at who has logged in recently. Removing somebody who left last year may be all you need to do.
 

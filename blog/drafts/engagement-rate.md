@@ -173,7 +173,7 @@ And neither number tells you whether anyone bought a kite. A post saying "we ope
 
 Wait a week before you write anything down. A post from yesterday is still collecting.
 
-If you use a scheduling tool, it probably shows engagement already. [Claritia](/platform/social), ours, lists followers, reach and engagement for each of your Instagram, Facebook, LinkedIn and X accounts in one place, and next to it how many people signed up through your forms because of a post. It doesn't cover TikTok, and it won't show you other people's accounts. For those, we compared [social media analytics tools](/blog/social-media-analytics-tools).
+If you use a scheduling tool, it probably shows engagement already. [Claritia](/platform/social), ours, lists followers, reach and engagement for each of your Instagram, Facebook, LinkedIn and X accounts in one place, and next to it how many people signed up through your forms because of a post. It doesn't cover TikTok, and it won't show you other people's accounts. For those, we compared [social media analytics tools](/blog/best-social-media-analytics-tools).
 
 ![Reach, engagements, posts and sign-ups from social media for the last 30 days in Claritia](/assets/blog/ui/ui-social-analytics.webp)
 

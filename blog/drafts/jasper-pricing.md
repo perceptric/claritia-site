@@ -151,7 +151,7 @@ Jasper's page includes a question about nonprofits, but the answer didn't show f
 
 ### 4. Check the tools you already have
 
-Your email tool or your social scheduler may include AI writing, and it may be part of the price you already pay. If it can handle half of what you write, you may not need a separate writing tool. Our list of [AI marketing tools](/blog/ai-marketing-tools) shows what each kind does.
+Your email tool or your social scheduler may include AI writing, and it may be part of the price you already pay. If it can handle half of what you write, you may not need a separate writing tool. Our list of [AI marketing tools](/blog/best-ai-marketing-tools) shows what each kind does.
 
 ## Is Jasper worth it?
 

@@ -175,7 +175,7 @@ The comparison above is about a group that shares the work, which is where Hoots
 - **You run many local pages.** One seat on Professional costs $79 a month with unlimited accounts. A charity with 30 branch pages, managed by one person, would pay less than $3 for each page. A tool that charges by account can't match that.
 - **You need to know what people say about you.** Brand monitoring is part of Standard, at $39 a person. If your charity works on a public issue and has to respond when it's discussed, this is a good reason to choose Hootsuite, even if posting alone would be cheaper elsewhere.
 
-The pattern is that Hootsuite is good value for a charity when few people do a lot of work in it. If you want to see the regular prices and the points where they increase, read our [Hootsuite pricing guide](/blog/hootsuite-pricing). For a wider choice of tools, we've also compared [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits).
+The pattern is that Hootsuite is good value for a charity when few people do a lot of work in it. If you want to see the regular prices and the points where they increase, read our [Hootsuite pricing guide](/blog/hootsuite-pricing). For a wider choice of tools, we've also compared [social media tools for nonprofits](/blog/best-social-media-management-tools-for-nonprofits).
 
 ## FAQs about Hootsuite nonprofit pricing
 

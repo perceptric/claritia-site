@@ -196,7 +196,7 @@ In Claritia she'd type "Fill 12 seats at our beginners' game night on July 24," 
 
 ![A March calendar in Claritia with 16 posts planned across four networks](/assets/blog/ui/ui-social-calendar.webp)
 
-It doesn't know Gloria, so you'd have to tell it about her. It posts to Instagram, Facebook, LinkedIn and X, so if you're on TikTok or Pinterest, use Buffer. Growth is [$59 a month](/pricing), or $47 billed yearly, with five social accounts and 10,000 emails. For social posts alone, a free tool is the better buy. If you're somewhere in between, we've compared [marketing calendar software](/blog/marketing-calendar-software) of all sizes.
+It doesn't know Gloria, so you'd have to tell it about her. It posts to Instagram, Facebook, LinkedIn and X, so if you're on TikTok or Pinterest, use Buffer. Growth is [$59 a month](/pricing), or $47 billed yearly, with five social accounts and 10,000 emails. For social posts alone, a free tool is the better buy. If you're somewhere in between, we've compared [marketing calendar software](/blog/best-marketing-calendar-software) of all sizes.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with whatever you'd like to fill next month, and see the calendar it drafts.
 

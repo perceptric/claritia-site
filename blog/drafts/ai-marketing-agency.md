@@ -201,7 +201,7 @@ The strategy row is easy to misread, so it's worth a closer look. A tool can tur
 
 There is also a middle option, which is software with a person attached. [Blaze Pro](https://www.blaze.ai/pricing), for example, is $499 a month with a named specialist who does the work while you approve it. It starts with a three-month term. This can suit a business that has nobody to run a tool and finds a full agency too expensive.
 
-For a closer look at what software can cover alone, read our guide to [AI CMO tools](/blog/ai-cmo).
+For a closer look at what software can cover alone, read our guide to [AI CMO tools](/blog/best-ai-cmo-tools).
 
 ## Questions to ask an AI marketing agency
 
@@ -285,7 +285,7 @@ When the campaign ends, the report lists sign-ups by email and post. If most of 
 
 Claritia is a strong fit if you need regular emails, posts and forms, and have someone who can review drafts each week. Consider an agency instead if ads, search work or blog articles are your main need, because Claritia doesn't do any of the three. It wouldn't solve the roofing company's problem, for example.
 
-Our list of [AI marketing tools for small businesses](/blog/ai-marketing-tools) covers other options.
+Our list of [AI marketing tools for small businesses](/blog/best-ai-marketing-tools) covers other options.
 
 ## How to work with an AI marketing agency
 

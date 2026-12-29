@@ -340,7 +340,7 @@ Most small events won't need more than the first one:
 
 For a small, free event, it's a good choice. It costs nothing, most people have used it before, and since January 2026 you can [close a form on a date or after a set number of answers](https://workspaceupdates.googleblog.com/2026/01/forms-stop-collecting-responses.html). Google says a few extra answers can get through if several people submit at once, so set the limit slightly below your real one.
 
-Google Forms isn't suited to paid events. You'd have to ask for a bank transfer and match each payment to a name yourself. If you're charging, use Tally or [another form that takes payments](/blog/online-form-with-payment).
+Google Forms isn't suited to paid events. You'd have to ask for a bank transfer and match each payment to a name yourself. If you're charging, use Tally or [another form that takes payments](/blog/best-payment-form-builders).
 
 ## When do you get the money?
 

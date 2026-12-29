@@ -349,7 +349,7 @@ Keep the page alive anyway, because buyers look it up. Put your news, job ads an
 
 Once a week is fine, and twice is plenty. At two a week, this list lasts 20 weeks, and by then you'll have had new decisions, new mistakes and another trade show.
 
-For the first month you could do 5, 3, 28 and 15, one a week. That's something funny, something surprising, something kind and something honest. If you'd like the posts to go out on their own while you're on the road, we've compared the tools in our guide to [LinkedIn post schedulers](/blog/linkedin-post-scheduler), and there's another on [the best time to post on LinkedIn](/blog/best-time-to-post-on-linkedin).
+For the first month you could do 5, 3, 28 and 15, one a week. That's something funny, something surprising, something kind and something honest. If you'd like the posts to go out on their own while you're on the road, we've compared the tools in our guide to [LinkedIn post schedulers](/blog/best-linkedin-post-schedulers), and there's another on [the best time to post on LinkedIn](/blog/best-time-to-post-on-linkedin).
 
 Then answer the comments. That's where the person who'd introduce you to three others turns up.
 

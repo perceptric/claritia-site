@@ -257,7 +257,7 @@ The design is plain and mostly white. It goes with almost any website, but it wo
 
 If you're paying Wufoo for a simple form or two, Tally could take that cost away completely. It's the easiest one on this list to recommend for a small budget.
 
-You may need something else if customers pay in different ways, since Tally only names Stripe. We have a separate list of [forms that take payments](/blog/online-form-with-payment).
+You may need something else if customers pay in different ways, since Tally only names Stripe. We have a separate list of [forms that take payments](/blog/best-payment-form-builders).
 
 **Where Tally shines:**
 - **Free without the usual catch**: You don't lose access to your answers or run out of forms partway through the year.

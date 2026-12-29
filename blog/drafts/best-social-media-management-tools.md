@@ -31,7 +31,7 @@ If you have one account and post twice a week, probably not. Facebook and Instag
 
 A tool starts to pay off when two people share the work, or when you're on three or more networks and one keeps getting forgotten. Customers ask questions wherever they happen to be, so there may be one on Instagram, another on Facebook and a review on Google, all on the same day. Seeing them in one list means fewer get missed.
 
-If you only want help posting on time, our comparison of [social media schedulers for small teams](/blog/social-media-schedulers) has cheaper options.
+If you only want help posting on time, our comparison of [social media schedulers for small teams](/blog/best-social-media-schedulers) has cheaper options.
 
 ## What to look for
 
@@ -236,7 +236,7 @@ You can create posts, stories and ads for both networks and publish them now or 
 
 The numbers are called Insights. They show reach, reactions, comments and link clicks for both accounts, which is enough to tell which posts people liked.
 
-What it won't do is leave Meta. There's no LinkedIn, TikTok, X or Google, and we found no mention of approvals on its page. If you'd like to see how the posting part works, we wrote a guide to [scheduling Facebook posts](/blog/facebook-post-scheduler).
+What it won't do is leave Meta. There's no LinkedIn, TikTok, X or Google, and we found no mention of approvals on its page. If you'd like to see how the posting part works, we wrote a guide to [scheduling Facebook posts](/blog/best-facebook-post-schedulers).
 
 #### Meta Business Suite pros and cons
 
@@ -468,7 +468,7 @@ A scheduler publishes your posts at the time you choose. A management tool also 
 
 ### How much should a small business spend on social media tools?
 
-Most can stay between nothing and $70 a month. The tools here that cost more mostly charge per person or are made for larger teams. For the lowest prices, see our list of [cheap social media management tools](/blog/cheap-social-media-management-tools).
+Most can stay between nothing and $70 a month. The tools here that cost more mostly charge per person or are made for larger teams. For the lowest prices, see our list of [cheap social media management tools](/blog/best-cheap-social-media-management-tools).
 
 ### Can one tool handle reviews too?
 

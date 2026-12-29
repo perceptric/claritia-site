@@ -27,7 +27,7 @@ Most of them include some mix of these:
 - A contact list, connected social accounts, or both
 - A calendar, and a step where a person approves the work
 
-If you only need help with one task, such as designing a flyer or checking your grammar, a single-purpose app will be cheaper. We compare several in our list of [AI marketing tools](/blog/ai-marketing-tools).
+If you only need help with one task, such as designing a flyer or checking your grammar, a single-purpose app will be cheaper. We compare several in our list of [AI marketing tools](/blog/best-ai-marketing-tools).
 
 ## What to look for in an AI marketing platform
 
@@ -399,7 +399,7 @@ Think about where your customers usually hear from you:
 - You already have the channels and need more writing: **Jasper**
 - You work alone and need help with everything: **Sintra**
 
-If what matters most is how well a platform knows your customers, our comparison of [agentic marketing platforms](/blog/agentic-marketing-platform) looks at that in more detail.
+If what matters most is how well a platform knows your customers, our comparison of [agentic marketing platforms](/blog/best-agentic-marketing-platforms) looks at that in more detail.
 
 ## How to test an AI marketing platform
 

@@ -1,5 +1,5 @@
 ---
-title: 6 AI CMO Tools in 2027: Features and Pricing
+title: 6 Best AI CMO Tools in 2027: Features and Pricing
 description: What an AI CMO can take over, what stays with you, and 6 tools compared by features and price, plus the one page to write before you try any of them.
 category: AI
 kind: campaign
@@ -303,7 +303,7 @@ It mostly comes down to which part of marketing isn't getting done:
 
 You probably don't need more than two of these. One should help new people find you, and the other should help people who already know you buy. If you have a decent customer list, start with the second kind, since those people are quicker to win over.
 
-For more options sorted by job, see our list of [AI marketing tools for small business](/blog/ai-marketing-tools).
+For more options sorted by job, see our list of [AI marketing tools for small business](/blog/best-ai-marketing-tools).
 
 ## Write a one-page brief first
 
@@ -368,4 +368,4 @@ Not in the full sense. It plans and produces campaigns, while strategy stays wit
 
 ### What's the difference between an AI CMO and an AI agent?
 
-An AI agent handles one kind of task, such as sorting your inbox or writing posts. An AI CMO is usually several agents working from one marketing plan. If you only have one job to hand over, a single agent is simpler and cheaper, and you can compare a few in this list of [AI agents for small business](/blog/ai-agents-for-small-business).
+An AI agent handles one kind of task, such as sorting your inbox or writing posts. An AI CMO is usually several agents working from one marketing plan. If you only have one job to hand over, a single agent is simpler and cheaper, and you can compare a few in this list of [AI agents for small business](/blog/best-ai-agents-for-small-business).

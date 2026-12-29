@@ -254,7 +254,7 @@ You get two versions in your brand's voice with a subject line and a preview for
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give it your four lines and see what comes back.
 
-If you'd like to compare a few tools first, we've looked at the [best AI email writers](/blog/ai-email-writer).
+If you'd like to compare a few tools first, we've looked at the [best AI email writers](/blog/best-ai-email-writers).
 
 ## Conclusion
 

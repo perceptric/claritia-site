@@ -326,7 +326,7 @@ All [three plans](https://statusbrew.com/pricing) come with a 14-day trial that 
 - You run ads and miss the comments: **Sendible**
 - You have a big Page and a spam problem: **Statusbrew**
 
-Start with Meta Business Suite if you're not sure. Schedule three posts this week, and only look further if something gets in your way. When a second person starts writing, Buffer at $24 is the option to beat. If Instagram matters more to you than Facebook, compare these [Instagram scheduling tools](/blog/instagram-scheduling-tools) instead.
+Start with Meta Business Suite if you're not sure. Schedule three posts this week, and only look further if something gets in your way. When a second person starts writing, Buffer at $24 is the option to beat. If Instagram matters more to you than Facebook, compare these [Instagram scheduling tools](/blog/best-instagram-scheduling-tools) instead.
 
 ## What should you schedule on Facebook?
 
@@ -366,4 +366,4 @@ We couldn't find a reliable source either way. To check on your own Page, schedu
 
 ### How much does a Facebook scheduling tool cost?
 
-For one person with a Page and an Instagram account, between $0 and $69 a month on this list. Most small Pages can stay at $0. For more low-cost options, see our guide to [cheap social media tools](/blog/cheap-social-media-management-tools).
+For one person with a Page and an Instagram account, between $0 and $69 a month on this list. Most small Pages can stay at $0. For more low-cost options, see our guide to [cheap social media tools](/blog/best-cheap-social-media-management-tools).

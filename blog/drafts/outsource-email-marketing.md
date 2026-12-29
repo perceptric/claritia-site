@@ -192,7 +192,7 @@ That's also why nothing leaves until an owner approves it. This is the card you'
 
 Growth is $59 a month with 10,000 emails. Four emails to 1,900 people uses 7,600. Teammates are free, so you can also mix the two: invite a freelancer in to improve the drafts, and keep the last yes for yourself.
 
-It won't suit you if nobody will ever sit down and approve things, because the drafts just pile up. And on Growth, the automatic email that follows a form doesn't come from your own domain. That starts on Pro, at $199. If you're wondering what else an agent could take off you, we compared eight [AI agents for small businesses](/blog/ai-agents-for-small-business).
+It won't suit you if nobody will ever sit down and approve things, because the drafts just pile up. And on Growth, the automatic email that follows a form doesn't come from your own domain. That starts on Pro, at $199. If you're wondering what else an agent could take off you, we compared eight [AI agents for small businesses](/blog/best-ai-agents-for-small-business).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to get next month's emails drafted, and time how long you spend fixing them.
 

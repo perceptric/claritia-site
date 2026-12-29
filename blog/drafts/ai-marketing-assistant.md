@@ -28,7 +28,7 @@ It's software that plans, writes and organizes marketing when you ask it to. You
 
 What you need to know about yours is how far it can go by itself. Some only write, and you copy the text somewhere else, so you're bound to see it again before anyone else does. Others can schedule posts and send emails. If yours is one of those, a person has to say yes first, and the tool shouldn't let anyone skip it.
 
-The ones that do several steps in a row without being asked for each are usually called [AI marketing agents](/blog/ai-marketing-agent). Everything here goes for them too, only more so.
+The ones that do several steps in a row without being asked for each are usually called [AI marketing agents](/blog/best-ai-marketing-agents). Everything here goes for them too, only more so.
 
 ## What a Bad Draft Looks Like
 

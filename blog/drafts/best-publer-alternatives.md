@@ -362,7 +362,7 @@ Publer is still the better choice for some people:
 - **You work alone or with one other person.** The price per account is low, and you aren't paying for many extra members.
 - **You schedule in very large batches.** Uploading a spreadsheet of posts is one of the things Publer does well.
 - **You post to WordPress, Telegram and Mastodon.** None of the seven tools here lists all three.
-- **You're a charity.** Publer gives charities 50% off. You'll find similar offers in our list of [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits).
+- **You're a charity.** Publer gives charities 50% off. You'll find similar offers in our list of [social media tools for nonprofits](/blog/best-social-media-management-tools-for-nonprofits).
 
 If you do leave, save your recycled posts before you cancel. They won't carry on publishing once your Publer account is closed, and it's easy to forget how many of them there are.
 

@@ -16,7 +16,7 @@ This guide compares eight of them on three things: what you put in, what you get
 
 An AI social media post generator is a tool that turns a short instruction into a post you can publish. You type what happened or what you'd like to say, choose your networks, and get a draft for each one to edit.
 
-It's different from an AI social media manager, which also decides what you should talk about each week. We have [a separate guide to those](/blog/ai-social-media-managers). With a generator, the idea comes from you. That's often an advantage, because your ideas come from your own business, while an AI's ideas tend to suit almost anyone.
+It's different from an AI social media manager, which also decides what you should talk about each week. We have [a separate guide to those](/blog/best-ai-social-media-managers). With a generator, the idea comes from you. That's often an advantage, because your ideas come from your own business, while an AI's ideas tend to suit almost anyone.
 
 ## What to look for in a post generator
 
@@ -427,7 +427,7 @@ Write one post for each of these networks: [names]. Give each one a different fi
 
 Always keep the last sentence. Without it, the AI may make up a detail to fill a gap, and you don't want to find out on Friday that you've promised free delivery.
 
-If Instagram is your main network, our guide to [AI Instagram post generators](/blog/ai-instagram-post-generator) goes further into captions, carousels and images.
+If Instagram is your main network, our guide to [AI Instagram post generators](/blog/best-ai-instagram-post-generators) goes further into captions, carousels and images.
 
 ## What to check before you publish
 

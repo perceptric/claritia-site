@@ -267,10 +267,10 @@ A workflow can also send a message to [Slack](/integrations/slack) or [Microsoft
 Some things to know before you try it:
 
 - **There's no lead scoring.** If you need it, [HubSpot Marketing Hub](https://www.hubspot.com/pricing/marketing) has it from Professional, which is $890 a month plus a required $3,000 for onboarding (December 22, 2026).
-- **Salesforce is only on Scale,** and it isn't in the trial. HubSpot and the others are. If Salesforce is what you're really here for, read [email marketing for Salesforce](/blog/email-marketing-for-salesforce) first, because other tools may suit you better.
+- **Salesforce is only on Scale,** and it isn't in the trial. HubSpot and the others are. If Salesforce is what you're really here for, read [email marketing for Salesforce](/blog/best-email-marketing-tools-for-salesforce) first, because other tools may suit you better.
 - **It isn't for cold email.** Our terms only allow writing to people who've agreed to hear from you.
 
-A year of Growth, paid monthly, is $708. The setup on one deal in our example is $12,000. At those numbers the price isn't what decides it. What you want to know is whether you'd still be writing the monthly email in month five without some help. We've put more tools side by side in our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
+A year of Growth, paid monthly, is $708. The setup on one deal in our example is $12,000. At those numbers the price isn't what decides it. What you want to know is whether you'd still be writing the monthly email in month five without some help. We've put more tools side by side in our list of [B2B email marketing software](/blog/best-b2b-email-marketing-software).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and have your pricing form and the emails after it drafted today.
 

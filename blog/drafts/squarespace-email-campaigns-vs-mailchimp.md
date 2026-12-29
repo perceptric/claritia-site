@@ -161,4 +161,4 @@ If the list itself is the problem, start with the form.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and add a sign-up popup to your Squarespace site this week.
 
-Our guide on [how to build an email list](/blog/how-to-build-an-email-list) explains other ways to find new subscribers, and we've also compared [email tools for small businesses](/blog/email-marketing-platforms-for-small-business) more widely.
+Our guide on [how to build an email list](/blog/how-to-build-an-email-list) explains other ways to find new subscribers, and we've also compared [email tools for small businesses](/blog/best-email-marketing-platforms-for-small-business) more widely.

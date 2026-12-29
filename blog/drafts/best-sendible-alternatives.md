@@ -330,7 +330,7 @@ If you mainly schedule posts, it's expensive for what you'd use. Most of the too
 - You answer reviews for restaurants and hotels: **Vista Social**
 - You run email for your clients too: **Claritia**
 
-You can also split them. An agency might keep ten social-only clients on Metricool and use Claritia for the two who want newsletters. For the rest of your software, from proposals to invoicing, see our guide to [marketing software for agencies](/blog/marketing-software-for-agencies).
+You can also split them. An agency might keep ten social-only clients on Metricool and use Claritia for the two who want newsletters. For the rest of your software, from proposals to invoicing, see our guide to [marketing software for agencies](/blog/best-marketing-software-for-agencies).
 
 ## Is it worth moving your clients?
 

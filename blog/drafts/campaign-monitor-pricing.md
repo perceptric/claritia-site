@@ -116,7 +116,7 @@ Campaign Monitor has several features made for agencies. You can bill clients th
 
 The page does mention three conditions that affect the quote. Agencies can sign a contract or pay as they go. The 10% yearly discount doesn't apply to them. Some of the AI tools may not be available on agency accounts.
 
-When you ask for a quote, say how many client accounts you'll have and how many emails each one sends in a month, since those two numbers describe the work better than a total number of contacts does. If the AI tools are part of the reason you're interested, ask about them by name. Our guide to [white label email tools](/blog/white-label-email-marketing) covers other options for agencies that want their own logo on the product.
+When you ask for a quote, say how many client accounts you'll have and how many emails each one sends in a month, since those two numbers describe the work better than a total number of contacts does. If the AI tools are part of the reason you're interested, ask about them by name. Our guide to [white label email tools](/blog/best-white-label-email-marketing-tools) covers other options for agencies that want their own logo on the product.
 
 ## How much does the Salesforce integration cost?
 
@@ -124,7 +124,7 @@ Campaign Monitor lists more than 250 integrations, and Salesforce is one of them
 
 That means you'd have two bills and two support teams: one for the emails and one for the link to Salesforce. For a company with 5,000 contacts on Essentials, $117 becomes $142 a month. Before you sign up, ask Beaufort 12 what the app needs from your Salesforce account and who to contact if records stop syncing.
 
-If this connection is the main reason you're looking for a new tool, compare the choices in our guide to [email tools that work with Salesforce](/blog/email-marketing-for-salesforce) first.
+If this connection is the main reason you're looking for a new tool, compare the choices in our guide to [email tools that work with Salesforce](/blog/best-email-marketing-tools-for-salesforce) first.
 
 ## How to pay less for Campaign Monitor
 

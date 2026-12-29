@@ -165,7 +165,7 @@ After closing, by invitation, with something to drink. Show them what's coming n
 
 ### 34. Teach a class
 
-If people keep asking how you do it, charge them $30 and show them. Ten people around a table pays for the materials and the wine. A class also brings in the ones who'd never dare to walk in and just look. If you'd like to take the money when they sign up, here are [forms that take payments](/blog/online-form-with-payment).
+If people keep asking how you do it, charge them $30 and show them. Ten people around a table pays for the materials and the wine. A class also brings in the ones who'd never dare to walk in and just look. If you'd like to take the money when they sign up, here are [forms that take payments](/blog/best-payment-form-builders).
 
 ### 35. Sell gift cards with a little extra on top
 

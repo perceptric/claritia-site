@@ -267,7 +267,7 @@ If it comes out slower, look at the replies you're giving. "Make it better" cost
 You'll know when it's time, because you'll run into something.
 
 - **You keep hitting the limit.** The free versions slow down or stop after a certain amount of use. The first paid plans cost about $20 a month: [Claude Pro](https://claude.com/pricing) is $20 and [Google AI Pro](https://gemini.google/subscriptions/) is $19.99. We read those on December 22, 2026.
-- **You're tired of copying and pasting.** The chat gives you words, and then you've still got to put them into an email tool, find a picture, open Instagram and remember to do it on Thursday. Tools made for marketing do that part. Here's our comparison of [AI marketing tools](/blog/ai-marketing-tools), and a guide to what an [AI marketing assistant](/blog/ai-marketing-assistant) should be able to do.
+- **You're tired of copying and pasting.** The chat gives you words, and then you've still got to put them into an email tool, find a picture, open Instagram and remember to do it on Thursday. Tools made for marketing do that part. Here's our comparison of [AI marketing tools](/blog/best-ai-marketing-tools), and a guide to what an [AI marketing assistant](/blog/ai-marketing-assistant) should be able to do.
 - **You want longer prompts for bigger jobs.** We've written those up in [ChatGPT for marketing](/blog/chatgpt-for-marketing), and most of them work in Claude and Gemini as well.
 
 ### Where Claritia comes in

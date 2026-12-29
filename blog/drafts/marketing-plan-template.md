@@ -158,7 +158,7 @@ At Copper Street the cards are for strangers. The counter is for the people sitt
 
 Twelve bags from 1,500 cards is fewer than one in a hundred. That's a cautious guess, and it's meant to be. If the plan only works when one stranger in ten says yes, it doesn't work.
 
-Two or three places done every week will get you further than seven that you visit when you feel guilty. If social media is one of yours, choose the network your customers use and leave the others alone. We've compared the [tools for scheduling posts](/blog/social-media-schedulers) separately, and for email there's a guide to [building a list](/blog/how-to-build-an-email-list) if you haven't got one.
+Two or three places done every week will get you further than seven that you visit when you feel guilty. If social media is one of yours, choose the network your customers use and leave the others alone. We've compared the [tools for scheduling posts](/blog/best-social-media-schedulers) separately, and for email there's a guide to [building a list](/blog/how-to-build-an-email-list) if you haven't got one.
 
 ### The money
 
@@ -205,7 +205,7 @@ The plan says what you've decided. It doesn't say what goes out on Thursday, so 
 
 They send half the cards in September and keep the other half for October, so if the first lot brings in nobody, they've got 750 left with a chance to change what's printed on them.
 
-For the day-to-day version, there's a [content calendar template](/blog/content-calendar-template) with a row for every email and post. If you're planning a single push, like a launch or an event, our [marketing planning software](/blog/marketing-planning-software) article has a shorter brief that's made for one campaign. And if line 6 is still empty, have a look at what [12 small teams did](/blog/marketing-campaign-examples).
+For the day-to-day version, there's a [content calendar template](/blog/content-calendar-template) with a row for every email and post. If you're planning a single push, like a launch or an event, our [marketing planning software](/blog/best-marketing-planning-software) article has a shorter brief that's made for one campaign. And if line 6 is still empty, have a look at what [12 small teams did](/blog/marketing-campaign-examples).
 
 ## Doing the Work in Claritia
 

@@ -194,7 +194,7 @@ Tansy Lane Bees
 
 The second email, two weeks on, is one question: "Is everything the way you expected?" It's for the client with a small complaint who doesn't want to make a fuss. Asked directly, they'll tell you, and it's still small.
 
-If you sell software, this is the email that goes out when someone opens an account. That's a bigger subject, so it has [its own guide](/blog/saas-email-marketing).
+If you sell software, this is the email that goes out when someone opens an account. That's a bigger subject, so it has [its own guide](/blog/best-saas-email-marketing-tools).
 
 ### 9. The one who went quiet
 

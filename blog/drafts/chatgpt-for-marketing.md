@@ -191,7 +191,7 @@ So don't ask for a finished email in one go. If everything arrives at once, you 
 4. Send yourself a test and read it on your phone.
 5. Then approve it.
 
-ChatGPT doesn't replace the email tool, either. It doesn't keep your subscribers, it doesn't take people off when they opt out, and it can't deliver anything. Your email tool does all that, and ChatGPT works through it. If you haven't got one yet, we've compared a few in [the best AI email writers](/blog/ai-email-writer), and there's a full checklist in our guide to [AI email marketing](/blog/ai-email-marketing).
+ChatGPT doesn't replace the email tool, either. It doesn't keep your subscribers, it doesn't take people off when they opt out, and it can't deliver anything. Your email tool does all that, and ChatGPT works through it. If you haven't got one yet, we've compared a few in [the best AI email writers](/blog/best-ai-email-writers), and there's a full checklist in our guide to [AI email marketing](/blog/ai-email-marketing).
 
 ## Four Habits That Keep You Out of Trouble
 

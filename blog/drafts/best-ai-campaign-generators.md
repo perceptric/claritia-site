@@ -421,4 +421,4 @@ For a class, an event or a small offer, three or four weeks and five to eight pi
 
 ### Is an AI campaign generator the same as an AI marketing agent?
 
-They're close. A generator creates the pieces and stops there, while an agent may also look at the results and suggest what to do next. You can compare some of those in our guide to [AI marketing agents](/blog/ai-marketing-agent).
+They're close. A generator creates the pieces and stops there, while an agent may also look at the results and suggest what to do next. You can compare some of those in our guide to [AI marketing agents](/blog/best-ai-marketing-agents).

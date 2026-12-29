@@ -158,7 +158,7 @@ search | Read everything on Friday | Note what you'd have said differently
 check | Add the next account | Only if you're comfortable
 :::
 
-A week of real work shows you what the software does when nobody is watching, and that is hard to learn from a demo. Remember that Marblism's refund period is 7 days, so read the first week's work before that date passes. Our guide to [AI agents for small business](/blog/ai-agents-for-small-business) can help you decide how much to hand over after that.
+A week of real work shows you what the software does when nobody is watching, and that is hard to learn from a demo. Remember that Marblism's refund period is 7 days, so read the first week's work before that date passes. Our guide to [AI agents for small business](/blog/best-ai-agents-for-small-business) can help you decide how much to hand over after that.
 
 ## Marketing
 

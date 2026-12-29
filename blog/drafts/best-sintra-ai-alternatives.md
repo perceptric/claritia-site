@@ -374,4 +374,4 @@ For marketing, Planable or Claritia AI, since neither charges for a second user.
 
 ### Should I let any of these tools into my email?
 
-Start with an inbox that doesn't contain anything sensitive, and let the tool write drafts for a few weeks before you trust it with more. Our guide to [AI agents for small business](/blog/ai-agents-for-small-business) explains which jobs to hand over first.
+Start with an inbox that doesn't contain anything sensitive, and let the tool write drafts for a few weeks before you trust it with more. Our guide to [AI agents for small business](/blog/best-ai-agents-for-small-business) explains which jobs to hand over first.

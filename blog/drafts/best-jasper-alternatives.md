@@ -447,4 +447,4 @@ Averi, because it also chooses topics and publishes the articles. Blaze writes b
 
 ### Do I need an AI writer at all?
 
-You may not. If the thing slowing you down is planning, design or scheduling, a different kind of tool will help more. Our list of [AI marketing tools](/blog/ai-marketing-tools) is sorted by job.
+You may not. If the thing slowing you down is planning, design or scheduling, a different kind of tool will help more. Our list of [AI marketing tools](/blog/best-ai-marketing-tools) is sorted by job.

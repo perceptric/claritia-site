@@ -481,7 +481,7 @@ You can for a handful a day. Once customers are waiting for them, use a service 
 
 ### Can the same service send my newsletter?
 
-Often, yes. Keep newsletters on a separate stream or subdomain. If they're as important to you as the receipts, see our list of [email APIs for marketing](/blog/email-marketing-api).
+Often, yes. Keep newsletters on a separate stream or subdomain. If they're as important to you as the receipts, see our list of [email APIs for marketing](/blog/best-email-marketing-apis).
 
 ### Do I need my own IP address?
 

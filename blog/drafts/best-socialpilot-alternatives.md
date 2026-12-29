@@ -374,7 +374,7 @@ The page only lists extra users for the Agency plan, at $5 each. It's worth aski
 
 ### Is there a free SocialPilot alternative?
 
-Yes. SocialPilot has no free plan, but Buffer, Social Champ, Metricool, Zoho Social and Claritia do. Buffer's is the most useful for scheduling, with three accounts. For low-cost paid options, see our guide to [cheap social media tools](/blog/cheap-social-media-management-tools).
+Yes. SocialPilot has no free plan, but Buffer, Social Champ, Metricool, Zoho Social and Claritia do. Buffer's is the most useful for scheduling, with three accounts. For low-cost paid options, see our guide to [cheap social media tools](/blog/best-cheap-social-media-management-tools).
 
 ### Does SocialPilot have social listening?
 

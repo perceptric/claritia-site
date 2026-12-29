@@ -29,7 +29,7 @@ In marketing, most of them do a few of these jobs:
 
 An agent helps most when you have a job that takes a few hours every week and looks roughly the same each time. Drafts are a good example. Fixing one that's nearly right takes a few minutes, while starting from a blank page can hold you up for days.
 
-If the work you'd hand over adds up to less than two hours a week, you may not need an agent yet. A free [AI marketing tool](/blog/ai-marketing-tools) will probably cover it.
+If the work you'd hand over adds up to less than two hours a week, you may not need an agent yet. A free [AI marketing tool](/blog/best-ai-marketing-tools) will probably cover it.
 
 ## What to look for in an AI agent
 
@@ -429,4 +429,4 @@ It probably is if one task takes you several hours a week. If your time goes on 
 
 ### Is an AI agent the same as an AI CMO?
 
-No. You give an agent a goal, while an [AI CMO](/blog/ai-cmo) is meant to help you choose the goal as well. For a closer look at how agents work through a campaign, read our guide to [agentic marketing](/blog/agentic-marketing).
+No. You give an agent a goal, while an [AI CMO](/blog/best-ai-cmo-tools) is meant to help you choose the goal as well. For a closer look at how agents work through a campaign, read our guide to [agentic marketing](/blog/agentic-marketing).

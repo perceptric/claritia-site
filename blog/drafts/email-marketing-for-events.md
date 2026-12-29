@@ -90,7 +90,7 @@ Ask only for what you'll use on the day. For the bee day, that's four things: a 
 
 "How did you hear about us?" is interesting, but nobody will need it on September 18. Ask in a later email. Our [event registration form](/templates/events-registration) is a decent start, and you can delete whatever you don't need.
 
-A form that takes payment does the job when there are one or two ticket prices and one door. If you need barcodes, numbered seats or people scanning at three entrances, use a ticketing service, and bring the guest list back into your email tool afterward. Everything else here still applies. We've compared ways to take the money in our guide to [online forms with payment](/blog/online-form-with-payment).
+A form that takes payment does the job when there are one or two ticket prices and one door. If you need barcodes, numbered seats or people scanning at three entrances, use a ticketing service, and bring the guest list back into your email tool afterward. Everything else here still applies. We've compared ways to take the money in our guide to [online forms with payment](/blog/best-payment-form-builders).
 
 ## Emails Before the Event
 

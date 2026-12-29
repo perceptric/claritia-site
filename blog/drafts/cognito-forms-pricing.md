@@ -114,7 +114,7 @@ You can create as many organizations as you like in one account, but each one ne
 
 ### Payment fees
 
-Every plan can take payments, but the pricing page doesn't say which payment processors it works with, or whether a fee is added to each sale. A processor normally charges its own fee as well. If you plan to collect deposits, ask Cognito Forms both questions first, because even a small percentage adds up over a registration season. Our guide to [forms that take payments](/blog/online-form-with-payment) shows what other tools say about their fees.
+Every plan can take payments, but the pricing page doesn't say which payment processors it works with, or whether a fee is added to each sale. A processor normally charges its own fee as well. If you plan to collect deposits, ask Cognito Forms both questions first, because even a small percentage adds up over a registration season. Our guide to [forms that take payments](/blog/best-payment-form-builders) shows what other tools say about their fees.
 
 ### Going over your entries
 

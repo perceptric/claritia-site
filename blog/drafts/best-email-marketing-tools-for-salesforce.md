@@ -1,5 +1,5 @@
 ---
-title: Email Marketing for Salesforce: 5 Tools That Connect (2027)
+title: 5 Best Email Marketing Tools for Salesforce (2027)
 description: Compare 5 email marketing tools that connect to Salesforce, with real prices, what your sales reps will see, and a five-lead test to run before you sign.
 category: Email
 kind: integration

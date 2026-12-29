@@ -209,7 +209,7 @@ If you write every week, the copying gets old, and it's nicer to have the AI ins
 
 You can't just read down the price column, because they aren't selling the same thing. Brevo and Claritia charge for the emails you send. The rest charge for how many people are on your list. If you have a big list and write once a month, the first kind is usually cheaper. If you have a small list and write to it constantly, work out both before you choose.
 
-So if your tool has AI already, stay put and use it. For a plain newsletter on a small budget, look at Brevo or GetResponse. An online store will get more out of Klaviyo. And if the same person does your emails, your social posts and your forms, that's who we made Claritia for. There are more kinds of tools in our list of [AI marketing tools](/blog/ai-marketing-tools).
+So if your tool has AI already, stay put and use it. For a plain newsletter on a small budget, look at Brevo or GetResponse. An online store will get more out of Klaviyo. And if the same person does your emails, your social posts and your forms, that's who we made Claritia for. There are more kinds of tools in our list of [AI marketing tools](/blog/best-ai-marketing-tools).
 
 ## How AI Email Works in Claritia
 

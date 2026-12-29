@@ -403,7 +403,7 @@ If you have space in the queue but nothing to put in it, our guide to [turning o
 
 A free plan is fine for as long as it lets you do your work. There are three common reasons to move on:
 
-- **Someone is going to help you.** You'll want a second login, and these plans are made for one person. We compare the options in our guide to [social media schedulers for small teams](/blog/social-media-schedulers).
+- **Someone is going to help you.** You'll want a second login, and these plans are made for one person. We compare the options in our guide to [social media schedulers for small teams](/blog/best-social-media-schedulers).
 - **You're skipping posts to stay under the limit.** If you have something worth saying and don't publish it because of a cap, $5 or $6 an account is money well spent.
 - **You're writing everything twice.** This happens when you announce something on social media and then write it all again as an email.
 
@@ -427,7 +427,7 @@ Yes. Buffer, Social Champ, Publer and Metricool all support TikTok on their free
 
 ### Can I schedule Instagram posts for free?
 
-Yes, with any of the first seven tools here. Use a business or creator account, or you may only get a reminder to post. Our guide to [Instagram scheduling tools](/blog/instagram-scheduling-tools) goes into more detail.
+Yes, with any of the first seven tools here. Use a business or creator account, or you may only get a reminder to post. Our guide to [Instagram scheduling tools](/blog/best-instagram-scheduling-tools) goes into more detail.
 
 ### Which free scheduler includes X?
 

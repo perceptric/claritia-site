@@ -362,7 +362,7 @@ You'd buy one [plan](/pricing) for each client:
 - **Growth**: $59/month, or $47 billed yearly. 5 social accounts, 10,000 emails and 2,000 AI credits.
 - **Pro**: $199/month, or $159 billed yearly. 15 social accounts, 50,000 emails and 7,500 AI credits.
 
-For tools that cover the rest of the agency, from email to project planning, see our list of [marketing software for agencies](/blog/marketing-software-for-agencies).
+For tools that cover the rest of the agency, from email to project planning, see our list of [marketing software for agencies](/blog/best-marketing-software-for-agencies).
 
 ## Client approvals and reports compared
 
@@ -406,7 +406,7 @@ We'll send the coming week's posts by 3 pm every Tuesday. [Name] approves them b
 If we haven't heard back by then, we'll [hold the posts / publish them as sent]. Changes after approval count as extra work.
 :::
 
-There's more about this in our comparison of [content approval software](/blog/content-approval-software).
+There's more about this in our comparison of [content approval software](/blog/best-content-approval-software).
 
 ## How to move clients to a new tool
 

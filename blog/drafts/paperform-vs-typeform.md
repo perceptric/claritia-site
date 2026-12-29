@@ -159,7 +159,7 @@ Yes, and it doesn't expire. It takes 30 submissions a month and shows a Paperfor
 
 ### Which is better for payments, Paperform or Typeform?
 
-Paperform, because it works with four payment services on every plan and charges no fee of its own. If payments are your main concern, we compare more tools in our guide to [online forms with payment](/blog/online-form-with-payment).
+Paperform, because it works with four payment services on every plan and charges no fee of its own. If payments are your main concern, we compare more tools in our guide to [online forms with payment](/blog/best-payment-form-builders).
 
 ### Do Paperform and Typeform limit the number of forms?
 

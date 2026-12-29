@@ -391,7 +391,7 @@ Claritia won't send anything until you approve it. Klaviyo and ActiveCampaign al
 
 ### What's the difference between an agentic platform and an AI agent?
 
-The platform stores your contacts, sends the messages and records the results, while the agent is the part that plans and writes. Some agents are sold separately and connect to the tools you already have. You can compare several in this guide to [AI marketing agents](/blog/ai-marketing-agent).
+The platform stores your contacts, sends the messages and records the results, while the agent is the part that plans and writes. Some agents are sold separately and connect to the tools you already have. You can compare several in this guide to [AI marketing agents](/blog/best-ai-marketing-agents).
 
 ### Do I have to move my whole list to try one?
 

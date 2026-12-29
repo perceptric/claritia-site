@@ -153,7 +153,7 @@ Knowing every new feature of every app is further down the list than people thin
 | Answering people | Simple questions only | Yes, with a list of answers | Complaints, and anything sensitive |
 | Numbers | Collecting them, yes | Yes | Deciding what to do about them |
 
-Publishing is the first one to give away. It's dull and a tool does it better than you. [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) schedules Facebook and Instagram for free. [Buffer](https://buffer.com/pricing) is free for three accounts, with ten posts waiting on each (we checked on December 22, 2026), and it covers TikTok and LinkedIn as well. We've put the good ones side by side in our list of [social media management tools](/blog/social-media-management-tools).
+Publishing is the first one to give away. It's dull and a tool does it better than you. [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) schedules Facebook and Instagram for free. [Buffer](https://buffer.com/pricing) is free for three accounts, with ten posts waiting on each (we checked on December 22, 2026), and it covers TikTok and LinkedIn as well. We've put the good ones side by side in our list of [social media management tools](/blog/best-social-media-management-tools).
 
 Answering people is the last one to give away. You can get help with it, but someone from the business should read what's coming in, because that's where you hear what customers want.
 

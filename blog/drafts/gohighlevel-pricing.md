@@ -164,7 +164,7 @@ If you only want your costs back, the $297 plan seems to be enough. If you plan 
 
 ## Is GoHighLevel worth it?
 
-For an agency that works with local businesses, it often is. Those clients depend on phone calls and bookings, and HighLevel brings together a sales pipeline, funnels, calendars, reviews and texts. It also has ready-made accounts for particular businesses, such as gyms and dentists, so you don't have to build every client's system from the beginning. Contacts and users are unlimited, which means that you aren't charged for a longer list or a new colleague. And of the tools we've read about, it's the clearest choice for [selling software under your own name](/blog/white-label-email-marketing).
+For an agency that works with local businesses, it often is. Those clients depend on phone calls and bookings, and HighLevel brings together a sales pipeline, funnels, calendars, reviews and texts. It also has ready-made accounts for particular businesses, such as gyms and dentists, so you don't have to build every client's system from the beginning. Contacts and users are unlimited, which means that you aren't charged for a longer list or a new colleague. And of the tools we've read about, it's the clearest choice for [selling software under your own name](/blog/best-white-label-email-marketing-tools).
 
 For one business that mostly sends newsletters and publishes posts, it's probably more than you need. There is a lot to set up and to learn, and you'd pay for parts you don't use. The AI needs attention too. HighLevel's own page says that it requires setup and "ongoing human oversight," so somebody on your team has to have time for that.
 

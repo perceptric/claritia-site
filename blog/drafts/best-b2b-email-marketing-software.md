@@ -424,7 +424,7 @@ It opens with what the current situation costs, because that's what finance will
 
 To send this at the right time, you need to know when the contract ends. Add "When does your current contract run out?" to your form, and you'll have that date for every new lead.
 
-The people in finance probably aren't on your list, but many of them are on LinkedIn, so share the same points there. If you need a tool for that, here's a comparison of [LinkedIn post schedulers](/blog/linkedin-post-scheduler).
+The people in finance probably aren't on your list, but many of them are on LinkedIn, so share the same points there. If you need a tool for that, here's a comparison of [LinkedIn post schedulers](/blog/best-linkedin-post-schedulers).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and draft your next three months of emails and LinkedIn posts.
 
@@ -436,7 +436,7 @@ It depends on your CRM. With HubSpot, compare HubSpot's own tools with Claritia.
 
 ### Which email tool works best with Salesforce?
 
-Campaign Monitor with its $25 app is the simplest option. ActiveCampaign Enterprise has better automation, and Claritia syncs both ways on its $499 plan. There's more in our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce).
+Campaign Monitor with its $25 app is the simplest option. ActiveCampaign Enterprise has better automation, and Claritia syncs both ways on its $499 plan. There's more in our guide to [email marketing for Salesforce](/blog/best-email-marketing-tools-for-salesforce).
 
 ### How often should a B2B company send emails?
 

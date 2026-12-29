@@ -148,7 +148,7 @@ LinkedIn can do this by itself, for free:
 
 To change your mind, start a new post, click the clock again and choose **View all scheduled posts**.
 
-That's all you need for one profile. If you post from a profile and a page, or to other networks as well, a separate tool saves you doing it twice. We compared eight of them in our guide to [LinkedIn post schedulers](/blog/linkedin-post-scheduler).
+That's all you need for one profile. If you post from a profile and a page, or to other networks as well, a separate tool saves you doing it twice. We compared eight of them in our guide to [LinkedIn post schedulers](/blog/best-linkedin-post-schedulers).
 
 One of them is ours. [Claritia](/platform/social) writes and schedules posts for LinkedIn, Instagram, Facebook and X. You give it the idea, it drafts a version for each network and suggests a time when your followers are online, and you can change that to Tuesday at 4 if you'd rather. Nothing is published until you say yes. Comments from all your accounts come into one inbox, so the half hour of answering doesn't mean four open tabs. There's a Free plan for one person and one social account. Beyond that it costs $59 a month, which is too much if one LinkedIn post a week is all you do. LinkedIn's own clock is free.
 

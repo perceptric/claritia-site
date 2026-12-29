@@ -141,7 +141,7 @@ That's common, and it's good news. It means you can post when it suits you. Stay
 
 TikTok has its own scheduler. On a computer, go to tiktok.com, upload the video, switch on the schedule option and choose a day and time. [TikTok's guide](https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance) says you can go up to 10 days ahead, and that you can't edit a video once it's scheduled. If you spot a typo, you delete it and upload it again. If the option isn't there, you may need to switch to a business account first, under Settings and then Account.
 
-If you want to plan further ahead or post the same video to other networks, use a scheduling tool. [Buffer](https://buffer.com/pricing) is free for three accounts with ten posts waiting on each (we checked on December 22, 2026), and TikTok can be one of them. Metricool and Later do TikTok too. We've compared more of them in our list of [social media schedulers](/blog/social-media-schedulers).
+If you want to plan further ahead or post the same video to other networks, use a scheduling tool. [Buffer](https://buffer.com/pricing) is free for three accounts with ten posts waiting on each (we checked on December 22, 2026), and TikTok can be one of them. Metricool and Later do TikTok too. We've compared more of them in our list of [social media schedulers](/blog/best-social-media-schedulers).
 
 Our own tool, [Claritia](/platform/social), doesn't post to TikTok, so it won't help you with this one. It writes and schedules posts for Instagram, Facebook, LinkedIn and X. If your TikTok video is announcing something, a new class or a sale, it can take care of the posts and the email that go with it, and you upload the video yourself.
 

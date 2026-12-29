@@ -143,7 +143,7 @@ Its main advantage is payments. Tally only names Stripe, while Paperform works w
 
 The free plan is far smaller than Tally's, with 30 submissions a month. Calculations also start on Pro, so an order form that adds up a total will cost you $49 a month from the beginning.
 
-We compare more options in our guide to [online forms with payment](/blog/online-form-with-payment).
+We compare more options in our guide to [online forms with payment](/blog/best-payment-form-builders).
 
 #### Paperform pros and cons
 

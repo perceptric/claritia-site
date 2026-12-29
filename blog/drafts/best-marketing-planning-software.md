@@ -182,7 +182,7 @@ That goes well beyond planning, and it suits a business whose customers are onli
 
 Clear up one thing before you connect your accounts. The pricing page raises the question of whether posts wait for your approval, but we couldn't find the answer. Since the agents write in your company's name, ask.
 
-For more on this kind of tool, see our guide to [AI CMO tools](/blog/ai-cmo).
+For more on this kind of tool, see our guide to [AI CMO tools](/blog/best-ai-cmo-tools).
 
 #### Okara pros and cons
 
@@ -341,7 +341,7 @@ If the writing is fine and deadlines slip, choose one of the last three:
 - You're watching several campaigns: **Asana**
 - You have a short list and want to keep it simple: **Trello**
 
-If you mainly want to see what goes out on which day, that's a calendar, and we've compared [marketing calendar software](/blog/marketing-calendar-software) separately.
+If you mainly want to see what goes out on which day, that's a calendar, and we've compared [marketing calendar software](/blog/best-marketing-calendar-software) separately.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** by pasting in your goal, and see the plan and first drafts it comes back with.
 

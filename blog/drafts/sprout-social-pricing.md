@@ -142,7 +142,7 @@ Each seat already includes 100 AI credits a month. Start with those and see who 
 
 ### Is there a Sprout Social nonprofit discount?
 
-There may be. Sprout's pricing page includes a question about special pricing for nonprofits, but the answer wasn't in the text we could read. Contact them before you sign up. If the price is still too high afterward, our guide to [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits) lists some with lower prices.
+There may be. Sprout's pricing page includes a question about special pricing for nonprofits, but the answer wasn't in the text we could read. Contact them before you sign up. If the price is still too high afterward, our guide to [social media tools for nonprofits](/blog/best-social-media-management-tools-for-nonprofits) lists some with lower prices.
 
 ## Is Sprout Social worth it?
 
@@ -150,7 +150,7 @@ It's worth it for teams that use social media as a customer service desk. If peo
 
 It's harder to justify for a small team that mostly plans and publishes. Such a team pays for the inbox, the tags and the reports with every seat, and uses the calendar. There are cheaper ways to get a calendar.
 
-There is also a middle group: small teams that do need an inbox, but not everything around it. [Vista Social](/blog/vista-social-pricing) includes an inbox and review management in a plan for two people that costs $80 a month, billed yearly. We compare more options in our list of [cheap social media management tools](/blog/cheap-social-media-management-tools). If you're choosing between two larger tools, see [Sprout Social vs Hootsuite](/blog/sprout-social-vs-hootsuite).
+There is also a middle group: small teams that do need an inbox, but not everything around it. [Vista Social](/blog/vista-social-pricing) includes an inbox and review management in a plan for two people that costs $80 a month, billed yearly. We compare more options in our list of [cheap social media management tools](/blog/best-cheap-social-media-management-tools). If you're choosing between two larger tools, see [Sprout Social vs Hootsuite](/blog/sprout-social-vs-hootsuite).
 
 ## Claritia vs Sprout Social pricing
 

@@ -30,6 +30,19 @@ Aim for about 250 to 400 words a tool. A tool with little to say can be shorter.
 - No strings of tiny fragments, no punchline at the end of each paragraph, no invented character who walks through every tool ("The gym pays:", "For Priya:"). Take those out. A one-sentence example inside a review is fine.
 - No em dashes, no "not just X but Y", no "game-changer", "seamless", "robust", "effortless", "elevate", "unlock", "delve".
 
+## Examples: SaaS and tech companies only
+
+This goes for every article on the blog, not only the "best tools" ones. Claritia is for SaaS and tech companies, so that's who the examples are about.
+
+- Never a local business: no café, bakery, bookshop, florist, gym, salon, restaurant, repair shop, school, camp, clinic, dentist, plumber, roofer, wedding planner, photographer, farm, museum, club, market stall and so on. That covers the intro, reviews, tables, `:::` blocks, sample emails, posts, captions, templates, briefs and FAQs.
+- Use a software or tech company, and say what it sells in plain words: a help desk app, invoicing software, a payroll tool, an API for payments or maps, a security scanner, an analytics tool, a video editor, an AI notetaker, a design tool, a password manager, a hosting company, a developer tool, an HR platform, a data connector, a field service app, a learning platform, a hardware startup. Pick a different one for each article.
+- Use what those companies really send and post: a product launch, a changelog, trial onboarding, a trial that's ending, a webinar, a waitlist or beta, a demo request, a pricing change, a feature people haven't tried, a new integration, a renewal, an incident update, a customer story, a conference, a hiring post, a launch on Product Hunt.
+- Use the people who work there: a founder, a product marketer, a growth lead, customer success, a developer advocate, sales. Readers are a marketing team of one to ten.
+- Don't make a made-up company the main character of an article, and don't use a real company's name for an invented example. Invented names stay plain and clearly examples.
+- Swap the whole situation, so it makes sense for software: "Saturday's bread workshop" becomes "Thursday's webinar on the new API", not "Saturday's software workshop". Keep the numbers (list size, emails a month, people, prices) so sums and charts still hold, or work every one of them out again.
+- An article about one kind of business (email marketing for restaurants, hotels, real estate, churches, lawyers, nonprofits, higher education, car dealerships …) keeps that business as its subject, because that's what people searched for. Take out other local businesses from it. In articles about ecommerce or Shopify, use an online store that sells tech, such as keyboards, headphones, chargers, smart lights or webcams.
+- A picture that shows a local business stays for now, with its alt text. Don't describe the business in the sentences around it more than you must.
+
 ## Claritia
 
 - Write about it in the third person, like every other tool: "Claritia is …", "it does …". Never "our product", "our own tool", "we make it", "we built it", "it's ours", "that's us", "we do four". Never say a tool in the list belongs to us or to a sister company. Take out every line like that, wherever it is in the article, the FAQ and the tables included.
@@ -49,6 +62,7 @@ Aim for about 250 to 400 words a tool. A tool with little to say can be shorter.
 
 ## Keep
 
+- The address (file name) of a "best tools" article is always `best-…-tools`, `-software`, `-platforms`, `-alternatives` and so on, and the title has "Best" in it. When one changes, the old address gets a line in `Caddyfile`.
 - Front matter as it is (title, description, category, kind, date, logos). A live post in `blog/posts` gets `updated: 2026-12-29`.
 - The number and order of the tools, and every screenshot. Every link that's there now should still be somewhere in the article, unless it only existed to disclose who makes Claritia.
 - `:::` blocks (chart, email, board, compare, steps, copy …) that still help. Remove one only if it was built around the invented character and says nothing without it, and don't write new kinds. No captions.

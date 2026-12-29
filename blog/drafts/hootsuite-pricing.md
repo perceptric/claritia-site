@@ -162,7 +162,7 @@ The yearly rate is lower, but it's a commitment for twelve months. Three seats o
 
 ### 6. Ask about the nonprofit rate
 
-Registered charities that qualify can save up to 60% with yearly billing. That brings Essentials to $27 and Standard to $39 a person. The discount has its own conditions, and charities have cheaper options as well, which we list in our guide to [social media tools for nonprofits](/blog/social-media-management-tools-for-nonprofits).
+Registered charities that qualify can save up to 60% with yearly billing. That brings Essentials to $27 and Standard to $39 a person. The discount has its own conditions, and charities have cheaper options as well, which we list in our guide to [social media tools for nonprofits](/blog/best-social-media-management-tools-for-nonprofits).
 
 ## Is Hootsuite worth it?
 

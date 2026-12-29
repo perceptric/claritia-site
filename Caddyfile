@@ -101,6 +101,58 @@
 	@oldcal path /integrations/google-calendar /integrations/google-calendar/ /integrations/outlook /integrations/outlook/ /integrations/zoom /integrations/zoom/ /integrations/google-meet /integrations/google-meet/ /integrations/webex /integrations/webex/ /integrations/whereby /integrations/whereby/ /integrations/calendly /integrations/calendly/ /integrations/cal-com /integrations/cal-com/
 	redir @oldcal https://tryclaritia.com/integrations/ 301
 
+	# The "best tools" articles got addresses that start with best- (Dec 2026): each old one goes to its new page.
+	map {path} {best_to} {
+		~^/blog/agentic-marketing-platform/?$ /blog/best-agentic-marketing-platforms/
+		~^/blog/ai-agents-for-small-business/?$ /blog/best-ai-agents-for-small-business/
+		~^/blog/ai-campaign-generator/?$ /blog/best-ai-campaign-generators/
+		~^/blog/ai-cmo/?$ /blog/best-ai-cmo-tools/
+		~^/blog/ai-email-writer/?$ /blog/best-ai-email-writers/
+		~^/blog/ai-instagram-post-generator/?$ /blog/best-ai-instagram-post-generators/
+		~^/blog/ai-marketing-agent/?$ /blog/best-ai-marketing-agents/
+		~^/blog/ai-marketing-platforms/?$ /blog/best-ai-marketing-platforms/
+		~^/blog/ai-marketing-tools/?$ /blog/best-ai-marketing-tools/
+		~^/blog/ai-newsletter-generator/?$ /blog/best-ai-newsletter-generators/
+		~^/blog/ai-social-media-managers/?$ /blog/best-ai-social-media-managers/
+		~^/blog/ai-social-media-post-generators/?$ /blog/best-ai-social-media-post-generators/
+		~^/blog/all-in-one-marketing-platform/?$ /blog/best-all-in-one-marketing-platforms/
+		~^/blog/b2b-email-marketing-software/?$ /blog/best-b2b-email-marketing-software/
+		~^/blog/cheap-social-media-management-tools/?$ /blog/best-cheap-social-media-management-tools/
+		~^/blog/content-approval-software/?$ /blog/best-content-approval-software/
+		~^/blog/email-marketing-api/?$ /blog/best-email-marketing-apis/
+		~^/blog/email-marketing-for-salesforce/?$ /blog/best-email-marketing-tools-for-salesforce/
+		~^/blog/email-marketing-platform-for-nonprofits/?$ /blog/best-email-marketing-platforms-for-nonprofits/
+		~^/blog/email-marketing-platforms-for-small-business/?$ /blog/best-email-marketing-platforms-for-small-business/
+		~^/blog/email-marketing-software-for-real-estate/?$ /blog/best-email-marketing-software-for-real-estate/
+		~^/blog/email-sequence-software/?$ /blog/best-email-sequence-software/
+		~^/blog/event-registration-form-builders/?$ /blog/best-event-registration-form-builders/
+		~^/blog/facebook-post-scheduler/?$ /blog/best-facebook-post-schedulers/
+		~^/blog/free-email-marketing-tools/?$ /blog/best-free-email-marketing-tools/
+		~^/blog/free-html-form-builder/?$ /blog/best-free-html-form-builders/
+		~^/blog/free-social-media-schedulers/?$ /blog/best-free-social-media-schedulers/
+		~^/blog/google-sheets-form-builder/?$ /blog/best-google-sheets-form-builders/
+		~^/blog/instagram-scheduling-tools/?$ /blog/best-instagram-scheduling-tools/
+		~^/blog/lead-nurturing-software/?$ /blog/best-lead-nurturing-software/
+		~^/blog/linkedin-post-scheduler/?$ /blog/best-linkedin-post-schedulers/
+		~^/blog/marketing-calendar-software/?$ /blog/best-marketing-calendar-software/
+		~^/blog/marketing-planning-software/?$ /blog/best-marketing-planning-software/
+		~^/blog/marketing-software-for-agencies/?$ /blog/best-marketing-software-for-agencies/
+		~^/blog/online-form-with-payment/?$ /blog/best-payment-form-builders/
+		~^/blog/online-survey-tools/?$ /blog/best-online-survey-tools/
+		~^/blog/popup-builders/?$ /blog/best-popup-builders/
+		~^/blog/saas-email-marketing/?$ /blog/best-saas-email-marketing-tools/
+		~^/blog/social-media-analytics-tools/?$ /blog/best-social-media-analytics-tools/
+		~^/blog/social-media-management-tools/?$ /blog/best-social-media-management-tools/
+		~^/blog/social-media-management-tools-for-nonprofits/?$ /blog/best-social-media-management-tools-for-nonprofits/
+		~^/blog/social-media-schedulers/?$ /blog/best-social-media-schedulers/
+		~^/blog/social-media-tools-for-agencies/?$ /blog/best-social-media-tools-for-agencies/
+		~^/blog/transactional-email-services/?$ /blog/best-transactional-email-services/
+		~^/blog/white-label-email-marketing/?$ /blog/best-white-label-email-marketing-tools/
+		default ""
+	}
+	@bestmoved expression `{best_to} != ""`
+	redir @bestmoved https://tryclaritia.com{best_to} 301
+
 	# Blog posts about scheduling tools, taken down with Scheduling (Dec 2026): their addresses go to the blog.
 	@schedposts path /blog/acuity-scheduling-alternatives /blog/acuity-scheduling-alternatives/ /blog/acuity-scheduling-pricing /blog/acuity-scheduling-pricing/ /blog/appointment-reminder-templates /blog/appointment-reminder-templates/ /blog/appointment-scheduling-google-calendar /blog/appointment-scheduling-google-calendar/ /blog/best-appointment-scheduling-software /blog/best-appointment-scheduling-software/ /blog/best-automated-scheduling-software /blog/best-automated-scheduling-software/ /blog/best-cal-com-alternatives /blog/best-cal-com-alternatives/ /blog/best-calendly-alternatives /blog/best-calendly-alternatives/ /blog/best-chili-piper-alternatives /blog/best-chili-piper-alternatives/ /blog/best-free-meeting-scheduler /blog/best-free-meeting-scheduler/ /blog/best-free-scheduling-software /blog/best-free-scheduling-software/ /blog/best-lead-follow-up-software /blog/best-lead-follow-up-software/ /blog/best-lead-routing-software /blog/best-lead-routing-software/ /blog/best-meeting-scheduler-for-outlook /blog/best-meeting-scheduler-for-outlook/ /blog/best-round-robin-scheduling-software /blog/best-round-robin-scheduling-software/ /blog/best-scheduling-software-for-sales-teams /blog/best-scheduling-software-for-sales-teams/ /blog/best-scheduling-software-small-business /blog/best-scheduling-software-small-business/ /blog/booking-form /blog/booking-form/ /blog/cal-com-vs-calendly /blog/cal-com-vs-calendly/ /blog/calendly-hubspot-integration /blog/calendly-hubspot-integration/ /blog/calendly-pricing /blog/calendly-pricing/ /blog/calendly-salesforce-integration /blog/calendly-salesforce-integration/ /blog/calendly-vs-acuity /blog/calendly-vs-acuity/ /blog/chili-piper-vs-calendly /blog/chili-piper-vs-calendly/ /blog/demo-request-form /blog/demo-request-form/ /blog/free-calendly-alternatives /blog/free-calendly-alternatives/ /blog/group-meeting-scheduler /blog/group-meeting-scheduler/ /blog/hubspot-lead-routing /blog/hubspot-lead-routing/ /blog/lead-qualification /blog/lead-qualification/ /blog/meeting-reminder-email /blog/meeting-reminder-email/ /blog/microsoft-teams-meeting-scheduler /blog/microsoft-teams-meeting-scheduler/ /blog/salesforce-lead-routing /blog/salesforce-lead-routing/ /blog/savvycal-vs-calendly /blog/savvycal-vs-calendly/ /blog/schedule-meetings-across-time-zones /blog/schedule-meetings-across-time-zones/ /blog/weighted-round-robin /blog/weighted-round-robin/ /blog/what-is-an-inbound-lead /blog/what-is-an-inbound-lead/ /blog/what-is-lead-routing /blog/what-is-lead-routing/ /blog/what-is-round-robin-scheduling /blog/what-is-round-robin-scheduling/ /blog/zoom-meeting-scheduler /blog/zoom-meeting-scheduler/
 	redir @schedposts https://tryclaritia.com/blog/ 301

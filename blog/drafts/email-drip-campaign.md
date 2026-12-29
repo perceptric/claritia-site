@@ -339,7 +339,7 @@ Bryn
 Practice Room
 :::
 
-The question at the end is for people who are leaving. A few will answer, and those few lines are worth more than most surveys. There's a lot more on trial emails in our guide to [email marketing for SaaS](/blog/saas-email-marketing).
+The question at the end is for people who are leaving. A few will answer, and those few lines are worth more than most surveys. There's a lot more on trial emails in our guide to [email marketing for SaaS](/blog/best-saas-email-marketing-tools).
 
 ## Three Shorter Ones
 
@@ -393,7 +393,7 @@ Check one thing before you write: how many steps fit in one automation. Longway 
 
 ![A follow-up drip in Claritia with four emails over five days and a split after the first one](/assets/blog/ui/ui-app-email.webp)
 
-There are more tools, with their prices at different sizes, in our guide to [email sequence software](/blog/email-sequence-software).
+There are more tools, with their prices at different sizes, in our guide to [email sequence software](/blog/best-email-sequence-software).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your campaign, and the form that starts it.
 

@@ -363,7 +363,7 @@ Whichever tool you choose, a calendar works better when each entry has an owner 
 
 Yes, if you're willing to use two tools. Plan the work in ClickUp's free plan, and publish from Buffer's, which gives one person three accounts. If you only use Facebook and Instagram, you could plan in Trello and publish from Meta Business Suite.
 
-The disadvantage is that every date is in two places. When something moves, you have to change it twice, and sooner or later someone will forget. That's manageable with three posts a week and frustrating with ten. You'll find more options in our list of [marketing calendar software](/blog/marketing-calendar-software).
+The disadvantage is that every date is in two places. When something moves, you have to change it twice, and sooner or later someone will forget. That's manageable with three posts a week and frustrating with ten. You'll find more options in our list of [marketing calendar software](/blog/best-marketing-calendar-software).
 
 ## When to stay with CoSchedule
 

@@ -163,7 +163,7 @@ You don't need to pay for any of this to begin with.
 | TikTok | TikTok Studio, then Analytics | Watch time, and where the views came from |
 | Your website | Google Analytics, under Reports, Acquisition, [Traffic acquisition](https://support.google.com/analytics/answer/12923437) | Visits from "Organic Social" |
 
-Copy your three or four numbers into a sheet on the same day each month. The networks only go back so far, and next year you'll want to know what this spring looked like. If copying from four apps gets on your nerves, that's the time to look at [social media analytics tools](/blog/social-media-analytics-tools).
+Copy your three or four numbers into a sheet on the same day each month. The networks only go back so far, and next year you'll want to know what this spring looked like. If copying from four apps gets on your nerves, that's the time to look at [social media analytics tools](/blog/best-social-media-analytics-tools).
 
 ### What You'll See in Claritia
 

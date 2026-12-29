@@ -223,4 +223,4 @@ Google's help page doesn't mention a plan for them. If you can't find the option
 
 ### Can the answers go to a spreadsheet as well?
 
-Yes, from the **Responses** tab, and the alerts keep working. If a spreadsheet is where your team lives, we've also compared [form builders for Google Sheets](/blog/google-sheets-form-builder).
+Yes, from the **Responses** tab, and the alerts keep working. If a spreadsheet is where your team lives, we've also compared [form builders for Google Sheets](/blog/best-google-sheets-form-builders).

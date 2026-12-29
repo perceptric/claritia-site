@@ -413,7 +413,7 @@ If it was something else, just reply and tell me. I'd like to help.
 
 Be specific about the reason. In the bakery example, most people don't know the capacity of their oven, so the email could tell them to leave it blank and enter what they baked yesterday. That's far more useful than asking if they need any help.
 
-For this to work, your app has to report a few events: account created, first useful thing done, teammate invited, payment started and subscription canceled. Agree with your developer on what "first useful thing" means for your product, because most of the plan depends on it. Our [email API guide](/blog/email-marketing-api) covers the technical side, and the guide to [marketing automation for SaaS](/blog/marketing-automation-for-saas) covers what to send after the first payment.
+For this to work, your app has to report a few events: account created, first useful thing done, teammate invited, payment started and subscription canceled. Agree with your developer on what "first useful thing" means for your product, because most of the plan depends on it. Our [email API guide](/blog/best-email-marketing-apis) covers the technical side, and the guide to [marketing automation for SaaS](/blog/marketing-automation-for-saas) covers what to send after the first payment.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and draft your own trial emails from one sentence.
 

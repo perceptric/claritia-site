@@ -239,7 +239,7 @@ If nothing moved at all, look at the next step before you blame the posts. Peopl
 
 It can write the class page with a sign-up form as well, and you can see how many people signed up from each post. It can't tell you who your customer is. If you skip the page and ask for "some posts about sewing," you'll get posts about sewing, and Marie's cushion won't be in them.
 
-Growth is [$59 a month](/pricing), and the first 14 days are free. For three posts a week and nothing else, a [free social media scheduler](/blog/free-social-media-schedulers) will do nicely.
+Growth is [$59 a month](/pricing), and the first 14 days are free. For three posts a week and nothing else, a [free social media scheduler](/blog/best-free-social-media-schedulers) will do nicely.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your one page into a first week of posts.
 

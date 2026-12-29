@@ -142,7 +142,7 @@ Contacts and team members are free on [both plans](https://brew.new/pricing), an
 
 A useful way to start is to take three real emails you owe people this month and draft them all in one afternoon. The first request will probably be too short, and the draft will sound bland. By the third, you'll have worked out which details make a difference, and that knowledge carries over to every other tool in this guide.
 
-It gets tiring as a permanent home for your newsletter. You'd be copying the text into another tool, fixing the formatting and chasing a colleague for approval every time. It can connect to some other tools, but it isn't an email platform by itself. Our list of [AI marketing tools](/blog/ai-marketing-tools) covers options for the rest of the job.
+It gets tiring as a permanent home for your newsletter. You'd be copying the text into another tool, fixing the formatting and chasing a colleague for approval every time. It can connect to some other tools, but it isn't an email platform by itself. Our list of [AI marketing tools](/blog/best-ai-marketing-tools) covers options for the rest of the job.
 
 #### ChatGPT pros and cons
 

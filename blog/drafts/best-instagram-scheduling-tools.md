@@ -418,4 +418,4 @@ Lunchtimes and evenings are a sensible start. We compared four studies in our gu
 
 ### Can AI write the captions?
 
-It can write a good first draft if you tell it the price, the date and who the post is for. Without those details, you'll get a caption that could belong to any business. Our list of [AI Instagram post generators](/blog/ai-instagram-post-generator) compares the options.
+It can write a good first draft if you tell it the price, the date and who the post is for. Without those details, you'll get a caption that could belong to any business. Our list of [AI Instagram post generators](/blog/best-ai-instagram-post-generators) compares the options.

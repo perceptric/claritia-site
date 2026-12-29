@@ -180,7 +180,7 @@ For most people it'll be one of three:
 
 **MailerLite Comfort**, if there are two or three of you. It has three logins and leaves its logo off.
 
-**Claritia**, if these three emails are only part of what isn't getting done. It's ours and it's the most expensive one in the table. For three automations and nothing else, please buy something cheaper. We've compared more of them in our list of [email marketing platforms for small businesses](/blog/email-marketing-platforms-for-small-business).
+**Claritia**, if these three emails are only part of what isn't getting done. It's ours and it's the most expensive one in the table. For three automations and nothing else, please buy something cheaper. We've compared more of them in our list of [email marketing platforms for small businesses](/blog/best-email-marketing-platforms-for-small-business).
 
 ## Four Weeks, One Thing at a Time
 

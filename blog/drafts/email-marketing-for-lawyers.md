@@ -295,4 +295,4 @@ About every three months. More than that is hard to keep up, and gives people a 
 
 ### Can AI write our newsletter?
 
-It can write a first draft. A lawyer has to check every statement of law, every date and every figure, because AI sounds just as sure when it's wrong. We wrote about which jobs suit it in our guide to [AI agents for small businesses](/blog/ai-agents-for-small-business).
+It can write a first draft. A lawyer has to check every statement of law, every date and every figure, because AI sounds just as sure when it's wrong. We wrote about which jobs suit it in our guide to [AI agents for small businesses](/blog/best-ai-agents-for-small-business).

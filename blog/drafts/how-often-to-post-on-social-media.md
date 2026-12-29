@@ -196,7 +196,7 @@ chat | Answer | Ten minutes a day
 
 **Reuse the good ones.** Most of your followers didn't see it in March. Change the first line, take a new photo and post it again in June.
 
-**Let something else press the button.** Every scheduling tool can put up a week's posts for you. [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) does Facebook and Instagram for free, and [Buffer](https://buffer.com/pricing) was free for three accounts with ten posts waiting on each when we looked on December 22, 2026. At three a week, that's three weeks ahead. There are more in our list of [free social media schedulers](/blog/free-social-media-schedulers).
+**Let something else press the button.** Every scheduling tool can put up a week's posts for you. [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) does Facebook and Instagram for free, and [Buffer](https://buffer.com/pricing) was free for three accounts with ten posts waiting on each when we looked on December 22, 2026. At three a week, that's three weeks ahead. There are more in our list of [free social media schedulers](/blog/best-free-social-media-schedulers).
 
 [Claritia](/platform/social) is ours. It has a queue: you set your days, say three a week, and new posts take the next free place. If you've run out of ideas, you can ask for a week of posts and it'll draft them for LinkedIn, Instagram, Facebook and X, and wait for you to change and approve them. It doesn't post to TikTok, YouTube or Pinterest. The Free plan has one social account, so look at that first if posting three times a week on one network is the whole plan. The paid plans start at [$59 a month](/pricing), and they make more sense if you send emails as well.
 

@@ -218,7 +218,7 @@ Jon Berg | Midday | None
 pop: grid | Three lunches to order | One vegetarian, one without nuts
 :::
 
-Our guide to [Google Sheets form builders](/blog/google-sheets-form-builder) compares more tools that fill a sheet for you.
+Our guide to [Google Sheets form builders](/blog/best-google-sheets-form-builders) compares more tools that fill a sheet for you.
 
 ## Step 8: Test and share a Google Form
 

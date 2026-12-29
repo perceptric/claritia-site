@@ -195,7 +195,7 @@ If you submit them on the published form, yes. Answers in the preview don't, and
 
 ### Can Google Sheets email someone when they fill in a form?
 
-Not by itself. You need a script, an add-on or another tool. Several of the [form builders for Google Sheets](/blog/google-sheets-form-builder) we've compared can do both.
+Not by itself. You need a script, an add-on or another tool. Several of the [form builders for Google Sheets](/blog/best-google-sheets-form-builders) we've compared can do both.
 
 ### Should I use a CRM instead?
 

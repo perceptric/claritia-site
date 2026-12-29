@@ -254,7 +254,7 @@ Suppose 3,000 people look at your store in a month and 11 of them join your list
 
 The email side covers newsletters and basic automations, with no limit on how many you send. It's fine for a small store, but it's the weaker half of the app.
 
-A number of its one-star reviews come from people who remember a longer free period. There's no free plan now, so expect to pay once the 15-day trial is over. If you only want popups, see how it compares with other [popup builders](/blog/popup-builders).
+A number of its one-star reviews come from people who remember a longer free period. There's no free plan now, so expect to pay once the 15-day trial is over. If you only want popups, see how it compares with other [popup builders](/blog/best-popup-builders).
 
 #### Privy pros and cons
 

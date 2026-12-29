@@ -368,4 +368,4 @@ We didn't find one. You can use the 14-day trial without entering a card.
 
 ### What if I only have one business to look after?
 
-You probably don't need an agency plan. Our list of [cheap social media tools](/blog/cheap-social-media-management-tools) starts with free options.
+You probably don't need an agency plan. Our list of [cheap social media tools](/blog/best-cheap-social-media-management-tools) starts with free options.

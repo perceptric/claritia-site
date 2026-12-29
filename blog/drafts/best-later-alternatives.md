@@ -452,7 +452,7 @@ Four of the tools in this guide have one: Pallyy, Publer, SocialBee and Planoly.
 
 ### Which one is best for LinkedIn?
 
-All eight can post to LinkedIn, although Metricool needs a paid plan for it. Typefully is the best for writing longer text posts. Our [LinkedIn scheduler guide](/blog/linkedin-post-scheduler) goes into more detail.
+All eight can post to LinkedIn, although Metricool needs a paid plan for it. Typefully is the best for writing longer text posts. Our [LinkedIn scheduler guide](/blog/best-linkedin-post-schedulers) goes into more detail.
 
 ### What happens to my scheduled posts?
 

@@ -430,13 +430,13 @@ For the same reason, put the date and price near the start when you're selling s
 
 A few at most. Instagram's advice for being found is to put [keywords and hashtags in the caption, not in the comments](https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works), because its search matches the words you use. In plain terms, if you're a florist in Tacoma, have "florist" and "Tacoma" in there somewhere. In December 2025 Instagram was [reported to have started limiting posts to five hashtags](https://postnext.io/blog/instagram-hashtag-limit/), down from 30. We'd pick two or three that say what you do and where.
 
-If you're working on being found by more people nearby, a good caption is only part of it. [Instagram scheduling tools](/blog/instagram-scheduling-tools) can help you keep going, and it's worth knowing [when your posts are likely to be seen](/blog/best-time-to-post-on-instagram).
+If you're working on being found by more people nearby, a good caption is only part of it. [Instagram scheduling tools](/blog/best-instagram-scheduling-tools) can help you keep going, and it's worth knowing [when your posts are likely to be seen](/blog/best-time-to-post-on-instagram).
 
 ## Write Captions Like These in Claritia
 
 [Claritia](/platform/social) is our product. It reads your website to learn how you talk, and then you tell it what happened in a sentence: "Cake slid off a car seat, we made a new one overnight, ready at 11:15." It writes the Instagram caption, and if you like, a version for Facebook, LinkedIn and X. You edit it, and it goes out only after you approve it.
 
-It won't have anything to say if you don't tell it what happened, and it can't take the photo. If all you're after is one caption for tonight, copy one from this page. Claritia makes sense when you're posting every week and sending emails too. It's [$59 a month](/pricing) after 14 free days, or free for one account with 100 AI credits a month, and we've compared it with others in our guide to [AI Instagram post generators](/blog/ai-instagram-post-generator).
+It won't have anything to say if you don't tell it what happened, and it can't take the photo. If all you're after is one caption for tonight, copy one from this page. Claritia makes sense when you're posting every week and sending emails too. It's [$59 a month](/pricing) after 14 free days, or free for one account with 100 AI credits a month, and we've compared it with others in our guide to [AI Instagram post generators](/blog/best-ai-instagram-post-generators).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn a sentence about your day into a caption that sounds like you.
 
