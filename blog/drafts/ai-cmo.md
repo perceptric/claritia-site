@@ -6,261 +6,310 @@ kind: campaign
 date: 2027-01-28
 ---
 
-There's a moment in most small companies when someone says "we really need a head of marketing," everyone nods, and then someone looks up what a head of marketing earns. The meeting moves on.
+An AI CMO promises to do the work of a chief marketing officer for about the price of a team lunch. If you run a small company and can't afford a head of marketing, it's a very tempting thing to click on.
 
-So when a website offers you an AI CMO for the price of a team lunch, of course you click.
+And some of it is real. A CMO spends a lot of the week on work that software is now good at, like reading up on competitors, turning a goal into a plan, writing first drafts and pulling numbers into a report. The rest of the job is making decisions: who you sell to, what you spend, and what you stop doing. An AI will happily answer those questions too, but you probably don't want it to have the last word.
 
-Some of it is real. A CMO, the chief marketing officer, spends a lot of the week on things software is now good at: reading about competitors, turning a goal into a plan, writing first drafts, putting numbers into a report. The rest of the job is deciding things. Who do we sell to? What do we stop doing? An AI will answer those too, straight away and with great confidence, and that's the part to be careful with.
+This guide compares six tools on what they do, where they fall short and what they cost per month. Only one of them calls itself an AI CMO. The other five each cover a part of the job, and depending on which part you're missing, one of those might be the better buy.
 
-We read the pricing pages of six tools on December 22, 2026, and our own again on December 29. Only one of them calls itself an AI CMO. The other five each do a piece of the job, and depending on which piece you're missing, one of those may suit you better. Claritia is ours and it's number 3, because two of these cover strategy and we don't.
+## What is an AI CMO?
 
-## What Is an AI CMO?
+An AI CMO is software that takes on part of a marketing chief's work, usually with several AI agents working behind the scenes. One researches your market, one plans, one writes and one reports. You give it your website and a goal, and it comes back with a plan and a set of drafts.
 
-An AI CMO is software that takes on some of a marketing chief's work, usually with several AI agents underneath: one researches, one plans, one writes, one reports. You give it your website and a goal, and it gets going.
+There's no official definition, though, so two products can both use the name and do very different things. One might run ads and write your strategy, while another mostly writes articles. It's worth reading the feature list before you read the headline.
 
-Nobody checks who's allowed to use the name. Two products can both say "AI CMO" and one of them is mostly an article writer. So read the feature list and skip the headline.
-
-## What Can It Take Over, and What Can't It?
+## What can an AI CMO take over?
 
 | Part of the job | Can you hand it over? |
 |---|---|
-| Reading up on competitors | Yes, and you'll be glad to |
+| Researching competitors | Yes |
 | Turning a goal into a plan with dates | Yes, then cut it down to what you can manage |
-| First drafts of emails, posts and articles | Yes. You check the facts |
-| Pulling the numbers together | Yes. Asking why they moved is on you |
-| Choosing one goal and a budget | It can suggest. You decide |
-| Deciding who you're for | No. That comes from talking to customers |
-| Saying yes to what goes out | Please don't |
-| Getting two co-founders to agree | No software does this |
+| First drafts of emails, posts and articles | Yes, but check the facts |
+| Pulling the numbers together | Yes, though working out why they moved is still your job |
+| Choosing one goal and a budget | It can suggest, and you decide |
+| Deciding who your customers are | No, that comes from talking to them |
+| Approving what goes out | No |
 
-The top half is where the hours go. Going through five competitors properly can eat two days, and it's nobody's favorite two days. The bottom half takes a few hours a month, and if you get it wrong, everything above it is a very efficient way of talking to the wrong people.
+Most of the hours are in the top half of that table. Researching five competitors properly can take a couple of days, for example, and an AI tool does a decent first pass in minutes. The bottom half takes far less time, but everything else depends on it. If you don't tell the software who you're selling to, it will guess, and then it'll write a month of content based on that guess.
 
-That's also why these tools disappoint some buyers. If you don't tell the software who you're for, it won't stop and wait. It'll make something up and start posting.
+## What to look for in an AI CMO
 
-## The 6 Best AI CMO Tools in 2027
+Before you compare prices, ask these questions about each tool:
 
-### Quick match
+- **Which channels does it cover?** Some tools only write articles, and others only do social posts. Make sure the one you pick covers the place your customers already pay attention to.
+- **Does anything go out without my approval?** This matters most for ads, where a mistake costs money as well as looking bad. If the website doesn't say, ask before you connect an account.
+- **Does it do the work or only recommend it?** A list of things to fix is useful if someone on your team has time to fix them. If nobody does, look for a tool that produces the finished email, post or article.
+- **What does the entry plan leave out?** Several tools here advertise a feature on the homepage that only comes with the second or third plan.
 
-| The part you're missing | Start with |
-|---|---|
-| "I want one tool for search, posts and ads" | [Okara](#1-okara) |
-| "People find us by googling, and we never publish" | [Averi](#2-averi) |
-| "We know what to do. It just doesn't get done" | [Claritia](#3-claritia) |
-| "It's only me, and it's all social" | [Blaze](#4-blaze) |
-| "What does ChatGPT say about us?" | [Writesonic](#5-writesonic) |
-| "I'd like to think it through before I pay anyone" | [Gemini](#6-gemini) |
+## The 6 best AI CMO tools in 2027
 
-Here's a company to try them on. Eleven people make water filters for coffee shops. The filters are good, because limescale kills espresso machines and theirs stops it. Marketing is done by Priya, who also does the orders. She has $200 a month and would like 40 cafés to ask for a free water test between April and the end of June.
+Here's how the six compare. The price is the cheapest paid plan, billed monthly:
+
+| Tool | Best for | Sends email? | Price a month |
+|---|---|---|---|
+| [Okara](#1-okara) | Strategy, search, X posts and ads in one place | Not mentioned | $129 |
+| [Averi](#2-averi) | Articles that bring in search traffic | Not mentioned | $99 |
+| [Claritia](#3-claritia) | Campaigns across email, social and forms | Yes | $59, or a free plan |
+| [Blaze](#4-blaze) | Social posts for a one-person business | Not mentioned | $49, or a free plan |
+| [Writesonic](#5-writesonic) | Tracking what AI tools say about your brand | Not mentioned | $99 |
+| [Gemini](#6-gemini) | Research and planning before you pay for anything | Not mentioned | $4.99, or a free plan |
+
+Prices come from each company's own pricing page, read in the last week of December 2026.
 
 ### 1. Okara
 
 [![Okara's home page](/assets/blog/tools/okara.webp)](https://okara.ai/)
 
-**Best for:** teams that want a bit of everything and are happy running ads
+- **Best for:** teams that want strategy, search, social and ads from one tool
+- **Pricing:** Lite $129/month; Pro $249/month; custom Enterprise plans; 7-day trial for $1
+- **What stands out:** it writes a 30-day strategy before it writes any content
 
-[Okara](https://okara.ai/) is the one that uses the name, and it does come closest to it. It starts the way a new hire would. It reads your website, writes up your positioning and your competitors, and hands you a marketing strategy for the next 30 days. Then its agents get on with parts of it. They look after your search results, write posts for X, and set up Google and Meta ads, which the page describes as "built and launched for you."
+[Okara](https://okara.ai/) is the only tool on this list that sells itself as an AI CMO, and it comes closest to earning the name. It starts by reading your website, then writes up your positioning, your competitors and a marketing strategy for the next 30 days.
 
-You'd want to know if a human sees those ads first. We looked. The question is on Okara's own page, and we couldn't find the answer to it. A post you haven't read is embarrassing. An ad you haven't read is embarrassing and costs money by the click.
+After that, a set of AI agents gets to work on different parts of the plan. One looks after search, one writes posts for X, and another creates Google and Meta ads that are "built and launched for you," according to the pricing page. Articles can be published straight to WordPress, Webflow, Framer, Wix or HubSpot, and suggested website fixes can arrive as GitHub pull requests for you to review.
 
-The $129 plan is also narrower than it sounds. Articles, LinkedIn and Facebook posts are all on the $249 one.
+What the page doesn't make clear is how much of this waits for your approval. The question is listed on Okara's own page, but we couldn't find an answer to it. Before you connect an ad account, ask their team directly.
 
-**What's left for you:** email. The page doesn't mention sending any.
+#### Okara pros and cons
 
-**Pros:**
-- Writes a strategy before it writes posts
-- Search, social and ads in one place
-- $1 to try it for a week
+If you want one subscription that covers planning, search, social and ads, Okara has the widest range on this list. It suits a team that already has an ad budget and someone to keep an eye on the results.
 
-**Cons:**
-- Not clear what waits for your approval
-- No articles or LinkedIn on Lite
-- The $1 week turns into the full price if you forget about it
+However, if email is how you reach your customers, you'll need a second tool, since Okara doesn't mention sending any.
 
-**[Pricing](https://okara.ai/pricing):**
-- Lite: $129/month, or $1,290 a year
-- Pro: $249/month, or $2,490 a year
-- Enterprise: custom
+**Where Okara shines:**
+- **Strategy comes first**: You get positioning, competitor analysis and a 30-day plan before the posts start. Most of the other tools here expect you to bring the plan yourself.
+- **It covers ads as well as content**: Okara sets up Google and Meta ads alongside posts and search work. No other tool on this list says it launches ads for you.
+- **The trial is cheap**: A week costs $1 on either self-serve plan, which is enough time to read the strategy and see if it sounds like your business.
 
-**For Priya:** Lite would leave her $71 a month for the ads themselves, which won't buy many.
+**What could be improved:**
+- **Approvals aren't explained**: The pricing page doesn't say whether posts and ads wait for you. That's a big thing to leave open when real ad money is involved.
+- **Lite leaves out a lot**: Articles, Reddit replies, and LinkedIn and Facebook posts all need the $249 Pro plan, so the $129 price only covers part of what the homepage shows.
+- **The trial renews at full price**: Once the $1 week ends, you're charged for the plan unless you cancel.
+
+#### Okara pricing
+
+Okara has two self-serve [plans](https://okara.ai/pricing), and paying yearly saves you around two months:
+
+- **Lite**: $129/month, or $1,290/year. Website and competitor analysis, search, X posts, ads and influencer campaigns.
+- **Pro**: $249/month, or $2,490/year. Adds articles, Reddit replies, LinkedIn and Facebook posts, and ad videos.
+- **Enterprise**: custom pricing, with single sign-on, roles and audit logs.
 
 ### 2. Averi
 
 [![Averi's home page](/assets/blog/tools/averi.webp)](https://www.averi.ai/)
 
-**Best for:** companies whose customers search and read before they call
+- **Best for:** companies whose customers search and read before they buy
+- **Pricing:** Solo $99/month; Team $199/month; 14-day free trial
+- **What stands out:** a one-to-one strategy session on both plans
 
-[Averi](https://www.averi.ai/) is a content tool, and it takes articles all the way. It plans the topics, writes them, links them to each other, puts them on your website on a schedule and tells you every week which searches brought people in. If you'd hired someone called Head of Content, that's roughly the week you'd expect from them.
+[Averi](https://www.averi.ai/) is an AI content tool, and it handles articles from start to finish. It plans the topics, writes the drafts, adds links between your articles, and publishes them to your website on a schedule. If you were about to hire a content manager, a lot of their weekly work is covered here.
 
-We like that both plans come with a one-to-one strategy session. A person can look at the plan and say "no, cafés don't talk like that," and it's better to hear that before there are 30 articles than after.
+Every draft gets a score for how well it's likely to do in Google and in AI search. Once your articles are live, you get a weekly report on traffic, pages and the searches that brought people in. Averi can also write LinkedIn content, although the pricing page doesn't say whether it posts to LinkedIn for you.
 
-Articles are slow, though. They have to be found before anyone can read them, and Priya wants 40 cafés by June. For her it's a good second tool.
+Both plans come with a one-to-one strategy session, which is unusual for software at this price. It's a good chance to have someone look over your topic list before you've published 30 articles on the wrong subject.
 
-**What's left for you:** everything that isn't an article. There's some LinkedIn writing, and no mention of email or pictures.
+#### Averi pros and cons
 
-**Pros:**
-- Goes from topic list to published page
-- A real person helps with the strategy
-- Unlimited drafts
+Averi makes sense if you know people are searching for what you sell and you never find the time to publish anything. It's the most complete option here for search content.
 
-**Cons:**
-- Slow to pay off, like all search content
-- The Team plan stops at three teammates
-- $99 a month for one channel
+On the other hand, articles take months to bring in traffic. If you need sign-ups or sales this quarter, start with a channel that reaches people you already know, like email.
 
-**[Pricing](https://www.averi.ai/pricing):**
-- Solo: $99/month
-- Team: $199/month
-- 14-day trial, and it doesn't bill you by itself afterwards
+**Where Averi shines:**
+- **It publishes, so drafts don't pile up**: Articles go from topic list to live page on a schedule. You don't have to copy anything into your website by hand.
+- **Drafts are unlimited**: Both plans let you write as much as you like, so there are no credits to count.
+- **There's no surprise bill after the trial**: You get 14 days with every feature on your plan, and Averi won't charge you afterwards unless you agree to it.
 
-**For Priya:** from July, maybe, once there are some cafés to write about.
+**What could be improved:**
+- **It's one channel for $99 a month**: Email and images aren't mentioned on the page, so you'd need other tools for the rest of your marketing.
+- **Small team limit**: The Team plan stops at three teammates, and the shared editor is still marked as coming soon.
+- **Website connections aren't listed**: The page says Averi connects to your site, but not which website builders it supports. Check yours during the trial.
+
+#### Averi pricing
+
+There are two [plans](https://www.averi.ai/pricing), and no yearly discount is shown:
+
+- **Solo**: $99/month. Content strategy, unlimited drafts, scheduled publishing and analytics.
+- **Team**: $199/month. Adds up to three teammates with admin, editor and view-only roles.
 
 ### 3. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** teams with a perfectly good plan that's been sitting in a document since February
+- **Best for:** small teams that know what they want to say and don't have time to produce it
+- **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month; 14-day free trial of Pro
+- **What stands out:** emails, social posts and forms are planned together as one campaign
 
-[Claritia](/) is an AI marketing platform, and it's our product. Think of it less as the CMO and more as the people the CMO would send off to do it. You give it one goal and it plans the campaign, drafts the emails, the posts and the sign-up form, and lines them all up on a calendar.
+[Claritia](/) is an AI marketing platform that plans and produces whole campaigns. You type in a goal, such as "get 40 cafés to book a free water test by June 30," and it comes back with a timeline of emails, social posts and a sign-up form, all laid out on one calendar. You can move things around, edit the drafts and hand tasks to other people on your team.
 
-Priya would type "Get 40 cafés to book a free water test by June 30." She'd get the form first, because the email needs somewhere to send people. Then an email to the cafés she already knows, a few Instagram posts, and a second email for whoever didn't sign up. She'd rewrite a line or two so it sounds like her, then approve them one at a time. Nothing leaves before she does.
+The [AI agent](/platform/ai) is called Tia. It reads your website to learn your colors, fonts and tone, then saves what it learns about your brand, audience and goals as notes. You can open those notes and correct them, which is handy when it gets something wrong about your business. Every email and post stays a draft until you approve it.
 
-[Claritia's AI](/platform/ai) keeps notes on how you write, who you write to and what you're trying to do this season, and you can open them and correct them.
+It also handles the follow-up. When someone fills in your form, an email workflow can reply, wait a few days, and send a different message depending on their answers. Campaign results show which email or post brought in each sign-up.
 
-If you haven't worked out who you're for, we're the wrong first stop. Claritia won't write your positioning, run your ads or fix your search rankings.
+Compared with Okara, Claritia does much less of the strategy. It will turn your goal into a plan, but it won't write your positioning, manage ads or work on your search rankings.
 
-**What's left for you:** strategy, ads and articles.
+#### Claritia pros and cons
 
-**Pros:**
-- Email, posts and a form in the same plan
-- Everything waits for your approval
-- $59 covers the whole team
+If your marketing runs on email and social posts and the problem is getting it all done, Claritia replaces an email tool, a social scheduler and a form builder with one subscription.
 
-**Cons:**
-- Doesn't do strategy, ads or SEO
-- LinkedIn, Instagram, X and Facebook only, so no video channels
-- The Free plan is for one person, with 500 emails a month
+If you're still working out who your customers are, though, it's not the right first step. You'd get more from Okara's strategy or a few long conversations with Gemini.
 
-**[Pricing](/pricing):**
-- Free: $0, 1 person, 500 emails and 100 AI credits a month
-- Growth: $59/month
-- Pro: $199/month
-- Scale: $499/month
-- 14-day trial without a card
+**Where Claritia shines:**
+- **The whole campaign arrives together**: The email links to the form, the posts point to the same offer, and it's all on one calendar. With most tools on this list, you'd be copying that offer between two or three apps.
+- **Approval is built in**: Nothing sends without a yes, so there's no guessing about what might go out while you're away.
+- **One price covers the team**: Paid plans include unlimited teammates and contacts, so the bill doesn't go up each time someone joins or your list grows.
 
-**For Priya:** this fits, and she'd have $141 a month left over.
+**What could be improved:**
+- **No ads or SEO**: You'll need another tool, or a person, for both.
+- **Four social networks**: Claritia posts to LinkedIn, Instagram, X and Facebook. If you rely on TikTok, YouTube or Pinterest, look at Blaze.
+- **The Free plan is small**: It's for one person, with 500 emails and 100 AI credits a month. That's enough for one small campaign, but not for regular marketing.
+
+#### Claritia pricing
+
+[Plans](/pricing) are based on how many emails you send a month:
+
+- **Free**: $0 for one person, with 500 emails, 100 AI credits and one social account.
+- **Growth**: $59/month, or $47/month billed yearly. 10,000 emails, 2,000 AI credits and 5 social accounts.
+- **Pro**: $199/month, or $159/month billed yearly. 50,000 emails, 7,500 AI credits and 15 social accounts.
+- **Scale**: $499/month, or $399/month billed yearly. 200,000 emails, 20,000 AI credits and 50 social accounts.
+
+The 14-day trial of Pro doesn't need a card, and your account moves to the Free plan when it ends.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn your next goal into a campaign you can edit.
 
 ### 4. Blaze
 
 [![Blaze's home page](/assets/blog/tools/blaze.webp)](https://www.blaze.ai/)
 
-**Best for:** people who are the whole company
+- **Best for:** solo business owners who get most of their customers from social media
+- **Pricing:** Free plan; Creator $49/month; Growth $149/month; Blaze Pro $499/month
+- **What stands out:** it posts to 19 platforms
 
-[Blaze](https://www.blaze.ai/) says it's for "teams of one," and it plans and writes social posts for exactly that person. It looks at accounts like yours, suggests what to post, writes it and publishes it to any of 19 platforms. We do four. If your customers are scattered all over the internet, that settles it.
+[Blaze](https://www.blaze.ai/) is AI marketing software for "teams of one," and social media is what it does best. It comes up with a social strategy, writes the posts, edits photos, makes short videos and publishes everything for you. It can also draft replies to comments.
 
-The plans feel like three different products. Creator at $49 is one person posting. Growth at $149 adds pages for your website and your Google reviews. And at $499 you get an actual specialist, which is an interesting thing for an AI company to sell.
+The work is paid for in credits. Writing and research use them, photo edits cost 3 each, and a video costs 70. Publishing is always free. With 600 credits a month on the Creator plan, someone who mostly writes posts will be fine, but a few videos a week would use them up quickly.
 
-**What's left for you:** email. Blaze doesn't mention it, so your customer list would just sit there.
+The bigger plans change what you're buying. Growth adds website pages, blog posts and Google reviews. Blaze Pro is closer to a service, where a specialist works on your account and builds you a new website.
 
-**Pros:**
-- 19 platforms
-- A free plan with no card
-- Unused credits carry over for a month
+#### Blaze pros and cons
 
-**Cons:**
-- One user on Creator
-- Website pages and SEO need Growth
-- The free plan doesn't write posts for you
+Blaze is a good fit if you run the business yourself and your customers are spread across several social networks. It covers far more of them than anything else on this list.
 
-**[Pricing](https://www.blaze.ai/pricing):**
-- Free: 25 credits a month
-- Creator: $49/month
-- Growth: $149/month
-- Blaze Pro: $499/month
+If you already have a customer list, keep in mind that Blaze doesn't mention email at all. You'd be paying to find new people while the ones who know you don't hear from you.
 
-**For Priya:** not this time. She has a list of cafés, and they open their email.
+**Where Blaze shines:**
+- **Wide platform coverage**: Nineteen platforms is a lot, and it saves you from opening each app to post the same update.
+- **Unused credits roll over**: Anything left at the end of the month carries over for one more month, so a quiet few weeks isn't money wasted.
+- **You can't overspend**: When the credits run out, AI work pauses until the 1st. You're never charged beyond your plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next goal turned into a campaign you can edit.
+**What could be improved:**
+- **The free plan won't write posts**: You get 25 credits and three accounts, but AI writing starts on Creator.
+- **It gets expensive once you need more than social**: Pages, blog posts and search features need the $149 Growth plan.
+- **One user on Creator**: If anyone else needs to log in, you're on Growth as well.
+
+#### Blaze pricing
+
+Creator and Growth both start with 7 days free. A 12-month term brings [the price](https://www.blaze.ai/pricing) down:
+
+- **Free**: $0, with 25 credits and 3 accounts.
+- **Creator**: $49/month, or $39 on a 12-month term. 600 credits and 10 accounts for one user.
+- **Growth**: $149/month, or $99 on a 12-month term. 2,000 credits, 25 accounts and unlimited users.
+- **Blaze Pro**: $499/month, with a specialist, a new website and 15 new pages a month. It starts with a 3-month term.
 
 ### 5. Writesonic
 
-**Best for:** brands that already publish, and wonder what the AI says about them
+- **Best for:** brands that already publish regularly and want to show up in AI answers
+- **Pricing:** Essentials $99/month; Pro $249/month; Scale $499/month; 7-day free trial
+- **What stands out:** a ranked list of what to fix, updated every two weeks or more
 
-Somebody opening a café might not google "water filter for espresso machine" anymore. They might ask ChatGPT and get three names. If yours isn't one of them, you won't lose the customer in any way you can see. [Writesonic](https://writesonic.com/) is there to show you.
+More people now ask ChatGPT for a recommendation where they once would have googled it, and your website analytics won't show you the times you weren't mentioned. [Writesonic](https://writesonic.com/) is built to track that.
 
-It takes 50 questions people might ask, puts them to the AI tools every day and tells you who gets mentioned. Every two weeks you get the ten things most worth fixing. It's a good, slightly uncomfortable report to read.
+You choose a set of questions your customers might ask, and Writesonic puts them to AI tools like ChatGPT, Perplexity and Google AI every day. It then reports how often you're mentioned, how you compare with competitors, whether the answer was positive, and which sources the AI relied on.
 
-Then somebody has to do the fixing. In a company with a content person, that's fine. In Priya's, it's Priya.
+You also get a list of fixes in priority order, covering your pages, your content and technical problems on the site. Essentials gives you the top 10 every two weeks, while Pro gives you 25 every week. The pricing menu lists an AI article writer too, but the page doesn't say what its limits are.
 
-**What's left for you:** most of the work it finds.
+#### Writesonic pros and cons
 
-**Pros:**
-- Shows you a gap you can't see from your own analytics
-- Ranks what to fix first
-- Unlimited team members
+If you have a content person or an agency, Writesonic gives them a clear list of what to work on next. It's the only tool here focused on how AI assistants describe your brand.
 
-**Cons:**
-- Tells you more than it does for you
-- Any 3 AI platforms on the self-serve plans
-- 50 extra questions cost $85 a month
+For a very small team, it may just add to the to-do list. Most of the fixes still need someone to write or change something, and you'll get more value once that person exists.
 
-**[Pricing](https://writesonic.com/pricing) (billed yearly):**
-- Essentials: $79/month, or $99 month to month
-- Pro: $199/month
-- Scale: $399/month
+**Where Writesonic shines:**
+- **It measures something your analytics can't**: You can see which competitors get recommended when you don't, and for which questions.
+- **The fixes are ranked**: You don't have to work out what matters most from a long audit, because the list is already in order.
+- **Unlimited team members**: Everyone who needs the report can have a login on any plan.
 
-**For Priya:** next year.
+**What could be improved:**
+- **It recommends more than it does**: Nothing on the page says Writesonic publishes the changes for you.
+- **Three AI platforms on self-serve plans**: You choose any three. Covering all 13 needs an Enterprise plan.
+- **Extra questions add up**: Another 50 cost $85 a month, which nearly doubles the price of Essentials.
+
+#### Writesonic pricing
+
+[Plans](https://writesonic.com/pricing) are priced by how many questions you track. Yearly billing takes about 20% off:
+
+- **Essentials**: $99/month, or $79 billed yearly. 50 questions, 1 project and 1 country.
+- **Pro**: $249/month, or $199 billed yearly. 150 questions, 2 projects and 3 countries.
+- **Scale**: $499/month, or $399 billed yearly. 350 questions, 5 projects and unlimited countries.
+- **Enterprise**: custom pricing, with all 13 AI platforms.
 
 ### 6. Gemini
 
-**Best for:** arguing with, before you spend money
+- **Best for:** planning and research before you commit to a paid tool
+- **Pricing:** Free; Google AI Plus $4.99/month; Google AI Pro $19.99/month
+- **What stands out:** the free plan is enough to test your whole marketing plan on
 
-[Gemini](https://gemini.google/) is Google's AI assistant. It isn't marketing software at all, and it's free with a Google account, so there's no reason not to start here.
+[Gemini](https://gemini.google/) is Google's general AI assistant. It isn't marketing software, but it can do a surprising amount of the thinking part of a CMO's job, and it's free with a Google account.
 
-Give it your plan and ask it to tear it apart. If you work alone, hardly anybody does that for you. Friends say it sounds great. A decent assistant will point out that cafés are busiest in the exact weeks you picked, and it's cheaper to hear that in March from a chatbot than in June from your sales.
+You can ask it to research your market, compare three ways of describing your product, or pick holes in a plan you've already written. That last one is especially useful if you work alone and don't have a colleague to tell you that your launch falls on a public holiday. It can also make images and write longer research reports.
 
-It'll also research a market or compare three ways of describing yourself. After that you're holding a document, and the rest is up to you.
+What it won't do is run anything. There's no posting calendar or approval step, and the page doesn't mention sending campaigns or posting to social networks. You'll finish with a good document, and then you'll need another tool or a free afternoon to act on it.
 
-**What's left for you:** all the doing.
+#### Gemini pros and cons
 
-**Pros:**
-- Free
-- Good at research and second opinions
-- Works inside Gmail and Docs on the paid plans
+Gemini is the easiest place to start because there's nothing to lose. Spend an evening with it, write down your goal and your audience, and you'll get much better results from whichever paid tool you choose next.
 
-**Cons:**
-- Doesn't mention sending email or posting for you
-- Knows nothing about your customers until you tell it
-- No calendar and no approvals
+It's a poor fit if your problem is time. You'd still be writing every email and scheduling every post yourself.
 
-**[Pricing](https://gemini.google/subscriptions/):**
-- Free: $0
-- Google AI Plus: $4.99/month, adds Gmail
-- Google AI Pro: $19.99/month, adds Docs, Sheets and Slides
+**Where Gemini shines:**
+- **Free to use**: The free plan covers research, writing and images, with limits that refresh every five hours up to a weekly cap.
+- **Works inside Google's apps**: Plus adds Gemini to Gmail, and Pro adds it to Docs, Sheets and Slides.
+- **Handy for a second opinion**: Ask it what's weak about your plan, and you'll usually get at least one point worth fixing.
 
-**For Priya:** tonight, with a cup of tea.
+**What could be improved:**
+- **No marketing features**: There's no contact list, social calendar or campaign report.
+- **You have to supply the context**: It doesn't know your customers or past results unless you tell it.
+- **Limits are hard to predict**: How much you can use depends on the length and difficulty of each chat, so there's no simple message count.
 
-## AI CMO Tools Comparison
+#### Gemini pricing
 
-Each price is the plan we'd start on, paid by the month.
+These are the personal [plans](https://gemini.google/subscriptions/) most people would consider:
 
-| Tool | The piece it does | Sends email? | Price a month |
-|---|---|---|---|
-| Okara | Strategy, search, X posts, ads | Not mentioned | $129 |
-| Averi | Articles | Not mentioned | $99 |
-| [Claritia](/) | Campaigns by email, social and form | Yes | $59 |
-| Blaze | Social posts | Not mentioned | $49 |
-| Writesonic | Reports on AI answers | Not mentioned | $99 |
-| Gemini | Research and thinking | Not mentioned | Free |
+- **Free**: $0, with 15 GB of storage.
+- **Google AI Plus**: $4.99/month. Higher limits, Gemini in Gmail and 400 GB of storage.
+- **Google AI Pro**: $19.99/month. Higher limits again, Gemini in Docs, Sheets, Drive and Slides, and 5 TB of storage.
 
-You don't need more than two. One helps strangers find you and one helps people who know you buy. Priya already knows plenty of cafés who like her and haven't ordered, so she starts with the second kind. If nobody had heard of the filters, she'd start with the first.
+Google also sells two Ultra plans at $99.99 and $199.99 a month for very heavy use.
 
-If you'd rather compare tools job by job, there's a longer list in [AI marketing tools for small business](/blog/ai-marketing-tools).
+## Which AI CMO tool should you choose?
 
-## Write This Page Before You Try Any of Them
+It mostly comes down to which part of marketing isn't getting done:
 
-If you hired a person, they'd spend two weeks asking you questions. Software asks one or two and gets to work, and whatever you didn't say, it fills in with advice that would fit any company in the world. That's where bland drafts come from.
+- You want strategy, search and ads handled in one place: **Okara**
+- You need to be found on Google and never publish: **Averi**
+- You have a plan, but the emails and posts never get made: **Claritia**
+- You run everything yourself, mostly on social media: **Blaze**
+- You already publish and want to know what ChatGPT says about you: **Writesonic**
+- You're still working out the plan: **Gemini**
 
-So answer the questions first. It's seven lines. This is Priya's:
+You probably don't need more than two of these. One should help new people find you, and the other should help people who already know you buy. If you have a decent customer list, start with the second kind, since those people are quicker to win over.
+
+For more options sorted by job, see our list of [AI marketing tools for small business](/blog/ai-marketing-tools).
+
+## Write a one-page brief first
+
+A new hire would spend their first two weeks asking you questions. Software asks one or two and gets started, then fills the gaps with advice that would fit almost any company. That's the main reason AI drafts end up sounding bland.
+
+You can avoid most of that with a short brief. Here's an example for a small company that sells water filters to coffee shops:
 
 :::copy A one-page brief for an AI CMO
 Who we're for: owners of one to three coffee shops who've already paid for one espresso machine repair.
@@ -268,61 +317,55 @@ Why us: we test your water for free and tell you if you don't need a filter.
 Our one goal: 40 free water tests booked between April 1 and June 30.
 What we'll spend: $200 a month, tools included.
 Where we'll be: email and Instagram. Nothing new before July.
-What we won't do: scare people, fake deadlines, or say "game-changing."
-Who approves: Priya, for anything a customer can see.
+What we won't do: scare people, invent deadlines, or say "game-changing."
+Who approves: the marketing lead, for anything a customer can see.
 :::
 
-Forty tests in 13 weeks is about three a week. That's a number she can look at on a Friday and know how it's going. "Get more customers" wouldn't have told her anything until it was too late to change.
+The goal is the most important line. Forty tests in 13 weeks is about three a week, so you can check on any Friday whether you're on track. "Get more customers" doesn't tell you anything until it's too late to change course.
 
-The line people get stuck on is "why us." It feels like bragging, so they write "quality and service," and so does everyone else. Look through your old emails for a thank-you from a customer and use their words. "You told me I didn't need one" is a better reason to trust a filter company than anything Priya would have come up with herself.
+"Why us" is usually the hardest line to write, and most companies end up with something like "quality and service." Try looking through old emails for a thank-you from a customer, and use their words. They'll often mention something you'd never have thought to say about yourself.
 
-## Three Questions for the Trial
+## How to test an AI CMO during the trial
 
-Any of these tools can give you ideas. You'll have 30 by lunchtime. What makes a good CMO worth the money is knowing which 27 to throw away, so test for that:
+Any of these tools can give you 30 ideas in an afternoon. The harder part is knowing which ones to skip, so use the trial to ask:
 
-1. **What would you leave out?** Give it your goal and your budget and see if it takes something away. If it adds a podcast, that's a bad sign.
-2. **What did you assume about us?** Every plan is full of guesses. Get it to list them, and fix the wrong ones.
-3. **Which part of this are you least sure about?** You want an answer about your company. "Results may vary" isn't one.
+1. **What would you leave out?** Give it your goal and your budget, and see if it removes anything. If it suggests starting a podcast on $200 a month, be careful with the rest of its advice.
+2. **What did you assume about us?** Every plan is full of guesses. Ask for a list and correct the wrong ones.
+3. **Which part of this plan are you least sure about?** A useful answer will be about your company. "Results may vary" isn't one.
 
-If the answers could be about any business at all, give it more detail and ask again. If they still could, try the next tool.
+If the answers could apply to any business, add more detail to your brief and try again. If they still could, move on to the next tool.
 
-## When You Need a Person
+## When to hire a person instead
 
-Software can lay out the options. It can't be the one who picked, and it won't be in the room when half the team thinks it was the wrong pick. Look for a human, even for two days a month, when:
+Software can lay out the options, but it can't take responsibility for the choice. Consider bringing someone in, even for two days a month, when:
 
-- You're changing who you sell to, or what you charge
-- Two founders want different things
-- You're about to spend a lot more than you ever have
-- Several people do marketing and nobody's in charge of it
+- You're changing who you sell to or what you charge
+- The founders disagree about direction
+- You're about to spend a lot more than you ever have before
+- Several people do marketing and nobody is in charge of it
 
-There are people who do this part-time, usually called fractional CMOs. They can use every tool on this page, and they've also seen a few plans go wrong, which none of the tools will tell you about.
+People who do this part-time are usually called fractional CMOs. They can use any of the tools in this guide, and they've seen enough plans go wrong to spot the problems in yours.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and paste your goal in first.
 
-If you want the closest thing to the name, look at Okara and ask about approvals before you connect an ad account. If you want to be found, Averi. If you know what you want to say and it never gets out the door, that's us.
-
-But write the seven lines first. With that page, a free assistant gives you useful answers. Without it, you can pay $249 a month and get very polished guesses.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and paste your goal line in first.
-
-## FAQ
+## AI CMO FAQs
 
 ### Can AI replace a CMO?
 
-No. It can take over a good part of the desk work: research, plans, drafts and reports. Somebody still has to decide what the company is for and stand behind it.
+No. It can take over a good part of the desk work, including research, plans, drafts and reports. Someone still has to decide who the company is for and take responsibility for the result.
 
 ### How much does an AI CMO cost?
 
-Okara, the one that uses the name, starts at $129 a month. The other tools here start between $0 and $99. A person costs more, and does the parts these can't.
+Okara, the only one here that uses the name, starts at $129 a month. Paid plans for the other tools start between $4.99 and $99 a month, and three of them have a free plan.
 
 ### Is there a free AI CMO?
 
-Not one that does much of the work for you. Gemini's free plan is good for planning. Blaze has a small free plan too, but it doesn't write posts for you. Claritia's Free plan does draft campaigns, for one person, with 100 AI credits and 500 emails a month, so it's enough for a small one. The rest have a trial, and Okara's costs $1.
+There isn't a free tool that does the whole job. Gemini's free plan is good for research and planning, and Claritia's Free plan can draft a small campaign, with 500 emails and 100 AI credits a month for one person. Blaze has a free plan as well, but it doesn't write posts for you.
 
 ### Is Claritia an AI CMO?
 
-We wouldn't call it that. It plans and drafts campaigns, and you give the direction. If you're curious how that works, we explain it in our guide to [agentic marketing](/blog/agentic-marketing).
+Not in the full sense. It plans and produces campaigns, while strategy stays with you. The guide to [agentic marketing](/blog/agentic-marketing) explains how that works in practice.
 
 ### What's the difference between an AI CMO and an AI agent?
 
-An AI CMO is usually a few agents with a plan on top. If you've got one job you want done, like clearing your inbox, a single agent is simpler and cheaper. We compared them in [AI agents for small business](/blog/ai-agents-for-small-business).
+An AI agent handles one kind of task, such as sorting your inbox or writing posts. An AI CMO is usually several agents working from one marketing plan. If you only have one job to hand over, a single agent is simpler and cheaper, and you can compare a few in this list of [AI agents for small business](/blog/ai-agents-for-small-business).

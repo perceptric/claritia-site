@@ -152,9 +152,9 @@ def md(text: str, sub: str = FORMS_SUB, seed: int = 0):
             para = []
         if lst:
             tag, items = lst
-            # The list under "**Pros:**" gets ticks, and the one under "**Cons:**" gets dashes.
-            side = re.match(r"<p><strong>(Pros|Cons):</strong></p>$", out[-1]) if out else None
-            out.append(f"<{tag}" + (f' class="bl-{side.group(1).lower()}"' if side else "") + ">" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
+            # The list under "**Pros:**" or "**Where Buffer shines:**" gets ticks, and the one under "**Cons:**" or "**What could be improved:**" gets dashes.
+            side = re.match(r"<p><strong>(?:(Pros|Where [^<]+ shines?)|Cons|What could be improved):</strong></p>$", out[-1]) if out else None
+            out.append(f"<{tag}" + (f' class="bl-{"pros" if side.group(1) else "cons"}"' if side else "") + ">" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
             lst = None
 
     lines = text.splitlines()
