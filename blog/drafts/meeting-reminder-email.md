@@ -10,7 +10,7 @@ A prospect booked a demo last Tuesday. Since then, a stack of other meetings has
 
 A short reminder the day before changes that. It brings the meeting back to mind, says what you'll cover and puts the link one tap away. People who can't make it get a polite way to move the time instead of skipping the call.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send a reminder a day and an hour before every meeting booked from your forms, on every plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to send a reminder a day and an hour before every meeting booked from your forms.
 
 Below are 8 meeting reminder email templates for B2B meetings, the steps to send one, and tools that send them for you.
 
@@ -233,13 +233,13 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 For reminders and follow-ups, here's what each plan includes:
 
-- **Every plan, free included:** A confirmation email with the calendar invite, reminders a day and an hour before, and emails when a meeting moves or is canceled.
-- **Starter, $15 a seat a month ($12 billed yearly):** Your own wording and times, a follow-up the next day until a form lead books, and emails from your own [Gmail](/integrations/gmail) or [Outlook](/integrations/outlook).
-- **Pro, $39 a seat a month ($31 billed yearly):** A no-show follow-up with the reschedule link, a thank-you after a held meeting, and follow-up emails from your own domain.
+- **Every plan, Free included:** Follow-up emails after each form submission, and emails from your own [Gmail](/integrations/gmail) or [Outlook](/integrations/outlook). Free sends 500 emails a month, for one person.
+- **Growth, $59 a month ($47 billed yearly):** Your own wording and times, unlimited teammates and 10,000 emails a month.
+- **Pro, $199 a month ($159 billed yearly):** Follow-up emails from your own domain, and 50,000 emails a month.
 
 ![What runs after a booking in Claritia: a confirmation with the invite, a reminder a day before and one an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
 
-Claritia has a smaller marketplace, and its Zapier and Make apps aren't listed yet. Built-in SMS reminders on Pro and Business are still coming soon. For now, texts go through your own Twilio number on Starter and up.
+Claritia has a smaller marketplace, and its Zapier and Make apps aren't listed yet. Texts go through your own Twilio number.
 
 ### 2. HubSpot Meetings
 
@@ -281,7 +281,7 @@ The meeting name and time, such as "Tomorrow at 2pm: {company} demo" or "Startin
 
 ### Can you automate meeting reminder emails?
 
-Yes. Claritia sends reminders a day and an hour before on every plan. HubSpot Meetings can send up to three reminder emails per scheduling page, and Calendly sends reminders from its Standard plan.
+Yes. Claritia sends reminders a day and an hour before. HubSpot Meetings can send up to three reminder emails per scheduling page, and Calendly sends reminders from its Standard plan.
 
 ### What email do you send if someone misses a meeting?
 

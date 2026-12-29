@@ -216,7 +216,7 @@ That gives you most of the benefit. What you won't have is the proof.
 
 [Claritia](/platform/forms) is our own tool, and here the answer may be no. Double opt-in isn't among its features today. If most of your readers are in Germany or Austria, choose one of the five tools in the table above for your newsletter.
 
-If single opt-in is right for you, it covers a good part of the list in the last section. Its forms check each field, block throwaway addresses and keep robots out, on every plan. Once people are on your list, it marks bad addresses and leaves them out when you send. An automatic welcome email from your own domain needs the Pro plan, which is [$149 a month](/pricing).
+If single opt-in is right for you, it covers a good part of the list in the last section. Its forms check each field, block throwaway addresses and keep robots out, on every plan. Once people are on your list, it marks bad addresses and leaves them out when you send. An automatic welcome email from your own domain needs the Pro plan, which is [$199 a month](/pricing).
 
 ![Claritia building a sign-up form from one sentence, with a phone field added by chat](/assets/blog/ui/ui-forms-build.webp)
 

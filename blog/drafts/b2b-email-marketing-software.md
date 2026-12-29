@@ -50,14 +50,14 @@ Our example company looks after elevators in offices and apartment buildings. It
 
 [Claritia](/) is an AI marketing platform that turns one line into a campaign, and it's our own product. Type "help building managers get through their yearly inspection". It drafts a few emails, LinkedIn posts on the same subject and a page with a checklist. You fix what's wrong and approve what's right.
 
-We made it with [B2B service teams](/solutions/b2b-services) in mind, because so many of them have the same dip. Month one is easy. There's the company, the service, the case for it. By month five there's nothing left but "just checking in", and by month six there's nothing at all. Logins are free, so your engineers can read a draft before a building manager does. That's worth a lot when the subject is brake cables.
+We made it with [B2B service teams](/solutions/b2b-services) in mind, because so many of them have the same dip. Month one is easy. There's the company, the service, the case for it. By month five there's nothing left but "just checking in", and by month six there's nothing at all. Logins are free on paid plans, so your engineers can read a draft before a building manager does. That's worth a lot when the subject is brake cables.
 
-With HubSpot connected, your contacts come in from HubSpot, and new leads go to it with their form answers. Sales opens the record and sees what the person asked for. The Salesforce sync goes both ways, but it's on the $399 plan, and for 900 contacts we'd point you to Campaign Monitor instead.
+With HubSpot connected, your contacts come in from HubSpot, and new leads go to it with their form answers. Sales opens the record and sees what the person asked for. The Salesforce sync goes both ways, but it's on the $499 plan, and for 900 contacts we'd point you to Campaign Monitor instead.
 
 **Pros:**
 - Emails and LinkedIn posts out of the same idea
-- The HubSpot connection is on the $49 plan
-- Everybody can log in
+- The HubSpot connection is on the $59 plan
+- Everybody can log in on a paid plan
 
 **Cons:**
 - No lead scoring
@@ -65,8 +65,8 @@ With HubSpot connected, your contacts come in from HubSpot, and new leads go to 
 - Salesforce only on Scale
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Scale: $399/month, 200,000 emails, with Salesforce
+- Growth: $59/month, 10,000 emails
+- Scale: $499/month, 200,000 emails, with Salesforce
 
 ### 2. HubSpot
 
@@ -262,7 +262,7 @@ The elevator company, with 900 contacts and three people logging in:
 |---|---|---|---|
 | Zoho Campaigns Professional | $12 | 20 | Zoho CRM |
 | Brevo Standard | $18 | Not stated | Its own small one |
-| Claritia Growth | $49 | Unlimited | HubSpot |
+| Claritia Growth | $59 | Unlimited | HubSpot |
 | HubSpot Starter | $60 | 3 | HubSpot |
 | GetResponse Creator | $69 | Not stated | Ask |
 | Campaign Monitor Lite, with the app | $72 | Unlimited | Salesforce |
@@ -323,7 +323,7 @@ It depends on your CRM. In HubSpot, compare HubSpot's own tools with Claritia. I
 
 ### Which email tool works best with Salesforce?
 
-Campaign Monitor with its $25 app is the easy one. ActiveCampaign Enterprise has the better automation. Claritia syncs both ways on the $399 plan. There's more in our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce).
+Campaign Monitor with its $25 app is the easy one. ActiveCampaign Enterprise has the better automation. Claritia syncs both ways on the $499 plan. There's more in our guide to [email marketing for Salesforce](/blog/email-marketing-for-salesforce).
 
 ### How often should a B2B company send emails?
 

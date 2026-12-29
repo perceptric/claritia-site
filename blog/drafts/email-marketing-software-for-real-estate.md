@@ -12,7 +12,7 @@ It's easy to be polite to her and forget her. But she's owned her house for nine
 
 Email is how you stay in her life without being strange about it. The trouble is that most email tools were built for shops that want a sale by Friday, and most real estate CRMs were built for the person who called an hour ago. Neither was really thinking about her.
 
-We've compared 7 of them for both kinds of people: the buyer who needs an answer today and the neighbor who'll need you in three years. There's a price for an agent on their own and one for a team of five. We read each company's page on December 22, 2026. Claritia is our product, and we haven't used the other six in a real estate office, so take the free trials.
+We've compared 7 of them for both kinds of people: the buyer who needs an answer today and the neighbor who'll need you in three years. There's a price for an agent on their own and one for a team of five. We read each company's page on December 22, 2026, and our own on December 29. Claritia is our product, and we haven't used the other six in a real estate office, so take the free trials.
 
 ## Do You Need an Email Tool or a CRM?
 
@@ -55,19 +55,20 @@ It isn't a CRM, so if leads are slipping through your fingers you'll need one ne
 
 **Pros:**
 - One line becomes the page, the emails, the posts and the form
-- The whole team can log in
+- The whole team can log in on any paid plan
 - No limit on contacts
 
 **Cons:**
 - No CRM, no MLS feed, no Follow Up Boss
 - Emails after a form come from your own domain only on Pro
-- No free plan after the 14-day trial
+- The Free plan stops at 500 emails a month and one login
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
 
-**On your own:** $49 a month. **Team of five:** $49 a month.
+**On your own:** $59 a month. **Team of five:** $59 a month.
 
 ### 2. MailerLite
 
@@ -239,8 +240,8 @@ Emails, texts and phone numbers are extra, by use, and the page doesn't say what
 | MailerLite | Newsletters | $33 | $49 |
 | Mailchimp | Newsletters | $45 | $60 |
 | Flodesk | Pretty newsletters | $46 | Stops at 3 logins |
-| Claritia | Email, posts and forms | $49 | $49 |
 | Follow Up Boss | CRM | $58, billed yearly | $290, billed yearly |
+| Claritia | Email, posts and forms | $59 | $59 |
 | HighLevel | CRM and nearly everything | $97 and usage | $97 and usage |
 
 If you need one of each kind, Follow Up Boss and MailerLite come to $91 a month for an agent on their own. That's a bit under HighLevel before a single text, and you'd have two simple tools to learn.
@@ -252,7 +253,7 @@ title: A year of one email a month to 5,000 people
 unit: $
 pick: Claritia Growth
 Mailchimp Essentials: 900
-Claritia Growth: 588
+Claritia Growth: 708
 MailerLite Comfort: 588
 Flodesk Email: 552
 Brevo Standard: 216

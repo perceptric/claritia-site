@@ -10,7 +10,7 @@ Every marketing calendar is right on the day you make it. It's color-coded. Some
 
 Then the launch moves to Monday. You change it on the calendar, and in the email tool, and in the thing that does the Instagram posts, or at least you change it in two of those. By the end of the month there's a Tuesday on there that never happened, people have started asking each other "when does that go out?" again, and the calendar is something you update for the calendar's sake.
 
-So when we compared these 7 tools, we asked one question that the feature pages don't answer: when a date moves, how many times do you have to move it? Some calendars only show you the plan. Others send the emails and publish the posts themselves, so there's only one date to change. We read all the pricing pages on December 22, 2026. Claritia is our own tool and it's one of the second kind. If your calendar is mostly people doing tasks, you'll be happier with one of the first kind, and a couple of them are free.
+So when we compared these 7 tools, we asked one question that the feature pages don't answer: when a date moves, how many times do you have to move it? Some calendars only show you the plan. Others send the emails and publish the posts themselves, so there's only one date to change. We read all the pricing pages on December 22, 2026 (ours on December 29). Claritia is our own tool and it's one of the second kind. If your calendar is mostly people doing tasks, you'll be happier with one of the first kind, and a couple of them are free.
 
 ## What Is Marketing Calendar Software?
 
@@ -70,16 +70,16 @@ It posts to Instagram, Facebook, LinkedIn and X. If you're on TikTok, look at th
 **Pros:**
 - One date to change, because the calendar is what sends
 - Calendar, table, board and timeline views
-- One price for the whole team
+- One price for the whole team on each paid plan
 
 **Cons:**
 - Four social networks
 - No budgets or timesheets
-- No free plan after the 14-day trial
+- The Free plan is for one person, with 500 emails a month
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 10,000 emails, 5 social accounts
-- Pro: $149/month, or $119 billed yearly, 15 social accounts
+- Growth: $59/month, or $47 billed yearly, 10,000 emails, 5 social accounts
+- Pro: $199/month, or $159 billed yearly, 15 social accounts
 
 ### 2. CoSchedule
 
@@ -249,7 +249,7 @@ The last column is how many times somebody has to change a date. We also added w
 
 | Tool | Calendar | With email and posting | Dates to change |
 |---|---|---|---|
-| [Claritia](/pricing) Growth | $39 | $39 | 4 |
+| [Claritia](/pricing) Growth | $47 | $47 | 4 |
 | CoSchedule Suite | From $69 | From $98.70, with MailerLite | 5 |
 | ClickUp Free | $0 | $44.70 | 7 |
 | ClickUp Core | $45 | $89.70 | 7 |
@@ -286,7 +286,7 @@ If your week is emails and posts, try one that sends them. If it's people, place
 
 ### Is there free marketing calendar software?
 
-Yes. ClickUp is the best one for a team, with a calendar view and unlimited people. Asana is free for two. CoSchedule has a free plan for one social profile.
+Yes. ClickUp is the best one for a team, with a calendar view and unlimited people. Asana is free for two. CoSchedule has a free plan for one social profile. Claritia's Free plan is for one person too, with one social account and 500 emails a month.
 
 ### Can I just use Google Calendar?
 

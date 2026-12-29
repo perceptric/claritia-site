@@ -10,7 +10,7 @@ Microsoft Forms is perfect for finding out who wants pizza on Friday. It's alrea
 
 Then somebody at work puts one on the website. Now a person who's never heard of you is asking for a quote, and the first thing your company shows them is the pizza form.
 
-We don't think you should replace Microsoft Forms. You're paying for it anyway and it's good at what it's for. You should move two or three forms out of it, the ones strangers fill in, and leave everything else exactly where it is. Below we'll help you pick which ones, and then go through 8 tools they could move to. The prices were on each company's own page on December 22, 2026. Claritia is ours, and it's first because it writes back to the stranger.
+We don't think you should replace Microsoft Forms. You're paying for it anyway and it's good at what it's for. You should move two or three forms out of it, the ones strangers fill in, and leave everything else exactly where it is. Below we'll help you pick which ones, and then go through 8 tools they could move to. The prices were on each company's own page on December 22, 2026, and ours are from December 29. Claritia is ours, and it's first because it writes back to the stranger.
 
 ## Which Forms to Keep and Which to Move
 
@@ -77,17 +77,18 @@ It reads your website and uses your colors and fonts, so the branding part mostl
 **Pros:**
 - Replies and follows up by itself
 - Works with Excel Online and Teams
-- Unlimited teammates
+- Unlimited teammates on paid plans
 
 **Cons:**
 - More than you need for staff surveys
 - No import from Microsoft Forms
-- No free plan after the 14-day trial
+- The Free plan is for one person and puts our badge on your forms
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 2,000 answers a month
+- Free: $0, 100 answers a month
+- Growth: $59/month, or $47 billed yearly, 2,500 answers a month
 
-**The piano movers pay:** $39 a month
+**The piano movers pay:** $47 a month
 
 ### 2. Tally
 
@@ -277,15 +278,15 @@ title: Price a month for four people and no tool branding, billed yearly
 unit: $
 pick: Claritia Growth
 Tally Pro: 24
-Claritia Growth: 39
 Fillout Pro: 40
+Claritia Growth: 47
 Paperform Pro: 49
 Cognito Forms Team: 49
 Typeform Business: 91
 SurveyMonkey Team Premier: 368
 :::
 
-The four in the middle are ten dollars apart, so don't choose between those on price. Think about what happens in the hour after somebody presses send. If a person should read it and think, any of them will do. If the customer should already have a reply by then, that's us. If it needs two signatures, that's Cognito.
+The four in the middle are nine dollars apart, so don't choose between those on price. Think about what happens in the hour after somebody presses send. If a person should read it and think, any of them will do. If the customer should already have a reply by then, that's us. If it needs two signatures, that's Cognito.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your quote form in your own colors, with a reply that sends itself.
 

@@ -300,19 +300,19 @@ So the question to ask is who will look after it. A business that runs several a
 
 [Claritia](/) is an agentic marketing platform that plans campaigns and drafts their emails, social posts and forms for your approval. It's our own product, so check these figures against your own list.
 
-The two tools charge for different things. ActiveCampaign charges for the contacts you have, and Claritia charges for the emails you send. This means that a large list you write to a few times a month costs less in Claritia, and a small list can cost more. The table assumes four emails a month to everyone. Claritia is billed monthly and ActiveCampaign yearly:
+The two tools charge for different things. ActiveCampaign charges for the contacts you have, and Claritia charges for the emails you send. This means that a large list you write to a few times a month costs less in Claritia, and a small list can cost more. Claritia's prices are from December 29, 2026. The table assumes four emails a month to everyone. Claritia is billed monthly and ActiveCampaign yearly:
 
 | Contacts | ActiveCampaign Plus | Claritia |
 |---|---|---|
-| 1,000 | $49 | $49 |
-| 5,000 | $145 | $59 |
-| 10,000 | $189 | $79 |
-| 25,000 | $389 | $119 |
-| 50,000 | $609 | $189 |
+| 1,000 | $49 | $59 |
+| 5,000 | $145 | $74 |
+| 10,000 | $189 | $104 |
+| 25,000 | $389 | $249 |
+| 50,000 | $609 | $499 |
 
-At 1,000 contacts, the two cost the same. After that, each new contact raises ActiveCampaign's price, while Claritia's rises only with the extra emails. If you wrote to people more often than once a week, the difference would be smaller.
+At 1,000 contacts, Claritia costs $10 more. At the larger sizes it costs less: each new contact raises ActiveCampaign's price, while Claritia's rises only with the extra emails. If you wrote to people more often than once a week, the difference would be smaller.
 
-Claritia's price is the Growth plan plus extra email packs where they're needed. It includes AI writing, forms, landing pages, social posts for five accounts and unlimited teammates, so both owners of the bike company could log in. Landing pages start from a sentence. This one was made for a restaurant's tasting night, and a page for a bike route would work the same way:
+Claritia's price is the Growth plan up to 10,000 contacts, Pro at 25,000 and Scale at 50,000, plus extra email packs where they're needed. All three plans include AI writing, forms, landing pages, social posts for at least five accounts and unlimited teammates, so both owners of the bike company could log in. Landing pages start from a sentence. This one was made for a restaurant's tasting night, and a page for a bike route would work the same way:
 
 ![A landing page in Claritia, built from one sentence about a tasting night](/assets/blog/ui/ui-forms-landing-page.webp)
 
@@ -322,9 +322,9 @@ Automations are called workflows in Claritia. A workflow starts when something h
 
 The bike company's follow-up for trip inquiries, with its three emails and two waits, would fit into a workflow like this.
 
-ActiveCampaign is stronger in several areas. Its automation paths go deeper, and it has predictive sending, a CRM of its own and built-in texts. It's also cheaper for small lists: Starter costs $15 at 1,000 contacts and $39 at 2,500, and Claritia starts at $49.
+ActiveCampaign is stronger in several areas. Its automation paths go deeper, and it has predictive sending, a CRM of its own and built-in texts. It's also cheaper for small lists: Starter costs $15 at 1,000 contacts and $39 at 2,500, and Claritia's paid plans start at $59. Claritia also has a Free plan, but it stops at 500 emails a month and one person.
 
-Claritia has no CRM. It syncs contacts both ways with [HubSpot](/integrations/hubspot) and sends form answers to Pipedrive and other CRMs. Two-way Salesforce sync is on the Scale plan.
+Claritia has no CRM. On paid plans, it syncs contacts both ways with [HubSpot](/integrations/hubspot) and sends form answers to Pipedrive and other CRMs. Two-way Salesforce sync is on the Scale plan.
 
 Consider Claritia if your automations are simple and you want help with the whole campaign, including the posts and pages around the emails. If you depend on twenty detailed automations in ActiveCampaign, stay where you are. Rebuilding them would take a long time, and they'd lose some of their detail.
 

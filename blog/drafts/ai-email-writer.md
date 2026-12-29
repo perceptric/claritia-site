@@ -12,7 +12,7 @@ In between, somebody pasted it into the email tool, and the logo was the wrong s
 
 So when people ask us which AI writes the best email, we'd like to ask something back. What happens to it afterwards? Some of the eight tools below stop at the words, and that may be all you need. Others design the email, get it approved and send it. This guide sorts them by that, and adds up what each would cost a team of three once you include the part that sends.
 
-We haven't scored the writing. What comes out depends mostly on what you put in, so there's a prompt further down you can try in any of them. Claritia is ours. It does the whole trip from idea to inbox, which also means it's more than you need if you only want help with a paragraph. We read each company's site on December 22, 2026, and we couldn't open ChatGPT's prices.
+We haven't scored the writing. What comes out depends mostly on what you put in, so there's a prompt further down you can try in any of them. Claritia is ours. It does the whole trip from idea to inbox, which also means it's more than you need if you only want help with a paragraph. We read each company's site on December 22, 2026, and our own prices again on December 29, and we couldn't open ChatGPT's.
 
 ## What Is an AI Email Writer?
 
@@ -62,23 +62,24 @@ The first two carry the email all the way. The other six help with the words, an
 
 Then comes the bit we care about. The email sits in one place, comments and all, so there's never a "final_v3". An owner has to say yes before it can go anywhere. And when they do, it goes, to the list you picked, at the time you picked. If you'd like to stay in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) and write from there.
 
-If you send one email a month and you're fond of the tool you have, keep it. Use a free assistant for the words and save yourself $49.
+If you send one email a month and you're fond of the tool you have, keep it. Use a free assistant for the words and save yourself $59.
 
 **After the draft:** you read it and approve it.
 
 **Pros:**
 - Goes from idea to inbox in one tool
-- Unlimited teammates and contacts
+- Unlimited contacts, and unlimited teammates on paid plans
 - Writes the social posts that go with the email
 
 **Cons:**
 - Costs more than a chat assistant
-- 14-day trial, and no free plan after it
-- 100 AI credits in the trial, which go quickly if you're fussy
+- The Free plan is for one person, with 500 emails a month
+- 100 AI credits in the trial, or a month on Free, which go quickly if you're fussy
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails, 1,000 AI credits
-- Pro: $149/month, 50,000 emails, 5,000 AI credits
+- Free: $0, 500 emails, 100 AI credits
+- Growth: $59/month, 10,000 emails, 2,000 AI credits
+- Pro: $199/month, 50,000 emails, 7,500 AI credits
 
 ### 2. Brew
 
@@ -279,14 +280,14 @@ We used a small vet clinic. Three people work on the emails, and there are 900 p
 |---|---|---|---|
 | Gemini | $14.97 | $33.97 | Design, approval, pasting |
 | Copy.ai | $29 | $48 | Design, approval, pasting |
-| [Claritia](/pricing) | $49 | $49 | Saying yes |
+| [Claritia](/pricing) | $59 | $59 | Saying yes |
 | Claude Pro | $60 | $79 | Design, approval, pasting |
 | Jasper Pro | $69, one person only | $88 | Design, approval, pasting |
 | Brew | $99 | $99 | Remembering to have it checked |
 
 ChatGPT and Grammarly are missing because we couldn't confirm what they'd cost.
 
-Look at rows two and three. Before sending, Copy.ai is $20 cheaper than Claritia. With it, they're a dollar apart, and it comes down to whether you mind the pasting.
+Look at rows two and three. Before sending, Copy.ai is $30 cheaper than Claritia. With it, it's still $11 cheaper, and it comes down to whether you mind the pasting.
 
 And if you write one email a month? Spend nothing. Use a free assistant for the words and [EmailOctopus](https://emailoctopus.com/pricing), which is free up to 2,500 subscribers, to send them. It takes a bit of fiddling. Once a month, you can live with that.
 
@@ -352,7 +353,7 @@ For marketing emails a team has to design, check and send, Claritia or Brew. For
 
 ### Is there a free AI email writer?
 
-Yes. Claude and Gemini have free plans, and Grammarly gives you 100 AI prompts a month. All three have limits. Two or three emails a week probably won't reach them.
+Yes. Claude and Gemini have free plans, and Grammarly gives you 100 AI prompts a month. All three have limits. Two or three emails a week probably won't reach them. Claritia has a Free plan too, with 100 AI credits and 500 emails a month for one person.
 
 ### Can people tell an email was written by AI?
 

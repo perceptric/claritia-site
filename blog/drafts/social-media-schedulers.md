@@ -13,7 +13,7 @@ With three of you, it has to do more than that. Somebody needs to see that Thurs
 
 Most pricing pages are written for the person working alone, though. The number at the top is for one login, and you only find out what the second one costs after you've started to like the tool.
 
-So for each of the 10 schedulers below, we worked out two bills: one for two people and one for five. The team is made up. It runs a plant nursery with two locations, and it has a Facebook page and an Instagram account for each, plus one LinkedIn page. That's five accounts. Prices come from each company's own pages, read on December 22, 2026 (Social Champ's again on December 26). Claritia is our product. It's first for teams whose posts go out next to a newsletter, and if yours don't, you can go straight to number 2.
+So for each of the 10 schedulers below, we worked out two bills: one for two people and one for five. The team is made up. It runs a plant nursery with two locations, and it has a Facebook page and an Instagram account for each, plus one LinkedIn page. That's five accounts. Prices come from each company's own pages, read on December 22, 2026 (Social Champ's again on December 26, ours on December 29). Claritia is our product. It's first for teams whose posts go out next to a newsletter, and if yours don't, you can go straight to number 2.
 
 ## What Is a Social Media Scheduler?
 
@@ -62,26 +62,26 @@ The calendars all look alike on a pricing page. These four things are where they
 
 [Claritia](/platform/social) is an AI marketing platform with a social calendar, email and forms in it, and it's our own product. Say the nursery's bare-root roses arrive in the second week of February. That's a post for each location, and it's also an email to the people who asked about roses last year. In most teams those are written on different days in different tools, and one of them ends up with the wrong date.
 
-In Claritia you describe the news once and it drafts all of it onto one calendar. You can edit any of it, and nothing goes out until an owner of the workspace approves it. You can also set regular posting times, so a new post drops into the next open slot. Everyone on the team gets a login, because we don't charge for people.
+In Claritia you describe the news once and it drafts all of it onto one calendar. You can edit any of it, and nothing goes out until an owner of the workspace approves it. You can also set regular posting times, so a new post drops into the next open slot. Everyone on the team gets a login, because we don't charge for people on a paid plan.
 
 There are two reasons to pass. It posts to LinkedIn, Instagram, X and Facebook and nowhere else, so a team that lives on TikTok or Pinterest needs another tool. And if you never send email, you'd be paying for something you don't use.
 
 **Pros:**
 - Posts and emails on the same calendar
-- Unlimited teammates on every plan
+- Unlimited teammates on every paid plan
 - Every post waits for an owner's approval
 
 **Cons:**
 - Four networks
-- A sixth account means the $149 plan
+- A sixth account means the $199 plan
 - One approval step, with no second round
 
 **[Pricing](/pricing):**
-- Growth: $49/month with 5 accounts and 10,000 emails, or $39 billed yearly
-- Pro: $149/month, 15 accounts
+- Growth: $59/month with 5 accounts and 10,000 emails, or $47 billed yearly
+- Pro: $199/month, 15 accounts
 - 14-day trial, no card
 
-**The nursery pays:** $49 a month for two people, $49 for five
+**The nursery pays:** $59 a month for two people, $59 for five
 
 ### 2. Buffer
 
@@ -342,7 +342,7 @@ It's the same nursery in every row: two locations, five accounts, paid by the mo
 
 | Tool | Two people | Five people | Approvals at that price? |
 |---|---|---|---|
-| [Claritia](/) Growth | $49, with email | $49, with email | Yes |
+| [Claritia](/) Growth | $59, with email | $59, with email | Yes |
 | Buffer Team | $60 | $60 | Yes |
 | Social Champ | $29 (Standard) | $45 (Growth) | Yes |
 | Planable Pro | $59 | $59 | Yes |
@@ -399,7 +399,7 @@ Buffer, for a team with a handful of accounts that wants something simple. Socia
 
 ### Can several people share one login?
 
-They can, and many small teams do. The trouble comes later. You can't see who changed a post, and when somebody leaves you have to change the password, which can disconnect the accounts. Separate logins are free on Claritia, Planable, HeyOrca, Sendible and Buffer's Team plan.
+They can, and many small teams do. The trouble comes later. You can't see who changed a post, and when somebody leaves you have to change the password, which can disconnect the accounts. Separate logins are free on Claritia's paid plans, Planable, HeyOrca, Sendible and Buffer's Team plan.
 
 ### Is there a free scheduler for teams?
 

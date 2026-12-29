@@ -342,7 +342,7 @@ What it adds before the score:
 - **Questions with set choices:** ask about company size, role and budget in a form.
 - **Hidden fields:** save the page, the referrer and UTM tags, the small labels in a link that name a campaign.
 - **Calculations, on every plan:** a form can add up points as someone answers and save the total as one more field.
-- **CRM connections, on every plan:** send leads to HubSpot, with a two-way sync, and to other CRMs. Salesforce is on Scale.
+- **CRM connections, on every paid plan:** send leads to HubSpot, with a two-way sync, and to other CRMs. Salesforce is on Scale.
 
 The connections live on one screen, where you switch on each tool that should receive new leads:
 

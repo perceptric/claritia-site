@@ -198,7 +198,7 @@ That's what [Claritia](/platform/campaigns) does, and it's ours. The emails, pos
 
 It won't know about the roof, so read each draft the way you'd read one from somebody in their first week. It posts to LinkedIn, Instagram, X and Facebook. For TikTok or Pinterest, stay with the sheet and Buffer.
 
-Growth is [$49 a month](/pricing), or $39 billed yearly, with 10,000 emails, five social accounts and as many teammates as you want. That's worth it if you send and post every week and there's more than one of you. If you send one email a month, keep the free tools. You can see what else is out there in our list of [marketing calendar software](/blog/marketing-calendar-software).
+Growth is [$59 a month](/pricing), or $47 billed yearly, with 10,000 emails, five social accounts and as many teammates as you want. That's worth it if you send and post every week and there's more than one of you. If you send one email a month, keep the free tools. You can see what else is out there in our list of [marketing calendar software](/blog/marketing-calendar-software).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with next month's goal, and look through the emails and posts it plans. No card needed.
 

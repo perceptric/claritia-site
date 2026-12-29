@@ -36,7 +36,7 @@ These differences settle the choice for most people:
 | Users | Share with collaborators | 1 user until Enterprise |
 | Where answers go | Google Sheets | Your Jotform account, plus its integrations |
 
-We read these prices on December 22, 2026. The Workspace price needs a one-year commitment. The number of signed documents was read in November 2026.
+We read these prices on December 22, 2026, and Claritia's on December 29. The Workspace price needs a one-year commitment. The number of signed documents was read in November 2026.
 
 ## What is Google Forms?
 
@@ -318,15 +318,15 @@ pop: mail | Sent after the form | The wording was approved earlier
 What you gain depends on what you use now:
 
 - **From Google Forms:** Paste a form's edit link to [import it](/integrations/google-forms), on any plan. The original stays unchanged.
-- **From Jotform:** Every plan includes unlimited forms and unlimited teammates.
-- **From either one:** Conditional logic, calculations and hidden fields for UTM tags, which record the campaign someone came from, are on every plan. So are CRM connections, apart from Salesforce. Stripe payments and e-signatures start on Growth.
+- **From Jotform:** Every plan includes unlimited forms, and every paid plan has unlimited teammates.
+- **From either one:** Conditional logic, calculations and hidden fields for UTM tags, which record the campaign someone came from, are on every plan. CRM connections, Stripe payments and e-signatures start on Growth, and Salesforce is on Scale.
 
-The 14-day free trial includes 250 submissions. Growth costs $49 a month ($39 billed yearly), with 2,000 submissions a month and your own wording in the follow-up emails. Our [pricing](/pricing) page compares the plans.
+The 14-day free trial includes 250 submissions, and the Free plan after it has 100 a month. Growth costs $59 a month ($47 billed yearly), with 2,500 submissions a month and your own wording in the follow-up emails. Our [pricing](/pricing) page compares the plans.
 
 Look elsewhere if you need:
 
 - **Graded quizzes:** Google Forms has them, and Claritia doesn't.
-- **A lasting free plan:** Claritia has a trial, then paid plans.
+- **A bigger free plan:** Claritia's is for one person and stops at 100 submissions a month.
 - **Many small apps:** Our app marketplace and community are smaller, with no Zapier or Make apps listed yet.
 - **Meeting booking:** It isn't built in, so you would add a scheduling tool.
 

@@ -144,7 +144,7 @@ One more test, before you trust it with real people. Unsubscribe your own addres
 
 **If nobody has time to run queries, look at Claritia.** It's our own product, a marketing platform for email, social posts, forms and campaigns. [Salesforce sync](/integrations/salesforce) goes both ways. Every five minutes it picks up new and changed leads, contacts and accounts, so the lead you add on Monday is there for Thursday's email. Changes you make in Claritia go back, except the owner and the lead status, which stay as sales left them. Each form answer and email shows up on the person's record as a completed task.
 
-It costs $399 a month, or $319 billed yearly, because the sync is only on our Scale plan. That's more than Mailchimp Standard until you have around 40,000 contacts, so don't switch for the sync alone. It starts to make sense when you'd also use the 200,000 emails, the social accounts and the forms, and could cancel something else. If a newsletter is all you need, stay with Mailchimp. You can [see it in a demo](/#demo) first.
+It costs $499 a month, or $399 billed yearly, because the sync is only on our Scale plan. That's more than Mailchimp Standard until you have well over 50,000 contacts, so don't switch for the sync alone. It starts to make sense when you'd also use the 200,000 emails, the social accounts and the forms, and could cancel something else. If a newsletter is all you need, stay with Mailchimp. You can [see it in a demo](/#demo) first.
 
 ## Conclusion
 

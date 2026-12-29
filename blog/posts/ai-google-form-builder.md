@@ -58,7 +58,7 @@ Your Google plan and your audience decide this:
 |---|---|---|---|
 | Gemini in Google Forms | Teams already on an eligible Google plan | Included in eligible Google Workspace and Google AI plans | Yes, through a linked sheet |
 | A Google Forms add-on | Free Google accounts that want AI in Forms | Varies by add-on | Yes, the form stays a Google Form |
-| An AI form builder | Lead forms, payments and branded forms | Free plans on Fillout, Tally and Jotform, a 14-day trial on Claritia | Yes, through each tool's integration |
+| An AI form builder | Lead forms, payments and branded forms | Free plans on Fillout, Tally, Jotform and Claritia | Yes, through each tool's integration |
 
 For internal surveys, class quizzes and team polls, Gemini or an add-on is enough. For forms that customers see, an AI form builder gives you more control over how the form looks, who sees which question and what happens after someone submits.
 
@@ -199,7 +199,7 @@ How you build this depends on the tool:
 Connect the sheet before the first real answer arrives. You can then see from a test answer whether the columns make sense.
 
 - **In Google Forms:** open **Responses**, click **More** and choose **Select destination for responses**. Create a new spreadsheet or pick one you have.
-- **In Claritia:** on Growth and up, each answer adds a row to the sheet you pick, and a new question gets its own column. The [Google Sheets integration](/integrations/google-sheets) page has the details.
+- **In Claritia:** on every plan, each answer adds a row to the sheet you pick, and a new question gets its own column. The [Google Sheets integration](/integrations/google-sheets) page has the details.
 - **In Fillout, Tally and Jotform:** open the Google Sheets integration, connect your Google account and pick the sheet.
 
 In Google Forms, the sheet link appears at the top of the **Responses** tab:
@@ -264,12 +264,12 @@ The second problem is the costly one, because the old version is gone. To try Ge
 
 Google Forms with Gemini makes a true Google Form. The other four make their own forms and send the answers to Google Sheets.
 
-We read the prices for Fillout, Tally and Jotform on December 22, 2026:
+We read the prices for Fillout, Tally and Jotform on December 22, 2026, and our own on December 29:
 
 | Tool | Free plan | Paid plans start at, billed yearly | Google Sheets |
 |---|---|---|---|
 | Google Forms with Gemini | Not for Gemini | Depends on your Google plan | Built in |
-| Claritia | No, a 14-day trial | $39 a month | From Growth |
+| Claritia | 100 submissions a month, unlimited forms | $47 a month | On the free plan |
 | [Fillout](https://www.fillout.com/pricing) | 1,000 responses a month | $15 a month | On the free plan |
 | [Tally](https://tally.so/pricing) | Unlimited forms and responses, within fair use | $24 a month | On the free plan |
 | [Jotform](https://www.jotform.com/pricing/) | 5 forms, 100 submissions a month | $34 a month | Yes |
@@ -294,11 +294,11 @@ This is the builder at work on a sign-up form for a coffee tasting:
 
 What each part costs:
 
-- **Building with AI:** the 14-day trial includes 100 AI credits. A whole new form uses 10 and a small change uses 1, so the workshop form with three fixes would use 13.
+- **Building with AI:** the 14-day trial includes 100 AI credits, and the Free plan has 100 a month. A whole new form uses 10 and a small change uses 1, so the workshop form with three fixes would use 13.
 - **Google Forms import:** included on every plan, and in the trial.
-- **Google Sheets:** on every plan and in the free trial. Plans start at $49 a month, or $39 billed yearly.
+- **Google Sheets:** on every plan and in the free trial. The Free plan covers 100 submissions a month, and paid plans start at $59 a month, or $47 billed yearly.
 
-**Strong fit:** sign-up and lead forms where people should hear back from you. **Look elsewhere if** you need a lasting free plan, or only want a form and a sheet.
+**Strong fit:** sign-up and lead forms where people should hear back from you. **Look elsewhere if** you need more than 100 free submissions a month, or only want a form and a sheet.
 
 ### 3. Fillout
 
@@ -369,7 +369,7 @@ Yes. Fillout, Tally and Jotform all connect to Google Sheets, and so does Clarit
 
 ### Can I move my Google Form to another tool?
 
-Yes. Claritia imports a Google Form from its edit link on every plan, including the free trial. Only the questions move. Past answers stay in Google, so keep the old form if you still need them.
+Yes. Claritia imports a Google Form from its edit link on every plan, the free one included. Only the questions move. Past answers stay in Google, so keep the old form if you still need them.
 
 ## Get started with Claritia
 

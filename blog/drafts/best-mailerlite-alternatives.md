@@ -10,7 +10,7 @@ It's hard to be angry at MailerLite. It's friendly, it's cheap when you start, a
 
 They grow. The list goes from 5,000 to 15,000 and the bill goes from $49 to $129. Or a fourth person joins the team and there's no seat for her. Or the newsletter is fine and it's everything around the newsletter that isn't getting done.
 
-Those are different problems, and they need different tools. One or two of them don't need a new tool at all. So this list starts with a question about what you've run out of, and the eight tools come after. Prices are from each company's website, read on December 22, 2026. The first tool is Claritia, which is our own, and it's for the third problem. If you've only run out of money, there are cheaper answers here than us, and they have names like EmailOctopus.
+Those are different problems, and they need different tools. One or two of them don't need a new tool at all. So this list starts with a question about what you've run out of, and the eight tools come after. Prices are from each company's website, read on December 22, 2026 (ours on December 29). The first tool is Claritia, which is our own, and it's for the third problem. If you've only run out of money, we're no help, because we cost more than MailerLite for a weekly newsletter. The cheaper answers here have names like EmailOctopus.
 
 ## What Have You Run Out Of?
 
@@ -36,11 +36,11 @@ Our example is a farm that delivers vegetable boxes. Every Thursday it writes to
 title: Monthly price as the farm's list grows
 unit: $
 series: MailerLite Comfort | EmailOctopus Pro | Claritia
-2,500: 33 | 20 | 49
-5,000: 49 | 31.50 | 59
-10,000: 89 | 44.50 | 79
-15,000: 129 | 60 | 89
-25,000: 179 | 94.50 | 119
+2,500: 33 | 20 | 59
+5,000: 49 | 31.50 | 74
+10,000: 89 | 44.50 | 104
+15,000: 129 | 60 | 209
+25,000: 179 | 94.50 | 249
 :::
 
 With 4,000 people, the farm pays MailerLite $49, and that's a fair price. With 12,000 it'll need the 15,000 size, and that's $129. It'll be sending the same letter on the same Thursday.
@@ -61,24 +61,25 @@ Once, new vegetables meant one email. Now the farm opens sign-ups for the summer
 
 [The email part](/platform/email) will feel familiar enough: automations with branches, groups you describe in plain words, and tests between two versions. What you'd miss is the website builder, and selling downloads. MailerLite has both and we don't.
 
-We charge by emails sent. It's kind to a long list that hears from you weekly, and it's less kind if you write every other day.
+We charge by emails sent. It's kind to a long list that hears from you once a month, and it's less kind if you write every week, like the farm.
 
 **Pros:**
 - Email, social posts and forms on the same plan
 - No charge for contacts, old or new
-- As many logins as you need
+- As many logins as you need on a paid plan
 
 **Cons:**
-- Dearer than MailerLite until you have about 8,000 people
+- Dearer than MailerLite at every size here, if you write weekly
 - No website builder and no digital products
-- No free plan after the trial
+- The Free plan stops at 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Extra emails: 10,000 for $10, 50,000 for $40, 100,000 for $70
-- Pro: $149/month, 50,000 emails
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: 10,000 for $15 on Growth (up to three times) or $10 on Pro (up to five)
 
-**With 12,000 readers, the farm pays:** $89 a month
+**With 12,000 readers, the farm pays:** $199 a month, because its 48,000 emails need Pro
 
 ### 2. EmailOctopus
 
@@ -277,7 +278,7 @@ All monthly prices, billed monthly, except ActiveCampaign's, which are for a yea
 | Tool | 5,000 | 10,000 | 25,000 | Logins |
 |---|---|---|---|---|
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $49 | $89 | $179 | 3 |
-| [Claritia](/) | $59 | $79 | $119 | Unlimited |
+| [Claritia](/) | $74 | $104 | $249 | Unlimited |
 | EmailOctopus Pro | $31.50 | $44.50 | $94.50 | Unlimited |
 | Flodesk Email | $46 | $46 | $46 | 1 |
 | Zoho Campaigns Standard | $31 | $49 | $86 | 10 |
@@ -286,7 +287,7 @@ All monthly prices, billed monthly, except ActiveCampaign's, which are for a yea
 | Klaviyo Email | $100 | $150 | $400 | Not on the page |
 | beehiiv Lite | $109 | $139 | $199 | 2 |
 
-Four of these are cheaper than MailerLite once you're at 10,000. The other four aren't trying to be.
+Three of these are cheaper than MailerLite once you're at 10,000. The other five, ours included, aren't.
 
 ## When to Stay With MailerLite
 

@@ -267,19 +267,19 @@ Ask people what they'd like to change and some of them will really tell you. You
 
 ## What It Costs
 
-Probably between $0 and $49 a month. You need a sign-up page and an email tool, plus a booking link and a way to get paid, and you likely have those two.
+Probably between $0 and $59 a month. You need a sign-up page and an email tool, plus a booking link and a way to get paid, and you likely have those two.
 
 Our coach has 420 readers. A letter every two weeks is about 840 emails a month, and 30 new people getting four welcome emails is another 120. So 960 emails, which isn't much for any tool.
 
 | | [MailerLite](https://www.mailerlite.com/pricing) | [Claritia](/pricing) |
 |---|---|---|
-| Free plan | Up to 250 subscribers, 3 automations of up to 5 steps each | None, but a 14-day trial |
-| With 420 readers | $12 a month (Comfort) | $49 a month (Growth) |
+| Free plan | Up to 250 subscribers, 3 automations of up to 5 steps each | 500 emails a month, for one person |
+| With 420 readers | $12 a month (Comfort) | $59 a month (Growth) |
 | Writes your social posts | Not on its pricing page | LinkedIn, Instagram, Facebook and X |
 
-We read those prices on December 22, 2026, and they're for paying monthly.
+We read MailerLite's prices on December 22, 2026, and ours on December 29, and they're for paying monthly.
 
-If you're starting out, go with MailerLite's free plan. You can find out whether anyone finishes your exercises before you've spent a cent. At 420 readers it's still $37 a month cheaper than we are. [Claritia](/) is ours, and it's worth the difference when the writing is what's stopping you.
+If you're starting out, go with MailerLite's free plan. You can find out whether anyone finishes your exercises before you've spent a cent. At 420 readers it's still $47 a month cheaper than we are. [Claritia](/) is ours, and it's worth the difference when the writing is what's stopping you.
 
 A launch has a lot of bits to it: the page, the welcome emails, the letters, the launch emails, the posts. You write them on six different evenings, and then the page says eight weeks and a post says two months. In Claritia you describe it once, and the pieces are drafted together. You edit whatever doesn't sound like you, and it all waits for your yes. This page was made for a tasting evening, and one for a free guide works the same way:
 
@@ -287,7 +287,7 @@ A launch has a lot of bits to it: the page, the welcome emails, the letters, the
 
 On a paid plan the form can take a [payment or a deposit through Stripe](/integrations/stripe), so someone who's ready at eleven at night can join at eleven at night.
 
-What it won't do: host your course, or keep your calendar. You'd link to the booking page you have now. Your letters go out from your own domain on every plan, but emails that follow a form, such as the welcome series, only do on Pro ($149 a month) and up.
+What it won't do: host your course, or keep your calendar. You'd link to the booking page you have now. Your letters go out from your own domain on every plan, but emails that follow a form, such as the welcome series, only do on Pro ($199 a month) and up.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and make the page and the first welcome email for your guide. You don't need a card.
 

@@ -14,7 +14,7 @@ We all hate that popup, and most of us have also typed our email address into a 
 
 A good popup builder makes it easy to be the second kind of person. So we were going to compare these seven by their features. Then we opened the pricing pages, and got stuck for quite a while. One charges by visitor. One charges by page. One charges each time a popup appears, one doesn't charge at all, and "10,000" can mean four different things. You can't tell which is cheap until you've turned them all into the same website.
 
-So that's what we did, with prices read on December 28, 2026 (OptinMonster's on the 22nd). Claritia is ours. It makes popups, but it isn't a popup specialist, and four of the others will beat it if you want lots of rules about who sees what.
+So that's what we did, with prices read on December 28, 2026 (OptinMonster's on the 22nd and ours on the 29th). Claritia is ours. It makes popups, but it isn't a popup specialist, and four of the others will beat it if you want lots of rules about who sees what.
 
 ## What Is a Popup Builder?
 
@@ -37,7 +37,7 @@ It's one website in one ordinary month. Now look at what each company would writ
 
 | Tool | What it counts | The shop uses | The plan it needs |
 |---|---|---|---|
-| [Claritia](/pricing) | Answers people send in | A few hundred | Growth, $49 a month |
+| [Claritia](/pricing) | Answers people send in | A few hundred | Growth, $59 a month |
 | [Getsitecontrol](https://getsitecontrol.com/pricing/) | Popups shown | 8,000 | Free, or Pro at $19 |
 | [Poptin](https://www.poptin.com/pricing/) | Visitors | 8,000 | Basic, $25 a month |
 | [OptiMonk](https://www.optimonk.com/pricing) | Pages viewed on the whole site | 24,000 | Essential, from $29 a month |
@@ -73,7 +73,7 @@ Popups shown is the cheap way, as long as you don't show one on every page. If t
 
 What we'd point to is the next five minutes. Somebody asks for samples, and an email goes back saying they're on the way, and another one a week later asks how the fern looked on the wall. You approve those emails once, before the popup goes live. With a tool that only makes popups, you'd connect it to an email tool and look after two things.
 
-We're not the place for clever popup rules, though. There are no prize wheels, you can't run two versions against each other, and we don't sort visitors by where they came from. For any of those, go down to OptiMonk or OptinMonster. And at $49, it's only sensible if you'll use the emails as well.
+We're not the place for clever popup rules, though. There are no prize wheels, you can't run two versions against each other, and we don't sort visitors by where they came from. For any of those, go down to OptiMonk or OptinMonster. And at $59, it's only sensible if you'll use the emails as well.
 
 **Pros:**
 - Popup, form and follow-up emails together
@@ -83,10 +83,11 @@ We're not the place for clever popup rules, though. There are no prize wheels, y
 **Cons:**
 - Few rules about who sees it
 - No testing one popup against another
-- No free plan after the 14-day trial
+- The Free plan stops at 100 form answers a month
 
 **Pricing:**
-- Growth: $49/month, 2,000 form answers and 10,000 emails
+- Free: $0, with 500 emails and 100 form answers a month
+- Growth: $59/month, 2,500 form answers and 10,000 emails
 
 ### 2. Getsitecontrol
 
@@ -301,7 +302,7 @@ A popup sits in the middle and you have to deal with it. A slide-in comes from t
 
 ### Does Claritia have popups?
 
-Yes, on every plan and in the free trial. Any form can open as a popup, a slide-in, a corner button or a side tab. It doesn't have prize wheels or tests between two popups.
+Yes, on every plan, Free included. Any form can open as a popup, a slide-in, a corner button or a side tab. It doesn't have prize wheels or tests between two popups.
 
 ### Do I need permission to email someone who fills in a popup?
 

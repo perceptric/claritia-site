@@ -161,7 +161,7 @@ Whichever it is, save these first: the untouched export, your last list of opt-o
 
 ## Is Claritia a Good Place to Move To?
 
-If you mostly send newsletters and Brevo does that fine, stay where you are. Both of us charge by the email. Brevo's Standard plan starts at [$18 a month for 5,000](https://www.brevo.com/pricing/), read on December 22, 2026, and our Growth plan is $49 for 10,000.
+If you mostly send newsletters and Brevo does that fine, stay where you are. Both of us charge by the email. Brevo's Standard plan starts at [$18 a month for 5,000](https://www.brevo.com/pricing/), read on December 22, 2026, and our Growth plan is $59 for 10,000.
 
 People move to [Claritia](/platform/email) for the work around the email. The planetarium has a meteor night coming up. That's a newsletter, a few posts and a sign-up form, made by one person in three different places. In Claritia you describe the night once and get all of it as drafts, and nothing goes out until you approve it.
 

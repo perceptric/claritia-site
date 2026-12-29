@@ -146,7 +146,7 @@ A template gives you a good design, but someone still has to supply the words an
 
 ![Two versions of an email drafted in a brand's own colors in Claritia](/assets/blog/ui/ui-email-write.webp)
 
-If all you want is email, Flodesk's $46 is hard to beat, and we wouldn't suggest Claritia for the price. Billed monthly, Claritia costs $59 for 5,000 people and $79 for 10,000 when each person gets four emails a month. The higher price covers the drafting, the social posts, the forms and logins for your whole team. It doesn't include checkout pages like Flodesk's, so if you sell directly from your emails, Flodesk is the better choice.
+If all you want is email, Flodesk's $46 is hard to beat, and we wouldn't suggest Claritia for the price. Billed monthly, Claritia costs $74 for 5,000 people and $104 for 10,000 when each person gets four emails a month. The higher price covers the drafting, the social posts, the forms and logins for your whole team. It doesn't include checkout pages like Flodesk's, so if you sell directly from your emails, Flodesk is the better choice.
 
 ## FAQs about Flodesk vs MailerLite
 

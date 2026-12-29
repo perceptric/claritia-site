@@ -10,7 +10,7 @@ Later's Starter plan gives you 30 posts a month for each profile. January has 31
 
 That's a small thing to be annoyed about, and it usually isn't the only one. Your customers have started asking questions on X, and Later doesn't do X. You'd like your sister to help, and Starter is for one person. You still like the planner, though. You like dragging the photos around until the blue one isn't next to the other blue one.
 
-So that's how we read these 8 tools. What do you get that Later won't give you, and can you still arrange your grid? We checked the networks, limits and prices on each company's own page on December 22, 2026.
+So that's how we read these 8 tools. What do you get that Later won't give you, and can you still arrange your grid? We checked the networks, limits and prices on each company's own page on December 22, 2026, and our own on December 29.
 
 One of them is Claritia, our own product. It has no grid and no TikTok, so for many of you it's a bad swap. It's first for people whose Instagram has turned into a proper business, with a mailing list and a launch every few weeks.
 
@@ -79,7 +79,7 @@ What's missing will matter to a lot of people coming from Later. There's no grid
 **Pros:**
 - [Posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms) planned together
 - X and LinkedIn on every plan
-- No limit on teammates
+- No limit on teammates on a paid plan
 
 **Cons:**
 - No grid preview
@@ -87,8 +87,8 @@ What's missing will matter to a lot of people coming from Later. There's no grid
 - Too much tool if you only want to schedule photos
 
 **[Pricing](/pricing):**
-- Growth, 5 accounts and 10,000 emails: $49/month, or $39 billed yearly
-- Pro, 15 accounts and 50,000 emails: $149/month, or $119 billed yearly
+- Growth, 5 accounts and 10,000 emails: $59/month, or $47 billed yearly
+- Pro, 15 accounts and 50,000 emails: $199/month, or $159 billed yearly
 
 ### 2. Pallyy
 
@@ -284,7 +284,7 @@ The chair lady again. She's on Instagram, Facebook, TikTok, LinkedIn and X, and 
 | SocialBee Bootstrap | $29 | 1,000 in each category |
 | Buffer Essentials | $30 | None in practice |
 | Metricool Starter, with X | $35 | Fair use |
-| [Claritia](/) Growth, no TikTok | $49, with email | None listed |
+| [Claritia](/) Growth, no TikTok | $59, with email | None listed |
 
 Publer isn't in there because its price depends on the slider. Typefully and Planoly don't cover her networks.
 

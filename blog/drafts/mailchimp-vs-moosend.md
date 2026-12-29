@@ -132,7 +132,7 @@ Many people look for a cheaper email tool because their marketing as a whole cos
 
 ![An A/B test in Claritia where version B won and went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)
 
-If you only need email, Moosend is the better value. The tea shop would pay Claritia $79 a month to send four emails a month to 8,000 customers, against $64 for Moosend, and Moosend's price stays the same however often the shop writes. Claritia makes sense when it also replaces the scheduler and the form builder, so add up all your bills before you compare. Our guide to [what email marketing usually costs](/blog/email-marketing-cost) can help you with that.
+If you only need email, Moosend is the better value. The tea shop would pay Claritia $104 a month to send four emails a month to 8,000 customers, against $64 for Moosend, and Moosend's price stays the same however often the shop writes. Claritia makes sense when it also replaces the scheduler and the form builder, so add up all your bills before you compare. Our guide to [what email marketing usually costs](/blog/email-marketing-cost) can help you with that.
 
 Look closely at the reminders too, because Claritia does less here. If your shop is on Shopify, it can write to someone who typed their email at the checkout and hasn't paid an hour later. It can't do that for other kinds of store, and it has no way to write to people who only looked at a product. The tea shop uses exactly that kind of reminder. If it brings in orders, Moosend is the better replacement for Mailchimp.
 

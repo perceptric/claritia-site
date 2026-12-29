@@ -50,7 +50,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Booking links on free | Group option on free | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Booking from your website, with questions first | 1 meeting type | Polls and group meetings are on Starter | $12 a seat a month, billed yearly |
+| [Claritia](/) | Booking from your website, with questions first | Not listed on our pricing page | Not listed on our pricing page | $47 a month for the whole team, billed yearly |
 | [Doodle](https://doodle.com/en/) | One poll, one booking page and one sign-up sheet | 1 booking page and one 1:1 link | 1 group poll and 1 sign-up sheet | See their pricing page |
 | [Zcal](https://zcal.co/) | Both jobs with the fewest limits | Unlimited links | Polls, and group events of up to 5 per slot | $7 a user a month, billed yearly |
 | [Calendly](https://calendly.com/) | A familiar link plus polls | 1 event type | Meeting polls | $10 a seat a month, billed yearly |
@@ -65,7 +65,7 @@ Prices checked November 2026.
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-Its free plan gives you one meeting type on one calendar, shown in each visitor's own time zone and language. People book from a link or at the end of a form, then get a calendar invite and reminders. Meeting polls, group meetings with a guest limit and one-off meetings come on Starter.
+Its Free plan is for one person, with unlimited forms, 100 form submissions and 500 emails a month. The pricing page doesn't list meeting polls or group meetings on any plan.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -73,33 +73,32 @@ Its free plan gives you one meeting type on one calendar, shown in each visitor'
 
 ### Key features
 
-- **Booking inside forms:** On the free plan, with name and email filled in from the form.
-- **Time zone and language:** Times show in each visitor's own time zone and language on every plan.
-- **Reminders on free:** A confirmation with a calendar invite, then reminders a day and an hour before.
-- **Polls and groups on Starter:** Meeting polls, group meetings with a guest limit and single-use links.
+- **Booking inside forms:** With name and email filled in from the form.
+- **Time zone and language:** Times show in each visitor's own time zone and language.
+- **Reminders:** A confirmation with a calendar invite, then reminders a day and an hour before.
 
 ![A Claritia booking page calendar with open times for a 30 min Google Meet sales demo](/assets/blog/ui/ui-meetings-sales-demo.webp)
 
 ### Pros
 
 - **You know who's coming:** The form asks your questions before the calendar opens.
-- **Fewer no-shows at $0:** Reminders and reschedule links come on the free plan.
-- **Free teammates:** People who only build forms or read answers never need a seat.
+- **Fewer no-shows:** People get reminders and a reschedule link.
+- **Free teammates:** Every paid plan has unlimited teammates.
 
 ### Cons
 
-- **No polls on free:** Meeting polls and group meetings start on Starter.
-- **One meeting type on free:** A second kind of meeting means Starter.
+- **No polls:** Meeting polls and group meetings aren't listed on any plan.
+- **A small free plan:** It stops at one person and 100 submissions a month.
 - **Newer tool:** Its marketplace is smaller, and Zapier and Make apps aren't listed yet.
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans are one price for the whole team, and they differ mainly by how many emails you send.
 
-- **Free:** $0 for 1 seat, with 1 meeting type on 1 calendar and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds unlimited meeting types, meeting polls and group meetings with a guest limit.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin, meetings with everyone free, and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds owner first and unlimited submissions.
+- **Free:** $0 for 1 person, with 100 submissions and 500 emails a month.
+- **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, 2,500 submissions and 10,000 emails, and removes the Claritia badge.
+- **Pro:** $199 a month ($159 billed yearly). Adds 10,000 submissions, 50,000 emails and follow-up emails from your own domain.
+- **Scale:** $499 a month ($399 billed yearly). Adds unlimited submissions, 200,000 emails and your own domain for forms.
 
 ## 2. Doodle
 
@@ -340,7 +339,7 @@ It depends on who you meet with. Zcal covers booking links and polls for free wi
 
 ### Is there a free meeting scheduler for group meetings?
 
-Yes. Zcal and Calendly include meeting polls on free, Doodle includes one group poll, and Rallly lets you keep up to 3 polls open at once. In Claritia, meeting polls and group meetings with a guest limit start on Starter. See our guide to [group meeting schedulers](/blog/group-meeting-scheduler).
+Yes. Zcal and Calendly include meeting polls on free, Doodle includes one group poll, and Rallly lets you keep up to 3 polls open at once. Claritia doesn't list meeting polls or group meetings on any plan. See our guide to [group meeting schedulers](/blog/group-meeting-scheduler).
 
 ### Does Google Calendar have a free meeting scheduler?
 
@@ -352,7 +351,7 @@ Yes. Doodle's free plan includes one group poll, one booking page, one 1:1 link 
 
 ### Which free meeting scheduler handles time zones?
 
-Several do. Doodle and Rallly show poll times in each person's time zone, Cal.com detects time zones on free, and Claritia shows the visitor's time zone and language on every plan. Our guide on how to [schedule meetings across time zones](/blog/schedule-meetings-across-time-zones) covers the rest.
+Several do. Doodle and Rallly show poll times in each person's time zone, Cal.com detects time zones on free, and Claritia shows the visitor's time zone and language. Our guide on how to [schedule meetings across time zones](/blog/schedule-meetings-across-time-zones) covers the rest.
 
 ## Get started with Claritia
 

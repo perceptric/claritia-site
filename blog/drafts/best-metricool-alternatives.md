@@ -12,7 +12,7 @@ You now have room for 15 brands. You have one.
 
 That's the strange thing about Metricool for a small team. It's a bargain for an agency, and it's a bargain for one person working alone. If you're three people and a single logo, you fall in between. We looked for tools that fit in that gap, and gave all of them the same job so the prices mean something: one brand, three people, five accounts, and somebody who says yes before a post goes live.
 
-We read every company's prices on December 22, 2026, on monthly billing. Claritia is one of the 8 and we make it. It's first for teams that also send emails, and it can't do two things you may love Metricool for, which are ad results and watching competitors.
+We read every company's prices on December 22, 2026, and our own on December 29, on monthly billing. Claritia is one of the 8 and we make it. It's first for teams that also send emails, and it can't do two things you may love Metricool for, which are ad results and watching competitors.
 
 ## What Is a Metricool Alternative?
 
@@ -61,13 +61,13 @@ There's also a rule that catches shops with branches. Every Google Business loca
 
 [Claritia](/platform/campaigns) is an AI marketing platform for posts, emails and forms, and it's ours. When the café starts a Thursday tournament, posting about it is the easy part. People have to sign up somewhere, and last season's players should get an email before the seats go. You describe the tournament in a line, and Claritia drafts the posts, the email and the sign-up form and puts dates on them. One of you approves, and out it goes.
 
-People are free on every plan, so it never asks you for $42 because somebody wanted to read a caption.
+People are free on every paid plan, so it never asks you for $42 because somebody wanted to read a caption.
 
 It's weaker at numbers than Metricool. You'll see reach, engagement and how many sign-ups came from your posts. You won't see ads, and you won't see what the café across town is up to. TikTok's missing too, so the café would have to post its videos by hand.
 
 **Pros:**
 - Emails and forms included
-- Unlimited people, with approvals, on every plan
+- Unlimited people, with approvals, on every paid plan
 - X at no extra cost
 
 **Cons:**
@@ -76,10 +76,11 @@ It's weaker at numbers than Metricool. You'll see reach, engagement and how many
 - Comments only in the inbox
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, with 5 accounts and 10,000 emails
-- Pro: $149/month, or $119 billed yearly, with 15 accounts and 50,000 emails
+- Free: $0, with 1 person, 1 account and 500 emails
+- Growth: $59/month, or $47 billed yearly, with 5 accounts and 10,000 emails
+- Pro: $199/month, or $159 billed yearly, with 15 accounts and 50,000 emails
 
-**The café pays:** $49 a month, and still posts to TikTok by hand
+**The café pays:** $59 a month, and still posts to TikTok by hand
 
 ### 2. Buffer
 
@@ -283,7 +284,7 @@ One brand, three people, five accounts including X, and approvals.
 |---|---|---|---|
 | Metricool Advanced, with X | $77 | Yes | Yes |
 | Social Champ Growth | $45 | Not listed | Not listed |
-| [Claritia](/) Growth | $49, without TikTok | No | No |
+| [Claritia](/) Growth | $59, without TikTok | No | No |
 | Buffer Team | $60 | No | No |
 | Zoho Social Premium | $65 | Not listed | Not listed |
 | SocialPilot Agency | $80 | Not listed | Yes |

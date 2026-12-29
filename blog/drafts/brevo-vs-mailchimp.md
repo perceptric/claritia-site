@@ -218,7 +218,7 @@ For the garden center, we would choose Brevo. It has a long list, writes about o
 
 [Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. AI drafts the work, and you approve it before anything goes out. We make it, so read this section with that in mind.
 
-Like Brevo, it charges for what you send, and it has no limit on contacts. It starts higher, at $49 a month for 10,000 emails. If email is all you need, Brevo costs less, and you should choose it. The price makes sense when email is only part of the work, because it also includes:
+Like Brevo, it charges for what you send, and it has no limit on contacts. Its paid plans start higher, at $59 a month for 10,000 emails, and its Free plan covers 500. If email is all you need, Brevo costs less, and you should choose it. The price makes sense when email is only part of the work, because it also includes:
 
 - Social posting for five accounts
 - Forms and landing pages
@@ -239,7 +239,7 @@ It can also run the kind of subject line test described earlier. Claritia sends 
 
 ![An A/B test in Claritia, where the version with more clicks went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)
 
-In a month with one email, the garden center's 6,000 sends fit within the $49 plan. In its weekly season, 30,000 emails cost $69.
+In a month with one email, the garden center's 6,000 sends fit within the $59 plan. In its weekly season, 30,000 emails cost $89.
 
 - **Strong fit:** you send a few emails a month, and you also need social posts and forms.
 - **Consider Brevo instead:** you want the lowest price for email alone, or you need WhatsApp or a sales pipeline in the same tool.

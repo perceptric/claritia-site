@@ -96,8 +96,8 @@ We've now covered the three parts of the bill, and we can add them up. The examp
 title: Monthly cost at three sizes, before HighLevel's usage fees
 unit: $
 series: HighLevel plan | HighLevel with add-ons | Claritia
-One business: 97 | 157 | 49
-Three clients: 97 | 247 | 147
+One business: 97 | 157 | 59
+Three clients: 97 | 247 | 177
 Ten clients, resold: 497 | 1494 | 490
 :::
 
@@ -111,11 +111,11 @@ Suppose you run a physiotherapy clinic. You have 2,000 people on your list and w
 
 | | HighLevel | Claritia |
 |---|---|---|
-| Plan | $97 | $49 |
-| AI Employee, Growth | $50 | AI writing is included, up to 1,000 credits |
+| Plan | $97 | $59 |
+| AI Employee, Growth | $50 | AI writing is included, up to 2,000 credits a month |
 | WhatsApp | $10 | Through your own Twilio account, which bills you for messages |
 | About 8,000 emails | Extra | Included |
-| **Total** | **$157, plus usage** | **$49** |
+| **Total** | **$157, plus usage** | **$59** |
 
 For its $157, HighLevel gives you a place to follow every patient inquiry, a booking calendar and an assistant that can talk to people. If the clinic would use these every day, the price may be fair, because they could replace several smaller subscriptions. If it mainly needs a weekly email and a few posts, it would be paying for tools that nobody opens.
 
@@ -127,11 +127,11 @@ Three client accounts is the most that Starter allows. At this size HighLevel's 
 
 | | HighLevel | Claritia |
 |---|---|---|
-| Plan | $97 for all three | 3 × $49 = $147 |
+| Plan | $97 for all three | 3 × $59 = $177 |
 | AI Employee, Growth | 3 × $50 = $150 | Included, with a monthly limit |
-| **Total** | **$247, plus usage** | **$147** |
+| **Total** | **$247, plus usage** | **$177** |
 
-Without the AI add-on, HighLevel's plan costs $50 less than three Claritia plans. With it, HighLevel costs $100 more.
+Without the AI add-on, HighLevel's plan costs $80 less than three Claritia plans. With it, HighLevel costs $70 more.
 
 The next step is what you should plan for. When a fourth client arrives, Starter is full and you need Unlimited, which is $200 a month more. That single client raises your costs by $200, so if you charge them $300, most of the first payments go to the software. If you can see a fourth client coming, take this into account in the prices you set for the first three.
 
@@ -150,7 +150,7 @@ To see whether this can work, divide the total by the number of clients. With te
 
 With fewer clients, it's harder. The plan and the mobile app cost the same whether you have ten clients or four. Shared between four, the app alone comes to $124.25 for each of them. An agency that is just starting to resell could leave the app out until it has enough clients to pay for it.
 
-Claritia isn't in this table because it can't do this job. Ten separate Growth plans would cost $490, but you can't resell them, and you can't put your logo on the app.
+Claritia isn't in this table because it can't do this job. Ten separate Growth plans would cost $590, but you can't resell them, and you can't put your logo on the app.
 
 ## Passing usage costs on to clients
 
@@ -192,9 +192,9 @@ If you can't decide between Starter and Unlimited, begin with Starter. The page 
 
 ![Claritia asking for approval before it sends an email to a list of regular customers](/assets/blog/ui/ui-ai-approval.webp)
 
-It costs $49 a month, or $39 when billed yearly, and 10,000 emails are included. For the clinic in our first example, this means that the 8,000 emails don't add anything to the bill. As with HighLevel, there's no limit on contacts or teammates. An agency pays for one plan per client.
+The Growth plan costs $59 a month, or $47 when billed yearly, and 10,000 emails are included. A smaller Free plan sends 500 emails a month, for one person. For the clinic in our first example, this means that the 8,000 emails don't add anything to the bill. As with HighLevel, there's no limit on contacts, or on teammates once you're on a paid plan. An agency pays for one plan per client.
 
-There is a lot that it doesn't do. It has no sales pipeline, no booking calendar and no phone calls, and you can't resell it. If you need any of those, HighLevel is the better buy. You could also use both. Claritia can send new form answers into [HighLevel](/integrations/gohighlevel), where the sales team follows them up.
+There is a lot that it doesn't do. It has no sales pipeline, no booking calendar and no phone calls, and you can't resell it. If you need any of those, HighLevel is the better buy. You could also use both. On a paid plan, Claritia can send new form answers into [HighLevel](/integrations/gohighlevel), where the sales team follows them up.
 
 If you're comparing them for client work, our guide to [automation for agencies](/blog/marketing-automation-for-agencies) describes a setup that you could build with either one.
 
@@ -222,7 +222,7 @@ We didn't find one on the page, which describes the service as month to month. I
 
 ### What's a cheaper alternative to GoHighLevel?
 
-For one business that needs email, posts and forms, Claritia is $49 a month. If you need a CRM, look at HubSpot or ActiveCampaign as well. There are more in our list of [HubSpot alternatives](/blog/best-hubspot-alternatives).
+For one business that needs email, posts and forms, Claritia is $59 a month. If you need a CRM, look at HubSpot or ActiveCampaign as well. There are more in our list of [HubSpot alternatives](/blog/best-hubspot-alternatives).
 
 ## Get started with Claritia
 

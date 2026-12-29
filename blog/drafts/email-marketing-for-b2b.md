@@ -258,9 +258,9 @@ All of this depends on knowing who's at which stage, and that belongs in your CR
 
 | CRM | What happens | Plan |
 |---|---|---|
-| [HubSpot](/integrations/hubspot) | Your contacts come in from HubSpot, and new leads go to it with their form answers | Growth, $49 a month |
-| [Salesforce](/integrations/salesforce) | Contacts sync both ways | Scale, $399 a month, or $319 billed yearly |
-| [Pipedrive](/integrations/pipedrive), [Attio](/integrations/attio), [Close](/integrations/close), [Zoho CRM](/integrations/zoho-crm) | New form answers go to the CRM | Growth, $49 a month |
+| [HubSpot](/integrations/hubspot) | Your contacts come in from HubSpot, and new leads go to it with their form answers | Growth, $59 a month |
+| [Salesforce](/integrations/salesforce) | Contacts sync both ways | Scale, $499 a month, or $399 billed yearly |
+| [Pipedrive](/integrations/pipedrive), [Attio](/integrations/attio), [Close](/integrations/close), [Zoho CRM](/integrations/zoho-crm) | New form answers go to the CRM | Growth, $59 a month |
 
 A workflow can also send a message to [Slack](/integrations/slack) or [Microsoft Teams](/integrations/microsoft-teams) when someone fills in your pricing form or clicks through to your prices, so that's the first two rows of the last table. It won't spot a second person from the same company. Sort your new sign-ups by company once a week and you'll see them.
 
@@ -270,7 +270,7 @@ Some things to know before you try it:
 - **Salesforce is only on Scale,** and it isn't in the trial. HubSpot and the others are. If Salesforce is what you're really here for, read [email marketing for Salesforce](/blog/email-marketing-for-salesforce) first, because other tools may suit you better.
 - **It isn't for cold email.** Our terms only allow writing to people who've agreed to hear from you.
 
-A year of Growth, paid monthly, is $588. The setup on one deal in our example is $12,000. At those numbers the price isn't what decides it. What you want to know is whether you'd still be writing the monthly email in month five without some help. We've put more tools side by side in our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
+A year of Growth, paid monthly, is $708. The setup on one deal in our example is $12,000. At those numbers the price isn't what decides it. What you want to know is whether you'd still be writing the monthly email in month five without some help. We've put more tools side by side in our list of [B2B email marketing software](/blog/b2b-email-marketing-software).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and have your pricing form and the emails after it drafted today.
 

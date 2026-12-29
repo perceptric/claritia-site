@@ -137,9 +137,9 @@ A form can only collect orders from people who come to it. In January, when fewe
 
 ![A tasting event page with an email sign-up, made in Claritia from one sentence](/assets/blog/ui/ui-forms-landing-page.webp)
 
-The Growth plan costs $49 a month, or $39 on yearly billing. It includes 10,000 emails and 2,000 form answers a month, five social accounts and unlimited teammates.
+The Growth plan costs $59 a month, or $47 on yearly billing. It includes 10,000 emails and 2,500 form answers a month, five social accounts and unlimited teammates.
 
-It has clear limits next to these two tools. After the 14-day trial there's no free plan, and it doesn't take bookings. If you need an order page with a full product list, Paperform is the better tool. If you're deciding between Claritia and Typeform, we have a [separate comparison](/compare/typeform).
+It has clear limits next to these two tools. The Free plan allows 100 form answers a month but can't take payments, so the bakery would need Growth after the 14-day trial. Claritia doesn't take bookings either. If you need an order page with a full product list, Paperform is the better tool. If you're deciding between Claritia and Typeform, we have a [separate comparison](/compare/typeform).
 
 ## FAQs about Paperform vs Typeform
 

@@ -49,7 +49,7 @@ Price matters, but these five checks tell you more about how a tool will run you
 
 | Tool | Best for | Free plan | Paid from | Reminders |
 |---|---|---|---|---|
-| [Claritia](/) | Booking clients straight from a website form | Yes | $12 a seat a month billed yearly | Email a day and an hour before, on free |
+| [Claritia](/) | Booking clients straight from a website form | Yes, 1 person | $47 a month billed yearly | Email a day and an hour before, on free |
 | [Acuity Scheduling](https://acuityscheduling.com/) | Practices that need intake forms and payment | No, 7-day trial | $16 a month billed yearly | Email on every plan, SMS from Standard |
 | [Google Calendar appointment schedules](https://workspace.google.com/resources/appointment-scheduling/) | Solo pros who live in Google Calendar | Yes, with a Google account | See their pricing page | Up to 5 reminders |
 | [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) | Offices on Microsoft 365 | Comes with some plans | See their pricing page | Email and SMS notifications |
@@ -76,7 +76,7 @@ For an appointment business, the client answers your intake questions and picks 
 - **Confirmation and reminders:** A confirmation email with a calendar invite, plus reminders a day and an hour before.
 - **Self-service changes:** Reschedule and cancel links on every booking, free plan included.
 - **Day controls:** Working hours, buffers, notice and daily caps.
-- **Paid meetings:** Starter adds paid meetings with Stripe or PayPal, plus e-signatures on forms. See [Claritia Meetings](/products/meetings) for the booking side.
+- **Payments and signatures:** Growth adds payments and e-signatures on forms.
 
 ![Claritia's after-booking steps: a confirmation with the invite, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
 
@@ -84,21 +84,21 @@ For an appointment business, the client answers your intake questions and picks 
 
 - **Intake and booking together:** You get the client's answers and the appointment in one step.
 - **Reminders without the work:** They go out on their own, on every plan.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **No seat pricing:** Every paid plan has unlimited teammates.
 
 ### Cons
 
-- **Built-in SMS still coming:** Text reminders go through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon.
+- **No built-in SMS:** Text reminders go through your own Twilio number, only to people who said yes.
 - **No native mobile app:** Your front desk works in the browser.
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans have one price for the whole team, with no charge per seat.
 
-- **Free:** $0 for 1 seat, with 1 meeting type on 1 calendar.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds paid meetings with Stripe or PayPal, plus e-signatures on forms.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds a no-show follow-up that sends the reschedule link, and a thank-you after a held meeting.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds your own domain for forms and booking pages.
+- **Free:** $0 for 1 person, with 500 emails and 100 submissions a month.
+- **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, CRM sync, payments and e-signatures on forms, 10,000 emails and 2,500 submissions a month.
+- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain and partial answers, with 50,000 emails and 10,000 submissions a month.
+- **Scale:** $499 a month ($399 billed yearly). Adds Salesforce and your own domain for forms, with 200,000 emails and unlimited submissions a month.
 
 ## 2. Acuity Scheduling
 
@@ -351,11 +351,11 @@ For one person with simple needs, often yes. Once you need intake questions befo
 
 ### Which appointment scheduling software sends text reminders?
 
-Acuity sends them from Standard, and Microsoft Bookings sends text notifications. Zcal includes SMS credits on Pro. Claritia sends email reminders on every plan and text reminders through your own Twilio number on Starter and up. Built-in SMS reminders on Pro and Business are coming soon.
+Acuity sends them from Standard, and Microsoft Bookings sends text notifications. Zcal includes SMS credits on Pro. Claritia sends email reminders on every plan and text reminders through your own Twilio number.
 
 ### Can appointment scheduling software take payments?
 
-Yes. Claritia takes payment for meetings from Starter. Acuity takes payment on every plan. TidyCal and Zcal take payments on their free plans for a small fee.
+Yes. Claritia takes payments on forms from Growth. Acuity takes payment on every plan. TidyCal and Zcal take payments on their free plans for a small fee.
 
 ## Get started with Claritia
 

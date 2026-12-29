@@ -143,32 +143,32 @@ It's a reason to ask one question before you pay for a full year, though: are an
 
 ## Moosend vs Claritia pricing
 
-[Claritia](/pricing) is our own product. It's a marketing platform for email, social posts, forms and campaigns, and it charges by the number of emails you send. There are no contact sizes, so the step after 10,000 doesn't exist. If you send four emails a month to everyone, a list of 11,000 and a list of 14,000 both cost $89.
+[Claritia](/pricing) is our own product. It's a marketing platform for email, social posts, forms and campaigns, and it charges by the number of emails you send. There are no contact sizes, so what counts is how often you write. A list of 12,000 costs $74 a month if everyone gets one email, and $199 if everyone gets four.
 
-The chart compares the two at that pace. The prices are billed monthly. Moosend's are from December 22, 2026, and Claritia's are the Growth plan with extra email packs where the list needs them:
+The chart compares the two at four emails a month. The prices are billed monthly. Moosend's are from December 22, 2026, and Claritia's are from December 29. They're the cheapest mix of plan and extra email packs for each list:
 
 :::chart
 title: Monthly price when each contact gets four emails
 unit: $
 series: Moosend Pro | Claritia
-1,000 contacts: 16 | 49
-5,000 contacts: 48 | 59
-8,000 contacts: 64 | 79
-10,000 contacts: 88 | 79
-12,000 contacts: 160 | 89
-25,000 contacts: 160 | 119
-50,000 contacts: 315 | 189
+1,000 contacts: 16 | 59
+5,000 contacts: 48 | 74
+8,000 contacts: 64 | 104
+10,000 contacts: 88 | 104
+12,000 contacts: 160 | 199
+25,000 contacts: 160 | 249
+50,000 contacts: 315 | 499
 :::
 
-Up to 8,000 contacts, Moosend is cheaper, and for a list of 1,000 it's much cheaper. At 10,000 the order changes. The difference is largest just after Moosend's big step, where a list of 12,000 costs $160 in one tool and $89 in the other.
+Moosend is cheaper at every size here, and for a list of 1,000 it's much cheaper. The two come closest at 10,000, where Moosend costs $88 and Claritia costs $104. Even after Moosend's big step, a list of 12,000 costs $39 less there.
 
-The number of emails can change this result. Moosend's price stays the same however often you send, and Claritia's goes up. If you write to 10,000 people three times a week, that is about 120,000 emails a month. Moosend would still cost $88, and Claritia would cost $129. So count your own emails before you compare.
+The number of emails can change this result. Moosend's price stays the same however often you send, and Claritia's goes up. If you write to 10,000 people three times a week, that is about 120,000 emails a month. Moosend would still cost $88, and Claritia would cost $499. Writing rarely has the opposite effect. With 12,000 contacts and one email a month, Moosend costs $160 and Claritia costs $74. So count your own emails before you compare.
 
 Price isn't the only difference. Moosend gives you a capable email tool, and you bring the plan and the words. Claritia also helps with those. The tree farm could write "Tree tagging opens on Saturday", and it would draft the emails, the social posts and a form to reserve a tree. The owner reads them, makes changes and approves what goes out. You can also describe the people you want to reach in plain words, such as past customers who have gone quiet:
 
 ![A group of past customers found in Claritia from the words "bought twice, but nothing in the last 90 days"](/assets/blog/ui/ui-email-segment.webp)
 
-Moosend is the better choice in two cases. The first is an online store that wants to send emails based on the products and pages people look at. Claritia doesn't track visitors on your website, so it can't do this. The second is a small list that you write to very often, where unlimited sending at a low price is hard to beat.
+Moosend is the better choice in three cases. The first is any list you write to every week, because it costs less. The second is an online store that wants to send emails based on the products and pages people look at. Claritia doesn't track visitors on your website, so it can't do this. The third is a small list that you write to very often, where unlimited sending at a low price is hard to beat.
 
 ## FAQs about Moosend pricing
 

@@ -22,7 +22,7 @@ This guide covers what each plan costs, how to find the limit that decides yours
 - Every plan below Enterprise is for one user. A team needs several accounts or an Enterprise quote.
 - Silver costs $5 a month more than Bronze and more than doubles most limits, so it is usually the better buy.
 - Nonprofits and schools pay half price on Bronze, Silver and Gold, and you can get a full refund within 30 days of a payment.
-- [Claritia](/), our own product, has unlimited forms and teammates on every plan. It starts with a free 14-day trial.
+- [Claritia](/), our own product, has unlimited forms on every plan and unlimited teammates on every paid plan. It starts with a free 14-day trial, and there's a Free plan after it.
 
 ## Is Jotform free?
 
@@ -312,18 +312,18 @@ If you choose a paid plan for yourself, start with Silver billed yearly.
 
 The right alternative depends on the limit you've reached. We compared 8 tools by users, form limits and price in [the best Jotform alternatives](/blog/best-jotform-alternatives).
 
-[Claritia](/) is one of them, and it's our product, so check this section against both pricing pages. It suits small teams that share the work, because every plan has unlimited forms and unlimited teammates. The number of people changes the comparison, billed yearly:
+[Claritia](/) is one of them, and it's our product, so check this section against both pricing pages. It suits small teams that share the work, because every paid plan has unlimited forms and unlimited teammates. The number of people changes the comparison, billed yearly:
 
 | Your team | Jotform | Claritia |
 |---|---|---|
-| 1 person, 1,000 submissions a month | Bronze, $34 a month | Growth, $39 a month |
-| 1 person, 2,500 submissions | Silver, $39 a month | Pro, $119 a month |
-| 2 people, 1,000 submissions | Two Bronze accounts, $68 a month | Growth, $39 a month |
-| 3 people, 2,000 submissions | Three Bronze accounts, $102 a month | Growth, $39 a month |
+| 1 person, 1,000 submissions a month | Bronze, $34 a month | Growth, $47 a month |
+| 1 person, 2,500 submissions | Silver, $39 a month | Growth, $47 a month |
+| 2 people, 1,000 submissions | Two Bronze accounts, $68 a month | Growth, $47 a month |
+| 3 people, 2,000 submissions | Three Bronze accounts, $102 a month | Growth, $47 a month |
 
-For one person, Jotform costs less or about the same. Once two people each need a paid account, Claritia costs less, up to 2,000 submissions a month.
+For one person, Jotform costs less. Once two people each need a paid account, Claritia costs less, up to 2,500 submissions a month.
 
-The other difference is what happens after someone submits. Claritia can send a follow-up email by itself, and add the contact to your CRM. From Growth, you write the email in your own words. A family that registers could get this:
+The other difference is what happens after someone submits. Claritia can send a follow-up email by itself, and, on a paid plan, add the contact to your CRM. From Growth, you write the email in your own words. A family that registers could get this:
 
 :::email
 from: Your soccer club
@@ -342,19 +342,20 @@ Claritia's price depends on how many emails you send, and social posts are inclu
 | Claritia plan | Price monthly | Price yearly | What you get each month |
 |---|---|---|---|
 | Free trial | $0 for 14 days | $0 for 14 days | 250 form submissions, 1,000 emails and 100 AI credits for the whole trial, no card needed |
-| Growth | $49 a month | $39 a month | 2,000 submissions, 10,000 emails, 1,000 AI credits, HubSpot and other CRMs, e-signatures, Stripe payments |
-| Pro | $149 a month | $119 a month | 10,000 submissions, 50,000 emails, 5,000 AI credits, partial answers, inbox health, a custom tracking domain, follow-up emails from your own domain |
-| Scale | $399 a month | $319 a month | Unlimited submissions, 200,000 emails, 15,000 AI credits, Salesforce, your own domain for forms |
+| Free | $0 | $0 | 100 submissions, 500 emails and 100 AI credits for one person, with a Claritia badge on forms |
+| Growth | $59 a month | $47 a month | 2,500 submissions, 10,000 emails, 2,000 AI credits, HubSpot and other CRMs, e-signatures, Stripe payments |
+| Pro | $199 a month | $159 a month | 10,000 submissions, 50,000 emails, 7,500 AI credits, partial answers, inbox health, a custom tracking domain, follow-up emails from your own domain |
+| Scale | $499 a month | $399 a month | Unlimited submissions, 200,000 emails, 20,000 AI credits, Salesforce, your own domain for forms |
 | Enterprise | Custom | Custom | Custom volume and a named account manager |
 
-On a paid plan, you can add 10,000 emails a month for $10.
+You can add 10,000 emails for $15 on Growth, $10 on Pro or $7 on Scale.
 
 **Stay with Jotform if:**
 
 - You need HIPAA features, which Claritia doesn't list
 - You rely on Jotform's widgets, since Claritia has fewer
 - You want a large app marketplace, or a Zapier or Make app, which Claritia doesn't have listed yet
-- You need a free plan that lasts past 14 days
+- You want to take payments on a free plan
 - You work alone and qualify for the 50% discount, like the soccer club
 
 To look closer, see [Claritia's form features](/products/forms) or open the [season registration template](/templates/sports-season-registration) and change the questions.

@@ -172,7 +172,7 @@ After a month, keep the log for another week and put it next to the first one. I
 
 It depends almost entirely on where your leads come from, because no tool can answer someone it never hears about.
 
-[Follow Up Boss](https://www.followupboss.com/pricing) is a CRM for real estate teams. It gathers leads from everywhere, shares them out and keeps track of the conversations. [Claritia](/solutions/real-estate) is ours. It makes the forms, pages, emails and posts that bring people to you directly, and answers them. We read the prices on December 22, 2026.
+[Follow Up Boss](https://www.followupboss.com/pricing) is a CRM for real estate teams. It gathers leads from everywhere, shares them out and keeps track of the conversations. [Claritia](/solutions/real-estate) is ours. It makes the forms, pages, emails and posts that bring people to you directly, and answers them. We read its prices on December 22, 2026, and ours on December 29.
 
 | | Follow Up Boss | Claritia |
 |---|---|---|
@@ -181,13 +181,13 @@ It depends almost entirely on where your leads come from, because no tool can an
 | Shares leads between agents | By turns, first to claim, or price and ZIP code | No, the alert goes to a shared channel |
 | Calling | $33 a person extra on Grow | No |
 | Social posts | Not mentioned | Yes |
-| Three people, billed yearly | $174 a month | $39 a month |
+| Three people, billed yearly | $174 a month | $47 a month |
 
-Follow Up Boss charges by the person: $58 a month each on Grow with yearly billing, or from $69 without. Ours is one price for the team, $39 yearly or $49 monthly. Don't choose by that, though. They do different jobs. If most of your leads come from listing sites, we'd never see them, and a cheap tool that never sees your leads is an expensive one.
+Follow Up Boss charges by the person: $58 a month each on Grow with yearly billing, or from $69 without. Ours is one price for the team, $47 yearly or $59 monthly. Don't choose by that, though. They do different jobs. If most of your leads come from listing sites, we'd never see them, and a cheap tool that never sees your leads is an expensive one.
 
 So: Follow Up Boss if your leads come from outside and there are several of you to share them. Claritia if they come from your own site, your signs and your open houses, and you'd also like help with the listing page and the posts.
 
-You can use both, at $213 a month for three people, billed yearly. There's no ready-made connection between the two, so somebody technical would have to set up a webhook. If you'd like a CRM that already connects to us, look at HubSpot or Pipedrive.
+You can use both, at $221 a month for three people, billed yearly. There's no ready-made connection between the two, so somebody technical would have to set up a webhook. If you'd like a CRM that already connects to us, look at HubSpot or Pipedrive.
 
 ## Setting It Up in Claritia
 
@@ -201,7 +201,7 @@ One answer can send people two ways, which is what the open house form needs. Th
 
 ![A Claritia workflow that starts with a form, splits based on one answer, and sends an email and a Slack alert or a series of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-We don't have a CRM or a booking calendar, and we don't choose which agent gets a lead, so you'll need that daily "who's on duty." Texts go through your own Twilio account. Automatic replies to a form come from your own domain on the Pro plan, at $149 a month.
+We don't have a CRM or a booking calendar, and we don't choose which agent gets a lead, so you'll need that daily "who's on duty." Texts go through your own Twilio account. Automatic replies to a form come from your own domain on the Pro plan, at $199 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to make the sign-in form for your next open house, with the email that follows it.
 

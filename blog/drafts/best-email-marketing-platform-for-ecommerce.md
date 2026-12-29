@@ -12,7 +12,7 @@ An email this morning might have done it. Whether you could send one has less to
 
 So start with the builder your store runs on. If it's Shopify, you have the most choice. If it's WooCommerce, Wix or Squarespace, about half of the usual recommendations drop out, and that's a relief when you were about to read eight of them.
 
-We read every company's pricing page on December 22, 2026. Claritia is ours. It's first for stores that sell through launches, and its cart reminders work on Shopify only. If yours isn't a Shopify store, Omnisend is probably the one you want.
+We read every company's pricing page on December 22, 2026, and our own on December 29. Claritia is ours. It's first for stores that sell through launches, and its cart reminders work on Shopify only. If yours isn't a Shopify store, Omnisend is probably the one you want.
 
 ## What Is an Ecommerce Email Marketing Platform?
 
@@ -67,17 +67,19 @@ On Shopify it also handles a few everyday emails: a welcome when somebody become
 **Pros:**
 - Emails, posts and a sign-up page from one line
 - No contact limit, so old customers don't cost anything to keep
-- Everyone on the team can log in
+- Everyone on the team can log in on a paid plan
 
 **Cons:**
 - Cart reminders for Shopify stores only
 - Nothing based on browsing
 - Texts need your own Twilio account
-- A 14-day trial, then no free plan
+- The Free plan stops at 500 emails a month and one person
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails
-- Extra emails: $10 for 10,000, $40 for 50,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15 for 10,000 on Growth, $10 on Pro
 
 ### 2. Shopify Messaging
 
@@ -271,8 +273,8 @@ Here's the tea shop in every row, writing to its whole list once a week. That's 
 | Tool | Works best with | 5,000 people | 20,000 people |
 |---|---|---|---|
 | [Shopify Messaging](https://www.shopify.com/email-marketing) | Shopify | $10 | $70 |
-| [Claritia](/pricing) | Shopify | $59 | $109 |
 | [MailerLite](https://www.mailerlite.com/pricing) | WooCommerce | $49 | $159 |
+| [Claritia](/pricing) | Shopify | $74 | $229 |
 | [Omnisend Standard](https://www.omnisend.com/pricing/) | WooCommerce, BigCommerce, Wix, Shopify | $81 | $276 |
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | A bit of everything | $100 | $285 |
 | [Klaviyo Email](https://www.klaviyo.com/pricing) | Shopify, WooCommerce | $100 | $375 |
@@ -330,7 +332,7 @@ Omnisend, if you want cart reminders. MailerLite, if you want a nice newsletter 
 
 ### What is the cheapest email platform for 20,000 contacts?
 
-For a weekly email from a Shopify store, it's Shopify's own tool at about $70 a month. Anywhere else, Claritia comes to $109 and MailerLite to $159. Remember that Claritia can't do cart reminders outside Shopify, so cheap may not be the thing to go by.
+For a weekly email from a Shopify store, it's Shopify's own tool at about $70 a month. Anywhere else, MailerLite comes to $159 and Claritia to $229. Remember that Claritia can't do cart reminders outside Shopify, and MailerLite's skip anyone who hasn't opted in, so cheap may not be the thing to go by.
 
 ### Can Claritia send abandoned cart emails?
 

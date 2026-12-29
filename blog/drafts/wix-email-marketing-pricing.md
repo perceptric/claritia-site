@@ -111,7 +111,7 @@ The last step is the one that makes a comparison possible. Plans look cheaper wh
 
 ## Wix vs other email marketing tools
 
-We can't print the prices of Wix's plans, but we can show you what similar amounts of sending cost elsewhere. That gives you something to hold Wix's price against. All of these are billed monthly, and we read them on December 22, 2026:
+We can't print the prices of Wix's plans, but we can show you what similar amounts of sending cost elsewhere. That gives you something to hold Wix's price against. All of these are billed monthly, and we read them on December 22, 2026, and our own on December 29:
 
 | Tool | Price | What that covers |
 |---|---|---|
@@ -120,7 +120,7 @@ We can't print the prices of Wix's plans, but we can show you what similar amoun
 | [Brevo](https://www.brevo.com/pricing/) Starter | $9 | 5,000 emails a month |
 | MailerLite Comfort | $19 | 1,000 people, 10,000 emails a month |
 | [Flodesk](https://flodesk.com/pricing) Email | $46 | Any number of people and emails |
-| Claritia Growth | $49 | 10,000 emails a month, any number of people |
+| Claritia Growth | $59 | 10,000 emails a month, any number of people |
 
 When you read the table, check both the people and the emails. The yoga studio's 680 emails would fit in either of the free plans, but MailerLite's allows 250 people, and the studio has 320. Zoho's free plan has room for both. So the studio could send everything it sends now without paying.
 
@@ -148,7 +148,7 @@ It fits less well in two situations. The first is a growing list. Once you write
 
 ![An email drafted in Claritia for a coffee brand, with a chat beside it for asking for changes](/assets/blog/ui/ui-email-write.webp)
 
-For her two class updates a month, it would be more than she needs. The Growth plan costs $49 a month, and 680 emails would use a small part of it. It makes sense only if you'd use the posts, the forms and the planning as well as the newsletter.
+For her two class updates a month, it would be more than she needs. The Free plan stops at 500 emails a month, so she would need Growth. It costs $59 a month, and 680 emails would use a small part of it. It makes sense only if you'd use the posts, the forms and the planning as well as the newsletter.
 
 ## FAQs about Wix email marketing pricing
 

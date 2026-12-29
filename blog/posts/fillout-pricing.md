@@ -342,28 +342,29 @@ If Fillout's plans don't fit, start with one of our two lists. [The best Typefor
 
 ![Claritia building a sign-up form from a one-sentence request, then adding a phone number field](/assets/blog/ui/ui-forms-build.webp)
 
-For forms alone, Fillout costs less at every size. These are the prices billed yearly:
+For forms alone, Fillout costs less at every size below. These are the prices billed yearly, with Claritia's from December 29, 2026:
 
 | Responses a month | Fillout | Claritia |
 |---|---|---|
-| Up to 1,000 | Free | Growth, $39 a month |
-| Up to 2,000 | Starter, $15 a month | Growth, $39 a month |
-| Up to 5,000 | Pro, $40 a month | Pro, $119 a month |
-| Up to 10,000 | Business, $75 a month | Pro, $119 a month |
+| Up to 1,000 | Free | Growth, $47 a month |
+| Up to 2,000 | Starter, $15 a month | Growth, $47 a month |
+| Up to 5,000 | Pro, $40 a month | Pro, $159 a month |
+| Up to 10,000 | Business, $75 a month | Pro, $159 a month |
 
 Claritia's price also covers email campaigns, automated follow-ups and social posts, so compare it with what you pay for all of those tools together. It goes up with the number of emails you send:
 
 - **Free trial:** $0 for 14 days, no card needed. You get 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth ($49 a month, $39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits each month. It's the first plan with HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro ($149 a month, $119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits each month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
-- **Scale ($399 a month, $319 billed yearly):** 200,000 emails, 15,000 AI credits and unlimited submissions each month, with Salesforce and your own domain for forms.
+- **Free ($0):** 500 emails, 100 submissions and 100 AI credits each month for one person, with a Claritia badge on your forms.
+- **Growth ($59 a month, $47 billed yearly):** 10,000 emails, 2,500 submissions and 2,000 AI credits each month. It's the first plan with HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro ($199 a month, $159 billed yearly):** 50,000 emails, 10,000 submissions and 7,500 AI credits each month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
+- **Scale ($499 a month, $399 billed yearly):** 200,000 emails, 20,000 AI credits and unlimited submissions each month, with Salesforce and your own domain for forms.
 - **Enterprise:** custom volume and a named account manager.
 
-Teammates are unlimited on all of them. On paid plans, another 10,000 emails cost $10 a month.
+Teammates are unlimited on all the paid plans. There, 10,000 more emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
 
 **Fillout is the better choice for:**
 
-- **A lasting free plan:** Fillout gives you 1,000 responses a month for good. Claritia has a 14-day trial with 250 submissions.
+- **A bigger free plan:** Fillout gives you 1,000 responses a month for good. Claritia's Free plan stops at 100 submissions.
 - **Booking:** Fillout has scheduling forms. Claritia has no built-in meeting booking, so you'd add a scheduling tool.
 - **Apps:** Claritia is newer, its marketplace is smaller, and its Zapier and Make apps aren't listed yet.
 

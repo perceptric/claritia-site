@@ -62,16 +62,18 @@ If you don't have a developer, this decides a lot. You can use SendGrid's newsle
 
 Newsletters are the one job that both tools can do from a dashboard, so this is where the prices can be compared directly. The first question is whether you need automation, which means emails that send themselves, such as a welcome series. With Mailchimp, longer automations come with Standard. With SendGrid, any automation needs Advanced.
 
-The chart shows those two plans. We've added Claritia, our own product, for comparison. It charges by the email, so we've assumed four emails a month to each person, on the Growth plan with extra email packs. Mailchimp's and SendGrid's prices were read on December 22, 2026, and leave out any sale.
+The chart shows those two plans. We've added Claritia, our own product, for comparison. It charges by the email, so we've assumed four emails a month to each person, on the cheapest plan that fits, with extra email packs where needed. Mailchimp's and SendGrid's prices were read on December 22, 2026, and leave out any sale.
 
 :::chart
 title: Monthly price for a newsletter with automation
 unit: $
 series: Mailchimp Standard | SendGrid Advanced | Claritia
-10,000 people: 135 | 60 | 79
-20,000 people: 285 | 100 | 109
-50,000 people: 450 | 250 | 189
+10,000 people: 135 | 60 | 104
+20,000 people: 285 | 100 | 229
+50,000 people: 450 | 250 | 499
 :::
+
+Claritia sits between the other two at 10,000 and 20,000 people, and it's the most expensive of the three at 50,000.
 
 SendGrid costs less than half as much as Mailchimp at 10,000 and 20,000 people. For a small list, however, the result is different. Advanced starts at $60, and that price already covers 10,000 contacts, so someone with 1,000 contacts would pay the same $60. Mailchimp Standard costs $45 at that size. The saving only appears once your list is larger than about 2,500 people.
 
@@ -135,9 +137,9 @@ With two email tools, you have two designs to keep the same, two sets of contact
 
 ![Claritia drafting a coffee brand's announcement email from a short request](/assets/blog/ui/ui-email-write.webp)
 
-The price depends on how many emails go out in total. Teammates don't cost extra, and the plan also covers [social posts](/platform/social) and sign-up forms, which many small businesses pay for separately. The pottery studio would pay $49 a month for up to 10,000 emails, and its newsletter and confirmations together stay well under that.
+The price depends on how many emails go out in total. Teammates don't cost extra on a paid plan, and the plan also covers [social posts](/platform/social) and sign-up forms, which many small businesses pay for separately. The pottery studio would pay $59 a month for up to 10,000 emails, and its newsletter and confirmations together stay well under that.
 
-That's a little more than Mailchimp and SendGrid together, and clearly more than Mailchimp with Resend's free plan. It's worth it if you'd also use the posts and forms, or if keeping two tools in step takes time you don't have. If you only need the emails, the two separate tools cost less. For a longer comparison, see [Claritia next to Mailchimp](/compare/mailchimp).
+That's $12.55 more than Mailchimp and SendGrid together, and more than twice the cost of Mailchimp with Resend's free plan. It's worth it if you'd also use the posts and forms, or if keeping two tools in step takes time you don't have. If you only need the emails, the two separate tools cost less. For a longer comparison, see [Claritia next to Mailchimp](/compare/mailchimp).
 
 ## FAQs about Mailchimp vs SendGrid
 

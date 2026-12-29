@@ -68,20 +68,21 @@ If you only want to send the email, you'd be paying for a lot you won't use. Mai
 **Pros:**
 - The issue, the posts and a form come out together
 - You can test two versions on part of the list first
-- No contact limit, and no limit on logins
+- No contact limit, and no limit on logins on paid plans
 - Nothing is sent before you approve it
 
 **Cons:**
 - The priciest of these six for a plain newsletter
 - No paid subscriptions
-- A 14-day trial, and no free plan after it
+- The Free plan stops at 500 emails a month, too few for this bookshop
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Extra emails: from $10 for 10,000
+- Free: $0, 500 emails a month, one login
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15 for 10,000 on Growth, $10 on Pro
 
-**One issue costs the bookshop:** $12.25
+**One issue costs the bookshop:** $14.75
 
 ### 2. MailerLite
 
@@ -325,9 +326,9 @@ Four issues a month to 2,500 readers, on the cheapest paid plan that can do it:
 | [AWeber Lite](https://www.aweber.com/pricing.htm) | $35 | $8.75 | 3 |
 | [Flodesk Email](https://flodesk.com/pricing) | $46 | $11.50 | 1 |
 | [Campaign Monitor Lite](https://www.campaignmonitor.com/pricing/) | $47 | $11.75 | Unlimited |
-| [Claritia Growth](/pricing) | $49 | $12.25 | Unlimited |
+| [Claritia Growth](/pricing) | $59 | $14.75 | Unlimited |
 
-From top to bottom, the difference is $7.25 an issue. That's less than a paperback. If the more expensive tool gets the issue written and the cheaper one doesn't, you know what to do. The last column can hurt more, because a second or a fourth person may push you onto a bigger plan.
+From top to bottom, the difference is $9.75 an issue. That's less than a paperback. If the more expensive tool gets the issue written and the cheaper one doesn't, you know what to do. The last column can hurt more, because a second or a fourth person may push you onto a bigger plan.
 
 If you only send two issues a month, every price in the third column doubles. EmailOctopus for free starts to look very good at that point.
 

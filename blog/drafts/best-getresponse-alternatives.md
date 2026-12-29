@@ -12,7 +12,7 @@ Then you try to build the second one, and GetResponse asks you to upgrade.
 
 Its Starter plan includes a welcome series and one automation of your own. For more than that you need Marketer. With 2,500 contacts, Starter is $29 a month and Marketer is $69, so your second idea costs $40 a month before it's written a word.
 
-That may be worth it. Marketer is a good plan. But a few tools give you ten, fifty or unlimited automations for about what you're paying now, and they're what this list is about. The prices are from the companies' websites on December 22, 2026. Claritia is our own product, and it comes first for people whose second automation is really a whole campaign. If yours is one more email, MailerLite will do it for a lot less.
+That may be worth it. Marketer is a good plan. But a few tools give you ten, fifty or unlimited automations for about what you're paying now, and they're what this list is about. The prices are from the companies' websites on December 22, 2026, and ours from December 29. Claritia is our own product, and it comes first for people whose second automation is really a whole campaign. If yours is one more email, MailerLite will do it for a lot less.
 
 ## Check That You're Really Out of Automations
 
@@ -58,19 +58,20 @@ There is a limit on emails, and that's a real difference. GetResponse lets you s
 **Pros:**
 - No set number of workflows
 - The emails come written, and so do the posts
-- Free logins for the whole crew
+- Free logins for the whole crew on paid plans
 
 **Cons:**
-- 10,000 emails a month on the first plan, not unlimited
+- 10,000 emails a month on the first paid plan, not unlimited
 - No webinars, courses or web push
-- $20 a month more than Starter
+- $30 a month more than Starter
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Extra emails: $10/month for each 10,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15/month for each 10,000 on Growth, $10 on Pro
 
-**The sailing school pays:** $49 a month
+**The sailing school pays:** $59 a month
 
 ### 2. MailerLite
 
@@ -268,7 +269,7 @@ Each tool is on the cheapest plan with room for ten automations or more, so you 
 | Tool | 1,000 contacts | 2,500 | 10,000 | Emails |
 |---|---|---|---|---|
 | GetResponse Marketer | $59 | $69 | $114 | Unlimited |
-| [Claritia](/) | $49 | $49 | $79 | You pay by these |
+| [Claritia](/) | $59 | $59 | $104 | You pay by these |
 | MailerLite Comfort | $19 | $33 | $89 | About 10x your list |
 | Moosend Pro | $16 | $32 | $88 | Unlimited |
 | Omnisend Standard | $20 | $50 | $132 | 12x your list |

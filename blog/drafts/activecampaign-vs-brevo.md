@@ -165,7 +165,7 @@ Both tools give you a place to build a follow-up. Neither of them removes the wo
 
 ![An email in Claritia waiting for the owner to approve it](/assets/blog/ui/ui-ai-approval.webp)
 
-It starts at $49 a month for 10,000 emails, whatever the number of contacts or teammates. The quote form is included, and a new answer on the form can start the follow-up by itself.
+There's a Free plan for one person, with 500 emails a month. Growth is $59 a month for 10,000 emails, whatever the number of contacts or teammates. The quote form is included, and a new answer on the form can start the follow-up by itself.
 
 It isn't a full replacement for either tool. Claritia has no lead scoring and no sales pipeline, and its automations are simpler than ActiveCampaign's. A company that depends on long, detailed follow-up with many paths should choose ActiveCampaign.
 

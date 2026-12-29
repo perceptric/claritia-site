@@ -170,7 +170,7 @@ Leads wait while someone decides whose turn it is.
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-Booking inside the form, conditional logic and hidden fields are on the free plan. Starter adds HubSpot, a follow-up the next day until they book, and Slack alerts. Routing by any answer and round robin with weights come on Pro. See how [Claritia routing](/products/routing) works.
+Conditional logic, hidden fields and Slack alerts are on the Free plan, which takes 100 form submissions a month. Growth, at $59 a month, adds HubSpot and your own wording in follow-ups.
 
 Claritia is newer than the other tools here, with a smaller marketplace, and its Zapier and Make apps aren't listed yet.
 

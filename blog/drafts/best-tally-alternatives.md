@@ -10,7 +10,7 @@ Nobody really wants to leave Tally. You get unlimited forms, no set limit on ans
 
 Then one day there's a thing it won't do. A customer asks to pay with PayPal. Your colleague wants to fix a typo and can't get in. Or you notice that people fill in your form on Friday night and nobody writes back until Monday.
 
-So this isn't a list of tools that are better than Tally. It's a list of what's missing, and who has it. Each of the 7 does one thing Tally doesn't, and each will take something away from you in return, usually the unlimited answers. We'll tell you both. Prices are from the companies' own pages on December 22, 2026, and Claritia, the first one, is ours. It's for the Friday night problem.
+So this isn't a list of tools that are better than Tally. It's a list of what's missing, and who has it. Each of the 7 does one thing Tally doesn't, and each will take something away from you in return, usually the unlimited answers. We'll tell you both. Prices are from the companies' own pages on December 22, 2026, and December 29 for Claritia, the first one, which is ours. It's for the Friday night problem.
 
 ## First, Look at What Tally Pro Has
 
@@ -34,7 +34,7 @@ Still here? Then it's one of these.
 
 | "I'd stay with Tally if it could..." | Try | What you'd miss |
 |---|---|---|
-| "...write back to people for me" | [Claritia](#1-claritia) | A free plan |
+| "...write back to people for me" | [Claritia](#1-claritia) | Unlimited answers |
 | "...let my whole team in for free" | [Fillout](#2-fillout) | Unlimited answers |
 | "...take PayPal" | [Paperform](#3-paperform) | Most of your free answers |
 | "...get my boss to approve it" | [Cognito Forms](#4-cognito-forms) | Unlimited answers |
@@ -52,21 +52,22 @@ We needed one busy form to compare prices with, so picture a swimming school wit
 
 **Best for:** people who get plenty of answers and are slow to reply to them
 
-[Claritia](/platform/forms) is a marketing platform for small teams with forms and email in the same place, and it's our own product. Tally is good at the part up to "submit". This is for what comes next. When a parent asks about lessons, they get a reply straight away, another one two days later, and maybe one after that, all written by you ahead of time and approved before anything is sent. The parent's details can go to your CRM too, if you have one. We connect to 12 of them, though Salesforce needs our biggest plan.
+[Claritia](/platform/forms) is a marketing platform for small teams with forms and email in the same place, and it's our own product. Tally is good at the part up to "submit". This is for what comes next. When a parent asks about lessons, they get a reply straight away, another one two days later, and maybe one after that, all written by you ahead of time and approved before anything is sent. The parent's details can go to your CRM too, if you have one. Paid plans connect to 12 of them, though Salesforce needs our biggest one.
 
-You can also keep Tally. [Connect it](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact and starts the emails from there. The parents see the same form as before. They just hear from you sooner. That works in the free trial, so you can find out if it's any use to you with the form you already have.
+You can also keep Tally. [Connect it](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact and starts the emails from there. The parents see the same form as before. They just hear from you sooner. That works on the Free plan, so you can find out if it's any use to you with the form you already have.
 
 If you want forms and nothing but forms, we're an expensive way to get them.
 
 **What you'd get:** emails that go out by themselves after each answer, and leads in your CRM
 
-**What you'd miss:** paying nothing. There's a 14-day trial and then it's a paid plan. To see answers from people who stopped halfway, you need Pro at $149, where Tally has that for $29.
+**What you'd miss:** unlimited answers. Our Free plan stops at 100 a month, with 500 emails and one user. To see answers from people who stopped halfway, you need Pro at $199, where Tally has that for $29.
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, with 2,000 answers and 10,000 emails
-- Pro: $149/month, or $119 billed yearly, with 10,000 answers
+- Free: $0, with 100 answers and 500 emails
+- Growth: $59/month, or $47 billed yearly, with 2,500 answers and 10,000 emails
+- Pro: $199/month, or $159 billed yearly, with 10,000 answers
 
-**The swimming school pays:** $39 a month, billed yearly
+**The swimming school pays:** $47 a month, billed yearly
 
 ### 2. Fillout
 
@@ -214,8 +215,8 @@ pick: Claritia Growth
 Tally Free: 0
 Fillout Starter: 15
 Cognito Forms Pro: 19
-Claritia Growth: 39
 Jotform Silver: 39
+Claritia Growth: 47
 Paperform Pro: 49
 SurveyMonkey Team Advantage: 90
 Typeform Business: 91
@@ -223,7 +224,7 @@ Typeform Business: 91
 
 Every one of these would collect the swimming school's answers without any trouble, and one of them does it for nothing. So the $15 or the $91 is really the price of that one missing thing. Say it out loud before you pay it. "PayPal is worth $49 a month to us" might be perfectly true.
 
-And think about next year. Our own first plan covers 2,000 answers, and the one after it is a big step. If your form is growing fast, keep Tally at the front and put something else behind it.
+And think about next year. Our own first paid plan covers 2,500 answers, and the one after it is a big step. If your form is growing fast, keep Tally at the front and put something else behind it.
 
 ## If the Missing Thing Is Writing Back
 
@@ -281,7 +282,7 @@ Paperform. You type on the page and add questions as you go.
 
 ### Does Tally work with HubSpot?
 
-We didn't find a direct connection on its pages. Zapier or Make can link the two. Fillout has HubSpot on its free plan, and [Claritia connects to it](/integrations/hubspot) on every plan.
+We didn't find a direct connection on its pages. Zapier or Make can link the two. Fillout has HubSpot on its free plan, and [Claritia connects to it](/integrations/hubspot) on every paid plan.
 
 ### Is Tally good enough for a business?
 

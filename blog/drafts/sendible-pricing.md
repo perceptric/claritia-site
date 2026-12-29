@@ -172,19 +172,19 @@ If you'd like to compare prices, [Metricool](/blog/metricool-pricing) is a good 
 
 ## Claritia vs Sendible pricing
 
-[Claritia](/) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. Neither tool charges for people, so the difference in price comes from what each one counts and what it includes.
+[Claritia](/) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. Neither tool charges for people on its paid plans, so the difference in price comes from what each one counts and what it includes.
 
 Sendible counts workspaces and covers social media. Claritia has a plan for each brand, and that plan covers email and forms as well. These are the monthly prices for the three teams from earlier:
 
 | Team | Sendible | Claritia |
 |---|---|---|
-| 1 person, 4 accounts | $35 | $49 |
-| 3 people, 8 accounts | $99 | $149 |
-| Agency, 25 accounts, 6 clients | $199 | $294 |
+| 1 person, 4 accounts | $35 | $59 |
+| 3 people, 8 accounts | $99 | $199 |
+| Agency, 25 accounts, 6 clients | $199 | $354 |
 
 Sendible costs less for all three. If you only manage social media for your clients, it's the better choice, and you don't need to read the rest of this section.
 
-The comparison changes when you also send email for them. In Claritia, each client has their own plan. Six clients with up to five accounts each need six Growth plans at $49, which is $294. Each of those plans includes 10,000 emails a month, and there's no charge for contacts. The difference between the two tools is $95 a month, or about $16 for each client. If you pay more than that for each client's email tool today, one plan that covers both would cost you less in total.
+The comparison changes when you also send email for them. In Claritia, each client has their own plan. Six clients with up to five accounts each need six Growth plans at $59, which is $354. Each of those plans includes 10,000 emails a month, and there's no charge for contacts. The difference between the two tools is $155 a month, or about $26 for each client. If you pay more than that for each client's email tool today, one plan that covers both would cost you less in total.
 
 The way of working is different too. You write down what a client is launching, and Claritia drafts the emails, the posts and the form in that client's voice. A person who has the right to approve has to say yes before anything is sent. Here it has written two versions of an email, so that you can choose between them:
 

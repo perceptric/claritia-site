@@ -252,11 +252,11 @@ Nothing, to begin with. We read these on December 22, 2026:
 |---|---|---|
 | [MailerLite](https://www.mailerlite.com/pricing) | 250 people, with forms, one landing page and three automations | From $12 a month for 500 people |
 | [beehiiv](https://www.beehiiv.com/pricing) | 2,500 people, unlimited emails, no automations | From $59 a month for 1,000 people |
-| [Claritia](/pricing) | None. 14-day trial | From $49 a month for 10,000 emails |
+| [Claritia](/pricing) | 500 emails a month, for one person | From $59 a month for 10,000 emails |
 
 For the pasta stall, it's MailerLite. The page, the form and the welcome email are all on the free plan, and by the time she has 250 people she'll know if it's worth $12. beehiiv gives you far more people for free, but a welcome email that sends itself needs a paid plan there, so check how you'd do step 2 before you choose it.
 
-Ours is the most expensive way to start a list of 100, and we wouldn't pretend otherwise.
+Ours is free for a list of 100 too, because a weekly email to 100 people is about 400 a month. It runs out soonest, though. Past 125 people a weekly email no longer fits, and the next step is $59, which is a lot for a small list. We wouldn't pretend otherwise.
 
 ## Where Claritia Fits
 
@@ -264,7 +264,7 @@ Ours is the most expensive way to start a list of 100, and we wouldn't pretend o
 
 ![A sign-up form being built in Claritia from one sentence, with the finished form beside the chat](/assets/blog/ui/ui-forms-build.webp)
 
-One detail to know before you choose a plan: your newsletters go out from your own domain on every plan, but the automatic email after a form only does so from Pro, which is $149 a month.
+One detail to know before you choose a plan: your newsletters go out from your own domain on every plan, but the automatic email after a form only does so from Pro, which is $199 a month.
 
 It won't write the 40 messages. Those have to come from you, or they're only another email.
 

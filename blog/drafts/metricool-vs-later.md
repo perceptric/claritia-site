@@ -158,7 +158,7 @@ Posts help people discover a business, but they don't always bring them back. Fo
 
 ![Sign-ups from one campaign in Claritia, with two emails and two posts compared](/assets/blog/ui/ui-campaigns-results.webp)
 
-For the school, with up to five accounts and as many helpers as it likes, that costs $39 a month billed yearly and includes 10,000 emails. Each brand gets its own plan. If the board shop needs its own voice and mailing list, the two together would cost $78. For posting alone, both of the other tools cost less than that.
+For the school, with up to five accounts and as many helpers as it likes, that costs $47 a month billed yearly and includes 10,000 emails. Each brand gets its own plan. If the board shop needs its own voice and mailing list, the two together would cost $94. For posting alone, both of the other tools cost less than that.
 
 Claritia suits a brand that mainly uses Instagram and Facebook, with LinkedIn or X as well. Those are the only four networks we cover, so a brand that depends on TikTok is better off with Metricool or Later. We also don't show an Instagram grid preview or report on ads.
 

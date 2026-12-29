@@ -91,8 +91,8 @@ Both look free. They aren't, because your hour is worth something. Say the coach
 | Your hours | 9 | 2 | 3 |
 | What those are worth | $405 | $90 | $135 |
 | Their fee | None | $540 | None |
-| Email tool | Extra | Extra | $49 (Claritia) |
-| **A month** | **$405 and a tool** | **$630 and a tool** | **$184** |
+| Email tool | Extra | Extra | $59 (Claritia) |
+| **A month** | **$405 and a tool** | **$630 and a tool** | **$194** |
 
 We make Claritia, so be a little suspicious of the last column and put your own hours in. It all hangs on the editing. If fixing a draft takes you as long as writing it would have, there's nothing left of the saving.
 
@@ -190,9 +190,9 @@ That's also why nothing leaves until an owner approves it. This is the card you'
 
 ![Claritia asking for approval, with the subject, the audience and the send time on one card](/assets/blog/ui/ui-ai-approval.webp)
 
-Growth is $49 a month with 10,000 emails. Four emails to 1,900 people uses 7,600. Teammates are free, so you can also mix the two: invite a freelancer in to improve the drafts, and keep the last yes for yourself.
+Growth is $59 a month with 10,000 emails. Four emails to 1,900 people uses 7,600. Teammates are free, so you can also mix the two: invite a freelancer in to improve the drafts, and keep the last yes for yourself.
 
-It won't suit you if nobody will ever sit down and approve things, because the drafts just pile up. And on Growth, the automatic email that follows a form doesn't come from your own domain. That starts on Pro, at $149. If you're wondering what else an agent could take off you, we compared eight [AI agents for small businesses](/blog/ai-agents-for-small-business).
+It won't suit you if nobody will ever sit down and approve things, because the drafts just pile up. And on Growth, the automatic email that follows a form doesn't come from your own domain. That starts on Pro, at $199. If you're wondering what else an agent could take off you, we compared eight [AI agents for small businesses](/blog/ai-agents-for-small-business).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to get next month's emails drafted, and time how long you spend fixing them.
 

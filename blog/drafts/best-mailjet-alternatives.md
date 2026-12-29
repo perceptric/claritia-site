@@ -68,21 +68,22 @@ So ask yourself which half you use. Plenty of Mailjet accounts belong to a devel
 
 Your website can send its confirmations from the same account, in the same design. Automation and landing pages are on every plan, so you'll never have to upgrade to say hello to someone.
 
-It costs more than Mailjet, and there's no way around that. Mailjet starts at $9 and we start at $49. If email is all you do, you'd be paying for a calendar you never open.
+It costs more than Mailjet, and there's no way around that. Mailjet's paid plans start at $9 and ours start at $59. If email is all you do, you'd be paying for a calendar you never open.
 
 **Pros:**
 - Automation and landing pages on every plan
-- No limit on contacts or teammates
+- No limit on contacts, and none on teammates on paid plans
 - Social posts and forms included
 
 **Cons:**
 - A much higher starting price than Mailjet
-- No free plan after the 14-day trial
+- The Free plan stops at 500 emails a month, and Mailjet's gives you 6,000
 - No dedicated IP address on the plan list
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails
-- Extra emails: $10 for 10,000
+- Free: $0, 500 emails a month
+- Growth: $59/month, 10,000 emails
+- Extra emails on Growth: $15 for 10,000
 
 ### 2. Brevo
 
@@ -245,7 +246,7 @@ Imagine a cooking school. It has 3,000 people on its list and writes to them eve
 | Tool | Monthly bill | Welcome email? | Free plan |
 |---|---|---|---|
 | Mailjet Premium | $29 | Yes | 6,000 emails, 200 a day |
-| Claritia Growth | $59 | Yes | 14-day trial |
+| Claritia Growth | $74 | Yes | 500 emails |
 | Brevo Standard | More than $18 | Yes | 300 a day |
 | Sender | Not listed for 3,000 people | Yes | 15,000 emails, 2,500 people |
 | MailerSend Hobby | $20.50 | No | 500 emails |
@@ -257,7 +258,7 @@ For MailerSend and Mailgun, we took the smallest plan that fits and added the ex
 
 Mailjet looks good here, doesn't it? The two totals below it come without the welcome email. If email is all the school needs, it should pay the $29 and get back to the onions. And if it had 2,400 people on its list and not 3,000, the whole thing would fit in Sender's free plan.
 
-The sum changes when you add what else it's paying for. A social media scheduler here, a form tool there, and the hours nobody has to write a newsletter every week. That's when one tool for $59 starts to look reasonable.
+The sum changes when you add what else it's paying for. A social media scheduler here, a form tool there, and the hours nobody has to write a newsletter every week. That's when one tool for $74 starts to look reasonable.
 
 ## How to Leave Mailjet Without a Mess
 

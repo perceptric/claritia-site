@@ -169,25 +169,25 @@ Because you pay for a whole size, a small number of contacts can decide the pric
 
 [Claritia](/platform/campaigns) is our own product, an agentic marketing platform that plans campaigns and drafts the emails, posts and forms for them. It also limits how many emails you can send, so the comparison with Lite is a direct one.
 
-The difference is in what the limit is attached to. In Campaign Monitor, it's tied to your contacts: to send more on Lite, you buy a larger contact size or change plans. In Claritia, the number of contacts has no limit and you buy emails. The Growth plan costs $49 a month and includes 10,000 emails, and another 10,000 cost $10.
+The difference is in what the limit is attached to. In Campaign Monitor, it's tied to your contacts: to send more on Lite, you buy a larger contact size or change plans. In Claritia, the number of contacts has no limit and you buy emails. The Growth plan costs $59 a month and includes 10,000 emails. Another 10,000 cost $15, up to three times, and after that you need the Pro plan.
 
 This table shows the monthly price when each contact receives four emails a month:
 
 | Contacts | Campaign Monitor Lite | Campaign Monitor Essentials | Claritia |
 |---|---|---|---|
-| 500 | $13 | $31 | $49 |
-| 2,500 | $47 | $74 | $49 |
-| 5,000 | $75 | $117 | $59 |
-| 10,000 | $117 | $182 | $79 |
-| 25,000 | $241 | $429 | $119 |
+| 500 | $13 | $31 | $59 |
+| 2,500 | $47 | $74 | $59 |
+| 5,000 | $75 | $117 | $74 |
+| 10,000 | $117 | $182 | $104 |
+| 25,000 | $241 | $429 | $249 |
 
-Campaign Monitor is clearly cheaper for 500 contacts. Lite and Claritia cost about the same at 2,500, and from 5,000 on, Claritia is cheaper than both plans. If you write more often than four times a month, Claritia's price goes up and Essentials stays the same, so redo the sum with your own number. For the museum, the busiest month was 15,120 emails, which would cost $59 in Claritia.
+Campaign Monitor is clearly cheaper for 500 contacts, and Lite is still $12 cheaper at 2,500. Lite and Claritia cost about the same at 5,000. At 10,000, Claritia is cheaper than both plans, and at 25,000, Lite is $8 cheaper again. Essentials costs more than Claritia from 2,500 contacts on. If you write more often than four times a month, Claritia's price goes up and Essentials stays the same, so redo the sum with your own number. For the museum, the busiest month was 15,120 emails, which would cost $74 in Claritia.
 
 The other difference is the work that surrounds the email. An exhibit opening needs more than one message. In Claritia, the museum would describe the opening in one line and get drafts of the emails, the posts for Facebook, Instagram, LinkedIn and X, and a sign-up form for the first evening. Nothing goes out until someone approves it. Afterward, the results show how many sign-ups came from each piece:
 
 ![Results in Claritia showing 214 sign-ups and how many came from each email and post](/assets/blog/ui/ui-campaigns-results.webp)
 
-Campaign Monitor is the better choice in three situations: you run an agency and bill clients through the tool, you need close control over branded templates, or you have fewer than 2,000 contacts and write a few times a month. In the last case Lite costs less, and its limit is unlikely to get in your way.
+Campaign Monitor is the better choice in three situations: you run an agency and bill clients through the tool, you need close control over branded templates, or you have 2,500 contacts or fewer and write a few times a month. In the last case Lite costs less, and its limit is unlikely to get in your way.
 
 ## FAQs about Campaign Monitor pricing
 

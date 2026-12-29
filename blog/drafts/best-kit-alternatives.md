@@ -13,7 +13,7 @@ That's usually how somebody ends up looking for a Kit alternative. The free plan
 
 (If you knew it as ConvertKit, it's the same company. It changed its name to Kit.)
 
-So before the list, we'll look at whether you need to leave at all, because quite a few of you don't. After that come 8 tools, sorted by what you're missing: hours, automations, looks, a place for your course, or readers. The prices were read on December 22 and 28, 2026. The first tool, Claritia, is our own. It has no free plan, so if free is what you love about Kit, start at number 2.
+So before the list, we'll look at whether you need to leave at all, because quite a few of you don't. After that come 8 tools, sorted by what you're missing: hours, automations, looks, a place for your course, or readers. The prices were read on December 22 and 28, 2026 (ours on December 29). The first tool, Claritia, is our own. Its Free plan stops at 500 emails a month, so if free is what you love about Kit, start at number 2.
 
 ## Should You Leave Kit?
 
@@ -46,7 +46,7 @@ This is what you'd pay a month to have automations switched on, billed monthly.
 | Tool | 1,000 people | 5,000 people | 10,000 people |
 |---|---|---|---|
 | [Kit Creator](https://kit.com/pricing) | $39 | About $89 | About $139 |
-| [Claritia](/pricing) | $49 | $59 | $79 |
+| [Claritia](/pricing) | $59 | $74 | $104 |
 | [Sender](https://www.sender.net/pricing/) | $0 | $39 | $69 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $19 | $49 | $89 |
 | [EmailOctopus](https://emailoctopus.com/pricing) | $0, or $13.50 on Pro | $31.50 | $44.50 |
@@ -56,7 +56,7 @@ This is what you'd pay a month to have automations switched on, billed monthly.
 
 Two notes on Kit's row. The $39 is from Kit. The other two come from [reviews that list its prices by size](https://www.emailvendorselection.com/kit-pricing/), because Kit's page only shows them when you move the slider, so move it to your own number before you decide.
 
-Our row is for one email a week to everybody. We charge by what you send, and at two a week we'd be $79 for the 5,000 list.
+Our row is for one email a week to everybody. We charge by what you send, and at two a week we'd be $104 for the 5,000 list.
 
 Substack isn't in the table because it doesn't care how many readers you have. It takes 10% of what they pay you.
 
@@ -86,13 +86,14 @@ You can also use the two together. Our [Kit connection](/integrations/kit) puts 
 - Brings your list over from Kit with tags and unsubscribes
 
 **Cons:**
-- No free plan, only a 14-day trial
+- The Free plan is small, with 500 emails a month
 - No store for files or paid subscriptions
 - More than you need for one letter a week
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 10,000 emails
-- Extra emails: 10,000 for $10
+- Free: $0, 500 emails
+- Growth: $59/month, or $47 billed yearly, 10,000 emails
+- Extra emails on Growth: 10,000 for $15, up to three times
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and type in your next launch. You'll see the emails, the posts and the page before you've paid for anything.
 

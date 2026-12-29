@@ -10,7 +10,7 @@ With two channels, Buffer costs $12 a month, and it would be silly to look for a
 
 Then things go well. You start a TikTok. The second shop gets its own Instagram. You hire somebody to help, she needs a login, and every channel you have goes from $6 to $12 on the same day. Nothing went wrong. You just got bigger, and Buffer charges for that.
 
-So for this list we counted. Next to each of the 8 tools, you'll find the number of channels where it starts to cost less than Buffer's Team plan. If you have fewer than that, keep your money and stay put. The prices come from each company's own page, read on December 22, 2026. One of the eight is Claritia, which is ours. It's at the top for people who also send a newsletter, and it's the wrong tool if you need TikTok.
+So for this list we counted. Next to each of the 8 tools, you'll find the number of channels where it starts to cost less than Buffer's Team plan. If you have fewer than that, keep your money and stay put. The prices come from each company's own page, read on December 22, 2026 (ours on December 29). One of the eight is Claritia, which is ours. It's at the top for people who also send a newsletter, and it's the wrong tool if you need TikTok.
 
 ## What Is a Buffer Alternative?
 
@@ -66,27 +66,28 @@ At three channels, the flat price is a bad deal. At eight, you're giving Buffer 
 
 [Claritia](/) is an AI marketing platform that writes your posts, emails and forms together, and it's our own product. Say you're running a sale in April. You'd normally write it up for Instagram, write it again for Facebook, then a third time for the newsletter, and by Thursday you're sick of your own sale. In Claritia you type what's happening, and you get all of it as drafts on one calendar. You fix what doesn't sound like you and approve it. Nothing goes out before that.
 
-It only makes sense on price if you'd be using the email half. Five channels on Buffer Team is $60, and an email tool comes on top. Claritia's Growth plan is $49 for both, with 10,000 emails a month.
+It only makes sense on price if you'd be using the email half. Five channels on Buffer Team is $60, and an email tool comes on top. Claritia's Growth plan is $59 for both, with 10,000 emails a month.
 
 It posts to LinkedIn, Instagram, X and Facebook. No TikTok, no YouTube, no Pinterest. The inbox is for comments, so private messages stay in the apps. If any of that made you wince, go on to number 2.
 
 **Pros:**
 - [Posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms) on every plan
 - Each post is worded for its network
-- Unlimited teammates
+- Unlimited teammates on every paid plan
 
 **Cons:**
 - Four networks
 - Comments only, no private messages
-- The sixth account means the $149 plan
+- The sixth account means the $199 plan
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 social accounts, 10,000 emails
-- Pro: $149/month, 15 social accounts, 50,000 emails
-- Scale: $399/month, 50 social accounts, 200,000 emails
+- Free: $0, 500 emails, 1 social account, 1 person
+- Growth: $59/month, 5 social accounts, 10,000 emails
+- Pro: $199/month, 15 social accounts, 50,000 emails
+- Scale: $499/month, 50 social accounts, 200,000 emails
 - 14-day trial, no card
 
-**Beats Buffer at:** 5 channels, or sooner if it also replaces your email tool
+**Beats Buffer at:** 5 channels, by $1, or sooner if it also replaces your email tool
 
 ### 2. Loomly
 
@@ -291,7 +292,7 @@ These are the plans a team would use, paid by the month.
 
 | Tool | Price | Room for | Approvals? | Beats Buffer Team from |
 |---|---|---|---|---|
-| [Claritia](/) Growth | $49 | 5 accounts, any number of people | Yes | 5 channels |
+| [Claritia](/) Growth | $59 | 5 accounts, any number of people | Yes | 5 channels |
 | Loomly Starter | $65 | 12 accounts, 3 people | Yes | 6 channels |
 | SocialPilot Business | $40 | 10 accounts, 2 people | Yes | 4 channels |
 | Zoho Social Premium | $65 | 16 channels on 1 brand, 3 people | Yes | 6 channels |
@@ -350,7 +351,7 @@ For one or two channels, hardly. From four channels on the Team plan, SocialPilo
 
 ### Is there a free Buffer alternative?
 
-Buffer's own free plan is one of the better ones, with three channels and ten waiting posts on each. Metricool's free plan covers one brand and 20 posts a month, without LinkedIn or X. If you only post to Facebook and Instagram, Meta Business Suite costs nothing. Claritia has a trial but no free plan.
+Buffer's own free plan is one of the better ones, with three channels and ten waiting posts on each. Metricool's free plan covers one brand and 20 posts a month, without LinkedIn or X. If you only post to Facebook and Instagram, Meta Business Suite costs nothing. Claritia's Free plan is smaller, with one social account, 500 emails a month and one person.
 
 ### Does Buffer have an inbox?
 

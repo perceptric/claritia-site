@@ -12,7 +12,7 @@ If you run a bike shop, it's a strange one. Your newsletter exists so that peopl
 
 So this list is for the bike shops. The first five alternatives are for businesses whose newsletter brings in customers. The last three are for people who publish, because a few of you will read this page and realize that's what you are.
 
-We make the first one, Claritia. It's there because of who this article is for, and it's a bad choice for a daily newsletter, which we'll show you with numbers. All prices are from each company's own site, read on December 22, 2026.
+We make the first one, Claritia. It's there because of who this article is for, and it's a bad choice for a daily newsletter, which we'll show you with numbers. All prices are from each company's own site, read on December 22, 2026, or December 29 for ours.
 
 ## Is Your Newsletter the Product, or Does It Sell One?
 
@@ -31,13 +31,13 @@ Here's a list of 5,000 people at three speeds. We counted a weekly letter as 4 i
 | Tool | Once a week | Twice a week | Every weekday |
 |---|---|---|---|
 | [beehiiv Lite](https://www.beehiiv.com/pricing) | $109 | $109 | $109 |
-| [Claritia](/pricing) | $59 | $79 | $119 |
+| [Claritia](/pricing) | $74 | $104 | $499 |
 | [MailerLite](https://www.mailerlite.com/pricing) | $49 | $49 | $69 |
 | [Flodesk](https://flodesk.com/pricing) | $46 | $46 | $46 |
 | [Loops](https://loops.so/pricing) | $49 | $49 | $49 |
 | [GetResponse Starter](https://www.getresponse.com/pricing) | $54 | $54 | $54 |
 
-Ours is the only row that climbs with every email, and at 22 issues a month it's the most expensive one in the table. MailerLite's last number is higher because the cheaper plan covers about ten emails a month per person, so a weekday letter needs the next plan up.
+Ours is the only row that climbs with every email, and at 22 issues a month it's the most expensive one in the table by far. That's 110,000 emails, which only fits our biggest plan. MailerLite's last number is higher because the cheaper plan covers about ten emails a month per person, so a weekday letter needs the next plan up.
 
 You may be wondering why anybody pays $109 when $46 is right there. Each of these leaves something out that beehiiv has, and we've written down what that is for every tool below.
 
@@ -55,21 +55,22 @@ Let's say the bike shop's next letter is about getting a bike ready for spring. 
 
 Your readers can come over from beehiiv with their tags and their unsubscribes. We wrote a [guide to that move](/blog/move-from-beehiiv-to-claritia), including the parts that don't come along.
 
-**What you'd miss from beehiiv:** ads, paid subscriptions, podcasts and other newsletters recommending yours. Also the free plan. If your newsletter is a hobby, stay put.
+**What you'd miss from beehiiv:** ads, paid subscriptions, podcasts and other newsletters recommending yours. Also the bigger free plan, because ours stops at 500 emails a month. If your newsletter is a hobby, stay put.
 
 **Pros:**
 - Email, posts and a form from one idea
 - Shows which piece brought in people
-- No contact limit, and the whole team can log in
+- No contact limit, and the whole team can log in on a paid plan
 
 **Cons:**
 - Nothing for selling ads or subscriptions
-- Costs more than beehiiv if you write every day
-- Only a 14-day trial for free
+- Costs over four times as much as beehiiv if you write every weekday
+- The Free plan only covers 500 emails a month
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails, enough for 2,500 readers once a week
-- Extra emails: from $10 for 10,000
+- Free: $0, 500 emails a month
+- Growth: $59/month, 10,000 emails, enough for 2,500 readers once a week
+- Extra emails on Growth: $15 for 10,000, up to three times
 
 ### 2. MailerLite
 

@@ -109,14 +109,14 @@ To compare the two, we counted everything a company sends. Each of the three bel
 title: Monthly cost for newsletters and app email together
 unit: $
 series: Loops | Claritia
-800 people, 5,000 emails: 49 | 49
-2,500 people, 15,000 emails: 49 | 59
-5,000 people, 50,000 emails: 49 | 89
+800 people, 5,000 emails: 49 | 59
+2,500 people, 15,000 emails: 49 | 74
+5,000 people, 50,000 emails: 49 | 199
 :::
 
-The Loops prices are from December 22, 2026. The Claritia prices are the Growth plan, at $49 a month with 10,000 emails, plus extra packs for the two larger companies. The smallest company pays for Loops because its 5,000 emails are more than the free plan allows. If it kept to 4,000, it would pay nothing.
+The Loops prices are from December 22, 2026. The Claritia prices are from December 29. The two smaller companies are on the Growth plan, at $59 a month with 10,000 emails, and the middle one adds a pack of 10,000 for $15. The largest needs the Pro plan, at $199 with 50,000 emails. The smallest company pays for Loops because its 5,000 emails are more than the free plan allows. If it kept to 4,000, it would pay nothing.
 
-For email alone, Loops costs the same or less at every size we could price. The difference also grows with the number of emails, because more sending adds to our price and leaves theirs unchanged. At 50,000 emails, a Loops customer pays about a dollar for each thousand. If all you need is email for a software product, Loops is the better value of the two.
+For email alone, Loops costs less at every size we could price. The difference also grows with the number of emails, because more sending adds to our price and leaves theirs unchanged. At 50,000 emails, a Loops customer pays about a dollar for each thousand, and ours pays about four. If all you need is email for a software product, Loops is the better value of the two.
 
 ### Loops vs Resend pricing
 
@@ -167,7 +167,7 @@ In Claritia, that person types what they're launching. Claritia plans the campai
 
 ![A follow-up sequence in Claritia that waits for approval before it starts](/assets/blog/ui/ui-app-email.webp)
 
-Your app can also send its receipts through the same account, in the same design. As the chart shows, you'd usually pay more for the email part than you would with Loops. It makes sense when Claritia replaces other tools you pay for, such as a social media scheduler or a form builder. If you only write emails and you're happy with Loops, stay there.
+Your app can also send its receipts through the same account, in the same design. As the chart shows, you'd pay more for the email part than you would with Loops. It makes sense when Claritia replaces other tools you pay for, such as a social media scheduler or a form builder. If you only write emails and you're happy with Loops, stay there.
 
 ## FAQs about Loops pricing
 

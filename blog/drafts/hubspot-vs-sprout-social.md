@@ -157,11 +157,11 @@ The advice depends on where you are today and on why people write to you:
 
 Both tools are large purchases for three people. Some teams start looking at them for a smaller reason: the posts go out on Tuesday, the email about the same topic goes out a week later, and the form isn't ready for either. If that is your problem, you can fix it for much less and decide about the larger tool afterward.
 
-[Claritia](/) is our product, and it plans the posts, emails and forms as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails, and then wait for your approval. Nothing goes out before that. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list. The connection is on every plan, and you can use it during the free trial.
+[Claritia](/) is our product, and it plans the posts, emails and forms as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails, and then wait for your approval. Nothing goes out before that. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list. The connection is on every paid plan, and you can use it during the free trial.
 
 ![A download form in Claritia that adds each new lead to HubSpot and posts a note in Slack](/assets/blog/ui/ui-app-forms.webp)
 
-Growth costs $39 a month billed yearly, or $936 over two years. It includes five social accounts, 10,000 emails a month and your whole team.
+Growth costs $47 a month billed yearly, or $1,128 over two years. It includes five social accounts, 10,000 emails a month and your whole team.
 
 It's a smaller tool, and it doesn't replace a support desk. The inbox collects comments but not private messages, and there is no review tool or social listening. Posts go to LinkedIn, Instagram, X and Facebook, so YouTube and TikTok are left out. If most of your comments are like the one about payday, choose Sprout Social. Our [HubSpot comparison](/compare/hubspot) covers what you'd still want a bigger tool for.
 

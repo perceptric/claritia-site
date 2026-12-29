@@ -318,7 +318,7 @@ Be careful with small numbers. If one post reached 200 people and another 260, t
 
 [Claritia](/platform/social) shows you followers, reach and engagement for each account, your top posts, and how many people signed up because of a post. You can ask Tia, its AI, how last month went and she'll answer in sentences. For a small team that posts and sends emails from the same place, that's often enough to plan the next month.
 
-It doesn't follow competitors, it doesn't watch for mentions of your name, and it can't read your Google Analytics. It covers LinkedIn, Instagram, X and Facebook. If analytics is what you came for, choose one of the seven above. If you mainly need to get posts and emails written and sent, and want to know what came of them, have a look at ours. It's $49 a month.
+It doesn't follow competitors, it doesn't watch for mentions of your name, and it can't read your Google Analytics. It covers LinkedIn, Instagram, X and Facebook. If analytics is what you came for, choose one of the seven above. If you mainly need to get posts and emails written and sent, and want to know what came of them, have a look at ours. Paid plans start at $59 a month, and the Free plan has one social account.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and see which of your posts brought sign-ups.
 

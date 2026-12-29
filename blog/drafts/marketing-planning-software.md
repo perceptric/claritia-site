@@ -12,7 +12,7 @@ Most marketing plans go this way. Nobody decides against them. They just never t
 
 Marketing planning software is meant to close that gap, and it does it in one of two ways. Some tools write the plan for you, and a few of them write the emails and posts that are in it. The others give you a tidy place to put your own plan and then nag everyone politely until it's done. So which part goes wrong at your place? Do plans never get written, or do they get written and ignored?
 
-We've sorted 7 tools by that. Each company's pricing page was read on December 22, 2026, and all the prices are for a team of four. We haven't run a campaign in all seven. Claritia is ours, and it's first for teams where the person making the plan is also the one who has to write everything in it.
+We've sorted 7 tools by that. Each company's pricing page was read on December 22, 2026 (ours on December 29), and all the prices are for a team of four. We haven't run a campaign in all seven. Claritia is ours, and it's first for teams where the person making the plan is also the one who has to write everything in it.
 
 ## What Is Marketing Planning Software?
 
@@ -69,8 +69,8 @@ It only knows what you tell it. If half the town is away in the second week of A
 - Posts to Instagram, Facebook, LinkedIn and X, and nowhere else
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly
-- Pro: $149/month, or $119 billed yearly
+- Growth: $59/month, or $47 billed yearly
+- Pro: $199/month, or $159 billed yearly
 
 ### 2. Averi
 
@@ -245,7 +245,7 @@ Dates are its weak spot. The board's calendar and timeline are on Premium, at $1
 |---|---|---|---|
 | Trello Standard | You, from a starter board | You | $20 |
 | ClickUp Core | You | You | $36 |
-| Claritia Growth | Claritia, and you edit | Claritia, and you edit | $39 |
+| Claritia Growth | Claritia, and you edit | Claritia, and you edit | $47 |
 | Blaze Growth | Blaze | Blaze, posts only | $99 |
 | Asana Advanced | You | You | $99.96 |
 | Okara Lite | Okara | Its agents, on X | $108 |
@@ -253,7 +253,7 @@ Dates are its weak spot. The board's calendar and timeline are on Premium, at $1
 
 These are yearly or 12-month prices, except Averi, which only shows a monthly one. Averi's Team plan covers "up to 3 teammates", so ask if that includes you. Okara doesn't say how many people can log in.
 
-For the race, it's between two of them. If one of the four volunteers likes writing, get Trello and save $19 a month. If all four go quiet when you ask who'll do the emails, that's what Claritia is for.
+For the race, it's between two of them. If one of the four volunteers likes writing, get Trello and save $27 a month. If all four go quiet when you ask who'll do the emails, that's what Claritia is for.
 
 ## Turn the Goal Into a Number for This Week
 

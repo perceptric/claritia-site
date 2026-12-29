@@ -24,7 +24,7 @@ This guide explains what good form logic can do, how to test it, and how eight t
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Gravity Forms](https://www.gravityforms.com/).
 - [Claritia](/) is the best match when the answers should also decide the follow-up email and reach your CRM.
 
-Our prices are from December 22, 2026, read on each company's pricing page. For Zoho Forms, we read the limits on December 26 and the prices in November 2026.
+Our prices are from December 22, 2026, read on each company's pricing page, and Claritia's are from December 29. For Zoho Forms, we read the limits on December 26 and the prices in November 2026.
 
 ## What is a form builder with conditional logic?
 
@@ -168,7 +168,7 @@ This table compares the tools on price and on the logic you can use before payin
 
 | Tool | Best for | Free plan | Paid from | Logic on the free plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that branch into follow-up emails | 14-day free trial, 250 submissions | $39 a month, billed yearly | Yes, with step skips and calculations |
+| [Claritia](/) | Forms that branch into follow-up emails | Yes, 100 submissions a month | $47 a month, billed yearly | Yes, with step skips and calculations |
 | [Typeform](https://www.typeform.com/) | One question at a time | Yes, 10 responses a month | $28 a month, billed yearly | Yes, with scores and calculations |
 | [Fillout](https://www.fillout.com/) | Generous free limits | Yes, 1,000 responses a month | $15 a month, billed yearly | Yes, with calculations |
 | [Jotform](https://www.jotform.com/) | Long forms with many rules | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Yes |
@@ -177,13 +177,14 @@ This table compares the tools on price and on the logic you can use before payin
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams already on Zoho | Yes, 3 forms and 500 submissions a month | $10 a month, billed yearly (November 2026) | Not clear on the pricing page |
 | [Gravity Forms](https://www.gravityforms.com/) | WordPress sites | No free version | $59 a year | On every license |
 
-If you plan to run a live form on a free plan, the monthly limit matters most. Tally is unlimited within fair use, and these are the limits of the other four tools with logic on a lasting free plan:
+If you plan to run a live form on a free plan, the monthly limit matters most. Tally is unlimited within fair use, and these are the limits of the other five tools with logic on a lasting free plan:
 
 :::chart
 title: Free answers a month on plans that include logic
 unit:
 Typeform: 10
 Paperform: 30
+Claritia: 100
 Jotform: 100
 Fillout: 1,000
 :::
@@ -213,16 +214,16 @@ pop: flow | Sent for "first stay" | Returning customers get another email
 
 ### Key features
 
-- **Logic on every plan:** rules, step skips, calculations and formulas all work in the trial.
+- **Logic on every plan:** rules, step skips, calculations and formulas all work on the Free plan too.
 - **Hidden fields:** the form can save UTM tags and the page a visitor came from, and fill in known answers from the link.
 - **Branching follow-ups:** a workflow takes a different path for each answer or click.
 - **Claritia's AI form builder:** it writes the questions from a plain sentence, ready for your rules.
 
 ### Pros
 
-- **A complete test before you pay:** every kind of rule is open during the trial.
+- **A complete test before you pay:** every kind of rule is open on the Free plan and during the trial.
 - **One set of answers for form and email:** nobody has to sort people by hand.
-- **Teammates are free:** the number is unlimited on every plan.
+- **Teammates are free:** the number is unlimited on every paid plan.
 
 ### Cons
 
@@ -232,14 +233,15 @@ pop: flow | Sent for "first stay" | Returning customers get another email
 
 ### Pricing
 
-The trial lasts 14 days, needs no card, and covers 1,000 emails, 250 form submissions and 100 AI credits. Each paid plan has the same form logic, so you choose by volume:
+The trial lasts 14 days, needs no card, and covers 1,000 emails, 250 form submissions and 100 AI credits. After it, you move to the Free plan unless you pick another. Every plan has the same form logic, so you choose mostly by volume:
 
-- **Growth:** $49 a month, or $39 when you pay for the year. The monthly limits are 10,000 emails, 2,000 submissions and 1,000 AI credits. Your own email wording and timing start here, along with CRM connections, e-signatures and Stripe payments.
-- **Pro:** $149 a month, or $119 when you pay for the year. The limits rise to 50,000 emails, 10,000 submissions and 5,000 AI credits. It adds partial answers and a custom sending domain for follow-ups.
-- **Scale:** $399 a month, or $319 when you pay for the year. Submissions are unlimited, with 200,000 emails and 15,000 AI credits a month. Salesforce and forms on your own domain are the main additions.
+- **Free:** $0 for one person, with 500 emails, 100 submissions and 100 AI credits a month. Forms carry a Claritia badge.
+- **Growth:** $59 a month, or $47 when you pay for the year. The monthly limits are 10,000 emails, 2,500 submissions and 2,000 AI credits. Your own email wording and timing start here, along with CRM connections, e-signatures and Stripe payments.
+- **Pro:** $199 a month, or $159 when you pay for the year. The limits rise to 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds partial answers and a custom sending domain for follow-ups.
+- **Scale:** $499 a month, or $399 when you pay for the year. Submissions are unlimited, with 200,000 emails and 20,000 AI credits a month. Salesforce and forms on your own domain are the main additions.
 - **Enterprise:** custom volume and a named account manager.
 
-A pack of 10,000 more emails costs $10 a month on any of them.
+A pack of 10,000 more emails costs $15 on Growth, $10 on Pro and $7 on Scale.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first branching form, with 14 days to test each path.
 
@@ -532,7 +534,7 @@ Decide what should happen once the rules have run, then choose:
 - **Answers go through approvals or into Zoho CRM:** [Zoho Forms](https://www.zoho.com/forms/).
 - **Entries must stay on your own WordPress server:** [Gravity Forms](https://www.gravityforms.com/).
 
-The boarding business should start with Tally. Its free plan covers the dog page, the nightly total and the 140 requests in July. If staff then spend their evenings writing to first-time customers, Claritia Growth is worth $39 a month billed yearly, because it sends each group its own email.
+The boarding business should start with Tally. Its free plan covers the dog page, the nightly total and the 140 requests in July. If staff then spend their evenings writing to first-time customers, Claritia Growth is worth $47 a month billed yearly, because it sends each group its own email.
 
 If you price stays by the night yourself, our [dog boarding calculator](/templates/pets-dog-boarding-calculator) already adds up nights, dogs, size, room and extras. Keep the formula and change the rates.
 
@@ -546,7 +548,7 @@ It's a set of "if this, then that" rules inside the form. For example, "If someo
 
 ### Which form builders have conditional logic on the free plan?
 
-Typeform, Fillout, Jotform, Tally and Paperform all include it. Their free limits run from 10 responses a month on Typeform to unlimited within fair use on Tally. Claritia has logic on every plan and in its 14-day trial.
+Typeform, Fillout, Jotform, Tally, Paperform and Claritia all include it. Their free limits run from 10 responses a month on Typeform to unlimited within fair use on Tally. Claritia's free plan stops at 100 submissions a month.
 
 ### Does conditional logic make forms shorter?
 
@@ -554,7 +556,7 @@ Yes, for the person filling it in, who has fewer questions to get through. The f
 
 ### Can conditional logic do math?
 
-Often, because many builders pair logic with calculations. Tally, Fillout and Typeform have both on their free plans, and Claritia has both on every plan. You can show the total to the visitor or use it in a rule.
+Often, because many builders pair logic with calculations. Tally, Fillout, Typeform and Claritia have both on their free plans. You can show the total to the visitor or use it in a rule.
 
 ### Can a form route people based on their answers?
 

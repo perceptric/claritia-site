@@ -152,13 +152,13 @@ You can put an 11-month wait on the end of your second automation, so that finis
 
 ## Is It Worth the Money?
 
-One extra visit brings in $180. A $12 tool is paid for by that for more than a year, and a $49 one for more than three months. So the question is whether these emails get you one more job every few months, and the instant reply will answer that quite quickly.
+One extra visit brings in $180. A $12 tool is paid for by that for more than a year, and a $59 one for about three months. So the question is whether these emails get you one more job every few months, and the instant reply will answer that quite quickly.
 
 You also don't need a big plan. Add it all up and the chimney sweeps would send at most 185 emails a month: 25 replies, 80 after visits, and up to 80 reminders. Any tool can manage that. What you need to look at is how many automations a plan lets you have, and that has very little to do with the price.
 
 ## Which Tool to Use
 
-We read these on December 22, 2026, for a list of about 500 people. They're billed monthly unless it says otherwise.
+We read these on December 22, 2026, and ours on December 29, for a list of about 500 people. They're billed monthly unless it says otherwise.
 
 | Plan | A month | Room for all three? |
 |---|---|---|
@@ -170,7 +170,7 @@ We read these on December 22, 2026, for a list of about 500 people. They're bill
 | [Brevo Standard](https://www.brevo.com/pricing/) | $18 | Yes. The $9 Starter plan has no automation at all |
 | [GetResponse Starter](https://www.getresponse.com/pricing) | $19 | No, it comes with one |
 | [HubSpot Starter](https://www.hubspot.com/pricing/marketing) | $20 a person | Probably, with up to 10 automated actions |
-| [Claritia Growth](/pricing) | $49 | Yes, and forms, social posts and landing pages |
+| [Claritia Growth](/pricing) | $59 | Yes, and forms, social posts and landing pages |
 
 Look at the first row and the third from the bottom. The free one does all three, for up to 2,500 people, and a $19 one does a single automation. That's why you check.
 
@@ -217,7 +217,7 @@ A form can also split people up by what they answer. In this one, from a company
 
 ![A workflow in Claritia that starts with a quote form, checks the size of the team, and then sends one of two emails and a Slack message](/assets/blog/ui/ui-forms-follow-up.webp)
 
-There's no booking calendar in it and it isn't a customer database, so keep whatever you use for those. The trial has 1,000 emails over 14 days, and there's no free plan after it.
+There's no booking calendar in it and it isn't a customer database, so keep whatever you use for those. The trial has 1,000 emails over 14 days. After it there's a Free plan with 500 emails a month for one person, but follow-ups in your own words and at your own times need Growth.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to make your driveway form and the thank-you that follows it.
 

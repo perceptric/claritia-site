@@ -196,7 +196,7 @@ There's one thing the clicks won't show, which is how many people write back. If
 
 For one newsletter a month, you may not need any. Write it in ChatGPT or Claude, paste it into the email tool you already have, and fix the formatting. It's a little fiddly and it costs you nothing.
 
-If you write every week, the copying gets old, and it's nicer to have the AI inside the tool. Look at your own first. A lot of them have it now, though not always on the plan you're paying for. This is the cheapest paid plan where each company lists AI writing, with the prices we read on December 22, 2026:
+If you write every week, the copying gets old, and it's nicer to have the AI inside the tool. Look at your own first. A lot of them have it now, though not always on the plan you're paying for. This is the cheapest paid plan where each company lists AI writing, with the prices we read on December 22, 2026 (ours on December 29):
 
 | Tool | Plan | Price a month | Good to know |
 |---|---|---|---|
@@ -205,7 +205,7 @@ If you write every week, the copying gets old, and it's nicer to have the AI ins
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) | Standard | $20 at 500 contacts | Essentials is cheaper and has no generative AI |
 | [Klaviyo](https://www.klaviyo.com/pricing) | Email | $20 at 500 profiles | Comes with $10 of AI use a month |
 | [ActiveCampaign](https://www.activecampaign.com/pricing) | Plus | $49 at 1,000 contacts, billed yearly | 50 AI credits |
-| [Claritia](/pricing) | Growth | $49 for 10,000 emails | 1,000 AI credits a month |
+| [Claritia](/pricing) | Growth | $59 for 10,000 emails | 2,000 AI credits a month. The Free plan has 100 |
 
 You can't just read down the price column, because they aren't selling the same thing. Brevo and Claritia charge for the emails you send. The rest charge for how many people are on your list. If you have a big list and write once a month, the first kind is usually cheaper. If you have a small list and write to it constantly, work out both before you choose.
 
@@ -221,7 +221,7 @@ It reads your website first and keeps notes on how you sound, who you write to a
 
 Then you type your news, with the facts in it, and it writes the email. You can change the draft yourself or ask for changes. When it's ready, a card shows the subject, how many people will get it and when, and an owner has to say yes. Until then it isn't sent. We built that in because of the firewood.
 
-It can still make mistakes. Claritia doesn't know if your cabins allow dogs unless your website says so, and you need the checklist with it as much as with anything else. There's no free plan after the 14-day trial either. If you send one newsletter a month and ChatGPT does the job, keep your $49.
+It can still make mistakes. Claritia doesn't know if your cabins allow dogs unless your website says so, and you need the checklist with it as much as with anything else. The Free plan stops at 500 emails and 100 AI credits a month, and the next one up is Growth. If you send one newsletter a month and ChatGPT does the job, keep your $59.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next bit of news into an email, and read it through with the checklist before you say yes.
 

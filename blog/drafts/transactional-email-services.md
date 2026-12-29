@@ -67,16 +67,18 @@ Most of the price is for that second half, so if you won't use it, don't buy it.
 **Pros:**
 - One look for receipts and campaigns
 - Anyone on the team can fix a typo
-- Unlimited teammates and contacts
+- Unlimited contacts, and unlimited teammates on paid plans
 
 **Cons:**
 - The highest price here for 50,000 emails
 - No dedicated IP or incoming mail listed
-- 14-day trial, then no free plan
+- The Free plan stops at 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Extra emails: $10 for 10,000, or $40 for 50,000
+- Free: $0, 500 emails a month
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15 for 10,000 on Growth, or $10 on Pro
 
 ### 2. Postmark
 
@@ -291,7 +293,7 @@ Take a company that delivers vegetable boxes. People sign in to skip a week, the
 | MailerSend Starter | $35 | 7 days | No | Keeps sending, bills you |
 | Mailtrap Basic | $55 | 5 days | No | Keeps sending, bills you |
 | Postmark Platform | $66 | 45 days | Yes | Keeps sending, bills you |
-| [Claritia](/pricing) Growth | $89 | Not listed | Ask us | You add a pack, from $10 |
+| [Claritia](/pricing) Pro | $199 | Not listed | Ask us | You add a pack, $10 for 10,000 |
 
 For Mailtrap and Postmark we added extra emails to a smaller plan, so a bigger plan might come out cheaper.
 

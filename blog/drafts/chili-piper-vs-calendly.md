@@ -145,23 +145,20 @@ If you're a small team that wants form routing without a yearly contract, there'
 
 ## Claritia as an alternative to Chili Piper and Calendly
 
-[Claritia](/) gives small teams forms that turn visitors into leads, plus meetings that book them with the right person. The form picks the meeting, and the meeting picks the person. You can pay month to month and start on a free plan. See [Claritia Routing](/products/routing).
+[Claritia](/) gives small teams forms that turn visitors into leads, plus meetings that book them with the right person. The form picks the meeting, and the meeting picks the person. You can pay month to month and start on a free plan.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
 What it offers next to Chili Piper and Calendly:
 
-- **Route by any answer:** On Pro, rules read the answers in order and book a meeting or a person. Everyone else goes to a team.
-- **Fair round robin:** Weights, priority, daily and weekly caps, and away days on Pro.
-- **See why:** A routing log shows the rule that matched and why each person was picked.
-- **Owner first:** On Business, a known lead books with their owner in [HubSpot](/integrations/hubspot) or [Salesforce](/integrations/salesforce).
-- **Follow-up:** Workflows send a follow-up the next day until the lead books, and Pro adds no-show follow-up with the reschedule link.
+- **Logic on every plan:** Show, hide and skip questions by answer, on the free plan too.
+- **CRM sync:** [HubSpot](/integrations/hubspot) and other CRMs from Growth, and [Salesforce](/integrations/salesforce) on Scale.
+- **Follow-up:** Each answer can start its own emails, and your own wording starts on Growth.
+- **No seat pricing:** Every paid plan has unlimited teammates.
 
-![Claritia's routing log for one lead, showing the rule and rep that were picked](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
+Free covers one person and 100 submissions a month. Growth is $59 a month ($47 billed yearly), Pro is $199 ($159 billed yearly) and Scale is $499 ($399 billed yearly). See [pricing](/pricing) for every plan.
 
-Pro is $39 a seat a month ($31 billed yearly), and Business is $79 ($63 billed yearly). See [pricing](/pricing) for every plan.
-
-Claritia doesn't do everything Chili Piper does. It's a newer tool with a smaller app marketplace. It has no Zapier or Make apps listed yet, Salesforce sits on Business, and it doesn't route custom Salesforce objects or run AI chat on your site.
+Claritia doesn't do everything Chili Piper does. It's a newer tool with a smaller app marketplace. It has no Zapier or Make apps listed yet, Salesforce sits on Scale, and it doesn't route custom Salesforce objects or run AI chat on your site.
 
 ## FAQs about Chili Piper vs Calendly
 
@@ -183,7 +180,7 @@ Partly. Calendly Teams routes leads from its own forms and from HubSpot, Pardot 
 
 ### What is a cheaper alternative to Chili Piper?
 
-Calendly Teams and Claritia Pro both route form leads with monthly billing. Claritia Pro is $31 a seat a month billed yearly and adds a routing log and caps for each rep.
+Calendly Teams. It routes form leads for $16 a seat a month billed yearly, or $20 with monthly billing.
 
 ## Get started with Claritia
 

@@ -21,7 +21,7 @@ This guide compares seven tools by their free limits, their branding and what ha
 - Free plans differ most in monthly answer limits, branding and what happens after someone submits.
 - If you write your own HTML, a form backend such as [Formspree](https://formspree.io/) stores the answers for you.
 - Top picks: [Claritia](/), [Tally](https://tally.so/), [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Cognito Forms](https://www.cognitoforms.com/), [Google Forms](https://www.google.com/forms/about/) and [Formspree](https://formspree.io/).
-- [Tally](https://tally.so/) gives you the most free answers. [Claritia](/) fits better if each answer should start a follow-up email, but it is a 14-day trial and then a paid plan.
+- [Tally](https://tally.so/) gives you the most free answers. [Claritia](/) fits better if each answer should start a follow-up email, but its Free plan stops at 100 submissions a month.
 
 ## What is a free HTML form builder?
 
@@ -88,8 +88,8 @@ title: Cheapest plan without the badge, a month, billed yearly
 pick: Claritia Growth
 Cognito Forms Pro: 19
 Tally Pro: 24
-Claritia Growth: 39
 Fillout Pro: 40
+Claritia Growth: 47
 :::
 
 Jotform's pricing page doesn't make clear which plan removes it. Formspree has no badge to remove from the form, because you write the form yourself.
@@ -145,11 +145,11 @@ The second step is the easiest to overlook. Without it, Leo may call the next sh
 
 ## The 7 best free HTML form builders in 2027
 
-Two columns are worth reading first. "Free plan" shows whether the tool can handle your busiest month, and "How it embeds" shows whether it suits your site. We read these prices on December 22, 2026:
+Two columns are worth reading first. "Free plan" shows whether the tool can handle your busiest month, and "How it embeds" shows whether it suits your site. The prices are from December 22, 2026, except Claritia's, which are from December 29:
 
 | Tool | Best for | Free plan | Paid from | How it embeds |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | 14-day free trial, 250 submissions | $39 a month, billed yearly | One script tag, inline or popup |
+| [Claritia](/) | Forms that start follow-up | 100 submissions a month, 1 person | $47 a month, billed yearly | One script tag, inline or popup |
 | [Tally](https://tally.so/) | Most free answers | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Standard, popup or full page |
 | [Fillout](https://www.fillout.com/) | A big free plan for teams | 1,000 responses a month | $15 a month, billed yearly | Embed on every plan |
 | [Jotform](https://www.jotform.com/) | Templates for any form | 5 forms, 100 submissions a month | $34 a month, billed yearly | Copy and paste embed code |
@@ -157,22 +157,23 @@ Two columns are worth reading first. "Free plan" shows whether the tool can hand
 | [Google Forms](https://www.google.com/forms/about/) | Quick, simple forms | Free with a Google account | $7 a user a month with Google Workspace | Embed HTML |
 | [Formspree](https://formspree.io/) | Your own HTML form | 50 submissions a month | $10 a month, billed yearly | Your form posts to it |
 
-Four of the free plans have a monthly number, and they are far apart:
+Five of the free plans have a monthly number, and they are far apart:
 
 :::chart
 title: Free answers each month
 unit:
 Fillout: 1,000
+Claritia: 100
 Jotform: 100
 Cognito Forms: 100
 Formspree: 50
 :::
 
-Tally asks only for fair use. Google Forms allows 500,000 responses per form, and Claritia's trial includes 250 submissions in 14 days.
+Tally asks only for fair use. Google Forms allows 500,000 responses per form.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform that keeps your forms, emails, social posts and campaigns in one place. It is our own product, and it has a 14-day free trial with no lasting free plan. If you need a form that is free forever, choose Tally or Fillout.
+[Claritia](/) is an agentic marketing platform that keeps your forms, emails, social posts and campaigns in one place. It is our own product, and it has a 14-day free trial, then a Free plan with 100 submissions a month for one person. If you need a free form that takes more answers, choose Tally or Fillout.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -202,23 +203,25 @@ button: See our address and hours
 ### Pros
 
 - **Light on your page:** The script loads after the page, so your site appears first.
-- **Works with forms you already have:** From Growth, answers from Typeform, Tally and Webflow forms can come into Claritia.
-- **Answers are kept:** When the trial ends, your forms still save every answer.
+- **Works with forms you already have:** On every plan, answers from Typeform, Tally and Webflow forms can come into Claritia.
+- **It stays free for small forms:** When the trial ends, you move to the Free plan.
 
 ### Cons
 
-- **Badge during the trial:** It comes off on every paid plan.
+- **Badge on the Free plan:** It comes off on every paid plan.
+- **Small free plan:** You get 100 submissions and 500 emails a month, with 1 person and no CRM sync. The bike shop would outgrow it in April.
 - **Newer tool:** The app marketplace is smaller than those of older rivals, and there are no listed Zapier or Make apps yet.
 - **No meeting booking:** You need a separate scheduling tool.
 
 ### Pricing
 
-Plans are priced mainly by monthly email volume, and none of them charges for forms, social posts or teammates:
+Plans are priced mainly by monthly email volume, and none of them charges for forms or social posts. Teammates are unlimited on every paid plan:
 
-- **Free trial:** $0 for 14 days, with no card. You can send 1,000 emails and collect 250 submissions.
-- **Growth:** $49 a month, or $39 billed yearly, for 10,000 emails and 2,000 submissions a month. HubSpot and other CRMs, e-signatures, Stripe payments, a redirect after submit and your own wording for follow-up emails start here.
-- **Pro:** $149 a month, or $119 billed yearly, for 50,000 emails and 10,000 submissions a month. Partial answers and follow-up emails sent from your own domain are included.
-- **Scale:** $399 a month, or $319 billed yearly, for 200,000 emails and unlimited submissions a month. Salesforce and forms on your own domain start here.
+- **Free trial:** 14 days of the Pro plan for $0, and you don't need a card. You can send 1,000 emails and collect 250 submissions.
+- **Free:** $0, for 500 emails and 100 submissions a month, with Claritia's badge on your forms.
+- **Growth:** $59 a month, or $47 billed yearly, for 10,000 emails and 2,500 submissions a month. HubSpot and other CRMs, e-signatures, Stripe payments, a redirect after submit and your own wording for follow-up emails start here.
+- **Pro:** $199 a month, or $159 billed yearly, for 50,000 emails and 10,000 submissions a month. Partial answers and follow-up emails sent from your own domain are included.
+- **Scale:** $499 a month, or $399 billed yearly, for 200,000 emails and unlimited submissions a month. Salesforce and forms on your own domain start here.
 - **Enterprise:** Custom.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and give your site a form that replies while you work.
@@ -531,7 +534,7 @@ show: pages
 
 ### How do I add a form to my HTML website for free?
 
-Build the form in a free tool such as Tally or Fillout, copy its embed code, and paste that into your page's HTML. The tool stores the answers for you. Claritia works the same way during its 14-day trial.
+Build the form in a free tool such as Tally or Fillout, copy its embed code, and paste that into your page's HTML. The tool stores the answers for you. Claritia works the same way, with up to 100 submissions a month on the Free plan.
 
 ### Can I make an HTML form without a backend?
 

@@ -112,11 +112,11 @@ A per-seat price is easy to underestimate. HubSpot Starter costs $20 a seat, so 
 
 ## The 7 best lead capture software tools in 2027
 
-We read these prices on December 22, 2026, on each company's own page. Tidio's were read on December 26, 2026, and Unbounce's in November 2026.
+We read these prices on December 22, 2026, on each company's own page. Claritia's are from December 29, 2026, Tidio's were read on December 26, 2026, and Unbounce's in November 2026.
 
 | Tool | Best for | Free plan | Paid from | How it captures leads |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails and send leads to your CRM | 14-day free trial, 250 submissions | $39 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
+| [Claritia](/) | Forms that start follow-up emails and send leads to your CRM | Yes, 100 submissions a month | $47 a month, billed yearly | Forms in the page, popups, slide-ins and side tabs |
 | [HubSpot](https://www.hubspot.com/) | Teams that want forms and chat inside a CRM | Yes, for up to 2 users | $20 a seat a month (Starter) | Forms, live chat and chatbots |
 | [OptinMonster](https://optinmonster.com/) | Popups on content-heavy sites | Free trial with 500 impressions | $210 a year | Popups, floating bars and inline forms |
 | [Tidio](https://www.tidio.com/) | Capturing leads in live chat | Yes, 50 human conversations a month | $33 a month, billed yearly | Live chat, chat Flows and an AI agent |
@@ -135,11 +135,11 @@ OptinMonster Basic: 210
 Unbounce Starter: 264
 Typeform Basic: 336
 Tidio Starter: 390
-Claritia Growth: 468
 HubSpot Starter: 480
+Claritia Growth: 564
 :::
 
-Claritia is near the top because its plan also covers email campaigns, social posts and unlimited teammates. If a form is all you need, you can pay less elsewhere.
+Claritia costs the most here. Its plan also covers email campaigns, social posts and unlimited teammates. If a form is all you need, you can pay less elsewhere.
 
 ## 1. Claritia
 
@@ -176,27 +176,28 @@ Claritia can write the form from one sentence or from your website, or you can s
 
 - **Capture and follow-up together:** you don't connect the form to a separate email tool.
 - **Core features on every plan:** including conditional logic, popups and spam checks.
-- **Free teammates:** adding people never changes the price.
+- **Free teammates:** adding people never changes the price of a paid plan.
 
 ### Cons
 
 - **Newer tool:** established tools have larger app marketplaces and communities.
-- **No Zapier or Make apps yet:** webhooks and the built-in connections work on every plan.
+- **No Zapier or Make apps yet:** webhooks and the built-in connections work on every plan, apart from CRMs, which start on Growth.
 - **No live chat:** Amira's question would need a separate chat tool.
 - **No lead owners:** it doesn't assign a lead to a person.
 - **No built-in meeting booking:** you link to a scheduling tool.
 
 ### Pricing
 
-You pay by the number of emails you send. Every plan includes forms, social posts and unlimited teammates, and the trial doesn't need a card.
+You pay by the number of emails you send. Every plan includes forms and social posts, every paid plan has unlimited teammates, and the trial doesn't need a card.
 
 - **Free trial:** 14 days at no cost. It covers 1,000 emails, 250 submissions and 100 AI credits.
-- **Growth:** $49 a month ($39 billed yearly), with 10,000 emails, 2,000 submissions and 1,000 AI credits a month. CRMs such as HubSpot, e-signatures and Stripe payments start here.
-- **Pro:** $149 a month ($119 billed yearly), with 50,000 emails, 10,000 submissions and 5,000 AI credits a month. It adds partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain.
-- **Scale:** $399 a month ($319 billed yearly), with 200,000 emails, 15,000 AI credits and unlimited submissions a month. You can also connect Salesforce and show forms on your own web address.
+- **Free:** $0. One person gets 100 submissions, 500 emails and 100 AI credits a month. It has no CRM sync, and forms show a Claritia badge.
+- **Growth:** $59 a month ($47 billed yearly), with 10,000 emails, 2,500 submissions and 2,000 AI credits a month. CRMs such as HubSpot, e-signatures and Stripe payments start here.
+- **Pro:** $199 a month ($159 billed yearly), with 50,000 emails, 10,000 submissions and 7,500 AI credits a month. It adds partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Scale:** $499 a month ($399 billed yearly), with 200,000 emails, 20,000 AI credits and unlimited submissions a month. You can also connect Salesforce and show forms on your own web address.
 - **Enterprise:** custom volume and a named account manager.
 
-Paid plans can add emails in packs, from $10 a month for 10,000.
+Paid plans can add emails in packs. 10,000 more emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
 
 ## 2. HubSpot
 
@@ -549,9 +550,9 @@ It depends on how visitors reach you. If you sell to businesses through calls, c
 
 ### Is there free lead capture software?
 
-Yes. HubSpot, Tidio, Typeform and Fillout all have free plans, and Claritia has a 14-day free trial.
+Yes. HubSpot, Tidio, Typeform, Fillout and Claritia all have free plans.
 
-The limits differ. Fillout allows 1,000 responses a month, Tidio 50 human conversations and Typeform 10 responses. Claritia's trial allows 250 submissions.
+The limits differ. Fillout allows 1,000 responses a month, Tidio 50 human conversations and Typeform 10 responses. Claritia allows 100 submissions, but its free plan doesn't send leads to a CRM.
 
 ### Are popups or forms better for lead capture?
 
@@ -559,7 +560,7 @@ They do different jobs, so many sites use both. An embedded form serves visitors
 
 ### Can lead capture software send leads to my CRM?
 
-Most of it can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs on every plan, and to Salesforce on Scale. HubSpot stores them in its own CRM, and Typeform and Fillout connect to HubSpot.
+Most of it can. Claritia sends leads to HubSpot, Pipedrive, Attio and other CRMs on every paid plan, and to Salesforce on Scale. HubSpot stores them in its own CRM, and Typeform and Fillout connect to HubSpot.
 
 ### What should I do with a lead right after I capture it?
 

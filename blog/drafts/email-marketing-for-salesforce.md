@@ -14,7 +14,7 @@ It goes wrong in the other direction too. Marketing is emailing a list somebody 
 
 Connecting your email tool to Salesforce fixes most of this. The trouble is that "connects to Salesforce" can mean anything from a live sync every few minutes to an app made by a third company with its own invoice. Below are 5 tools, what the connection really is in each, and what your reps would see. After that there's a test you can run with five made-up leads and one free evening.
 
-We read the prices on December 22, 2026. Salesforce's own pages wouldn't open for us, so Marketing Cloud has no prices here. Claritia is our product, and it's only worth a look for Salesforce if you can live with a $399 plan.
+We read the prices on December 22, 2026. Salesforce's own pages wouldn't open for us, so Marketing Cloud has no prices here. Claritia is our product, and it's only worth a look for Salesforce if you can live with a $499 plan.
 
 ## What Is Email Marketing for Salesforce?
 
@@ -45,7 +45,7 @@ Clean up Salesforce first, whatever you choose. If there are 3,000 dead leads in
 | Your team | Start with |
 |---|---|
 | Small, and wants forms, emails and Salesforce to agree | [Claritia](#1-claritia) |
-| Up to about 2,500 contacts, or very detailed follow-ups | [ActiveCampaign](#2-activecampaign) |
+| Up to about 5,000 contacts, or very detailed follow-ups | [ActiveCampaign](#2-activecampaign) |
 | Already on Mailchimp and happy there | [Mailchimp](#3-mailchimp) |
 | Every rep wants a login | [Campaign Monitor](#4-campaign-monitor) |
 | Large, with a Salesforce admin down the hall | [Marketing Cloud](#5-salesforce-marketing-cloud) |
@@ -62,7 +62,7 @@ We'll use one company to compare prices. It sells bread ovens to bakeries, which
 
 Leads, contacts and accounts come in from Salesforce every five minutes, so marketing writes to the people who are in there today. When somebody fills in a form, Claritia creates the lead with every answer in its field. If that email address is already in Salesforce, the answers go to the record you have, and nobody ends up in there twice. It leaves lead owners and statuses alone, so a form can't take a lead away from the rep who's working on it.
 
-The catch is the plan. Salesforce is on Scale, at $399 a month, and it isn't part of the free trial. For 900 contacts and a newsletter, that's silly money. There's also something our integration page doesn't list among the things it logs, which is clicks. If your reps need to know who clicked the price list, add a step that posts it to Slack.
+The catch is the plan. Salesforce is on Scale, at $499 a month, and it isn't part of the free trial. For 900 contacts and a newsletter, that's silly money. There's also something our integration page doesn't list among the things it logs, which is clicks. If your reps need to know who clicked the price list, add a step that posts it to Slack.
 
 **What the rep sees:** the form answers and the emails that were sent, as finished tasks on the lead
 
@@ -73,12 +73,12 @@ The catch is the plan. Salesforce is on Scale, at $399 a month, and it isn't par
 - No limit on contacts or logins
 
 **Cons:**
-- Only on the $399 plan
+- Only on the $499 plan
 - No lead scoring
 - You can't try the Salesforce part in the free trial
 
 **[Pricing](/pricing):**
-- Scale: $399/month, or $319 billed yearly, 200,000 emails
+- Scale: $499/month, or $399 billed yearly, 200,000 emails
 
 ### 2. ActiveCampaign
 
@@ -197,13 +197,13 @@ The oven company, in every row: 9,000 contacts and eight people.
 |---|---|---|---|
 | Mailchimp Standard | App by Beaufort 12 | $135, plus the app | No, 5 seats |
 | Campaign Monitor Essentials | App by Beaufort 12 | $207 with the app | Yes |
-| Claritia Scale | Built in, every 5 minutes | $399, or $319 billed yearly | Yes |
+| Claritia Scale | Built in, every 5 minutes | $499, or $399 billed yearly | Yes |
 | ActiveCampaign Enterprise | Built in | $589, billed yearly | No, 5 users |
 | Marketing Cloud | Salesforce's own | Ask | Ask |
 
 If the marketers send a newsletter and the reps like to see who opened it, Campaign Monitor does that for $207, and we'd have a hard time talking you out of it.
 
-We cost nearly twice as much. Very little of that is for the emails. Writing to 9,000 people four times a month is 36,000 emails, and on our Growth plan with three extra packs that would be $79. So the Salesforce sync costs you another $320 a month. If one more oven a year gets sold because a rep rang at the right moment, fine. If you sell flour by the bag, no.
+We cost more than twice as much. Very little of that is for the emails. Writing to 9,000 people four times a month is 36,000 emails, and on our Growth plan with three extra packs that would be $104. So the Salesforce sync costs you another $395 a month. If one more oven a year gets sold because a rep rang at the right moment, fine. If you sell flour by the bag, no.
 
 Between the two built-in ones, it comes down to the length of your list. ActiveCampaign goes up as you grow, and Claritia doesn't:
 
@@ -211,11 +211,11 @@ Between the two built-in ones, it comes down to the length of your list. ActiveC
 title: Monthly cost with Salesforce connected, billed yearly
 unit: $
 series: ActiveCampaign Enterprise | Claritia Scale
-1,000 contacts: 145 | 319
-2,500 contacts: 255 | 319
-5,000 contacts: 375 | 319
-10,000 contacts: 589 | 319
-25,000 contacts: 879 | 319
+1,000 contacts: 145 | 399
+2,500 contacts: 255 | 399
+5,000 contacts: 375 | 399
+10,000 contacts: 589 | 399
+25,000 contacts: 879 | 399
 :::
 
 ## Ask Sales What They Want to See
@@ -257,15 +257,15 @@ That goes for us too. Our integration page doesn't explain how unsubscribes trav
 
 ## Conclusion
 
-A short list and complicated follow-ups: ActiveCampaign. A newsletter and curious reps: Campaign Monitor. Happy on Mailchimp: stay, and get a price for the app. From about 5,000 contacts, with forms and emails you want on the record, Claritia works out cheaper than ActiveCampaign if you pay yearly.
+A short list and complicated follow-ups: ActiveCampaign. A newsletter and curious reps: Campaign Monitor. Happy on Mailchimp: stay, and get a price for the app. At 5,000 contacts ActiveCampaign is still $24 a month cheaper. By 10,000, with forms and emails you want on the record, Claritia works out cheaper than ActiveCampaign if you pay yearly.
 
-And have that conversation with sales first. It's half an hour, and it might save you $399 a month.
+And have that conversation with sales first. It's half an hour, and it might save you $499 a month.
 
 ## FAQ
 
 ### Which email marketing platform works best with Salesforce?
 
-For a small team with 5,000 contacts or more, we'd say Claritia, and we make it. ActiveCampaign is cheaper for a short list. For a simple newsletter, Campaign Monitor with its app is hard to beat.
+For a small team with around 10,000 contacts or more, we'd say Claritia, and we make it. ActiveCampaign is cheaper up to about 5,000. For a simple newsletter, Campaign Monitor with its app is hard to beat.
 
 ### Do I need Marketing Cloud to send marketing emails from Salesforce?
 

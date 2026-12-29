@@ -145,7 +145,7 @@ It's tempting to tidy up everything that's red. But a full mailbox may belong to
 
 ## How Claritia Handles Bounces
 
-[Claritia](/platform/email) is our tool. It checks the addresses on your list and marks them as valid, risky or invalid, and it leaves the invalid ones out when you send. An address that's been blocked stays blocked. On the Pro plan, at $149 a month, you can also see bounces for each mailbox provider, which helps with the "they're all at one provider" question.
+[Claritia](/platform/email) is our tool. It checks the addresses on your list and marks them as valid, risky or invalid, and it leaves the invalid ones out when you send. An address that's been blocked stays blocked. On the Pro plan, at $199 a month, you can also see bounces for each mailbox provider, which helps with the "they're all at one provider" question.
 
 It can't tell you that the ticket desk has a clipboard. If you give each form its own name, though, you'll see which one the bad addresses came from.
 

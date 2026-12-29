@@ -53,7 +53,7 @@ Prices checked November 2026.
 
 | Tool | Best for | Free plan | Paid from | Payments |
 |---|---|---|---|---|
-| [Claritia](/) | Intake questions and booking on one page | Yes, 1 seat and 250 submissions a month | $12 a seat a month, billed yearly | Stripe, Square or PayPal on Starter |
+| [Claritia](/) | Intake questions and booking on one page | Yes, 1 person and 100 submissions a month | $47 a month, billed yearly | On forms, from Growth |
 | [Setmore](https://www.setmore.com/) | A small staff on a free plan | Yes, up to 4 users | $5 a user a month, billed yearly | Square, Stripe and PayPal on free |
 | [SimplyBook.me](https://simplybook.me/) | Classes, memberships and a booking website | Yes, 50 bookings a month | $11.90 a month, billed yearly | From Basic |
 | [Calendly](https://calendly.com/) | Client calls and simple paid sessions | Yes, 1 event type | $10 a seat a month, billed yearly | Stripe and PayPal from Standard |
@@ -78,9 +78,8 @@ For a service business, that means your intake questions and your calendar sit o
 
 - **Booking inside forms:** On the free plan, with conditional logic, file uploads and 1,000 [form templates](/templates).
 - **Reminders on free:** Email reminders a day and an hour before, with reschedule and cancel links.
-- **Paid meetings:** Stripe, Square or PayPal on Starter. See the [Square integration](/integrations/square).
-- **Text reminders:** On Starter, through your own Twilio number, only to people who said yes.
-- **Round robin and routing:** On Pro, with weights, caps and away days.
+- **Payments on forms:** From Growth. See the [Square integration](/integrations/square).
+- **Text reminders:** Through your own Twilio number, only to people who said yes.
 
 ![A Claritia form that asks about team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 
@@ -88,22 +87,22 @@ For a service business, that means your intake questions and your calendar sit o
 
 - **A real free plan:** No trial clock, and the free plan books real clients.
 - **Questions before the booking:** You learn what each client needs before they arrive.
-- **Free teammates:** People who only build forms or read answers never need a seat.
+- **Free teammates:** Every paid plan has unlimited teammates.
 
 ### Cons
 
 - **No packages or memberships:** It doesn't sell session packs, memberships or gift certificates the way Acuity does.
-- **Per seat pricing:** A business with many bookable staff pays for each one.
+- **Price for one person:** Growth costs the same $59 a month for one person as for ten, and most tools here start lower.
 - **Newer tool:** No native mobile app, a smaller marketplace, and Zapier and Make apps aren't listed yet.
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans have one price for the whole team, with no charge per seat.
 
-- **Free:** $0 for 1 seat, 1 meeting type, 1 calendar and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds unlimited meeting types, 6 calendars per seat, group meetings and paid meetings.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin, routing and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds your own domain for forms and booking pages.
+- **Free:** $0 for 1 person, with 500 emails and 100 submissions a month.
+- **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, CRM sync, payments and e-signatures on forms, 10,000 emails and 2,500 submissions a month.
+- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain and partial answers, with 50,000 emails and 10,000 submissions a month.
+- **Scale:** $499 a month ($399 billed yearly). Adds Salesforce and your own domain for forms, with 200,000 emails and unlimited submissions a month.
 
 ## 2. Setmore
 

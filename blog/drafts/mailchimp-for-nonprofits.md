@@ -155,7 +155,7 @@ What helps is making room before the rush. Do your archiving in November, every 
 
 Yes, quite a few. Do the clean-up before you compare, though. Otherwise you're comparing somebody else's price with a Mailchimp bill you don't need to pay.
 
-These are monthly prices after each company's nonprofit discount, worked out from prices we read on December 22, 2026:
+These are monthly prices after each company's nonprofit discount, worked out from prices we read on December 22, 2026, and on December 29 for our own:
 
 | Tool | Nonprofit discount | 2,500 contacts | 5,000 | 10,000 |
 |---|---|---|---|---|
@@ -163,8 +163,8 @@ These are monthly prices after each company's nonprofit discount, worked out fro
 | [GetResponse Starter](https://www.getresponse.com/pricing) | 50% on monthly plans | $14.50 | $27.00 | $39.50 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | 30% | $23.10 | $34.30 | $62.30 |
 | [Moosend Pro](https://moosend.com/pricing/) | 25% | $24.00 | $36.00 | $66.00 |
-| [Claritia Growth](/pricing) | None listed | $49.00 | $59.00 | $79.00 |
 | Mailchimp Essentials | 15% | $38.25 | $63.75 | $93.50 |
+| [Claritia Growth](/pricing) | None listed | $59.00 | $74.00 | $104.00 |
 | Mailchimp Standard | 15% | $51.00 | $85.00 | $114.75 |
 
 Moosend's first price is for up to 3,000 contacts. Claritia, which is ours, charges by emails sent, so we've counted four a month to everybody.
@@ -177,8 +177,8 @@ EmailOctopus Pro: 25.20
 GetResponse Starter: 27
 MailerLite Comfort: 34.30
 Moosend Pro: 36
-Claritia Growth: 59
 Mailchimp Essentials: 63.75
+Claritia Growth: 74
 Mailchimp Standard: 85
 :::
 
@@ -197,15 +197,15 @@ We've compared more of them in our [Mailchimp alternatives](/blog/best-mailchimp
 
 ## Where Claritia Fits
 
-[Claritia](/solutions/nonprofits) is our own product, and if you just send a newsletter it isn't the one to get. Four tools in that table do it for less.
+[Claritia](/solutions/nonprofits) is our own product, and if you just send a newsletter it isn't the one to get. Five rows in that table do it for less, Mailchimp Essentials included.
 
 It makes more sense when one or two people are doing everything. A winter appeal is an email to past donors, a different one to volunteers, some posts and a page with a form. Usually that's three tools and a lot of copying, and one of them ends up with last year's target in it. In Claritia you'd write "Our winter hay appeal starts November 20, we need $8,000," and it drafts all of those pieces with dates. You change what you don't like, and nothing is sent or posted until you approve it.
 
 ![A campaign in Claritia with emails, posts and a form across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-You pay for emails and not for contacts, so the 3,200 birthday donkeys wouldn't cost anything. Two newsletters a month to 4,700 people is 9,400 emails, and the $49 plan has 10,000. Everyone on the team gets a login, and forms can take donations through Stripe, PayPal or Square on that plan.
+You pay for emails and not for contacts, so the 3,200 birthday donkeys wouldn't cost anything. Two newsletters a month to 4,700 people is 9,400 emails, and the $59 plan has 10,000. Everyone on the team gets a login, and forms can take donations through Stripe, PayPal or Square on that plan.
 
-We don't have a nonprofit discount on the pricing page, though you can ask at hello@tryclaritia.com. There's no free plan either, only a 14-day trial.
+We don't have a nonprofit discount on the pricing page, though you can ask at hello@tryclaritia.com. There's a Free plan, but it's for one person, stops at 500 emails a month and can't take donations. The trial of the bigger plan lasts 14 days.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your next appeal drafted as emails, posts and a form.
 

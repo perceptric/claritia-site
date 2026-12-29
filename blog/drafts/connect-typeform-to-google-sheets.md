@@ -165,7 +165,7 @@ In all of this, somebody still has to open the sheet and write to each new perso
 
 If you build the form in Claritia too, we can answer the editing question properly: add a question, and the sheet gets a new column for it with the next answer.
 
-Both connections are on every plan and in the trial. Growth is $49 a month, or $39 billed yearly, with 2,000 form answers and 10,000 emails a month. If rows in a spreadsheet are all you're after, you don't need it. Typeform's own connection does that already. Our [Typeform page](/integrations/typeform) shows how the two work together.
+Both connections are on every plan and in the trial. Growth is $59 a month, or $47 billed yearly, with 2,500 form answers and 10,000 emails a month. If rows in a spreadsheet are all you're after, you don't need it. Typeform's own connection does that already. Our [Typeform page](/integrations/typeform) shows how the two work together.
 
 ## Conclusion
 

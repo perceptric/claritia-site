@@ -155,9 +155,9 @@ For many businesses, the newsletter is the easy part of the week. Say the tour c
 
 ![A month of social posts planned on a calendar in Claritia](/assets/blog/ui/ui-social-calendar.webp)
 
-If each person gets four emails a month, Claritia costs $49 for up to 2,500 people and $59 for 5,000, billed monthly. That includes five social accounts and a login for everyone who helps you. For a newsletter alone, MailerLite costs less.
+If each person gets four emails a month, Claritia costs $59 for up to 2,500 people and $74 for 5,000, billed monthly. That includes five social accounts and a login for everyone who helps you. For a newsletter alone, MailerLite costs less.
 
-If you want to sell ads or subscriptions to your readers, choose beehiiv, because Claritia doesn't do either. It also has no lasting free plan, so you'd need a paid one when the 14-day trial ends.
+If you want to sell ads or subscriptions to your readers, choose beehiiv, because Claritia doesn't do either. Its Free plan is also much smaller than beehiiv's. It stops at 500 emails a month, so a weekly letter to more than 125 people needs a paid plan.
 
 ## FAQs about beehiiv vs MailerLite
 

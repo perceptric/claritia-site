@@ -215,18 +215,18 @@ Volume can also change the answer. If you only need an API, which is the connect
 
 [Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns, and it sends app emails too. It's our own product, so check these numbers against both pricing pages.
 
-The main difference is how the two count. Resend has one plan for app emails and another for contacts. One Claritia plan covers both kinds of email. It counts every email you send and doesn't charge for contacts. This makes Resend cheaper for app emails and smaller lists, and Claritia cheaper once the list is large:
+The main difference is how the two count. Resend has one plan for app emails and another for contacts. One Claritia plan covers both kinds of email. It counts every email you send and doesn't charge for contacts. For app emails, and for a newsletter that goes out every week, Resend is cheaper at every size here:
 
 | What you send | Resend | Claritia |
 |---|---|---|
-| 45,000 app emails, no newsletter | $20 | $89 |
-| 5,000 people, 4 newsletters a month | $40 | $59 |
-| 25,000 people, 4 newsletters a month | $180 | $119 |
-| 50,000 people, 4 newsletters a month | $250 | $189 |
+| 45,000 app emails, no newsletter | $20 | $199 |
+| 5,000 people, 4 newsletters a month | $40 | $74 |
+| 25,000 people, 4 newsletters a month | $180 | $249 |
+| 50,000 people, 4 newsletters a month | $250 | $499 |
 
-The Claritia prices are for Growth, at $49 a month with 10,000 emails, plus extra packs. The first row shows its weak side. An app that only sends receipts and codes pays $69 more in Claritia, and if that's all you need, Resend is the better choice. In the third row, the result turns around. Resend charges for 25,000 people however rarely you write to them, while Claritia charges for the four letters.
+The Claritia prices are for the cheapest plan that fits, plus any extra packs. That's Pro in the first and third rows, Growth in the second and Scale in the last. An app that only sends receipts and codes pays $179 more in Claritia, and if that's all you need, Resend is the better choice. The result only turns around for a large list that you rarely write to. Resend charges for 25,000 people even if you send them one letter a month, while Claritia charges for the 25,000 emails, which comes to $89 against $180.
 
-The bill-splitting app sends both kinds. With 45,000 app emails and a weekly note to 5,000 people, it would pay $99 in Claritia, against $60 on Resend. So for the founders, Claritia would have to be worth another $39 a month.
+The bill-splitting app sends both kinds. With 45,000 app emails and a weekly note to 5,000 people, it would pay $219 in Claritia, against $60 on Resend. So for the founders, Claritia would have to be worth another $159 a month.
 
 Part of what they'd get is the same as before. The app sends through Claritia with one API call, and a log shows who opened what:
 
@@ -236,7 +236,7 @@ The rest of the difference pays for the work around the email:
 
 - [Social posts](/platform/social), sign-up forms and campaigns on the same plan
 - Drafts written in your brand, which wait for your approval
-- A login for everyone on your team, at no extra charge
+- A login for everyone on your team, at no extra charge on paid plans
 
 This matters most when there's something to announce. On Resend, the founders would write the dark mode email, and then open other tools to write and schedule the posts. In Claritia, they could describe the launch in one line of text. It drafts each piece, and nothing goes out until they approve it:
 

@@ -239,9 +239,9 @@ Each piece has a date, and the owner can read and change it before it goes out. 
 
 ![A task list in Claritia for one campaign, with finished pieces and a teammate on each open task](/assets/blog/ui/ui-campaigns-team.webp)
 
-Claritia doesn't charge for teammates or contacts, so neither the summer helpers nor the 240 former readers would add to the bill. You pay for the emails you send. At four emails a month to everyone, a list of 5,000 costs $59 a month and a list of 10,000 costs $79.
+Claritia's paid plans don't charge for teammates or contacts, so neither the summer helpers nor the 240 former readers would add to the bill. You pay for the emails you send. At four emails a month to everyone, a list of 5,000 costs $74 a month and a list of 10,000 costs $104.
 
-It's a strong fit if you run campaigns across email, social posts and forms, and several people share the work. MailerLite is the better choice if a newsletter is all you send, if your list is small, or if you need a lasting free plan, which Claritia doesn't have. MailerLite Comfort is also cheaper at 5,000 subscribers, at $49 a month. You can [compare the Claritia plans](/pricing) before you decide.
+It's a strong fit if you run campaigns across email, social posts and forms, and several people share the work. MailerLite is the better choice if a newsletter is all you send, if your list is small, or if you want a larger free plan, since Claritia's stops at 500 emails a month. MailerLite Comfort is also cheaper at both of those sizes, at $49 and $89 a month. You can [compare the Claritia plans](/pricing) before you decide.
 
 ## FAQs about MailerLite vs Mailchimp
 

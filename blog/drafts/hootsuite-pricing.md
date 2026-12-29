@@ -176,16 +176,16 @@ To decide, look back at the last month and write down what you did on social med
 
 [Claritia](/) is our own product, so please check these numbers against both pricing pages. It's an agentic marketing platform: you describe a goal in one line, and it drafts the emails, posts and forms for it and puts them on one calendar.
 
-The two tools charge for different things. Hootsuite charges for people. Claritia's price depends on how many emails you send, each plan includes a number of social accounts, and you can add as many teammates as you like. This is what the teams from earlier would pay each month at yearly rates:
+The two tools charge for different things. Hootsuite charges for people. Claritia's price depends on how many emails you send, each plan includes a number of social accounts, and you can add as many teammates as you like on any paid plan. This is what the teams from earlier would pay each month at yearly rates:
 
 | Team | Hootsuite | Claritia |
 |---|---|---|
-| 1 person, 4 accounts | $69 | $39 |
-| 3 people, 8 accounts | $297 | $119 |
-| Agency, 3 people, 5 clients, 25 accounts | $597 | $195 |
-| The same agency, with approvals | $1,197 | $195 |
+| 1 person, 4 accounts | $69 | $47 |
+| 3 people, 8 accounts | $297 | $159 |
+| Agency, 3 people, 5 clients, 25 accounts | $597 | $235 |
+| The same agency, with approvals | $1,197 | $235 |
 
-The piano teacher would be on our Growth plan, which has five social accounts. The garden center has eight, so it needs Pro, which has 15. The agency is different, because each client brand needs its own workspace in Claritia. With five clients, it would buy five Growth plans at $39 each, which is $195.
+The piano teacher would be on our Growth plan, which has five social accounts. The garden center has eight, so it needs Pro, which has 15. The agency is different, because each client brand needs its own workspace in Claritia. With five clients, it would buy five Growth plans at $47 each, which is $235.
 
 The last two rows are the same on our side because approval isn't an extra. On every plan, Claritia drafts a post or an email and then waits until an owner says yes:
 

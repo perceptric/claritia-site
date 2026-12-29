@@ -128,12 +128,12 @@ If Acuity's plans don't fit, several other tools have free plans. We compared th
 
 ![A form's thank-you screen showing the right rep's calendar with open times](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
 
-- **Free:** $0 for 1 seat, 1 meeting type, 1 calendar and 250 form submissions a month, with booking inside forms and email reminders a day and an hour before.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds unlimited meeting types, 6 calendars per seat, group meetings, paid meetings with Stripe, Square or PayPal, and text reminders through your own Twilio number.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin, routing by any answer and removes Claritia branding.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds your own domain for forms and booking pages and unlimited submissions.
+- **Free:** $0 for 1 person, with unlimited forms, 100 form submissions and 500 emails a month, and a Claritia badge on your forms.
+- **Growth:** $59 a month ($47 billed yearly) for the whole team. Adds 2,500 submissions, 10,000 emails, payments and CRM sync, and removes the Claritia badge.
+- **Pro:** $199 a month ($159 billed yearly). Adds 10,000 submissions, 50,000 emails and follow-up emails from your own domain.
+- **Scale:** $499 a month ($399 billed yearly). Adds your own domain for forms, unlimited submissions and 200,000 emails.
 
-To be fair, Claritia charges per seat, so a business with many staff can pay more than on Acuity Standard. It doesn't sell packages, memberships or gift certificates, it has no native mobile app, and it's a newer tool with a smaller app marketplace. Its Zapier and Make apps aren't listed yet. See the [meetings features](/products/meetings) and the full [pricing](/pricing).
+To be fair, Claritia's first paid plan costs more than Acuity Standard, which is $34 a month. It doesn't sell packages, memberships or gift certificates, it has no native mobile app, and it's a newer tool with a smaller app marketplace. Its Zapier and Make apps aren't listed yet. See the [meetings features](/products/meetings) and the full [pricing](/pricing).
 
 ## FAQs about Acuity Scheduling pricing
 

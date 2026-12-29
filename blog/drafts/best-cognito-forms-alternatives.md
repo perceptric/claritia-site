@@ -10,7 +10,7 @@ There's a kind of form that nobody dares to touch. It has prices in it. It knows
 
 And it's a good tool for that. It adds things up, repeats the same questions for each child, takes the payment, and costs $24 a month. If one person looks after your forms, you'll have a hard time finding a better deal, and we've looked.
 
-It gets less good when a second person needs a login, because then it's $62. Or when everybody who signs up should hear from you afterwards, and it's you writing those emails at ten at night. Those are the two reasons most people end up here. So below are 7 alternatives, what each one costs for a team of three, and one test sign-up with a known answer, so you can find out if a new tool can count before a customer does. We read the prices on December 22, 2026. The first tool, Claritia, is ours, and it's for the ten-at-night problem.
+It gets less good when a second person needs a login, because then it's $62. Or when everybody who signs up should hear from you afterwards, and it's you writing those emails at ten at night. Those are the two reasons most people end up here. So below are 7 alternatives, what each one costs for a team of three, and one test sign-up with a known answer, so you can find out if a new tool can count before a customer does. We read the prices on December 22, 2026, and ours on December 29. The first tool, Claritia, is ours, and it's for the ten-at-night problem.
 
 ## What Your Form Needs to Do
 
@@ -78,24 +78,25 @@ If the first one says $132, the form took half before it took off the discount. 
 
 And next spring, you can write to everyone who came last summer. That's the email nobody ever gets around to, and it could be the one that fills the camp.
 
-Forms do calculations, conditional questions and save-and-finish-later on every plan. Taking money, by [Stripe](/integrations/stripe), PayPal or Square, starts on Growth. So you can run the $118.80 test in the free trial. You just can't charge anyone yet.
+Forms do calculations, conditional questions and save-and-finish-later on every plan. Taking money, by [Stripe](/integrations/stripe), PayPal or Square, starts on Growth. So you can run the $118.80 test on the Free plan or in the trial. You just can't charge anyone yet.
 
 We don't have repeating sections, a client portal or approvals. If your form leans on any of those, look further down.
 
 **Pros:**
 - Thank-yous, packing lists and next year's invitation in one place
 - Full amount or a deposit
-- Unlimited teammates
+- Unlimited teammates on paid plans
 
 **Cons:**
 - No repeating sections
 - No client portal or approvals
-- A 14-day trial, and no free plan after it
+- The Free plan stops at 100 answers a month and doesn't take payments
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 2,000 answers and 10,000 emails
+- Free: $0, 1 person, 100 answers and 500 emails
+- Growth: $59/month, or $47 billed yearly, 2,500 answers and 10,000 emails
 
-**Three people pay:** $468 a year
+**Three people pay:** $564 a year
 
 ### 2. Fillout
 
@@ -270,7 +271,7 @@ What we could find on each tool's own pages, and the lowest plan it's on. "Not l
 | Tool | Adds up | Takes payments | Repeats a section | Finish later | Three people, a year |
 |---|---|---|---|---|---|
 | Cognito Forms | Yes | Free | Yes | Pro | $588 |
-| [Claritia](/pricing) | Every plan | Growth | Not listed | Every plan | $468 |
+| [Claritia](/pricing) | Every plan | Growth | Not listed | Every plan | $564 |
 | Fillout | Free | Free | Not listed | Free | $180 |
 | Gravity Forms | Not listed | Pro | Yes | Not listed | $159 |
 | WPForms | Pro | Pro | In its updates | Pro | $399 |
@@ -302,11 +303,11 @@ And if it's only you, and it works, leave it alone. Take your nephew out for tha
 
 ### Is there a free Cognito Forms alternative?
 
-Tally and Fillout both add up prices and take payments for free, and both let you collect more than Cognito Forms' 100 entries. Paperform and Jotform have smaller free plans.
+Tally and Fillout both add up prices and take payments for free, and both let you collect more than Cognito Forms' 100 entries. Paperform and Jotform have smaller free plans. Claritia's adds up prices for 100 entries a month, but it can't take the payment.
 
 ### Which one is best at calculations?
 
-We haven't tested them side by side, so we won't pretend to know. Fillout and Tally do it for free and Claritia does it in the trial, so you can put the same sign-up into all three and see.
+We haven't tested them side by side, so we won't pretend to know. Fillout, Tally and Claritia all do it for free, so you can put the same sign-up into all three and see.
 
 ### Does anything here have a client portal?
 

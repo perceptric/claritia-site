@@ -12,7 +12,7 @@ The second client took 30 hours too. That was less fun, because you were buildin
 
 It's a good service to sell. Clients get it right away, and they pay every month. But it only makes money if you stop building it from scratch.
 
-To offer marketing automation as an agency, write one standard set of workflows and change only the words, the waits and the first question for each client. Test it together with the client before it goes live, and put the account in the client's name. Charge once for the setup and a monthly fee to look after it. In our example that's $1,000 and then $210 a month.
+To offer marketing automation as an agency, write one standard set of workflows and change only the words, the waits and the first question for each client. Test it together with the client before it goes live, and put the account in the client's name. Charge once for the setup and a monthly fee to look after it. In our example that's $1,000 and then $220 a month.
 
 - Five workflows cover most local service businesses.
 - The first client takes about 30 hours. After that, plan on 10 each.
@@ -185,9 +185,9 @@ Other agencies' prices won't tell you much. Your own hours will. Say you charge 
 
 **Setup.** Ten hours is $800. Then there are the 20 hours you spent writing the master copy, which is $1,600 that no single client should have to pay. Spread it over eight of them, $200 each, and the setup fee is **$1,000**.
 
-**Monthly.** Two hours for small changes, a look at the lists and a short report is $160. Add $49 for the software and round it up: **$210**.
+**Monthly.** Two hours for small changes, a look at the lists and a short report is $160. Add $59 for the software and round it up: **$220**.
 
-So a client pays $1,000 plus 12 × $210 in the first year, which is $3,520.
+So a client pays $1,000 plus 12 × $220 in the first year, which is $3,640.
 
 There's a bet hidden in there, and you should know you're making it. It assumes you'll find eight clients. With one, you've been paid $1,000 for 30 hours, about $33 an hour. With three it's $3,000 for 50 hours, or $60. You reach your $80 with the eighth. If eight feels like a lot, spread the 20 hours over four clients. The setup fee goes to $1,200, and you're at your full rate by the fourth.
 
@@ -197,19 +197,19 @@ You can also have the client pay for the software and charge them $160. You earn
 
 First decide what you're selling. Some agencies want to give clients a login to "our platform," with their own logo on it. Others do the work and only need the client to say yes to it. [HighLevel](https://www.gohighlevel.com/pricing) is made for the first kind. [Claritia](/solutions/agencies) is ours, and it's for the second.
 
-We read these on December 22, 2026. Both are billed monthly.
+HighLevel's prices were read on December 22, 2026, and ours on December 29. Both are billed monthly.
 
 | | [Claritia](/pricing) | [HighLevel](https://www.gohighlevel.com/pricing) |
 |---|---|---|
-| 1 client | $49 | $97 plus usage |
-| 3 clients | $147 | $97 plus usage |
-| 4 clients | $196 | $297 plus usage |
-| 8 clients | $392 | $297 plus usage |
+| 1 client | $59 | $97 plus usage |
+| 3 clients | $177 | $97 plus usage |
+| 4 clients | $236 | $297 plus usage |
+| 8 clients | $472 | $297 plus usage |
 | Your logo on it | No | Desktop app, from the $297 plan |
 | Reselling it as your own | No | $497 plan |
 | Sales pipeline and booking | No | Yes |
 
-Every client in Claritia needs a plan of its own, so it goes up by $49 each time. HighLevel goes up in steps: $97 covers up to three clients, and $297 has no limit. Before usage, that makes us cheaper for one client and for four to six, and HighLevel cheaper at three and from seven up. With two it's $98 against $97, so choose on something else.
+Every client in Claritia needs a plan of its own, so it goes up by $59 each time. HighLevel goes up in steps: $97 covers up to three clients, and $297 has no limit. Before usage, that makes us cheaper for one client and for four, and HighLevel cheaper at two, at three and from six up. With five it's $295 against $297, so choose on something else.
 
 "Plus usage" needs a question before you quote anyone. HighLevel charges separately for emails, texts, phone numbers and AI, and the pricing page doesn't say how much an email or a text costs. If you promise a fixed monthly fee and the client's busy season arrives, the difference comes out of your $160.
 
@@ -217,13 +217,13 @@ Go with HighLevel if your clients need a pipeline and appointments, or if sellin
 
 ## Setting Up a Client in Claritia
 
-Each client gets a [Claritia](/) workspace, with its own brand, voice and lists. It reads their website first, for the colors and the tone, so the first drafts already sound a bit like them. Then you paste in a workflow from your master copy with the brackets filled in, and it builds the steps and writes the emails. Invite the client (teammates are free), agree on who owns the workspace, and nothing goes out until that person approves it.
+Each client gets a [Claritia](/) workspace, with its own brand, voice and lists. It reads their website first, for the colors and the tone, so the first drafts already sound a bit like them. Then you paste in a workflow from your master copy with the brackets filled in, and it builds the steps and writes the emails. Invite the client (teammates are free on paid plans), agree on who owns the workspace, and nothing goes out until that person approves it.
 
 This one waits two days, then goes one of two ways depending on whether the first email was opened. The label shows it's still waiting for a yes:
 
 ![A follow-up workflow in Claritia with a 2-day wait, a branch based on whether the first email was opened, and a label that shows it's waiting for approval](/assets/blog/ui/ui-app-email.webp)
 
-A few things to know before you promise it to anyone. We don't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on our pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $149 a month. Campaigns do on every plan.
+A few things to know before you promise it to anyone. We don't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on our pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $199 a month. Campaigns do on every plan.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and build one client's inquiry form and first reply. You don't need a card.
 

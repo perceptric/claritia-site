@@ -21,7 +21,7 @@ This guide compares nine tools on price, response limits, seats and follow-up, t
 - For free forms, start with [Fillout](https://www.fillout.com/) if several people build them, or [Tally](https://tally.so/) if one person does.
 - [Claritia](/), our own product, fits when a form should start follow-up emails and, on paid plans, send the lead to your CRM.
 
-We read the prices on December 22, 2026, on each company's own page. Zoho Forms is the exception: its prices are from November 2026 and its limits from December 26.
+We read the prices on December 22, 2026, on each company's own page, and Claritia's on December 29. Zoho Forms is the exception: its prices are from November 2026 and its limits from December 26.
 
 ## What is a form builder?
 
@@ -94,7 +94,7 @@ pick: Claritia Growth
 Fillout Free: 0
 Tally Pro: 24
 Zoho Forms Standard: 25
-Claritia Growth: 39
+Claritia Growth: 47
 Cognito Forms Team: 49
 Paperform Pro: 49
 Typeform Business: 91
@@ -148,7 +148,7 @@ This table shows the free plan and the first paid plan. The seats column tells y
 
 | Tool | Best for | Free plan | Paid from, billed yearly | Seats on that plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | 14-day free trial, 250 submissions | $39 a month | Unlimited |
+| [Claritia](/) | Forms that start follow-up emails | 100 submissions a month, 1 person | $47 a month | Unlimited |
 | [Typeform](https://www.typeform.com/) | Polished, branded forms | 10 responses a month | $28 a month | 1 |
 | [Jotform](https://www.jotform.com/) | Huge template choice | 5 forms, 100 submissions a month | $34 a month | 1 |
 | [Fillout](https://www.fillout.com/) | A large free allowance | 1,000 responses a month | $15 a month | Unlimited |
@@ -191,25 +191,26 @@ If you start from your website, Claritia picks up the colors, font and button st
 ### Pros
 
 - **One tool from form to follow-up:** The email starts from the form, and on paid plans the CRM record does too.
-- **Unlimited teammates:** All five bookkeepers could log in on any plan.
+- **Unlimited teammates:** All five bookkeepers could log in on any paid plan.
 
 ### Cons
 
 - **Newer tool:** The established names have larger app marketplaces and communities.
 - **Missing apps:** There's no native mobile app yet, and the Zapier and Make apps aren't available yet.
 - **No built-in meeting booking:** You need a separate scheduling tool.
-- **No lasting free plan:** After the 14-day trial, sending stops until you choose a paid plan. Your forms keep saving answers.
+- **A small free plan:** After the 14-day trial you move to the Free plan, with 1 person, 100 submissions and 500 emails a month. It shows Claritia's badge and doesn't connect to a CRM.
 
 ### Pricing
 
-You pay for the emails you send. Unlimited teammates, forms and social posts are part of each plan:
+You pay for the emails you send. Unlimited forms are part of each plan, and so are unlimited teammates on every paid one:
 
 | Plan | Price a month | Billed yearly | Emails a month | Submissions a month | AI credits a month |
 |---|---|---|---|---|---|
-| Free trial | $0 for 14 days, no card | $0 | 1,000 in total | 250 in total | 100 in total |
-| Growth | $49 | $39 | 10,000 | 2,000 | 1,000 |
-| Pro | $149 | $119 | 50,000 | 10,000 | 5,000 |
-| Scale | $399 | $319 | 200,000 | Unlimited | 15,000 |
+| Free trial of Pro | $0 for 14 days, no card | $0 | 1,000 in total | 250 in total | 100 in total |
+| Free | $0 | $0 | 500 | 100 | 100 |
+| Growth | $59 | $47 | 10,000 | 2,500 | 2,000 |
+| Pro | $199 | $159 | 50,000 | 10,000 | 7,500 |
+| Scale | $499 | $399 | 200,000 | Unlimited | 20,000 |
 
 What each step up adds:
 
@@ -218,7 +219,7 @@ What each step up adds:
 - **Scale** adds Salesforce and your own domain for forms.
 - **Enterprise** has custom prices and volumes, with a named account manager.
 
-If a busy month needs more, 10,000 extra emails cost $10 a month on any paid plan.
+If a busy month needs more, 10,000 extra emails cost $15 on Growth, $10 on Pro and $7 on Scale. You can add up to three of these packs on Growth and five on Pro.
 
 ## 2. Typeform
 
@@ -544,7 +545,7 @@ Google Forms is free with a personal account. For business use, it's included in
 
 Choose by the requirement you can't give up:
 
-- **Forms that start a follow-up:** [Claritia](/). The first email starts from the form, and so does the CRM record.
+- **Forms that start a follow-up:** [Claritia](/). The first email starts from the form, and on paid plans so does the CRM record.
 - **Design, with the budget for it:** [Typeform](https://www.typeform.com/).
 - **Many builders at no cost:** [Fillout](https://www.fillout.com/).
 - **Many responses at no cost:** [Tally](https://tally.so/).
@@ -559,7 +560,7 @@ title: The firm's shortlist
 columns: Plan | Reply to each request | Price a month
 Fillout Free | -Written by hand | $0
 Fillout Starter | ~An email to each person | $15
-Claritia Growth | +A series, with waits and branches | $39
+Claritia Growth | +A series, with waits and branches | $47
 pop: mail | What the extra money buys | Fewer emails to write yourself
 :::
 
@@ -575,7 +576,7 @@ For most small teams, it's Fillout, because its free plan has unlimited seats. I
 
 ### Which form builder has the best free plan?
 
-Tally has the best one for volume, with no submission cap within fair use. Fillout has the best one for teams, with 1,000 responses a month and unlimited seats. Claritia offers a 14-day free trial with 250 submissions and has no lasting free plan.
+Tally has the best one for volume, with no submission cap within fair use. Fillout has the best one for teams, with 1,000 responses a month and unlimited seats. Claritia has a smaller one, for one person and 100 submissions a month, after a 14-day trial with 250.
 
 ### Is Typeform worth the price?
 
@@ -587,7 +588,7 @@ Yes, in some tools. Fillout has scheduling forms, Paperform can take bookings, a
 
 ### Do you pay for every teammate?
 
-It depends on the tool. Fillout, Paperform and Claritia have unlimited users on every plan, and Tally has them from Pro. Typeform and Cognito Forms ask you to move up a plan, and Jotform stays at one user until Enterprise.
+It depends on the tool. Fillout and Paperform have unlimited users on every plan, Claritia has them on every paid plan, and Tally has them from Pro. Typeform and Cognito Forms ask you to move up a plan, and Jotform stays at one user until Enterprise.
 
 ## Get started with Claritia
 

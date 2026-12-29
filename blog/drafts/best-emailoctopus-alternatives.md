@@ -10,7 +10,7 @@ You took on the newsletter because nobody else put their hand up. You found Emai
 
 The trouble is that people started reading it. Now someone wants it on Instagram too. Someone else thinks there should be a website. The treasurer asks how last spring's appeal did, and you go to look, and the report isn't there anymore.
 
-EmailOctopus says on its own homepage that it does email marketing and "nothing else". That's a promise, and it keeps it. So this list is about the "else". Each of the seven tools here adds one thing to what you have, and we'll tell you what that costs and whether it's still something one person can run on a Tuesday evening. Prices were read on December 22, 2026. Claritia is our own product, and it's first for people whose newsletter has turned into five jobs.
+EmailOctopus says on its own homepage that it does email marketing and "nothing else". That's a promise, and it keeps it. So this list is about the "else". Each of the seven tools here adds one thing to what you have, and we'll tell you what that costs and whether it's still something one person can run on a Tuesday evening. Prices were read on December 22, 2026 (ours on December 29). Claritia is our own product, and it's first for people whose newsletter has turned into five jobs.
 
 But look at this next bit before anything else, because you might only need to spend $20.
 
@@ -55,7 +55,7 @@ More, in most cases. EmailOctopus Pro is cheap, and at every size here it beats 
 | Tool, billed monthly | 2,500 people | 5,000 | 10,000 |
 |---|---|---|---|
 | EmailOctopus Pro | $20 | $31.50 | $44.50 |
-| [Claritia](/pricing), four letters a month | $49 | $59 | $79 |
+| [Claritia](/pricing), four letters a month | $59 | $74 | $104 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $33 | $49 | $89 |
 | [Flodesk Email](https://flodesk.com/pricing) | $46 | $46 | $46 |
 | [Sender](https://www.sender.net/pricing/) | $0 | Not shown | Not shown |
@@ -80,23 +80,24 @@ We'll use a community garden as our example. It has 2,900 people on its list, on
 
 She'd type "Get 30 helpers for planting day on April 24". Claritia writes the letter, the posts and the form [together](/platform/campaigns), so all of them agree on what time it starts. She reads them, fixes the bit about the wheelbarrows, and approves. Afterwards she can see which piece brought people in. If the second email got twenty and Facebook got two, that's worth knowing before next year.
 
-If you send one letter a month and that's the lot, stay where you are. You'd be paying $49 for a drawer full of things you don't use.
+If you send one letter a month and that's the lot, stay where you are. You'd be paying $59 for a drawer full of things you don't use.
 
 **Is it still simple?** There's more to it than EmailOctopus. Most of the time, though, you're asking for things in plain sentences and saying yes or no.
 
 **Pros:**
 - Letter, posts and form from one sentence
 - Shows what each piece brought in
-- No limit on contacts, and everyone can have a login
+- No limit on contacts, and everyone can have a login on a paid plan
 
 **Cons:**
-- No free plan after the 14-day trial
+- The Free plan stops at 500 emails a month, too few for a list this size
 - Posts to LinkedIn, Instagram, X and Facebook, and nowhere else
 - Too much for a single monthly letter
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails
-- Extra emails: $10 for 10,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Extra emails on Growth: $15 for 10,000, up to three times
 
 ### 2. MailerLite
 

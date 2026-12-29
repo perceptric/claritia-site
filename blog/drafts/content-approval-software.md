@@ -10,7 +10,7 @@ Four thousand cans arrive on a Thursday, and the badge on them is last season's 
 
 That's the whole problem content approval software is there to solve. It keeps the draft, the yes, and the version the yes was for in the same place, so that nobody has to be a detective on a Thursday.
 
-The tools do it in quite different ways, though, and most of them are good at only half of it. Some are for files, like labels and posters and videos. Some are for things that get sent, like emails and posts. For each of the 6 below we looked at which half it does, what somebody outside your company has to do to say yes, and what's left to look at afterwards. We read their pages on December 22, 2026. One of them, Claritia, is ours. It's for emails and posts, and if you mostly approve artwork you should skip to number 2.
+The tools do it in quite different ways, though, and most of them are good at only half of it. Some are for files, like labels and posters and videos. Some are for things that get sent, like emails and posts. For each of the 6 below we looked at which half it does, what somebody outside your company has to do to say yes, and what's left to look at afterwards. We read their pages on December 22, 2026 (ours on December 29). One of them, Claritia, is ours. It's for emails and posts, and if you mostly approve artwork you should skip to number 2.
 
 ## What Is Content Approval Software?
 
@@ -61,7 +61,7 @@ For the brewery, there are two snags. The club's person would have to sign in to
 **Pros:**
 - What you approve is what gets sent
 - Emails and posts work the same way
-- Unlimited teammates and reviewers in the price
+- Unlimited teammates and reviewers on every paid plan
 
 **Cons:**
 - People outside your company need to sign in
@@ -69,8 +69,8 @@ For the brewery, there are two snags. The club's person would have to sign in to
 - No approval record you can download
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 10,000 emails
-- Pro: $149/month, or $119 billed yearly, 50,000 emails
+- Growth: $59/month, or $47 billed yearly, 10,000 emails
+- Pro: $199/month, or $159 billed yearly, 50,000 emails
 
 ### 2. Ziflow
 
@@ -219,7 +219,7 @@ What each one would do for the brewery and the football club:
 
 | Tool and plan | Covers | How the club says yes | What's kept | A month |
 |---|---|---|---|---|
-| [Claritia](/pricing) Growth | Email and posts | Free sign-in | Comments on each piece | $49 |
+| [Claritia](/pricing) Growth | Email and posts | Free sign-in | Comments on each piece | $59 |
 | Ziflow Free | Label and poster | No license needed | 60 days of history | $0 |
 | Planable Pro | Posts | Free account | 30 days of old versions | $59 |
 | HeyOrca Basic | Posts | From a link | Audit trail, ask which plan | $59 |
@@ -228,7 +228,7 @@ What each one would do for the brewery and the football club:
 
 Not one of them can mark up the can and also send the email. Ours can't either.
 
-We'd tell the brewery to put the label and the poster through Ziflow's free plan, where the club can point at the badge, and do the email and the posts in Claritia. That's $49 a month. If the club won't sign in anywhere, and the brewery already has an email tool it likes, HeyOrca at $59 is the easier life.
+We'd tell the brewery to put the label and the poster through Ziflow's free plan, where the club can point at the badge, and do the email and the posts in Claritia. That's $59 a month. If the club won't sign in anywhere, and the brewery already has an email tool it likes, HeyOrca costs the same and is the easier life.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an email and its posts, and see them wait for you before anything goes out.
 

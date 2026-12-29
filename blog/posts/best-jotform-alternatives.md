@@ -7,7 +7,7 @@ date: 2026-10-27
 updated: 2026-12-26
 ---
 
-The best Jotform alternative for a team is Fillout if you only need forms, or Claritia if each form should also start a follow-up email. Both include unlimited users and unlimited forms on every plan.
+The best Jotform alternative for a team is Fillout if you only need forms, or Claritia if each form should also start a follow-up email. Both include unlimited forms on every plan. Unlimited users come with every Fillout plan and every paid Claritia plan.
 
 Jotform is one of the most complete form builders available, with a huge template library and a widget for almost any field. The trouble starts when you want to share the work, because of two limits:
 
@@ -22,11 +22,11 @@ This guide compares eight alternatives on users, form limits and price, and expl
 
 - A shared Jotform login is the usual workaround for the one-user limit. It hides who changed what, and it breaks when someone leaves.
 - [Fillout](https://www.fillout.com/) solves the user limit at the lowest cost: free up to 1,000 responses a month, then $15 a month billed yearly.
-- [Claritia](/), our own product, adds follow-up emails, with unlimited teammates from $39 a month billed yearly.
+- [Claritia](/), our own product, adds follow-up emails, with unlimited teammates from $47 a month billed yearly.
 - [Cognito Forms](https://www.cognitoforms.com/) is best for orders and quotes. [Formstack](https://www.formstack.com/) is best for formal approvals.
 - Stay with Jotform if one person builds everything and you rely on its widgets.
 
-We checked each company's own page on December 22, 2026. Two exceptions are for Zoho Forms: we read its limits on December 26 and its price in November 2026.
+We checked each company's own page on December 22, 2026, and Claritia's on December 29. Two exceptions are for Zoho Forms: we read its limits on December 26 and its price in November 2026.
 
 ## What is a Jotform alternative?
 
@@ -84,7 +84,7 @@ If you're moving as a team, read the last column first:
 
 | Tool | Best for | Free plan | Paid from | Users included |
 |---|---|---|---|---|
-| [Claritia](/) | Teams whose forms start follow-up | 14-day free trial, 250 submissions | $39 a month, billed yearly | Unlimited on every plan |
+| [Claritia](/) | Teams whose forms start follow-up | 100 submissions a month | $47 a month, billed yearly | 1 on Free, unlimited on paid plans |
 | [Fillout](https://www.fillout.com/) | Large teams on a budget | 1,000 responses a month | $15 a month, billed yearly | Unlimited on every plan |
 | [Typeform](https://www.typeform.com/) | Polished one-question forms | 10 responses a month | $28 a month, billed yearly | 1 on Basic, 3 on Plus, 5 on Business |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited on every plan |
@@ -101,7 +101,7 @@ unit: $
 pick: Claritia Growth
 Fillout Starter: 15
 Tally Pro: 24
-Claritia Growth: 39
+Claritia Growth: 47
 Paperform Pro: 49
 Cognito Forms Team: 49
 Typeform Business: 91
@@ -111,7 +111,7 @@ Fillout is the cheapest, and its free plan also has unlimited seats. Zoho Forms 
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform where every form can start an email workflow, alongside social posts and campaigns. We make it. It suits teams whose forms bring in customers, and the price follows the emails you send, so a fourth teammate or a fortieth form costs nothing extra.
+[Claritia](/) is an agentic marketing platform where every form can start an email workflow, alongside social posts and campaigns. We make it. It suits teams whose forms bring in customers, and the price follows the emails you send, so on a paid plan a fourth teammate or a fortieth form costs nothing extra.
 
 Party bookings are the gym's most valuable form, and many parents plan on weekends when nobody is at the desk. A follow-up email covers the wait:
 
@@ -128,7 +128,7 @@ Moving a form from Jotform takes three steps:
 2. Check the questions, and the follow-up email Claritia drafts.
 3. Approve the email. Nothing is sent before you do.
 
-Each lead can go to your CRM as well, and from Growth you can write the follow-up in your own words.
+From Growth, each lead can go to your CRM as well, and you can write the follow-up in your own words.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -138,21 +138,22 @@ Forms can also calculate a price and take a deposit, which starts on Growth. Thi
 
 ### Key features
 
-- **Unlimited forms and teammates:** on every plan, the free trial included.
-- **Logic, calculations and file uploads:** also on every plan.
+- **Unlimited forms:** on every plan, the Free one included.
+- **Unlimited teammates:** on every paid plan and in the trial.
+- **Logic, calculations and file uploads:** on every plan.
 - **Payments and e-signatures:** from Growth, so the waiver needs a paid plan.
 - **Templates and styles:** 1,000 templates and 108 form styles to replace your Jotform layouts.
 - **Follow-up after submit:** an email workflow can wait, then send different emails for different answers.
 
 ### Pros
 
-- **No price per person:** everyone who runs a form can have a login.
+- **No price per person:** everyone who runs a form can have a login on a paid plan.
 - **No form cap:** last year's camp form can stay next to this year's.
 - **Form and follow-up together:** a new inquiry gets a reply without extra software.
 
 ### Cons
 
-- **No lasting free plan:** the trial ends after 14 days.
+- **A small free plan:** it's for one person, with 100 submissions a month and a Claritia badge on your forms.
 - **Fewer connections than Jotform:** the app marketplace is smaller, and Zapier and Make apps aren't out yet.
 - **No mobile app:** you use the browser on your phone.
 - **No built-in meeting booking:** you link to your own scheduling tool from the thank-you screen.
@@ -161,13 +162,14 @@ Forms can also calculate a price and take a deposit, which starts on Growth. Thi
 
 Plans differ mainly in how many emails you can send each month:
 
-- **Free trial:** 14 days, no card. It covers 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth:** $39 a month billed yearly, or $49 monthly. You get 10,000 emails, 2,000 submissions, 1,000 AI credits and connections to HubSpot and other CRMs.
-- **Pro:** $119 a month billed yearly, or $149 monthly. You get 50,000 emails, 10,000 submissions, 5,000 AI credits and partial answers.
-- **Scale:** $319 a month billed yearly, or $399 monthly. You get 200,000 emails, 15,000 AI credits, unlimited submissions, Salesforce and your own domain for forms.
+- **Free trial:** 14 days of Pro, no card. It covers 1,000 emails, 250 form submissions and 100 AI credits.
+- **Free:** $0 for one person. You get 500 emails, 100 submissions and 100 AI credits a month.
+- **Growth:** $47 a month billed yearly, or $59 monthly. You get 10,000 emails, 2,500 submissions, 2,000 AI credits and connections to HubSpot and other CRMs.
+- **Pro:** $159 a month billed yearly, or $199 monthly. You get 50,000 emails, 10,000 submissions, 7,500 AI credits and partial answers.
+- **Scale:** $399 a month billed yearly, or $499 monthly. You get 200,000 emails, 20,000 AI credits, unlimited submissions, Salesforce and your own domain for forms.
 - **Enterprise:** a custom plan with a named account manager.
 
-Paid plans can add emails when needed, at $10 a month for 10,000.
+Paid plans can add emails when needed. On Growth, 10,000 more cost $15 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and give everyone on your team a login from day one.
 
@@ -466,7 +468,7 @@ Choose for the forms you make most often:
 - **Orders, rentals or quotes:** [Cognito Forms](https://www.cognitoforms.com/).
 - **Forms that feed Zoho:** [Zoho Forms](https://www.zoho.com/forms/).
 
-The gym should compare two tools. Fillout Starter runs all six forms with four logins for $15 a month. Claritia Growth costs $39 and is worth the difference if party inquiries bring in much of the revenue and replies are slow today.
+The gym should compare two tools. Fillout Starter runs all six forms with four logins for $15 a month. Claritia Growth costs $47 and is worth the difference if party inquiries bring in much of the revenue and replies are slow today.
 
 Staying with Jotform makes sense when one person builds everything, 25 forms is enough, and you use its special widgets often. Nonprofits and schools also get 50% off Bronze, Silver and Gold.
 
@@ -506,7 +508,7 @@ Pick a matching template or describe the form in one sentence, then adjust the q
 
 ## Get started with Claritia
 
-Your team needs a login for each person who runs a form, and room for every form you still use. Claritia includes both on every plan.
+Your team needs a login for each person who runs a form, and room for every form you still use. Claritia includes both on every paid plan.
 
 Begin with one form that brings in customers:
 

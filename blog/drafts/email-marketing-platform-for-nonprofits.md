@@ -12,7 +12,7 @@ It's there for a simple reason. The plan has one login and there are ten volunte
 
 That's also why comparing platforms by their nonprofit discount goes wrong so often. The committee sees "50% off", someone does the sum for one person, and it passes. Then the second volunteer asks for an account. On one platform below, going from one login to ten takes the monthly bill from $63.75 to $297.50, and that's after the discount.
 
-So we've done this list for ten people. Our example is a group that cleans up a river: 5,000 people on its list, one paid coordinator, nine volunteers who help with whatever needs helping. For each of the 8 platforms you'll see what the group would pay with one login and with all ten. The prices were read on December 22, 2026. We make the first one, Claritia. It doesn't have a published nonprofit discount, and for a simple newsletter you should take number 2.
+So we've done this list for ten people. Our example is a group that cleans up a river: 5,000 people on its list, one paid coordinator, nine volunteers who help with whatever needs helping. For each of the 8 platforms you'll see what the group would pay with one login and with all ten. All the prices are from December 22, 2026, apart from ours, read on December 29. We make the first one, Claritia. It doesn't have a published nonprofit discount, and for a simple newsletter you should take number 2.
 
 ## What Is an Email Marketing Platform for Nonprofits?
 
@@ -60,7 +60,7 @@ A platform fixes the first two by itself. The third it only makes easier.
 
 [Claritia](/solutions/nonprofits) is an AI marketing platform for email, social posts and forms, and it's our own product. The river group types "clean-up on Saturday, June 12, we need 40 people and somebody with a van." Claritia drafts a sign-up form, the invitation, a reminder, a few posts and the thank-you for Monday. Things that don't happen on a computer, like borrowing the gloves, can go on the same task list with a name next to them.
 
-All ten people get their own login, on every plan. And nothing is sent until an owner approves it. For a group with volunteers those two belong together. Somebody can write their first email on their first evening, and 5,000 people won't receive it by accident.
+All ten people get their own login, on every paid plan. And nothing is sent until an owner approves it. For a group with volunteers those two belong together. Somebody can write their first email on their first evening, and 5,000 people won't receive it by accident.
 
 Here's the honest part. We don't publish a nonprofit discount. You can write and ask us, but we won't promise you one here. And if what you send is a newsletter once a month, all of this is far more than you need.
 
@@ -72,14 +72,15 @@ Here's the honest part. We don't publish a nonprofit discount. You can write and
 
 **Cons:**
 - No published nonprofit discount
-- No free plan after the 14-day trial
+- The Free plan is one login and 500 emails a month
 - Not a donor database
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails
-- 5,000 people, once a week: $59/month
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- 5,000 people, once a week: $74/month
 
-**The river group pays:** $59, with one login or ten
+**The river group pays:** $74, with one login or ten
 
 ### 2. EmailOctopus
 
@@ -294,12 +295,12 @@ The river group again: 5,000 people, the cheapest paid plan that fits, after eac
 | [GetResponse](https://www.getresponse.com/pricing) | 50% | $27 | Ask |
 | [MailerLite](https://www.mailerlite.com/pricing) | 30% | $34.30 | $48.30 |
 | [Moosend](https://moosend.com/pricing/) | 25% | $36 | Ask |
-| [Claritia](/pricing) | None published | $59 | $59 |
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) | 15% | $63.75 | $63.75 |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) | 15% | $63.75 | $297.50 |
+| [Claritia](/pricing) | None published | $74 | $74 |
 | [HubSpot](https://www.hubspot.com/nonprofits) | 40% | Ask | Ask |
 
-Claritia's price is for four emails a month to everybody. With two, it's $49.
+Claritia's price is for four emails a month to everybody. With two, it's $59.
 
 Look at the first two rows. The tool with 50% off costs more than the tool with 20% off. Then look at Campaign Monitor and Mailchimp. With one login they're the same price to the cent, and with ten they're $233.75 apart. A committee that only looked at the third column would never have known.
 

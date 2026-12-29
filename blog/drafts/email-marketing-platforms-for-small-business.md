@@ -12,7 +12,7 @@ You pick a plan because it's $33 and that seems fine. Then you put a little sign
 
 So we looked at both prices. Our example is an ice cream shop with four people behind the counter. It has 2,500 names on its list this June and expects 5,000 by next June, and everybody hears from it once a week. For each of the 9 platforms, you'll see what the shop pays now and what it'll pay then.
 
-The prices come from each company's own page, and we read them on December 22, 2026. Claritia is our product. It's first for owners who also have to do the social posts, and it's a waste of money for a list of 300.
+The prices come from each company's own page, and we read them on December 22, 2026, and our own on December 29. Claritia is our product. It's first for owners who also have to do the social posts, and paying for it is a waste of money with a list of 300.
 
 ## What Is an Email Marketing Platform?
 
@@ -61,26 +61,27 @@ You'll have to write the emails, or at least know what they should say. No platf
 
 When the ice cream shop opens for the season, the email is the easy bit. There's also a post for Instagram, another for Facebook, and a form for people who want the cart at a wedding. In three tools, that's the same news typed three times by somebody who has been on their feet since nine. In Claritia the owner types "we open May 1, and we're taking bookings for the cart." All of it comes back as drafts on one calendar. She fixes what doesn't sound like her and approves it from the back room.
 
-It charges for the emails you send, so new names on the list don't cost anything by themselves. All four people can log in.
+It charges for the emails you send, so new names on the list don't cost anything by themselves. All four people can log in on a paid plan.
 
-The first price is the problem. With 300 people and a newsletter once a month, you'd be paying $49 for something the third tool on this list does for free. Start there. Come back when the posts and the forms are what's eating your evenings.
+The first price is the problem. Our Free plan stops at 500 emails a month and one login. With 300 people, a second newsletter that month would already mean paying $59 for something the third tool on this list does for free. Start there. Come back when the posts and the forms are what's eating your evenings.
 
 **Pros:**
 - The email, the posts and the form from one sentence
-- No limit on contacts or logins
-- When the list doubles, the bill goes up $10
+- No limit on contacts, or on logins on a paid plan
+- When the list doubles, the bill goes up $15
 - Nothing goes out until you approve it
 
 **Cons:**
 - Hard to justify for a short list and one newsletter
-- Only a 14-day trial, no free plan
+- A small free plan, with 500 emails a month and one login
 - Posts to Instagram, Facebook, LinkedIn and X, so not TikTok
 
 **Pricing:**
-- Growth: $49/month with 10,000 emails, or $39 if you pay for the year
-- Another 10,000 emails: $10/month
+- Free: 500 emails a month, 1 person
+- Growth: $59/month with 10,000 emails, or $47 if you pay for the year
+- Another 10,000 emails: $15/month, up to three times
 
-**The ice cream shop pays:** $49 now, $59 next June
+**The ice cream shop pays:** $59 now, $74 next June
 
 ### 2. MailerLite
 
@@ -319,13 +320,13 @@ The ice cream shop, one email a week to everybody. We've added 500 people as wel
 | [Flodesk Email](https://flodesk.com/pricing) | $46 | $46 | $46 | $0 | 1 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $12 | $33 | $49 | $16 | 3 |
 | [GetResponse Starter](https://www.getresponse.com/pricing) | $19 | $29 | $54 | $25 | Not stated |
-| [Claritia Growth](/pricing) | $49 | $49 | $59 | $10 | Unlimited |
+| [Claritia Growth](/pricing) | $59 | $59 | $74 | $15 | Unlimited |
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $20 | $60 | $100 | $40 | 5 |
 | [Brevo Standard](https://www.brevo.com/pricing/) | $18 | Ask | Ask | Ask | Not stated |
 
 GetResponse starts at 1,000 people, so that's the price in its first column.
 
-Read down the first column and then the third. With 500 people, ours is the most expensive one here and you shouldn't buy it. With 5,000 it's in the middle. Flodesk makes the same trip. Whatever you choose, choose it from the column you're heading for.
+Read down the first column and then the third. With 500 people, ours is the most expensive one here and you shouldn't buy it. With 5,000 only Mailchimp costs more, of the prices we could read. Flodesk goes from second dearest to the middle. Whatever you choose, choose it from the column you're heading for.
 
 ## How to Choose
 
@@ -334,9 +335,9 @@ The ice cream shop could do this on the back of an order pad:
 1. **How long will the list be next year?** It gained 2,400 people in the last twelve months, so call it 4,900.
 2. **How many emails is that?** Four a month to 4,900 people is 19,600. You need this one for the tools that charge by email.
 3. **Who needs to get in?** All four of them. That crosses out MailerLite Comfort and Flodesk.
-4. **What's left?** The three cheapest that say they have room for four are Zoho Campaigns at $31, EmailOctopus at $31.50 and Claritia at $59.
+4. **What's left?** The three cheapest that say they have room for four are Zoho Campaigns at $31, EmailOctopus at $31.50 and Claritia at $74.
 
-If the shop only wants to send email, it should take one of the first two and spend the other $28 on sprinkles. If somebody is also doing the posts and the wedding cart form every week, and doing them late at night, then the $28 is buying back those nights.
+If the shop only wants to send email, it should take one of the first two and spend the other $43 on sprinkles. If somebody is also doing the posts and the wedding cart form every week, and doing them late at night, then the $43 is buying back those nights.
 
 When you're down to two, make the same email in both and send it to yourself. You'll know which one you'd rather open on a Monday morning. Look for the export button while you're in there. And pay monthly at first, because a yearly discount on a tool you've stopped using isn't a discount.
 
@@ -360,7 +361,7 @@ On the platforms above, between $31 and $100 a month. Shopify stores get away wi
 
 ### Does the price go up by itself when my list grows?
 
-Usually. MailerLite and EmailOctopus move you to the next size, and Mailchimp adds a charge for the extra people. Claritia doesn't count people. If you need more than 10,000 emails a month, you add 10,000 for $10.
+Usually. MailerLite and EmailOctopus move you to the next size, and Mailchimp adds a charge for the extra people. Claritia doesn't count people. If you need more than 10,000 emails a month, you add 10,000 for $15 on our Growth plan, up to three times.
 
 ### What should I send first?
 

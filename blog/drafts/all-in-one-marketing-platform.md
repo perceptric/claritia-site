@@ -12,7 +12,7 @@ The theater has three people in the office. One of them fixes the email. Another
 
 That's the case for an all-in-one marketing platform. The date lives in one place, or at least you can see all the places from one screen.
 
-It's also a label that companies use very freely. Of the 9 platforms here, five don't mention social media posts anywhere on their pricing pages. One is really three apps, and another charges for every text. So before the list, there's a table of what each one has in the box. All prices are from December 22, 2026, when we read the nine pricing pages. Claritia is our own, and it has no CRM, so if your business runs on sales calls, look at HubSpot or HighLevel first.
+It's also a label that companies use very freely. Of the 9 platforms here, five don't mention social media posts anywhere on their pricing pages. One is really three apps, and another charges for every text. So before the list, there's a table of what each one has in the box. All prices are from December 22, 2026, when we read the pricing pages, except ours, which are from December 29. Claritia is our own, and it has no CRM, so if your business runs on sales calls, look at HubSpot or HighLevel first.
 
 ## What Is an All-in-One Marketing Platform?
 
@@ -65,20 +65,21 @@ It posts to Instagram, Facebook, LinkedIn and X. If your audience is on TikTok, 
 
 **Pros:**
 - Emails, posts, form and page planned together
-- The whole team can log in
+- The whole team can log in on any paid plan
 - You pay for emails sent, with no contact limit
 
 **Cons:**
 - No CRM
 - No TikTok, YouTube, Pinterest or Threads
-- No free plan after the 14-day trial
+- The Free plan stops at one person and 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails, 5 social accounts
-- Pro: $149/month, 50,000 emails, 15 social accounts
-- Another 10,000 emails: $10/month
+- Free: $0, 500 emails, 1 social account
+- Growth: $59/month, 10,000 emails, 5 social accounts
+- Pro: $199/month, 50,000 emails, 15 social accounts
+- Another 10,000 emails: $15/month on Growth
 
-**The theater pays:** $59 a month (Growth and one extra pack of emails)
+**The theater pays:** $74 a month (Growth and one extra pack of emails)
 
 ### 2. Zoho
 
@@ -317,7 +318,7 @@ We're selling one of the platforms, so here's the other side of the sum. The the
 | A customer list | [Zoho CRM](https://www.zoho.com/crm/zohocrm-pricing.html), free | Zoho CRM, free |
 | **A month** | **$55.50** | **$97** |
 
-The cheap set beats Claritia by $3.50. If one person does all the posting, and they don't mind four tabs, buy that and spend the difference on a coffee. Once all three want to log in, the separate tools cost $38 more than we do.
+The cheap set beats Claritia by $18.50. If one person does all the posting, and they don't mind four tabs, buy that and keep the difference. Once all three want to log in, the separate tools cost $23 more than we do.
 
 What isn't in the table is Friday. Someone has to carry the date, the price and the two lines about the play from one tool to the next, every time, and then carry them again when something changes. If that's two hours a month and an hour of your time is worth $25, that's another $50.
 
@@ -347,11 +348,11 @@ For emails, social posts and forms, we'd say Claritia, and we make it. For cours
 
 ### Is an all-in-one platform cheaper than separate tools?
 
-It comes out close. In our example it was $59 against $55.50, or against $97 once everybody needed a login. The bigger saving is not typing the same thing four times.
+Not for one person. In our example it was $74 against $55.50 for the separate tools. Once everybody needed a login, those came to $97 and the platform was cheaper. The bigger saving is not typing the same thing four times.
 
 ### Is there a free all-in-one marketing platform?
 
-systeme.io has the best one, with 2,000 contacts and unlimited emails. HubSpot is free for two people, and Brevo has a free plan as well. Claritia has a 14-day trial and no free plan.
+systeme.io has the best one, with 2,000 contacts and unlimited emails. HubSpot is free for two people, and Brevo has a free plan as well. Claritia's is smaller, for one person with 500 emails a month and one social account.
 
 ### What happens to my contacts if I leave?
 

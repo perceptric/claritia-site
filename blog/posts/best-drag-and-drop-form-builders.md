@@ -23,7 +23,7 @@ This guide explains how to test an editor, then compares eight of them by how th
 - Top picks: [Claritia](/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [WPForms](https://wpforms.com/), [Zoho Forms](https://www.zoho.com/forms/), [Formstack](https://www.formstack.com/), [Cognito Forms](https://www.cognitoforms.com/) and [Google Forms](https://www.google.com/forms/about/).
 - [Claritia](/) suits you if describing a form sounds easier than dragging fields, and each answer should start a follow-up email.
 
-Prices come from each company's own pricing page, read on December 22, 2026. The Zoho Forms prices are older, from November 2026.
+Prices come from each company's own pricing page, read on December 22, 2026, or December 29 for Claritia. The Zoho Forms prices are older, from November 2026.
 
 ## What is a drag and drop form builder?
 
@@ -169,7 +169,7 @@ The last column shows how you spend your time in each editor:
 
 | Tool | Best for | Free plan | Paid from | Editor style |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | 14-day free trial, 250 submissions | $39 a month, billed yearly | Describe it to Claritia, then edit by hand or by asking |
+| [Claritia](/) | Forms that start follow-up | 100 submissions a month | $47 a month, billed yearly | Describe it to Claritia, then edit by hand or by asking |
 | [Jotform](https://www.jotform.com/) | A template for every need | 5 forms, 100 submissions a month | $34 a month, billed yearly | Drag and drop with widgets |
 | [Fillout](https://www.fillout.com/) | A big free allowance | 1,000 responses a month | $15 a month, billed yearly | Drag and drop or AI |
 | [WPForms](https://wpforms.com/) | WordPress sites | WPForms Lite | $99 a year, or $49.50 for the first | Drag and drop inside WordPress |
@@ -197,7 +197,7 @@ button: See the full packing list
 pop: shield | No health details here | Those stay with the camp office
 :::
 
-Email campaigns and social posts are on the same plan, and each lead can go to your CRM.
+Email campaigns and social posts are on the same plan, and each lead can go to your CRM on a paid one.
 
 ### Key features
 
@@ -214,7 +214,7 @@ Putting the form on a website takes one copy and paste. This is the Share panel,
 
 - **A fast first draft:** you edit a complete form instead of filling a blank page.
 - **Logic without an upgrade:** rules and calculations also work in the trial.
-- **The whole team can join:** teammates are free and unlimited.
+- **The whole team can join:** teammates are free and unlimited on paid plans.
 
 ### Cons
 
@@ -224,15 +224,16 @@ Putting the form on a website takes one copy and paste. This is the Share panel,
 
 ### Pricing
 
-After a 14-day trial without a card, the plan you need depends on how many emails you send.
+You can try Pro for 14 days without a card. After that, the plan you need depends on how many emails you send.
 
 - **Free trial:** $0, with 1,000 emails, 250 form submissions and 100 AI credits.
-- **Growth:** $49 a month, or $39 billed yearly. It includes 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus e-signatures, Stripe payments, HubSpot and other CRMs.
-- **Pro:** $149 a month, or $119 billed yearly. It raises the limits to 50,000 emails, 10,000 submissions and 5,000 AI credits, and adds partial answers and follow-ups from your own domain.
-- **Scale:** $399 a month, or $319 billed yearly. It has 200,000 emails, 15,000 AI credits and unlimited submissions, plus Salesforce and your own domain for forms.
+- **Free:** $0 for one person. It includes 500 emails, 100 submissions and 100 AI credits a month, with unlimited forms and a Claritia badge on them.
+- **Growth:** $59 a month, or $47 billed yearly. It includes 10,000 emails, 2,500 submissions and 2,000 AI credits a month, plus e-signatures, Stripe payments, HubSpot and other CRMs.
+- **Pro:** $199 a month, or $159 billed yearly. It raises the limits to 50,000 emails, 10,000 submissions and 7,500 AI credits, and adds partial answers and follow-ups from your own domain.
+- **Scale:** $499 a month, or $399 billed yearly. It has 200,000 emails, 20,000 AI credits and unlimited submissions, plus Salesforce and your own domain for forms.
 - **Enterprise:** custom volume and a named account manager.
 
-Extra emails start at $10 a month for a pack of 10,000. The camp could build both pages in the trial, and it would need Growth for the signed permission and the deposit.
+On Growth, 10,000 extra emails cost $15 a month. The camp could build both pages in the trial, and it would need Growth for the signed permission and the deposit.
 
 ## 2. Jotform
 
@@ -569,11 +570,11 @@ Fillout | Starter | $180
 WPForms | Pro | $199.50
 Cognito Forms | Pro | $228
 Jotform | Silver | $468
-Claritia | Growth | $468
+Claritia | Growth | $564
 pop: grid | Repeating sections decide it | Families pay for all children at once
 :::
 
-Fillout costs the least, and WPForms rises to $399 in its second year. Cognito Forms is the better first try for $48 more, because its repeating sections let a family pay for every child in one form. Claritia earns its higher price only if the camp also wants its emails and social posts in the same place.
+Fillout costs the least, and WPForms rises to $399 in its second year. Cognito Forms is the better first try for $48 more, because its repeating sections let a family pay for every child in one form. Claritia costs the most of the five, and it earns that only if the camp also wants its emails and social posts in the same place.
 
 Whichever two you prefer, build the same form in both. Keep the one you finish faster without looking for help.
 
@@ -585,7 +586,7 @@ Google Forms and Jotform are both easy to learn for a simple form. To skip dragg
 
 ### Is there a free drag and drop form builder?
 
-Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms have free plans, and WPForms has a free Lite version. Claritia has a 14-day trial with 250 submissions. Our comparison of [free form builders](/blog/best-free-form-builder) shows what each free plan includes.
+Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms have free plans, and WPForms has a free Lite version. Claritia's Free plan has unlimited forms and 100 submissions a month. Our comparison of [free form builders](/blog/best-free-form-builder) shows what each free plan includes.
 
 ### Can I add a drag and drop form to my website?
 

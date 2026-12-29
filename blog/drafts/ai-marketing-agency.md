@@ -95,7 +95,7 @@ One answer can outweigh the total, however. If your budget is under $300 a month
 
 Businesses that depend on ads or search have the strongest case for an agency, because being found by strangers takes skills that are slow to learn. Businesses with a loyal list often don't need one, because the people they want to reach already know them. Many fall in between.
 
-The three examples below show what each situation costs. The companies and the agency quotes are illustrative. Only [Claritia's prices](/pricing) are real, read on December 22, 2026. Agency fees vary widely by country, skill and scope, so replace our figures with the quotes you receive.
+The three examples below show what each situation costs. The companies and the agency quotes are illustrative. Only [Claritia's prices](/pricing) are real, read on December 29, 2026. Agency fees vary widely by country, skill and scope, so replace our figures with the quotes you receive.
 
 This is where each business lands on the quiz:
 
@@ -144,9 +144,9 @@ button: See what to send
 
 A tool can draft that email from one sentence, and someone at the firm can check it. When people work out what this costs, they usually look at the subscription. But the person who checks the drafts is paid too, so a fair comparison includes their time. A year would cost the firm:
 
-- Claritia Growth, billed monthly: 12 × $49 = **$588**
+- Claritia Growth, billed monthly: 12 × $59 = **$708**
 - Three hours a month of someone's time at $80 an hour: 12 × $240 = **$2,880**
-- Total: **$3,468**
+- Total: **$3,588**
 
 The subscription turns out to be the smaller part:
 
@@ -154,7 +154,7 @@ The subscription turns out to be the smaller part:
 title: What a year with a tool costs the accounting firm
 unit: $
 pick: Subscription
-Subscription: 588
+Subscription: 708
 Staff hours: 2,880
 :::
 
@@ -169,14 +169,14 @@ If the store hired an agency for the whole year, it would pay expert rates for t
 :::board
 title: The store's year, split in two
 columns: Work | Who does it | Cost a year
-Weekly emails and posts | In-house, with a tool | $1,428
+Weekly emails and posts | In-house, with a tool | $2,868
 Spring launch | Agency | $4,500
 Second launch | Agency | $4,500
-Total before ads | | $10,428
+Total before ads | | $11,868
 pop: users | Specialists for two launches | The team keeps the weekly work
 :::
 
-The tool cost is 12 × $119, which is Claritia with enough emails to write to all 22,000 subscribers four times a month.
+The tool cost is 12 × $239, which is Claritia Pro with enough extra emails to write to all 22,000 subscribers four times a month.
 
 Apart from the cost, this split has two advantages. The weekly emails keep the store's own voice, because the people who write them talk to customers every day. The team also sees what good agency work looks like on a project with a clear end, before they consider a longer contract.
 

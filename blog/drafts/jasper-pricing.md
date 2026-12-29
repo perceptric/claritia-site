@@ -165,18 +165,18 @@ So before you decide, look at how the writing is spread across your team. If one
 
 [Claritia AI](/platform/ai) is our own product, and it does a different job. Jasper writes copy and makes images. Claritia writes a campaign, then sends the emails and publishes the posts after an owner has approved them. So we can't say that one is simply cheaper than the other for the same work. What we can compare is how each bill changes when your team grows.
 
-In the chart, Jasper is shown as one Pro account for each person, using the prices from December 22, 2026. Claritia is the Growth plan, which includes 10,000 emails a month, 5 social accounts and 1,000 AI credits. Both are billed monthly:
+In the chart, Jasper is shown as one Pro account for each person, using the prices from December 22, 2026. Claritia is the Growth plan, which includes 10,000 emails a month, 5 social accounts and 2,000 AI credits. Both are billed monthly:
 
 :::chart
 title: Monthly bill as the team grows
 unit: $
 series: Jasper Pro, one account each | Claritia
-1 person: 69 | 49
-3 people: 207 | 49
-10 people: 690 | 49
+1 person: 69 | 59
+3 people: 207 | 59
+10 people: 690 | 59
 :::
 
-Claritia's bars stay level because teammates are free on every plan. Its price goes up with something else, which is the number of emails you send. If the ten people wrote to a list of 10,000 four times a month, they would send 40,000 emails. Growth covers the first 10,000, and extra emails cost $10 for each 10,000, so the bill would be $79. If you pay for a year, Growth itself is $39 a month before any extras.
+Claritia's bars stay level because teammates are free on every paid plan. Its price goes up with something else, which is the number of emails you send. If the ten people wrote to a list of 10,000 four times a month, they would send 40,000 emails. Growth covers the first 10,000, and extra emails cost $15 for each 10,000, so the bill would be $104. If you pay for a year, Growth itself is $47 a month before any extras.
 
 Because everyone can have a login, the work can be divided inside the tool. Each task shows who it belongs to and whether it's finished:
 

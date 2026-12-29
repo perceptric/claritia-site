@@ -259,11 +259,11 @@ Only count the people you're allowed to write to. The Larch has had 4,200 guests
 
 | | [MailerLite](https://www.mailerlite.com/pricing) Comfort | [Claritia](/pricing) Growth |
 |---|---|---|
-| 2,600 people | $49 a month | $49 a month |
+| 2,600 people | $49 a month | $59 a month |
 | You're paying for | People, up to 5,000 at this price | Emails, up to 10,000 a month |
 | Posts for Instagram and Facebook | Not mentioned on its pricing page | Yes, and LinkedIn and X |
 
-So at this size it's a tie. If you were just under 2,500 people, MailerLite would be $33. If you've got a guesthouse with 200 names, it's free, up to 250. If you only want to send the letter, choose whichever editor you like better.
+So at this size MailerLite is $10 a month cheaper. If you were just under 2,500 people, MailerLite would be $33. If you've got a guesthouse with 200 names, it's free, up to 250. If you only want to send the letter, choose MailerLite.
 
 ### Where Claritia helps, and where it doesn't
 

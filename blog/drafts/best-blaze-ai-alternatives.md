@@ -10,7 +10,7 @@ Blaze calls its customers "teams of one," and if you're one of them you know wha
 
 An AI that keeps the calendar full while you do your real job sounds great, and Blaze does a decent version of it. So why look further? Usually it's one of three things. The free plan doesn't write anything, so you're at $49 before you find out if you like it. The pricing page doesn't mention email, and email is where your regulars are. Or it just does more, or less, than you need.
 
-We read the pricing pages of Blaze and seven others on December 22, 2026. Claritia AI is ours. It comes first for people who have a list of past customers and never write to them. If all you want is posts, you can get that for less than we charge, and we'll point you to it.
+We read the pricing pages of Blaze and seven others on December 22, 2026. Claritia AI is ours, and its prices are from December 29. It comes first for people who have a list of past customers and never write to them. If all you want is posts, you can get that for less than we charge, and we'll point you to it.
 
 ## How Much Do You Want to Hand Over?
 
@@ -66,12 +66,12 @@ Blaze goes to a lot more places. It lists 19 platforms and we have four: LinkedI
 **Cons:**
 - Four networks, so no TikTok
 - No website pages
-- After the 14-day trial there's no free plan
+- A small Free plan: 500 emails, 100 AI credits and 1 social account
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, with 10,000 emails and 5 social accounts
-- Pro: $149/month, 15 social accounts
-- Scale: $399/month, 50 social accounts
+- Growth: $59/month, or $47 billed yearly, with 10,000 emails and 5 social accounts
+- Pro: $199/month, 15 social accounts
+- Scale: $499/month, 50 social accounts
 
 ### 2. SocialBee
 
@@ -237,7 +237,7 @@ For one person with five social accounts, paying by the month.
 | Tool | Price a month | Writes the posts? | Emails your customers? |
 |---|---|---|---|
 | Blaze Creator | $49 | Yes | Not mentioned |
-| [Claritia AI](/) | $49 | Yes | Yes |
+| [Claritia AI](/) | $59 | Yes | Yes |
 | SocialBee | $29 | Yes | Not mentioned |
 | Metricool | Free, or $25 | Helps you | Not mentioned |
 | Ocoya | $29 | Yes | Not clear |
@@ -245,7 +245,7 @@ For one person with five social accounts, paying by the month.
 | Okara | $129 or $249 | Yes | Not mentioned |
 | Marblism | $44 | Yes | Cold emails and replies |
 
-If you only care about posts, you can stop at $29. If you've already got an email tool you like, the same goes. We're only worth $49 to you if both columns on the right matter.
+If you only care about posts, you can stop at $29. If you've already got an email tool you like, the same goes. We cost $10 more than Blaze, and we're only worth $59 to you if both columns on the right matter.
 
 ## When Blaze Is the Right Choice
 
@@ -269,7 +269,7 @@ And take the before photo. You always forget the before photo.
 
 ### Is there a free alternative to Blaze?
 
-Metricool. You get one brand and 20 posts a month, with no end date. Blaze has a free plan as well, but it won't write for you. It publishes up to ten posts a month that you made with another AI tool.
+Metricool. You get one brand and 20 posts a month, with no end date. Blaze has a free plan as well, but it won't write for you. It publishes up to ten posts a month that you made with another AI tool. Claritia's Free plan does write, with 100 AI credits, one social account and 500 emails a month.
 
 ### Does Blaze AI send emails?
 

@@ -137,10 +137,10 @@ Look again at the "Growing" and "Taking off" stages in the first table. Between 
 
 It charges by emails sent, and app emails and newsletters count toward the same total. For the café startup, with four newsletters a month, that works out as follows:
 
-- **Growing:** 4,000 people get 16,000 newsletter emails, and the app sends 20,000. The total is 36,000 emails, which costs **$79** a month. That's $19 more than Resend.
-- **Taking off:** 10,000 people get 40,000 newsletter emails, and the app sends 70,000. The total is 110,000 emails, which costs **$119** a month. That's $4 more than Resend, with social posts and forms included.
+- **Growing:** 4,000 people get 16,000 newsletter emails, and the app sends 20,000. The total is 36,000 emails, which costs **$104** a month. That's $44 more than Resend.
+- **Taking off:** 10,000 people get 40,000 newsletter emails, and the app sends 70,000. The total is 110,000 emails, which needs our Scale plan at **$499** a month. That's $384 more than Resend, so at this stage Resend is much the better deal, even though Claritia includes social posts and forms.
 
-At the waitlist stage, Claritia costs $49 and Resend is free. If you're watching every dollar, start with Resend and look at Claritia again when you have more to send. You can also see how it [compares with Mailchimp](/compare/mailchimp) in detail.
+At the waitlist stage, Claritia costs $59 and Resend is free. We have a Free plan too, but it stops at 500 emails a month, and the waitlist needs 600. If you're watching every dollar, start with Resend and look at Claritia again when the marketing takes more time than you have. You can also see how it [compares with Mailchimp](/compare/mailchimp) in detail.
 
 ## FAQs about Resend vs Mailchimp
 

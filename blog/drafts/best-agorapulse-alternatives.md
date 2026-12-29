@@ -12,7 +12,7 @@ That's when a shared inbox earns its money, and Agorapulse has a good one. Nobod
 
 So this list is about inboxes. Every tool on it has one, and we've noted what lands in it, because "shared inbox" turns out to mean quite different things. Some collect only comments. Some leave out private messages until a higher plan. You don't want to find that out on the morning of a storm.
 
-The prices here are from December 22, 2026, straight off each company's site. Claritia is ours, and it's first for teams whose inbox is mostly comments. It doesn't collect private messages at all, so if that's where your customers are, start at number 2.
+The prices here are from December 22, 2026 (December 29 for ours), straight off each company's site. Claritia is ours, and it's first for teams whose inbox is mostly comments. It doesn't collect private messages at all, so if that's where your customers are, start at number 2.
 
 ## What Is an Agorapulse Alternative?
 
@@ -64,25 +64,26 @@ We've priced each one for the ferry company. It's an invented one, with four peo
 
 [Claritia](/platform/social) is an AI marketing platform with a shared comment inbox, and it's our own product. The inbox is one part of it. The bigger part is what comes before the comments: you say what you want to fill, and it drafts the posts, the emails and the form, and waits for you to approve them.
 
-For the ferry's summer sunset trips, that's a good fit. The posts go up, people ask underneath whether there's a bar, and whoever's free answers. All four people can log in, and so can the summer staff, because we don't charge for seats.
+For the ferry's summer sunset trips, that's a good fit. The posts go up, people ask underneath whether there's a bar, and whoever's free answers. All four people can log in, and so can the summer staff, because we don't charge for seats on a paid plan.
 
 For the morning of the storm, it isn't. Most of those sixty people sent a private message, and Claritia doesn't collect those. Somebody would be sitting in the Facebook app, which is what you were trying to get away from. For a company like this one, we'd say SocialPilot.
 
 **Pros:**
-- Unlimited people on every plan
+- Unlimited people on every paid plan
 - Comments from LinkedIn, Instagram, X and Facebook together
 - Emails and forms in the same price
 
 **Cons:**
 - No private messages, reviews or ad comments
 - Four networks
-- No free plan after the trial
+- The Free plan is one person and one social account
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 social accounts
-- Pro: $149/month, 15 social accounts
+- Free: $0, 1 social account
+- Growth: $59/month, 5 social accounts
+- Pro: $199/month, 15 social accounts
 
-**The ferry company pays:** $49 a month, and still opens Facebook for the messages
+**The ferry company pays:** $59 a month, and still opens Facebook for the messages
 
 ### 2. SocialPilot
 
@@ -295,7 +296,7 @@ Four people, five accounts. "Ask" means the pricing page doesn't say, and you sh
 | Tool | Private messages | Google reviews | Give it to a colleague | Four people |
 |---|---|---|---|---|
 | Agorapulse Professional | Yes | Yes | Yes | $596, plus X |
-| Claritia | No | No | Ask | $49 |
+| Claritia | No | No | Ask | $59 |
 | SocialPilot | Yes | Ask | Ask | $80 |
 | Statusbrew | Ask | Ask | Yes | $229, billed yearly |
 | Vista Social | Yes | Yes | Ask | $228 for three, with X |

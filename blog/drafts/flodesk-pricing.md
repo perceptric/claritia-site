@@ -71,14 +71,14 @@ To find that point, we compared Flodesk with two tools that charge in other ways
 title: Monthly price as your list grows
 unit: $
 series: Flodesk Email | MailerLite Comfort | Claritia
-500 people: 46 | 12 | 49
-2,500 people: 46 | 33 | 49
-5,000 people: 46 | 49 | 59
-10,000 people: 46 | 89 | 79
-25,000 people: 46 | 179 | 119
+500 people: 46 | 12 | 59
+2,500 people: 46 | 33 | 59
+5,000 people: 46 | 49 | 74
+10,000 people: 46 | 89 | 104
+25,000 people: 46 | 179 | 249
 :::
 
-All three are billed monthly. Flodesk and MailerLite were read on December 22, 2026, and Claritia assumes four emails a month to everyone.
+All three are billed monthly. Flodesk and MailerLite were read on December 22, 2026. Claritia's prices are from December 29 and assume four emails a month to everyone.
 
 At 500 people, MailerLite costs about a quarter of Flodesk's price. At 5,000, Flodesk is $3 cheaper. By 10,000 it costs about half as much as MailerLite, and by 25,000 about a quarter. So the line falls just under 5,000 subscribers. Find out which side of it you're on before you compare features.
 
@@ -131,27 +131,27 @@ Everything looks expensive next to Email, but the comparison changes if you alre
 
 ## Claritia vs Flodesk pricing
 
-[Claritia](/pricing) is an agentic marketing platform for email, social posts, forms and campaigns. Its Growth plan costs $49 a month with 10,000 emails, and extra emails come in packs.
+[Claritia](/pricing) is an agentic marketing platform for email, social posts, forms and campaigns. It has a Free plan with 500 emails a month. Its Growth plan costs $59 a month with 10,000 emails, and extra emails come in packs.
 
-If you work alone and only send email, Flodesk is cheaper than Claritia at every list size, and you don't need to compare them any further.
+If you work alone and only send email, Flodesk is cheaper than Claritia at every list size in the chart, and you don't need to compare them any further.
 
-The result is different when two or three people share the work. Claritia doesn't charge for teammates, while Flodesk needs the Everything plan for more than one login. So for a small team, these are the prices to compare:
+The result is different when two or three people share the work. Claritia doesn't charge for teammates on its paid plans, while Flodesk needs the Everything plan for more than one login. So for a small team, these are the prices to compare:
 
 | List size | Flodesk, 3 people | Claritia, any number of people |
 |---|---|---|
-| 2,500 | $99 | $49 |
-| 5,000 | $99 | $59 |
-| 10,000 | $99 | $79 |
-| 15,000 | $99 | $89 |
-| 25,000 | $99 | $119 |
+| 2,500 | $99 | $59 |
+| 5,000 | $99 | $74 |
+| 10,000 | $99 | $104 |
+| 15,000 | $99 | $209 |
+| 25,000 | $99 | $249 |
 
-These are monthly prices, and everyone on the list receives four emails a month. Under these conditions, Claritia costs less up to 15,000 people, and Flodesk costs less again by 25,000. If you write more often than once a week, Flodesk catches up at a smaller list, because its emails are unlimited and ours aren't.
+These are monthly prices, and everyone on the list receives four emails a month. Under these conditions, Claritia costs less up to about 7,500 people. Flodesk costs $5 less at 10,000, and by 15,000 it's less than half the price. If you write more often than once a week, Flodesk catches up at a smaller list, because its emails are unlimited and ours aren't.
 
 You also get different things for the money. Flodesk is strongest at designing an email and selling from a checkout page. Claritia is made for planning a whole [campaign](/platform/campaigns). You describe it in one line, and it drafts the emails, the sign-up form and the posts for LinkedIn, Instagram, X or Facebook. Each piece waits for your approval:
 
 ![A spring menu campaign in Claritia, spread over Monday to Friday with emails, posts and a form](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-For the pottery studio, a new season of classes would need all of these: an email to past students, a few photos on Instagram, and a form to reserve a place. If two people run the studio, they could both work on it for $49 a month at the current size of the list.
+For the pottery studio, a new season of classes would need all of these: an email to past students, a few photos on Instagram, and a form to reserve a place. If two people run the studio, they could both work on it for $59 a month at the current size of the list.
 
 Claritia has no checkout pages of its own, although its forms can take a Stripe payment. If you sell several products with upsells and payment plans, Flodesk's Everything plan suits you better.
 

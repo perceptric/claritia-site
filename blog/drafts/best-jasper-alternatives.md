@@ -12,7 +12,7 @@ If that stings a bit, you're in the right place. Jasper writes well. Then it han
 
 Those two problems have different answers. If it's the price, one of these tools gives you five seats for $29 and you can be done by lunch. If it's the folder, you want something that also sends or posts what it writes, and a cheaper writer will only fill the folder faster.
 
-Below are 8 tools, each with what three people would pay and what happens to the draft once it's written. We read the pricing pages on December 22, 2026. Claritia AI is ours, and it's first for teams with the folder problem. It doesn't write blog posts, so if that's what you use Jasper for, start with Averi.
+Below are 8 tools, each with what three people would pay and what happens to the draft once it's written. We read the pricing pages on December 22, 2026, and our own on December 29. Claritia AI is ours, and it's first for teams with the folder problem. It doesn't write blog posts, so if that's what you use Jasper for, start with Averi.
 
 ## What Is a Jasper Alternative?
 
@@ -66,20 +66,21 @@ It's no use for articles. Bea would still write those herself or with something 
 
 **Pros:**
 - Sends the email and publishes the post
-- Everyone on the team is included
+- Everyone on the team is included in a paid plan
 - A form and a landing page can come with it
 
 **Cons:**
 - No blog writing
 - No image editor like Jasper's
-- No free plan after the trial
+- The free plan is for one person
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly
-- Pro: $149/month
+- Free: 1 person, 500 emails and 100 AI credits a month
+- Growth: $59/month, or $47 billed yearly
+- Pro: $199/month
 - 14-day trial, no card
 
-**Three people pay:** $49 a month
+**Three people pay:** $59 a month
 
 ### 2. Copy.ai
 
@@ -305,7 +306,7 @@ It isn't really made for sharing at this price. On the personal plans, everyone 
 | Blaze Growth | $149 | Published on social and your website |
 | Anyword Data-Driven | $99 | You copy it somewhere |
 | Claude Pro | $60 | You copy it somewhere |
-| [Claritia AI](/) | $49 | Sent as email, posted to four networks |
+| [Claritia AI](/) | $59 | Sent as email, posted to four networks |
 | Buffer Team, four accounts | $48 | Posted on social |
 | Simplified Pro | $39, billed yearly | Posted on social |
 | Copy.ai Chat | $29 | You copy it somewhere |

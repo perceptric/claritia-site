@@ -179,9 +179,9 @@ Many small teams compare these two tools when they need something simpler than e
 
 It also writes the posts that bring people to the page, for LinkedIn, Instagram, X and Facebook.
 
-The price follows the number of emails you send. Growth, at $49 a month, covers 2,500 people who each get four emails a month, and 5,000 people come to $59. Everyone on your team can log in at no extra cost.
+The price follows the number of emails you send. Growth, at $59 a month, covers 2,500 people who each get four emails a month, and 5,000 people come to $74. Everyone on your team can log in at no extra cost.
 
-There is a lot that it doesn't do. Claritia can take a payment inside a form, but it doesn't host courses, make a second offer after a checkout or run split tests on pages. If you want form follow-ups to come from your own domain, you need the Pro plan, at $149. If you test ads and pages every week, choose Leadpages. If you need the full path to a sale, choose ClickFunnels.
+There is a lot that it doesn't do. Claritia can take a payment inside a form, but it doesn't host courses, make a second offer after a checkout or run split tests on pages. If you want form follow-ups to come from your own domain, you need the Pro plan, at $199. If you test ads and pages every week, choose Leadpages. If you need the full path to a sale, choose ClickFunnels.
 
 ## FAQs about Leadpages vs ClickFunnels
 

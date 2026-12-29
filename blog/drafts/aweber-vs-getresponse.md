@@ -165,7 +165,7 @@ AWeber and GetResponse both give you good tools for sending. What they leave to 
 
 ![A sign-up page for a tasting night, made in Claritia from one line](/assets/blog/ui/ui-forms-landing-page.webp)
 
-Claritia charges for the emails you send, and never for contacts or teammates. If the school writes to its 2,500 people four times a month, it costs $49 a month. For 10,000 people it would be $79. Both prices are billed monthly.
+Claritia charges for the emails you send, and never for contacts or teammates. If the school writes to its 2,500 people four times a month, it costs $59 a month. For 10,000 people it would be $104. Both prices are billed monthly.
 
 There's one clear limit. Claritia doesn't host webinars or courses, so the school would run the class in Zoom or a similar tool. If you want the teaching itself built in, GetResponse is the better fit.
 

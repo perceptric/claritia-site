@@ -12,7 +12,7 @@ One business would shrug at that. An agency pays it for each client, every month
 
 This list is for that moment. It has seven other tools, each one priced for a small agency with X included. But we'll begin with a cheaper idea, which is to ask your clients whether they still want X in the first place. Some of you will be able to stop there.
 
-Everything was priced on December 22, 2026, paying by the month. Claritia is our own tool. It's first for agencies who do their clients' emails as well, and it needs a separate plan for each client, so for posts alone it isn't the bargain here.
+Everything was priced on December 22, 2026, paying by the month. Claritia is our own tool, priced on December 29. It's first for agencies who do their clients' emails as well, and it needs a separate plan for each client, so for posts alone it isn't the bargain here.
 
 ## What the X Fee Really Costs
 
@@ -59,7 +59,7 @@ On Vista Social they'd need Advanced, because that's where approvals start. With
 
 If you do that work today with a scheduler, an email tool and a form tool, this replaces three logins for each client. X is one of our four networks and doesn't cost extra.
 
-It works out badly if posts are all you do. Every client needs a workspace and a plan of their own, so four clients is $196 a month. SocialPilot does the posting for $80. We'd also leave the brewery with Vista Social if it lives by its reviews, because we don't collect those, or private messages.
+It works out badly if posts are all you do. Every client needs a workspace and a plan of their own, so four clients is $236 a month. SocialPilot does the posting for $80. We'd also leave the brewery with Vista Social if it lives by its reviews, because we don't collect those, or private messages.
 
 **Pros:**
 - Posts, email and forms for each client in one place
@@ -72,11 +72,11 @@ It works out badly if posts are all you do. Every client needs a workspace and a
 - No TikTok, YouTube, Pinterest or Google profiles
 
 **[Pricing](/pricing) (per client):**
-- Growth: $49/month, with 5 accounts and 10,000 emails for that client
-- Pro: $149/month, with 15 accounts
-- Billed yearly: $39 and $119
+- Growth: $59/month, with 5 accounts and 10,000 emails for that client
+- Pro: $199/month, with 15 accounts
+- Billed yearly: $47 and $159
 
-**The agency pays:** $196 a month, with four newsletters thrown in
+**The agency pays:** $236 a month, with four newsletters thrown in
 
 ### 2. SocialPilot
 
@@ -260,8 +260,8 @@ Three people, four clients, twelve accounts, four of them on X.
 | Metricool | $67 | $40 | $107 |
 | Social Champ | $108 | No fee listed | $108 |
 | ContentStudio | $139 | No fee listed | $139 |
-| Claritia | $196 | Included | $196 |
 | Sendible | $199 | No fee listed | $199 |
+| Claritia | $236 | Included | $236 |
 
 "No fee listed" means we looked and didn't see one. Ask anyway. It's one line in an email.
 
@@ -287,7 +287,7 @@ If you're moving, SocialPilot is the one to try first. It's the nearest to what 
 
 If your clients keep asking about email, that's where we come in.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month with your most patient client. There's no card to enter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your most patient client. There's no card to enter.
 
 ## FAQ
 

@@ -29,31 +29,31 @@ Move if you have a large list and email it a few times a month, or if you want e
 
 The main difference is what you pay for. Mailchimp charges by contacts, and [unsubscribed contacts count too](https://mailchimp.com/help/about-mailchimp-pricing-plans/) unless you archive them. Claritia charges by emails sent, with no contact limit.
 
-Here is how that changes the bill. Mailchimp's prices were read on December 22, 2026:
+Here is how that changes the bill. Mailchimp's prices were read on December 22, 2026, and ours on December 29:
 
 | Contacts | Mailchimp Standard | Claritia, 4 emails a month to everyone |
 |---|---|---|
-| 500 | $20 | $49 |
-| 2,500 | $60 | $49 |
-| 5,000 | $100 | $59 |
-| 10,000 | $135 | $79 |
-| 25,000 | $310 | $119 |
+| 500 | $20 | $59 |
+| 2,500 | $60 | $59 |
+| 5,000 | $100 | $74 |
+| 10,000 | $135 | $104 |
+| 25,000 | $310 | $249 |
 
-Mailchimp is cheaper for a list of 500. Claritia is cheaper from 2,500 contacts, and the gap grows with the list.
+Mailchimp is cheaper for a list of 500. At 2,500 the two cost almost the same. Claritia is cheaper from 5,000 contacts, and the gap grows with the list.
 
 :::chart
 title: Monthly cost with 4 emails to everyone
 unit: $
 series: Mailchimp Standard | Claritia
-500 contacts: 20 | 49
-2,500 contacts: 60 | 49
-5,000 contacts: 100 | 59
-10,000 contacts: 135 | 79
-25,000 contacts: 310 | 119
+500 contacts: 20 | 59
+2,500 contacts: 60 | 59
+5,000 contacts: 100 | 74
+10,000 contacts: 135 | 104
+25,000 contacts: 310 | 249
 :::
 
 - **Strong fit:** lists above 2,500 contacts, and teams that also manage social posts and forms.
-- **Consider staying:** lists under about 2,000 contacts, anyone who relies on Mailchimp's free plan, and anyone who sends texts through Mailchimp. Claritia has no free plan.
+- **Consider staying:** lists under about 2,500 contacts, anyone who relies on Mailchimp's free plan, and anyone who sends texts through Mailchimp. Claritia's Free plan only covers 500 emails a month.
 
 ## What you can move from Mailchimp to Claritia
 
@@ -297,7 +297,7 @@ It is less likely if you connect your domain, start with active readers and keep
 
 ### How much does Claritia cost after the trial?
 
-Growth costs $49 a month with 10,000 emails, or $39 a month when you pay yearly. If the trial ends before you choose a plan, sending pauses and your forms keep saving answers.
+Growth costs $59 a month with 10,000 emails, or $47 a month when you pay yearly. If the trial ends before you choose a plan, your workspace moves to the Free plan, with 500 emails and 100 form answers a month.
 
 ## Get started with Claritia
 

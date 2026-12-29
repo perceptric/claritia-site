@@ -14,7 +14,7 @@ They all have limits, of course, and the limits are the part to compare. "10 pos
 
 To make them easier to compare, we'll follow one made-up shop through all 8. It's a record shop with one owner and no staff. She'd like to post three times a week to Facebook, Instagram and TikTok. We read the plans on December 22, 2026, and checked the free limits again in each company's help pages on December 28.
 
-We make Claritia, which can schedule posts too. It has a 14-day trial and no free plan, so it isn't on this list.
+We make Claritia, which can schedule posts too. Its free plan has one social account, which wouldn't get our shop very far, so it isn't on this list.
 
 ## What Do You Get From a Free Scheduler?
 
@@ -243,9 +243,9 @@ Stay on a free plan for as long as it annoys you less than a bill would. There a
 - **You've begun to count.** If you decide not to post something because you only have three left this month, the free plan has started to make decisions for you.
 - **You're doing the same work twice.** You wrote about Record Store Day on Instagram, and then you wrote it all again for your email list.
 
-The third one is where Claritia fits. It costs $49 a month, so for one person who only schedules posts it makes no sense. Use Buffer. But if you also send a newsletter, it drafts the posts and the email from the same idea and puts them on one calendar for you to approve.
+The third one is where Claritia fits. Beyond one social account it costs $59 a month, so for one person who only schedules posts it makes no sense. Use Buffer. But if you also send a newsletter, it drafts the posts and the email from the same idea and puts them on one calendar for you to approve.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you write posts and emails. After that it's a paid tool, and we'd rather say so here.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you write posts and emails. After that it's a small free plan with one social account or a paid one, and we'd rather say so here.
 
 ## Conclusion
 

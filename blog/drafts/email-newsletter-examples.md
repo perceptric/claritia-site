@@ -207,7 +207,7 @@ Claritia is what we make. You give its AI your three things in a few rough lines
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn three notes from your week into a newsletter you can check and send.
 
-It can't stand in your shop, though. It never saw the man with the rucksack. Keep a note on your phone during the week and you'll have what it needs. It's [$49 a month](/pricing) after a 14-day trial. For a public archive with paid subscribers, like Katie Clapham's, Substack or beehiiv will suit you better.
+It can't stand in your shop, though. It never saw the man with the rucksack. Keep a note on your phone during the week and you'll have what it needs. The Free plan covers 500 emails a month, and paid plans start at [$59 a month](/pricing). For a public archive with paid subscribers, like Katie Clapham's, Substack or beehiiv will suit you better.
 
 ## Conclusion
 

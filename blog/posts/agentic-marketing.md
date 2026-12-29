@@ -312,7 +312,7 @@ This is the right behavior. The agent found the gap, asked one question and wait
 
 Claritia is not the right choice if you need to publish videos to TikTok or YouTube, or if you want a built-in sales CRM (a database of deals and contacts).
 
-Plans start at $49 a month for your whole team. See the [pricing page](/pricing) for the details.
+There's a Free plan for one person, and paid plans start at $59 a month for your whole team. See the [pricing page](/pricing) for the details.
 
 ## FAQs about agentic marketing
 
@@ -334,7 +334,7 @@ It is safest when a person approves every send. Confirm that the tool requires a
 
 ### How much does an AI marketing agent cost?
 
-It depends on what the tool charges for: AI use, contacts or emails sent. Compare prices using the item you'll use most. Claritia starts at $49 a month, which includes 10,000 emails and 1,000 AI credits. A small edit uses about one credit.
+It depends on what the tool charges for: AI use, contacts or emails sent. Compare prices using the item you'll use most. Claritia's paid plans start at $59 a month, which includes 10,000 emails and 2,000 AI credits. A small edit uses about one credit.
 
 ### Do you need to write prompts for agentic marketing?
 

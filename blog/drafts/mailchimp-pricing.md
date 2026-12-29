@@ -175,29 +175,29 @@ It becomes harder to justify when your list grows faster than your sending. Take
 
 [Claritia](/compare/mailchimp) is our own product, an agentic marketing platform for email, social posts, forms and campaigns. It charges for the emails you send and doesn't limit contacts. Unsubscribed people, old customers and trade show leads can all stay in your account without changing the price.
 
-Because the two tools count different things, a fair comparison has to assume how often you write. The chart below assumes four emails a month to everyone. Mailchimp's prices are from December 22, 2026. Claritia's are the Growth plan, at $49 a month with 10,000 emails, plus enough extra email packs to cover the larger lists. Everything is billed monthly.
+Because the two tools count different things, a fair comparison has to assume how often you write. The chart below assumes four emails a month to everyone. Mailchimp's prices are from December 22, 2026. Claritia's are from December 29, and they're the cheapest mix of plan and extra email packs that covers the list: Growth up to 10,000 contacts, Pro at 25,000 and Scale at 50,000. Everything is billed monthly.
 
 :::chart
 title: What you'd pay each month, writing to everyone four times
 unit: $
 series: Mailchimp Essentials | Mailchimp Standard | Claritia
-500 contacts: 13 | 20 | 49
-2,500 contacts: 45 | 60 | 49
-5,000 contacts: 75 | 100 | 59
-10,000 contacts: 110 | 135 | 79
-25,000 contacts: 270 | 310 | 119
-50,000 contacts: 385 | 450 | 189
+500 contacts: 13 | 20 | 59
+2,500 contacts: 45 | 60 | 59
+5,000 contacts: 75 | 100 | 74
+10,000 contacts: 110 | 135 | 104
+25,000 contacts: 270 | 310 | 249
+50,000 contacts: 385 | 450 | 499
 :::
 
-For a small list, Mailchimp costs less. The two are close at 2,500 contacts, and from 5,000 upward Claritia costs less. How often you send can change that result. If you email more than about once a week, add packs to Claritia's side, at $10 a month for each 10,000 extra emails.
+For a small list, Mailchimp costs less. At 2,500 contacts, Claritia costs $14 more than Essentials and a dollar less than Standard. From 5,000 to 25,000, Claritia costs less than both, though only $1 less than Essentials at 5,000. At 50,000, it's the most expensive of the three. How often you send can change that result. If you email more than about once a week, Claritia's side goes up: 10,000 extra emails cost $15 a month on Growth and $10 on Pro, and past the limit on extras you move up a plan.
 
-For the garden center, 4,300 readers and four emails a month come to 17,200 emails, which costs $59 a month. The 800 people who unsubscribed and the 250 shoppers make no difference, so there's nothing to archive. The price also covers social posts, forms and landing pages, and the weekend staff can log in without paying for seats.
+For the garden center, 4,300 readers and four emails a month come to 17,200 emails, which costs $74 a month. The 800 people who unsubscribed and the 250 shoppers make no difference, so there's nothing to archive. The price also covers social posts, forms and landing pages, and the weekend staff can log in without paying for seats.
 
 The way you work is different too. You describe what you want, such as "a spring planting campaign", and Claritia drafts the emails, the posts and the form, and lists the tasks for your team. You read each draft, change what you like, and nothing is sent until you approve it.
 
 ![A task list in Claritia for a spring campaign, with drafts done by Claritia and jobs for three teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-There are good reasons to stay with Mailchimp. Stay if you depend on one of its many integrations, if you want texts in the same account, or if the free plan still covers you. Claritia has a 14-day trial and no free plan after it, and texts only work through your own Twilio account.
+There are good reasons to stay with Mailchimp. Stay if you depend on one of its many integrations, if you want texts in the same account, or if the free plan still covers you. Claritia's own Free plan has the same 500 emails a month and no contact limit, but only one person can use it, and texts only work through your own Twilio account.
 
 ## FAQs about Mailchimp pricing
 

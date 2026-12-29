@@ -146,12 +146,12 @@ Check before you go to all this trouble. Klaviyo charges for active profiles, wh
 
 | Active profiles | Klaviyo Email | Claritia |
 |---|---|---|
-| 1,000 | $30 | $49 |
-| 2,500 | $60 | $49 |
-| 5,000 | $100 | $59 |
-| 10,000 | $150 | $79 |
+| 1,000 | $30 | $59 |
+| 2,500 | $60 | $59 |
+| 5,000 | $100 | $74 |
+| 10,000 | $150 | $104 |
 
-[Klaviyo's prices](https://www.klaviyo.com/pricing) are from December 22, 2026. With 3,200 people, the soap shop would send 12,800 emails and pay us $59. With 1,000 it would pay us more than it pays Klaviyo, and we'd tell it to stay put.
+[Klaviyo's prices](https://www.klaviyo.com/pricing) are from December 22, 2026, and ours are from December 29. With 3,200 people, the soap shop would send 12,800 emails and pay us $74. With 1,000 it would pay us about twice what it pays Klaviyo, and we'd tell it to stay put. At 2,500 the two are a dollar apart, so the price won't decide it.
 
 Price isn't the whole story, either. Your flow sheets will tell you the rest. Read the line that says "What starts it." If it's a new customer, an order, or a Shopify checkout that somebody left for an hour, Claritia can do that, and it writes your social posts and forms as well. If it's "looked at a product three times," it can't, and Klaviyo is very good at that sort of thing. Texts need your own Twilio account with us.
 

@@ -154,24 +154,24 @@ There is also a middle group: small teams that do need an inbox, but not everyth
 
 ## Claritia vs Sprout Social pricing
 
-[Claritia](/) is our own product, so compare these numbers with both pricing pages before you rely on them. It's an agentic marketing platform for email, social posts, forms and campaigns, and its price works in the opposite way. You pay for the plan, and you can invite as many people as you like.
+[Claritia](/) is our own product, so compare these numbers with both pricing pages before you rely on them. It's an agentic marketing platform for email, social posts, forms and campaigns, and its price works in the opposite way. You pay for the plan, and on any paid plan you can invite as many people as you like.
 
-The chart shows what happens to both prices as a team grows, with eight social accounts connected. Both are yearly rates. For Claritia we used the Pro plan, which includes 15 social accounts and 50,000 emails a month:
+The chart shows what happens to both prices as a team grows, with eight social accounts connected. Both are yearly rates. For Claritia we used the Pro plan, which includes 15 social accounts and 50,000 emails a month, at its price on December 29, 2026:
 
 :::chart
 title: Monthly price with 8 accounts as your team grows
 unit: $
 series: Sprout Social Professional | Claritia
-1 person: 299 | 119
-2 people: 598 | 119
-3 people: 897 | 119
-5 people: 1495 | 119
-8 people: 2392 | 119
+1 person: 299 | 159
+2 people: 598 | 159
+3 people: 897 | 159
+5 people: 1495 | 159
+8 people: 2392 | 159
 :::
 
-Claritia's price is the same in every row, because only the number of people changes. For a single person with four accounts, the two are much closer: $49 for Sprout's Essentials and $39 for our Growth plan.
+Claritia's price is the same in every row, because only the number of people changes. For a single person with four accounts, the two are almost the same: $49 for Sprout's Essentials and $47 for our Growth plan.
 
-Agencies should calculate it differently, since each client needs its own plan in Claritia. Five clients with five accounts each would be five Growth plans, or $195 a month. In Sprout, the same 25 profiles cost $897 with three account managers.
+Agencies should calculate it differently, since each client needs its own plan in Claritia. Five clients with five accounts each would be five Growth plans, or $235 a month. In Sprout, the same 25 profiles cost $897 with three account managers.
 
 These numbers only help you if both tools can do the work, and they aren't equal there. Claritia has an inbox for comments and shows which posts brought in sign-ups. It has no listening, no review management and no way to tell an upset message from a happy one. It also covers fewer networks. You can publish to LinkedIn, Instagram, X and Facebook, while Sprout lists eleven networks, including TikTok, YouTube and Pinterest.
 

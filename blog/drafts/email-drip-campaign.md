@@ -383,13 +383,13 @@ Then check every fact in what comes back. In a single email, an invented price i
 
 ## Which Tool Do You Need?
 
-Check one thing before you write: how many steps fit in one automation. Longway has five emails with four waits between them. Some tools would call that five steps, some would call it nine, and you don't want to find out on email four. We read these on December 22, 2026.
+Check one thing before you write: how many steps fit in one automation. Longway has five emails with four waits between them. Some tools would call that five steps, some would call it nine, and you don't want to find out on email four. We read these on December 22, 2026, and ours on December 29.
 
 **[MailerLite](https://www.mailerlite.com/pricing).** The free plan covers 250 people, with up to 5 steps in an automation. A short campaign for a small list costs nothing, so begin here if yours is three or four emails, and look at how it counts the waits.
 
 **[Mailchimp](https://mailchimp.com/pricing/marketing/).** The Essentials plan, from $13 a month for 500 contacts, stops at 4 steps, so neither five emails nor the waits will fit. Standard starts at $20. It makes sense if your list and your designs are already there, but look up its step limit first.
 
-**[Claritia](/platform/email).** This is ours. Paste in the prompt above and it builds the whole thing, waits and all, in your colors. "Move the price earlier" is a fine way to change it. If people should split up, like the teachers on day 2, it can do that as well. It stays a draft until you approve it. There's no free plan. After a 14-day trial it's $49 a month for 10,000 emails, and like the others, it can't hear your phone. Somebody still has to take Lena out when she calls.
+**[Claritia](/platform/email).** This is ours. Paste in the prompt above and it builds the whole thing, waits and all, in your colors. "Move the price earlier" is a fine way to change it. If people should split up, like the teachers on day 2, it can do that as well. It stays a draft until you approve it. The Free plan sends 500 emails a month, and your own wording and waits start on Growth, at $59 a month for 10,000 emails. Like the others, it can't hear your phone. Somebody still has to take Lena out when she calls.
 
 ![A follow-up drip in Claritia with four emails over five days and a split after the first one](/assets/blog/ui/ui-app-email.webp)
 

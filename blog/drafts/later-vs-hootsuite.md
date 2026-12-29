@@ -158,7 +158,7 @@ You describe the launch in one sentence. Claritia then writes a version of the p
 
 ![A coffee brand's announcement, rewritten by Claritia for four networks](/assets/blog/ui/ui-social-posts.webp)
 
-The Growth plan costs $39 a month on yearly billing, which is close to the price of Later's Growth plan. It includes 10,000 emails a month and five social accounts, and it doesn't charge for people.
+The Growth plan costs $47 a month on yearly billing, which is about $10 more than Later's Growth plan. It includes 10,000 emails a month and five social accounts, and it doesn't charge for people.
 
 It won't replace Later for every brand. Claritia posts to Instagram, Facebook, X and LinkedIn, so if TikTok or Pinterest sells your products, stay with Later. It also doesn't have a preview of your Instagram feed like Later's. It makes more sense when the photos are under control, and the newsletter and the forms are the parts that don't get done.
 

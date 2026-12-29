@@ -431,13 +431,13 @@ This is what comes back from one sentence about a coffee tasting. You ask for ch
 
 It also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out. What you get depends on the plan:
 
-- **Every plan:** logic, calculations, hidden fields, spam protection, follow-up emails, connections to CRMs, Slack and email tools, and a thank-you screen that can link to your booking page.
-- **From Growth:** Stripe deposits, automatic redirects and your own wording in follow-ups.
+- **Every plan:** logic, calculations, hidden fields, spam protection, follow-up emails, connections to Slack and email tools, and a thank-you screen that can link to your booking page.
+- **From Growth:** connections to CRMs, Stripe deposits, automatic redirects and your own wording in follow-ups.
 
-Growth costs $49 a month, or $39 billed yearly, with unlimited teammates and 2,000 form answers a month.
+The Free plan takes 100 form answers a month for one person. Growth costs $59 a month, or $47 billed yearly, with unlimited teammates and 2,500 form answers a month.
 
 - **Strong fit:** small teams that want forms and follow-up emails in one tool.
-- **Look elsewhere if:** you need built-in meeting booking or a lasting free plan. For demos, consultations and calls, you'd use a scheduling tool next to Claritia.
+- **Look elsewhere if:** you need built-in meeting booking or more than 100 free form answers a month. For demos, consultations and calls, you'd use a scheduling tool next to Claritia.
 
 To see how other tools handle this, compare the [best lead capture software](/blog/best-lead-capture-software) or the [best lead generation form builders](/blog/best-lead-generation-form-builders).
 

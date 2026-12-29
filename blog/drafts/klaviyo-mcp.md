@@ -223,7 +223,7 @@ But some of what a shop does has nothing to do with an order. Say the yarn shop 
 
 A Claritia form can also [pass new sign-ups to Klaviyo](/integrations/klaviyo), so the knitting-night people end up in the welcome flow, the one with the working link.
 
-It's $49 a month on top of what you pay Klaviyo. If you do something like that every month, it can be worth it. For one knitting night a year, it isn't.
+Growth is $59 a month on top of what you pay Klaviyo. If you do something like that every month, it can be worth it. For one knitting night a year, it isn't, but the Free plan may be enough, with 100 sign-ups and 500 emails a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for the form and the emails around your next event.
 

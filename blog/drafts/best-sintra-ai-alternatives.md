@@ -12,7 +12,7 @@ That's the most common reason to look around, and it's a good one. You're paying
 
 There are others. There's no free trial, so if you're reading this *before* you buy, you're being careful with your money. The price is a bit of a moving target, with a big discount on the page and no word about what happens when it ends. And some people get a cold feeling about an AI that can post in their name. On that one we'll stick up for Sintra: it asks first, and says on its own pricing page that it isn't for people who want "fully automated AI that publishes without your approval."
 
-So start with the helper you'd miss, find it in the table, and ignore the rest of the page. The prices are from December 22, 2026. Claritia AI is ours. It's first if the two you kept talking to were the social media one and the email one. For your calendar, your phone or a job ad, somebody else on this list will do better.
+So start with the helper you'd miss, find it in the table, and ignore the rest of the page. The prices are from December 22, 2026, and ours from December 29. Claritia AI is ours. It's first if the two you kept talking to were the social media one and the email one. For your calendar, your phone or a job ad, somebody else on this list will do better.
 
 ## Which Helper Would You Miss?
 
@@ -48,18 +48,19 @@ It's marketing and only marketing. It won't build your website, sort your inbox 
 
 **Pros:**
 - Emails, posts and forms from one request
-- The whole team for one price
+- The whole team for one price on any paid plan
 - 14 days to try it without a card
 
 **Cons:**
 - Doesn't do the other ten jobs
 - Four social networks
-- No free plan afterward
+- The Free plan has room for one person and 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Scale: $399/month, 200,000 emails
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Scale: $499/month, 200,000 emails
 
 ### 2. Planable
 
@@ -227,7 +228,7 @@ You'll do the rest yourself. There's no calendar, no subscriber list and no chee
 | Tool | From | Try before you pay? | Waits for you before posting? |
 |---|---|---|---|
 | Sintra, before the sale | $97/month, or $52 billed yearly | No, 14-day refund | Yes |
-| [Claritia AI](/) | $49/month | 14 days, no card | Yes |
+| [Claritia AI](/) | Free, or $59/month | Free plan, or 14 days, no card | Yes |
 | Planable | $39/month | 50 posts | Yes, required from $59 |
 | Simplified | $19/month, billed yearly | Pay-as-you-go | Yes |
 | Lindy | $49.99/month a person | $50 in credits, 7 days | It drafts. Ask about the rest |
@@ -269,7 +270,7 @@ Replace one helper at a time. You may find that the one you couldn't live withou
 
 ### Is there a free Sintra AI alternative?
 
-Claude has a free plan, and Planable gives you 50 posts for nothing. The others have a trial, a refund or a pay-as-you-go option.
+Claude and Claritia AI have free plans, and Planable gives you 50 posts for nothing. The others have a trial, a refund or a pay-as-you-go option.
 
 ### Does Sintra post without asking?
 
@@ -281,7 +282,7 @@ There's a 14-day money-back guarantee, and the clock starts when you pay.
 
 ### Which is the best Sintra alternative for two people?
 
-Claritia AI or Planable for marketing, because neither charges for the second person. Lindy does, so two of you would pay about $100 a month.
+Claritia AI or Planable for marketing, because neither charges for the second person, though Claritia AI needs a paid plan for two. Lindy does, so two of you would pay about $100 a month.
 
 ### Should I let any of these into my email?
 

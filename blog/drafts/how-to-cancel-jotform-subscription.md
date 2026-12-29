@@ -160,7 +160,7 @@ You get a draft in your own colors. You fix it the same way, by typing "make the
 
 ![A sign-up form in Claritia, built from a short request on the left](/assets/blog/ui/ui-forms-build.webp)
 
-Conditional questions and file uploads work in the free trial. Payments and signatures don't. Those start on Growth, at $49 a month or $39 billed yearly, with unlimited forms and 2,000 answers a month. The boatyard takes deposits, so that's the plan it would need, and it's more than the $34 it pays now. What it'd get for the difference is what happens after someone books: a confirmation goes out by itself, then a reminder of what to bring, and the owners become an email list for next autumn.
+Conditional questions and file uploads work in the free trial. Payments and signatures don't. Those start on Growth, at $59 a month or $47 billed yearly, with unlimited forms and 2,500 answers a month. The boatyard takes deposits, so that's the plan it would need, and it's more than the $34 it pays now. What it'd get for the difference is what happens after someone books: a confirmation goes out by itself, then a reminder of what to bring, and the owners become an email list for next autumn.
 
 Your old answers won't come into Claritia as answers. They stay in the files you saved. You can import the people from them, names and addresses, if they agreed to hear from you.
 

@@ -328,7 +328,7 @@ It can also test two versions on part of your list and send the winner to the re
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one sentence about your week into an email with a subject line, a preview and two versions to pick from.
 
-The trial is 14 days without a card, and plans start at [$49 a month](/pricing).
+The trial is 14 days without a card, and paid plans start at [$59 a month](/pricing). There's a Free plan too, with 500 emails a month.
 
 ## Conclusion
 

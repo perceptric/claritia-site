@@ -10,7 +10,7 @@ HubSpot Starter is $20 a month for each person, and for a while it does everythi
 
 There's nothing in between. So you either buy a platform made for a much bigger company, or you go looking, which is probably how you got here.
 
-You may not need to replace HubSpot at all. Most of what follows is about finding the one or two jobs you were going to upgrade for and getting them done somewhere cheaper. We read all nine companies' pricing pages on December 22, 2026. Claritia is ours. It's first for teams whose campaigns are part email, part social and part form, and we'll tell you when something else on this list is the better pick.
+You may not need to replace HubSpot at all. Most of what follows is about finding the one or two jobs you were going to upgrade for and getting them done somewhere cheaper. We read all nine companies' pricing pages on December 22, 2026, and our own on December 29. Claritia is ours. It's first for teams whose campaigns are part email, part social and part form, and we'll tell you when something else on this list is the better pick.
 
 ## What Is a HubSpot Alternative?
 
@@ -59,24 +59,25 @@ To keep the prices honest, we gave every tool the same customer: a company that 
 
 They're all drafts. You read them, change what sounds wrong, and nothing goes out until you approve it. The first versions aren't blank templates either, because Claritia reads your website first and picks up your colors and the way you write.
 
-It isn't a CRM. Your deals and your pipeline stay in HubSpot, and the two connect: Claritia brings your [HubSpot contacts](/integrations/hubspot) in and sends new leads back. If what you really want is to build every branch of a complicated automation by hand, ActiveCampaign gives you more to work with.
+It isn't a CRM. Your deals and your pipeline stay in HubSpot, and on a paid plan the two connect: Claritia brings your [HubSpot contacts](/integrations/hubspot) in and sends new leads back. If what you really want is to build every branch of a complicated automation by hand, ActiveCampaign gives you more to work with.
 
 **Pros:**
 - Email, [social posts](/platform/social), forms and landing pages on every plan
-- No contact limit, and the whole team can log in
+- No contact limit, and the whole team can log in on any paid plan
 - Drafts start in your brand
 
 **Cons:**
 - No CRM
 - Posts to LinkedIn, Instagram, X and Facebook, but not TikTok
-- No free plan after the 14-day trial
+- The Free plan is small: 500 emails a month, for one person
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails, 5 social accounts
-- Pro: $149/month, 50,000 emails, 15 social accounts
-- Scale: $399/month, 200,000 emails, 50 social accounts
+- Free: $0, 500 emails, 1 social account
+- Growth: $59/month, 10,000 emails, 5 social accounts
+- Pro: $199/month, 50,000 emails, 15 social accounts
+- Scale: $499/month, 200,000 emails, 50 social accounts
 
-**The sauna company pays:** $49 a month, posts included
+**The sauna company pays:** $59 a month, posts included
 
 ### 2. ActiveCampaign
 
@@ -317,7 +318,7 @@ Same company in every row: 2,000 contacts, about 4,000 emails a month, two marke
 | Tool | Monthly bill | Longer follow-ups? | Social posts? |
 |---|---|---|---|
 | HubSpot Professional | $890, plus $3,000 once | Yes | Yes |
-| [Claritia](/) | $49 | Yes | Yes |
+| [Claritia](/) | $59 | Yes | Yes |
 | ActiveCampaign | $149, billed yearly | Yes | Not listed |
 | Brevo | $18 | Yes | Not listed |
 | Mailchimp | $60 | Yes, on Standard | Check during the trial |
@@ -345,7 +346,7 @@ Yes, and a lot of teams should. The CRM and the marketing tools are easier to se
 
 The [free CRM](https://www.hubspot.com/products/crm) covers two users and 1,000 contacts. The sauna company has 2,000, so its two salespeople would stay on Starter at $20 each. Their day doesn't change at all. The marketers move to the new tool, and new leads keep landing in HubSpot.
 
-If it's the CRM you want to get away from, look at Pipedrive, Attio, Copper or Zoho CRM. [Claritia's forms](/integrations) can send leads to any of those as well.
+If it's the CRM you want to get away from, look at Pipedrive, Attio, Copper or Zoho CRM. On a paid plan, [Claritia's forms](/integrations) can send leads to any of those as well.
 
 ## How to Move Without Losing Leads
 
@@ -373,7 +374,7 @@ For campaigns that mix email, social and forms, we'd say Claritia, and we make i
 
 ### Is there a free alternative to HubSpot?
 
-Several. Brevo, MailerLite, Mailchimp, Klaviyo and Loops all have free plans, and most of them are small. HubSpot has one too, with two users and 2,000 emails a month, so check that you've really outgrown it.
+Several. Brevo, MailerLite, Mailchimp, Klaviyo, Loops and Claritia all have free plans, and most of them are small. HubSpot has one too, with two users and 2,000 emails a month, so check that you've really outgrown it.
 
 ### Why is HubSpot so expensive?
 

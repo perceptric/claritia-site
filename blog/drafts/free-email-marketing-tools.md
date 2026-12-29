@@ -14,7 +14,7 @@ The difference is in the small numbers further down the page, and there are usua
 
 So we did the sum for you. Every tool here has a plan that's free for good, not a trial. For each one we worked out how many people you could write to once a week, and what you'd pay in the first month after you outgrow it, because if it goes well, you will.
 
-We read Kit's plan on December 28, 2026, and the rest between December 22 and 28. Claritia is ours, and it isn't in the list because it isn't free. There's a short part about it near the end.
+We read Kit's plan on December 28, 2026, and the rest between December 22 and 28. Claritia is ours. It has a free plan too, but a small one, so it isn't in the list. There's a short part about it near the end.
 
 ## What Are Free Email Marketing Tools?
 
@@ -297,9 +297,9 @@ Also check for the same person twice. It's surprising how many people sign up wi
 
 ## What About Claritia?
 
-Claritia is our own marketing platform, and we don't have a free plan. You get 14 days free without a card, and then it's $49 a month.
+Claritia is our own marketing platform. You get 14 days free without a card, and then you move to our Free plan or pay $59 a month. The Free plan is for one person and sends 500 emails a month, so you could write to 125 people once a week. That's less than any of the eight above.
 
-If a newsletter is all you need, please take one of the eight above. You'd be paying us for things you don't use. It starts to make sense when the newsletter is one of five things you have to get out: the email, the Instagram post, the Facebook post, the sign-up form and the page it's on. Claritia drafts those together from one line, and you approve each of them before it goes anywhere. It has no contact limit, and $49 covers 10,000 emails a month.
+If a newsletter is all you need, please take one of those. On a paid plan, you'd be paying us for things you don't use. It starts to make sense when the newsletter is one of five things you have to get out: the email, the Instagram post, the Facebook post, the sign-up form and the page it's on. Claritia drafts those together from one line, and you approve each of them before it goes anywhere. It has no contact limit, and $59 covers 10,000 emails a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you'd like the posts and the form written along with the email.
 

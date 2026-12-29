@@ -236,9 +236,9 @@ The link in our profile has the details.
 pop: check | Waiting for your approval | Nothing posts before that
 :::
 
-The Growth plan costs $49 a month with 10,000 emails, and there is no charge for the size of the list. The flower studio's 6,000 people, at four emails a month, would need 24,000 emails, which comes to $69 with two extra packs. For email alone, Flodesk costs less and has the more artful templates, so we'd recommend it to someone who only sends a newsletter.
+The Growth plan costs $59 a month with 10,000 emails, and there is no charge for the size of the list. The flower studio's 6,000 people, at four emails a month, would need 24,000 emails, which comes to $89 with two extra packs. For email alone, Flodesk costs less and has the more artful templates, so we'd recommend it to someone who only sends a newsletter.
 
-Claritia is the better match when posts and forms matter as much as the newsletter, because then it takes the place of more than one tool. It also helps when an assistant needs a login, because [teammates are free on every plan](/pricing).
+Claritia is the better match when posts and forms matter as much as the newsletter, because then it takes the place of more than one tool. It also helps when an assistant needs a login, because [teammates are free on every paid plan](/pricing).
 
 :::banner drawing
 title: Do brides ask you for a price first?

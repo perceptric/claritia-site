@@ -128,7 +128,7 @@ When the campaign is over, she can see which piece brought in the inquiries, so 
 
 ![A Claritia results card listing four pieces of a campaign and the sign-ups from each](/assets/blog/ui/ui-campaigns-results.webp)
 
-It costs $49 a month, which includes 10,000 emails and as many teammates as you need. It won't plan your week or tidy your inbox, and Sintra suits you better if you need those. If you already enjoy working in ChatGPT, you can [connect Claritia to it](/platform/mcp) and ask for a form or an email from there.
+Paid plans start at $59 a month, which includes 10,000 emails and as many teammates as you need. It won't plan your week or tidy your inbox, and Sintra suits you better if you need those. If you already enjoy working in ChatGPT, you can [connect Claritia to it](/platform/mcp) and ask for a form or an email from there.
 
 ## FAQs about Sintra AI vs ChatGPT
 

@@ -49,7 +49,7 @@ A long feature list matters less than how a tool fits your sales process. Check 
 
 | Tool | Best for | Free plan | Paid from | CRM ties |
 |---|---|---|---|---|
-| [Claritia](/) | Small sales teams booking from forms | Yes | $12 a seat a month, billed yearly | HubSpot and many more on Starter; Salesforce on Business |
+| [Claritia](/) | Small sales teams booking from forms | Yes, 1 person | $47 a month, billed yearly | HubSpot and many more from Growth; Salesforce on Scale |
 | [Calendly](https://calendly.com/) | Reps who send booking links | Yes, 1 event type | $10 a seat a month, billed yearly | HubSpot on Standard; Salesforce on Teams |
 | [HubSpot](https://www.hubspot.com/) | Teams who run sales in HubSpot | Yes, up to 2 users | $20 a seat a month, paid monthly | Built into HubSpot CRM |
 | [Chili Piper](https://www.chilipiper.com/) | Larger teams with SDR to AE handoffs | No | $15,000 a year with 15 seats | Salesforce and HubSpot |
@@ -68,37 +68,34 @@ A lead fills in your demo form and picks a time on the same page. Workflows then
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect HubSpot, Pipedrive, Attio, Close and more CRMs on Starter.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect HubSpot, Pipedrive, Attio, Close and more CRMs on Growth.
 
 ### Key features
 
-- **Booking inside forms:** Plus booking pages for each rep and the team on Starter.
-- **CRM connections:** HubSpot, Pipedrive, Attio, Close and many more CRMs on Starter. Salesforce and owner first come on Business.
-- **Round robin and routing:** Round robin with weights and priority on Pro, along with routing.
+- **CRM connections:** HubSpot, Pipedrive, Attio, Close and many more CRMs from Growth. Salesforce comes on Scale.
 - **Reminders:** A day and an hour before, on every plan.
-- **No-show follow-up:** On Pro, a follow-up that sends the reschedule link.
 
 ![A Claritia form's thank-you screen that opens the right rep's calendar after submit](/assets/blog/ui/ui-meetings-thank-you-screen.webp)
 
 ### Pros
 
 - **Form and booking together:** Leads book on the same page they fill in.
-- **Seats only for reps who meet:** Teammates who only build forms or read answers are free.
-- **Many CRMs on Starter:** HubSpot, Pipedrive, Attio and Close don't need the top plan.
+- **No seat pricing:** Every paid plan has unlimited teammates.
+- **Many CRMs on Growth:** HubSpot, Pipedrive, Attio and Close don't need the top plan.
 
 ### Cons
 
 - **No native mobile app:** Reps book from the web.
-- **Built-in SMS still coming:** Text reminders go through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon.
+- **No built-in SMS:** Text reminders go through your own Twilio number, only to people who said yes.
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and only people who take meetings need a seat.
+You can start on the free plan with no card. Paid plans have one price for the whole team, with no charge per seat.
 
-- **Free:** $0 for 1 seat, with 1 meeting type on 1 calendar.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds booking pages for each rep and the team, plus HubSpot and many more CRMs.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds round robin, routing and the no-show follow-up.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce and owner first.
+- **Free:** $0 for 1 person, with 500 emails and 100 submissions a month.
+- **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, CRM sync, payments and e-signatures on forms, 10,000 emails and 2,500 submissions a month.
+- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain and partial answers, with 50,000 emails and 10,000 submissions a month.
+- **Scale:** $499 a month ($399 billed yearly). Adds Salesforce and your own domain for forms, with 200,000 emails and unlimited submissions a month.
 
 ## 2. Calendly
 
@@ -337,19 +334,19 @@ It is open source with a free plan for one person, and even the free plan lists 
 
 ### What is the best scheduling software for sales teams?
 
-For small sales teams, Claritia is a strong pick because the form and the booking sit together, with routing to the right rep on Pro. Larger teams with set SDR handoffs often look at Chili Piper.
+For small sales teams, Claritia is a strong pick because the form and the booking sit together. Larger teams with set SDR handoffs often look at Chili Piper.
 
 ### Does scheduling software log meetings in your CRM?
 
-Most tools here do. Claritia sends bookings to HubSpot and many other CRMs on Starter, and to Salesforce on Business.
+Most tools here do. Claritia sends bookings to HubSpot and many other CRMs from Growth, and to Salesforce on Scale.
 
 ### How can sales teams reduce no-shows?
 
-Send reminders and give an easy way to move the time. Claritia sends reminders a day and an hour before, with reschedule and cancel links. Pro adds a no-show follow-up.
+Send reminders and give an easy way to move the time. Claritia sends reminders a day and an hour before, with reschedule and cancel links.
 
 ### Does every sales rep need a paid scheduling seat?
 
-In Claritia, only people who take meetings need a seat. Teammates who only build forms or read answers are free.
+Not in Claritia. Every paid plan has unlimited teammates. Most other tools here charge for each seat.
 
 ### Can a lead book a demo without leaving the form?
 
@@ -361,4 +358,4 @@ Give your reps a booking flow that starts on your site.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your demo form and book your first meeting today.
 
-You can also see [meetings](/products/meetings), or connect your CRM through [HubSpot](/integrations/hubspot).
+You can also connect your CRM through [HubSpot](/integrations/hubspot).

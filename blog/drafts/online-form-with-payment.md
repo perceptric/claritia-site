@@ -10,7 +10,7 @@ Someone wants the third Saturday in May. You say yes, send your bank details, an
 
 An online form with payment gets rid of that whole week. They pick the date, fill in their details and pay, and the date is theirs. If they don't pay, it isn't.
 
-Almost every form builder will tell you it takes payments, and almost every one means something slightly different by it. Some only work with Stripe. Some let you collect a thousand answers but only a hundred payments. So for each of these 7 we checked the same things on December 22, 2026: which processors, which plan, and how much it costs when you're busy. Claritia is ours. It's first for businesses that have more to say to a customer after the money arrives, and if you don't, number 2 is free.
+Almost every form builder will tell you it takes payments, and almost every one means something slightly different by it. Some only work with Stripe. Some let you collect a thousand answers but only a hundred payments. So for each of these 7 we checked the same things on December 22, 2026 (ours on December 29): which processors, which plan, and how much it costs when you're busy. Claritia is ours. It's first for businesses that have more to say to a customer after the money arrives, and if you don't, number 2 is free.
 
 ## What Is an Online Form With Payment?
 
@@ -63,23 +63,23 @@ Then the payment can start an email series. Think about what the florist sends t
 
 The money goes straight to your own [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square) account. We never hold it.
 
-Payments start on the $49 plan and aren't part of the free trial, so you can build the whole form in the trial but not charge anyone with it. We also don't have a setting that closes the form when the workshop is full. You'd have to keep an eye on the count. And if all you want is a pay button, please don't pay us $49 for one.
+Payments start on the $59 plan and aren't part of the Free plan or the trial, so you can build the whole form in the trial but not charge anyone with it. We also don't have a setting that closes the form when the workshop is full. You'd have to keep an eye on the count. And if all you want is a pay button, please don't pay us $59 for one.
 
 **Pros:**
 - Can charge a percentage of a total it worked out
 - Thank-yous, reminders and follow-ups in the same place
 - Stripe, PayPal and Square
-- 2,000 answers a month on the first plan
+- 2,500 answers a month on the first paid plan
 
 **Cons:**
-- $49 a month before anyone has paid you
-- You can't test payments in the trial
+- $59 a month before anyone has paid you
+- You can't test payments in the trial or on the Free plan
 - No automatic "sold out"
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly
+- Growth: $59/month, or $47 billed yearly
 
-**The florist pays:** $49 in a quiet month and $49 in December
+**The florist pays:** $59 in a quiet month and $59 in December
 
 ### 2. Tally
 
@@ -256,7 +256,7 @@ Same florist in every row. Each price is for the smallest plan that covers the m
 
 | Tool | 8 deposits | 120 orders | Processors it names |
 |---|---|---|---|
-| [Claritia](/pricing) | $49 | $49 | Stripe, PayPal, Square |
+| [Claritia](/pricing) | $59 | $59 | Stripe, PayPal, Square |
 | Tally | $0 | $0 | Stripe |
 | Paperform | $0 | $49, billed yearly | Stripe, PayPal, Square, Braintree |
 | Cognito Forms | $0 | $24 | Not on the page |
@@ -266,9 +266,9 @@ Same florist in every row. Each price is for the smallest plan that covers the m
 
 Your processor's own fee comes on top in every row. Tally and Paperform say they don't add a second one, and with Claritia the money never passes through us. The other four don't mention it on their pricing pages, so ask, and keep the reply.
 
-For this florist we'd say Tally if she's on Stripe, and it isn't close. If she's on Square, it's Cognito Forms for December, once they've confirmed they support it. Claritia is worth her $49 if she's still typing out the parking instructions by hand 120 times.
+For this florist we'd say Tally if she's on Stripe, and it isn't close. If she's on Square, it's Cognito Forms for December, once they've confirmed they support it. Claritia is worth her $59 if she's still typing out the parking instructions by hand 120 times.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form, the price and the thank-you emails. You can switch payments on when you pick a plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the form, the price and the thank-you emails. You can switch payments on when you pick a paid plan.
 
 ## How to Ask for a Deposit Without Annoying Anyone
 

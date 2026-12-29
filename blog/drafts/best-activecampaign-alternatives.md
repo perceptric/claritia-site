@@ -56,26 +56,27 @@ One thing people also say is that it's complicated. That's partly true and partl
 
 [Claritia](/) is an AI marketing platform for email, social posts and forms, and it's our own product. ActiveCampaign hands you a very capable builder and waits. In Claritia you write a sentence, like "Welcome everyone who fills in the day pass form, and invite them back a week later," and you get the workflow back with its emails already written.
 
-It all arrives as a draft. Somebody reads it, fixes the part that sounds nothing like your gym, and an owner approves it. The person at the desk doesn't have to learn what a branch is to notice that the opening hours are wrong. He can log in, too, because teammates don't cost anything.
+It all arrives as a draft. Somebody reads it, fixes the part that sounds nothing like your gym, and an owner approves it. The person at the desk doesn't have to learn what a branch is to notice that the opening hours are wrong. He can log in, too, because teammates don't cost anything on a paid plan.
 
 You give up some depth. Workflows start when somebody does something, like filling in a form, joining a list or placing a Shopify order. Claritia has no lead scoring, no predictive sending and no CRM. If you enjoy sitting with a big automation and adjusting every path in it, you'll miss ActiveCampaign.
 
 **Pros:**
-- Everyone can have a login, on every plan
+- Everyone can have a login, on every paid plan
 - [Social posts](/platform/social), forms and landing pages come with it
 - Contacts are free to store, and you pay by the emails you send
 
 **Cons:**
 - No scoring, pipeline or predictive sending
 - Texts only work through your own Twilio account
-- At 1,000 contacts, ActiveCampaign Starter is $15 and we're $49
+- At 1,000 contacts, ActiveCampaign Starter is $15 and we're $59
 
 **[Pricing](/pricing):**
-- Growth: $49/month for 10,000 emails, and $10 for every 10,000 more
-- Pro: $149/month for 50,000 emails
-- Scale: $399/month for 200,000 emails
+- Free: $0 for 500 emails a month and one person
+- Growth: $59/month for 10,000 emails, and $15 for every 10,000 more, up to three times
+- Pro: $199/month for 50,000 emails
+- Scale: $499/month for 200,000 emails
 
-**The gym pays:** $59 a month, for 20,000 emails
+**The gym pays:** $74 a month, for 20,000 emails
 
 ### 2. MailerLite
 
@@ -291,7 +292,7 @@ The same gym in every row: 5,000 contacts, four emails a month to each, three pe
 |---|---|---|
 | ActiveCampaign Starter | $79 | 1 person |
 | ActiveCampaign Pro | $205 | 3 people |
-| [Claritia](/) | $59 | Everyone |
+| [Claritia](/) | $74 | Everyone |
 | MailerLite | $49 | 3 people |
 | GetResponse | $95 | Not on the page |
 | Moosend | $48 | 5 people |
@@ -300,7 +301,7 @@ The same gym in every row: 5,000 contacts, four emails a month to each, three pe
 | Omnisend | $81 | Not on the page |
 | Brevo | More than $42 | Up to 3 people |
 
-Moosend, MailerLite, Zoho and Claritia are within $11 of each other. Don't let $11 decide this. You'll be looking at the thing every week.
+Moosend, MailerLite and Zoho are within $4 of each other. Don't let $4 decide this. You'll be looking at the thing every week. Claritia costs $22 to $26 more than those three, so pick it for the drafts and the logins, and not for the price.
 
 ## Which Automations Should You Move?
 

@@ -12,7 +12,7 @@ The newsletter tool didn't become a different product overnight. What changed is
 
 Whether that attempt is any good comes down to something none of the homepages mention. The AI only knows what's in the system. If your orders are in Shopify, your wholesale customers are in a spreadsheet and your best client is in somebody's head, it will plan a confident campaign around the third of your business it can see.
 
-So we've sorted these seven by that. For each one, what does it know about your customers, and what does it do with it? Then what does it cost, at 10,000 contacts and again at 15,000, because lists grow and prices don't always grow politely. We read the prices on December 22, 2026. Claritia is our product. It's at the top for small teams whose information is a bit all over the place, and it's the wrong choice if you have salespeople.
+So we've sorted these seven by that. For each one, what does it know about your customers, and what does it do with it? Then what does it cost, at 10,000 contacts and again at 15,000, because lists grow and prices don't always grow politely. The other six companies' prices are from December 22, 2026, and ours are from December 29. Claritia is our product. It's at the top for small teams whose information is a bit all over the place, and it's the wrong choice if you have salespeople.
 
 ## What Is an Agentic Marketing Platform?
 
@@ -66,16 +66,17 @@ What it doesn't have is a CRM. No deals, no pipeline, no scores. If you've got p
 
 **Cons:**
 - No CRM
-- No free plan, just a 14-day trial
+- The Free plan is for one person and 500 emails a month
 - Salesforce only connects on the biggest plan
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Scale: $399/month, 200,000 emails
-- 10,000 more emails: $10
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Scale: $499/month, 200,000 emails
+- 10,000 more emails: $15 on Growth, $10 on Pro, $7 on Scale
 
-**The sock company pays:** $79 a month. At 15,000 contacts, $89
+**The sock company pays:** $104 a month. At 15,000 contacts, $209, because it needs Pro by then
 
 ### 2. Klaviyo
 
@@ -263,7 +264,7 @@ The sock company again: 10,000 contacts, four emails a month each, and then the 
 
 | Platform | 10,000 people | 15,000 people | Who it would know best |
 |---|---|---|---|
-| [Claritia](/) Growth, with extra emails | $79 | $89 | Whoever you connect or upload |
+| [Claritia](/) Growth, then Pro, with extra emails | $104 | $209 | Whoever you connect or upload |
 | Mailchimp Standard | $135 | $230 | The list |
 | HighLevel Starter, one AI Employee | $147, plus usage | $147, plus usage | Whoever you bring in |
 | Klaviyo Email | $150 | $350 | The shoppers |
@@ -271,7 +272,7 @@ The sock company again: 10,000 contacts, four emails a month each, and then the 
 | HubSpot Professional | From $890 | Ask them | The shops |
 | Brevo Standard | Not shown to us | Not shown to us | The list |
 
-Ours is cheapest here because of how we charge, and you should know when it wouldn't be. We count emails. Send eight a month to everyone and that $79 becomes $109. Klaviyo's $150 already covers ten emails a person, so if you write to people all the time, do this sum again with your own numbers.
+Ours is the cheapest at 10,000 people because of how we charge, and you should know when it isn't. At 15,000, HighLevel's plan costs less, before usage. And we count emails. Send eight a month to 10,000 people and that $104 becomes $229. Klaviyo's $150 already covers ten emails a person, so if you write to people all the time, do this sum again with your own numbers.
 
 And read the last column before you read the prices a second time. Where does the money come from? If it's shoppers buying another pair, Klaviyo. If those 300 shops pay the rent, HubSpot, expensive or not. If the good months are the ones when something new comes out, that's what we're for.
 
@@ -307,7 +308,7 @@ For an online store, Klaviyo. For launches that need emails, posts and a form at
 
 ### How much does an agentic marketing platform cost?
 
-For 10,000 contacts, between $79 and $189 a month for the five we could price. HubSpot Professional starts at $890 with fewer contacts than that, plus $3,000 for onboarding.
+For 10,000 contacts, between $104 and $189 a month for the five we could price. HubSpot Professional starts at $890 with fewer contacts than that, plus $3,000 for onboarding.
 
 ### Will it send emails without asking me?
 

@@ -142,13 +142,13 @@ ActiveCampaign takes some time to learn. Build one automation completely, run it
 
 You don't have to choose one tool for everything. In a third arrangement, HubSpot stays as the place where the salespeople work, on the free tools or on Starter, and a separate tool handles the campaigns. This works when your team likes the CRM and the marketing side is what you'd pay $800 a month for.
 
-[Claritia](/compare/hubspot) is our own product, and it can be used this way. It keeps contacts the same in both systems. When a salesperson updates a job title in HubSpot, it changes in Claritia, and an edit in Claritia goes back to HubSpot. The connection is included in every plan and in the free trial.
+[Claritia](/compare/hubspot) is our own product, and it can be used this way. It keeps contacts the same in both systems. When a salesperson updates a job title in HubSpot, it changes in Claritia, and an edit in Claritia goes back to HubSpot. The connection is included in every paid plan and in the free trial, but not in the Free plan.
 
 ![A contact kept in step between HubSpot and Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
 
 The first-aid company could then ask for "a renewal campaign for offices trained last spring." Claritia would draft the emails, a LinkedIn post and a rebooking form, and put them on one calendar for the company to read and correct. None of it goes out before someone approves it.
 
-It costs $49 a month with unlimited teammates. That includes 10,000 emails, which is enough for 2,500 people at four emails a month.
+It costs $59 a month with unlimited teammates. That includes 10,000 emails, which is enough for 2,500 people at four emails a month.
 
 There are limits to consider. Its automation is simpler than ActiveCampaign's, it doesn't score leads, and it has no CRM of its own, so you need HubSpot or another one beside it. If your follow-up has many branches, try ActiveCampaign first.
 
@@ -182,6 +182,6 @@ We compare nine tools in our [HubSpot alternatives list](/blog/best-hubspot-alte
 
 Write your most important follow-up as a list of actions, the way we did for the first-aid company, and count them. If there are fewer than ten and your team wants a CRM, open a free HubSpot account and see whether people use it for a month. If there are more, build the follow-up during ActiveCampaign's 14-day trial.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to see a full campaign drafted, and add the HubSpot sync once you pick a plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to see a full campaign drafted, with the HubSpot sync included.
 
 Keep the list whichever tool you choose. It tells you what the software has to do, and that makes every demo and every price page easier to judge.

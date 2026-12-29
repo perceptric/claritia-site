@@ -51,17 +51,18 @@ What it won't do is pass a request from one coworker to another for a yes or no.
 
 **Pros:**
 - Replies by itself, in minutes
-- Unlimited forms and teammates
-- Sends leads to 11 CRMs from the first plan
+- Unlimited forms, and unlimited teammates on paid plans
+- Sends leads to 11 CRMs from the first paid plan
 
 **Cons:**
 - No HIPAA, at all
 - No approval steps between coworkers
-- No free plan after the 14-day trial
+- The Free plan stops at 100 answers a month and puts our badge on your forms
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 2,000 answers a month
-- Pro: $149/month, or $119 billed yearly, 10,000 answers a month
+- Free: $0, 100 answers a month, one person
+- Growth: $59/month, or $47 billed yearly, 2,500 answers a month
+- Pro: $199/month, or $159 billed yearly, 10,000 answers a month
 
 ### 2. Fillout
 
@@ -258,7 +259,7 @@ If the word "coded" made you tired, it's not for you. If it made you relieved, i
 - Professional: $20/month, 2,000 submissions
 - Business: $60/month, 20,000 submissions
 
-We connect to [Salesforce](/integrations/salesforce) too, in both directions, but only on our $399 plan. That's more than the Suite, so please don't buy it for the forms.
+We connect to [Salesforce](/integrations/salesforce) too, in both directions, but only on our $499 plan. That's more than the Suite, so please don't buy it for the forms.
 
 ## What a Year Would Cost One Real Sort of Office
 

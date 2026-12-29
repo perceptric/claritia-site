@@ -26,9 +26,9 @@ This guide compares eight form builders by how they connect to HubSpot, what the
 - HubSpot's free forms add contacts to your CRM. Conditional logic and multi-step forms need a paid HubSpot plan.
 - Check three things before the price: how the tool connects to HubSpot, whether logic is on the plan you would buy, and what happens after someone submits.
 - Top picks: [Claritia](/), [Fillout](https://www.fillout.com/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/), [Gravity Forms](https://www.gravityforms.com/), [Formstack](https://www.formstack.com/) and [Tally](https://tally.so/).
-- [Claritia](/) is the one to choose if each form should start a follow-up email and send the lead to HubSpot. The HubSpot connection is on every plan, and you can use it during the free trial.
+- [Claritia](/) is the one to choose if each form should start a follow-up email and send the lead to HubSpot. The HubSpot connection is on every paid plan, and you can use it during the free trial.
 
-We read these prices on December 22, 2026, on each company's own page. HubSpot's form features come from its help pages, read on December 26. Details about how each tool connects to HubSpot were read in November 2026.
+We read these prices on December 22, 2026, on each company's own page, and Claritia's on December 29. HubSpot's form features come from its help pages, read on December 26. Details about how each tool connects to HubSpot were read in November 2026.
 
 ## What is a HubSpot Forms alternative?
 
@@ -79,12 +79,12 @@ Look at the connection before the price, because a cheap form is no bargain if l
 - **The step after submit.** You may need a thank-you page, a booked meeting, a payment, a signature or a follow-up email.
 - **Clear limits.** Look for a price and a monthly response limit you can read without a sales call.
 
-The second check has the largest effect on cost. A first year of HubSpot Professional costs $12,600 billed yearly: twelve months at $800, plus $3,000 for onboarding. Claritia Growth is twelve months at $39, or $468. Fillout includes both logic and HubSpot for free:
+The second check has the largest effect on cost. A first year of HubSpot Professional costs $12,600 billed yearly: twelve months at $800, plus $3,000 for onboarding. Claritia Growth is twelve months at $47, or $564. Fillout includes both logic and HubSpot for free:
 
 :::stats
 title: First year of a form with logic, connected to HubSpot
 $12,600 | HubSpot Professional, with onboarding
-$468 | Claritia Growth, billed yearly
+$564 | Claritia Growth, billed yearly
 $0 | Fillout's free plan
 :::
 
@@ -110,7 +110,7 @@ The last column matters most here, because it shows how each tool gets a lead in
 
 | Tool | Best for | Free plan | Paid from | How it connects to HubSpot |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | 14-day free trial, 250 submissions | $39 a month, billed yearly | Native connection on every plan |
+| [Claritia](/) | Forms that send leads to HubSpot and start follow-up email | Yes, 100 submissions a month, without HubSpot | $47 a month, billed yearly | Native connection on every paid plan |
 | [Fillout](https://www.fillout.com/) | A free plan with HubSpot included | Yes, 1,000 responses a month | $15 a month, billed yearly | Native, on every plan |
 | [Typeform](https://www.typeform.com/) | Brand-led forms | Yes, 10 responses a month | $28 a month, billed yearly | Maps questions to HubSpot properties |
 | [Jotform](https://www.jotform.com/) | Creating more than contacts | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Creates contacts, deals, tickets and companies |
@@ -130,7 +130,7 @@ Fillout Free: 0
 Gravity Forms Basic: 5
 Tally with Zapier: 19.99
 Jotform Bronze: 34
-Claritia Growth: 39
+Claritia Growth: 47
 Paperform Pro: 49
 Typeform Plus: 56
 Formstack Forms: 83
@@ -179,20 +179,21 @@ The sync continues after the first answer. If someone corrects a job title in Hu
 
 - **Contacts only:** It creates and updates HubSpot contacts. For deals or tickets, choose Jotform.
 - **No meeting booking:** Keep HubSpot's scheduler or another one, and link to it from the thank-you screen.
-- **No free plan:** The trial ends after 14 days.
+- **No HubSpot on the Free plan:** The connection starts on Growth. The Free plan is for one person and 100 submissions a month.
 - **Newer tool:** Its app marketplace and community are smaller than those of the older names, and it has no Zapier or Make apps yet.
 
 ### Pricing
 
-Claritia charges by the emails you send in a month. Every plan has forms, social posts and unlimited teammates:
+Claritia charges by the emails you send in a month. Every plan has forms and social posts, and every paid plan has unlimited teammates:
 
-- **Free trial:** $0 for 14 days, with no card. It includes 1,000 emails, 250 submissions and 100 AI credits, without HubSpot.
-- **Growth:** $49 a month, or $39 billed yearly. It adds HubSpot and other CRMs, your own wording and timing for follow-up emails, e-signatures and Stripe payments, with 10,000 emails and 2,000 submissions a month.
-- **Pro:** $149 a month, or $119 billed yearly. It includes 50,000 emails and 10,000 submissions a month, plus partial answers and follow-up emails from your own domain.
-- **Scale:** $399 a month, or $319 billed yearly. It includes 200,000 emails and unlimited submissions a month, plus Salesforce and your own domain for forms.
+- **Free trial:** $0 for 14 days on Pro, with no card. It includes 1,000 emails, 250 submissions, 100 AI credits and the HubSpot connection.
+- **Free:** $0. It includes 500 emails, 100 submissions and 100 AI credits a month for one person, without HubSpot.
+- **Growth:** $59 a month, or $47 billed yearly. It adds HubSpot and other CRMs, your own wording and timing for follow-up emails, e-signatures and Stripe payments, with 10,000 emails and 2,500 submissions a month.
+- **Pro:** $199 a month, or $159 billed yearly. It includes 50,000 emails and 10,000 submissions a month, plus partial answers and follow-up emails from your own domain.
+- **Scale:** $499 a month, or $399 billed yearly. It includes 200,000 emails and unlimited submissions a month, plus Salesforce and your own domain for forms.
 - **Enterprise:** Custom.
 
-Extra emails cost $10 a month for 10,000 on any paid plan.
+Another 10,000 emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a quote form and see the follow-up email drafted for you.
 
@@ -486,7 +487,7 @@ Start from what should happen in HubSpot when someone submits:
 
 If HubSpot's free forms already do what you need, keep them. One tool fewer is a real advantage.
 
-The IT company can start without paying. Its 40 monthly quote requests fit Fillout's free plan. Its 80 support requests fit Jotform's free plan, as long as a test ticket reaches HubSpot. If quote requests then wait for hours because everyone is on site, a tool that sends the first email by itself is worth $39 a month.
+The IT company can start without paying. Its 40 monthly quote requests fit Fillout's free plan. Its 80 support requests fit Jotform's free plan, as long as a test ticket reaches HubSpot. If quote requests then wait for hours because everyone is on site, a tool that sends the first email by itself is worth $47 a month.
 
 Before a form goes live, send one test lead and compare it with the record in HubSpot. This catches the usual mistakes:
 
@@ -520,7 +521,7 @@ Yes. The form builder is free, and each person who submits is added to your HubS
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Fillout, Jotform, Paperform and Typeform have their own HubSpot connections, and Gravity Forms has an add-on. Claritia connects to HubSpot on every plan.
+Yes. Fillout, Jotform, Paperform and Typeform have their own HubSpot connections, and Gravity Forms has an add-on. Claritia connects to HubSpot on every paid plan.
 
 ### Will I lose HubSpot tracking if I switch?
 
@@ -528,7 +529,7 @@ You keep your leads as long as the new form connects to HubSpot. To keep campaig
 
 ### Which HubSpot Forms alternative has conditional logic for free?
 
-Fillout, Jotform, Paperform and Tally include it on their free plans. Typeform does too, though its free plan stops at 10 responses a month. Claritia includes it on every plan and in the free trial.
+Fillout, Jotform, Paperform and Tally include it on their free plans. Typeform does too, though its free plan stops at 10 responses a month. Claritia includes it on its Free plan too, which stops at 100 submissions a month and leaves out HubSpot.
 
 ### Can a form send the lead to HubSpot and follow up by email?
 

@@ -10,7 +10,7 @@ You made a landing page on a Tuesday night and it looks better than your actual 
 
 That's the trouble with Leadpages for a small team, and it isn't really Leadpages' fault. It makes pages. It's very good at pages. What happens after somebody fills one in is up to you, and you'll need another tool, another login and another bill to do it.
 
-All 8 tools here make the page and send the email. We read their pricing pages on December 22, 2026, and worked out what each one costs with 2,500 people on your list. Claritia is our product, and it's first because we built it for exactly this kind of team. If you test headlines for a living, though, none of these will beat Leadpages at it, and we've put that near the top so you can leave early.
+All 8 tools here make the page and send the email. We read their pricing pages on December 22, 2026, and worked out what each one costs with 2,500 people on your list. Claritia is our product, with prices from December 29, and it's first because we built it for exactly this kind of team. If you test headlines for a living, though, none of these will beat Leadpages at it, and we've put that near the top so you can leave early.
 
 ## Before You Leave Leadpages
 
@@ -59,19 +59,19 @@ We don't do heatmaps, split tests or pages that change to match an ad. If you kn
 
 **Pros:**
 - The page, the emails and the posts are drafted together
-- Unlimited teammates on every plan
+- Unlimited teammates on every paid plan
 - No limit on contacts
 
 **Cons:**
 - No heatmaps or split tests
-- Form follow-ups from your own domain start on Pro, at $149
-- No free plan after the 14-day trial
+- Form follow-ups from your own domain start on Pro, at $199
+- A small Free plan: 500 emails, 100 form answers and one person
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails, 2,000 form answers
-- Pro: $149/month, 50,000 emails, 10,000 form answers
+- Growth: $59/month, 10,000 emails, 2,500 form answers
+- Pro: $199/month, 50,000 emails, 10,000 form answers
 
-**The kayak company pays:** $49 a month
+**The kayak company pays:** $59 a month
 
 ### 2. MailerLite
 
@@ -272,7 +272,7 @@ Same company in every row: 2,500 people, about four emails a month, a new page f
 | Tool | Monthly bill | Landing pages | Who can log in |
 |---|---|---|---|
 | Leadpages Business and MailerLite | $82 | 50 | 1 editor, plus 3 |
-| [Claritia](/pricing) | $49 | On every plan | Everyone |
+| [Claritia](/pricing) | $59 | On every plan | Everyone |
 | MailerLite Comfort | $33 | 10 | 3 |
 | Systeme.io Startup | $17 | 10 funnels | Everyone |
 | GetResponse Starter | $29 | Included | Not on the page |

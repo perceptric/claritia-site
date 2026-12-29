@@ -12,7 +12,7 @@ Your next newsletter is in three weeks. It's about something else.
 
 That's the gap an email sequence fills. You write a few emails once, and each new person gets them on their own schedule, starting the minute they show up. The software for it isn't hard to find. Choosing is harder, because half the results are for salespeople who email strangers, and that's a different job with different rules.
 
-This list is only about the first kind, emails to people who asked. We took one short sequence, ran the numbers for it through seven tools, and wrote down which one we'd choose for which business. We read the prices on December 22, 2026, on the companies' own sites. Claritia is ours. It's first for people who know exactly what they'd like to send and never find the time to write it.
+This list is only about the first kind, emails to people who asked. We took one short sequence, ran the numbers for it through seven tools, and wrote down which one we'd choose for which business. We read the prices on December 22, 2026, on the companies' own sites, and ours on December 29. Claritia is ours. It's first for people who know exactly what they'd like to send and never find the time to write it.
 
 ## The Sequence We'll Use
 
@@ -75,24 +75,25 @@ Finish this sentence: "The first email goes out when somebody..."
 
 You'd type something like "five emails for people who downloaded our first hive checklist, ending with an offer to call". Claritia drafts all five in your voice and sets the days between them. You fix what's off, which is a much nicer job than starting from nothing, and an owner approves it before anyone gets a thing. It can make the form that starts it too, and a few social posts to send people to the form.
 
-A sequence can start from a form on any plan. From Growth up, a Shopify order or a Stripe payment can start one. Every email counts towards your monthly total, so do the sum above with your own numbers first.
+A sequence can start from a form or a Shopify order on any plan. From Growth up, a Stripe payment can start one, and you can set your own wording and waits. Every email counts towards your monthly total, so do the sum above with your own numbers first.
 
 **Pros:**
 - Drafts the whole sequence, plus the form and the posts
 - Works on every plan, for any number of contacts
-- Unlimited teammates
+- Unlimited teammates on every paid plan
 
 **Cons:**
-- No free plan after the 14-day trial
+- The Free plan is small: 500 emails a month, for one person
 - No contact scoring
 - More than you need if the emails are already written
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Extra emails: $10 for 10,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15 for 10,000 on Growth, $10 on Pro
 
-**The bee course pays:** $49 a month
+**The bee course pays:** $59 a month
 
 ### 2. Sender
 
@@ -273,11 +274,11 @@ We'd have liked to include Drip and Encharge, but we couldn't read their prices.
 | GetResponse | $29 or $69 | One, or unlimited | 14 days |
 | Customer.io | About $35 to $79 | No limit shown | Free to start |
 | ActiveCampaign | $39, billed yearly | No limit shown | 14 days |
-| [Claritia](/pricing) | $49 | On every plan | 14 days |
 | Loops | $49 | On every plan | Free plan |
+| [Claritia](/pricing) | $59 | On every plan | Free plan, or 14 days |
 | Mailmodo | More than $99 | 10 on Pro | Free plan |
 
-Six of these seven are within $50 of each other if you leave out the expensive versions. One extra booking a month pays for any of them. So go with whichever one will get your emails written and sent this month, because at the moment you have none.
+Six of these seven are within $60 of each other if you leave out the expensive versions. One extra booking a month pays for any of them. So go with whichever one will get your emails written and sent this month, because at the moment you have none.
 
 ## Test It in Half an Hour
 
@@ -325,7 +326,7 @@ Then switch it on with three emails. You can add the other two next month. The p
 
 ### Is there free email sequence software?
 
-Yes. Sender covers up to 2,500 people, Loops up to 1,000, and Mailmodo has a free plan with one active sequence for 500. We'd start with Sender.
+Yes. Sender covers up to 2,500 people, Loops up to 1,000, and Mailmodo has a free plan with one active sequence for 500. Claritia's Free plan stops at 500 emails a month, for any number of people. We'd start with Sender.
 
 ### How many emails should a sequence have?
 

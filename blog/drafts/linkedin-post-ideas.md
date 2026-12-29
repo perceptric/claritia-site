@@ -359,7 +359,7 @@ Then answer the comments. That's where the person who'd introduce you to three o
 
 If a draft comes with a neat little lesson at the end, delete it, and tell Claritia that you don't do lessons. It keeps a note of how you sound and you can edit that note.
 
-It doesn't do any of the talking for you in the comments, and it can't know about the basement until you mention it. Growth is [$49 a month](/pricing) with a 14-day trial. If you'll only ever post to LinkedIn, from one profile, LinkedIn's own free scheduler will do.
+It doesn't do any of the talking for you in the comments, and it can't know about the basement until you mention it. Growth is [$59 a month](/pricing) with a 14-day trial, and there's a Free plan with one social account. If you'll only ever post to LinkedIn, from one profile, LinkedIn's own free scheduler will do.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn what happened this week into a LinkedIn post you'd put your name to.
 

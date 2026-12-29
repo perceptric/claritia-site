@@ -130,8 +130,8 @@ title: Price a month, billed yearly
 columns: Tool | 60 leads | 120 leads | Why
 Fillout | $0 | $0 | +1,000 free
 Jotform | $0 | $34 | -Free stops at 100
+Claritia | $0 | $47 | -Free stops at 100
 Typeform | $28 | $56 | -Basic includes 100
-Claritia | $39 | $39 | +Room for 2,000
 Paperform | $49 | $49 | +Unlimited on Pro
 :::
 
@@ -141,11 +141,11 @@ Typeform also sells extra responses on Basic, but its pricing page doesn't show 
 
 ## The 8 best lead generation form builders in 2027
 
-We read these prices on December 22, 2026, on each company's own page. The prices for Unbounce and Zoho Forms were read in November 2026.
+We read these prices on December 22, 2026, on each company's own page, and Claritia's on December 29. The prices for Unbounce and Zoho Forms were read in November 2026.
 
 | Tool | Best for | Free plan | Paid from | What happens after submit |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up on their own | 14-day free trial, 250 submissions | $39 a month, billed yearly | A follow-up email goes out. The lead also goes to your CRM |
+| [Claritia](/) | Forms that start follow-up on their own | Yes, 100 submissions and 500 emails a month | $47 a month, billed yearly | A follow-up email goes out. On paid plans, the lead also goes to your CRM |
 | [HubSpot forms](https://www.hubspot.com/products/marketing/forms) | Teams already in HubSpot | Yes, free forms | $20 a seat a month (Starter) | The lead becomes a HubSpot contact |
 | [Typeform](https://www.typeform.com/) | Brand-led lead forms | Yes, 10 responses a month | $28 a month, billed yearly | Answers go to HubSpot and other tools. Follow-up emails are a paid add-on |
 | [Fillout](https://www.fillout.com/) | High volume on a small budget | Yes, 1,000 responses a month | $15 a month, billed yearly | Sends to HubSpot and other tools on every plan |
@@ -154,15 +154,15 @@ We read these prices on December 22, 2026, on each company's own page. The price
 | [Unbounce](https://unbounce.com/) | Landing pages built around a form | No, 14-day trial | $29 a month, billed monthly | The form passes the lead to your other tools |
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams on Zoho CRM | Yes, 3 forms and 500 submissions a month | $10 a month, billed yearly | The lead goes to Zoho CRM |
 
-This chart shows how far each free plan goes in a month. Claritia's figure is for the whole 14-day trial. HubSpot's forms are free too, and its pricing page doesn't give a submission limit:
+This chart shows how far each free plan goes in a month. Claritia's 14-day trial has room for 250, and the figure here is for the Free plan that follows it. HubSpot's forms are free too, and its pricing page doesn't give a submission limit:
 
 :::chart
 title: How many leads you can collect for free in a month
 unit: 
-pick: Claritia (14-day trial)
+pick: Claritia
 Fillout: 1,000
 Zoho Forms: 500
-Claritia (14-day trial): 250
+Claritia: 100
 Jotform: 100
 Paperform: 30
 Typeform: 10
@@ -195,14 +195,14 @@ The sign company could split by "What do you need?" and wait two days before ask
 
 - **Tracking:** hidden fields catch UTM tags, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags.
 - **Spam control:** Cloudflare spam protection, a honeypot, a rate limit and disposable email blocking.
-- **CRM links:** the form sends leads to HubSpot, Pipedrive, Attio and more. See how the [HubSpot integration](/integrations/hubspot) works.
+- **CRM links:** on paid plans, the form sends leads to HubSpot, Pipedrive, Attio and more. See how the [HubSpot integration](/integrations/hubspot) works.
 - **Alerts:** a Slack, Teams or Discord message announces each new lead.
 
 ### Pros
 
 - **Fast replies:** the form and the follow-up email are in the same tool.
 - **Spam checks for everyone:** all four are on every plan.
-- **No cost per seat:** you can add the whole team on any plan.
+- **No cost per seat:** you can add the whole team on any paid plan.
 
 ### Cons
 
@@ -215,12 +215,13 @@ The sign company could split by "What do you need?" and wait two days before ask
 You pay for the emails you send. Forms and social posts are part of every plan, and the trial needs no card.
 
 - **Free trial:** $0 for the first 14 days, with room for 1,000 emails, 250 submissions and 100 AI credits.
-- **Growth:** $49 a month ($39 billed yearly) for 10,000 emails, 2,000 submissions and 1,000 AI credits. It opens up HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro:** $149 a month ($119 billed yearly) for 10,000 submissions, 50,000 emails and 5,000 AI credits. You also get partial answers, inbox health, your own tracking domain and follow-ups sent from your domain.
-- **Scale:** $399 a month ($319 billed yearly) for unlimited submissions, 200,000 emails and 15,000 AI credits. This is the first plan with Salesforce and your own form domain.
+- **Free:** $0 for 500 emails, 100 submissions and 100 AI credits a month, for one person. Your forms carry the Claritia badge, and there is no CRM sync.
+- **Growth:** $59 a month ($47 billed yearly) for 10,000 emails, 2,500 submissions and 2,000 AI credits. It opens up HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions, 50,000 emails and 7,500 AI credits. You also get partial answers, inbox health, your own tracking domain and follow-ups sent from your domain.
+- **Scale:** $499 a month ($399 billed yearly) for unlimited submissions, 200,000 emails and 20,000 AI credits. This is the first plan with Salesforce and your own form domain.
 - **Enterprise:** custom volume and a named account manager.
 
-Extra emails start at $10 a month for 10,000. If you get only a dozen leads a month, Growth is far more than you need, and a free form tool may be enough for now.
+If you run out of emails, 10,000 more are $15 a month on Growth, $10 on Pro and $7 on Scale. If you get only a dozen leads a month, Growth is far more than you need, and the Free plan or another free form tool may be enough for now.
 
 ## 2. HubSpot forms
 
@@ -567,7 +568,7 @@ Claritia has no built-in booking. Its thank-you screen can show a button to your
 
 ### Which lead form builders connect to HubSpot?
 
-Fillout, Jotform, Paperform and Typeform all offer a HubSpot connection, and so does Claritia. HubSpot's own forms add leads straight to its CRM.
+Fillout, Jotform, Paperform and Typeform all offer a HubSpot connection, and so does Claritia on its paid plans. HubSpot's own forms add leads straight to its CRM.
 
 ## Get started with Claritia
 

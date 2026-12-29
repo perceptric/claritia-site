@@ -10,7 +10,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIRS = [ROOT / "blog" / "posts", ROOT / "blog" / "drafts"]
-GONE = r"\b(TikTok|YouTube|Pinterest) post\w* (?:in|from|with) Claritia|Claritia(?:'s)? (?:free plan|Starter|Business)\b"
+GONE = r"\b(TikTok|YouTube|Pinterest) post\w* (?:in|from|with) Claritia|Claritia(?:'s)? (?:Starter|Business)\b"
 
 
 def captions(body):

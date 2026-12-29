@@ -97,7 +97,7 @@ Here is what a published page looks like to the person booking.
 A booking tool makes sense when your meetings start on your website, when you want questions answered before the call, or when you need round robin across a sales team. Here's how it works in [Claritia](/):
 
 1. Open **Meetings** and sign in with Microsoft. Microsoft 365 and Outlook.com accounts both work.
-2. Pick the calendars that count as busy and the one that gets new meetings. Free connects one calendar per seat, and paid plans connect six.
+2. Pick the calendars that count as busy and the one that gets new meetings.
 3. Create a meeting type and set its location to **Microsoft Teams**.
 4. Set working hours, buffers, notice and daily caps.
 5. Share the booking page, put it in an email, or add it to the last page of a form.
@@ -106,7 +106,7 @@ Outlook tells Claritia as soon as your calendar changes, so a taken time never s
 
 ![Claritia availability settings with a connected calendar, working hours by day, buffer and notice](/assets/blog/ui/ui-meetings-availability.webp)
 
-If you want new leads posted in a Teams channel as well, the [Microsoft Teams integration](/integrations/microsoft-teams) does that on Starter and up.
+If you want new leads posted in a Teams channel as well, the [Microsoft Teams integration](/integrations/microsoft-teams) does that on every plan.
 
 ## Step 5: Find a meeting time with Scheduling Poll
 
@@ -161,7 +161,7 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 It connects Outlook or Microsoft 365 on every plan and adds a Teams link to each meeting for work and school accounts. Booking can sit inside a form, so you learn who's coming before they pick a time.
 
-Round robin with weights is on Pro. The free plan has one meeting type on one calendar, and Claritia is a newer tool with a smaller marketplace than the big names.
+Claritia is a newer tool with a smaller marketplace than the big names.
 
 ### 2. Microsoft Bookings
 
@@ -209,7 +209,7 @@ Yes, in booking tools that support both. In Claritia, connect Zoom and pick it a
 
 ### Can a team share one Teams booking link?
 
-Yes. Shared Bookings lets customers book with your staff. In Claritia, round robin on Pro shares bookings across the team and reads each person's Outlook calendar.
+Yes. Shared Bookings lets customers book with your staff. In Claritia, round robin shares bookings across the team and reads each person's Outlook calendar.
 
 ## Get started with Claritia
 

@@ -21,7 +21,7 @@ This guide helps you decide, and then takes you through the move in order: what 
 - You can import with an API key on Growth and up, or with a CSV file on any plan, including the trial. Only a workspace owner can start a move with the API key.
 - The API import keeps unsubscribed readers unsubscribed. If you use a CSV file, you add those addresses to **Blocked addresses** yourself.
 - If any readers pay you through beehiiv, decide what happens to them before you downgrade or close anything.
-- The price depends on how often you send. At 10,000 readers, a weekly letter costs less in Claritia, and a letter every weekday costs less in beehiiv.
+- The price depends on how often you send. At 10,000 readers, a weekly letter costs less in Claritia, as long as you stay within 40,000 emails a month. Two or more letters a week cost less in beehiiv.
 
 ## Should you move from beehiiv to Claritia?
 
@@ -299,19 +299,19 @@ The two tools count different things, so neither is cheaper for everyone:
 
 This means that your sending schedule decides the answer. In beehiiv, a second issue in the same week costs nothing extra. In Claritia, it doubles the number of emails, and the price goes up.
 
-The chart shows both at 10,000 readers, for four schedules. The prices are for monthly billing. Claritia's figures are the Growth plan, which costs $49 and includes 10,000 emails, plus the extra email packs that each schedule needs. beehiiv's price was read on December 22, 2026.
+The chart shows both at 10,000 readers, for four schedules. The prices are for monthly billing. Claritia's figures are the cheapest plan that fits each schedule, plus the extra email packs it needs. That's Growth, at $59 with 10,000 emails, for the first row, Pro for the second and Scale for the last two. beehiiv's price was read on December 22, 2026, and ours on December 29.
 
 :::chart
 title: Monthly cost for 10,000 readers, by how often you send
 unit: $
 series: beehiiv Lite | Claritia
-4 issues a month: 139 | 79
-8 issues a month: 139 | 109
-12 issues a month: 139 | 129
-22 issues a month: 139 | 199
+4 issues a month: 139 | 104
+8 issues a month: 139 | 229
+12 issues a month: 139 | 499
+22 issues a month: 139 | 513
 :::
 
-Four issues a month is the school's schedule, at one letter a week. It would pay $79 in Claritia and $139 for beehiiv Lite. The gap closes as it sends more. At 12 issues a month, which is about three a week, Claritia is still $10 cheaper. At 22, which is every weekday, it costs $60 more. If the school ever started a daily phrase email, beehiiv would be the cheaper choice.
+Four issues a month is the school's schedule, at one letter a week. It would pay $104 in Claritia and $139 for beehiiv Lite. That's the only schedule here where Claritia costs less. At 8 issues a month, which is about two a week, it costs $90 more than beehiiv. At 12 it costs $360 more, and at 22, which is every weekday, $374 more. If the school ever started a second weekly letter, beehiiv would be the cheaper choice.
 
 A newsletter is rarely all you send, though. In beehiiv, a reminder about a course is free, so you may not have been counting them. In Claritia, every reminder adds to the total, so count them before you compare. This is the school's month when a new term opens:
 
@@ -321,10 +321,10 @@ columns: Send | Readers | Emails
 Weekly letter, 4 issues | 10,000 readers | 40,000 emails
 Last places on the course | 600 who clicked | 600 emails
 Total | 5 sends | 40,600 emails
-pop: mail | 600 over the 40,000 mark | One more pack, $10 that month
+pop: mail | 600 over the 40,000 mark | Too many for Growth, so Pro that month
 :::
 
-The four letters fit the packs exactly. The reminder is small, because it only goes to the 600 people who clicked on the course, but it takes the school over the 40,000 mark, so it needs one more pack. That month costs $89, which is still below beehiiv Lite. A month with five Tuesdays and no reminder costs the same.
+The four letters fit Growth and its three extra packs exactly. The reminder is small, because it only goes to the 600 people who clicked on the course, but it takes the school over the 40,000 mark. Growth can't add a fourth pack, so that month needs Pro, at $199, which is $60 more than beehiiv Lite. A month with five Tuesdays and no reminder costs the same. To stay on Growth in a four-letter month, the school could leave out 150 readers who never open, which saves the 600 emails.
 
 To compare the two for your own list, use [beehiiv's calculator](https://www.beehiiv.com/pricing) and Claritia's [pricing page](/pricing), which lists the plans and the extra email packs. Multiply your readers by the issues you send in a month, and add your reminders.
 
@@ -411,7 +411,7 @@ Often, yes. The free plan covers up to 2,500 subscribers, so it can suit a small
 
 ### Which has a better free plan, beehiiv or Claritia?
 
-beehiiv does. It's free up to 2,500 readers with unlimited sends. Claritia has no free plan. It has a 14-day trial with 1,000 emails, and then starts at $49 a month, or $39 a month billed yearly.
+beehiiv does. It's free up to 2,500 readers with unlimited sends. Claritia's Free plan stops at 500 emails a month. Paid plans start at $59 a month, or $47 a month billed yearly, and there's a 14-day trial with 1,000 emails.
 
 ## Get started with Claritia
 

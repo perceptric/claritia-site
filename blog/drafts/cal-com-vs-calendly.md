@@ -12,7 +12,7 @@ The differences are in the plans. Cal.com gives a single user far more for free,
 
 Calendly has a smaller free plan but a long list of extras for sales teams and large companies.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to let form answers pick the meeting and the person, with booking inside forms on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to let form answers pick the meeting and the person, with unlimited forms on the Free plan.
 
 Below, we compare them on free plans, team pricing, round robin, routing, CRM sync and hosting, then give a pick for each kind of team.
 
@@ -151,15 +151,15 @@ If your meetings start from a form on your own site, there's one more option.
 
 What it offers next to Cal.com and Calendly:
 
-- **Booking inside forms:** On the free plan, with Google Calendar and Outlook.
-- **Routing by any answer:** On Pro, with a routing log that shows why each person was picked.
-- **Round robin:** Weights, priority, caps and away days on Pro.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
-- **Keep your old tool running:** On Starter, bookings from [Calendly](/integrations/calendly) and [Cal.com](/integrations/cal-com) come into Claritia while you move.
+- **Booking inside forms:** With Google Calendar and Outlook.
+- **Routing by any answer:** With a routing log that shows why each person was picked.
+- **Round robin:** Weights, priority, caps and away days.
+- **One price for the team:** Teammates are free and unlimited on every paid plan.
+- **Keep your old tool running:** Bookings from [Calendly](/integrations/calendly) and [Cal.com](/integrations/cal-com) come into Claritia while you move.
 
 ![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 
-Starter is $15 a seat a month ($12 billed yearly), and Pro is $39 ($31 billed yearly). See [pricing](/pricing) for every plan.
+The Free plan is for one person, with 100 form answers and 500 emails a month. Growth is $59 a month ($47 billed yearly) and Pro is $199 ($159 billed yearly), each for any number of people. See [pricing](/pricing) for every plan.
 
 Claritia has limits too. It's newer, with a smaller app marketplace and community. It has no Zapier or Make apps listed yet, and you can't host it yourself the way you can with Cal.com.
 

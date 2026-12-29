@@ -221,7 +221,7 @@ And write the email so it's harmless if it does go astray. "There's news in your
 
 ## Sending College Emails With Claritia
 
-We make [Claritia](/solutions/education). It plans campaigns and drafts the emails, posts and forms, and there are two reasons it suits a college with a lot of cooks. Teammates are free and unlimited, so the library and the sports office can both have a login without anyone asking who's paying. And nothing goes out until an owner has seen the subject line, the list and the send time, and approved it. That's your second person, built in.
+We make [Claritia](/solutions/education). It plans campaigns and drafts the emails, posts and forms, and there are two reasons it suits a college with a lot of cooks. Teammates are free and unlimited on every paid plan, so the library and the sports office can both have a login without anyone asking who's paying. And nothing goes out until an owner has seen the subject line, the list and the send time, and approved it. That's your second person, built in.
 
 ![Claritia waiting for a yes, with the subject, the list and the send time shown together](/assets/blog/ui/ui-ai-approval.webp)
 
@@ -236,7 +236,7 @@ You pay for the emails you send and not for the people on the list, which helps 
 | Alumni | 14,000 | 1 | 14,000 |
 | **Total** | | | **20,600** |
 
-The Growth plan is $49 a month with 10,000 emails. Two extra packs of 10,000 at $10 each bring that month to $69. In a month without the newsletter it's 6,600 emails, so you'd be back to $49. (Prices read on December 22, 2026. They're all on the [pricing page](/pricing).)
+The Growth plan is $59 a month with 10,000 emails. Two extra packs of 10,000 at $15 each bring that month to $89. In a month without the newsletter it's 6,600 emails, so you'd be back to $59. (Prices read on December 29, 2026. They're all on the [pricing page](/pricing).)
 
 Whatever tool you use, talk to IT in the first week and not the last. They have to add a few records to your domain so that inboxes know the email is really from you. Google also [asks](https://support.google.com/a/answer/14229414) anyone sending 5,000 or more emails a day to Gmail addresses for SPF, DKIM and DMARC records and a one-click unsubscribe, and a newsletter to 14,000 graduates could get you there in one morning.
 

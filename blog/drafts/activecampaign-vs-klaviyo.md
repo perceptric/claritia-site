@@ -138,7 +138,7 @@ ActiveCampaign and Klaviyo are both good at sending the right email at the right
 
 ![A follow-up workflow in Claritia that splits by who opened the first email](/assets/blog/ui/ui-app-email.webp)
 
-You pay for the emails you send, and your list can be any size. If you email everyone four times a month, 5,000 people cost $59 a month and 10,000 cost $79, billed monthly. Everyone on your team can log in, so the cleaning company's three people wouldn't change the price.
+You pay for the emails you send, and your list can be any size. If you email everyone four times a month, 5,000 people cost $74 a month and 10,000 cost $104, billed monthly. Everyone on your team can log in on any paid plan, so the cleaning company's three people wouldn't change the price.
 
 There are real gaps, and they fall in the areas where the other two are strongest. Claritia has no pipeline of its own, though it does sync with [HubSpot](/integrations/hubspot). Checkout reminders work for Shopify stores only, and nothing can start from a product view. Texts go through a Twilio account that you set up yourself. If a deal board or detailed shopping emails are central to how you earn money, choose ActiveCampaign or Klaviyo.
 

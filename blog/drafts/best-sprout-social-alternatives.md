@@ -10,7 +10,7 @@ Somewhere in your Sprout Social account there's a person who logs in once a mont
 
 Sprout charges by the seat. It's a very good tool, and for a company with a customer care team on Instagram all day, the price can be fair. For three people who share the social accounts between other jobs, it's harder to explain when finance asks. And with the renewal coming up, finance will ask.
 
-So here are 8 alternatives. We've sorted them by which part of Sprout you'd miss, because nobody uses all of it. We also priced each one for the same team, three people with eight accounts, so you can compare like with like. Everything comes from the companies' own pages, read on December 22, 2026.
+So here are 8 alternatives. We've sorted them by which part of Sprout you'd miss, because nobody uses all of it. We also priced each one for the same team, three people with eight accounts, so you can compare like with like. Everything comes from the companies' own pages, read on December 22, 2026, and on December 29 for ours.
 
 Claritia is our product. It's first for teams whose social posts are mostly there to fill events, launches and offers. It has no private messages, no reviews and no listening. If that's what you do in Sprout all day, start at number 2.
 
@@ -69,11 +69,11 @@ What you'd lose is the customer care side. Claritia collects comments, and that'
 - LinkedIn, Instagram, X and Facebook, and no others
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, 5 accounts
-- Pro: $149/month, or $119 billed yearly, 15 accounts
-- Scale: $399/month, or $319 billed yearly, 50 accounts
+- Growth: $59/month, or $47 billed yearly, 5 accounts
+- Pro: $199/month, or $159 billed yearly, 15 accounts
+- Scale: $499/month, or $399 billed yearly, 50 accounts
 
-**Three people, eight accounts:** $119 a month, as long as none of the eight is TikTok or YouTube
+**Three people, eight accounts:** $159 a month, as long as none of the eight is TikTok or YouTube
 
 ### 2. Vista Social
 
@@ -281,7 +281,7 @@ Three people and eight accounts in every row. Prices are for yearly billing, exc
 | Tool | A month | Private messages? | Listening? | X costs extra? |
 |---|---|---|---|---|
 | Sprout Social Professional | $897 | Yes | Paid add-on | Not mentioned |
-| [Claritia](/) Pro | $119 | No | No | No |
+| [Claritia](/) Pro | $159 | No | No | No |
 | Vista Social Advanced | $160 | Yes | Yes | $29 |
 | Statusbrew Standard | $129 | Check during the trial | From Premium | Not listed |
 | Agorapulse Standard | $237 | Yes | Add-on | Yes, ask |

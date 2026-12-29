@@ -10,7 +10,7 @@ A small business books time in many shapes. A studio books classes, while an age
 
 The biggest difference between these tools is how they charge. Most charge per person or per calendar. A few charge by the number of bookings each month. Before you compare features, count who on your team takes bookings and roughly how many you get in a month. That one step makes the prices below easy to compare.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to let clients fill in your form and book a time inside it, and pay only for teammates people can book.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to let clients fill in your form and book a time inside it, with unlimited teammates on every paid plan.
 
 Below, we compare 8 scheduling tools for small business on free plans, how each one charges, reminders and client forms.
 
@@ -49,7 +49,7 @@ Most tools here handle a basic booking page. These five checks show which one fi
 
 | Tool | Best for | Free plan | Paid from | How you're charged |
 |---|---|---|---|---|
-| [Claritia](/) | Teams that book clients from website forms | Yes | $12 a seat a month billed yearly | Per bookable seat; form builders are free |
+| [Claritia](/) | Teams that book clients from website forms | Yes, 1 person | $47 a month billed yearly | By emails sent; teammates are free on paid plans |
 | [Acuity Scheduling](https://acuityscheduling.com/) | Service businesses with intake forms | No, 7-day trial | $16 a month billed yearly | By number of calendars |
 | [Setmore](https://www.setmore.com/) | Small staff teams on a tight budget | Yes, up to 4 users | See their pricing page | Per user on paid plans |
 | [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) | Businesses already on Microsoft 365 | Comes with some plans | See their pricing page | Part of a Microsoft 365 licence |
@@ -68,37 +68,36 @@ A client fills in your form and books a time inside it, so you get their details
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and test the full flow on your own site with 250 form submissions a month.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and test the full flow on your own site with 100 form submissions a month.
 
 ### Key features
 
 - **Booking inside forms:** On the free plan, with working hours, buffers and daily caps. See [Claritia Forms](/products/forms) for the form side.
 - **Reminders:** A day and an hour before each meeting, with reschedule and cancel links.
 - **Routing by answer:** On Pro, answers send each booking to the right person.
-- **Paid meetings:** Starter adds paid meetings with Stripe or PayPal.
-- **Team booking pages:** Starter adds booking pages for each person and the team.
+- **Payments:** Growth adds payments in your forms with Stripe or PayPal.
 
 ![What Claritia sends after a booking: a confirmation, then reminders a day and an hour before](/assets/blog/ui/ui-meetings-after-booking.webp)
 
 ### Pros
 
-- **Pay only for bookable teammates:** Anyone who just builds forms or reads answers is free.
+- **No price per person:** Teammates are free and unlimited on every paid plan.
 - **Details and booking in one step:** You learn about the client before the meeting.
 - **Room to test for free:** The free plan is enough to test the full flow on your own site.
 
 ### Cons
 
 - **No native mobile app:** You manage bookings in the browser.
-- **Built-in SMS still coming:** Text reminders go through your own Twilio number on Starter and up, only to people who said yes. Built-in SMS reminders on Pro and Business are coming soon.
+- **No built-in SMS:** Text messages go through your own Twilio number, only to people who said yes.
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the Free plan with no card. Paid plans have one price for the whole team, set by how many emails you send.
 
-- **Free:** $0 for 1 seat, with 250 form submissions a month and one meeting type on one calendar.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds paid meetings with Stripe or PayPal, plus booking pages for each person and the team.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by any answer and round robin.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds your own domain for forms and booking pages.
+- **Free:** $0 for 1 person, with 100 form submissions and 500 emails a month.
+- **Growth:** $59 a month ($47 billed yearly) for 2,500 submissions and 10,000 emails. Adds payments with Stripe or PayPal.
+- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions and 50,000 emails. Adds partial answers and follow-ups from your own domain.
+- **Scale:** $499 a month ($399 billed yearly) for unlimited submissions and 200,000 emails. Adds your own domain for forms.
 
 ## 2. Acuity Scheduling
 
@@ -337,11 +336,11 @@ It depends on how you charge and book. Claritia fits teams that win clients from
 
 ### Is there free scheduling software for a small team?
 
-Yes. Setmore is free for up to four users. Claritia is free with unlimited forms and one meeting type, and its form builders never need a seat.
+Yes. Setmore is free for up to four users. Claritia's Free plan has unlimited forms, but it's for one person. Every paid plan includes the whole team.
 
 ### Can clients pay when they book an appointment online?
 
-Yes, in most of these tools. Claritia takes payment for meetings from Starter, through Stripe or PayPal. Acuity takes payment on every plan.
+Yes, in most of these tools. Claritia takes payment in its forms from Growth, through Stripe or PayPal. Acuity takes payment on every plan.
 
 ### Do you need text reminders for appointments?
 

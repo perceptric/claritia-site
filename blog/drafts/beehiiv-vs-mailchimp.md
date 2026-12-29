@@ -134,7 +134,7 @@ Claritia prepares all of it from one request, such as "Tell customers the bare-r
 
 ![Results for one campaign in Claritia, with sign-ups from each email and post](/assets/blog/ui/ui-campaigns-results.webp)
 
-The price depends on how many emails he sends, and his list can be any size. At four emails a month, 2,400 customers fit in the $49 plan, and 25,000 people cost $119.
+The price depends on how many emails he sends, and his list can be any size. At four emails a month, 2,400 customers fit in the $59 plan, and 25,000 people cost $249.
 
 For Dee, beehiiv is the better choice. Claritia has no paid subscriptions, no ad network and no way to exchange readers with other writers, and those are the things her income depends on. If you use beehiiv today and recognize your business in Paul's, our guide explains [how to move from beehiiv](/blog/move-from-beehiiv-to-claritia).
 

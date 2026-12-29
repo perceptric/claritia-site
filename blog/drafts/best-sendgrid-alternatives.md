@@ -10,7 +10,7 @@ SendGrid gives you 60 days free. If your website has been running on that trial,
 
 It might be. SendGrid sends a huge amount of email and it does it well, so people rarely leave because something broke. They leave over smaller things. The trial ends and there's no free plan behind it. The newsletter turns out to be a second product with a second bill. Or a customer says an email never came, and by the time you look, the record of it is gone.
 
-So we've sorted these eight by what's bothering you. We read every company's pricing page on December 22, 2026, and worked out what each one would cost the same small business. One of the eight, Claritia, is ours. It's first for teams who want their app's emails and their newsletter in one place. If only your app sends email, you can skip us and start at number 2.
+So we've sorted these eight by what's bothering you. We read every company's pricing page on December 22, 2026 (ours on December 29), and worked out what each one would cost the same small business. One of the eight, Claritia, is ours. It's first for teams who want their app's emails and their newsletter in one place. If only your app sends email, you can skip us and start at number 2.
 
 ## What SendGrid Costs Today
 
@@ -74,20 +74,21 @@ You pay more for that than you would for an API. We also don't list a dedicated 
 
 **Pros:**
 - App emails, newsletters and automation on one bill
-- Unlimited teammates, so nobody has to ask the one person with the login
+- Unlimited teammates on paid plans, so nobody has to ask the one person with the login
 - No limit on contacts
 
 **Cons:**
 - Costs more than anything else here if you only need an API
-- No free plan after the 14-day trial
+- The Free plan stops at 500 emails a month
 - No dedicated IP listed
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Extra emails: $10 for 10,000, or $40 for 50,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: 10,000 for $15 on Growth (up to three times) or $10 on Pro (up to five)
 
-**The ticket site pays:** $69 a month, for Growth and two extra packs
+**The ticket site pays:** $89 a month, for Growth and two extra packs
 
 ### 2. Resend
 
@@ -298,7 +299,7 @@ The same ticket site in every row, with 20,000 ticket emails and a newsletter to
 | Tool | Monthly bill | Newsletter included? | How far back can you look? |
 |---|---|---|---|
 | SendGrid | $34.95 | Yes, as a second product | 3 days on Essentials |
-| [Claritia](/pricing) | $69 | Yes | Not on our pricing page |
+| [Claritia](/pricing) | $89 | Yes | Not on our pricing page |
 | Resend | $60 | Yes, as a second plan | 30 days |
 | Postmark | $36 | Only through the API | 45 days |
 | Brevo | More than $9 | Yes | Not listed |

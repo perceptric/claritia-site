@@ -10,7 +10,7 @@ Somebody signed up for your app yesterday at 4:12. At 4:15 they reached a field 
 
 Your app knows all of this, down to the minute. Your newsletter tool doesn't. So on Thursday it'll write to them, cheerfully, about dark mode.
 
-That's the whole reason SaaS companies end up with their own kind of email tool. It listens to the app, so it can send help to the person who's stuck and leave everyone else alone. This guide compares seven, with the price of each at 1,000, 5,000 and 10,000 users, because the cheap one now is often not the cheap one next year. The prices are from each company's own page, read on December 22, 2026.
+That's the whole reason SaaS companies end up with their own kind of email tool. It listens to the app, so it can send help to the person who's stuck and leave everyone else alone. This guide compares seven, with the price of each at 1,000, 5,000 and 10,000 users, because the cheap one now is often not the cheap one next year. The prices are from each company's own page, read on December 22, 2026, and ours on December 29.
 
 Claritia is ours, and it's first for one sort of person: whoever does all the marketing at a small startup, launches and LinkedIn included. If trial emails are the only thing you need, skip to number 2. Loops is better at those than we are, and it'd be silly to pretend otherwise.
 
@@ -65,18 +65,20 @@ It isn't the tool for the oven field, though. There's no push, no in-app message
 **Pros:**
 - A whole launch from one sentence
 - Receipts, news and posts in one account
-- No charge for stored contacts or teammates
+- No charge for stored contacts, or for teammates on a paid plan
 
 **Cons:**
 - Other tools here are better at reacting to in-app behavior
 - No push or in-app messages
-- No free plan after the 14-day trial
+- On Free you get 500 emails a month and a single login
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Extra emails: $10 for 10,000, or $40 for 50,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15 for 10,000 on Growth, up to three times
 
-**The bakery app pays:** $49 at 1,000 users, $69 at 5,000, $89 at 10,000
+**The bakery app pays:** $59 at 1,000 users, $89 at 5,000, $199 at 10,000
 
 ### 2. Loops
 
@@ -257,13 +259,13 @@ We left out Encharge, which is made for SaaS too, because its site wouldn't open
 |---|---|---|---|---|
 | Resend | App emails and contacts | $0 | $60 | $100 |
 | Loops | Contacts | $49 | $49 | Ask |
-| [Claritia](/pricing) | Emails | $49 | $69 | $89 |
+| [Claritia](/pricing) | Emails | $59 | $89 | $199 |
 | Customer.io | Emails, active and stored people | $38 to $48 | $89 to $139 | $183 to $283 |
 | Userlist | Users | $149 | $149 | $149 |
 | Postmark, receipts only | Emails | $15 | $15 | $15 |
 | Brevo | Emails | $18 | See their menu | See their menu |
 
-Look at Userlist. On the left it's three times the price of nearly everything. On the right it's cheaper than Customer.io. Decide by the column you'll be in next year.
+Look at Userlist. On the left it's three times the price of nearly everything. On the right it's cheaper than Customer.io and cheaper than us. Decide by the column you'll be in next year.
 
 And if you're in the left column today, don't decide by price at all. Whatever you save, you'd spend twice over on a tool nobody opens. Take the one your team will really use.
 

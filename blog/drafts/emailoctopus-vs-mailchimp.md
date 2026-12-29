@@ -168,7 +168,7 @@ Both tools share one limit: a newsletter only reaches people who are already on 
 
 ![One announcement in Claritia turned into four posts, each written for its own network](/assets/blog/ui/ui-social-posts.webp)
 
-The smallest plan costs $49 a month and includes 10,000 emails, which covers four newsletters to the club's 2,200 people. If the club only needs the newsletter, that isn't a good use of its money, and EmailOctopus is the right choice. Claritia makes more sense for a small business where social posts and forms are part of every week. You can [see how it all fits together](/solutions/small-business).
+The Free plan's 500 emails a month are too few for this club. The smallest paid plan costs $59 a month and includes 10,000 emails, which covers four newsletters to the club's 2,200 people. If the club only needs the newsletter, that isn't a good use of its money, and EmailOctopus is the right choice. Claritia makes more sense for a small business where social posts and forms are part of every week. You can [see how it all fits together](/solutions/small-business).
 
 ## FAQs about EmailOctopus vs Mailchimp
 

@@ -51,7 +51,7 @@ Most of these tools cover the basics. These five checks show where they differ:
 
 | Tool | Best for | Free plan | Paid from | Round robin from |
 |---|---|---|---|---|
-| [Claritia](/) | Teams that book leads from forms | Yes | $12 a seat a month billed yearly | Pro, $31 a seat billed yearly |
+| [Claritia](/) | Teams that book leads from forms | Yes, 1 person | $47 a month billed yearly | Not on its plans |
 | [Calendly](https://calendly.com/) | A polished, widely known booking link | Yes, 1 event type | $10 a seat a month billed yearly | Teams, $16 a seat billed yearly |
 | [SavvyCal](https://savvycal.com/) | A booking page built around the invitee | No booking on free | $10 a user a month billed yearly | Basic, $10 a user billed yearly |
 | [OnceHub](https://www.oncehub.com/) | Routing with forms and chatbots | Yes, 1 user | $10 a seat a month billed yearly | Route, $19 a seat billed yearly |
@@ -70,21 +70,20 @@ The visitor books inside the form. Their answers decide which meeting they see a
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and bring your Cal.com answers and bookings in on Starter while you switch.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build your first form while you switch.
 
 ### Key features
 
-- **Routing by answer:** On Pro, route by any answer to a meeting and a person, with a routing log that shows why each lead went where it did. See [routing](/products/routing).
-- **Round robin:** Weights and priority, plus daily and weekly limits for each person.
-- **Team tools:** Pro adds team pools and away days. Business adds owner-first routing from your CRM and double round robin.
-- **Cal.com import:** Starter takes in answers and bookings from Cal.com, which helps while you switch. See [Claritia and Cal.com](/integrations/cal-com).
+- **Logic on every plan:** Show, hide and skip questions by answer, on the free plan too.
+- **Follow-up emails:** Each answer can start its own emails, and your own wording starts on Growth.
+- **CRM sync:** HubSpot, Pipedrive and other CRMs from Growth, and Salesforce on Scale.
 
 ![Claritia routing rules that send each lead to a meeting or a rep](/assets/blog/ui/ui-routing-routing.webp)
 
 ### Pros
 
 - **Booking starts from the form:** Visitors never leave the form to find a time.
-- **Seats only for people who meet:** Only people others book with need a seat. Form builders and readers are free.
+- **No seat pricing:** Every paid plan has unlimited teammates.
 - **Easy switch:** You can run both tools while you move your pages over.
 
 ### Cons
@@ -95,12 +94,12 @@ The visitor books inside the form. Their answers decide which meeting they see a
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans have one price for the whole team, with no charge per seat.
 
-- **Free:** $0 for 1 seat, with 1 meeting type on 1 calendar.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds booking pages for each person and the team, and takes in answers and bookings from Cal.com.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by any answer, round robin, team pools and away days.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds owner-first routing from your CRM and double round robin.
+- **Free:** $0 for 1 person, with 500 emails and 100 submissions a month.
+- **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, CRM sync, payments and e-signatures on forms, 10,000 emails and 2,500 submissions a month.
+- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain and partial answers, with 50,000 emails and 10,000 submissions a month.
+- **Scale:** $499 a month ($399 billed yearly). Adds Salesforce and your own domain for forms, with 200,000 emails and unlimited submissions a month.
 
 ## 2. Calendly
 
@@ -343,11 +342,7 @@ Most want a tool someone else hosts, or a different way to route and price team 
 
 ### Which Cal.com alternative has routing forms?
 
-Claritia routes by any form answer on Pro. OnceHub includes routing forms on Route. Calendly includes lead routing on Teams.
-
-### Can you bring Cal.com bookings into Claritia?
-
-Claritia's Starter plan takes in answers and bookings from Cal.com. That lets you run both while you move your pages over.
+OnceHub includes routing forms on Route. Calendly includes lead routing on Teams.
 
 ### Which Cal.com alternative is cheapest for round robin?
 
@@ -362,5 +357,3 @@ No. All eight are hosted, so you sign up, connect a calendar and start.
 Set up a form that books the right person in a few minutes.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first booking form and book your first meeting today.
-
-You can also see how [Claritia Meetings](/products/meetings) handles team booking.

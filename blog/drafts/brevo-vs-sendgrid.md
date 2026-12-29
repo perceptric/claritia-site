@@ -52,12 +52,12 @@ The second is an events platform, which sells tickets for other organizers. It s
 title: Monthly cost for newsletters and app email together
 unit: $
 series: Brevo | SendGrid | Claritia
-Wine bar, no automation: 9 | 34.95 | 49
-Wine bar, with automation: 18 | 79.95 | 49
-Events platform, 150,000 emails: 499 | 94.95 | 159
+Wine bar, no automation: 9 | 34.95 | 59
+Wine bar, with automation: 18 | 79.95 | 59
+Events platform, 150,000 emails: 499 | 94.95 | 499
 :::
 
-SendGrid's figures add an Email API plan to a Marketing Campaigns plan. Claritia, our own product, is the Growth plan plus extra emails, and we come back to it near the end.
+SendGrid's figures add an Email API plan to a Marketing Campaigns plan. Claritia, our own product, is the Growth plan for the wine bar and the Scale plan for the events platform, and we come back to it near the end.
 
 ### Why Brevo is cheaper for the wine bar
 
@@ -135,9 +135,9 @@ Consider what a tasting night at the wine bar needs. The newsletter announces it
 
 ![A tasting night campaign in Claritia, from the sign-up form to the last reminder](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Everyone on staff can have a login at no extra cost. The price also rises in small steps, so there's no sudden jump at higher volumes, and 150,000 emails cost $159 a month.
+Everyone on staff can have a login at no extra cost on any paid plan. The price rises in small steps up to 100,000 emails, which cost $249 a month. After that there's a jump, as there is with Brevo, and 150,000 emails cost $499.
 
-Claritia isn't the cheapest for either business in our example. The wine bar would save $31 to $40 a month with Brevo, and the events platform would save about $64 with SendGrid. Claritia also has no CRM, and it doesn't list a dedicated IP. It's the better choice when the hours your team spends on posts, forms and planning cost you more than that difference.
+Claritia isn't the cheapest for either business in our example. The wine bar would save $41 to $50 a month with Brevo, and the events platform would save about $404 with SendGrid. Claritia also has no CRM, and it doesn't list a dedicated IP. For a business the size of the wine bar, it's the better choice when the hours your team spends on posts, forms and planning cost you more than that difference. For the events platform, SendGrid is much better value.
 
 ## FAQs about Brevo vs SendGrid
 

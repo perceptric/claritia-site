@@ -291,9 +291,9 @@ Your app keeps sending with the same call as before, and the log shows what happ
 
 Welcome emails, launches and social posts are in the same place, all in your brand. You pay more per email than with either tool above. On monthly billing:
 
-- **10,000 emails:** $49
-- **50,000 emails:** $89
-- **100,000 emails:** $119
+- **10,000 emails:** $59
+- **50,000 emails:** $199
+- **100,000 emails:** $249
 
 The higher price is for the marketing work around the sending. Claritia doesn't list a dedicated IP or address checks either. If you're a developer who only needs to send, SendGrid or Mailgun is the better choice.
 

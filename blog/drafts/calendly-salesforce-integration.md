@@ -20,7 +20,7 @@ Below: what the Calendly Salesforce integration does, what you need on each side
 - It needs Calendly Teams or Enterprise, and Salesforce Enterprise edition or higher. Professional and Group editions won't work.
 - Routing with Salesforce lookup and routing by Salesforce assignment are on Calendly Enterprise only, which starts at $15,000 a year.
 - After you install it, the flow templates are off. You copy them and turn the copies on before anything syncs.
-- For form leads, [Claritia](/) sends each lead to Salesforce and books the meeting with the record owner, on its Business plan.
+- For form leads, [Claritia](/) sends each lead to Salesforce, on its Scale plan.
 
 ## What the Calendly Salesforce integration does
 
@@ -188,9 +188,9 @@ Setup is three steps: sign in with Salesforce under Settings, then Integrations,
 
 ![Claritia team settings with weights for each rep, one rep away and daily and weekly meeting caps](/assets/blog/ui/ui-routing-team-in-availability.webp)
 
-**Plans:** Salesforce is on Business at $79 a seat a month ($63 yearly). Taking Calendly bookings starts on Starter at $15 ($12 yearly). See [pricing](/pricing).
+**Plans:** Salesforce is on Scale, at $499 a month ($399 yearly) for the whole team. See [pricing](/pricing).
 
-**Cons:** Claritia is a newer tool with a smaller marketplace than Calendly's, and its Zapier and Make apps aren't listed yet. Salesforce sits on its top plan.
+**Cons:** Claritia is a newer tool with a smaller marketplace than Calendly's, and its Zapier and Make apps aren't listed yet. Salesforce sits on Scale, the most expensive plan with a listed price.
 
 ## FAQs about the Calendly Salesforce integration
 

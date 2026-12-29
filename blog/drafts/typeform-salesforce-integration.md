@@ -61,9 +61,9 @@ Take a company that moves offices. Desks, plants, the coffee machine, the filing
 | CSV file | $28 | Whenever somebody remembers | Download, import |
 | Zapier | About $48 | Soon after each answer | Build one automation |
 | Typeform's app | $266 | Soon after each answer | Install it and match the fields |
-| Claritia Scale | $319 | As answers come in | Build the form in Claritia |
+| Claritia Scale | $399 | As answers come in | Build the form in Claritia |
 
-The first two include Typeform Basic at $28. The prices are from December 22, 2026. The last row is our own product and also the most expensive, so we'll keep that for later and be brief.
+The first two include Typeform Basic at $28. The prices are from December 22, 2026. The last row is our own product, priced on December 29, and also the most expensive, so we'll keep that for later and be brief.
 
 ### 1. Download a CSV file
 
@@ -159,7 +159,7 @@ A connection that works today can still stop in three months, usually because so
 
 It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. You can build the form in it, or keep your Typeform and go on paying for that. Each answer comes into Claritia, the person gets an email you've approved, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
 
-Scale is $399 a month, or $319 billed yearly, with 200,000 emails and 50 social accounts. Add up what you pay for those tools today. If it's less than $319, keep what you have. The trial includes [the Typeform connection](/integrations/typeform) but not [the Salesforce one](/integrations/salesforce), so use it to judge the emails.
+Scale is $499 a month, or $399 billed yearly, with 200,000 emails and 50 social accounts. Add up what you pay for those tools today. If it's less than $399, keep what you have. The trial includes [the Typeform connection](/integrations/typeform) but not [the Salesforce one](/integrations/salesforce), so use it to judge the emails.
 
 ## Conclusion
 

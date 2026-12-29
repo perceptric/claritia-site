@@ -123,16 +123,16 @@ To show where the difference lies, we compared beehiiv with a tool that charges 
 title: 10,000 subscribers, by how often you send
 unit: $
 series: beehiiv Lite | Claritia
-4 issues a month: 139 | 79
-8 issues a month: 139 | 109
-13 issues a month: 139 | 139
-20 issues a month: 139 | 189
-30 issues a month: 139 | 259
+4 issues a month: 139 | 104
+8 issues a month: 139 | 229
+13 issues a month: 139 | 499
+20 issues a month: 139 | 499
+30 issues a month: 139 | 569
 :::
 
-Both are billed monthly. beehiiv's price is from December 22, 2026, and Claritia's is the Growth plan plus enough extra email packs for each row.
+Both are billed monthly. beehiiv's price is from December 22, 2026, and Claritia's, from December 29, is the cheapest plan that fits each row, plus any extra email packs it needs.
 
-beehiiv costs $139 in every row. Claritia starts lower and rises with each issue, and the two meet at 13 issues a month, which is about three a week. If you publish every weekday, beehiiv is clearly cheaper, and daily publishing is the work it was built for. If you send one letter a week, you'd save $60 a month at this size by paying only for what you send.
+beehiiv costs $139 in every row. Claritia starts lower and climbs quickly. At four issues a month it costs $104, and a fifth takes it to $199, so beehiiv is cheaper for anyone who sends more than one letter a week. If you publish every weekday, the gap is hundreds of dollars a month, and daily publishing is the work beehiiv was built for. If you send one letter a week, you'd save $35 a month at this size by paying only for what you send.
 
 The price isn't the only thing to compare, however. The two tools do different jobs, and we come back to that below.
 
@@ -166,7 +166,7 @@ Claritia is made for that second case. You describe what's coming up in one line
 
 ![Posts for LinkedIn, Instagram, Facebook and X written in Claritia from one line about a coffee launch](/assets/blog/ui/ui-social-posts.webp)
 
-It has no paid subscriptions and no ad network, and it has a 14-day trial instead of a lasting free plan. If you need any of those, beehiiv is the better choice.
+It has no paid subscriptions and no ad network, and its free plan covers one person and only 500 emails a month. If you need paid readers, ads or a free plan with room to grow, beehiiv is the better choice.
 
 If you already have a list on beehiiv and the second case describes you, our guide to [moving from beehiiv to Claritia](/blog/move-from-beehiiv-to-claritia) explains what comes with you and what doesn't. beehiiv lets you export your subscribers and posts on every plan, including Free, so you aren't locked in while you decide.
 

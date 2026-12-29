@@ -315,22 +315,22 @@ pop: check | Approved once by the director | It answers every new request
 You can see the rest on the [Claritia Forms](/products/forms) page. What helps you most depends on your current tool:
 
 - **From Google Forms:** You can [import a Google Form](/integrations/google-forms) on every plan from its edit link. Questions, options and required fields come across, and the original isn't changed.
-- **From Typeform:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
+- **From Typeform:** On every plan, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
 - **During the 14-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags, the labels in a link that name the campaign.
-- **For your CRM:** Each answer can go there too.
+- **For your CRM:** On a paid plan, each answer can go there too.
 
 Custom branding starts on Growth. On Pro, Claritia can read your website and dress an imported form in the same colors, font and buttons:
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-Growth costs $49 a month ($39 billed yearly) and Pro costs $149 ($119 billed yearly). The [pricing](/pricing) page lists every plan.
+The Free plan covers 100 submissions and 500 emails a month, for one person. Growth costs $59 a month ($47 billed yearly) and Pro costs $199 ($159 billed yearly). The [pricing](/pricing) page lists every plan.
 
 Consider these gaps before you decide:
 
 - Claritia is newer, with a smaller app marketplace and community, and no Zapier or Make apps listed yet.
 - It doesn't grade quizzes the way Google Forms does.
 - It has no built-in meeting booking, so you would add a scheduling tool.
-- It has no lasting free plan.
+- Its Free plan is small next to Google Forms, which has no monthly plan to run out of.
 
 :::banner drawing
 title: Start from a finished trial lesson form

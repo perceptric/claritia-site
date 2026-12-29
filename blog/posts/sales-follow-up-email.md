@@ -358,12 +358,13 @@ Send template 9 yourself. It says you haven't heard from them, so check your inb
 
 What you can use depends on the plan:
 
-- **Free trial:** follow-ups after each submission, up to 1,000 emails in 14 days. Webhooks work here too, as on every plan.
-- **Growth, $49 a month or $39 billed yearly:** your own wording and wait times, which these templates need, and 10,000 emails a month. You can send from your own Gmail or Outlook, post new leads to Slack, Microsoft Teams or Discord, and send them to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs.
-- **Pro, $149 a month or $119 billed yearly:** follow-up emails from your own domain, and 50,000 emails a month.
-- **Scale, $399 a month or $319 billed yearly:** Salesforce.
+- **Free trial:** 14 days of Pro, with up to 1,000 emails. Webhooks work here too, as on every plan.
+- **Free, $0:** follow-ups after each submission, with 500 emails and 100 form submissions a month for one person. You can send from your own Gmail or Outlook, and post new leads to Slack, Microsoft Teams or Discord.
+- **Growth, $59 a month or $47 billed yearly:** your own wording and wait times, which these templates need, and 10,000 emails a month. You can also send new leads to HubSpot (two-way), Pipedrive, Close, Attio and other CRMs.
+- **Pro, $199 a month or $159 billed yearly:** 50,000 emails a month, and follow-ups that come from your own domain.
+- **Scale, $499 a month or $399 billed yearly:** Salesforce.
 
-Teammates are unlimited on every plan. Two limits matter for this job:
+Teammates are unlimited on every paid plan. Two limits matter for this job:
 
 - **No built-in meeting booking.** You'd use a scheduling tool next to it, and follow-ups after a no-show or a canceled call (templates 3 and 8) come from that tool or from you.
 - **A smaller marketplace.** It's a newer tool, and its Zapier and Make apps aren't listed yet.

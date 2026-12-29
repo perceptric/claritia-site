@@ -12,7 +12,7 @@ You'd be right to want help, though. If you run something small, you're probably
 
 The hard part is that these products have almost nothing in common. One picks up the phone. Another sorts your inbox, and a third will happily post to seven social networks without showing you a word. They're all called AI agents, so you can't choose by the name. You choose by the job, and then by how much you want it to do while you aren't looking.
 
-So that's how this list works. We read every company's website and pricing page on December 22, 2026, and for each of the 8 we'll tell you the job we'd give it and the job we wouldn't. Claritia is our product. It's first because the job most owners never get to is telling people their news, and that's what we made it for. It can't answer a phone, and two others on this list are better at an overflowing inbox or a booking sheet.
+So that's how this list works. We read every company's website and pricing page on December 22, 2026 (and our own again on December 29), and for each of the 8 we'll tell you the job we'd give it and the job we wouldn't. Claritia is our product. It's first because the job most owners never get to is telling people their news, and that's what we made it for. It can't answer a phone, and two others on this list are better at an overflowing inbox or a booking sheet.
 
 ## What Is an AI Agent?
 
@@ -75,12 +75,13 @@ The driving school's owner knows exactly when her crash course starts. The 900 p
 **Cons:**
 - No phone, calendar or blog writing
 - Doesn't post to TikTok
-- No free plan after the trial
+- The free plan stops at 500 emails a month and one person
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails, 5 social accounts
-- Pro: $149/month, 50,000 emails, 15 social accounts
-- Scale: $399/month, 200,000 emails, 50 social accounts
+- Free: 500 emails a month, 1 social account
+- Growth: $59/month, 10,000 emails, 5 social accounts
+- Pro: $199/month, 50,000 emails, 15 social accounts
+- Scale: $499/month, 200,000 emails, 50 social accounts
 - 14-day trial without a card
 
 ### 2. Lindy
@@ -282,7 +283,7 @@ Look at the third column before the price. It's the one you'll care about in Mar
 
 | Agent | The job we'd give it | Does it stop and ask? | Price a month |
 |---|---|---|---|
-| [Claritia](/) | Campaigns | Always, before anything goes out | $49 |
+| [Claritia](/) | Campaigns | Always, before anything goes out | Free, then from $59 |
 | Lindy | Inbox and meetings | It says so, without details | $49.99 a person |
 | Marblism | Phone calls | Not that we could find | $44, or $24 billed yearly |
 | Sintra | Social posts | Yes, before posting | $97, or $52 billed yearly |
@@ -343,7 +344,7 @@ It depends on the job you want gone. For phone calls we'd look at Marblism, for 
 
 ### Is there a free AI agent?
 
-Zapier has a free plan with 100 tasks a month, and n8n is free if you run it on your own server. Lindy gives you $50 in credits for a week. Claritia has a 14-day trial without a card.
+Zapier has a free plan with 100 tasks a month, and n8n is free if you run it on your own server. Lindy gives you $50 in credits for a week. Claritia has a free plan for one person with 500 emails and 100 AI credits a month, and it starts you on a 14-day trial of Pro without a card.
 
 ### Will an AI agent send things without asking me?
 

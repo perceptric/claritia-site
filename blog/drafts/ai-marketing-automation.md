@@ -172,14 +172,14 @@ You'll hear about software that skips all this and runs the whole show from a go
 
 ## Which Tools Do This?
 
-Most email tools have some AI in their workflows by now. What matters is where they stop to ask you. The prices were read on December 22, 2026.
+Most email tools have some AI in their workflows by now. What matters is where they stop to ask you. The prices were read on December 22, 2026, and ours on December 29.
 
 | Tool | What its AI does | Does it wait for a yes? | From |
 |---|---|---|---|
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) | Builds [ready-made workflows](https://mailchimp.com/help/create-pre-built-journey-emails-intuit-ai/) with the emails written, picks send times for campaigns | You can edit the workflow or turn it on right away | $20 a month, Standard, 500 contacts |
 | [Klaviyo](https://www.klaviyo.com/pricing) | Drafts campaigns and workflows from store data, and predicts what customers will spend | [Yes](https://help.klaviyo.com/hc/en-us/articles/52230280693403), for what customers will see | $20 a month, 500 people |
 | [ActiveCampaign](https://www.activecampaign.com/pricing) | Builds campaigns and automations, picks an hour for each person | You turn on each automation. The hour is picked for you | $15 a month for 1,000 contacts, billed yearly. The hours need Pro, $79 |
-| [Claritia](/pricing) | Writes the emails, posts and forms, builds the workflow from a sentence | Yes, always | $49 a month, with 10,000 emails |
+| [Claritia](/pricing) | Writes the emails, posts and forms, builds the workflow from a sentence | Yes, always | $59 a month, with 10,000 emails |
 
 For a store with thousands of orders, Klaviyo makes the best use of its data. The print shop wants something else, though. It'd like its Sunday messages read and sorted, and that isn't mainly what these four are for. A general automation tool such as [Zapier](https://zapier.com/pricing) can put an AI step between your form and your inbox. Multi-step workflows there start at $19.99 a month, billed yearly.
 

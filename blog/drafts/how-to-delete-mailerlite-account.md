@@ -122,7 +122,7 @@ And if you wake up on day three and regret it, contact MailerLite that morning. 
 
 ## Is It Worth Switching?
 
-Depends why you're going. If it's the price, check first, because MailerLite isn't expensive. Its Comfort plan is $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing), as of December 22, 2026. Our own product, Claritia, is $49 for up to 2,500 people and $59 for 5,000, if you write to everyone four times a month. We don't get cheaper than MailerLite until about 10,000. For a club with 900 people, you'd be paying us $30 a month more.
+Depends why you're going. If it's the price, check first, because MailerLite isn't expensive. Its Comfort plan is $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing), as of December 22, 2026. Our own product, Claritia, is $59 for up to 2,500 people and $74 for 5,000, if you write to everyone four times a month. MailerLite is still cheaper at 10,000, at $89 to our $104. For a club with 900 people, you'd be paying us $40 a month more.
 
 What you'd be paying for is less running around. When the club opens a new beginners' class, Marit writes an email, then an Instagram post, then a Facebook post, then a form, and somewhere along the way the start time changes. In Claritia she'd describe the class once and get all four as drafts on one calendar. She changes what she likes, and nothing goes out until she approves it.
 

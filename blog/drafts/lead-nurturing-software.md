@@ -12,7 +12,7 @@ They weren't ignoring you. They were saving up, or having a baby, or arguing abo
 
 Lead nurturing software does the staying in touch for you. It sends a few useful emails or texts over the months when people are making up their mind, and it helps you notice when they've made it. The hard part is choosing, because these tools look alike from the outside and work in quite different ways underneath.
 
-We've compared 7 of them. Prices are from each company's own page, read on December 22, 2026. Claritia is ours, and it's first for teams that can sort their leads with one good question. If yours can't be sorted that way, there are six others.
+We've compared 7 of them. Prices are from each company's own page, read on December 22, 2026, and ours on December 29. Claritia is ours, and it's first for teams that can sort their leads with one good question. If yours can't be sorted that way, there are six others.
 
 ## What Is Lead Nurturing Software?
 
@@ -69,18 +69,19 @@ It doesn't watch people. There's no scoring, no record of which pages they looke
 **Pros:**
 - Every answer can start its own emails
 - Writes the form and the emails together
-- No limit on contacts or teammates
+- No limit on contacts, or on teammates on a paid plan
 
 **Cons:**
 - No lead scoring and no CRM
 - Your own domain for follow-ups needs Pro
-- No free plan after the 14-day trial
+- On the free plan you can't change the words or the timing of follow-ups
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails, 2,000 form answers
-- Pro: $149/month, 50,000 emails, 10,000 form answers
+- Free: 500 emails and 100 form answers a month, 1 person
+- Growth: $59/month, 10,000 emails, 2,500 form answers
+- Pro: $199/month, 50,000 emails, 10,000 form answers
 
-**The kitchen fitter pays:** $588 for the year, or $1.23 a lead
+**The kitchen fitter pays:** $708 for the year on Growth, or $1.48 a lead
 
 ### 2. ActiveCampaign
 
@@ -259,7 +260,7 @@ One person, 480 leads a year:
 | Sender Free | Your steps | $0 | $0 |
 | Zoho Campaigns Professional | A score, or your steps | $144 | $0.30 |
 | ActiveCampaign Starter | Your steps | $180 | $0.38 |
-| Claritia Growth | Their answer | $588 | $1.23 |
+| Claritia Growth | Their answer | $708 | $1.48 |
 | HighLevel Starter | A conversation | $1,164 and usage | $2.43 and usage |
 | HubSpot Professional | A score | $13,680 | $28.50 |
 

@@ -10,7 +10,7 @@ Your last LinkedIn post is from October. It did well, too. Eleven comments, one 
 
 A LinkedIn post scheduler won't write that next post, but it does fix the other half of the problem. You sit down once, on a quiet morning, and the next two weeks are taken care of. Whatever happens on Tuesday, Tuesday's post goes out.
 
-Nearly every scheduler says it supports LinkedIn. What they mean by it varies a lot. One can publish the swipeable slides everybody makes, and another can't. One shows you the comments, and with another you're back on LinkedIn to look for them. So we went through eight of them for LinkedIn only and skipped the rest of the brochure. We read the companies' own pages on December 22, 2026, and we didn't run hands-on tests. Claritia is ours. It's first for people whose posts usually have an event or an offer behind them, and if all you need is a queue of posts, number 2 is free.
+Nearly every scheduler says it supports LinkedIn. What they mean by it varies a lot. One can publish the swipeable slides everybody makes, and another can't. One shows you the comments, and with another you're back on LinkedIn to look for them. So we went through eight of them for LinkedIn only and skipped the rest of the brochure. We read the companies' own pages on December 22, 2026 (ours on December 29), and we didn't run hands-on tests. Claritia is ours. It's first for people whose posts usually have an event or an offer behind them, and if all you need is a queue of posts, number 2 is free.
 
 ## What Is a LinkedIn Post Scheduler?
 
@@ -68,18 +68,19 @@ There are two gaps you should know about. Our plan page doesn't list PDF carouse
 **Pros:**
 - The post, the email and the form come from one idea
 - Drafts follow the voice on your website
-- Your whole team can log in for the same price
+- Your whole team can log in for the same price on a paid plan
 
 **Cons:**
 - No carousels or first comments listed
 - Only LinkedIn, Instagram, X and Facebook
-- A 14-day trial, and no free plan after it
+- The Free plan has one social account, so Freya's two need Growth
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, 5 social accounts and 10,000 emails
-- Pro: $149/month, 15 social accounts
+- Free: $0, for one person with 1 social account and 500 emails
+- Growth: $59/month, or $47 billed yearly, 5 social accounts and 10,000 emails
+- Pro: $199/month, 15 social accounts
 
-**Freya pays:** $49 a month
+**Freya pays:** $59 a month
 
 ### 2. Buffer
 
@@ -288,7 +289,7 @@ Same person in every row: one profile, one company page, about nine posts a mont
 
 | Tool | PDF carousels | First comment | Reply to comments | Freya's bill |
 |---|---|---|---|---|
-| [Claritia](/pricing) | Not listed | Not listed | Yes | $49 |
+| [Claritia](/pricing) | Not listed | Not listed | Yes | $59 |
 | Buffer | Not listed | Paid plans | Yes | Free, or $12 |
 | Taplio | Yes, with a maker | Yes | Yes | From $39 |
 | Typefully | Yes | Yes | Not listed | Free |
@@ -343,7 +344,7 @@ For most people posting as themselves, Buffer. It's free for three accounts and 
 
 ### Is there a free LinkedIn post scheduler?
 
-Yes, four on this list: Buffer, Typefully, Publer and HeyOrca. Metricool has a free plan too, but you can't connect LinkedIn on it.
+Yes, five on this list: Buffer, Typefully, Publer, HeyOrca and Claritia, though ours covers only one social account. Metricool has a free plan too, but you can't connect LinkedIn on it.
 
 ### Can you schedule posts to a personal LinkedIn profile?
 

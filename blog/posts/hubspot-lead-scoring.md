@@ -20,7 +20,7 @@ Without a score, reps tend to open the newest record, so a lead who asked for a 
 - Contact scores need Marketing Hub, and deal scores need Sales Hub. Company scores work with either.
 - A score can use fit, engagement or both, with negative points, limits and decay to keep it accurate.
 - AI-built contact scores need Marketing Hub Enterprise. Likelihood to close, HubSpot's predictive score, needs Enterprise on either hub.
-- A fit rule can't score an empty field. A form tool such as [Claritia](/), our own product, can ask the question and send the answer to HubSpot, from $49 a month. Claritia doesn't score leads itself.
+- A fit rule can't score an empty field. A form tool such as [Claritia](/), our own product, can ask the question and send the answer to HubSpot, from $59 a month. Claritia doesn't score leads itself.
 
 ## How does HubSpot lead scoring work?
 
@@ -385,9 +385,9 @@ Hidden fields can carry UTM tags, the page and the referrer, so you can score by
 
 What you get depends on the plan:
 
-- **Every plan, from $49 a month ($39 yearly):** form calculations, which add up points as someone answers, and the HubSpot connection. The free trial has both.
-- **Pro, $149 a month ($119 yearly):** partial answers, so you see where each person stopped.
-- **Scale, $399 a month ($319 yearly):** unlimited form submissions, and Salesforce sync that works both ways.
+- **Every paid plan, from $59 a month ($47 yearly):** form calculations, which add up points as someone answers, and the HubSpot connection. The free trial has both. The Free plan has the calculations and no HubSpot.
+- **Pro, $199 a month ($159 yearly):** partial answers, so you see where each person stopped.
+- **Scale, $499 a month ($399 yearly):** unlimited form submissions, and Salesforce sync that works both ways.
 
 Your scores still live in HubSpot, so you need a HubSpot plan that has them. Claritia's answers arrive as contact properties, which suit fit rules, so test any rule that counts form submissions before you rely on it. Claritia's marketplace is also smaller than HubSpot's, and its Zapier and Make apps aren't listed yet.
 
@@ -453,4 +453,4 @@ If your fit rules keep finding empty fields, fix the form first. Three questions
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with those questions and a follow-up email, free for 14 days.
 
-The [HubSpot integration](/integrations/hubspot), which feeds those answers to your score, is on every plan and in the free trial.
+The [HubSpot integration](/integrations/hubspot), which feeds those answers to your score, is on every paid plan and in the free trial.

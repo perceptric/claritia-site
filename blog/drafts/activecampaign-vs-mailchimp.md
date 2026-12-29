@@ -263,7 +263,7 @@ button: See my price
 
 The learner gets an answer immediately, and the school learns what that person is interested in before it sends the first email.
 
-Claritia charges by the emails you send, with no limit on contacts, and every plan has unlimited teammates. If the driving school emailed all 2,500 people four times a month, that would be 10,000 emails, which the $49 Growth plan covers. At 10,000 contacts and the same pace, it would cost $79. The owner and Marta could both log in either way.
+Claritia charges by the emails you send, with no limit on contacts, and every paid plan has unlimited teammates. If the driving school emailed all 2,500 people four times a month, that would be 10,000 emails, which the $59 Growth plan covers. At 10,000 contacts and the same pace, it would cost $104. The owner and Marta could both log in either way.
 
 ## FAQs about ActiveCampaign vs Mailchimp
 

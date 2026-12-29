@@ -23,7 +23,7 @@ This guide compares six plugins and two hosted tools, with first-year and renewa
 - For a free plugin, start with Forminator. Conditional logic and one-time payments through Stripe and PayPal cost nothing.
 - [Claritia](/) fits best if each WordPress lead should get a follow-up email. The lead can also land in your CRM.
 
-We read the prices for Claritia, WPForms, Gravity Forms and Jotform on December 22, 2026, and for Fluent Forms, Ninja Forms and Forminator on December 26. Formidable Forms' page wouldn't load for us in December, so its prices were read in November 2026.
+We read the prices for WPForms, Gravity Forms and Jotform on December 22, 2026, for Fluent Forms, Ninja Forms and Forminator on December 26, and for Claritia on December 29. Formidable Forms' page wouldn't load for us in December, so its prices were read in November 2026.
 
 ## What is a WordPress form builder?
 
@@ -95,7 +95,7 @@ This table shows the first paid plan of each tool. Claritia and Jotform are host
 
 | Tool | Best for | Free version | First year | Every year after |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | 14-day trial, 250 submissions | $39 a month, billed yearly | Same |
+| [Claritia](/) | Forms that start follow-up emails | Yes, 100 submissions a month | $47 a month, billed yearly | Same |
 | [WPForms](https://wpforms.com/) | Beginners who want a guided builder | WPForms Lite | $49.50 | $99 |
 | [Gravity Forms](https://www.gravityforms.com/) | Developers and complex sites | None | $59 | $59 |
 | [Formidable Forms](https://formidableforms.com/) | Calculators and data apps | Yes, without logic or calculations | $39.50 | $79 |
@@ -159,7 +159,7 @@ button: See our recent removals
 ### Pros
 
 - **No plugin to maintain:** Updates happen on our side, and your site does no database work for the form.
-- **Free teammates:** Every plan has unlimited teammates.
+- **Free teammates:** Every paid plan has unlimited teammates.
 
 ### Cons
 
@@ -169,16 +169,17 @@ button: See our recent removals
 
 ### Pricing
 
-Plans go by emails sent, so extra forms or teammates don't change the price. The trial needs no card.
+Plans go mostly by emails sent, so extra forms don't change the price, and neither do teammates on a paid plan. The trial needs no card.
 
 | Plan | Price a month | Billed yearly | Each month | Adds |
 |---|---|---|---|---|
 | Free trial | $0 for 14 days | $0 | 1,000 emails, 250 submissions and 100 AI credits in total | Logic, calculations, file uploads |
-| Growth | $49 | $39 | 10,000 emails, 2,000 submissions, 1,000 AI credits | HubSpot and other CRMs, e-signatures, Stripe payments |
-| Pro | $149 | $119 | 50,000 emails, 10,000 submissions, 5,000 AI credits | Partial answers, inbox health, follow-ups from your own domain |
-| Scale | $399 | $319 | 200,000 emails, unlimited submissions, 15,000 AI credits | Salesforce, forms on your own domain |
+| Free | $0 | $0 | 500 emails, 100 submissions, 100 AI credits, for one person | Logic, calculations, file uploads, with a Claritia badge |
+| Growth | $59 | $47 | 10,000 emails, 2,500 submissions, 2,000 AI credits | HubSpot and other CRMs, e-signatures, Stripe payments |
+| Pro | $199 | $159 | 50,000 emails, 10,000 submissions, 7,500 AI credits | Partial answers, inbox health, follow-ups from your own domain |
+| Scale | $499 | $399 | 200,000 emails, unlimited submissions, 20,000 AI credits | Salesforce, forms on your own domain |
 
-Enterprise has custom volume and a named account manager. In a busy month, you can add 10,000 emails for $10 on any paid plan.
+Enterprise has custom volume and a named account manager. In a busy month, you can add 10,000 emails for $15 on Growth, $10 on Pro or $7 on Scale.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your first form live on a WordPress page, with nothing to install.
 
@@ -539,11 +540,11 @@ columns: Plan | First year | Every year after
 Fluent Forms Single Site | +$55 | +$79
 Ninja Forms Plus | $59.40 | $99
 WPForms Pro | $199.50 | $399
-Claritia Growth, with follow-up emails | $468 | $468
-pop: check | Lowest bill in both years | Fluent Forms has all three must-haves
+Claritia Growth, with follow-up emails | $564 | $564
+pop: check | Lowest paid bill in both years | Fluent Forms has all three must-haves
 :::
 
-Fluent Forms is the best match if someone in the office calls people back. Claritia costs more, at $39 a month for 12 months. It makes sense if replies keep slipping to the next day, or if the company also wants to email past customers.
+Fluent Forms is the best match if someone in the office calls people back. Claritia Growth costs more, at $47 a month for 12 months. It makes sense if replies keep slipping to the next day, or if the company also wants to email past customers. Claritia's Free plan has all three must-haves too, for up to 100 submissions a month, with a Claritia badge on the form.
 
 We left out the other four because the pages we read don't confirm all three features on one specific plan. Forminator's free version costs nothing to test, so try it before you pay for any of these.
 
@@ -567,11 +568,11 @@ It shouldn't add much. A small script loads the form from the tool's own servers
 
 ### Which WordPress form builder has the best free version?
 
-Forminator, for most sites, because it includes logic, one-time payments and HubSpot. The free version of Fluent Forms has logic and Stripe payments, and Ninja Forms Core has calculations. WPForms Lite and the free version of Formidable Forms leave out conditional logic. Claritia has a 14-day trial with 250 submissions and no lasting free plan.
+Forminator, for most sites, because it includes logic, one-time payments and HubSpot. The free version of Fluent Forms has logic and Stripe payments, and Ninja Forms Core has calculations. WPForms Lite and the free version of Formidable Forms leave out conditional logic. Claritia's Free plan has logic and calculations, with 100 submissions a month and a Claritia badge.
 
 ### Can a WordPress form send leads to HubSpot?
 
-Yes. Forminator lists HubSpot in its free version. Gravity Forms has an add-on from Basic, Fluent Forms includes it on every paid license, and Ninja Forms has it on Pro. WPForms and Formidable Forms keep it on Elite. Claritia connects to HubSpot on every plan.
+Yes. Forminator lists HubSpot in its free version. Gravity Forms has an add-on from Basic, Fluent Forms includes it on every paid license, and Ninja Forms has it on Pro. WPForms and Formidable Forms keep it on Elite. Claritia connects to HubSpot on every paid plan.
 
 ## Get started with Claritia
 

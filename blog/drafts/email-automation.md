@@ -264,7 +264,7 @@ Two or three is a good first year. Really.
 
 ## What Does Email Automation Cost?
 
-Somewhere between nothing and $49 a month for a small list. The price is the easy bit, though. Every tool puts its limit in a different place, and that's what catches people out. We read these on December 22, 2026, and they're monthly prices.
+Somewhere between nothing and $59 a month for a small list. The price is the easy bit, though. Every tool puts its limit in a different place, and that's what catches people out. We read these on December 22, 2026, and they're monthly prices.
 
 | Tool | Cheapest plan with automation | Where it stops |
 |---|---|---|
@@ -274,13 +274,13 @@ Somewhere between nothing and $49 a month for a small list. The price is the eas
 | [Brevo](https://www.brevo.com/pricing/) | $18 | Unlimited automations, but you pay by emails sent |
 | [GetResponse](https://www.getresponse.com/pricing) | $19 for 1,000 people | 1 automation. Unlimited from $59 |
 | [HubSpot](https://www.hubspot.com/pricing/marketing) | $20 a seat | 10 automated actions |
-| [Claritia](/pricing) | $49 for 10,000 emails | The number of emails |
+| [Claritia](/pricing) | Free, up to 500 emails a month | The number of emails. 10,000 a month cost $59 |
 
 Before you choose, count the steps in your longest one. A welcome with three emails and two waits is five steps if the tool counts waits, and some do. It would just fit on MailerLite's free plan, and it wouldn't on Mailchimp's cheapest.
 
 - **You only want a welcome:** MailerLite, for nothing.
 - **You want five or six of these:** Brevo has the lowest price in the table without a limit on how many you make.
-- **You also want the forms, the social posts and the campaigns in one place:** that's where ours makes sense. For automation alone, it's the most expensive one here.
+- **You also want the forms, the social posts and the campaigns in one place:** that's where ours makes sense. For automation alone, the paid plan is the most expensive one here.
 
 ## How It Works in Claritia
 
@@ -292,7 +292,7 @@ You remember the sentence. In [Claritia](/platform/email), our own tool, you mor
 
 It can start from a form, a new name on a list, a click, a [Shopify](/integrations/shopify) order, a [Stripe](/integrations/stripe) payment or something that happens in your own app. For number 9, you describe the group and people join it when they fit.
 
-Two things it can't do. It doesn't see replies that arrive in your own inbox, so the sticky note still applies. And forms can't take a payment during the 14-day trial, only on a paid plan. As for the volume, Tansy Lane's 8,878 emails a month fit in the $49 plan, newsletter included.
+Two things it can't do. It doesn't see replies that arrive in your own inbox, so the sticky note still applies. And forms can't take a payment during the 14-day trial, only on a paid plan. As for the volume, Tansy Lane's 8,878 emails a month fit in the $59 plan, newsletter included.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and finish the sentence for the email you're most tired of writing.
 

@@ -87,7 +87,7 @@ This table compares what each tool costs and how many responses its first paid p
 
 | Tool | Best for | Free plan | Paid from | Responses on first paid plan |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up email | 14-day free trial, 250 submissions | $39 a month, billed yearly | 2,000 a month |
+| [Claritia](/) | Forms that start follow-up email | 100 submissions a month | $47 a month, billed yearly | 2,500 a month |
 | [Fillout](https://www.fillout.com/) | Most free responses for a team | 1,000 responses a month | $15 a month, billed yearly | 2,000 a month |
 | [Tally](https://tally.so/) | Low cost at volume | Unlimited forms and submissions (fair use) | $24 a month, billed yearly | Unlimited (fair use) |
 | [Paperform](https://paperform.co/) | Page-style forms | 30 submissions a month | $49 a month, billed yearly | Unlimited (fair use) |
@@ -105,9 +105,9 @@ pick: Claritia Growth
 Typeform Basic: 100
 Jotform Bronze: 1,000
 SurveyMonkey Advantage: 1,250
-Claritia Growth: 2,000
 Fillout Starter: 2,000
 Cognito Forms Pro: 2,000
+Claritia Growth: 2,500
 Zoho Forms Basic: 10,000
 :::
 
@@ -118,7 +118,7 @@ title: Three planners, 140 inquiries a month
 columns: Tool | Plan that fits | Price a month
 Fillout | #Free | $0
 Tally | #Pro | $24
-Claritia | #Growth | $39
+Claritia | #Growth | $47
 Paperform | #Pro | $49
 Cognito Forms | #Team | $49
 SurveyMonkey | #Team Advantage | $90
@@ -157,17 +157,17 @@ Rebuilding a form is quick. You describe it in one sentence, or choose from 1,00
 - **Follow-up after submit:** an answer can start an email workflow with waits and different paths. Claritia drafts the emails, and they wait for your approval.
 - **Typeform answers:** the [Typeform connection](/integrations/typeform) brings in answers from your live forms.
 - **Styles:** 108 form styles on every plan, and your own brand from Growth.
-- **Room to grow:** 2,000 submissions a month on Growth, and no limit on Scale.
+- **Room to grow:** 2,500 submissions a month on Growth, and no limit on Scale.
 
 ### Pros
 
 - **One tool for form and follow-up:** nobody has to copy answers into an email program.
 - **Logic included:** conditional logic and calculations come with every plan.
-- **No charge for teammates:** all three planners can join on any plan.
+- **No charge for teammates:** all three planners can join on any paid plan.
 
 ### Cons
 
-- **No lasting free plan:** you choose a paid plan after the 14-day trial.
+- **A small free plan:** it takes 100 submissions a month and is for one person.
 - **No built-in meeting booking:** your thank-you screen can link to a scheduling tool.
 - **No Zapier or Make apps yet:** if your process depends on either one, wait until they're listed.
 - **No mobile app:** you build forms and read answers in the browser.
@@ -175,15 +175,16 @@ Rebuilding a form is quick. You describe it in one sentence, or choose from 1,00
 
 ### Pricing
 
-You pay for the emails you send, and each plan has forms, social posts and unlimited teammates:
+You pay for the emails you send, and every plan has forms and social posts. Paid plans add unlimited teammates:
 
-- **Free trial:** 1,000 emails, 250 form submissions and 100 AI credits over 14 days, with no card.
-- **Growth, $49 a month ($39 on yearly billing):** 10,000 emails, 2,000 submissions and 1,000 AI credits a month. It includes HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro, $149 a month ($119 on yearly billing):** 50,000 emails, 10,000 submissions and 5,000 AI credits. It adds partial answers and your own sending domain for follow-ups.
-- **Scale, $399 a month ($319 on yearly billing):** 200,000 emails, 15,000 AI credits, unlimited submissions and Salesforce.
+- **Free trial:** 1,000 emails, 250 form submissions and 100 AI credits over 14 days, with no card. Then you move to Free.
+- **Free, $0:** 500 emails, 100 submissions and 100 AI credits a month for one person, with a Claritia badge on your forms.
+- **Growth, $59 a month ($47 on yearly billing):** 10,000 emails, 2,500 submissions and 2,000 AI credits a month. It includes HubSpot and other CRMs, e-signatures and Stripe payments.
+- **Pro, $199 a month ($159 on yearly billing):** 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds partial answers and your own sending domain for follow-ups.
+- **Scale, $499 a month ($399 on yearly billing):** 200,000 emails, 20,000 AI credits, unlimited submissions and Salesforce.
 - **Enterprise:** custom limits and a named account manager.
 
-Extra emails cost $10 for 10,000 on any paid plan.
+Each extra 10,000 emails cost $15 on Growth, $10 on Pro and $7 on Scale.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild your first Typeform form from one plain sentence.
 
@@ -529,7 +530,7 @@ Fillout, for most small teams that only need forms. Choose Tally if you work alo
 
 ### Is there a free Typeform alternative?
 
-Yes. Tally has no set limit on submissions, within fair use, and Fillout takes 1,000 responses a month. Claritia offers a 14-day trial with 250 submissions.
+Yes. Tally has no set limit on submissions, within fair use, and Fillout takes 1,000 responses a month. Claritia's Free plan takes 100 submissions a month.
 
 ### Why is Typeform so expensive?
 

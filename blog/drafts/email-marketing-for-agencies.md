@@ -245,7 +245,7 @@ Keep her answers to that last question in a file. When it's time to renew, "31 b
 
 ## Email Marketing Tools for Agencies
 
-It depends on what else you do for your clients. These are monthly prices from each tool's own page, read on December 22, 2026.
+It depends on what else you do for your clients. These are monthly prices from each tool's own page, read on December 22, 2026, and on December 29 for ours.
 
 | Tool | Pick it if | Price |
 |---|---|---|
@@ -253,7 +253,7 @@ It depends on what else you do for your clients. These are monthly prices from e
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) | You want your own name on it and to bill clients through it | Lite is $13 for 500 people, $75 for 5,000 |
 | [Klaviyo](https://www.klaviyo.com/pricing) | Your clients run online stores | $20 for 500 people, $100 for 5,000 |
 | [HighLevel](https://www.gohighlevel.com/pricing) | You also sell a CRM, funnels and texts | $97 for three client accounts, $297 for unlimited. Emails and texts are extra |
-| [Claritia](/pricing) | You write the clients' posts and forms too | $49 for each client, 10,000 emails a month, any number of contacts |
+| [Claritia](/pricing) | You write the clients' posts and forms too | $59 for each client, 10,000 emails a month, any number of contacts |
 
 **MailerLite** is the one Marta could learn to use herself, which some clients like. The posts and the planning happen somewhere else.
 
@@ -271,7 +271,7 @@ It depends on what else you do for your clients. These are monthly prices from e
 
 Each client gets their own workspace, with their own brand, people and sending domain, and you can invite the client in for nothing. Nothing goes out until an owner of the workspace has said yes.
 
-Before you quote with it, know these four things. Each client needs their own plan, so three clients on Growth is $147 a month, or $117 paid yearly. There's no white label, so Marta would see our name when she logs in. Newsletters go out from her own domain on any plan, but the automatic emails after a form only do that from Pro, at $149. And there's no agency discount on our pricing page. If you'd be bringing several clients, write to hello@tryclaritia.com and ask.
+Before you quote with it, know these four things. Each client needs their own plan, so three clients on Growth is $177 a month, or $141 paid yearly. There's no white label, so Marta would see our name when she logs in. Newsletters go out from her own domain on any plan, but the automatic emails after a form only do that from Pro, at $199. And there's no agency discount on our pricing page. If you'd be bringing several clients, write to hello@tryclaritia.com and ask.
 
 ## Four Ways to Regret It
 

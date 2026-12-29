@@ -11,9 +11,9 @@ There's a $5 social media tool on this list. Nobody we can think of would pay $5
 
 That's because the $5 is for one account. You have a Facebook page, an Instagram, a LinkedIn page and an X account that you opened in a hopeful mood. So now it's four times something, plus a bit more if your sister is going to help with the posts. The number on the pricing page was true. It just wasn't about you.
 
-So here's what we did. We made up a small escape room with four accounts and worked out its monthly bill on seven tools, first with the owner doing everything alone, then with a part-timer who writes posts for the owner to check. Prices are from each company's own page, read on December 22, 2026 (Social Champ's again on the 26th), and they're for paying month by month.
+So here's what we did. We made up a small escape room with four accounts and worked out its monthly bill on seven tools, first with the owner doing everything alone, then with a part-timer who writes posts for the owner to check. Prices are from each company's own page, read on December 22, 2026 (Social Champ's again on the 26th, ours on the 29th), and they're for paying month by month.
 
-One of the seven is Claritia, which is ours. It isn't cheap if all you do is post, and it has the highest starting price here. It's on the list because plenty of small businesses pay for a posting tool, an email tool and a form tool, and that's three bills. We'll add those up too, and there's a cheaper way to do it than ours.
+One of the seven is Claritia, which is ours. It isn't cheap if all you do is post, and its paid plans have the highest starting price here. It's on the list because plenty of small businesses pay for a posting tool, an email tool and a form tool, and that's three bills. We'll add those up too, and there's a cheaper way to do it than ours.
 
 ## The Bills, Side by Side
 
@@ -26,7 +26,7 @@ The escape room has Facebook, Instagram, LinkedIn (companies book it for team da
 | Social Champ | $20 | $29 |
 | Buffer | $24 | $48 |
 | Metricool | $35 | $77 |
-| Claritia | $49 | $49 |
+| Claritia | $59 | $59 |
 | Publer | Move its slider | Move its slider |
 
 Look at Zoho and Social Champ. They're $5 apart in one column and $36 apart in the other, the other way round. If you're going to have help this year, the second column is your price. The first one is what you'll pay until June.
@@ -72,7 +72,7 @@ If you work alone and get three comments a week, you'll miss none of this. Take 
 
 [Claritia](/) is an AI marketing platform for posts, emails and forms, and it's our own product. If you only want to schedule posts, every other tool here costs less. Go and look at Zoho.
 
-It gets interesting when there's more going on. Say the escape room has a new room opening in October. You'd want posts about it, an email to people who've played before, and a form for the first weekend. In Claritia you'd type something like "fill the opening weekend of our submarine room", and it drafts all of that onto one calendar, in the voice of your website. You read it, fix what's off and approve it. Your helper can log in too, and that doesn't cost extra.
+It gets interesting when there's more going on. Say the escape room has a new room opening in October. You'd want posts about it, an email to people who've played before, and a form for the first weekend. In Claritia you'd type something like "fill the opening weekend of our submarine room", and it drafts all of that onto one calendar, in the voice of your website. You read it, fix what's off and approve it. Your helper can log in too, and on a paid plan that doesn't cost extra.
 
 Later you can see whether the bookings came from the post or the email. With three separate tools, that's usually a guess and a bit of an argument.
 
@@ -80,19 +80,20 @@ It posts to LinkedIn, Instagram, X and Facebook. That happens to be all four of 
 
 **Pros:**
 - Posts, email and forms for one price
-- As many teammates and contacts as you like
+- As many teammates and contacts as you like on a paid plan
 - [Comments](/platform/social) from all four networks in one place
 
 **Cons:**
-- The highest starting price on this list
+- The highest starting price for a paid plan on this list
 - Four networks
-- No free plan after the 14-day trial
+- The free plan has one social account and one login
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, 5 accounts and 10,000 emails
-- Pro: $149/month, 15 accounts
+- Free: 1 account, 1 person and 500 emails a month
+- Growth: $59/month, or $47 billed yearly, 5 accounts and 10,000 emails
+- Pro: $199/month, 15 accounts
 
-**The escape room pays:** $49 a month, alone or with help
+**The escape room pays:** $59 a month, alone or with help
 
 ### 2. Meta Business Suite
 
@@ -278,12 +279,12 @@ Most small businesses don't have a social media bill. They have a social media b
 |---|---|---|---|---|
 | Cheapest | Zoho Social, $15 | [EmailOctopus](https://emailoctopus.com/pricing), free | [Tally](https://tally.so/pricing), free | $15 |
 | Cheap and tidy | Zoho Social, $15 | [MailerLite](https://www.mailerlite.com/pricing), $33 | Tally, free | $48 |
-| One tool | Claritia, $49 | Included | Included | $49 |
+| One tool | Claritia, $59 | Included | Included | $59 |
 | The names you know | Buffer, $24 | [Mailchimp](https://mailchimp.com/pricing/marketing/), $60 | Tally, free | $84 |
 
 If money is the whole question, the first row wins, and it isn't close. EmailOctopus is free up to 2,500 people with its own branding at the bottom of your emails. Our escape room is sitting right on that line, so player number 2,501 would end the party.
 
-The second and third rows are a dollar apart. For that dollar you'd get one calendar, one login and a straight answer about what brought people in. Or you keep three tools that each do their own thing well. Both are fine. The fourth row is the one we'd have trouble defending.
+The second and third rows are $11 apart, and ours is the dearer one. For that $11 you'd get one calendar, one login and a straight answer about what brought people in. Or you keep three tools that each do their own thing well. Both are fine. The fourth row is the one we'd have trouble defending.
 
 ## How to Choose a Cheap Social Media Management Tool
 

@@ -12,7 +12,7 @@ If you have 300,000, congratulations, close this page. If you have 300, you're h
 
 There's usually a second thing, too. You've been doing the newsletter alone, and now somebody else would like to help: a business partner, an assistant, a very organized sister. Flodesk's Email plan has one login. For the next one you go to $99.
 
-Those are the two good reasons to leave, a short list or a second person. So for each of the 8 tools below we've worked out how big your list can get before Flodesk would have been cheaper after all. Prices are from December 22, 2026. The first tool, Claritia, is ours, and for a big list it loses to Flodesk.
+Those are the two good reasons to leave, a short list or a second person. So for each of the 8 tools below we've worked out how big your list can get before Flodesk would have been cheaper after all. Prices are from December 22, 2026, and ours from December 29. The first tool, Claritia, is ours, and for a big list it loses to Flodesk.
 
 ## Should You Leave Flodesk at All?
 
@@ -39,7 +39,7 @@ Nearly every other tool charges by the size of your list. So they start below Fl
 | [MailerLite](https://www.mailerlite.com/pricing) | $19 | A bit before 5,000 |
 | [AWeber Lite](https://www.aweber.com/pricing.htm) | $25 | Between 2,500 and 5,000 |
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $45 | Just past 1,500 |
-| [Claritia](/pricing) | $49 | Day one, if you work alone |
+| [Claritia](/pricing) | $59 | Day one, if you work alone |
 
 That's against Flodesk's monthly price. If you pay it yearly it's $38 a month, and everything in the last column comes a little earlier.
 
@@ -74,20 +74,21 @@ Say the stationery studio is opening its books for autumn weddings. There's an e
 
 ![Claritia drafting a holiday email with a photo, a heading and a button in a coffee brand's style](/assets/blog/ui/ui-email-write.webp)
 
-For the two of them it's $49, about half of what Flodesk would charge. For one person who only wants a pretty newsletter, it's $3 more than Flodesk from the first day and it gets worse from there, because you pay for what you send. A weekly email to 10,000 people is $79.
+For the two of them it's $59, against $99 on Flodesk. For one person who only wants a pretty newsletter, it's $13 more than Flodesk from the first day and it gets worse from there, because you pay for what you send. A weekly email to 10,000 people is $104.
 
 **Pros:**
 - [Social posts](/platform/social) and forms along with the email
-- No charge for more people on the team
+- No charge for more people on the team, on any paid plan
 - Drafts in your own look
 
 **Cons:**
 - Flodesk is cheaper for a big list you email weekly
 - No upsells, funnels or course pages
-- A 14-day trial, but no free plan
+- The Free plan stops at 500 emails a month and one person
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 10,000 emails
+- Free: $0, 500 emails
+- Growth: $59/month, or $47 billed yearly, 10,000 emails
 
 ### 2. MailerLite
 

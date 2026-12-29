@@ -269,9 +269,9 @@ The second is the bill. Most email tools charge by the head, whether the head is
 |---|---|---|---|
 | [Klaviyo Email](https://www.klaviyo.com/pricing) | $350 | $150 | $200 |
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $230 | $135 | $95 |
-| [Claritia](/pricing) | $89 | $79 | $10 |
+| [Claritia](/pricing) | $209 | $104 | $105 |
 
-(It's a small saving with us because we charge for the emails you send and don't count people.)
+(We charge for the emails you send and don't count people. The saving is this big because 40,000 emails a month fit on our Growth plan with extra packs, and 60,000 need Pro.)
 
 Now the annoying part. "Remove" means something different in every tool, and if you press the wrong button you'll have done all this and the bill won't move.
 
@@ -292,7 +292,7 @@ You describe the group the way you'd say it: "bought twice, but nothing in the l
 
 Three things to know before you count on it:
 
-- It knows who bought what only if your shop is connected. [Shopify](/integrations/shopify) works on every plan, and plans start at $49 a month.
+- It knows who bought what only if your shop is connected. [Shopify](/integrations/shopify) works on every plan, and paid plans start at $59 a month.
 - It can't see replies that land in your own inbox. When Marta's customer writes back about the noise, somebody has to take them out of the series by hand.
 - The emails count toward your month. The three in the yarn shop's example come to 16,060, on top of the newsletter. Split the group in two if that's too many at once.
 

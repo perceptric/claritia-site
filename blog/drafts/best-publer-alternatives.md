@@ -12,7 +12,7 @@ It's a fair way to charge, and if there's one of you with two accounts it's a ve
 
 You might not need to leave, though. Publer is good at things most of this list isn't, like loading a month of posts in one go and bringing the old ones back. So we'll start with a two-minute check. After that there are seven alternatives, priced for a team of four as it is now and as it'll be next year. One of them, Claritia, is ours. It's first for teams who send emails about the same things they post about, and it covers far fewer networks than Publer does.
 
-The prices are from December 22, 2026, and they're month to month.
+The prices are from December 22, 2026, and ours from December 29, and they're month to month.
 
 ## First, Find Your Own Number
 
@@ -62,13 +62,13 @@ Here's our team of four. It's a made-up cinema with one screen: the owner, two p
 
 Publer's job ends when the post is out. The cinema's doesn't. When they put on an all-night horror marathon, they want posts, but they also want to write to the 900 people who came to the last one, and they need a page where you can grab a seat before it sells out. In [Claritia](/platform/campaigns) you'd say what the night is and how many seats you'd like to fill. All three come back as drafts, in the way the cinema already writes, and the owner approves them.
 
-All four people can log in for the same $49. Next year's a different story. Ten accounts need the $149 plan, and most of what you'd be paying for there is 50,000 emails. If the cinema didn't email much, we'd tell it to go with SocialPilot.
+All four people can log in for the same $59. Next year's a different story. Ten accounts need the $199 plan, and most of what you'd be paying for there is 50,000 emails. If the cinema didn't email much, we'd tell it to go with SocialPilot.
 
 You'd also be giving up the weird and wonderful end of Publer. We post to four networks and it does 13. We don't recycle old posts either.
 
 **Pros:**
 - Posts, email and a sign-up page from one idea
-- No charge for people or contacts
+- No charge for extra people on paid plans, or for contacts
 - Nothing goes out without a yes
 
 **Cons:**
@@ -77,10 +77,10 @@ You'd also be giving up the weird and wonderful end of Publer. We post to four n
 - A big step up in price after five accounts
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 accounts, 10,000 emails
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Growth: $59/month, 5 accounts, 10,000 emails
+- Pro: $199/month, 15 accounts, 50,000 emails
 
-**The cinema pays:** $49 a month now, $149 next year
+**The cinema pays:** $59 a month now, $199 next year
 
 ### 2. Social Champ
 
@@ -257,7 +257,7 @@ For a team it's tidy but not cheap. The Team plan is $12 an account with unlimit
 | Tool | Now: 4 people, 5 accounts | Next year: 10 accounts | Approvals | Inbox |
 |---|---|---|---|---|
 | Publer | Your slider | Your slider | Paid plans | Not listed |
-| Claritia | $49 | $149 | Yes | Comments |
+| Claritia | $59 | $199 | Yes | Comments |
 | Social Champ | $45 | $59 | Yes | Yes |
 | Sendible | $35 | $99 | From $99 | Yes |
 | Planable | $59 | $59 | Yes | $9 extra |

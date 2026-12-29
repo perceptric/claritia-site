@@ -12,7 +12,7 @@ That's what an event registration form is for. People think of it as the thing t
 
 There are a lot of tools for it, and they look alike until money is involved. If your event is free, nearly all of them cost you nothing. If you're charging, the fees run from about $128 to $389 for exactly the same 80 people. They're also written in a way that makes them hard to compare: a percentage here, plus a dollar twenty-nine there, plus "processing."
 
-We did those sums for you. The event we used is a one-day quilting retreat in a village hall, with lunch, 80 places at $45. It's made up, but we'd go. We read the fees on December 28, 2026. Claritia is ours. It makes the form and sends the emails around it, and it doesn't scan tickets at the door, so for some events you'll want one of the other six.
+We did those sums for you. The event we used is a one-day quilting retreat in a village hall, with lunch, 80 places at $45. It's made up, but we'd go. We read the fees on December 28, 2026 (ours on December 29). Claritia is ours. It makes the form and sends the emails around it, and it doesn't scan tickets at the door, so for some events you'll want one of the other six.
 
 ## What Is an Event Registration Form Builder?
 
@@ -36,7 +36,7 @@ If everyone pays, that's $3,600. Here's what disappears on the way to you, or ge
 | Tool | Its own fee | Card fees | Together |
 |---|---|---|---|
 | [Tally](https://tally.so/pricing), free plan | $0 | $128.40 | **$128.40** |
-| [Claritia](/pricing) Growth, one month | $49 | $128.40 | **$177.40** |
+| [Claritia](/pricing) Growth, one month | $59 | $128.40 | **$187.40** |
 | [Ticket Tailor](https://www.tickettailor.com/en-us/pricing) | $68 | $128.40 | **$196.40** |
 | [RSVPify](https://rsvpify.com/ticket-fee-calculator/) | $142.20 | $128.40 | **$270.60** |
 | [Humanitix](https://help.humanitix.com/en/articles/12292391-what-are-the-humanitix-booking-fees) | $283.20 | Included | **$283.20** |
@@ -45,7 +45,7 @@ If everyone pays, that's $3,600. Here's what disappears on the way to you, or ge
 
 The card fee is what Stripe, the company that handles the payments for most of these, [charges in the US](https://stripe.com/pricing): 2.9% and 30 cents each time somebody pays. We've counted 80 separate payments. If people buy two at once, you save a few 30 centses. Eventbrite does its own payments and charges 2.9% of the whole order, with its fee included in that.
 
-If your event is free, the last column is $0 for all of them, except Claritia, which is a monthly plan.
+If your event is free, the last column is $0 for all of them. In Claritia that's the Free plan, which covers 100 form answers and 500 emails a month.
 
 There's one more question behind these numbers: who pays them? Eventbrite and Humanitix add the fee for the buyer unless you say otherwise. So a quilter sees $45 on your poster, and $49.86 when she pays with Eventbrite. Some people don't mind. Some close the page. We'd rather put $50 on the poster, swallow the fee ourselves, and have nobody feel tricked.
 
@@ -85,11 +85,12 @@ What we don't have is the door. There's no ticket with a code on it and no app f
 **Cons:**
 - No scannable tickets
 - No list of events where strangers can find you
-- Costs $49 a month even if the event is free
+- Taking payment needs a $59 monthly plan, even for one event
 
 **Pricing:**
-- Growth: $49/month, 2,000 form answers and 10,000 emails
-- Card payments aren't in the 14-day free trial
+- Free: $0, 100 form answers and 500 emails
+- Growth: $59/month, 2,500 form answers and 10,000 emails
+- Card payments aren't on the Free plan or in the 14-day free trial
 
 ### 2. Eventbrite
 
@@ -295,7 +296,7 @@ All the ticketing tools here let you set the number of tickets. Google Forms and
 
 ### Can people register and pay in the same form?
 
-Yes, in all seven. In Claritia it works on the paid plans, and not in the free trial.
+Yes, in all seven. In Claritia it works on the paid plans, and not on the Free plan or in the free trial.
 
 ### Do I need tickets with QR codes?
 

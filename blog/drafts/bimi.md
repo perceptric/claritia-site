@@ -197,7 +197,7 @@ And there's the thing that's been there all along, which is your name. "Marsh La
 
 A little. The record is on your domain, so no email tool can add it for you, and you don't need a special one. What you do need is a tool that sends from your own domain and passes DMARC.
 
-[Claritia](/platform/email), our own tool, does that on every plan, and it shows you whether SPF, DKIM and DMARC pass. It doesn't make the SVG, sell certificates or check your BIMI record.
+[Claritia](/platform/email), our own tool, does that on every paid plan, and it shows you whether SPF, DKIM and DMARC pass. It doesn't make the SVG, sell certificates or check your BIMI record.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send from your own domain and get the DMARC part right first. You have 14 days, and we don't ask for a card.
 

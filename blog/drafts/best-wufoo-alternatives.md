@@ -10,7 +10,7 @@ Your website got a makeover last year. New photos, new font, a color somebody ar
 
 A lot of organizations made their first online form with Wufoo, and most of those forms still do their job. They collect names. They send an email. It's hard to be angry at them. They've just started to look like they belong to a different company.
 
-Before you go shopping, though, it's worth asking what's making the form look old, because very often it isn't Wufoo. It's the fourteen boxes. So we'll start with that, and it might save you the whole trip. After that there are 7 alternatives, compared by how they look and by what a full year costs, from each company's own page on December 22, 2026. Claritia is the first one and it's ours. Its party trick is that it copies the look of your website by itself.
+Before you go shopping, though, it's worth asking what's making the form look old, because very often it isn't Wufoo. It's the fourteen boxes. So we'll start with that, and it might save you the whole trip. After that there are 7 alternatives, compared by how they look and by what a full year costs, from each company's own page on December 22, 2026, and ours on December 29. Claritia is the first one and it's ours. Its party trick is that it copies the look of your website by itself.
 
 ## Why Your Form Looks Old
 
@@ -66,8 +66,8 @@ Wufoo shows its prices by the year, so we did the same for everyone. The two in 
 | Typeform Basic | $336 | Unlimited | 100 a month | 1 |
 | **Wufoo Professional** | **$399** | **Unlimited** | **5,000** | **5** |
 | Jotform Bronze | $408 | 25 | 1,000 a month | 1 |
-| Claritia Growth | $468 | Unlimited | 2,000 a month | Unlimited |
 | Fillout Pro | $480 | Unlimited | 5,000 a month | Unlimited |
+| Claritia Growth | $564 | Unlimited | 2,500 a month | Unlimited |
 | Paperform Pro | $588 | Unlimited | Fair use | Unlimited |
 
 Wufoo comes out of this better than we expected. Only one paid plan here is cheaper than Starter.
@@ -108,12 +108,13 @@ There's no button to bring your Wufoo forms over. You'd tell Claritia what the o
 **Cons:**
 - No Wufoo import
 - More than you need for one contact form
-- No free plan after the 14-day trial
+- The Free plan is small: 100 answers a month, for one person
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly
+- Free: $0, with our badge on the form
+- Growth: $59/month, or $47 billed yearly
 
-**A year costs:** $468
+**A year costs:** $564
 
 ### 2. Typeform
 

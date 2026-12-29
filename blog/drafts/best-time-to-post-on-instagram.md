@@ -200,7 +200,7 @@ At 7 in the evening, most owners are locking up or eating. And the test only wor
 
 ![A month of posts in Claritia, with a note that each goes out when followers are online](/assets/blog/ui/ui-social-calendar.webp)
 
-There are cases where it isn't the right tool. It doesn't post to TikTok, YouTube, Pinterest or Threads. And if all you need is a few scheduled Instagram posts, you can pay less than our $49 a month. We've listed some in our [Buffer alternatives](/blog/best-buffer-alternatives).
+There are cases where it isn't the right tool. It doesn't post to TikTok, YouTube, Pinterest or Threads. And if all you need is a few scheduled Instagram posts, you can pay less than the $59 a month our paid plans start at. We've listed some in our [Buffer alternatives](/blog/best-buffer-alternatives).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to put your eight test posts on one calendar and have each one go out on time.
 

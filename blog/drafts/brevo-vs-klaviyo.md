@@ -140,7 +140,7 @@ Brevo and Klaviyo both answer the question of how an email gets sent, and to who
 
 ![A group of quiet regular customers found from one plain sentence in Claritia](/assets/blog/ui/ui-email-segment.webp)
 
-The price follows your emails, as Brevo's does. At four emails a month to everyone, billed monthly, the plant shop's 2,500 people would cost $49 and its later 15,000 would cost $89. Social accounts and forms are included. For the shop's early years, with only two newsletters a month, Brevo's $18 is still the lower price.
+The price follows your emails, as Brevo's does. At four emails a month to everyone, billed monthly, the plant shop's 2,500 people would cost $59 and its later 15,000 would cost $209. Social accounts and forms are included. For the shop's early years, with only two newsletters a month, Brevo's $18 is still the lower price.
 
 There are limits to know about. With a [Shopify](/integrations/shopify) store, on a paid plan, Claritia can write to people after an order. It can also remind someone who entered their email at checkout and hadn't finished an hour later. It can't react to a shopper who only looked around, and texts need your own Twilio account. If you want those deeper flows with texts built in, we recommend Klaviyo.
 

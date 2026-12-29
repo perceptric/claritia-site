@@ -10,7 +10,7 @@ There's a typo in your welcome email. You found it on your second day in the job
 
 If your company sends email with Resend, you may know this feeling. Resend was made for developers, and developers love it for good reasons. It gets awkward when the second person arrives, the one who's supposed to do the marketing.
 
-This list is for that second person. We looked at seven alternatives and asked the same thing of each one: what could you do in it without asking anybody? Prices come from each company's own page and were read on December 22, 2026. Claritia is ours, and we've put it first for marketers who do more than email. If your developer writes all the emails and likes it that way, keep Resend. It's hard to do better.
+This list is for that second person. We looked at seven alternatives and asked the same thing of each one: what could you do in it without asking anybody? Prices come from each company's own page and were read on December 22, 2026 (ours on December 29). Claritia is ours, and we've put it first for marketers who do more than email. If your developer writes all the emails and likes it that way, keep Resend. It's hard to do better.
 
 ## Do You Have to Leave Resend?
 
@@ -70,19 +70,20 @@ If your developer builds emails in React and wants to keep doing that, stay with
 **Pros:**
 - You can change any email yourself, including the ones your app sends
 - Social posts, forms and landing pages on the same plan
-- Unlimited teammates and no contact limit
+- Unlimited teammates on paid plans, and no contact limit
 
 **Cons:**
 - Posts to LinkedIn, Instagram, X and Facebook, but not TikTok
-- No free plan once the 14-day trial ends
+- The Free plan stops at 500 emails a month
 - Fewer ways to react to what people do inside an app
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails, 5 social accounts
-- Pro: $149/month, 50,000 emails, 15 social accounts
-- Extra emails: $10 for 10,000
+- Free: $0, 500 emails, 1 social account
+- Growth: $59/month, 10,000 emails, 5 social accounts
+- Pro: $199/month, 50,000 emails, 15 social accounts
+- Extra emails: 10,000 for $15 on Growth (up to three times) or $10 on Pro (up to five)
 
-**The dog walking app pays:** $79 a month, with three extra packs
+**The dog walking app pays:** $104 a month, with three extra packs
 
 ### 2. Loops
 
@@ -262,7 +263,7 @@ The same app in every row: 5,000 subscribers, 20,000 newsletters and 20,000 app 
 | Tool | Monthly bill | You pay for | Can a marketer edit the app's emails? |
 |---|---|---|---|
 | Resend | $60 | Emails, plus contacts | Not when they live in the code |
-| [Claritia](/) | $79 | Emails | Yes |
+| [Claritia](/) | $104 | Emails | Yes |
 | Loops | $49 | Contacts | Yes |
 | Brevo | Use their slider | Emails | Yes |
 | Customer.io | About $147 | People, plus emails | Yes |
@@ -270,7 +271,7 @@ The same app in every row: 5,000 subscribers, 20,000 newsletters and 20,000 app 
 | Mailjet | Use their slider | Emails | Yes, in its editor |
 | Postmark | $54 | Emails | Only through templates |
 
-The bills we could work out are mostly within about $30 of each other. If a tool saves you a few favors a week, it's paid for.
+Four of the bills we could work out are within about $30 of each other. Ours and Customer.io's are higher. If a tool saves you a few favors a week, it's paid for.
 
 Do check the price at twice your size, though. Loops, Resend and Customer.io charge for people. Claritia, Brevo, Mailjet and Postmark charge for emails. Which of those is growing faster for you?
 

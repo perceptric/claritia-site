@@ -204,12 +204,12 @@ It depends on what they count. Shopify and Claritia charge by the emails you sen
 
 The aquarium store sends three newsletters a month to 5,000 people, which is 15,000 emails. The flows add about 1,650 on top, for something like 150 new subscribers, 90 unfinished checkouts and 260 orders a month. So all those clever flows together are about a tenth of what you send, and the newsletters are the rest.
 
-Here's what 16,650 emails to 5,000 people costs, billed monthly. We read the prices on December 22, 2026.
+Here's what 16,650 emails to 5,000 people costs, billed monthly. Our prices are from December 29, 2026, and everyone else's are from December 22.
 
 | Tool | A month | What you get of the eight |
 |---|---|---|
 | [Shopify Messaging](https://www.shopify.com/email-marketing) | About $7 | Welcome, upsell and win-back templates, your own workflows, free checkout emails |
-| [Claritia](/pricing) | $59 | Six of them on Shopify, plus posts, forms and landing pages |
+| [Claritia](/pricing) | $74 | Six of them on Shopify, plus posts, forms and landing pages |
 | [Omnisend](https://www.omnisend.com/pricing/) Standard | $81 | Checkout and order flows, on Shopify and other store builders. Texts are on Pro, at $90 |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $100 | All eight. Texts are extra |
 
@@ -217,7 +217,7 @@ Here's what 16,650 emails to 5,000 people costs, billed monthly. We read the pri
 
 **On WooCommerce, BigCommerce or Wix?** Omnisend. Our checkout flow only works with Shopify.
 
-**Do your flows bring in a big share of your sales?** Klaviyo. It's $41 a month more than we are at this size, and for that you get numbers 2 and 7 and much finer timing. Its price follows your list, though, so read about [Klaviyo's pricing](/blog/klaviyo-pricing) before you grow into it.
+**Do your flows bring in a big share of your sales?** Klaviyo. It's $26 a month more than we are at this size, and for that you get numbers 2 and 7 and much finer timing. Its price follows your list, though, so read about [Klaviyo's pricing](/blog/klaviyo-pricing) before you grow into it.
 
 [![Klaviyo's homepage for online stores and consumer brands](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
@@ -225,7 +225,7 @@ Here's what 16,650 emails to 5,000 people costs, billed monthly. We read the pri
 
 ## Setting Up a Flow in Claritia
 
-[Claritia](/solutions/ecommerce) is our own product, and it's for small teams where the person writing the emails also packs the boxes. You connect [Shopify](/integrations/shopify), which you can do in the trial, and describe what you want: "When someone orders for the first time, thank them after two hours. The day after delivery, tell them how to start the tank." It lays out the steps and writes the emails, and an owner approves them before the first one leaves.
+[Claritia](/solutions/ecommerce) is our own product, and it's for small teams where the person writing the emails also packs the boxes. You connect [Shopify](/integrations/shopify), which you can do on any plan, and describe what you want: "When someone orders for the first time, thank them after two hours. The day after delivery, tell them how to start the tank." It lays out the steps and writes the emails, and an owner approves them before the first one leaves.
 
 ![A Claritia workflow that begins with a new Shopify customer and sends three emails](/assets/blog/ui/ui-email-workflow.webp)
 

@@ -51,7 +51,7 @@ Start with where your leads come from. Then run these five checks:
 
 | Tool | Best for | Free plan | Paid from | Routes by |
 |---|---|---|---|---|
-| [Claritia](/) | Routing form leads straight to a meeting | Yes | $12 a seat a month, billed yearly | Any form answer and past answers; CRM owner on Business |
+| [Claritia](/) | Routing form leads straight to a meeting | Yes, 1 person | $47 a month, billed yearly | Not on its plans |
 | [LeanData](https://www.leandata.com/) | Salesforce teams with territory rules | No | See their pricing page | Territory and any Salesforce object |
 | [Distribution Engine](https://www.distributionengine.com/) | Salesforce teams who want a published price | 30-day trial | $20 a user a month, billed yearly | Workload and account owner |
 | [Chili Piper](https://www.chilipiper.com/) | Large teams with SDR to AE handoffs | No | $15,000 a year with 15 seats | Form answers and fair distribution |
@@ -66,19 +66,16 @@ Start with where your leads come from. Then run these five checks:
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-Routing starts from the form. Each form picks the meeting, and each meeting picks the person. You can route by any answer or by what the person said in past fills, and on Business a known account goes to its CRM owner.
+Routing starts from the form. Each form picks the meeting, and each meeting picks the person.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn on routing by answer when you move to Pro.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and connect your CRM when you move to Growth.
 
 ### Key features
 
-- **Routing by answer:** Route by any answer to a meeting and a person on Pro.
-- **Past answers:** A returning lead goes where it went before.
-- **Routing log:** Shows why each lead went where it did.
-- **Owner first:** On Business, with double round robin and Salesforce. See the [Salesforce integration](/integrations/salesforce).
-- **Fair rotation:** Team pools and away days keep the rotation fair on Pro.
+- **Logic on every plan:** Show, hide and skip questions by answer, on the free plan too.
+- **CRM sync:** HubSpot, Pipedrive and other CRMs from Growth, and Salesforce on Scale. See the [Salesforce integration](/integrations/salesforce).
 - **Booking inside the form:** The lead picks a time on the same page.
 
 ![Claritia's routing screen with rules, the reason a rep got a lead and team load](/assets/blog/ui/ui-routing-app.webp)
@@ -87,7 +84,7 @@ Routing starts from the form. Each form picks the meeting, and each meeting pick
 
 - **No CRM needed:** Routing works from form answers alone.
 - **Monthly billing:** Pay month to month, or save 20% billed yearly.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **No seat pricing:** Every paid plan has unlimited teammates.
 
 ### Cons
 
@@ -96,12 +93,12 @@ Routing starts from the form. Each form picks the meeting, and each meeting pick
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans have one price for the whole team, with no charge per seat.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot and other CRMs.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by answer and by past answers, round robin, team pools and the routing log.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, owner first and double round robin.
+- **Free:** $0 for 1 person, with 500 emails and 100 submissions a month.
+- **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, CRM sync, payments and e-signatures on forms, 10,000 emails and 2,500 submissions a month.
+- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain and partial answers, with 50,000 emails and 10,000 submissions a month.
+- **Scale:** $499 a month ($399 billed yearly). Adds Salesforce and your own domain for forms, with 200,000 emails and unlimited submissions a month.
 
 ## 2. LeanData
 
@@ -338,7 +335,7 @@ Its scheduling engine handles one-on-one, multi-host, and group meetings, create
 
 ## Which lead routing software should you pick?
 
-- If your leads come in through web forms and you want each one booked with the right person, pick [Claritia](/) Pro.
+- If your leads come in through web forms and you want each one booked with the right person, pick [Claritia](/).
 - If you run Salesforce with territories and account rules, compare [LeanData](https://www.leandata.com/) with [Distribution Engine](https://www.distributionengine.com/).
 - If you need matching on CRM fields at a lower entry price, try [RevenueHero](https://www.revenuehero.io/) Advanced.
 - If you want routing and workflow runs under one yearly contract, look at [Default](https://www.default.com/).
@@ -352,15 +349,15 @@ Lead routing software decides which person gets each new lead. It reads form ans
 
 ### Do you need Salesforce for lead routing?
 
-Some tools need it, like LeanData and Distribution Engine. Claritia routes from form answers with no CRM needed, and adds Salesforce owner first on Business.
+Some tools need it, like LeanData and Distribution Engine. Others, like Calendly and OnceHub, route from form answers.
 
 ### What is owner-first lead routing?
 
-Owner-first routing sends a lead to the rep who already owns that person or account in your CRM. In Claritia, it's on the Business plan.
+Owner-first routing sends a lead to the rep who already owns that person or account in your CRM.
 
 ### How do you check that lead routing works?
 
-Use a routing log. Claritia's routing log on Pro shows where each lead went and which rule sent it there.
+Use a routing log. It shows where each lead went and which rule sent it there.
 
 ### What happens in lead routing when no rep is available?
 
@@ -370,6 +367,6 @@ Good tools fall back to a wider group. In Claritia, team pools and round robin s
 
 Route your next form lead to the right person, with the meeting booked before they leave the page.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today, then turn on routing on Pro.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form today.
 
-You can also read how [routing](/products/routing) works or connect [Salesforce](/integrations/salesforce).
+You can also connect [Salesforce](/integrations/salesforce).

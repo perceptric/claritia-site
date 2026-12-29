@@ -285,7 +285,8 @@ You can describe a form in one sentence, let Claritia read your website and buil
 
 For lead capture, you get:
 
-- **On every plan, from $49 a month or $39 billed yearly:** hidden fields, conditional logic, spam protection and follow-up emails, with connections to HubSpot, Pipedrive, Attio and other CRMs, plus alerts in Slack.
+- **On every plan, including Free:** hidden fields, conditional logic, spam protection and follow-up emails, plus alerts in Slack. The Free plan takes 100 form submissions a month.
+- **From Growth, $59 a month or $47 billed yearly:** connections to HubSpot, Pipedrive, Attio and other CRMs.
 - **On Scale:** Salesforce.
 
 One form can appear in five ways, which you choose on the Share screen:
@@ -293,7 +294,7 @@ One form can appear in five ways, which you choose on the Share screen:
 ![Claritia's Share screen with a link, an embed code and five ways to show a form](/assets/blog/ui/ui-forms-share.webp)
 
 - **Strong fit:** small teams that want a form, an instant reply and email campaigns together.
-- **Look elsewhere if:** you need live chat, built-in meeting booking, automatic lead assignment or a lasting free plan. Claritia has a 14-day trial and none of those.
+- **Look elsewhere if:** you need live chat, built-in meeting booking, automatic lead assignment or a free plan for more than 100 leads a month. Claritia has none of those.
 
 The [Claritia forms](/products/forms) page shows how each part works.
 

@@ -13,7 +13,7 @@ It was a fair, or an open day, and it was windy. Somebody typed them in on the M
 
 They can come with you. We'll go through exactly how, at the end. First comes the part for the budget meeting, which is what 8 other tools would charge for the same list. Our example is a county historical society we've made up: 4,700 contacts, two emails a month, and a cemetery walk in October that sells out every year. On Constant Contact's Standard plan it pays $110 a month.
 
-Constant Contact's prices are from December 28, 2026, and the others from December 22. One of the 8 is ours. Claritia comes first because it covers the emails, posts and event sign-ups that Constant Contact does, but it isn't the cheapest, and if your newsletter is all you send, start with number 2 or 3.
+Constant Contact's prices are from December 28, 2026, and the others from December 22. One of the 8 is ours, with prices from December 29. Claritia comes first because it covers the emails, posts and event sign-ups that Constant Contact does, but it isn't the cheapest, and if your newsletter is all you send, start with number 2 or 3.
 
 ## What Are You Paying Constant Contact For?
 
@@ -64,9 +64,9 @@ The cemetery walk needs an invitation. It also needs a page where people can boo
 
 [Claritia](/) is an AI marketing platform that does them together, and it's our own product. You'd type "Fill our cemetery walk on October 16, 60 places, $15 each." It comes back with the emails, the posts and [the form](/platform/forms), written in the style of your website and laid out on a calendar. You correct the date of the 1849 fire, which it had no way of knowing, and approve each piece. Nothing is sent or posted until somebody does. The form can take the $15 as well.
 
-It charges for emails sent. At 9,400 a month, the society fits in the $49 plan, and a contact who hears from you once a year costs you once a year. Every volunteer can have their own login.
+It charges for emails sent. At 9,400 a month, the society fits in the $59 plan, and a contact who hears from you once a year costs you once a year. Every volunteer can have their own login.
 
-Two honest warnings. We don't publish a nonprofit discount, and five tools below do. And there's no phone line to call on the $49 plan. You'd write to us and hear back within one business day.
+Two honest warnings. We don't publish a nonprofit discount, and five tools below do. And there's no phone line to call on the $59 plan. You'd write to us and hear back within one business day.
 
 **What you'd miss from Constant Contact:** phone support, and texts, unless you connect your own Twilio account for those.
 
@@ -81,10 +81,11 @@ Two honest warnings. We don't publish a nonprofit discount, and five tools below
 - Posts to Facebook, Instagram, LinkedIn and X only
 
 **[Pricing](/pricing):**
-- Growth: $49/month for 10,000 emails, or $39 if you pay for the year
-- Every 10,000 emails after that: $10
+- Free: $0 for 500 emails, for one person
+- Growth: $59/month for 10,000 emails, or $47 if you pay for the year
+- Every 10,000 emails after that: $15, up to three times
 
-**The society pays:** $49 a month
+**The society pays:** $59 a month
 
 ### 2. MailerLite
 
@@ -313,7 +314,7 @@ Same list in every column, two emails a month to everybody, billed monthly and b
 |---|---|---|---|---|
 | Constant Contact Standard | $35 | $110 | $160 | $77, paid a year ahead |
 | Constant Contact Lite | $12 | $80 | $120 | $56, paid a year ahead |
-| [Claritia](/) | $49 | $49 | $59 | None published |
+| [Claritia](/) | $59 | $59 | $74 | None published |
 | MailerLite Comfort | $12 | $49 | $89 | $34.30 |
 | EmailOctopus Pro | $10 | $31.50 | $44.50 | $25.20 |
 | Zoho Campaigns Standard | $4 | $31 | $49 | None we could find |
@@ -322,7 +323,7 @@ Same list in every column, two emails a month to everybody, billed monthly and b
 | Mailchimp Standard | $20 | $100 | $135 | $85 |
 | GetResponse Starter | $19 | $54 | $79 | $27 |
 
-Ours is the only row that changes when you write more often. At one email a week, Claritia would be $59 for 5,000 contacts and $79 for 10,000. The rest would stay where they are.
+Ours is the only row that changes when you write more often. At one email a week, Claritia would be $74 for 5,000 contacts and $104 for 10,000. The rest would stay where they are.
 
 Look at the first column too. If you have 500 contacts and you're on Lite for $12, there's nothing to fix. You could save $8 a month with Zoho, and you'd spend it on headache tablets.
 

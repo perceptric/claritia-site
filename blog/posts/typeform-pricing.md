@@ -345,28 +345,29 @@ Here is how the two compare at the same number of answers, billed yearly:
 
 | Answers a month | Typeform | Claritia |
 |---|---|---|
-| Up to 100 | Basic, $28 a month | Growth, $39 a month |
-| Up to 1,000 | Plus, $56 a month | Growth, $39 a month |
-| Up to 2,000 | Plus and extra responses, over $56 | Growth, $39 a month |
-| Up to 10,000 | Business, $91 a month | Pro, $119 a month |
+| Up to 100 | Basic, $28 a month | Free, or Growth at $47 a month |
+| Up to 1,000 | Plus, $56 a month | Growth, $47 a month |
+| Up to 2,500 | Plus and extra responses, over $56 | Growth, $47 a month |
+| Up to 10,000 | Business, $91 a month | Pro, $159 a month |
 
-Typeform costs less for 100 answers, and again above 2,000, where Claritia moves to Pro. Claritia costs less at 1,000 and 2,000, and its price includes the follow-up emails. These are its plans in full:
+For 100 answers, Claritia's Free plan is enough if one person uses it and you don't need CRM sync, payments or your own wording in follow-ups. If you do, Typeform Basic costs less than Growth. Claritia costs less at 1,000 and 2,500, and Typeform costs less above that, where Claritia moves to Pro. Claritia's price includes the follow-up emails. These are its plans in full:
 
-- **Free trial:** $0 for 14 days with no card. You get 250 form submissions, 1,000 emails and 100 AI credits.
-- **Growth:** $49 a month, or $39 billed yearly, for 2,000 submissions, 10,000 emails and 1,000 AI credits. HubSpot and other CRMs, e-signatures and Stripe payments start here.
-- **Pro:** $149 a month, or $119 billed yearly, for 10,000 submissions, 50,000 emails and 5,000 AI credits. It adds partial answers, inbox health, a custom tracking domain and follow-up emails from your own domain.
-- **Scale:** $399 a month, or $319 billed yearly, for unlimited submissions, 200,000 emails and 15,000 AI credits, plus Salesforce and your own domain for forms.
+- **Free trial:** $0 for 14 days of Pro with no card. You get 250 form submissions, 1,000 emails and 100 AI credits.
+- **Free:** $0 for 100 submissions, 500 emails and 100 AI credits a month, for one person, with a Claritia badge on your forms.
+- **Growth:** $59 a month, or $47 billed yearly, for 2,500 submissions, 10,000 emails and 2,000 AI credits. HubSpot and other CRMs, e-signatures and Stripe payments start here.
+- **Pro:** $199 a month, or $159 billed yearly, for 10,000 submissions, 50,000 emails and 7,500 AI credits. It adds partial answers, inbox health, a custom tracking domain and follow-up emails from your own domain.
+- **Scale:** $499 a month, or $399 billed yearly, for unlimited submissions, 200,000 emails and 20,000 AI credits, plus Salesforce and your own domain for forms.
 - **Enterprise:** custom volume and a named account manager.
 
-Every plan has unlimited teammates, forms and social posts. On a paid plan, another 10,000 emails a month costs $10.
+Every plan has unlimited forms, and every paid plan has unlimited teammates. Another 10,000 emails a month cost $15 on Growth, $10 on Pro and $7 on Scale.
 
 **Look elsewhere if** any of these matter to you:
 
-- You need a free plan that lasts. Claritia has a 14-day trial only.
+- You want your own brand on forms for free, or more than 100 free answers a month. Claritia's Free plan has neither.
 - You rely on Zapier or Make. Claritia's apps for them aren't listed yet, and its marketplace is smaller.
 - You want a tool with a longer track record. Claritia is newer than Typeform.
 
-You can also switch gradually. Growth can bring [Typeform answers into Claritia](/integrations/typeform) while your old forms stay live, and you can review all of [Claritia's form features](/products/forms) first.
+You can also switch gradually. Claritia can bring [Typeform answers into Claritia](/integrations/typeform) while your old forms stay live, and you can review all of [Claritia's form features](/products/forms) first.
 
 ## FAQs about Typeform pricing
 

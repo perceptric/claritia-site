@@ -331,19 +331,19 @@ pop: mail | Leila hears back tonight | The office opens at 9:00 tomorrow
 
 The [Claritia Forms](/products/forms) page explains how the forms work. If you're coming from Typeform or Jotform, these are the main differences:
 
-- **Unlimited forms and teammates:** Both are included on every plan.
+- **Unlimited forms and teammates:** Forms are unlimited on every plan, and teammates on every paid plan.
 - **A full trial:** You get 250 submissions in 14 days, with conditional logic and calculations.
-- **Your Typeform can keep running:** On Growth, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
+- **Your Typeform can keep running:** On every plan, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
 - **Payments and signatures:** You need Growth or higher for Stripe payments and e-signatures.
 
-Growth costs $49 a month ($39 billed yearly) and includes 2,000 submissions a month. The other plans are on our [pricing](/pricing) page.
+Growth costs $59 a month ($47 billed yearly) and includes 2,500 submissions a month. The Free plan has 100 a month. The other plans are on our [pricing](/pricing) page.
 
 Typeform and Jotform have been around longer, and it shows in a few places:
 
 - We have a smaller app marketplace and community, and nothing listed on Zapier or Make yet.
 - We have 1,000 templates, far fewer than Jotform.
 - Claritia doesn't book meetings, so you would need a separate scheduling tool.
-- There is no lasting free plan after the trial.
+- Our free plan is small. It covers one person and 100 submissions a month, with a Claritia badge on the form.
 
 :::banner drawing
 title: Start from a finished camp sign-up form

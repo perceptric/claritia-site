@@ -252,7 +252,7 @@ Without a link, people cancel or don't show up.
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-Meeting booking inside forms, Google Calendar and Outlook, reminders a day and an hour before, and reschedule and cancel links are on every plan, including Free. Starter adds booking pages for each person and the team, group meetings with a guest limit and paid bookings with Stripe.
+Meeting booking inside forms, Google Calendar and Outlook, reminders a day and an hour before, and reschedule and cancel links are part of it. The Free plan is for one person, with unlimited forms and 100 submissions a month. Growth, at $59 a month ($47 billed yearly), adds unlimited teammates, 2,500 submissions and payments.
 
 Claritia's booking is built around meetings with your team, so for rentals or rooms, check that a request form and your own confirmation fit how you work. It's also newer, with a smaller marketplace, and its Zapier and Make apps aren't listed yet. See how [Claritia meetings](/products/meetings) work.
 
@@ -298,7 +298,7 @@ Yes. Claritia has free booking form templates for appointments, consultations, c
 
 ### Can a booking form take payments?
 
-Yes, in many tools. Claritia forms take payments and deposits with Stripe on Starter, and paid meetings with Stripe are on Starter too.
+Yes, in many tools. Claritia forms take payments and deposits with Stripe from Growth, at $59 a month.
 
 ## Get started with Claritia
 

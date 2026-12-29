@@ -262,23 +262,23 @@ To judge it fairly, find out how much of last month's sales came from automated 
 
 The two tools charge for different things. Klaviyo charges for the people you could email, and Claritia charges for the emails you send. Your contact list in Claritia can be any size. This means that neither tool is cheaper for everyone, and the answer depends on how many people you have and how often you write to them.
 
-The chart below assumes four emails a month to everyone, which is about one a week. Klaviyo's prices are from December 22, 2026. Claritia's are the Growth plan, at $49 a month with 10,000 emails, plus extra email packs for the larger lists:
+The chart below assumes four emails a month to everyone, which is about one a week. Klaviyo's prices are from December 22, 2026. Claritia's are from December 29, for the cheapest paid plan that covers the emails, with extra email packs where they're needed. Up to 10,000 people that's Growth, at $59 a month with 10,000 emails. For 25,000 it's Pro, and for 50,000 it's Scale:
 
 :::chart
 title: Monthly cost when you email everyone four times a month
 unit: $
 series: Klaviyo Email | Claritia
-500 people: 20 | 49
-2,500 people: 60 | 49
-5,000 people: 100 | 59
-10,000 people: 150 | 79
-25,000 people: 400 | 119
-50,000 people: 720 | 189
+500 people: 20 | 59
+2,500 people: 60 | 59
+5,000 people: 100 | 74
+10,000 people: 150 | 104
+25,000 people: 400 | 249
+50,000 people: 720 | 499
 :::
 
-For a small list, Klaviyo costs less. The two meet somewhere under 2,500 people, and after that the gap grows in Claritia's favor, because each new contact adds to Klaviyo's price and only the emails add to ours.
+For a small list, Klaviyo costs less. The two cost about the same at 2,500 people, and after that the gap grows in Claritia's favor, because each new contact adds to Klaviyo's price and only the emails add to ours.
 
-Sending more often narrows the gap again. At ten emails per person, which is the most that Klaviyo's price includes, 25,000 people cost $400 with Klaviyo and $229 with Claritia. A store that writes that often should compare the two at its own numbers.
+Sending more often closes the gap and then turns it around. At ten emails per person, which is the most that Klaviyo's price includes, 25,000 people cost $400 with Klaviyo and $534 with Claritia. A store that writes that often should compare the two at its own numbers.
 
 For the plant shop, the giveaway would add nothing by itself. The 5,000 newcomers would cost money only when the shop emails them, so it could write to them once, see who responds and leave the others alone.
 
@@ -324,7 +324,7 @@ No, its standard plans are billed monthly. Very large accounts can ask for a con
 
 ### What is a cheaper alternative to Klaviyo?
 
-It depends on what you send. For newsletters, social posts and forms together, Claritia starts at $49 a month with no contact limit. For store emails on a budget, [Omnisend](https://www.omnisend.com/pricing/) starts at $16 a month before discounts, and its Pro plan adds texts from $59.
+It depends on what you send. For newsletters, social posts and forms together, Claritia's paid plans start at $59 a month with no contact limit. For store emails on a budget, [Omnisend](https://www.omnisend.com/pricing/) starts at $16 a month before discounts, and its Pro plan adds texts from $59.
 
 ## Get started with Claritia
 

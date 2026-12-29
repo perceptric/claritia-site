@@ -130,26 +130,26 @@ It suits you less if you have many people and few accounts. A company where six 
 
 ## Loomly vs Claritia pricing
 
-[Claritia](/) is our own product, an agentic marketing platform for social posts, emails, forms and campaigns. It limits accounts, as Loomly does, but it never limits people. Because of that one difference, neither tool is cheaper for everyone. Here are both at their yearly rates:
+[Claritia](/) is our own product, an agentic marketing platform for social posts, emails, forms and campaigns. It limits accounts, as Loomly does, but its paid plans never limit people. Because of that one difference, neither tool is cheaper for everyone. Here are both at their yearly rates:
 
 | Team | Loomly | Claritia |
 |---|---|---|
-| 1 person, 4 accounts | $49 | $39 |
-| 3 people, 8 accounts | $49 | $119 |
-| 4 people, 5 accounts | $249 | $39 |
-| 4 people, 12 accounts | $249 | $119 |
-| Agency, 5 people, 5 clients, 25 accounts | $249 | $195 |
-| Agency, 5 people, 10 clients, 50 accounts | $249 | $390 |
+| 1 person, 4 accounts | $49 | $47 |
+| 3 people, 8 accounts | $49 | $159 |
+| 4 people, 5 accounts | $249 | $47 |
+| 4 people, 12 accounts | $249 | $159 |
+| Agency, 5 people, 5 clients, 25 accounts | $249 | $235 |
+| Agency, 5 people, 10 clients, 50 accounts | $249 | $470 |
 
 With three people and anywhere from six to twelve accounts, Loomly is far cheaper. This is the bookshop's case, and on price alone it should choose Loomly. When a fourth person joins, the result turns around, and Claritia costs less for any team with up to fifteen accounts.
 
-For agencies, the number of clients decides. Each client needs its own Claritia plan, so our price rises by $39 with every new one. Loomly stays at $249 up to 60 accounts. At five clients we cost less, at ten we cost more, and the two are about level at six.
+For agencies, the number of clients decides. Each client needs its own Claritia plan, so our price rises by $47 with every new one. Loomly stays at $249 up to 60 accounts. At five clients we cost $14 less, and from six we cost more.
 
 ### When email changes the comparison
 
 Social posts are only part of what Claritia does, so the comparison also depends on whether you send email. Suppose the bookshop writes to 10,000 readers every week. With Loomly, it needs a separate email tool. [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) costs $135 a month for a list that size, and together with Loomly Starter at $65 the bill is $200, paid monthly.
 
-Claritia's Pro plan costs $149 a month and includes 50,000 emails, which is enough for a weekly newsletter to that list. The bookshop would save $51 and work in one place. A cheaper email tool would narrow the gap, so do the same sum with your own.
+Claritia's Pro plan costs $199 a month and includes 50,000 emails, which is enough for a weekly newsletter to that list. The bookshop would save only $1, so the reason to choose it would be working in one place and not the price. With a cheaper email tool, Loomly would cost less, so do the same sum with your own.
 
 There is also a practical advantage when posts and emails belong to the same campaign. The bookshop can plan an author evening once, and the posts, the email and the sign-up form appear in one list, with a person's name beside each check. Nothing goes out until someone approves it:
 

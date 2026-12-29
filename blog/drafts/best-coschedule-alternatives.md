@@ -10,7 +10,7 @@ Ask three people in the same office to show you the marketing calendar. One open
 
 They're all right, and that's what makes this kind of software so hard to buy. "Marketing calendar" can mean the posts going out next week, or the work that has to be done before they can, or everything that belongs to one launch. The screenshots all look the same. You find out which kind you bought about a month later.
 
-So this list is sorted by what you put on the calendar. There are 7 tools: one for whole campaigns, four for social posts and two for projects. The campaign one is Claritia, and it's ours. We read all the prices on December 22, 2026, and they're for paying monthly unless we say otherwise.
+So this list is sorted by what you put on the calendar. There are 7 tools: one for whole campaigns, four for social posts and two for projects. The campaign one is Claritia, and it's ours. We read all the prices on December 22, 2026 (ours on December 29), and they're for paying monthly unless we say otherwise.
 
 ## What Is a CoSchedule Alternative?
 
@@ -56,7 +56,7 @@ It isn't a project manager. If you're planning a year of recording sessions, tha
 **Pros:**
 - Emails, posts and forms on one calendar
 - Writes the first version of everything
-- Any number of people
+- Any number of people on a paid plan
 
 **Cons:**
 - No TikTok, YouTube or Pinterest
@@ -64,8 +64,9 @@ It isn't a project manager. If you're planning a year of recording sessions, tha
 - No blog posts
 
 **[Pricing](/pricing):**
-- Growth: $49/month, up to 5 social accounts, 10,000 emails
-- Pro: $149/month, up to 15 social accounts, 50,000 emails
+- Free: $0, 1 person, 1 social account, 500 emails
+- Growth: $59/month, up to 5 social accounts, 10,000 emails
+- Pro: $199/month, up to 15 social accounts, 50,000 emails
 
 ## Calendars for Social Posts
 
@@ -242,7 +243,7 @@ The label has six social accounts and three people. By next year it'll probably 
 | Tool and plan | 3 people | 5 people | Publishes? |
 |---|---|---|---|
 | CoSchedule Professional | $93 | Ask about Suite | Posts |
-| [Claritia](/) Pro | $149 | $149 | Posts and emails |
+| [Claritia](/) Pro | $199 | $199 | Posts and emails |
 | HeyOrca Basic | $59 | $59 | Posts |
 | Planable Pro | $59 | $59 | Posts |
 | Loomly | $65 | $332 | Posts |
@@ -250,9 +251,9 @@ The label has six social accounts and three people. By next year it'll probably 
 | ClickUp Free, with Buffer Team | $72 | $72 | Buffer does |
 | Asana Starter, billed yearly | $32.97 | $54.95 | No |
 
-CoSchedule's $93 is the $59 plan, the third person at $29 and the sixth profile at $5. So for three people, you'd save about $30 a month by moving. That isn't much for the trouble. For five people, there's a real difference.
+CoSchedule's $93 is the $59 plan, the third person at $29 and the sixth profile at $5. So for three people, you'd save about $30 a month by moving to one of the social calendars. That isn't much for the trouble. For five people, there's a real difference.
 
-Ours is $149 because of the sixth account. Drop one that nobody looks at and it's $49 on Growth, for all five of you, with the emails in it. You'd be surprised how often there's one that nobody looks at.
+Ours is $199 because of the sixth account, and that's the highest price here for three people. Drop one that nobody looks at and it's $59 on Growth, for all five of you, with the emails in it. You'd be surprised how often there's one that nobody looks at.
 
 ## What a Good Launch Week Looks Like
 

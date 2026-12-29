@@ -10,7 +10,7 @@ OptinMonster cost you $444 last year, which seemed fair. Then the renewal came, 
 
 Nobody hid it. The first-year price sits right next to the normal one on the page. But that's the moment a lot of people look at what they've got and realize it's a box that says "Join our newsletter", and that the newsletter itself is sent by some other tool with its own bill.
 
-There are tools that do both. They show the box, collect the address and send the emails, and one of the 7 below does it for free. What they mostly can't do is decide exactly who sees which popup and when, because OptinMonster is really very good at that. So this comes down to whether you use it. We read every price on December 22, 2026. Claritia is our own tool, and it's first for teams where the popup is one job in a pile of five.
+There are tools that do both. They show the box, collect the address and send the emails, and one of the 7 below does it for free. What they mostly can't do is decide exactly who sees which popup and when, because OptinMonster is really very good at that. So this comes down to whether you use it. We read every price on December 22, 2026, and ours on December 29. Claritia is our own tool, and it's first for teams where the popup is one job in a pile of five.
 
 ## What OptinMonster Costs After the First Year
 
@@ -75,12 +75,13 @@ Now what's missing. We don't list exit intent, prize wheels or A/B tests for for
 **Cons:**
 - No exit intent
 - No A/B tests on forms
-- No free plan after the 14-day trial
+- The Free plan stops at 500 emails a month
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, 10,000 emails a month
+- Free: $0, 500 emails a month
+- Growth: $59/month, or $47 billed yearly, 10,000 emails a month
 
-**The tea shop pays:** $468 a year
+**The tea shop pays:** $564 a year
 
 ### 2. Sender
 
@@ -251,7 +252,7 @@ unit: $
 pick: Claritia Growth
 OptinMonster Pro and MailerLite: 1226
 Omnisend Standard: 600
-Claritia Growth: 468
+Claritia Growth: 564
 Flodesk Email: 456
 MailerLite Comfort: 356
 GetResponse Starter: 285

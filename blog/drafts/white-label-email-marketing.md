@@ -12,7 +12,7 @@ It's a password reset. She clicked "forgot password" on your platform, the one w
 
 White label email marketing is supposed to prevent that phone call. You use a tool somebody else built, and everything your client sees has your name on it. At least, that's one meaning. For other vendors it only means they'll take their logo off the bottom of the emails, and they'll use the same two words for it on the pricing page.
 
-So we've gone through 7 tools and asked of each one: whose name does the client see, and where? Then we've priced them for an agency with six clients. It all comes from the companies' own pages, read on December 22, 2026. We didn't open accounts. Claritia is ours, and it isn't a white label tool. It's in second place for agencies whose clients never log in to anything, and we'll explain why that might be you.
+So we've gone through 7 tools and asked of each one: whose name does the client see, and where? Then we've priced them for an agency with six clients. It all comes from the companies' own pages, read on December 22, 2026 (ours on December 29). We didn't open accounts. Claritia is ours, and it isn't a white label tool. It's in second place for agencies whose clients never log in to anything, and we'll explain why that might be you.
 
 ## What Is White Label Email Marketing?
 
@@ -96,7 +96,7 @@ A couple of things need a bigger plan. Thank-you emails after a form come from t
 **Pros:**
 - Drafts start in the client's colors and voice
 - Email, posts and forms together
-- Clients join for free, and nothing goes out without a yes
+- Clients join for free on paid plans, and nothing goes out without a yes
 
 **Cons:**
 - You can't put your logo on the app
@@ -104,11 +104,11 @@ A couple of things need a bigger plan. Thank-you emails after a form come from t
 - No agency discount on the page (write to hello@tryclaritia.com and ask)
 
 **[Pricing](/pricing) (one client):**
-- Growth: $49/month, 10,000 emails, 5 social accounts
-- Pro: $149/month
-- Scale: $399/month
+- Growth: $59/month, 10,000 emails, 5 social accounts
+- Pro: $199/month
+- Scale: $499/month
 
-**Six driving schools:** $294 a month, or $234 billed yearly
+**Six driving schools:** $354 a month, or $282 billed yearly
 
 ### 3. Campaign Monitor
 
@@ -267,7 +267,7 @@ It isn't for newsletters, so you'd still want one of the others.
 | Tool | Your logo when they log in | Vendor's name off the emails | Six schools, per month |
 |---|---|---|---|
 | HighLevel | Yes, from $297 | Not stated | $297 and usage |
-| Claritia | No | Form badge comes off, no email badge listed | $294 |
+| Claritia | No | Form badge comes off, no email badge listed | $354 |
 | Campaign Monitor | "Private labeling" | Not stated | Ask |
 | Systeme.io | Not clear | Not stated | $47, if they can share |
 | Mailjet | Not stated | Yes, from $19 | A bit over $29 |
@@ -276,9 +276,9 @@ It isn't for newsletters, so you'd still want one of the others.
 
 "Not stated" means the page didn't say. It doesn't mean no.
 
-If these six schools only want two emails a month, Brevo is the sensible answer, or Mailjet if you'd like one bill. We cost nearly three times what Brevo does, and that only makes sense if you're also selling them posts and forms.
+If these six schools only want two emails a month, Brevo is the sensible answer, or Mailjet if you'd like one bill. We cost more than three times what Brevo does, and that only makes sense if you're also selling them posts and forms.
 
-HighLevel and Claritia cost about the same at six clients, and then they part ways. With three, we're $147. With twelve we're $588, and HighLevel is still $297 before its emails.
+HighLevel and Claritia cost about the same at five clients, and then they part ways. With three, we're $177. With six we're $354, and with twelve we're $708, while HighLevel is still $297 before its emails.
 
 ## Can You Make Money Reselling HighLevel?
 
@@ -354,7 +354,7 @@ No. Emails and forms carry your client's brand, and the app has our name on it.
 
 ### How many clients can I put on one Claritia plan?
 
-One. Every client brand has its own workspace and its own plan, so three clients are $147 a month.
+One. Every client brand has its own workspace and its own plan, so three clients are $177 a month.
 
 ### Are there white label tools for social media?
 

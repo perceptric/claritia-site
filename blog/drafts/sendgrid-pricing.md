@@ -216,20 +216,20 @@ It suits some businesses less well. If you need a lasting free plan for a small 
 
 [Claritia](/) is an agentic marketing platform that covers email, social posts, forms and whole campaigns, and it's made by us. It suits teams that want both kinds of email on one plan, along with the marketing around them. If you only need email, SendGrid costs less.
 
-The main difference is that Claritia doesn't separate the two kinds of email. App emails and newsletters come from one monthly number, and contacts aren't charged. Growth costs $49 a month with 10,000 emails, and you add more in packs: 10,000 for $10, 50,000 for $40 or 100,000 for $70. For the same work, the two compare like this:
+The main difference is that Claritia doesn't separate the two kinds of email. App emails and newsletters come from one monthly number, and contacts aren't charged. Growth costs $59 a month with 10,000 emails, and Pro costs $199 with 50,000. You can add more in packs of 10,000, at $15 each on Growth (up to three) and $10 each on Pro (up to five). For the same work, the two compare like this:
 
 | What you send | SendGrid | Claritia |
 |---|---|---|
-| 50,000 app emails | $19.95 | $89 |
-| 10,000 people, 4 newsletters, a welcome email | $60 | $89 |
-| Both of the above | $79.95 | $119 |
+| 50,000 app emails | $19.95 | $199 |
+| 10,000 people, 4 newsletters, a welcome email | $60 | $199 |
+| Both of the above | $79.95 | $249 |
 
-SendGrid is cheaper in every row. The gap is widest for app emails alone, where Claritia costs more than four times as much, so an app that only needs its receipts delivered has no reason to pay for it. The gap is smaller when you need both products, and there the question is what the extra $39 a month replaces:
+SendGrid is cheaper in every row. The gap is widest for app emails alone, where Claritia costs about ten times as much, so an app that only needs its receipts delivered has no reason to pay for it. When you need both products, Claritia still costs about three times as much, and the question is what the extra $169 a month replaces:
 
 - It writes your emails in your brand and plans [the whole campaign](/platform/campaigns)
 - It schedules your posts to LinkedIn, Instagram, X and Facebook
 - It builds your sign-up form
-- Your whole team can log in at no added cost
+- Your whole team can log in at no added cost on a paid plan
 
 Automated emails and the Shopify connection come with every plan. In this sample workflow, a new Shopify customer sets off a welcome email, a two-day delay and two follow-ups:
 

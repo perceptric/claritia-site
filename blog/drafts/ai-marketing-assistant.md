@@ -242,7 +242,7 @@ The number is there on purpose. It's easy to say yes to "Send this email?" It's 
 
 Your team can comment on a draft and tag each other, so Carmen's "please don't say safe" stays right next to the sentence. There's a page for standing notes too, and you can edit it whenever you like.
 
-It isn't right for everybody. Only an owner of the workspace can give the final yes, so you can't set up the table above with safety posts going to one person and opening hours to another. Carmen could leave a comment, or be the owner herself. If you need several people to sign off in a row, get a tool that's built for that. And at $49 a month after the 14-day trial, it costs about twice what Buffer does for two accounts. It starts to make sense when the same people also write emails and make forms.
+It isn't right for everybody. Only an owner of the workspace can give the final yes, so you can't set up the table above with safety posts going to one person and opening hours to another. Carmen could leave a comment, or be the owner herself. If you need several people to sign off in a row, get a tool that's built for that. And at $59 a month after the 14-day trial, it costs about two and a half times what Buffer does for two accounts. There's a Free plan, but it has room for one person and one account, so it wouldn't do for a team. It starts to make sense when the same people also write emails and make forms.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft your next event as emails, posts and a form, and check them all in one sitting.
 

@@ -172,7 +172,7 @@ An inbox helps you when people are already writing to you. By late August, the c
 
 ![Four people's comments listed in Claritia, with a friendly reply to the first one](/assets/blog/ui/ui-social-inbox.webp)
 
-The campground would be on the Growth plan, at $39 a month paid yearly. All four people can log in, and it includes five social accounts and 10,000 emails a month.
+The campground would be on the Growth plan, at $47 a month paid yearly. All four people can log in, and it includes five social accounts and 10,000 emails a month.
 
 As an inbox, it's much lighter than either tool above. It doesn't collect private messages, comments on ads or reviews, and it covers four networks: Facebook, Instagram, LinkedIn and X. If your guests book by direct message, choose Agorapulse for that job. If your bigger problem is filling the quiet months, see [how Claritia handles social posts](/platform/social).
 

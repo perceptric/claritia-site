@@ -206,7 +206,7 @@ ChatGPT is a good place to think and a bad place to keep things. In a month, the
 
 [Claritia](/platform/ai) is our marketing platform for email, social posts and forms, and it's where that work can live. From ChatGPT, you can have it build and publish a form, read the answers and sum them up, write an email in your brand, send you a test, and tell you how an email did. It gets your colors and your tone from your website, so you don't have to explain them each time.
 
-It has limits. Your campaigns and social posts can't be reached from ChatGPT yet, so you'd open Claritia for those. And if you only want to schedule posts, don't pay us $49 a month. Buffer's free plan works with ChatGPT.
+It has limits. Your campaigns and social posts can't be reached from ChatGPT yet, so you'd open Claritia for those. And if you only want to schedule posts, don't pay us $59 a month. Buffer's free plan works with ChatGPT.
 
 If your ChatGPT plan lets you add a tool by address, you can try the form part before you even have an account. Use the second Claritia address above. ChatGPT makes the form and gives you a live link, and you have 14 days to claim it.
 

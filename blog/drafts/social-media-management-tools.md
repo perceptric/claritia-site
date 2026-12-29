@@ -70,11 +70,12 @@ If posting on time is all you want help with, we compared [social media schedule
 Our clinic would run into a wall with its Google profile. Claritia can't post there or answer reviews, so the receptionist would keep doing that on Google itself. If reviews matter more to you than email, choose Vista Social.
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, 5 accounts, 10,000 emails, unlimited people
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Free: $0, 1 account, 500 emails, 1 person
+- Growth: $59/month, or $47 billed yearly, 5 accounts, 10,000 emails, unlimited people
+- Pro: $199/month, 15 accounts, 50,000 emails
 - 14-day trial, no card
 
-**The clinic pays:** $49 a month, for two of its three accounts and all of its email
+**The clinic pays:** $59 a month, for two of its three accounts and all of its email
 
 ### 2. Metricool
 
@@ -266,7 +267,7 @@ This is the cheapest plan of each that covers posts, replies and reports for two
 
 | Tool and plan | A month | Posts to Google? | Private messages? | Reports |
 |---|---|---|---|---|
-| [Claritia](/) Growth | $49, with email | No | No, comments only | Reach, engagement, sign-ups |
+| [Claritia](/) Growth | $59, with email | No | No, comments only | Reach, engagement, sign-ups |
 | Metricool Advanced | $67 | Yes | Yes | Very good |
 | SocialPilot Business | $40 | Yes | Yes | Good, three months back |
 | Zoho Social Premium | $65 | Yes | Yes | Good |

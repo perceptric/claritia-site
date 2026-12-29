@@ -23,7 +23,7 @@ Even then, you don't necessarily need both tools. A few products do the two jobs
 - Mailgun can send to a list, but it doesn't give you campaign tools or automations around it.
 - The hidden work with two tools is keeping the design and the opt-outs consistent.
 
-All prices are for monthly billing, without sales, and were read on December 22, 2026.
+All prices are for monthly billing, without sales, and were read on December 22, 2026, except Claritia's, which are from December 29.
 
 ## Do you need Mailgun, Mailchimp or both?
 
@@ -91,25 +91,25 @@ Whether that is a good trade depends on who writes the newsletter. If a develope
 
 To see what the pair costs, we'll follow the bike rental shop for three years. In year one it has 2,500 people on its list and sends 10,000 booking emails a month. By year three it has 5,000 people and sends 50,000 booking emails. The newsletter goes out once a week the whole time.
 
-The chart compares the pair with two single tools, using prices from December 22, 2026:
+The chart compares the pair with two single tools, using the same prices:
 
 - **Mailgun and Mailchimp:** Mailgun Basic ($15) and then Foundation ($35), plus Mailchimp Standard ($60 and then $100).
 - **Loops:** its paid plan for up to 5,000 contacts.
-- **Claritia:** the Growth plan plus extra emails, for 20,000 emails a month in year one and 70,000 in year three.
+- **Claritia:** the Growth plan plus one pack of extra emails in year one, for 20,000 emails a month, and the Pro plan plus two packs in year three, for 70,000.
 
 :::chart
 title: Monthly cost for booking emails and a weekly newsletter
 unit: $
 series: Mailgun and Mailchimp | Loops | Claritia
-Year one: 75 | 49 | 59
-Year three: 135 | 49 | 99
+Year one: 75 | 49 | 74
+Year three: 135 | 49 | 219
 :::
 
 Mailchimp is the larger part of the pair both times, so that's where the shop can save if it wants to keep two tools. With Mailchimp's Essentials plan instead of Standard, the totals fall to $60 and $110. The limit is that an automated series on Essentials stops at four steps, which is enough for a short welcome series.
 
 [Loops](https://loops.so/pricing) costs the least because it charges by contact and doesn't count emails. The booking emails can grow from 10,000 to 50,000 without changing the price. However, it's made for software companies, so a rental shop may find that it doesn't fit how it works. We cover its limits in our [Loops pricing guide](/blog/loops-pricing).
 
-Claritia falls between the two. It charges by emails sent, so both the newsletter and the booking emails add to the total, but the number of people on the list doesn't.
+Claritia costs about the same as the pair in year one, and by year three it's the most expensive of the three, at $84 a month more than the pair. It charges by emails sent, so both the newsletter and the booking emails add to the total, but the number of people on the list doesn't. For an app that sends this many booking emails, it only makes sense if you'd use the rest of it.
 
 ## How to use Mailgun and Mailchimp together
 
@@ -135,7 +135,7 @@ In Claritia, the booking confirmation, the welcome email and the spring offer sh
 
 It also covers the work around the emails: the sign-up form on your website, the social posts that lead people to it, and the plan that connects them. An owner approves each campaign and newsletter before it leaves.
 
-Plans start at $49 a month with no limit on contacts, so a growing list doesn't cost more until you write to it. You can see a [side-by-side with Mailchimp](/compare/mailchimp) for the details.
+Paid plans start at $59 a month with no limit on contacts, so a growing list doesn't cost more until you write to it. You can see a [side-by-side with Mailchimp](/compare/mailchimp) for the details.
 
 We'd recommend something else in two cases. If your app has to receive and sort incoming email, Mailgun does that well, and it isn't something we list. If you need connections to a long list of stores and apps, Mailchimp has more of them than we do.
 

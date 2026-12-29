@@ -228,7 +228,7 @@ By hand, this takes about an hour the first time, and a good part of that is pho
 
 It only knows what you've told it. There was nothing in that email about parking or the order book, and those were two of the best lines, so you'd have to add them. It also can't ask Ana. And it posts to LinkedIn, Instagram, X and Facebook, but not to TikTok, YouTube, Pinterest or Threads.
 
-Plans start at [$49 a month](/pricing), or $39 a month if you pay for the year, for emails and posts together. If you send one email a month, save your money and do it by hand. [Buffer's free plan](https://buffer.com/pricing) schedules posts for three accounts (we checked on December 22, 2026), and you can do the fourth yourself.
+Paid plans start at [$59 a month](/pricing), or $47 a month if you pay for the year, for emails and posts together. If you send one email a month, save your money and do it by hand. [Buffer's free plan](https://buffer.com/pricing) schedules posts for three accounts (we checked on December 22, 2026), and you can do the fourth yourself.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with the last email you sent, and ask it for a week of posts.
 

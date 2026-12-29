@@ -22,7 +22,7 @@ This guide covers what the integration sends, the plans you need, the setup in f
 - It's included on all Typeform plans and works with HubSpot Free. Typeform Free takes only 10 responses a month, so a real lead form needs Basic or higher.
 - Map your email question first. Without it, returning people can become duplicate contacts.
 - The integration doesn't reply to leads, assign owners or book meetings. HubSpot workflows can handle owners and replies, on Professional or Enterprise.
-- [Claritia](/) can take your Typeform answers or replace the form, start a follow-up email and send the contact to HubSpot. Both connections are on every plan and in the free trial.
+- [Claritia](/) can take your Typeform answers or replace the form, start a follow-up email and send the contact to HubSpot. The Typeform connection is on every plan. HubSpot is on every paid plan and in the free trial.
 
 ## What the Typeform HubSpot integration does
 
@@ -313,10 +313,10 @@ The full list is on our [HubSpot integration page](/integrations/hubspot).
 
 ### What Claritia costs, and where it falls short
 
-The 14-day free trial takes 250 submissions, with conditional logic and multi-page forms included. It doesn't connect to HubSpot or Typeform. Those need a paid plan:
+The 14-day free trial takes 250 submissions, with conditional logic and multi-page forms included. It connects to both HubSpot and Typeform. After it, the Free plan takes 100 submissions a month and still works with Typeform, but HubSpot needs a paid plan:
 
-- **Growth costs $49 a month, or $39 billed yearly.** It adds HubSpot, Typeform answers, and your own wording and timing for follow-ups.
-- **Pro costs $149 a month, or $119 billed yearly.** It adds follow-up emails from your own domain, plus partial answers.
+- **Growth costs $59 a month, or $47 billed yearly.** It adds HubSpot and your own wording and timing for follow-ups.
+- **Pro costs $199 a month, or $159 billed yearly.** It adds follow-up emails from your own domain, plus partial answers.
 
 You can compare the rest on our [pricing page](/pricing).
 

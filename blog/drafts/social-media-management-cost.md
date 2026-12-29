@@ -44,7 +44,7 @@ To get your own total, keep a note on your phone for one normal week and multipl
 
 Your costs are the hours, and a tool that lets you write posts in one place and have them go out on their own.
 
-Tools are awkward to compare because they count different things. One charges by the account, one by the person, one by the brand. So we took ten of them and worked out the bill for three teams. The prices are from each company's site on December 22, 2026, in US dollars before tax, with yearly billing wherever the page showed it.
+Tools are awkward to compare because they count different things. One charges by the account, one by the person, one by the brand. So we took ten of them and worked out the bill for three teams. The prices are from each company's site on December 22, 2026 (ours on December 29), in US dollars before tax, with yearly billing wherever the page showed it.
 
 | Tool | 1 person, 4 accounts | 3 people, 8 accounts | 3 people, 25 accounts |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Tools are awkward to compare because they count different things. One charges by
 | [Buffer](https://buffer.com/pricing) | $20 | $80 | $100 to $250 |
 | [Metricool](https://metricool.com/pricing/) | $20 | $53 | $53 |
 | [Sendible](https://www.sendible.com/pricing) | $30 | $99 (billed monthly) | $169 |
-| [Claritia](/pricing) | $39 | $119 | $234 |
+| [Claritia](/pricing) | $47 | $159 | $282 |
 | [Loomly](https://www.loomly.com/pricing) | $49 | $49 | $249 |
 | [Sprout Social](https://sproutsocial.com/pricing/) | $49 | $897 | $897 |
 | [Hootsuite](https://www.hootsuite.com/plans) | $69 | $297 | $597 |
@@ -73,7 +73,7 @@ Loomly: 49
 Metricool: 53
 Buffer: 80
 Sendible: 99
-Claritia: 119
+Claritia: 159
 Vista Social: 160
 Hootsuite: 297
 Sprout Social: 897
@@ -84,9 +84,9 @@ We had to assume a few things, and yours may be different:
 - **X costs extra** on Metricool ($10 a month per account) and Vista Social ($29). It isn't in the table. Later doesn't list X at all.
 - **Brands matter.** We counted the eight accounts as one brand on Zoho and Claritia and two on Later and Metricool. The 25 accounts belong to six clients, or seven on Metricool.
 - **Buffer** doesn't show a price above ten accounts, so you're seeing a range.
-- **Claritia** is ours. Each client needs its own plan, so six clients is six times $39. That price has email, forms and campaigns in it, and it posts to four networks: LinkedIn, Instagram, X and Facebook. Most of the others cover more.
+- **Claritia** is ours. Each client needs its own plan, so six clients is six times $47. That price has email, forms and campaigns in it, and it posts to four networks: LinkedIn, Instagram, X and Facebook. Most of the others cover more.
 
-You may not need to pay at all yet. Buffer is free for three accounts, with up to ten posts waiting on each. Metricool is free for one brand and 20 posts a month, without LinkedIn or X. If you're only on Facebook and Instagram, [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is free and it's made by the people who own both.
+You may not need to pay at all yet. Buffer is free for three accounts, with up to ten posts waiting on each. Metricool is free for one brand and 20 posts a month, without LinkedIn or X. Claritia is free for one account and one person. If you're only on Facebook and Instagram, [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is free and it's made by the people who own both.
 
 ## What a Freelancer Costs
 
@@ -112,7 +112,7 @@ Two more things belong in the sum, and they're rarely in the quote.
 
 | Tool | Alone | With a freelancer | Extra a month |
 |---|---|---|---|
-| Claritia | $39 | $39 | $0 |
+| Claritia | $47 | $47 | $0 |
 | Loomly | $49 | $49 | $0 |
 | Buffer | $25 | $50 | $25 |
 | Metricool | $20 | $53 | $33 |
@@ -188,7 +188,7 @@ Writing was the biggest row in that table, four hours a month, and it's what [Cl
 
 ![One idea typed into Claritia, with a finished post for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-It's $49 a month, or $39 billed yearly, for five social accounts, forms and 10,000 emails. If you bring in a freelancer later, their login is free and they carry on in the same calendar.
+It's $59 a month, or $47 billed yearly, for five social accounts, forms and 10,000 emails. If you bring in a freelancer later, their login is free and they carry on in the same calendar.
 
 It won't photograph the mackerel, and it won't decide what's worth saying. And if your customers are on TikTok or YouTube, choose another tool from the table, because we don't post there.
 

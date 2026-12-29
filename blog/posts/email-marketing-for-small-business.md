@@ -325,14 +325,14 @@ With a larger list, you can also test two subject lines. Send each one to a smal
 
 A small list can cost nothing. As it grows, tools charge in one of two ways: by the number of people on your list, or by the number of emails you send.
 
-These prices were read on each company's own page on December 22, 2026:
+These prices were read on each company's own page on December 22, 2026, and Claritia's on December 29:
 
 | Tool | Free plan | 500 people | 2,500 people | 10,000 people | Charges by |
 |---|---|---|---|---|---|
 | [MailerLite](https://www.mailerlite.com/pricing) Comfort | 250 people | $10.80 | $29.70 | $80.10 | People |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Standard | 250 people | $20 | $60 | $135 | People |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | 250 people | $20 | $60 | $150 | People |
-| [Claritia](/pricing) Growth | 14-day trial | $49 | $49 | $79 | Emails sent |
+| [Claritia](/pricing) Growth | 500 emails a month | $59 | $59 | $104 | Emails sent |
 
 MailerLite is billed yearly here, and the rest are monthly. Claritia is worked out at four emails a month to everyone.
 
@@ -341,9 +341,9 @@ The chart shows how the two ways of charging compare as a list grows. Klaviyo is
 :::chart
 title: Monthly price as your list grows (MailerLite billed yearly)
 series: MailerLite | Mailchimp | Claritia
-500 people: 10.80 | 20 | 49
-2,500 people: 29.70 | 60 | 49
-10,000 people: 80.10 | 135 | 79
+500 people: 10.80 | 20 | 59
+2,500 people: 29.70 | 60 | 59
+10,000 people: 80.10 | 135 | 104
 :::
 
 Choose by what else you need the tool to do:
@@ -351,15 +351,15 @@ Choose by what else you need the tool to do:
 - **A small list at the lowest cost:** MailerLite is an easy newsletter tool with a lasting free plan.
 - **An online store that needs texts and cart reminders:** Klaviyo is email and text marketing built around what shoppers do.
 - **A familiar name with plenty of guides:** Mailchimp is an email marketing tool that has taught beginners for years.
-- **Email, social posts, forms and campaigns together:** Claritia is an agentic marketing platform that covers all four in one plan for the whole team and [writes the first draft](/platform/ai). Claritia is ours, so weigh this one accordingly.
+- **Email, social posts, forms and campaigns together:** Claritia is an agentic marketing platform that covers all four in one plan, with the whole team included on every paid one, and [writes the first draft](/platform/ai). Claritia is ours, so weigh this one accordingly.
 
-At 240 people and two emails a month, Priya fits on MailerLite's free plan. Claritia would cost her $49 a month, which only makes sense if she also plans Instagram posts and takes cake orders through a form.
+At 240 people and two emails a month, Priya fits on MailerLite's free plan. Her 480 emails would just fit on Claritia's Free plan too, with almost no room for welcome emails. The next step there is $59 a month, which only makes sense if she also plans Instagram posts and takes cake orders through a form.
 
 In Claritia, you type what the email is about and choose between drafts in your own colors. Here is the editor with a coffee company's holiday email:
 
 ![Claritia's email editor with two drafts of a holiday email in a brand's colors](/assets/blog/ui/ui-email-write.webp)
 
-Check one detail before you choose Claritia. Newsletters go out from your own domain on every plan, but emails that follow a form, such as a welcome, only do so from Pro, at $149 a month.
+Check one detail before you choose Claritia. Newsletters go out from your own domain on every plan, but emails that follow a form, such as a welcome, only do so from Pro, at $199 a month.
 
 ## Common small business email marketing mistakes
 

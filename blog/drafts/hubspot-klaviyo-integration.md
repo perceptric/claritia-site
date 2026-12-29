@@ -64,12 +64,12 @@ The $29 is the small part. For the yarn company, with two people in sales and 5,
 | [Klaviyo Email](https://www.klaviyo.com/pricing), 5,000 profiles | $100 | $100 | none |
 | [HubSpot Starter](https://www.hubspot.com/pricing/marketing), 2 seats | $40 | none | $40 |
 | KAV Labs app, up to 1,000 contacts | $29 | none | none |
-| Claritia Growth, 4 emails a month to 5,000 people | none | none | $59 |
-| **Total a month** | **$169** | **$100** | **$99** |
+| Claritia Growth, 4 emails a month to 5,000 people | none | none | $74 |
+| **Total a month** | **$169** | **$100** | **$114** |
 
 Everything is billed monthly and leaves out short sales. We read the prices on December 22, 2026, and Claritia is our own product.
 
-So running both costs about $70 a month more than the simpler setups. If you've got real wholesale customers and a store that lives on Klaviyo's emails, that's money well spent. If you connected them because you happened to have both, it's more than $800 a year for something you don't need.
+So running both costs $55 to $69 a month more than the simpler setups. If you've got real wholesale customers and a store that lives on Klaviyo's emails, that's money well spent. If you connected them because you happened to have both, it's $660 to $828 a year for something you don't need.
 
 Two things can push it up:
 
@@ -119,7 +119,7 @@ When nearly everybody is in both, the question becomes how you make your money.
 
 It works with Shopify as well. A new customer, an order or a checkout left unfinished for an hour can start an email. It can't react to somebody who only looked at a product, and it won't predict what they'll buy next. If a lot of your income comes from that sort of email, keep Klaviyo.
 
-HubSpot is on every Claritia plan, from $49 a month, and in the free trial, so you can test this with your own contacts.
+HubSpot is on every paid Claritia plan, from $59 a month, and in the free trial, so you can test this with your own contacts.
 
 ## Conclusion
 

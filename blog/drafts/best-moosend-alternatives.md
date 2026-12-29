@@ -12,7 +12,7 @@ Maybe nothing will change. We looked for a plan to merge the two, raise the pric
 
 The other people who end up here have a simpler problem. They got their 10,001st contact.
 
-This article is for both. First comes what's known about the new owner, with an email you can send them. Then there are seven alternatives, priced on December 22, 2026, for a list of 5,000 and a list of 12,000. We make the first one, Claritia. It's the pick if you'd like your posts and forms handled along with your emails, and it's the wrong pick if you depend on emails about products people looked at. We'll come to that.
+This article is for both. First comes what's known about the new owner, with an email you can send them. Then there are seven alternatives, priced on December 22, 2026 (ours on December 29), for a list of 5,000 and a list of 12,000. We make the first one, Claritia. It's the pick if you'd like your posts and forms handled along with your emails, and it's the wrong pick if you depend on emails about products people looked at. We'll come to that.
 
 ## What Do We Know About Moosend and Constant Contact?
 
@@ -57,11 +57,13 @@ Say the train shop goes from 10,000 to 12,000. This is what those 2,000 people w
 | Tool | At 10,000 | At 12,000 | Those 2,000 people cost |
 |---|---|---|---|
 | Moosend Pro | $88 | $160 | $72 a month |
-| [Claritia](/), four emails a month each | $79 | $89 | $10 |
+| [Claritia](/), four emails a month each | $104 | $199 | $95 |
 | EmailOctopus Pro | $44.50 | $60 | $15.50 |
 | MailerLite Comfort | $89 | $129 | $40 |
 | Omnisend Standard | $132 | $175 | $43 |
 | GetResponse Starter | $79 | $174 | $95 |
+
+We have a jump of our own there. Our Growth plan stops at 40,000 emails a month, which is 10,000 people four times, and after that you need Pro. EmailOctopus is the one that barely moves.
 
 If you're at 9,800, there's something you can do this week. Take out everyone who hasn't opened an email in a year. It buys you time, and it doesn't cost anything.
 
@@ -92,21 +94,23 @@ With [Claritia](/platform/campaigns), he'd type what's arriving and when. It dra
 It's our own product, so here's the part to be careful about. We don't track what people look at on your website. If you have Moosend emails that start when someone views a product, those won't come with you. On Shopify, we can remind someone about a checkout they didn't finish. That's as close as we get.
 
 **Pros:**
-- Growing by 2,000 people costs $10
+- The writing is done with you, as well as the sending
 - Posts for LinkedIn, Instagram, X and Facebook come with it
-- As many people as you want in the account
+- As many people as you want in the account on a paid plan
 
 **Cons:**
 - No emails based on what someone viewed
 - We count emails, and Moosend doesn't
-- Nothing free after the first 14 days
+- Going past 40,000 emails a month means Pro, at $199
+- The Free plan stops at 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails, 5 social accounts
-- Extra emails: from $10/month
-- Pro: $149/month, 50,000 emails, 15 social accounts
+- Free: $0, 500 emails, 1 social account
+- Growth: $59/month, 10,000 emails, 5 social accounts
+- More emails: $15/month for each 10,000 on Growth, three packs at most
+- Pro: $199/month, 50,000 emails, 15 social accounts
 
-**5,000 contacts:** $59 a month. **12,000 contacts:** $89.
+**5,000 contacts:** $74 a month. **12,000 contacts:** $199.
 
 ### 2. Zoho Campaigns
 

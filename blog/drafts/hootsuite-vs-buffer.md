@@ -219,7 +219,7 @@ With Claritia, you describe the campaign in one line. It plans the posts, the em
 
 ![A month of scheduled social posts in Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
 
-The Growth plan is $39 a month billed yearly. It covers five social accounts, 10,000 emails, forms and unlimited teammates. A sixth account needs Pro, at $119, so for the toy shop's six accounts it would cost more than Buffer.
+The Growth plan is $47 a month billed yearly. It covers five social accounts, 10,000 emails, forms and unlimited teammates. A sixth account needs Pro, at $159, so for the toy shop's six accounts it would cost more than Buffer.
 
 There are clear cases where one of the other two is better. Choose Buffer if you need TikTok, YouTube or Pinterest. Claritia posts to LinkedIn, Instagram, X and Facebook only, so the toy shop would need another tool for its TikTok videos. Choose Hootsuite if you need listening, which Claritia doesn't have. Claritia fits small teams that promote the same news by post, email and form, and that use the four networks it supports.
 

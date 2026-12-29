@@ -153,7 +153,7 @@ Both tools are good at collecting information. For some forms, though, collectin
 
 ![Building a sign-up form in Claritia by describing it in a sentence](/assets/blog/ui/ui-forms-build.webp)
 
-Growth costs $49 a month, or $39 billed yearly. It includes unlimited forms, 2,000 answers a month, e-signatures and unlimited teammates, so three people can edit forms at the same price as one. The answers are counted across the whole account, as they are with Jotform. The property manager in our example, with 3,600 answers, would need the Pro plan at $149 a month, or $119 billed yearly, and would pay less with either of the other tools.
+Growth costs $59 a month, or $47 billed yearly. It includes unlimited forms, 2,500 answers a month, e-signatures and unlimited teammates, so three people can edit forms at the same price as one. The answers are counted across the whole account, as they are with Jotform. The property manager in our example, with 3,600 answers, would need the Pro plan at $199 a month, or $159 billed yearly, and would pay less with either of the other tools. The choir's 60 answers would fit our Free plan, which takes 100 a month, but it's for one person and puts our badge on the form.
 
 There are cases where Claritia isn't the right choice. For approval chains, and for large numbers of documents created from answers, Formstack is better. For HIPAA forms, choose one of the two tools above, because Claritia doesn't offer it. You can see what our [forms can do](/platform/forms) and compare that with your own list.
 
@@ -187,4 +187,4 @@ It depends on what you use them for. Our lists of [Formstack alternatives](/blog
 
 Make a list of your forms, and write last month's number of answers next to each one. The total tells you which Jotform plan you need. The largest single number tells you which Formstack plan you need. Then note how many people build forms, and whether any answer has to become a document. With those four facts, you can find both prices in the first table and compare them for your own case.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if most of the forms on your list are from people asking to buy something. You can invite the whole team, since extra people don't cost extra.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if most of the forms on your list are from people asking to buy something. You can invite the whole team, since extra people don't cost extra on a paid plan.

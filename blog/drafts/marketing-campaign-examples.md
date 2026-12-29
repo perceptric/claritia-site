@@ -269,7 +269,7 @@ This is what we built [Claritia](/platform/campaigns) for. You write one line, s
 
 ![A spring menu campaign in Claritia, planned over five days with emails, posts and a tasting sign-up](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-It posts to LinkedIn, Instagram, X and Facebook, and not to TikTok, so for a library-style video habit you'd want the app itself or a tool like Buffer next to it. And there's no free plan. You get 14 days to try it, then it's from $49 a month.
+It posts to LinkedIn, Instagram, X and Facebook, and not to TikTok, so for a library-style video habit you'd want the app itself or a tool like Buffer next to it. And the Free plan is small, with 500 emails a month and one social account. After that it's from $59 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it the event you need to fill. You'll have a first draft of the whole week to argue with.
 

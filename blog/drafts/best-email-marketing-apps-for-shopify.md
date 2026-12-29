@@ -75,7 +75,7 @@ When an order comes in it can start a series, like a note about looking after th
 - No emails about products people only looked at
 - Costs more than you need to spend on a small list
 
-**The kite shop pays:** $49 a month, for up to 10,000 emails
+**The kite shop pays:** $59 a month, for up to 10,000 emails
 
 ### 2. Shopify Messaging
 
@@ -261,7 +261,7 @@ Two names you'll also see in the App Store: Brevo, which has moved its Shopify s
 | [Seguno](https://apps.shopify.com/seguno) | 250 people | $35 | Subscribers | Yes, through Shopify Flow |
 | [Drip](https://www.drip.com/pricing) | 14-day trial | $39 | Active people | Yes |
 | [Privy](https://www.privy.com/pricing) | 15-day trial | About $45 | People you can email | Ask them |
-| [Claritia](/pricing) | 14-day trial | $49 | Emails | No |
+| [Claritia](/pricing) | 500 emails a month | $59 | Emails | No |
 | [Klaviyo](https://www.klaviyo.com/pricing) | 250 people | $60 | Everyone you can email | Yes |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Standard | 250 people | $60 | Everyone stored | Ask them |
 

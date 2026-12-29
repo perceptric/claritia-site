@@ -12,7 +12,7 @@ Or maybe it's the other way round. You could talk about your work all day, and e
 
 "AI Instagram post generator" is sold as the answer to both, and it can be, but rarely in the same product. Some of these write. Some draw. Some just make sure the thing gets posted on Thursday when you're up a ladder. Buy the wrong kind and you'll have a lovely carousel maker and still no idea what to say.
 
-So we've sorted seven of them by what they do, and worked out what each one costs per post if you put up three a week. We read their pages and prices on December 22, 2026. One of them, Claritia, is ours. It's first for people who tell the same news on Instagram and by email. If Instagram is all you do, skip us and go to number 2, which has a free plan. We mean that.
+So we've sorted seven of them by what they do, and worked out what each one costs per post if you put up three a week. We read their pages and prices on December 22, 2026, and ours on December 29. One of them, Claritia, is ours. It's first for people who tell the same news on Instagram and by email. If Instagram is all you do, skip us and go to number 2, whose free plan covers three accounts. We mean that.
 
 ## What Is an AI Instagram Post Generator?
 
@@ -54,7 +54,7 @@ We've worked out the cost for a beekeeper called Rosa who sells honey and candle
 
 Those shouldn't all say the same thing, and that's the part we like. People on Rosa's email list have bought honey before, so they want to know the spring jars are back and there are only 90. People on Instagram may never have heard of her, so they get the story about the swarm in the letterbox. [The AI](/platform/ai) learns how you talk from your website, so it sounds like her in both places.
 
-It doesn't make pictures. If you don't have photos, choose something else. And if you only have the one account, $49 is too much, and most of what you'd be paying for would sit there.
+It doesn't make pictures. If you don't have photos, choose something else. And if you only have the one account, Growth at $59 is too much, and most of what you'd be paying for would sit there. The Free plan covers one account, with 100 AI credits a month.
 
 **Pros:**
 - One story becomes a caption, three other posts and an email
@@ -63,15 +63,16 @@ It doesn't make pictures. If you don't have photos, choose something else. And i
 
 **Cons:**
 - No images or video
-- Too much for a single Instagram account
+- Paid plans are too much for a single Instagram account
 - Doesn't post to TikTok or Pinterest
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 social accounts and 10,000 emails
-- Pro: $149/month, 15 social accounts
+- Free: $0, 1 social account and 500 emails
+- Growth: $59/month, 5 social accounts and 10,000 emails
+- Pro: $199/month, 15 social accounts
 - 14-day trial, no card
 
-**Per post for Rosa:** $4.08
+**Per post for Rosa:** nothing on Free, or $4.92 on Growth
 
 ### 2. Buffer
 
@@ -255,11 +256,12 @@ Twelve posts a month, on the cheapest plan that helps with the caption and posts
 | Tool | A month | Per post | Makes the picture? |
 |---|---|---|---|
 | Buffer Free | $0 | $0 | No |
+| [Claritia](/) Free, one account | $0 | $0 | No, but writes the email |
 | Simplified Pro, billed yearly | $19 | $1.58 | Yes |
 | Planoly Starter, billed yearly | $24 | $2.00 | No |
 | SocialBee Bootstrap | $29 | $2.42 | Yes |
 | ContentStudio Standard | $29 | $2.42 | Yes |
-| [Claritia](/) Growth | $49 | $4.08 | No, but writes the email |
+| Claritia Growth, five accounts | $59 | $4.92 | No, but writes the email |
 | Predis.ai Rise | $79 | $6.58 | Yes, and video |
 
 Rosa should use Buffer and pay nobody. She has bees. She'll never run out of pictures. The day she starts collecting email addresses at the market, that changes, because then every bit of news has to be written twice, and that's when we'd like to hear from her.
@@ -321,7 +323,7 @@ Buffer for captions, Predis.ai for carousels, and SocialBee if you want words, p
 
 ### Is there a free AI Instagram post generator?
 
-Yes. Buffer's free plan includes its AI and posts to three accounts. Simplified has a version where you only pay for the AI you use.
+Yes. Buffer's free plan includes its AI and posts to three accounts. Claritia's has 100 AI credits a month and posts to one. Simplified has a version where you only pay for the AI you use.
 
 ### Can AI make Reels?
 

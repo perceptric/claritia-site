@@ -51,7 +51,7 @@ Price matters, but so does the contract behind it. These five checks help:
 
 | Tool | Best for | Free plan | Paid from | Billing |
 |---|---|---|---|---|
-| [Claritia](/) | Small teams routing form leads | Yes | $12 a seat a month, billed yearly | Monthly or yearly |
+| [Claritia](/) | Small teams routing form leads | Yes | $47 a month for the whole team, billed yearly | Monthly or yearly |
 | [Default](https://www.default.com/) | Ops teams who want routing plus workflows | None listed | $12,000 a year | Yearly |
 | [RevenueHero](https://www.revenuehero.io/) | B2B teams booking from forms | No | $79 a month plus $25 a seat, billed yearly | Monthly or yearly |
 | [Calendly](https://calendly.com/) | Teams who want routing on a known link | Yes, 1 event type | $10 a seat a month, billed yearly | Monthly or yearly |
@@ -67,7 +67,7 @@ Price matters, but so does the contract behind it. These five checks help:
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-Routing and round robin come on the Pro plan, and you can pay for it month to month.
+You pay one price for the whole team, and you can pay for it month to month.
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
@@ -79,16 +79,16 @@ Routing and round robin come on the Pro plan, and you can pay for it month to mo
 - **Round robin:** Weights and priority on Pro, so you control who gets more meetings.
 - **Routing log:** See why each lead went where it did.
 - **Booking inside the form:** The lead picks a time on the same page.
-- **Owner first:** On Business, along with double round robin and Salesforce.
-- **CRM connections:** HubSpot and Pipedrive connect from Starter, along with many other CRMs.
+- **Salesforce:** Two-way sync on Scale.
+- **CRM connections:** HubSpot and Pipedrive connect from Growth, along with many other CRMs.
 
 ![Claritia routing rules that send each lead to a meeting and a rep based on team size, country and budget](/assets/blog/ui/ui-routing-routing.webp)
 
 ### Pros
 
 - **Monthly billing:** Pay month to month, or save 20% billed yearly.
-- **Free start:** A free plan lets you build forms and book meetings before you pay.
-- **Fair seat pricing:** Teammates who only build forms or read answers are free.
+- **Free start:** A Free plan lets you build forms and send follow-up emails before you pay.
+- **No seat pricing:** Teammates are free and unlimited on every paid plan.
 
 ### Cons
 
@@ -97,12 +97,12 @@ Routing and round robin come on the Pro plan, and you can pay for it month to mo
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the Free plan with no card. Paid plans have one price for the whole team, set by how many emails you send.
 
-- **Free:** $0 for 1 seat and 250 submissions a month.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds HubSpot, Pipedrive and many other CRMs.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by answer, round robin and the routing log.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, owner first and double round robin.
+- **Free:** $0 for 1 person, 100 submissions and 500 emails a month.
+- **Growth:** $59 a month ($47 billed yearly) for 2,500 submissions and 10,000 emails. Adds HubSpot, Pipedrive and many other CRMs.
+- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions and 50,000 emails. Adds partial answers and follow-ups from your own domain.
+- **Scale:** $499 a month ($399 billed yearly) for unlimited submissions and 200,000 emails. Adds Salesforce.
 
 ## 2. Default
 
@@ -389,7 +389,7 @@ Its meetings tool lives in the CRM, and team scheduling pages, round robin inclu
 
 ### What is the best Chili Piper alternative for small teams?
 
-For a small team, Claritia is a strong pick. It routes form answers to a meeting and a person on Pro, from $31 a seat a month billed yearly, with a free plan to start.
+For a small team, Claritia is a strong pick. It routes form answers to a meeting and a person on Pro, at $159 a month billed yearly for the whole team, with a Free plan to start.
 
 ### Is there a Chili Piper alternative with monthly billing?
 
@@ -397,7 +397,7 @@ Yes. Claritia, RevenueHero, Calendly, OnceHub and Cal.com all offer monthly bill
 
 ### Which Chili Piper alternative works best with Salesforce?
 
-LeanData and Distribution Engine are built inside Salesforce. Claritia Business adds Salesforce with owner first, and Calendly routes by Salesforce assignment on Enterprise.
+LeanData and Distribution Engine are built inside Salesforce. Claritia adds Salesforce on Scale, and Calendly routes by Salesforce assignment on Enterprise.
 
 ### Does Chili Piper have a free plan?
 

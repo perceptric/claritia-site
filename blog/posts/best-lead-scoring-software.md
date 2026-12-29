@@ -164,7 +164,7 @@ The fourth and fifth columns matter most, because they show which plan has scori
 
 | Tool | Best for | Type of score | Plan with scoring | Price of that plan |
 |---|---|---|---|---|
-| [Claritia](/) | Collecting the answers scoring needs and sending them to your CRM | None; form calculations can add up points from answers | No scoring; form calculations on every plan | $49 a month, or $39 billed yearly |
+| [Claritia](/) | Collecting the answers scoring needs and sending them to your CRM | None; form calculations can add up points from answers | No scoring; form calculations on every plan, CRM connections from Growth | $59 a month, or $47 billed yearly |
 | [HubSpot](https://www.hubspot.com/) | Teams already running on HubSpot | Fit, engagement and combined, with AI on Marketing Hub Enterprise | Marketing Hub or Sales Hub Professional | Sales Hub Professional from $100 a seat a month |
 | [Salesforce Sales Cloud](https://www.salesforce.com/sales/) | Larger teams with lots of lead history | Predictive | Advanced and Max, or a paid extra on Core | $395 a user a month for Advanced, billed yearly |
 | [Zoho CRM](https://www.zoho.com/crm/) | Low-cost rule scoring | Rules, with Zia AI scores from Professional | Standard | $14 a user a month, billed yearly |
@@ -172,7 +172,7 @@ The fourth and fifth columns matter most, because they show which plan has scori
 | [ActiveCampaign](https://www.activecampaign.com/) | Email nurture with scoring | Lead scoring in the Pipelines add-on | Plus and up, with the add-on | $49 a month for Plus, billed yearly for 1,000 contacts, before the add-on |
 | [Pipedrive](https://www.pipedrive.com/) | Scoring deals in a pipeline | Deal fit scores | Premium and up | See Pipedrive's pricing page |
 
-We read the prices for Zoho CRM's yearly plans, ActiveCampaign and HubSpot's Marketing Hub on December 22, 2026, and the prices for Freshsales and HubSpot's Sales Hub on December 26. Everything for Salesforce and Pipedrive, and any other number marked November, was read in November 2026.
+We read the prices for Zoho CRM's yearly plans, ActiveCampaign and HubSpot's Marketing Hub on December 22, 2026, the prices for Freshsales and HubSpot's Sales Hub on December 26, and Claritia's on December 29. Everything for Salesforce and Pipedrive, and any other number marked November, was read in November 2026.
 
 ## 1. Claritia
 
@@ -217,7 +217,7 @@ pop: link | She never saw this field | A hidden field read it from the ad's link
 
 - **Clean data for your score:** set choices and hidden fields give your CRM values it can count.
 - **Logic on every plan:** that covers both conditional logic and calculations.
-- **Free teammates:** every plan has unlimited teammates.
+- **Free teammates:** every paid plan has unlimited teammates.
 
 ### Cons
 
@@ -228,15 +228,16 @@ pop: link | She never saw this field | A hidden field read it from the ad's link
 
 ### Pricing
 
-The price follows how many emails you send, and seats are free. The trial needs no card.
+The price follows how many emails you send, and seats are free on every paid plan. The trial needs no card.
 
-- **Free trial:** 14 days with 1,000 emails, 250 form submissions and 100 AI credits, but no CRM connections.
-- **Growth:** $49 a month, or $39 billed yearly, with 10,000 emails, 2,000 submissions and 1,000 AI credits a month. HubSpot and most other CRM connections start here.
-- **Pro:** $149 a month, or $119 billed yearly, with 50,000 emails, 10,000 submissions and 5,000 AI credits. It adds partial answers and follow-up emails from your own domain.
-- **Scale:** $399 a month, or $319 billed yearly, with 200,000 emails, unlimited submissions and 15,000 AI credits. Salesforce sync starts here.
+- **Free trial:** 14 days with 1,000 emails, 250 form submissions and 100 AI credits. You can connect a CRM, apart from Salesforce.
+- **Free:** $0 for one person, with 500 emails, 100 submissions and 100 AI credits a month, but no CRM connections.
+- **Growth:** $59 a month, or $47 billed yearly, with 10,000 emails, 2,500 submissions and 2,000 AI credits a month. HubSpot and most other CRM connections start here.
+- **Pro:** $199 a month, or $159 billed yearly, with 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds partial answers and follow-up emails from your own domain.
+- **Scale:** $499 a month, or $399 billed yearly, with 200,000 emails, unlimited submissions and 20,000 AI credits. Salesforce sync starts here.
 - **Enterprise:** custom volume and a named account manager.
 
-On any paid plan, 10,000 extra emails cost $10 a month.
+On paid plans, 10,000 more emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
 
 ## 2. HubSpot
 
@@ -530,7 +531,7 @@ Zoho CRM is the best first choice for most, because it has the lowest price for 
 
 ### Is there free lead scoring software?
 
-None of these CRMs include it for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all leave scoring off their free or cheapest options, although Zoho CRM's first paid plan has it. Claritia's form calculations can add up points during the 14-day trial, but that isn't full lead scoring.
+None of these CRMs include it for free. HubSpot, Zoho CRM, Salesforce, Freshsales and ActiveCampaign all leave scoring off their free or cheapest options, although Zoho CRM's first paid plan has it. Claritia's form calculations can add up points on its Free plan, but that isn't full lead scoring.
 
 ### What is the difference between rule-based and predictive lead scoring?
 
@@ -558,4 +559,4 @@ Whichever tool you choose, the score needs good answers to work with. You can pr
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build that form and send each lead a follow-up email, free for 14 days.
 
-Sending leads on to your CRM is on every plan, and you can test it during the free trial. Salesforce is on Scale. To plan the points first, read our guide to [what lead scoring is](/blog/what-is-lead-scoring), or see how [Claritia forms](/products/forms) work.
+Sending leads on to your CRM is on every paid plan, and you can test it during the free trial. Salesforce is on Scale. To plan the points first, read our guide to [what lead scoring is](/blog/what-is-lead-scoring), or see how [Claritia forms](/products/forms) work.

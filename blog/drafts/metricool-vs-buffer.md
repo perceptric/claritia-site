@@ -166,11 +166,11 @@ Both of these tools are made for social media. That becomes a limit when a post 
 
 ![A restaurant's launch week in Claritia, mixing emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-It costs $39 a month billed yearly, and that includes five social accounts, 10,000 emails and unlimited people.
+The Growth plan costs $47 a month billed yearly, and that includes five social accounts, 10,000 emails and unlimited people.
 
 There are two situations where it's the wrong choice, and your table will show both. The first is about the columns. Claritia posts to LinkedIn, Instagram, X and Facebook, so the escape room would need another tool for TikTok, YouTube and its Google profile. If those networks matter to you, choose Metricool or Buffer.
 
-The second is about the rows. Each client brand needs its own Claritia plan, so the freelancer's four clients would cost $156 a month, billed yearly. If she only posts for them, Metricool does that for much less. Our [side-by-side page with Buffer](/compare/buffer) has more detail.
+The second is about the rows. Each client brand needs its own Claritia plan, so the freelancer's four clients would cost $188 a month, billed yearly. If she only posts for them, Metricool does that for much less. Our [side-by-side page with Buffer](/compare/buffer) has more detail.
 
 ## FAQs about Metricool vs Buffer
 

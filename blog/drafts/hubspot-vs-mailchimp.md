@@ -262,7 +262,7 @@ Tell us how many floors you have, and we'll send a price within a day.
 button: Get a price for your office
 :::
 
-Growth costs $49 a month with unlimited teammates and includes the [HubSpot connection](/integrations/hubspot). With one HubSpot Starter seat, the total is $69 a month, compared with $80 for four HubSpot seats. The free trial includes the connection too, so use those 14 days to judge both the drafts and the sync.
+Growth costs $59 a month with unlimited teammates and includes the [HubSpot connection](/integrations/hubspot). With one HubSpot Starter seat, the total is $79 a month, a dollar less than the $80 for four HubSpot seats. The free trial includes the connection too, so use those 14 days to judge both the drafts and the sync.
 
 Claritia doesn't replace HubSpot's pipeline, lead scoring or ad tools. If you need those, choose HubSpot. Our [Claritia vs HubSpot page](/compare/hubspot) explains where each one stops.
 
@@ -294,6 +294,6 @@ The choice comes down to follow-up. HubSpot helps when customers need a call bac
 
 Go through the five questions with whoever talks to your customers, because they know about the calls that never happened. If you count three yeses, open HubSpot's free tools and add your ten most promising leads. A CRM only works when people write things down, and after a week you will know whether your team does.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month if sales is under control and campaigns are what keep slipping.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if sales is under control and campaigns are what keep slipping.
 
 If you count fewer than three, you need an email tool. Our [comparison of MailerLite and Mailchimp](/blog/mailerlite-vs-mailchimp) is a good next step.

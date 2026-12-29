@@ -24,7 +24,7 @@ This guide recommends one tool for each of nine jobs, so you can go straight to 
 
 ## The 9 best AI marketing tools for small business
 
-The table has one pick for each job, because comparing five email tools is only useful once you know that you need an email tool. Prices are for monthly billing, and we read them on each company's pricing page on December 22, 2026.
+The table has one pick for each job, because comparing five email tools is only useful once you know that you need an email tool. Prices are for monthly billing, and we read them on each company's pricing page on December 22, 2026, and on ours on December 29.
 
 | The job | Our pick | What its AI does | Free to start? | First paid plan |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ The table has one pick for each job, because comparing five email tools is only 
 | Forms | [Tally](https://tally.so/pricing) | Builds a form from a description | Yes, unlimited forms | $29 |
 | Search | [Surfer](https://surfer.ai/pricing/) | Scores and improves your web pages | Not clear on the page | $59 |
 | Video | [Blotato](https://www.blotato.com/pricing) | Makes short videos with voices and captions | 7-day trial, card needed | $29 |
-| Whole campaigns | [Claritia](/pricing) | Plans and drafts the email, posts and form together | 14-day trial, no card | $49 |
+| Whole campaigns | [Claritia](/pricing) | Plans and drafts the email, posts and form together | Yes, 500 emails a month | $59 |
 
 Two prices are missing. Canva's pricing page refused our visit, and Grammarly's page didn't say whether its Pro price was monthly or yearly. Check both pages before you decide.
 
@@ -263,7 +263,7 @@ An owner approves every piece before it's sent or published, so a draft that get
 
 Keep separate tools if they already do what you need. Choose one platform if the work of joining them up is what stops your campaigns from going out.
 
-On price alone, separate tools win. Brevo, Buffer and Tally cost $21 a month in the comfortable set, and Claritia's Growth plan costs $49. One platform costs $28 more, so the question is what you get for the $28.
+On price alone, separate tools win. Brevo, Buffer and Tally cost $21 a month in the comfortable set, and Claritia's Growth plan costs $59. One platform costs $38 more, so the question is what you get for the $38.
 
 What you get is less work between the tools. That work is hard to see when you compare features, because no tool lists it. It appears when you run a campaign. With separate tools, the shop's October framing week takes five steps:
 
@@ -286,7 +286,7 @@ pop: flag | One form was missed | Customers reserve the wrong week
 
 A customer now reads the right dates in the email, clicks through to the form and reserves a slot in the wrong week. The shop finds out when that customer arrives.
 
-Whether this is worth $28 a month depends on how often it happens to you:
+Whether this is worth $38 a month depends on how often it happens to you:
 
 - **Strong fit for one platform:** you run a campaign most months, and the last one was late because of the setup.
 - **Consider separate tools:** you send one newsletter a month, you post to networks that Claritia doesn't cover, or the price matters more than the time.
@@ -329,7 +329,7 @@ A general chat assistant is the best first tool, because it helps with writing, 
 
 ### Are there free AI marketing tools?
 
-Yes. Claude, Grammarly, Brevo, Buffer and Tally all had free plans on December 22, 2026. Each one has limits, so check which you would reach first.
+Yes. Claude, Grammarly, Brevo, Buffer and Tally all had free plans on December 22, 2026, and Claritia has one with 500 emails a month. Each one has limits, so check which you would reach first.
 
 ### Which AI marketing tools work on several channels?
 

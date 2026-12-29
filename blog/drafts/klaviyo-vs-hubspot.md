@@ -13,7 +13,7 @@ That difference usually decides the choice. An online shop should run its email 
 
 The price makes it important to be sure. Klaviyo costs $720 in the first year for 2,500 people. HubSpot's plan with full automation costs $13,680 in the first year. This guide compares the two by the data they hold, the plans, the first-year cost and the way they count contacts. It also covers what to do if you need both.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see emails, posts and forms drafted for you, then link HubSpot when you pick a plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see emails, posts and forms drafted for you, with your HubSpot contacts linked.
 
 ## Key takeaways
 
@@ -126,7 +126,7 @@ Because the pieces belong to one campaign, you can also see what each of them br
 
 ![Sign-ups from one campaign in Claritia, split by email and social post](/assets/blog/ui/ui-campaigns-results.webp)
 
-Growth costs $49 a month for 10,000 emails, which is enough to write to 2,500 people four times a month. There's no fee for each teammate.
+Growth costs $59 a month for 10,000 emails, which is enough to write to 2,500 people four times a month. There's no fee for each teammate.
 
 There are two situations in which we wouldn't recommend it. Claritia doesn't score leads, so if your salespeople would use HubSpot's scoring every day to decide whom to call, Professional has something we can't replace. Its store emails are also simpler than Klaviyo's. It can send a reminder about an unfinished Shopify checkout, but it does nothing for people who were only browsing. If emails to shoppers bring in most of your income, stay with Klaviyo.
 
@@ -156,6 +156,6 @@ If both are more than you need, a simpler email tool may be enough. Our [HubSpot
 
 If you're still unsure, write down three emails you'd send this month if everything were already set up. Next to each one, note the fact it depends on and the system that holds that fact today. The system that appears most often is the one your email should be connected to.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card needed. The HubSpot sync comes with a paid plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card needed. The trial includes the HubSpot sync, and so does every paid plan.
 
 Both companies also let you start with a small plan or a free one. You can send one of those three emails from each before you commit to a year of anything, and the result will tell you more than a list of features.

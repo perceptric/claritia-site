@@ -127,7 +127,7 @@ It also helps with what comes next. You give it a goal, such as "Fill our quiet 
 
 ![Ways to share a Claritia form, including a link, a popup and a snippet for a website](/assets/blog/ui/ui-forms-share.webp)
 
-Like Squarespace, Claritia charges by emails sent, so 900 past guests don't raise the price. The first plan costs $49 a month and includes 10,000 emails. If you only send two newsletters a year, that's far more than you need, and Squarespace is the sensible choice. Claritia starts to make sense when you also want the posts, the form and the follow-up emails taken care of.
+Like Squarespace, Claritia charges by emails sent, so 900 past guests don't raise the price. The Free plan stops at 500 emails a month, which is too few for one newsletter to all 900. The first paid plan costs $59 a month and includes 10,000 emails. If you only send two newsletters a year, that's far more than you need, and Squarespace is the sensible choice. Claritia starts to make sense when you also want the posts, the form and the follow-up emails taken care of.
 
 There's one limit to know about if you sell online. Claritia's reminders for unfinished checkouts only work with Shopify. If you sell through your Squarespace site, keep that email in Squarespace.
 

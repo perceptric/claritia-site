@@ -12,7 +12,7 @@ You've read that newsletter. Everybody has. It takes an AI about twenty seconds 
 
 The AI isn't really to blame. Somebody typed "write a newsletter for our garden center" and pressed enter, and it did its best with nothing. Give the same tool a sentence from the person who works at the till ("four people this week came in holding split tomatoes") and it has something to say.
 
-So we've sorted this list by what you'd be handing over: one idea, a messy pile of notes, or articles you've already written. The tools are quite different at each. We read their pricing and help pages on December 22, 2026, and we haven't run the same issue through all seven, so don't expect scores. We do make one of them, Claritia, and it's first because most small businesses start with one idea.
+So we've sorted this list by what you'd be handing over: one idea, a messy pile of notes, or articles you've already written. The tools are quite different at each. We read their pricing and help pages on December 22, 2026, and our own on December 29. We haven't run the same issue through all seven, so don't expect scores. We do make one of them, Claritia, and it's first because most small businesses start with one idea.
 
 ## What Is an AI Newsletter Generator?
 
@@ -78,11 +78,12 @@ It won't go and collect links for you, so if your newsletter is a roundup of ind
 **Cons:**
 - Too much tool for one email a month
 - Doesn't gather articles or links
-- No free plan after the 14-day trial
+- The Free plan is small: 500 emails a month, for one person
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
 
 ### 2. Flodesk
 
@@ -247,7 +248,7 @@ Here's what one issue costs the garden center, with 1,000 readers. Weekly means 
 | Claude's free plan, sent with [EmailOctopus](https://emailoctopus.com/pricing) free | $0 | $0 | $0 |
 | MailerLite Comfort | $19 | $19 | $4.75 |
 | Flodesk Email | $46 | $46 | $11.50 |
-| Claritia Growth | $49 | $49 | $12.25 |
+| Claritia Growth | $59 | $59 | $14.75 |
 | Brew Growth | $99 | $99 | $24.75 |
 | Mailmodo Pro | Ask | | |
 | rasa.io | By quote | | |
@@ -319,7 +320,7 @@ If you usually have one idea, Claritia or Flodesk. If you have a pile of notes, 
 
 ### Is there a free AI newsletter generator?
 
-Mailmodo is free up to 500 contacts, AI included. You can also write with Claude's free plan and send with EmailOctopus or MailerLite for nothing. There's more copying and pasting, but it works.
+Mailmodo is free up to 500 contacts, AI included. Claritia is free up to 500 emails a month, also with AI. You can also write with Claude's free plan and send with EmailOctopus or MailerLite for nothing. There's more copying and pasting, but it works.
 
 ### Can AI write the whole newsletter for me?
 

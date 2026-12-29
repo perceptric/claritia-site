@@ -12,7 +12,7 @@ There's no plan for three. The next one up is made for agencies, so your climbin
 
 Agencies have the opposite experience. For them that $80 plan is one of the best prices around, and they usually leave because something's missing: listening, or longer reports, or room for a dozen staff.
 
-Those are two different people with two different problems, so we made two lists. Read yours and skip the other. The prices are from December 22, 2026, billed monthly unless we say so. Claritia's ours, and we put it at the top of the small team list, for teams who also send emails. For most agencies it's the wrong choice, and it isn't on theirs.
+Those are two different people with two different problems, so we made two lists. Read yours and skip the other. The prices are from December 22, 2026 (ours from December 29), billed monthly unless we say so. Claritia's ours, and we put it at the top of the small team list, for teams who also send emails. For most agencies it's the wrong choice, and it isn't on theirs.
 
 ## Before You Go, Ask About Sam
 
@@ -48,12 +48,12 @@ We'll stay with the climbing gym, which we made up. It has three people and five
 
 Say the gym's running a beginners' night. On SocialPilot you'd plan five posts and feel good about it. You'd still have to email the people whose membership ran out, and make a page where nervous beginners can put their name down. With [Claritia](/platform/campaigns) you describe the night once and get drafts of the lot. The three of you look at it together on one calendar, somebody says yes, and each piece goes out on its day.
 
-Sam gets a login. So does whoever comes after Sam, and it's still $49.
+Sam gets a login. So does whoever comes after Sam, and it's still $59.
 
 We don't post to TikTok, though, and for a gym with Sam in it that's a real problem. We also don't collect private messages, and SocialPilot does. If most of your questions come in by message, try Zoho Social.
 
 **Pros:**
-- Any number of people for one price
+- Any number of people for one price on paid plans
 - Posts, emails and a sign-up page together
 - Someone always approves before it goes out
 
@@ -63,10 +63,10 @@ We don't post to TikTok, though, and for a gym with Sam in it that's a real prob
 - No bulk upload
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 accounts, 10,000 emails
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Growth: $59/month, 5 accounts, 10,000 emails
+- Pro: $199/month, 15 accounts, 50,000 emails
 
-**The gym pays:** $49 a month, and TikTok stays on Sam's phone
+**The gym pays:** $59 a month, and TikTok stays on Sam's phone
 
 ### 2. Social Champ
 
@@ -257,7 +257,7 @@ It's a lot more money, so it has to be something you sell. The $449 plan comes w
 | Tool | The gym: 3 people, 5 accounts | The agency: 6 people, 30 accounts |
 |---|---|---|
 | SocialPilot | $80 | $125 |
-| Claritia | $49, without TikTok | $392, a plan for each client |
+| Claritia | $59, without TikTok | $472, a plan for each client |
 | Social Champ | $45 | $149 |
 | Buffer | $60 | Up to $360 |
 | Zoho Social | $65, or $40 yearly | Ask about its agency plans |
@@ -293,7 +293,7 @@ Come to us if it's three of you, one brand, and the newsletter hasn't gone out s
 
 Whatever you do, download your old reports before you cancel. The new tool only knows what's happened since you met.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month. No card, no limit on people, so bring Sam.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. No card, no limit on people, so bring Sam.
 
 ## FAQ
 

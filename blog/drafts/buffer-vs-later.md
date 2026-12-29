@@ -182,7 +182,7 @@ Buffer and Later both stop at social media. For some businesses, a post is only 
 
 ![Claritia writing an announcement email with a photo, a headline and a button](/assets/blog/ui/ui-email-write.webp)
 
-It costs $39 a month when billed yearly, so for one person with a few accounts it's more expensive than either Buffer or Later. The price includes five social accounts, 10,000 emails a month and forms. If you don't have an email list and don't plan to start one, you'd be paying for something you don't use, and one of the other two is the better choice.
+The Growth plan costs $47 a month when billed yearly, so for one person with a few accounts it's more expensive than either Buffer or Later. The price includes five social accounts, 10,000 emails a month and forms. There's a Free plan too, but it holds one social account and 500 emails a month, so it's too small for our seller. If you don't have an email list and don't plan to start one, you'd be paying for something you don't use, and one of the other two is the better choice.
 
 The networks are the other limit. Claritia publishes to Instagram, Facebook, LinkedIn and X. TikTok and Pinterest aren't supported, so our seller would still need Buffer or Later for those two. The [comparison with Buffer](/compare/buffer) covers the differences in more detail.
 

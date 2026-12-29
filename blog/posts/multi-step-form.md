@@ -158,7 +158,7 @@ pop: bolt | Straight from 1 to 3 | The dependents page is skipped
 
 For a very long form, a step count such as "Step 2 of 5" can be clearer than a bar alone.
 
-In Claritia, multi-page forms come with a progress bar on every plan, including the free trial.
+In Claritia, multi-page forms come with a progress bar on every plan, including Free.
 
 ## How to skip steps in a multi-step form
 
@@ -345,11 +345,11 @@ No way back to page two | A back button that keeps every answer
 
 ## Tools that can build a multi-step form
 
-All five tools can split a form into pages. The biggest difference is what you pay to see partial answers. We read these prices on December 22, 2026:
+All five tools can split a form into pages. The biggest difference is what you pay to see partial answers. We read these prices on December 22, 2026, and Claritia's on December 29:
 
 | Tool | Multi-step forms start on | Partial answers start on |
 |---|---|---|
-| Claritia | 14-day trial, then Growth at $49 a month | Pro, $149 a month ($119 billed yearly) |
+| Claritia | Free plan, 100 submissions a month | Pro, $199 a month ($159 billed yearly) |
 | [Typeform](https://www.typeform.com/pricing) | Free plan, 10 responses a month | Basic, $28 a month billed yearly |
 | [Fillout](https://www.fillout.com/pricing) | Free plan, 1,000 responses a month | Business, $75 a month billed yearly |
 | [Tally](https://tally.so/pricing) | Free plan, unlimited within fair use | Pro, $29 a month ($24 billed yearly) |
@@ -365,12 +365,13 @@ If partial answers are the main thing you need, Gravity Forms and Tally cost the
 
 What each plan gives a multi-step form:
 
-- **Every plan, including the free trial:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, a thank-you screen, and answers sent to your CRM. After the trial, plans start at $49 a month ($39 billed yearly).
+- **Every plan, including Free:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, and a thank-you screen. The Free plan takes 100 submissions a month.
+- **From Growth, $59 a month ($47 billed yearly):** answers sent to your CRM, and 2,500 submissions a month.
 - **From Pro:** partial answers, with the question each person stopped on.
 
 It has gaps. Claritia is newer than the other tools here, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you pair it with a scheduling tool.
 
-**Strong fit:** forms where an email should go out as soon as someone finishes. **Look elsewhere if** you need a lasting free plan.
+**Strong fit:** forms where an email should go out as soon as someone finishes. **Look elsewhere if** you need more than 100 free submissions a month.
 
 ### 2. Typeform
 
@@ -447,7 +448,7 @@ Yes, on many builders, usually on a paid plan. Typeform saves partial answers fr
 
 ### Which multi-step form builder is free?
 
-Fillout and Tally both include multi-page forms on their free plans. Claritia has no lasting free plan, but the 14-day trial includes multi-page forms, a progress bar and page skips.
+Fillout and Tally both include multi-page forms on their free plans. Claritia's Free plan also has multi-page forms, a progress bar and page skips, but it stops at 100 submissions a month.
 
 ## Get started with Claritia
 

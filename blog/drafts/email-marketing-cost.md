@@ -16,7 +16,7 @@ So there are two answers to what email marketing costs. One is the price of the 
 
 ## What Email Marketing Software Costs by List Size
 
-We read these prices on each company's own site on December 22, 2026. They're monthly, in US dollars, before tax, and for the cheapest paid plan that sends newsletters. The last column is what the company counts to work out your bill, and we'll come back to that one.
+We read these prices on each company's own site on December 22, 2026, and our own on December 29. They're monthly, in US dollars, before tax, and for the cheapest paid plan that sends newsletters. The last column is what the company counts to work out your bill, and we'll come back to that one.
 
 | Tool and plan | 1,000 people | 5,000 | 25,000 | You pay for |
 |---|---|---|---|---|
@@ -26,15 +26,15 @@ We read these prices on each company's own site on December 22, 2026. They're mo
 | [Moosend](https://moosend.com/pricing/) Pro | $16 | $48 | $160 | Contacts |
 | [MailerLite](https://www.mailerlite.com/pricing) Comfort | $19 | $49 | $179 | Active subscribers |
 | [GetResponse](https://www.getresponse.com/pricing) Starter | $19 | $54 | $174 | Contacts |
-| [Claritia](/pricing) Growth, four emails a month | $49 | $59 | $119 | Emails sent |
 | [AWeber](https://www.aweber.com/pricing.htm) Lite | $25 | $60 | $210 | Subscribers |
+| [Claritia](/pricing), four emails a month | $59 | $74 | $249 | Emails sent |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Essentials | $26.50 | $75 | $270 | Contacts, unsubscribed ones too |
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) Lite | $47 | $75 | $241 | Contacts |
 | [ActiveCampaign](https://www.activecampaign.com/pricing) Starter, billed yearly | $15 | $79 | $391 | Contacts |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $30 | $100 | $400 | Active profiles |
 | [beehiiv](https://www.beehiiv.com/pricing) Lite | $59 | $109 | $199 | Subscribers |
 
-A few of these need a word of explanation. Mailchimp and Campaign Monitor have no price for exactly 1,000 people, so you're seeing the next size up: 1,500 for Mailchimp, 2,500 for Campaign Monitor. ActiveCampaign only showed us yearly prices, which flatters it a little. Claritia is our own product.
+A few of these need a word of explanation. Mailchimp and Campaign Monitor have no price for exactly 1,000 people, so you're seeing the next size up: 1,500 for Mailchimp, 2,500 for Campaign Monitor. ActiveCampaign only showed us yearly prices, which flatters it a little. Claritia is our own product, and its prices are for the cheapest plan that fits, with any extra emails: Growth for the first two sizes and Pro for 25,000.
 
 Read the table across as well as down. Klaviyo is $30 with a thousand people, close to what AWeber and Mailchimp ask, and with 25,000 it's the most expensive one here. Flodesk does the opposite. At the start it's one of the dearest and by the end it's the cheapest, because its price never moves. So look up the size you expect to be next year. Moving a list is a nuisance, and you'd rather not do it twice.
 
@@ -55,6 +55,7 @@ More than you might expect. These plans have no end date:
 | Zoho Campaigns | 500 | 2,000 |
 | MailerLite | 250 | 2,500 |
 | Mailchimp | 250 | 500 |
+| Claritia | No limit | 500 |
 
 Each one holds something back, and there's often a logo at the bottom of your emails. The thing to check is automation, because without it nobody gets a welcome email unless you're sitting there. Sender includes it for free and beehiiv doesn't.
 
@@ -139,7 +140,7 @@ Bird food shop: 4320 | 4800
 
 **The ice rink** pays $49 a month and might feel it should shop around. Software is about 12% of what it spends. A tool at half the price would save $294 a year. Getting each email down from three hours to two would save 48 hours, or $1,440. It should be looking at how it makes its emails and leaving the tool alone.
 
-**The bird food shop** is the one that should shop around. An email takes three hours to write whether 5,000 people get it or 25,000, so the time hasn't grown and the software has. If it lives on Klaviyo's automations, the $4,800 may be well spent. If it mostly sends a newsletter, the same year would cost $1,032 on Zoho Campaigns, $1,428 on Claritia or $552 on Flodesk.
+**The bird food shop** is the one that should shop around. An email takes three hours to write whether 5,000 people get it or 25,000, so the time hasn't grown and the software has. If it lives on Klaviyo's automations, the $4,800 may be well spent. If it mostly sends a newsletter, the same year would cost $1,032 on Zoho Campaigns, $2,988 on Claritia or $552 on Flodesk.
 
 You can probably tell which of the three you are. With a small list, look after your hours. With a big one, look at the bill.
 
@@ -166,13 +167,13 @@ Zoho Campaigns, AWeber and Claritia don't show one, so ask.
 
 ## What Claritia Costs, and What It's For
 
-By software price, [Claritia](/) is in the middle of that first table. With 1,000 people it's one of the more expensive ones, and with 25,000 one of the cheaper ones, because you pay for the emails you send and people are free.
+By software price, [Claritia](/) isn't one of the cheap ones. With 1,000 people it ties with beehiiv as the most expensive in that first table. With 5,000 it's in the middle, and with 25,000 only Mailchimp, ActiveCampaign and Klaviyo cost more. You pay for the emails you send, and people are free. There's a Free plan too, for up to 500 emails a month.
 
 We made it for the other half of the budget. You tell it what's going on in a line, "the rink reopens on October 3, early skaters get in for $5," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your business talks, so the drafts sound more like you. You fix them and approve them, and nothing goes out until you have.
 
 ![Claritia's saved notes for a coffee brand: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
 
-If that took the ice rink from three hours an email to one, it would save eight hours a month, worth $240, for $10 more than it pays MailerLite. We can't promise you it will. It depends on how much of a draft you rewrite, and some people rewrite all of it. Time yourself on one campaign during the trial and you'll know.
+If that took the ice rink from three hours an email to one, it would save eight hours a month, worth $240, for $25 more than it pays MailerLite. We can't promise you it will. It depends on how much of a draft you rewrite, and some people rewrite all of it. Time yourself on one campaign during the trial and you'll know.
 
 There are people who shouldn't buy it. If you have 300 readers and enjoy the writing, use something free. If your store depends on cart emails and texts, look at Klaviyo or Omnisend. We've gone through the first one's bill in our [Klaviyo pricing guide](/blog/klaviyo-pricing).
 
@@ -196,11 +197,11 @@ Of the paid plans here, Zoho Campaigns for 1,000 or 5,000 people and Flodesk for
 
 ### How much does it cost to send 10,000 emails?
 
-It can be nothing. EmailOctopus and Sender both allow that on their free plans if your list is under 2,500, and Shopify stores get 10,000 a month free. Zoho Campaigns would be $17 for 2,500 people. Claritia's $49 plan includes 10,000 with no limit on people.
+It can be nothing. EmailOctopus and Sender both allow that on their free plans if your list is under 2,500, and Shopify stores get 10,000 a month free. Zoho Campaigns would be $17 for 2,500 people. Claritia's $59 plan includes 10,000 with no limit on people.
 
 ### How much does email marketing cost for 10,000 subscribers?
 
-EmailOctopus is $44.50 a month, Flodesk $46, Zoho Campaigns $49, Claritia $79 with four emails a month, MailerLite $89, Mailchimp Essentials $110 and Klaviyo $150.
+EmailOctopus is $44.50 a month, Flodesk $46, Zoho Campaigns $49, MailerLite $89, Claritia $104 with four emails a month, Mailchimp Essentials $110 and Klaviyo $150.
 
 ### What are the hidden costs of email marketing?
 

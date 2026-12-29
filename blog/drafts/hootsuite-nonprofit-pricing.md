@@ -81,11 +81,11 @@ We'll use one example from here on: a food bank with illustrative details. It ha
 title: Monthly price as more people help, with 5 social accounts
 unit: $
 series: Hootsuite, nonprofit price | Claritia
-1 person: 27 | 39
-2 people: 78 | 39
-3 people: 117 | 39
-6 people: 234 | 39
-10 people: 390 | 39
+1 person: 27 | 47
+2 people: 78 | 47
+3 people: 117 | 47
+6 people: 234 | 47
+10 people: 390 | 47
 :::
 
 These are yearly rates. Hootsuite is Essentials for one person and Standard for the rest, read on December 22, 2026. Claritia is the Growth plan.
@@ -116,7 +116,7 @@ If your charity needs more than one login, compare the discount with what other 
 | Meta Business Suite | $0 | $0 | Already free |
 | Buffer Team | $25 | $25 | 50% off |
 | Loomly | $32.50 | $166 | 50% off for life |
-| Claritia Growth | $39 | $39 | None listed |
+| Claritia Growth | $47 | $47 | None listed |
 | Metricool Advanced | $53 | $53 | None listed |
 
 Compare the two columns for each tool. Where the number stays the same, the tool charges for accounts or for a plan, and you can add volunteers freely. Where it rises, the tool charges for people, or it has a limit on them.
@@ -149,7 +149,7 @@ The three logins are the limit to consider. A fourth person means moving to a mu
 
 ### 4. Claritia
 
-[Claritia](/) is our own product, an agentic marketing platform for email, social posts and forms. We don't list a nonprofit discount, so the regular price applies. Growth costs $39 a month billed yearly, or $49 paid monthly, and includes five social accounts, 10,000 emails a month, forms, and as many teammates as you want to invite.
+[Claritia](/) is our own product, an agentic marketing platform for email, social posts and forms. We don't list a nonprofit discount, so the regular price applies. Growth costs $47 a month billed yearly, or $59 paid monthly, and includes five social accounts, 10,000 emails a month, forms, and as many teammates as you want to invite.
 
 It suits a charity whose posts and emails are about the same things. For a winter coat drive, the food bank could describe the campaign in one line, and Claritia would draft a sign-up form for volunteers, a post for each network and a thank-you email. Everything waits on one calendar until an owner approves it, so a new volunteer can help without publishing something by mistake.
 

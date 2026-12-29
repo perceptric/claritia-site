@@ -12,7 +12,7 @@ That's how Hootsuite charges. Once you're past the entry plan, you pay for peopl
 
 What to use in its place depends on what you were paying Hootsuite for, and the plan you're on says a lot about that. People on Essentials mostly want a calendar. People on Standard wanted the inbox. Hardly anyone ends up on Advanced for fun; they needed approvals. So find your plan in the table below and read two or three tools, not nine.
 
-We read all the prices on December 22, 2026. Claritia is our product, and it comes first for teams who also send emails. If your day is mostly answering private messages, it's the wrong one, and we'll point you to a better fit.
+We read all the prices on December 22, 2026, and our own on December 29. Claritia is our product, and it comes first for teams who also send emails. If your day is mostly answering private messages, it's the wrong one, and we'll point you to a better fit.
 
 ## What Is a Hootsuite Alternative?
 
@@ -61,7 +61,7 @@ What you'd miss is the listening and the private messages. Our inbox collects co
 
 **Pros:**
 - Posts, emails, forms and landing pages in one price
-- Unlimited teammates on every plan
+- Unlimited teammates on every paid plan
 - Every draft waits for a yes
 
 **Cons:**
@@ -70,11 +70,11 @@ What you'd miss is the listening and the private messages. Our inbox collects co
 - No TikTok, YouTube or Pinterest
 
 **Pricing (billed monthly):**
-- Growth: $49/month, 5 social accounts, 10,000 emails
-- Pro: $149/month, 15 social accounts, 50,000 emails
+- Growth: $59/month, 5 social accounts, 10,000 emails
+- Pro: $199/month, 15 social accounts, 50,000 emails
 - 20% off if you pay yearly
 
-**The aquarium pays:** $1,428 a year, on Pro because of its eight accounts
+**The aquarium pays:** $1,908 a year, billed yearly, on Pro because of its eight accounts
 
 ### 2. Buffer
 
@@ -311,7 +311,7 @@ Same aquarium in every row: three people, eight accounts, one year.
 |---|---|---|---|
 | Hootsuite Standard | $3,564 | Yes | Only on Advanced |
 | Vista Social | $1,910 | Yes, with reviews | Yes |
-| [Claritia](/) | $1,428, emails included | Comments only | Yes |
+| [Claritia](/) | $1,908, emails included | Comments only | Yes |
 | Buffer | $960 | Comments only | Yes |
 | SocialPilot | $960 | Yes | Yes |
 | SocialBee | $690 | Yes, check your plan | Yes |

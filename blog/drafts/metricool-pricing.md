@@ -15,7 +15,7 @@ The price list is short, but it can be hard to tell which line applies to you. M
 
 This guide explains what each plan costs, how to count your brands, and which extras are added on top. It then works out the full price for three kinds of team, shows a few ways to pay less, and compares the total with our own product.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring your whole team in from the first plan, with X included as a normal account.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to bring your whole team in from the first paid plan, with X included as a normal account.
 
 ## Key takeaways
 
@@ -150,20 +150,20 @@ It fits less well when you have one brand and several people. As the second exam
 
 ## Metricool vs Claritia comparison
 
-[Claritia](/) is our own product, an agentic marketing platform for social posts, email, forms and campaigns. It charges in a different way. Each brand has its own plan, starting with five social accounts, and everyone on your team is included from the start. Metricool therefore becomes cheaper as you add brands, and Claritia becomes cheaper as you add people to one brand.
+[Claritia](/) is our own product, an agentic marketing platform for social posts, email, forms and campaigns. It charges in a different way. Each brand has its own plan. The first paid one has five social accounts, and everyone on your team is included. Metricool therefore becomes cheaper as you add brands, and Claritia becomes cheaper as you add people to one brand.
 
 This table shows both tools for the same setups, at yearly rates:
 
 | Your setup | Metricool | Claritia |
 |---|---|---|
-| 1 person, 1 brand, 4 accounts with X | $30 | $39 |
-| 3 people, 1 brand, 4 accounts with X | $63 | $39 |
-| 3 people, 2 brands, 8 accounts, 2 on X | $73 | $78 |
-| Agency, 7 brands, 25 accounts, 5 on X | $103 | $273 |
+| 1 person, 1 brand, 4 accounts with X | $30 | $47 |
+| 3 people, 1 brand, 4 accounts with X | $63 | $47 |
+| 3 people, 2 brands, 8 accounts, 2 on X | $73 | $94 |
+| Agency, 7 brands, 25 accounts, 5 on X | $103 | $329 |
 
 For one person working alone, Metricool costs less. For an agency that only does social media, it costs much less, and we wouldn't suggest changing. The second row is where Claritia makes sense: one business, a few people, and other marketing work to do besides posting.
 
-That other work is the reason for the difference in price in the remaining rows. Claritia's $39 also covers 10,000 emails a month, forms and [campaigns that tie them together](/platform/campaigns). You describe what you want to achieve, and it drafts the posts, the emails and the sign-up form, places them on one calendar and waits for your approval:
+That other work is the reason for the difference in price in the remaining rows. Claritia's $47 also covers 10,000 emails a month, forms and [campaigns that tie them together](/platform/campaigns). You describe what you want to achieve, and it drafts the posts, the emails and the sign-up form, places them on one calendar and waits for your approval:
 
 ![A Claritia campaign with emails, posts and a sign-up form placed on five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 

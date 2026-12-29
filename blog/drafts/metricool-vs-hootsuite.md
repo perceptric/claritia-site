@@ -132,7 +132,7 @@ Neither Metricool nor Hootsuite lists email among its features. For the climbing
 
 ![A task list for a launch in Claritia, showing what's drafted, in review and still to do](/assets/blog/ui/ui-campaigns-team.webp)
 
-The four gyms are one business, so they'd share one plan. If each has an Instagram and a Facebook account, that makes eight social accounts. The Growth plan includes five, so they'd need Pro, at $119 a month billed yearly. It comes with 50,000 emails, and every manager can log in.
+The four gyms are one business, so they'd share one plan. If each has an Instagram and a Facebook account, that makes eight social accounts. The Growth plan includes five, so they'd need Pro, at $159 a month billed yearly. It comes with 50,000 emails, and every manager can log in.
 
 There's a clear cost to that choice. We only post to LinkedIn, Instagram, X and Facebook, so the gyms would lose TikTok and Google Business Profile. For social media by itself, Metricool is better value here. Claritia is worth comparing if you spend as much time on email as on posts, and you can see [what's in our social tools](/platform/social) before you decide.
 
@@ -166,4 +166,4 @@ Buffer's price is usually in between, at $5 or $10 for each account on yearly bi
 
 Go back to the feature table and mark the rows you'd use every week. Then look at the price for your team's size in each tool, and check whether anything you marked is only on Hootsuite. If nothing is, the extra cost buys you features that you won't open. For the details of every plan, see our guides to [Metricool's pricing](/blog/metricool-pricing) and [Hootsuite's](/blog/hootsuite-pricing).
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for a month if the work you marked has emails and forms attached to it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if the work you marked has emails and forms attached to it.

@@ -23,7 +23,7 @@ This guide compares eight AI form builders by what their AI does, where its limi
 - Top picks: [Claritia](/), [Typeform](https://www.typeform.com/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [Tally](https://tally.so/), [Paperform](https://paperform.co/), [Zoho Forms](https://www.zoho.com/forms/) and [Google Forms](https://www.google.com/forms/about/).
 - [Claritia](/) fits best if an AI-built form should also start a follow-up email and send each lead to your CRM.
 
-We read these prices on December 22, 2026, on each company's own pages. Zoho Forms is the exception: its submission limits were read on December 26, and its prices in November 2026.
+We read these prices on December 22, 2026, on each company's own pages, and Claritia's on December 29. Zoho Forms is the exception: its submission limits were read on December 26, and its prices in November 2026.
 
 ## What is an AI form builder?
 
@@ -95,7 +95,7 @@ This table puts each tool's AI next to the price of its first paid plan:
 
 | Tool | Best for | Free plan | Paid from | What the AI does |
 |---|---|---|---|---|
-| [Claritia](/) | AI forms that start follow-up | 14-day free trial, 100 AI credits | $39 a month, billed yearly | Builds from a plain sentence, edits on request, drafts follow-up emails |
+| [Claritia](/) | AI forms that start follow-up | Yes, 100 submissions and 100 AI credits a month | $47 a month, billed yearly | Builds from a plain sentence, edits on request, drafts follow-up emails |
 | [Typeform](https://www.typeform.com/) | AI across building and analysis | Yes, 10 responses a month | $28 a month, billed yearly | Builds from a prompt and analyzes answers |
 | [Jotform](https://www.jotform.com/) | A free AI generator | Yes, 5 forms and 100 submissions a month | $34 a month, billed yearly | Builds from a prompt and edits through chat |
 | [Fillout](https://www.fillout.com/) | AI that reads your PDFs | Yes, 1,000 responses a month | $15 a month, billed yearly | Builds from a prompt or a PDF and edits in plain words |
@@ -113,7 +113,7 @@ Fillout Starter: 15
 Tally Pro: 24
 Typeform Basic: 28
 Jotform Bronze: 34
-Claritia Growth: 39
+Claritia Growth: 47
 Paperform Pro: 49
 :::
 
@@ -167,7 +167,7 @@ pop: spark | 58 credits left | A new form uses 10, a change uses 1
 
 - **AI on every plan:** you can test it before you pay.
 - **Form and follow-up together:** the email goes out right after the answer arrives, and the lead reaches your CRM too.
-- **Free teammates:** extra people cost nothing.
+- **Free teammates:** extra people cost nothing on paid plans.
 
 ### Cons
 
@@ -177,17 +177,18 @@ pop: spark | 58 credits left | A new form uses 10, a change uses 1
 
 ### Pricing
 
-Plans differ mainly by email volume. All of them include forms, social posts and unlimited teammates.
+Plans differ mainly by email volume. All of them include forms and social posts, and every paid plan has unlimited teammates. The Free plan is for one person and shows a Claritia badge on your forms.
 
 | Plan | Monthly | Billed yearly | Emails | Submissions | AI credits |
 |---|---|---|---|---|---|
 | Free trial | $0 for 14 days | No card needed | 1,000 | 250 | 100 |
-| Growth | $49 | $39 a month | 10,000 | 2,000 | 1,000 |
-| Pro | $149 | $119 a month | 50,000 | 10,000 | 5,000 |
-| Scale | $399 | $319 a month | 200,000 | Unlimited | 15,000 |
+| Free | $0 | $0 | 500 | 100 | 100 |
+| Growth | $59 | $47 a month | 10,000 | 2,500 | 2,000 |
+| Pro | $199 | $159 a month | 50,000 | 10,000 | 7,500 |
+| Scale | $499 | $399 a month | 200,000 | Unlimited | 20,000 |
 | Enterprise | Custom | Custom | Custom | Unlimited | Custom |
 
-The limits on paid plans are monthly. CRM connections are on every plan, and e-signatures and Stripe payments start on Growth. Pro adds partial answers and follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 extra emails cost $10 a month.
+Outside the trial, the limits are monthly. CRM connections are on every paid plan and in the trial, and e-signatures and Stripe payments start on Growth. Pro adds partial answers and follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 more emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and type the sentence you would use to explain your form to a colleague.
 
@@ -537,7 +538,7 @@ columns: What it needs | Tally Free | Claritia Growth
 Form from a prompt | +Yes | +Yes
 Price estimate | +Yes | +Yes
 Reply to the customer | ~Written by hand | +Sent for you
-Price a month | $0 | $39, billed yearly
+Price a month | $0 | $47, billed yearly
 pop: mail | The reply decides it | Requests arrive while everyone is out
 :::
 
@@ -555,7 +556,7 @@ It creates a form from a short description. The AI chooses the questions and the
 
 ### Are AI form builders free?
 
-Several are. Jotform says its generator costs nothing, and both Paperform and Typeform include AI form creation on their free plans. With Claritia, you get 100 AI credits to use during the 14-day trial.
+Several are. Jotform says its generator costs nothing, and both Paperform and Typeform include AI form creation on their free plans. Claritia's Free plan includes 100 AI credits a month, and a whole new form uses 10.
 
 ### Can an AI form builder turn a PDF into a form?
 

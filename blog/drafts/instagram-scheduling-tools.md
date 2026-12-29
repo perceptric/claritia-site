@@ -12,7 +12,7 @@ You scheduled that Reel on Monday. You were rather proud of it. And now it turns
 
 This is the thing to know about Instagram tools before you know anything else. Some posts go out by themselves. Others turn into a reminder, usually because there's a song or a sticker involved, or because of the kind of account you have. Nobody puts that in large letters on the homepage.
 
-So we read what eight tools say about it, format by format, along with the other things people care about: seeing the grid first, answering DMs, and the bill. We read their pages on December 22, 2026, and checked the Instagram details again on the 26th. One of the eight, Claritia, is ours. We've put it first for people whose posts are meant to fill something, like a class or a waiting list. It doesn't list Reels or Stories. If Instagram is your whole shop window, go straight to number 2.
+So we read what eight tools say about it, format by format, along with the other things people care about: seeing the grid first, answering DMs, and the bill. We read their pages on December 22, 2026 (our own prices on December 29), and checked the Instagram details again on the 26th. One of the eight, Claritia, is ours. We've put it first for people whose posts are meant to fill something, like a class or a waiting list. It doesn't list Reels or Stories. If Instagram is your whole shop window, go straight to number 2.
 
 ## What Is an Instagram Scheduling Tool?
 
@@ -70,12 +70,12 @@ We've priced each one for the salon from the top of the page. It's one owner, an
 
 Suppose the salon's running a braiding evening with twelve places. On Instagram, somebody sees it, likes it, means to sign up, and is distracted by a dog. The regulars who'd love it may not see it at all. In Claritia you'd type "fill 12 places at our braiding evening", and it writes the caption, versions for Facebook, LinkedIn and X, an email to past clients, and the sign-up form. You read all of it, approve what you like and leave the rest. Then you can see which one filled the seats. It's often not the one you spent the longest on.
 
-As a pure Instagram tool, it's got holes in it, and you should know that before you click anything. We don't list Reels or Stories. There's no grid preview. [The inbox](/platform/social) collects comments, not DMs, and DMs are where this salon lives. For her week-to-week posting, Pallyy is a better tool at half the price.
+As a pure Instagram tool, it's got holes in it, and you should know that before you click anything. We don't list Reels or Stories. There's no grid preview. [The inbox](/platform/social) collects comments, not DMs, and DMs are where this salon lives. For her week-to-week posting, Pallyy is a better tool at less than half the price.
 
 **Pros:**
 - Caption, email and form from one sentence
 - Shows which piece brought in the sign-ups
-- Anyone you work with can log in
+- Anyone you work with can log in, on the paid plans
 
 **Cons:**
 - No Reels or Stories listed
@@ -83,11 +83,12 @@ As a pure Instagram tool, it's got holes in it, and you should know that before 
 - Too much money if Instagram's all you want
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 accounts, 10,000 emails
-- Pro: $149/month, 15 accounts
+- Free: $0, 1 account, 500 emails
+- Growth: $59/month, 5 accounts, 10,000 emails
+- Pro: $199/month, 15 accounts
 - 14-day trial without a card
 
-**The salon pays:** $49 a month, and still answers DMs in the app
+**The salon pays:** $59 a month, and still answers DMs in the app
 
 ### 2. Pallyy
 
@@ -301,7 +302,7 @@ This is what each company says it does. "Not listed" means we didn't find it, so
 
 | Tool | Reels | Stories | Grid preview | DMs | The salon pays |
 |---|---|---|---|---|---|
-| Claritia | Not listed | Not listed | No | No | $49 |
+| Claritia | Not listed | Not listed | No | No | $59 |
 | Pallyy | Yes | Yes | Yes | Yes | $25 |
 | Later | Yes, with audio | Yes | Yes | From Growth | $37.50, billed yearly |
 | Planoly | Yes | Yes | Yes | Yes | $24, billed yearly |

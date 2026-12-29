@@ -154,7 +154,7 @@ The olive oil brand would describe the announcement in one line. Claritia then p
 
 ![A holiday post drafted by Claritia for LinkedIn, Instagram, Facebook and X, each with a time](/assets/blog/ui/ui-social-posts.webp)
 
-It costs $49 a month, or $39 when billed yearly, with unlimited teammates and 10,000 emails.
+The Growth plan costs $59 a month, or $47 when billed yearly, with unlimited teammates and 10,000 emails.
 
 There are good reasons to choose one of the other two instead. Copy.ai is cheaper if text is all you want. Jasper is stronger for images and for long articles, because Claritia doesn't write blog posts. If you'd like to see more options, our list of [Jasper alternatives](/blog/best-jasper-alternatives) compares eight.
 

@@ -250,7 +250,7 @@ Comments on the posts arrive in one shared inbox, where anyone on the team can a
 
 ![A shared inbox in Claritia, open on a customer's question about an Instagram post](/assets/blog/ui/ui-social-inbox.webp)
 
-The price doesn't depend on the number of people. The ferry company's eight accounts would need Pro, at $119 a month billed yearly with unlimited teammates. With five accounts or fewer, Growth is $39.
+On paid plans, the price doesn't depend on the number of people. The ferry company's eight accounts would need Pro, at $159 a month billed yearly with unlimited teammates. With five accounts or fewer, Growth is $47.
 
 - **Strong fit:** small teams that want posts, emails and forms planned together at one price.
 - **Consider Hootsuite or Sprout Social:** teams whose main job is answering messages.

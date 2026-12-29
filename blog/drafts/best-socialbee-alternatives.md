@@ -12,7 +12,7 @@ That's what SocialBee is for. You sort your posts into categories, it takes the 
 
 People leave when they stop being one person. The two cheaper plans include one user and one brand. Or they leave because they've read their own posts too often, and they'd like to say something new for once.
 
-So for the 7 tools below, we checked two things before anything else: what you'd pay with a second and a third person, and whether the tool can repeat posts the way you're used to. Prices are from December 22, 2026, on monthly billing. The first tool, Claritia, is ours, and it can't repeat posts at all. It's there for the second group.
+So for the 7 tools below, we checked two things before anything else: what you'd pay with a second and a third person, and whether the tool can repeat posts the way you're used to. Prices are from December 22, 2026 (ours from December 29), on monthly billing. The first tool, Claritia, is ours, and it can't repeat posts at all. It's there for the second group.
 
 ## What Is a SocialBee Alternative?
 
@@ -36,7 +36,7 @@ Here's the same school on everything else, with the third person they'd like to 
 | Tool | Two people | Three people | Repeats posts? |
 |---|---|---|---|
 | SocialBee Accelerate | $59 | $69 | Yes, by category |
-| [Claritia](#1-claritia) Growth | $49, without YouTube | $49, without YouTube | No |
+| [Claritia](#1-claritia) Growth | $59, without YouTube | $59, without YouTube | No |
 | [CoSchedule](#2-coschedule) Professional | $59 | $88 | Yes, in groups |
 | [SocialPilot](#3-socialpilot) | $40 | $80 | Yes, a setting and queues |
 | [ContentStudio](#4-contentstudio) | $69 | $139 | Yes, by category |
@@ -65,7 +65,7 @@ There's no loop to put them in. When you stop asking for posts, you stop having 
 **Pros:**
 - New posts, written for each network
 - Emails and forms on the same plan
-- Everyone at the school can log in
+- Everyone at the school can log in on a paid plan
 
 **Cons:**
 - Doesn't repeat posts
@@ -73,8 +73,9 @@ There's no loop to put them in. When you stop asking for posts, you stop having 
 - A second brand needs a second plan
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 accounts, 10,000 emails
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Free: $0, 1 person, 1 account, 500 emails
+- Growth: $59/month, 5 accounts, 10,000 emails
+- Pro: $199/month, 15 accounts, 50,000 emails
 
 ### 2. CoSchedule
 

@@ -20,7 +20,7 @@ In this post, you'll set up lead routing in Salesforce step by step, add a simpl
 - The first entry that matches wins and assigns the lead to a user or a queue. Add a catch-all entry at the end.
 - There's no round robin setting. The usual fix is a formula field that numbers leads, with one rule entry per rep.
 - Assignment rules don't know about time off, workload or meetings. Tools like [LeanData](https://www.leandata.com/), [Distribution Engine](https://www.distributionengine.com/) and [Chili Piper](https://www.chilipiper.com/) fill those gaps.
-- For form leads, [Claritia](/) sends each lead to Salesforce and books the meeting with the right owner, on its Business plan.
+- For form leads, [Claritia](/) sends each lead to Salesforce, on its Scale plan.
 
 ## What is lead routing in Salesforce?
 
@@ -121,7 +121,7 @@ A lead Salesforce already knows books with its owner first, new leads go to the 
 
 ![Claritia's routing log for one lead, showing the rule that matched and the rep it picked](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
 
-The [Salesforce integration](/integrations/salesforce) is on Business, at $79 a seat a month ($63 billed yearly). Claritia is a newer tool with a smaller app marketplace than the Salesforce-native tools, and its Zapier and Make apps aren't listed yet.
+The [Salesforce integration](/integrations/salesforce) is on Scale, at $499 a month for the whole team ($399 billed yearly). Claritia is a newer tool with a smaller app marketplace than the Salesforce-native tools, and its Zapier and Make apps aren't listed yet.
 
 ### 2. LeanData
 
@@ -173,7 +173,7 @@ Web leads go to the default lead owner set in Lead Settings. Add a catch-all ent
 
 ### Can a Salesforce lead go to the account owner?
 
-Not with standard assignment rules, since they read the lead's own fields. Tools like LeanData match leads to accounts. In Claritia, a lead Salesforce already knows books with its owner on Business.
+Not with standard assignment rules, since they read the lead's own fields. Tools like LeanData match leads to accounts.
 
 ## Get started with Claritia
 

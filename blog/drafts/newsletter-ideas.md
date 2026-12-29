@@ -471,7 +471,7 @@ You tell [Claritia](/platform/email) what happened, in your own words. "Sixty ca
 
 It can't find the story for you. If you type "write something about candles," you'll get something about candles, and it'll be as dull as that sounds.
 
-There's no free plan. The Growth plan is $49 a month for 10,000 emails, enough to write to 2,500 people every week. If you have a short list and only want to send a newsletter, start with a free tool. When we read their pages on December 22, 2026, [beehiiv](https://www.beehiiv.com/pricing) was free up to 2,500 subscribers and [MailerLite](https://www.mailerlite.com/pricing) up to 250. Our [email templates](/email-templates) can be copied into any of them.
+The Free plan sends 500 emails a month, enough to write to 125 people every week. Growth is $59 a month for 10,000 emails, which covers 2,500 people every week. If you only want to send a newsletter and your list is somewhere in between, look at the free newsletter tools first. When we read their pages on December 22, 2026, [beehiiv](https://www.beehiiv.com/pricing) was free up to 2,500 subscribers and [MailerLite](https://www.mailerlite.com/pricing) up to 250. Our [email templates](/email-templates) can be copied into any of them.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one idea from this list into a newsletter and the posts that go with it.
 

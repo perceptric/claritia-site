@@ -200,7 +200,7 @@ Here's what three accounts would cost:
 | [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | Facebook and Instagram only, with messages |
 | [Buffer Free](https://buffer.com/pricing) | Free | Up to 10 scheduled posts for each account |
 | [Buffer Essentials](https://buffer.com/pricing) | $18 | Unlimited scheduled posts |
-| [Claritia Growth](/pricing) | $49, up to 5 accounts | Posts, listing emails and showing forms |
+| [Claritia Growth](/pricing) | $59, up to 5 accounts | Posts, listing emails and showing forms |
 
 If you're only on Facebook and Instagram, use Meta's own. It's free, and comments and messages from both are in one place, so that's your ten minutes a day.
 
@@ -215,7 +215,7 @@ Now you have another problem. Five agents post under one brokerage's name, and o
 | [SocialPilot Agency](https://www.socialpilot.co/pricing) | $80 | 5 | 20 |
 | [Sendible Plus](https://www.sendible.com/pricing) | $99 | Unlimited | 18 |
 | [Buffer Team](https://buffer.com/pricing) | $120 | Unlimited | 10 |
-| [Claritia Pro](/pricing) | $149 | Unlimited | 15 |
+| [Claritia Pro](/pricing) | $199 | Unlimited | 15 |
 
 It mostly depends on how many of you there are. With two people, SocialPilot's Business plan is $40 with 10 accounts and manager approval. Up to eight, take SocialPilot Agency, where each extra person is $5, so eight cost $95. A ninth would make it $100, and at that point Sendible is $99 no matter how many join.
 

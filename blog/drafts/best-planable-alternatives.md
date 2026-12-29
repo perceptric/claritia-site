@@ -10,7 +10,7 @@ The hardest part of running a client's social media is getting the client to loo
 
 Planable makes that part easier, and it's very good at it. Then you sign a new client, and Planable charges you for them as well. It charges for reports. It charges for the inbox. At three clients it's $186 a month, and you're wondering if there's something with a calmer price.
 
-There is, though you may give something up for it. We took a small agency, three people with a vet, a wedding venue and a bike shop as clients, and gave each client four social accounts. Then we worked out the bill for all 7 tools below with one client, three clients and five. We used the prices on each company's site on December 22, 2026.
+There is, though you may give something up for it. We took a small agency, three people with a vet, a wedding venue and a bike shop as clients, and gave each client four social accounts. Then we worked out the bill for all 7 tools below with one client, three clients and five. We used the prices on each company's site on December 22, 2026, and ours from December 29.
 
 One of the seven, Claritia, is our own. We've put it first for agencies whose clients want a newsletter too. For posts and nothing else, SocialPilot is the better deal, and we'd rather tell you now than have you find out in May.
 
@@ -38,7 +38,7 @@ Here's the same agency on everything in this list, with approvals, an inbox and 
 | Tool | 1 client | 3 clients | 5 clients |
 |---|---|---|---|
 | Planable Basic, with both extras | $62 | $186 | $310 |
-| [Claritia](#1-claritia) | $49 | $147 | $245 |
+| [Claritia](#1-claritia) | $59 | $177 | $295 |
 | [SocialPilot](#2-socialpilot) | $80 | $80 | $80 |
 | [Pallyy](#3-pallyy) | $99 | $99 | $99 |
 | [Later](#4-later), billed yearly | $41.25 | $52.50 | $75 |
@@ -58,7 +58,7 @@ Read it from left to right. Some prices climb with every client and some just si
 
 [Claritia](/solutions/agencies) is an AI marketing platform for social posts, emails and forms, and we make it. Each client gets a workspace with its own colors and its own voice. You type something like "fill the bike shop's repair class", and it drafts the posts, two emails and a sign-up form. You and your client look at them, and nothing goes out until an owner approves it.
 
-It's not the cheap one in the table. At $49 a client, it makes sense when it replaces Planable and the email tool. For posts alone, it doesn't.
+It's not the cheap one in the table. At $59 a client, it makes sense when it replaces Planable and the email tool. For posts alone, it doesn't.
 
 Where it does help is the end of the month. You can show the bike shop that 18 people signed up for the class and which ones came from the email. Clients have a lot of patience for a number like that, and very little for "reach".
 
@@ -70,13 +70,13 @@ The approval is a single yes. A client who wants three rounds with comments on e
 - Results in sign-ups
 
 **Cons:**
-- Every client needs a plan
+- Every client needs a paid plan
 - LinkedIn, Instagram, X and Facebook only
 - Private messages aren't in the inbox
 
 **[Pricing](/pricing) (per client):**
-- Growth: $49/month, 5 accounts, 10,000 emails
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Growth: $59/month, 5 accounts, 10,000 emails
+- Pro: $199/month, 15 accounts, 50,000 emails
 
 **How the client approves:** they sign in with their email, and an owner says yes
 

@@ -154,7 +154,7 @@ If your questions belong in the form column, the tool you collect them with is o
 
 ![A workflow in Claritia with an if/else step after a form is submitted](/assets/blog/ui/ui-forms-follow-up.webp)
 
-The Growth plan costs $49 a month, or $39 on yearly billing. It includes 2,000 form answers a month, unlimited teammates, and your email campaigns and social posts. You can try it for 14 days, and there's no free plan afterward.
+The Growth plan costs $59 a month, or $47 on yearly billing. It includes 2,500 form answers a month, unlimited teammates, and your email campaigns and social posts. You can try Claritia for 14 days, and there's a Free plan afterward, with 100 answers a month for one person.
 
 Claritia isn't a research tool. It has no crosstabs, no significance tests and no panel of people to survey, so the cycling association in our example should use SurveyMonkey. For the showroom's lead form, you can see how [Claritia compares with Typeform](/compare/typeform).
 

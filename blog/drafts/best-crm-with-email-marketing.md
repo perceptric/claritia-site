@@ -312,11 +312,11 @@ That's the job we built [Claritia](/) for. You type what you want to happen, it 
 
 | Your CRM | What the connection does | Plan |
 |---|---|---|
-| [HubSpot](/integrations/hubspot) | Brings your contacts in, and sends new leads to HubSpot with their answers | Every plan, from $49 |
-| [Pipedrive](/integrations/pipedrive), [Zoho CRM](/integrations/zoho-crm), [Attio](/integrations/attio) | Sends new form answers to the CRM | Every plan, from $49 |
-| [Salesforce](/integrations/salesforce) | Leads, contacts and accounts in both directions | Scale, $399 |
+| [HubSpot](/integrations/hubspot) | Brings your contacts in, and sends new leads to HubSpot with their answers | Every paid plan, from $59 |
+| [Pipedrive](/integrations/pipedrive), [Zoho CRM](/integrations/zoho-crm), [Attio](/integrations/attio) | Sends new form answers to the CRM | Every paid plan, from $59 |
+| [Salesforce](/integrations/salesforce) | Leads, contacts and accounts in both directions | Scale, $499 |
 
-If the workshop were already happy in HubSpot Starter, it could stay there for $80, add Claritia for $49 and email all 2,500 people four times a month. That's $129 a month. HubSpot Professional does more than the two of them together, with lead scoring and far deeper reports. It also starts at $935 for a team of four.
+If the workshop were already happy in HubSpot Starter, it could stay there for $80, add Claritia for $59 and email all 2,500 people four times a month. That's $139 a month. HubSpot Professional does more than the two of them together, with lead scoring and far deeper reports. It also starts at $935 for a team of four.
 
 Don't buy Claritia if you have no CRM and need one. You'd still have to get the other half.
 

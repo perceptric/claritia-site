@@ -153,7 +153,7 @@ For some teams, the count shows something else: customers aren't asking many que
 
 ![A page for a tasting night, written from one sentence in Claritia, with a box to save a seat](/assets/blog/ui/ui-forms-landing-page.webp)
 
-The price is $39 a month on yearly billing. It includes five social accounts and 10,000 emails a month, and all three people can log in.
+The price is $47 a month on yearly billing. It includes five social accounts and 10,000 emails a month, and all three people can log in.
 
 It has clear limits for this shop. Claritia publishes to Instagram, Facebook, X and LinkedIn, so the shop's TikTok and Threads accounts aren't covered. Its inbox is for comments, so it doesn't replace what Sprout does with private messages and reviews. Our [Buffer comparison page](/compare/buffer) describes the other differences.
 

@@ -12,7 +12,7 @@ Nobody did anything wrong on purpose. The volunteer didn't know, because the not
 
 You can stop that sort of thing with a tool that holds each post until somebody who knows has looked at it. Most social media tools can do this. Unfortunately, most of them also expect you to be a marketing department of three, and some charge for every single person who logs in. A nonprofit has the opposite problem: very few accounts and a lot of people.
 
-So we've priced everything for that. Our example is that youth theater, which we made up. It has one paid coordinator, eight volunteers and four accounts: Facebook, Instagram, LinkedIn and X. The cheapest tool that covers all of it costs $24 a month. The dearest is $351, and it can't even hold a post for approval at that price. We read the prices on December 22, 2026.
+So we've priced everything for that. Our example is that youth theater, which we made up. It has one paid coordinator, eight volunteers and four accounts: Facebook, Instagram, LinkedIn and X. The cheapest tool that covers all of it costs $24 a month. The dearest is $351, and it can't even hold a post for approval at that price. We checked the prices on December 22, 2026, and Claritia's a week later.
 
 Claritia is ours. We don't have a nonprofit discount, and if you only need social posts you should choose Buffer. We're on the list for groups that email their supporters as well.
 
@@ -56,9 +56,9 @@ It also makes sense when it's all on one person's shoulders. A coordinator who c
 
 [Claritia](/solutions/nonprofits) is an AI marketing platform that plans and drafts a campaign from one line. It's our own product. Take auditions. The youth theater has to email the parents it knows, tell everybody else on social media, and give people a form to sign up with. That's the same information written three times, and when the date moves by a week, it's wrong in at least one of them.
 
-In Claritia the coordinator types it once. She gets the invitation, posts for Facebook, Instagram, LinkedIn and X, and the form. All eight volunteers can have their own login at no extra cost, and whatever they write waits for an owner to approve it.
+In Claritia the coordinator types it once. She gets the invitation, posts for Facebook, Instagram, LinkedIn and X, and the form. All eight volunteers can have their own login at no extra cost on a paid plan, and whatever they write waits for an owner to approve it.
 
-If you never email anybody, this is too much tool. Buffer costs half as much with its discount and does the posting well. We also don't publish to TikTok, YouTube or Pinterest, so if your teenagers have talked you into TikTok, look further down.
+If you never email anybody, this is too much tool. Buffer costs less than half as much with its discount and does the posting well. We also don't publish to TikTok, YouTube or Pinterest, so if your teenagers have talked you into TikTok, look further down.
 
 **Pros:**
 - Posts, emails and forms from the same line
@@ -71,7 +71,8 @@ If you never email anybody, this is too much tool. Buffer costs half as much wit
 - Too much if it's only posts you need
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, with 5 accounts and 10,000 emails
+- Free: $0, for 1 person with 1 account and 500 emails
+- Growth: $59/month, or $47 billed yearly, with 5 accounts and 10,000 emails
 - 14-day trial, no card
 
 ### 2. Meta Business Suite
@@ -242,7 +243,7 @@ The youth theater in every row: four accounts, nine people, everybody with a log
 | Meta Business Suite | Free, for two of the four accounts | Not mentioned |
 | Buffer Team | $24 | Yes |
 | Social Champ Growth | $36 | Yes |
-| Claritia Growth | $49 | Yes |
+| Claritia Growth | $59 | Yes |
 | Loomly Beyond | $166, without X | Yes |
 | Hootsuite Standard | $351, billed yearly | No, that's $1,431 on Advanced |
 | Publer | Depends on people, use its slider | On a paid plan, ask which |

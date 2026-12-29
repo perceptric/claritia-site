@@ -149,11 +149,11 @@ And don't automate apologies, bad news, or anything where the customer is alread
 
 ## What Does Marketing Automation Cost?
 
-For a small business it runs from nothing to about $50 a month, and it goes up as your list grows. We read these prices on December 22, 2026:
+For a small business it runs from nothing to about $60 a month, and it goes up as your list grows. We read these prices on December 22, 2026:
 
 - **Free:** [MailerLite](https://www.mailerlite.com/pricing) includes three automations for up to 250 people, and [Sender](https://www.sender.net/pricing/) has automation for up to 2,500, with its name at the bottom of your emails.
 - **$10 to $20 a month:** MailerLite's Comfort plan ($12 for 500 people), [Mailchimp](https://mailchimp.com/pricing/marketing/) Essentials ($13, up to four steps in each workflow) and [Brevo](https://www.brevo.com/pricing/) Standard ($18).
-- **About $50:** [Claritia](/pricing), which is ours, at $49 with forms and social posts included.
+- **About $60:** [Claritia](/pricing), which is ours, at $59 with forms and social posts included. Its Free plan has automation too, for up to 500 emails a month.
 - **Hundreds:** [HubSpot](https://www.hubspot.com/pricing/marketing) Professional is $890 a month plus $3,000 to get started. It's built for companies with a sales team, and you'll see it recommended in a lot of articles that don't mention that.
 
 The free plans are good enough to learn on. There's a fuller comparison, with what each plan stops you from doing, in [marketing automation for small business](/blog/marketing-automation-for-small-business).

@@ -27,7 +27,7 @@ This comparison covers those moments one by one: price, setup, limits, deliverab
 - SendGrid's Pro plan includes your own IP address. On Resend it costs $30 more, on the Scale plan.
 - For newsletters, Resend charges by contact with unlimited sends. SendGrid limits both contacts and emails.
 
-All prices were read on December 22, 2026.
+All prices were read on December 22, 2026, except Claritia's, which are from December 29.
 
 ## Resend vs SendGrid comparison
 
@@ -250,7 +250,7 @@ Resend and SendGrid are made for developers first. That works well until someone
 
 - **Your app** sends receipts and codes with one call
 - **Your marketer** runs [emails](/platform/email), posts and campaigns in the same brand
-- **Everyone** gets a login, at no extra charge
+- **Everyone** gets a login on a paid plan, at no extra charge
 
 The receipt your app sends and the newsletter your marketer writes then look like they come from the same company, and both appear in the same place:
 
@@ -264,7 +264,7 @@ Assistant: It went to 420 players. 189 opened it, which is 45 percent, and 38 cl
 You: Draft a reminder for next week. I'll read it before it goes.
 :::
 
-Growth costs $49 a month with 10,000 emails, and 50,000 comes to $89. That is more than an API alone, so it only makes sense if you use the rest. If you need email for your app and nothing else, choose Resend or SendGrid.
+Growth costs $59 a month with 10,000 emails, and for 50,000 you need Pro, at $199. That is about ten times what an API alone costs at that size, so it only makes sense if you use the rest. If you need email for your app and nothing else, choose Resend or SendGrid.
 
 ## FAQs about Resend vs SendGrid
 

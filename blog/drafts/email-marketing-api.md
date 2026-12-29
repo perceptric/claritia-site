@@ -10,7 +10,7 @@ date: 2027-05-28
 
 Then somebody unsubscribes. Where do you store that? Somebody else unsubscribes and still needs their receipt tonight. Marketing would like to see who clicked. Marketing would also like to change the headline, now, before the send. By Thursday you're building an email platform, and nobody has noticed yet, including you.
 
-An email marketing API is what you use to avoid that week. This guide compares seven, and for each one we've written down the part that matters most to a developer: what you'd still have to build. Prices and limits are from each company's own pages, read on December 22, 2026. Claritia is our product. It's first for teams where one person writes the emails and another writes the code. If the same person does both, Loops or Resend will probably suit you better, and we'll say why.
+An email marketing API is what you use to avoid that week. This guide compares seven, and for each one we've written down the part that matters most to a developer: what you'd still have to build. Prices and limits are from each company's own pages, read on December 22, 2026, and ours on December 29. Claritia is our product. It's first for teams where one person writes the emails and another writes the code. If the same person does both, Loops or Resend will probably suit you better, and we'll say why.
 
 ## What Is an Email Marketing API?
 
@@ -74,11 +74,13 @@ Campaigns are planned and approved inside Claritia, so you can't run a whole one
 - You can't run campaigns from code
 - Not made for app events
 - Poor value if receipts are all you send
+- At 50,000 emails, the dearest total we could work out
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- 50,000 emails: $89/month, with extra packs
-- 100,000 emails: $119/month, with an extra pack
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- 100,000 emails: $249/month, Pro with five extra packs
 
 ### 2. Resend
 
@@ -263,11 +265,11 @@ Here's one app with all seven. It helps choirs organize rehearsals. It sends 34,
 | Loops | One plan | $49 | Anyone |
 | Resend | $20 app, $40 marketing | $60 | You, or anyone if it's in the editor |
 | SendGrid | $19.95 app, $60 marketing | $79.95 | Anyone, in two products |
-| [Claritia](/pricing) | $49, plus $40 for 40,000 more | $89 | Anyone |
 | Customer.io | $27.50 emails, $75 active, $30 stored | $132.50 | Anyone, after some practice |
+| [Claritia](/pricing) | Pro, with 50,000 emails | $199 | Anyone |
 | Mailjet | Premium, at a bigger size | See their slider | Anyone |
 
-For this app we'd pick Loops. It does everything on the list, and it's $40 a month less than we are. If the choir app's marketer also ran the Instagram page and needed forms, that would change, because Claritia includes those and Loops would need two friends.
+For this app we'd pick Loops. It does everything on the list, and it's $150 a month less than we are. If the choir app's marketer also ran the Instagram page and needed forms, the gap would shrink, because Claritia includes those and Loops would need two friends. $150 a month is still a lot to pay for two friends.
 
 Be careful with the Customer.io row. It counts the 4,000 choir leaders. The singers get most of the reminders, and there are a lot more singers than choir leaders. Store all of them and the bill goes up with every alto.
 

@@ -21,7 +21,7 @@ This guide compares eight tools on logic, calculations, payments and what happen
 - Check each step against the plan you'd buy. Logic is common at $0, while emails to customers and approvals often need a paid plan.
 - [Fillout](https://www.fillout.com/), [Jotform](https://www.jotform.com/), [Paperform](https://paperform.co/) and [Cognito Forms](https://www.cognitoforms.com/) have workflows built in. [Tally](https://tally.so/) relies on other apps for that part.
 - For a live price, a deposit and a confirmation email, the lowest prices we found are Fillout at $15 a month and Tally at $24, billed yearly.
-- [Claritia](/), our own product, does the same three from $39 a month, and adds a series of emails and a link to your CRM.
+- [Claritia](/), our own product, does the same three from $47 a month, and adds a series of emails and a link to your CRM.
 
 We read these prices on December 22, 2026. The prices for Zoho Forms, and Formstack's monthly rates, are from November 2026.
 
@@ -133,7 +133,7 @@ The last column shows how much each tool does after submit:
 
 | Tool | Best for | Free plan | Paid from, billed yearly | Built-in workflow |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up emails | 14-day free trial, 250 submissions | $39 a month | Email workflows, CRM sync and Slack alerts |
+| [Claritia](/) | Forms that start follow-up emails | 100 submissions and 500 emails a month | $47 a month | Email workflows and Slack alerts, with CRM sync on paid plans |
 | [Fillout](https://www.fillout.com/) | The most workflow on a free plan | 1,000 responses a month | $15 a month | Fillout Workflows, on every plan |
 | [Jotform](https://www.jotform.com/) | Approvals and tasks across many forms | 5 forms and 100 submissions a month | $34 a month | Workflow builder with approvals, free |
 | [Paperform](https://paperform.co/) | Quotes, orders and payments | 30 submissions a month | $49 a month | Stepper workflows, on every plan |
@@ -171,14 +171,14 @@ The trial is enough to test the prices and the follow-up. The deposit and your o
 ### Key features
 
 - **Logic and math on every plan:** Show-if rules, page skips, calculations and formulas are included, even in the trial.
-- **Follow-up workflows:** Emails can wait, branch on an answer and continue. The trial covers 1,000 emails, and Growth covers 10,000 a month.
+- **Follow-up workflows:** Emails can wait, branch on an answer and continue. The trial covers 1,000 emails, Free covers 500 a month and Growth covers 10,000.
 - **Hidden fields:** Each answer can carry its UTM tags, which show the ad or post someone came from, along with the page and referrer.
-- **Integrations:** HubSpot, Pipedrive, [Google Sheets](/integrations/google-sheets), Slack, webhooks and CSV export are on every plan.
+- **Integrations:** [Google Sheets](/integrations/google-sheets), Slack, webhooks and CSV export are on every plan. HubSpot, Pipedrive and other CRMs are on every paid plan.
 
 ### Pros
 
 - **The form and the emails stay together:** When a menu changes, you update both in one place.
-- **Free teammates:** The chef, the office and the event staff can all have a login.
+- **Free teammates:** The chef, the office and the event staff can all have a login on a paid plan.
 
 ### Cons
 
@@ -189,14 +189,15 @@ The trial is enough to test the prices and the follow-up. The deposit and your o
 
 ### Pricing
 
-The first 14 days are free and need no card. They include 1,000 emails, 250 form submissions and 100 AI credits. After that, plans are priced by the emails you send:
+The first 14 days are free and need no card. They include 1,000 emails, 250 form submissions and 100 AI credits. After that you move to the Free plan, or pick a paid one priced by the emails you send:
 
-- **Growth, $49 a month ($39 billed yearly):** 10,000 emails, 2,000 submissions and 1,000 AI credits a month, plus e-signatures and Stripe payments.
-- **Pro, $149 a month ($119 billed yearly):** 50,000 emails, 10,000 submissions and 5,000 AI credits a month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
-- **Scale, $399 a month ($319 billed yearly):** 200,000 emails, 15,000 AI credits and unlimited submissions a month, plus Salesforce and your own domain for forms.
+- **Free, $0:** 500 emails, 100 submissions and 100 AI credits a month for one person, with unlimited forms and a Claritia badge on them.
+- **Growth, $59 a month ($47 billed yearly):** 10,000 emails, 2,500 submissions and 2,000 AI credits a month, plus e-signatures and Stripe payments.
+- **Pro, $199 a month ($159 billed yearly):** 50,000 emails, 10,000 submissions and 7,500 AI credits a month, plus partial answers, a custom tracking domain, inbox health and follow-ups from your own domain.
+- **Scale, $499 a month ($399 billed yearly):** 200,000 emails, 20,000 AI credits and unlimited submissions a month, plus Salesforce and your own domain for forms.
 - **Enterprise:** Custom volume and a named account manager.
 
-For a busy season, any paid plan can add 10,000 emails for $10 a month.
+For a busy season, you can add 10,000 emails for $15 on Growth, $10 on Pro or $7 on Scale.
 
 ## 2. Fillout
 
@@ -509,13 +510,13 @@ title: Live price, deposit and customer email, a month, billed yearly
 pick: Claritia Growth
 Fillout Starter: 15
 Tally Pro: 24
-Claritia Growth: 39
+Claritia Growth: 47
 Paperform Pro: 49
 :::
 
 The other four tools aren't in the chart because the pages we read didn't make clear which plan sends emails to customers.
 
-For one confirmation per order, Fillout Starter does the job at the lowest price. Claritia costs $24 a month more, and it's worth it if you also send reminders, a request for feedback and news about the next menu. Build the same order form in two of these tools before you decide. It takes about an afternoon and will show you which one you'd rather maintain.
+For one confirmation per order, Fillout Starter does the job at the lowest price. Claritia costs $32 a month more, and it's worth it if you also send reminders, a request for feedback and news about the next menu. Build the same order form in two of these tools before you decide. It takes about an afternoon and will show you which one you'd rather maintain.
 
 ## FAQs about no-code form builders
 

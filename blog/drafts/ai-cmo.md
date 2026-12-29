@@ -12,7 +12,7 @@ So when a website offers you an AI CMO for the price of a team lunch, of course 
 
 Some of it is real. A CMO, the chief marketing officer, spends a lot of the week on things software is now good at: reading about competitors, turning a goal into a plan, writing first drafts, putting numbers into a report. The rest of the job is deciding things. Who do we sell to? What do we stop doing? An AI will answer those too, straight away and with great confidence, and that's the part to be careful with.
 
-We read the pricing pages of six tools on December 22, 2026. Only one of them calls itself an AI CMO. The other five each do a piece of the job, and depending on which piece you're missing, one of those may suit you better. Claritia is ours and it's number 3, because two of these cover strategy and we don't.
+We read the pricing pages of six tools on December 22, 2026, and our own again on December 29. Only one of them calls itself an AI CMO. The other five each do a piece of the job, and depending on which piece you're missing, one of those may suit you better. Claritia is ours and it's number 3, because two of these cover strategy and we don't.
 
 ## What Is an AI CMO?
 
@@ -133,20 +133,21 @@ If you haven't worked out who you're for, we're the wrong first stop. Claritia w
 **Pros:**
 - Email, posts and a form in the same plan
 - Everything waits for your approval
-- $49 covers the whole team
+- $59 covers the whole team
 
 **Cons:**
 - Doesn't do strategy, ads or SEO
 - LinkedIn, Instagram, X and Facebook only, so no video channels
-- No free plan after the trial
+- The Free plan is for one person, with 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month
-- Pro: $149/month
-- Scale: $399/month
+- Free: $0, 1 person, 500 emails and 100 AI credits a month
+- Growth: $59/month
+- Pro: $199/month
+- Scale: $499/month
 - 14-day trial without a card
 
-**For Priya:** this fits, and she'd have $151 a month left over.
+**For Priya:** this fits, and she'd have $141 a month left over.
 
 ### 4. Blaze
 
@@ -246,7 +247,7 @@ Each price is the plan we'd start on, paid by the month.
 |---|---|---|---|
 | Okara | Strategy, search, X posts, ads | Not mentioned | $129 |
 | Averi | Articles | Not mentioned | $99 |
-| [Claritia](/) | Campaigns by email, social and form | Yes | $49 |
+| [Claritia](/) | Campaigns by email, social and form | Yes | $59 |
 | Blaze | Social posts | Not mentioned | $49 |
 | Writesonic | Reports on AI answers | Not mentioned | $99 |
 | Gemini | Research and thinking | Not mentioned | Free |
@@ -316,7 +317,7 @@ Okara, the one that uses the name, starts at $129 a month. The other tools here 
 
 ### Is there a free AI CMO?
 
-Not one that does the work for you. Gemini's free plan is good for planning. Blaze has a small free plan too, but it doesn't write posts for you. The rest have a trial, and Okara's costs $1.
+Not one that does much of the work for you. Gemini's free plan is good for planning. Blaze has a small free plan too, but it doesn't write posts for you. Claritia's Free plan does draft campaigns, for one person, with 100 AI credits and 500 emails a month, so it's enough for a small one. The rest have a trial, and Okara's costs $1.
 
 ### Is Claritia an AI CMO?
 

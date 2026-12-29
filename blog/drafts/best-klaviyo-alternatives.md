@@ -10,7 +10,7 @@ Three Christmases ago, a man named Dave bought one bottle of hot sauce for his b
 
 There are a lot of Daves. Klaviyo charges for every person it's able to email, and an address typed at checkout is enough. So the more you sell, the more you pay, even if you never write to most of those people. A store with 5,000 of them pays $100 a month. With 10,000 it's $150, and with 15,000 it jumps to $350.
 
-Klaviyo is still one of the best tools there is for an online store. Quite a few people reading this should keep it, and there's a section for you near the end. For the rest, we've compared eight others and priced them for the same small shop. All prices are from December 22, 2026. Claritia, the first one, is our own. It's for stores that sell in bursts, with a launch here and a holiday box there. If most of your money comes from automatic emails about carts, you'll want Omnisend instead.
+Klaviyo is still one of the best tools there is for an online store. Quite a few people reading this should keep it, and there's a section for you near the end. For the rest, we've compared eight others and priced them for the same small shop. All prices are from December 22, 2026 (ours on December 29). Claritia, the first one, is our own. It's for stores that sell in bursts, with a launch here and a holiday box there. If most of your money comes from automatic emails about carts, you'll want Omnisend instead.
 
 ## First, Do Something About Dave
 
@@ -74,19 +74,20 @@ Klaviyo knows more about your shoppers than we do. It predicts what someone will
 **Pros:**
 - Dave is free, and so is everyone else you don't write to
 - Emails, posts and forms for a launch in one go
-- Everyone who helps can log in
+- Everyone who helps can log in, on any paid plan
 
 **Cons:**
 - Cart reminders for Shopify stores only
 - No predictions and no product reviews
-- With under 2,000 people or so, Klaviyo costs less
+- With 2,500 people or fewer, Klaviyo costs about the same or less
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Every extra 10,000 emails: $10/month
-- Pro: $149/month, 50,000 emails
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Every extra 10,000 emails on Growth: $15/month, up to three times
+- Pro: $199/month, 50,000 emails
 
-**The hot sauce shop pays:** $59 a month, writing to its 3,200 subscribers once a week
+**The hot sauce shop pays:** $74 a month, writing to its 3,200 subscribers once a week
 
 ### 2. Omnisend
 
@@ -283,7 +284,7 @@ These are prices for a full list, where you write to everybody once a week, Dave
 | Tool | 5,000 people | 10,000 people |
 |---|---|---|
 | Klaviyo Email | $100 | $150 |
-| [Claritia](/) | $59 | $79 |
+| [Claritia](/) | $74 | $104 |
 | Omnisend Standard | $81 | $132 |
 | Shopify Messaging | $10 | $30 |
 | Privy | Ask them | Ask them |
@@ -292,11 +293,11 @@ These are prices for a full list, where you write to everybody once a week, Dave
 | Moosend Pro | $48 | $88 |
 | Flodesk Email | $46 | $46 |
 
-Shopify's price and ours go up when you write more. If you emailed 5,000 people twice a week, we'd be $79 and Shopify would be $30. Klaviyo would still be $100. So a store that writes all the time saves less by leaving.
+Shopify's price and ours go up when you write more. If you emailed 5,000 people twice a week, we'd be $104 and Shopify would be $30. Klaviyo would still be $100. So a store that writes all the time saves nothing by coming to us.
 
 ## Can You Use Two of These?
 
-Yes, and on Shopify it works nicely. Let Shopify send the checkout reminders for free, and use something else for launches and newsletters. With us, that's still $59 a month for 5,000 people, because Shopify's half costs nothing.
+Yes, and on Shopify it works nicely. Let Shopify send the checkout reminders for free, and use something else for launches and newsletters. With us, that's still $74 a month for 5,000 people, because Shopify's half costs nothing.
 
 There are two things to watch. Only switch on one checkout reminder, or people will get two emails about one bottle. And when somebody unsubscribes from one tool, the other one doesn't hear about it. Compare the two lists every week and put it in your calendar, because in most places, writing to people who've asked you to stop is against the law as well as rude.
 

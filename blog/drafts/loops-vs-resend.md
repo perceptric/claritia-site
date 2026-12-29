@@ -125,7 +125,7 @@ Loops and Resend both do email and nothing else in your marketing. When the dog-
 
 ![A launch in Claritia with drafts for an email, posts and a webinar](/assets/blog/ui/ui-app-campaign.webp)
 
-It costs more than the other two for email alone. Claritia charges by the email, so for 1,000 subscribers and 20,000 app emails it would be $69 a month, and for 5,000 subscribers and 50,000 app emails it would be $89. In the same two boxes of the table, the cheaper of Loops and Resend costs $20 and $49. Loops also does more with what people do inside your product.
+It costs more than the other two for email alone. Claritia charges by the email, so for 1,000 subscribers and 20,000 app emails it would be $89 a month, and for 5,000 subscribers and 50,000 app emails it would be $209. In the same two boxes of the table, the cheaper of Loops and Resend costs $20 and $49. Loops also does more with what people do inside your product.
 
 Claritia is worth considering when you already pay for a social media tool and a form builder and would like to replace them. Until you're in that position, choose Loops or Resend.
 

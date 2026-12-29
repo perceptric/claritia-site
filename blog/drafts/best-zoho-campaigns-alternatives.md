@@ -10,7 +10,7 @@ Ask who chose Zoho Campaigns at your company and you'll get a shrug. It came wit
 
 That makes this a strange list. You can't leave Zoho Campaigns to save money, because nearly everything costs more. You leave because of what happens around it. The customers live in a different app now, so every Friday somebody copies the new ones over. Or the newsletter is supposed to go out on the 1st, and it's the 9th.
 
-So we've done this one differently. For each of the seven tools, we took the price, subtracted what Zoho costs, and worked out how many minutes a month it has to save you before it's the cheaper one. We used $30 for an hour of your time. You may be worth more. The prices are from December 22, 2026, and the first tool, Claritia, is our own. It's one of the harder ones to justify on this test, and we think it still passes for some of you.
+So we've done this one differently. For each of the seven tools, we took the price, subtracted what Zoho costs, and worked out how many minutes a month it has to save you before it's the cheaper one. We used $30 for an hour of your time. You may be worth more. The prices are from December 22, 2026 (ours from December 29), and the first tool, Claritia, is our own. It's one of the harder ones to justify on this test, and we think it still passes for some of you.
 
 ## What Is Zoho Campaigns Costing You?
 
@@ -30,7 +30,7 @@ And if the week goes by and the page is empty, there's your answer. Stay with Zo
 
 | What eats your time | Start with | It has to save you |
 |---|---|---|
-| Writing it all, and never getting to it | [Claritia](#1-claritia) | 64 minutes a month |
+| Writing it all, and never getting to it | [Claritia](#1-claritia) | 84 minutes a month |
 | Wrestling with the tool itself | [MailerLite](#2-mailerlite) | 32 minutes |
 | Two customer lists that never match | [HubSpot](#3-hubspot) | Depends on seats |
 | Sending different things to different people by hand | [ActiveCampaign](#4-activecampaign) | 44 minutes |
@@ -50,24 +50,25 @@ The dog daycare is empty in the second half of January. The owner knows it'll ha
 
 It also gets along with other people's software. New leads from its forms can go into Pipedrive, Attio, HubSpot, monday CRM or [Zoho CRM](/integrations/zoho-crm), so if you like Zoho's CRM and just don't like the email part, you can keep half.
 
-It costs $32 a month more than you're paying now. If you write one newsletter a month and enjoy it, we won't save you 64 minutes. If you write a newsletter, six posts and a form, we should.
+It costs $42 a month more than you're paying now. If you write one newsletter a month and enjoy it, we won't save you 84 minutes. If you write a newsletter, six posts and a form, we should.
 
 **Pros:**
 - The first draft of everything is done for you
 - Works next to the CRM you have
-- No limit on teammates or contacts
+- No limit on contacts, or on teammates on paid plans
 
 **Cons:**
-- Nearly three times what Zoho Standard costs at this size
+- About three and a half times what Zoho Standard costs at this size
 - We count emails, and Zoho doesn't
 - No contact scoring, no CRM of its own
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails, unlimited teammates
-- Pro: $149/month, 50,000 emails
-- Extra emails: from $10/month
+- Free: $0, 500 emails, one person
+- Growth: $59/month, 10,000 emails, unlimited teammates
+- Pro: $199/month, 50,000 emails
+- Extra emails: $15/month for 10,000 on Growth
 
-**It has to save you:** 64 minutes a month
+**It has to save you:** 84 minutes a month
 
 ### 2. MailerLite
 
@@ -244,7 +245,7 @@ It's a tool for one person, though. The plan has one seat. If the daycare has so
 | Tool | 1,000 contacts | 2,500 | 5,000 | Who can log in |
 |---|---|---|---|---|
 | [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $7 | $17 | $31 | 10 people |
-| [Claritia Growth](/) | $49 | $49 | $59 | Everyone |
+| [Claritia Growth](/) | $59 | $59 | $74 | Everyone |
 | MailerLite Comfort | $19 | $33 | $49 | 3 people |
 | HubSpot Starter | $20 a seat | Ask them | Ask them | Whoever you pay for |
 | ActiveCampaign Starter, billed yearly | $15 | $39 | $79 | 1 person |
@@ -277,7 +278,7 @@ If the tool annoys you, MailerLite. If it's the copying, find out which tool con
 
 And do the week with the notepad. It's the only part of this that's about you.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and see if it earns its 64 minutes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and see if it earns its 84 minutes.
 
 ## FAQ
 
@@ -291,7 +292,7 @@ Not much. EmailOctopus Pro is $44.50 at 10,000 contacts and Zoho Standard is $49
 
 ### Can I keep Zoho CRM and use another email tool?
 
-Yes, and it's a good way to do it. Check that the new tool connects to Zoho CRM, and ask which way the information goes. Claritia sends new leads from its forms to Zoho CRM.
+Yes, and it's a good way to do it. Check that the new tool connects to Zoho CRM, and ask which way the information goes. Claritia sends new leads from its forms to Zoho CRM on its paid plans.
 
 ### Is Zoho Campaigns hard to use?
 

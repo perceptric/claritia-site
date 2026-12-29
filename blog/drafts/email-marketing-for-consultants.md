@@ -268,7 +268,7 @@ You'd ask for it in a line, something like "make a download page for my Unpaid I
 
 It'll also turn your eight questions into eight [LinkedIn posts](/platform/social), which is two months of Tuesdays.
 
-It's $49 a month after a 14-day trial. A few things to know: it doesn't book meetings, so you'd paste in the link from whatever calendar you use. Your letter goes out from your own domain on that plan, but the five emails that follow the form only do from Pro, at $149. Changing the wording and the waits on those starts with Growth, so in the trial you're looking at drafts. New sign-ups can go into [HubSpot](/integrations/hubspot) or a spreadsheet.
+There's a 14-day trial, then a Free plan with 500 emails and 100 form answers a month, and Growth is $59 a month. A few things to know: it doesn't book meetings, so you'd paste in the link from whatever calendar you use. Your letter goes out from your own domain on any plan, but the five emails that follow the form only do from Pro, at $199. Changing the wording and the waits on those starts with Growth, so the Free plan won't do for this series. New sign-ups can go into a spreadsheet, or into [HubSpot](/integrations/hubspot) from Growth.
 
 If you've got a small list and this is all you want, you may not have to pay anyone. [MailerLite](https://www.mailerlite.com/pricing) is free up to 250 people. Its free automations stop at five steps, as of December 22, 2026, so you'd have to trim the series. Keep emails 1, 4 and 5.
 

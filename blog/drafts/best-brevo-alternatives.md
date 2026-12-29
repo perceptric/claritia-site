@@ -10,7 +10,7 @@ Somewhere in your office there's a sticky note with the Brevo password on it. Ev
 
 It isn't that you're cheap. Brevo's Standard plan starts at $18 a month and has room for three people at most. The next plan has ten seats and starts at $499. So a team of four shares a password, and Brevo stays the bargain it always was.
 
-This list is for that team of four. We looked at eight tools that let more people in without charging you like a large company, and we priced each one for the same small museum. The prices come from each company's website on December 22, 2026. The first tool, Claritia, is made by us. It fits teams that also have to feed Instagram and put up a sign-up page. If all you do is send a newsletter, there are cheaper ones further down and we'll point at them.
+This list is for that team of four. We looked at eight tools that let more people in without charging you like a large company, and we priced each one for the same small museum. The prices come from each company's website on December 22, 2026, and ours from December 29. The first tool, Claritia, is made by us. It fits teams that also have to feed Instagram and put up a sign-up page. If all you do is send a newsletter, there are cheaper ones further down and we'll point at them.
 
 ## Do You Need to Leave Brevo?
 
@@ -62,25 +62,26 @@ About that museum. It's a history museum in a small town, and we made it up. It 
 
 With Claritia she'd type "Fill the opening night of our railway exhibition" and get the whole thing back as drafts, with dates. The volunteer swaps in better photos. The front desk notices that the museum closes at five, not six. Everybody has their own login, and you can see who's doing what. When it's right, an owner approves it. Until then it stays where it is.
 
-You'd still be paying the Brevo way, by the emails you send, and contacts cost nothing to keep. It starts higher, at $49. And it has no live chat, no push messages and no built-in texts. You can send texts through your own Twilio account, which takes some setting up.
+You'd still be paying the Brevo way, by the emails you send, and contacts cost nothing to keep. The paid plans start higher, at $59. And it has no live chat, no push messages and no built-in texts. You can send texts through your own Twilio account, which takes some setting up.
 
 **Pros:**
-- As many teammates as you like
+- As many teammates as you like on every paid plan
 - Emails, posts and the sign-up page get planned together
 - Storing contacts is free
 
 **Cons:**
-- The first plan costs more than Brevo's first two together
+- The first paid plan costs more than Brevo's first two together
 - No live chat and no sales tool
-- No free plan, just a 14-day trial
+- The Free plan is for one person and 500 emails a month
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Scale: $399/month, 200,000 emails
-- Extra emails: from $10/month for 10,000
+- Free: $0, 500 emails
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Scale: $499/month, 200,000 emails
+- Extra emails: $15/month for 10,000 on Growth, less on bigger plans
 
-**The museum's bill:** $59 a month, which is Growth and one extra pack
+**The museum's bill:** $74 a month, which is Growth and one extra pack
 
 ### 2. Zoho Campaigns
 
@@ -282,7 +283,7 @@ The same museum in each row: 7,500 people, two emails a month, four people who n
 | Tool | Monthly bill | Logins on that plan | Pays by |
 |---|---|---|---|
 | Brevo Professional | From $499 | 10 | Emails sent |
-| [Claritia](/) | $59 | Unlimited | Emails sent |
+| [Claritia](/) | $74 | Unlimited | Emails sent |
 | Zoho Campaigns Standard | Up to $49 | 10 | Contacts |
 | Mailjet Premium | About $29 | Not shown | Emails sent |
 | EmailOctopus Pro | $38 | Unlimited | Contacts |

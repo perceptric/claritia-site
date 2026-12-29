@@ -162,7 +162,7 @@ If he stays quiet for three days, a second one can follow.
 
 ![A form in Claritia with switches to add the lead to HubSpot, post in Slack and send a file by email](/assets/blog/ui/ui-app-forms.webp)
 
-[HubSpot](/integrations/hubspot) is on every plan and in the free trial. Growth is $49 a month, or $39 billed yearly, with 2,000 form answers a month, and it's the plan where you can write follow-ups in your own words. Two things it doesn't do: it won't open deals in HubSpot, and it doesn't have a booking calendar. If every submission has to become a deal, stay with Jotform.
+[HubSpot](/integrations/hubspot) is on every paid plan and in the free trial. Growth is $59 a month, or $47 billed yearly, with 2,500 form answers a month, and it's the plan where you can write follow-ups in your own words. Two things it doesn't do: it won't open deals in HubSpot, and it doesn't have a booking calendar. If every submission has to become a deal, stay with Jotform.
 
 ## Conclusion
 

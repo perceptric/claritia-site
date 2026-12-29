@@ -12,7 +12,7 @@ The next one holds seven, and it costs $199 where you were paying $99. Nothing e
 
 That's the thing about Sendible. It's a solid tool for agencies, and it's generous with logins, but it sells room for clients in blocks of 1, 3, 7, 15 and 50. If you're sitting in the middle of a block, it's good value. If you've just stepped over the edge of one, it feels like a fine.
 
-We priced seven alternatives at four sizes of agency, so you can see what the next client will cost you too. The numbers are from December 22, 2026, and they're for paying monthly. We also worked out when it isn't worth moving at all, which is more often than you'd think. One of the seven is ours. Claritia comes first for agencies who write their clients' emails, and if you only do social, it's one of the worst deals on the page. We'll show you why.
+We priced seven alternatives at four sizes of agency, so you can see what the next client will cost you too. The numbers are from December 22, 2026, ours from December 29, and they're for paying monthly. We also worked out when it isn't worth moving at all, which is more often than you'd think. One of the seven is ours. Claritia comes first for agencies who write their clients' emails, and if you only do social, it's one of the worst deals on the page. We'll show you why.
 
 ## Before Anything Else, Ask for One More
 
@@ -31,7 +31,7 @@ Our agency has four people. Its clients are an optician, a wine bar, a dog train
 | Social Champ | $59 | $149 | $155 | $203 |
 | ContentStudio | $139 | $139 | Ask | Ask |
 | Vista Social | $449 | $449 | $449 | $449 |
-| Claritia | $147 | $245 | $392 | $588 |
+| Claritia | $177 | $295 | $472 | $708 |
 
 X isn't in there, because only two of them charge for it separately. Metricool adds $10 a month for each client on X and Vista Social adds $29.
 
@@ -61,7 +61,7 @@ Read it along the row and not down the column. At three clients, Sendible is fin
 
 The wine bar has a tasting in May. If you do that in Sendible, you'll plan the posts, then log in to whatever the wine bar uses for email, then hunt for the form from last year. In Claritia you type "fill 30 seats at our May tasting" and get drafts of all of it in the wine bar's own voice. The owner approves it and it goes out. When someone fills in the form, the follow-up goes out by itself too, and a table of twelve can get a different reply from a table for two.
 
-Now look at our row in that table. It's the only one that climbs with every single client, because each one needs a workspace and a plan of their own. If $49 replaces the client's email tool, that can be a fair trade. If all you do for the dog trainer is three posts a week, it's silly, and you should be reading about Metricool.
+Now look at our row in that table. It's the only one that climbs with every single client, because each one needs a workspace and a plan of their own. If $59 replaces the client's email tool, that can be a fair trade. If all you do for the dog trainer is three posts a week, it's silly, and you should be reading about Metricool.
 
 We've written more about selling the two together in our guide to [email marketing for agencies](/blog/email-marketing-for-agencies).
 
@@ -71,15 +71,15 @@ We've written more about selling the two together in our guide to [email marketi
 - Unlimited people
 
 **Cons:**
-- $49 more for every client you win
+- $59 more for every client you win
 - No reports with your logo
 - No TikTok, Google profiles or private messages
 
 **[Pricing](/pricing) (per client):**
-- Growth: $49/month, or $39 billed yearly, 5 accounts
+- Growth: $59/month, or $47 billed yearly, 5 accounts
 - There's no agency discount listed. Ask us at hello@tryclaritia.com
 
-**At five clients:** $245 a month
+**At five clients:** $295 a month
 
 ### 2. SocialPilot
 
@@ -265,7 +265,7 @@ They'll never see the software bill. They'll see how they approve a post, and wh
 | Social Champ | $59 | $149 | Yes |
 | ContentStudio | $139 | $69 | Yes |
 | Vista Social | $199 | Ask | Yes |
-| Claritia | $49 a client | Not offered | No |
+| Claritia | $59 a client | Not offered | No |
 
 Pinterest is the quiet one in that table. Sendible doesn't list it. If you've got a client in weddings or interiors, that might decide it for you before the price does.
 

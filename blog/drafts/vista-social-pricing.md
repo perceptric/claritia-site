@@ -160,17 +160,17 @@ If you only schedule posts, it's harder to justify. You'd pay for an inbox and a
 
 ## Claritia vs Vista Social pricing
 
-[Claritia](/) is our agentic marketing platform for email, social posts, forms and campaigns, so read this comparison with that in mind. X is one of its four standard networks and doesn't cost extra, and the number of people is unlimited. This means that the two things that raise a Vista Social bill for a small team have no effect on ours. What raises it is the number of accounts, brands and emails.
+[Claritia](/) is our agentic marketing platform for email, social posts, forms and campaigns, so read this comparison with that in mind. X is one of its four standard networks and doesn't cost extra, and the number of people is unlimited on paid plans. This means that the two things that raise a Vista Social bill for a small team have no effect on ours. What raises it is the number of accounts, brands and emails.
 
 These are the three teams again, at yearly rates:
 
 | Team | Vista Social | Vista Social without X | Claritia |
 |---|---|---|---|
-| 1 person, 4 accounts | $109 | $80 | $39 |
-| 3 people, 8 accounts | $218 | $160 | $119 |
-| 3 people, 25 accounts, 6 clients | $334 | $160 | $234 |
+| 1 person, 4 accounts | $109 | $80 | $47 |
+| 3 people, 8 accounts | $218 | $160 | $159 |
+| 3 people, 25 accounts, 6 clients | $334 | $160 | $282 |
 
-For the first two teams, Claritia costs less with or without X. The agency's answer depends on X. Each client needs their own Claritia plan, so six clients on Growth come to $234. That's less than Vista Social with six X profiles, and more than Vista Social without them.
+For the first two teams, Claritia costs less with or without X, although for the second team without X the difference is only $1. The agency's answer depends on X. Each client needs their own Claritia plan, so six clients on Growth come to $282. That's less than Vista Social with six X profiles, and more than Vista Social without them.
 
 Price is the smaller part of this decision, though, because the two products do different work. Claritia writes a post for each network from one idea, and it adds email, forms and campaigns. Comments from the four networks arrive in one inbox:
 

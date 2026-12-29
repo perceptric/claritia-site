@@ -283,7 +283,7 @@ If you aren't sure about a sentence, ask what somebody learns from it. If it's n
 
 ## Which Tools Can Send Abandoned Cart Emails?
 
-It has to be a tool that's connected to your checkout. A normal newsletter tool can write a lovely email, and it has no idea that anybody left. We read these prices on December 22, 2026.
+It has to be a tool that's connected to your checkout. A normal newsletter tool can write a lovely email, and it has no idea that anybody left. We read these prices on December 22, 2026, and ours on December 29.
 
 | Tool | What you get | Price |
 |---|---|---|
@@ -291,7 +291,7 @@ It has to be a tool that's connected to your checkout. A normal newsletter tool 
 | [Klaviyo](https://www.klaviyo.com/pricing) | Detailed cart series, and texts | Free for 250 people and 500 emails a month, then from $20 |
 | [Omnisend](https://www.omnisend.com/pricing/) | A ready-made cart series | Free for 250 people and 500 emails a month, then from $16 |
 | [GetResponse](https://www.getresponse.com/pricing) | Cart emails from the Marketer plan up | $59 a month at 1,000 people |
-| [Claritia](/pricing) | A workflow for unfinished Shopify checkouts | $49 a month with 10,000 emails |
+| [Claritia](/pricing) | A workflow for unfinished Shopify checkouts | Free for 500 emails a month, then $59 with 10,000 |
 
 **If you're on Shopify, start with the free one.** These emails don't cost anything there, and they don't use up the 10,000 other emails Shopify includes each month. Paste in number 1, turn it on, and see what comes back over a few weeks. A small shop may never need more.
 
@@ -301,7 +301,7 @@ One thing to know about Klaviyo. It charges for [everybody it can email](https:/
 
 ## Send Them With Claritia
 
-[Claritia](/solutions/ecommerce) is ours, and cart emails are one of the things it does. If your shop is on [Shopify](/integrations/shopify), a series can start when somebody begins a checkout and hasn't finished it an hour later. You tell it what you want, for example "remind them with the shipping cost, then answer the size question the next day," and it writes the emails in your brand's look and tone. You go through them, change things, and approve them. It works in the free trial as well.
+[Claritia](/solutions/ecommerce) is ours, and cart emails are one of the things it does. If your shop is on [Shopify](/integrations/shopify), a series can start when somebody begins a checkout and hasn't finished it an hour later. You tell it what you want, for example "remind them with the shipping cost, then answer the size question the next day," and it writes the emails in your brand's look and tone. You go through them, change things, and approve them. It works on the Free plan and in the free trial as well.
 
 It's only for Shopify, though, and it only knows about people who started the checkout and typed in an email address. Putting something in the cart or looking at a page doesn't start anything. Texts need your own Twilio account.
 

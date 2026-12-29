@@ -177,13 +177,13 @@ It becomes less attractive as you add brands, since each one raises the bill. If
 
 | Team, yearly rates | Zoho Social | Claritia |
 |---|---|---|
-| 1 person, 4 accounts | $10 | $39 |
-| 3 people, 1 brand, 5 accounts | $40 | $39 |
-| 6 people, 1 brand, 5 accounts | $70 | $39 |
-| 3 people, 1 brand, 8 accounts | $40 | $119 |
-| 3 people, 6 brands, 25 accounts | $137.50 | $234, one plan for each brand |
+| 1 person, 4 accounts | $10 | $47 |
+| 3 people, 1 brand, 5 accounts | $40 | $47 |
+| 6 people, 1 brand, 5 accounts | $70 | $47 |
+| 3 people, 1 brand, 8 accounts | $40 | $159 |
+| 3 people, 6 brands, 25 accounts | $137.50 | $282, one plan for each brand |
 
-The two tools charge for different things. Zoho charges for people, so a larger team costs more, and Claritia doesn't. Claritia has a limit on social accounts, so a business with more than five needs a bigger plan, and Zoho gives you 14 or more. That is why Claritia costs less in the third row and about three times as much in the fourth.
+The two tools charge for different things. Zoho charges for people, so a larger team costs more, and Claritia doesn't. Claritia has a limit on social accounts, so a business with more than five needs a bigger plan, and Zoho gives you 14 or more. That is why Claritia costs less in the third row and about four times as much in the fourth.
 
 There's one common case in which Claritia is the better deal: a small business with several people, up to five accounts and an email list. Zoho Social doesn't send newsletters, so you'd add [Zoho Campaigns](/blog/zoho-campaigns-pricing) for that. Take three people who write once a week to 2,500 subscribers:
 
@@ -192,11 +192,11 @@ title: Posts and a weekly newsletter for 2,500 people
 columns: What you need | With Zoho | With Claritia
 Social posts for three people | $40, Zoho Social Premium | Included in Growth
 Email to 2,500 people | $12.75, Zoho Campaigns Standard | Included, up to 10,000 emails
-Total a month, billed yearly | $52.75 | +$39
+Total a month, billed yearly | $52.75 | +$47
 pop: mail | Four emails to 2,500 people | 10,000 emails a month
 :::
 
-The difference is $13.75 a month, which is too small to decide the question alone. Choose by the way you prefer to work. With Zoho, you get two tools, and each does more in its own area than ours does. In Claritia, you describe a campaign once, and it drafts the posts, the emails and the form together for you to approve. Afterward you can see which of them brought in the sign-ups:
+The difference is $5.75 a month, which is too small to decide the question alone. Choose by the way you prefer to work. With Zoho, you get two tools, and each does more in its own area than ours does. In Claritia, you describe a campaign once, and it drafts the posts, the emails and the form together for you to approve. Afterward you can see which of them brought in the sign-ups:
 
 ![Sign-ups from one Claritia campaign, split between two emails, an Instagram post and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
 

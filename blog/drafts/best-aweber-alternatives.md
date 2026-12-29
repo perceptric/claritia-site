@@ -12,7 +12,7 @@ That's how it usually starts. AWeber's Lite plan stops at three automations, thr
 
 You could switch. You could also pay for Plus, stay exactly where you are, and be done by lunchtime. A page about AWeber alternatives isn't supposed to say that, but for a lot of people it's the right answer, so we'll go through it first.
 
-After that come the 8 alternatives, each with the limit it fixes and the reason you might regret it. We read the prices on December 22, 2026. One of the eight is ours, Claritia. It costs more than most of the others, so it's only worth it if you want help with the work as well as more room.
+After that come the 8 alternatives, each with the limit it fixes and the reason you might regret it. We read the prices on December 22, 2026, and our own on December 29. One of the eight is ours, Claritia. It costs more than most of the others, so it's only worth it if you want help with the work as well as more room.
 
 ## Which Limit Did You Hit?
 
@@ -82,17 +82,18 @@ Don't take it for a newsletter alone. Nearly everything else on this page does t
 
 **Pros:**
 - Writes the emails, the posts and the form, and you approve them
-- No limit on contacts, and everyone can log in
+- No limit on contacts, and everyone can log in on a paid plan
 - [Email](/platform/email), social and landing pages on every plan
 
 **Cons:**
-- $49 is more than Lite costs up to 2,500 people
+- Costs more than Lite at 1,000, 2,500 and 5,000 people
 - No phone support
-- No free plan after the 14-day trial
+- The free plan is small: 500 emails a month and one login
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails, which is one a week to 2,500 people
-- Extra emails: from $10 for 10,000
+- Free: 500 emails a month, 1 person
+- Growth: $59/month, 10,000 emails, which is one a week to 2,500 people
+- Extra emails: $15 for 10,000 on Growth
 
 ### 2. MailerLite
 
@@ -272,7 +273,7 @@ The first paid plan of each, or $0 where a free plan covers that many people:
 |---|---|---|---|
 | [AWeber Lite](https://www.aweber.com/pricing.htm) | $25 | $35 | $60 |
 | AWeber Plus | $45 | $55 | $90 |
-| [Claritia](/pricing), four emails a month | $49 | $49 | $59 |
+| [Claritia](/pricing), four emails a month | $59 | $59 | $74 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $19 | $33 | $49 |
 | [EmailOctopus Pro](https://emailoctopus.com/pricing) | $13.50 | $20 | $31.50 |
 | [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $7 | $17 | $31 |

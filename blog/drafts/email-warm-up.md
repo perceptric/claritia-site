@@ -193,7 +193,7 @@ Then keep a routine. A domain that goes quiet for months cools down again. And b
 
 The map shop's schedule fits inside that on every day. The fossil shop's doesn't. Its fourth day is already 650. With Claritia's limits, it could send 3,500 in the first week, 7,000 in the second and 14,000 in the third, if it sent every day, and it would finish the first newsletter on day 25 instead of day 19. If you have a large list and a fixed date, plan for that.
 
-You can also pick "opened in the last 30 days" as a ready-made group. On the Pro plan, at $149 a month, you see bounces and complaints for each mailbox provider as well. The limit only controls how much you send. Who gets it first is up to you, and you can describe the group in a sentence.
+You can also pick "opened in the last 30 days" as a ready-made group. On the Pro plan, at $199 a month, you see bounces and complaints for each mailbox provider as well. The limit only controls how much you send. Who gets it first is up to you, and you can describe the group in a sentence.
 
 ![A group in Claritia made from one sentence, showing people who bought twice but not in the last 90 days](/assets/blog/ui/ui-email-segment.webp)
 

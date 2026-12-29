@@ -12,7 +12,7 @@ Teams usually start looking around when they need lead routing or a form in fron
 
 This guide is for small teams picking a replacement this week. Two questions matter most. How does the tool send each booking to the right person? And what will a team of five pay once the features you need are switched on?
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put a form in front of the calendar, with booking inside forms on the free plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put a form in front of the calendar, with unlimited forms on the Free plan.
 
 Below, we compare 9 Calendly alternatives on free plans, team booking, routing and price, with each one's strengths and limits.
 
@@ -51,7 +51,7 @@ Most of these tools handle a single booking link well. These five checks set the
 
 | Tool | Best for | Free plan | Paid from | Team routing |
 |---|---|---|---|---|
-| [Claritia](/) | Small teams that book leads from forms | Yes, 1 calendar and 1 meeting type | $12 a seat a month billed yearly | Route by any answer on Pro |
+| [Claritia](/) | Small teams that book leads from forms | Yes, 1 person and 100 form answers a month | $47 a month billed yearly, any number of people | Route by any answer |
 | [Cal.com](https://cal.com/) | Teams that want code they can host | Yes, 1 user | $12 a user a month, billed yearly | Routing forms on Teams |
 | [SavvyCal](https://savvycal.com/) | Outside calls where the booking feel matters | No booking on free | $10 a user a month billed yearly | Round robin on Basic |
 | [OnceHub](https://www.oncehub.com/) | Qualifying leads with forms and chat | Yes, 1 user | $10 a seat a month billed yearly | Routing forms on Route |
@@ -69,22 +69,22 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 [![Claritia homepage](/assets/blog/tools/claritia.webp)](/)
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep your Calendly links live on Starter while you move your pages over.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and keep your Calendly links live while you move your pages over.
 
 ### Key features
 
-- **Booking inside forms:** On the free plan, shown in the visitor's own time zone and language.
-- **Routing by answer:** On Pro, route by any answer to a meeting and a person.
-- **Round robin:** Weights and priority on Pro.
+- **Booking inside forms:** Shown in the visitor's own time zone and language.
+- **Routing by answer:** Route by any answer to a meeting and a person.
+- **Round robin:** Weights and priority.
 - **AI form builder:** Tia writes a form from a plain sentence.
-- **Calendly import:** Starter takes in answers and bookings from Calendly, so both tools run side by side while you swap the links on your site. See [Claritia and Calendly](/integrations/calendly).
+- **Calendly import:** Claritia takes in answers and bookings from Calendly, so both tools run side by side while you swap the links on your site. See [Claritia and Calendly](/integrations/calendly).
 
 ![A Claritia form that asks for team size and ends on a time picker](/assets/blog/ui/ui-forms-preview.webp)
 
 ### Pros
 
 - **Form and booking in one step:** The visitor answers and books on the same page.
-- **Seats only for people who meet:** Teammates who build forms or read answers are free.
+- **One price for the team:** Teammates are free and unlimited on every paid plan.
 - **Switch in steps:** Old Calendly links can stay live while you move pages over one at a time.
 
 ### Cons
@@ -95,12 +95,12 @@ It builds forms from a sentence or one of 1,000 templates, opens the right perso
 
 ### Pricing
 
-You can start on the free plan with no card. Paid plans are priced per seat, and a seat is a teammate people can book a meeting with.
+You can start on the free plan with no card. Paid plans have one flat price, with unlimited teammates.
 
-- **Free:** $0 for 1 seat, with 1 meeting type on 1 calendar.
-- **Starter:** $15 a seat a month ($12 billed yearly). Adds booking pages for each person and the team, and takes in bookings from Calendly.
-- **Pro:** $39 a seat a month ($31 billed yearly). Adds routing by any answer and round robin with weights and priority.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds owner first, double round robin and Salesforce.
+- **Free:** $0 for 1 person, with unlimited forms, 100 form answers and 500 emails a month.
+- **Growth:** $59 a month ($47 billed yearly). 2,500 form answers and 10,000 emails, plus payments and CRM sync.
+- **Pro:** $199 a month ($159 billed yearly). 10,000 form answers and 50,000 emails.
+- **Scale:** $499 a month ($399 billed yearly). Unlimited form answers, 200,000 emails and Salesforce.
 
 ## 2. Cal.com
 
@@ -359,7 +359,7 @@ It sends confirmations, reminders, and follow-ups by email and SMS, triggers web
 - If your leads come from a website form and you want the answers to pick the meeting and the person, pick [Claritia](/).
 - If you want to host your scheduler yourself or build on its code, pick [Cal.com](https://cal.com/).
 - If most of your calls are with outside clients and the booking feel matters most, pick [SavvyCal](https://savvycal.com/).
-- If your sales team lives in HubSpot, start with [HubSpot Meetings](https://www.hubspot.com/products/sales/schedule-meeting), or connect [Claritia](/) to HubSpot on Starter.
+- If your sales team lives in HubSpot, start with [HubSpot Meetings](https://www.hubspot.com/products/sales/schedule-meeting), or connect [Claritia](/) to HubSpot on any paid plan.
 - If you would rather pay once and be done, pick [TidyCal](https://tidycal.com/).
 
 ## FAQs about Calendly alternatives
@@ -370,23 +370,23 @@ Calendly's main competitors for small teams are Cal.com, SavvyCal, OnceHub, Zcal
 
 ### What is the best free alternative to Calendly?
 
-For one person, Zcal and Cal.com both give more on free than Calendly's single event type. If you also need a form in front of the calendar, Claritia's free plan has unlimited forms with booking inside them.
+For one person, Zcal and Cal.com both give more on free than Calendly's single event type. If you also need a form in front of the calendar, Claritia's Free plan has unlimited forms and takes 100 answers a month.
 
 ### Which Calendly alternative has lead routing?
 
-Claritia routes by any form answer on Pro. OnceHub routes on its Route plan. Cal.com includes routing forms on Teams.
+Claritia routes by any form answer. OnceHub routes on its Route plan. Cal.com includes routing forms on Teams.
 
 ### Can you switch from Calendly to Claritia in steps?
 
-Yes. Claritia's Starter plan takes in bookings from Calendly, so you can keep old links live while you move pages over one at a time.
+Yes. Claritia takes in bookings from Calendly, so you can keep old links live while you move pages over one at a time.
 
 ### Which Calendly alternative costs the least for a team?
 
-On list price, Zoho Bookings Basic is $6 a user a month billed yearly. Claritia only charges for people others book with, so a team where most members build forms or read answers pays for fewer seats.
+On list price, Zoho Bookings Basic is $6 a user a month billed yearly. Claritia's Growth plan is $47 a month billed yearly for any number of people, so it costs more for a small team and less from eight people up.
 
 ### Do Calendly alternatives work with Google Calendar and Outlook?
 
-Claritia's free plan includes both Google Calendar and Outlook. Most tools on this list support both as well. Check each tool's page for its exact calendar list.
+Most tools on this list support both Google Calendar and Outlook. Check each tool's page for its exact calendar list.
 
 ## Get started with Claritia
 

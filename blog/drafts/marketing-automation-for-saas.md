@@ -194,14 +194,14 @@ Once the trial works, there are three short ones worth having. They're easier, b
 
 ## Which Tool Should You Use?
 
-All four of these can run the trial above. What you need besides trial emails is what decides it. We read the prices on December 22, 2026.
+All four of these can run the trial above. What you need besides trial emails is what decides it. The prices are from December 22, 2026, and ours is from December 29.
 
 | Tool | Pick it if | Price a month |
 |---|---|---|
 | [Loops](https://loops.so/pricing) | You want product, marketing and receipt emails and nothing more | Free up to 1,000 contacts and 4,000 emails, then from $49 |
 | [Customer.io](https://customer.io/pricing) | You also want push, texts or messages inside the app | Pay as you go. Their own example, with 50,000 emails, comes to $163 |
 | [Userlist](https://userlist.com/pricing/) | You sell to companies with lots of users each | $149 for up to 10,000 users, as we read the page |
-| [Claritia](/pricing) | The same people also launch features, post and make landing pages | $49 for 10,000 emails, with no contact limit |
+| [Claritia](/pricing) | The same people also launch features, post and make landing pages | Free for 500 emails, then $59 for 10,000, with no contact limit |
 
 [Loops](https://loops.so/) is where we'd send most small software teams first. It's made for exactly this. You can put a rule on a whole workflow, such as "still on trial," and it takes out anyone who stops matching, which saves you adding a payment check in front of every email.
 

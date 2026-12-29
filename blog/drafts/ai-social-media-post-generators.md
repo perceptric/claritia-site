@@ -12,7 +12,7 @@ Then the work begins. Instagram wants a picture and a caption. LinkedIn wants it
 
 An AI social media post generator takes over that hour. You give it the sentence, and it gives you the posts.
 
-We looked at 8 of them with one question: what do you put in, and what comes out? Some take a sentence, some take a whole video. Some give you words, others give you a finished picture. A few will also publish the result, and the rest leave that to you. The prices are from each company's own pages, read on December 22, 2026, and on December 28 for ChatGPT and Canva. We haven't scored the writing, because it depends so much on what you tell them. The first one on the list is ours. It writes for four networks and for email, and it doesn't make pictures.
+We looked at 8 of them with one question: what do you put in, and what comes out? Some take a sentence, some take a whole video. Some give you words, others give you a finished picture. A few will also publish the result, and the rest leave that to you. The prices are from each company's own pages, read on December 22, 2026, and on December 28 for ChatGPT and Canva and December 29 for ours. We haven't scored the writing, because it depends so much on what you tell them. The first one on the list is ours. It writes for four networks and for email, and it doesn't make pictures.
 
 ## What Is an AI Social Media Post Generator?
 
@@ -79,7 +79,7 @@ It's the same fish each time, but each post is for different people. On Instagra
 
 The drafts go on a calendar, where you can edit them, add your photo and pick a time. An owner approves them and then they're published. So there's no copying from one window to another, which is where a good deal of that hour goes.
 
-You bring the pictures. And if you post on one network and don't have an email list, the next two on this list will do what you need for much less.
+You bring the pictures. And if you post on one network and don't have an email list, the next two on this list will do what you need for nothing.
 
 **You put in:** a sentence
 **You get out:** four posts and an email, on a calendar, waiting for your approval
@@ -92,11 +92,12 @@ You bring the pictures. And if you post on one network and don't have an email l
 **Cons:**
 - No images or video
 - No TikTok, Pinterest or YouTube
-- $49 is a lot for captions only
+- $59 is a lot for captions only
 
 **[Pricing](/pricing):**
-- Growth: $49/month for 5 accounts, or $39 billed yearly
-- Pro: $149/month, 15 accounts
+- Free: $0 for 1 account, with 100 AI credits a month
+- Growth: $59/month for 5 accounts, or $47 billed yearly
+- Pro: $199/month, 15 accounts
 - 14-day trial, no card
 
 ### 2. ChatGPT
@@ -306,7 +307,7 @@ This is the cheapest plan that writes posts from an idea, and whether it also pu
 
 | Tool | A month | Writes | Makes pictures | Publishes for you |
 |---|---|---|---|---|
-| [Claritia](/) Growth | $49 | Yes, and email | No | Yes, 4 networks |
+| [Claritia](/) Free | $0 | Yes, and email, with a limit | No | Yes, 1 account |
 | ChatGPT Free | $0 | Yes | A few | No |
 | Buffer Free | $0 | Yes | No | Yes, 3 accounts |
 | Canva Free | $0 | A little | Yes | Not on Free |
@@ -359,7 +360,7 @@ For most people, Buffer, since the AI is on its free plan and it can publish wha
 
 ### Is there a free AI social media post generator?
 
-Yes. ChatGPT, Buffer, Canva and Typefully all have free plans that write posts, each with its own limits. Only Buffer and Typefully will also publish for free.
+Yes. ChatGPT, Buffer, Canva, Typefully and Claritia all have free plans that write posts, each with its own limits. Only Buffer, Typefully and Claritia will also publish for free, and ours covers one account.
 
 ### Can AI make a post for every network at once?
 

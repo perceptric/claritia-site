@@ -133,30 +133,30 @@ Suppose it uses MailerLite and writes to everyone once a week, which is about fo
 title: Forms plus a weekly email, each month, billed monthly
 unit: $
 series: Tally Pro and MailerLite | Claritia
-1,000 people: 48 | 49
-5,000 people: 78 | 59
-10,000 people: 118 | 79
+1,000 people: 48 | 59
+5,000 people: 78 | 74
+10,000 people: 118 | 104
 :::
 
-In every one of these totals, Tally Pro is the same $29. The rest is MailerLite's Comfort plan, which costs $19 at 1,000 people, $49 at 5,000 and $89 at 10,000. Claritia's price is the Growth plan with extra email packs where they're needed, and it includes 2,000 form answers a month. All of these prices are from December 22, 2026.
+In every one of these totals, Tally Pro is the same $29. The rest is MailerLite's Comfort plan, which costs $19 at 1,000 people, $49 at 5,000 and $89 at 10,000. Claritia's price is the Growth plan with extra email packs where they're needed, and it includes 2,500 form answers a month. Tally's and MailerLite's prices are from December 22, 2026, and Claritia's are from December 29, 2026.
 
-At 1,000 people, the two options cost practically the same. At 5,000 the pair costs $19 more than Claritia, and at 10,000 it costs $39 more. The difference comes from the email side, because MailerLite charges for the size of the list and Claritia charges for the emails that go out.
+At 1,000 people, the pair costs $11 less than Claritia. At 5,000 it costs $4 more, and at 10,000 it costs $14 more. The difference comes from the email side, because MailerLite charges for the size of the list and Claritia charges for the emails that go out.
 
-The result changes if the bakery stays on Tally's free plan, because then its only bill is MailerLite's. That costs $30 less than Claritia at 1,000 people and $10 less at 5,000. At 10,000 people it costs $10 more. For a small list, the free form and a separate email tool are the cheaper choice, as long as you don't need anything from Pro.
+The result changes if the bakery stays on Tally's free plan, because then its only bill is MailerLite's. That costs $40 less than Claritia at 1,000 people, $25 less at 5,000 and $15 less at 10,000. At all three sizes, the free form and a separate email tool are the cheaper choice, as long as you don't need anything from Pro.
 
 If you don't send emails at all, compare the forms alone:
 
 | Form answers a month | Tally Free | Tally Pro | Claritia |
 |---|---|---|---|
-| 500 | $0 | $29 | $49 (Growth) |
-| 5,000 | $0 | $29 | $149 (Pro) |
-| 20,000 | $0 | $29 | $399 (Scale) |
+| 500 | $0 | $29 | $59 (Growth) |
+| 5,000 | $0 | $29 | $199 (Pro) |
+| 20,000 | $0 | $29 | $499 (Scale) |
 
 Tally is cheaper in every row, and the gap grows with the number of answers. We don't recommend Claritia for a business that only needs a form. It becomes a reasonable choice when the emails after the form are part of the work.
 
 ## How to connect Tally to Claritia for follow-up emails
 
-You don't have to replace Tally to add follow-up emails. [Claritia connects to Tally](/integrations/tally) on every plan. The first one costs $49 a month, or $39 on yearly billing, and you can try the connection during the free trial. Your form stays where it is, with the same link and the same design. Each new answer also arrives in Claritia, where the person becomes a contact who can receive a series of emails.
+You don't have to replace Tally to add follow-up emails. [Claritia connects to Tally](/integrations/tally) on every plan, including the Free one, which covers 500 emails a month. The first paid plan costs $59 a month, or $47 on yearly billing. Your form stays where it is, with the same link and the same design. Each new answer also arrives in Claritia, where the person becomes a contact who can receive a series of emails.
 
 The connection uses a webhook, which is a web address that receives each answer at the moment it's sent. Tally includes webhooks on the free plan, so you don't need Pro for this. There are three steps:
 
@@ -168,7 +168,7 @@ After that, you decide what each person receives. The bakery could thank a custo
 
 ![A workflow of three emails with a two-day wait, starting with a new customer](/assets/blog/ui/ui-email-workflow.webp)
 
-This isn't worth paying for in every case. Claritia has a 14-day trial and no free plan after it, and connecting other tools starts when you choose a paid plan. If all you want is one confirmation email for each form, Tally Pro sends that for $29 a month and you don't need a second tool.
+This isn't worth paying for in every case. Claritia's Free plan is for one person, and writing the follow-ups in your own words starts on Growth. If all you want is one confirmation email for each form, Tally Pro sends that for $29 a month and you don't need a second tool.
 
 ## FAQs about Tally pricing
 

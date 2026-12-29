@@ -216,7 +216,7 @@ The form is where this helps her most. When a quote request comes in, a follow-u
 
 ![A follow-up path in Claritia that starts when someone asks for a quote](/assets/blog/ui/ui-forms-follow-up.webp)
 
-Growth costs $49 a month and includes 10,000 emails and unlimited teammates. Writing to 1,500 people once a week takes about 6,000 of those emails, so the plan covers her.
+Growth costs $59 a month and includes 10,000 emails and unlimited teammates. Writing to 1,500 people once a week takes about 6,000 of those emails, so the plan covers her.
 
 Claritia does much less than the other two outside marketing. It won't answer the phone, find leads, build a full website or write articles, and its posts go to LinkedIn, Instagram, X and Facebook only. The plumber should choose Marblism, and the studio should stay with Sintra if it wants videos and flyers. Claritia is for the business that already has people to write to and doesn't get around to writing.
 

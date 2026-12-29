@@ -12,7 +12,7 @@ There are better reasons to go. You opened a second business, and Zoho charges f
 
 Those are different problems with different answers, so this list starts with a small test. It takes ten minutes and tells you whether you should leave at all. After that come 7 alternatives, each with the price for one brand and for three, and with the business apps it connects to.
 
-We read the prices on December 22, 2026, and used yearly billing all the way through, since that's how Zoho shows its price for extra brands. Claritia is on the list and it's ours. It sends new leads to Zoho CRM, so it comes first for businesses that want to keep the CRM and change the rest.
+We read the prices on December 22, 2026 (ours on December 29), and used yearly billing all the way through, since that's how Zoho shows its price for extra brands. Claritia is on the list and it's ours. It sends new leads to Zoho CRM, so it comes first for businesses that want to keep the CRM and change the rest.
 
 ## First, a Ten-Minute Test
 
@@ -44,7 +44,7 @@ Picture a ski shop. In winter it sells and rents skis. In summer the same three 
 | Tool, billed yearly | Skis only | Skis, bikes and café |
 |---|---|---|
 | Zoho Social Premium | $40 | $79 |
-| [Claritia](#1-claritia) Growth | $39 | $117 |
+| [Claritia](#1-claritia) Growth | $47 | $141 |
 | [Social Champ](#2-social-champ) Professional | $47.20 | $47.20 |
 | [Metricool](#3-metricool) Advanced | $53 | $53 |
 | [Vista Social](#4-vista-social) Advanced | $160 | $160 |
@@ -73,7 +73,7 @@ It covers LinkedIn, Instagram, X and Facebook. Zoho names 15 channels. If your s
 **Pros:**
 - Three Zoho apps' worth of work in one place
 - New leads land in Zoho CRM
-- Unlimited people
+- Unlimited people on every paid plan
 
 **Cons:**
 - Four networks
@@ -81,8 +81,8 @@ It covers LinkedIn, Instagram, X and Facebook. Zoho names 15 channels. If your s
 - A plan for each brand
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, 5 accounts, 10,000 emails
-- Pro: $149/month, or $119 billed yearly, 15 accounts, 50,000 emails
+- Growth: $59/month, or $47 billed yearly, 5 accounts, 10,000 emails
+- Pro: $199/month, or $159 billed yearly, 15 accounts, 50,000 emails
 
 **Works with:** Zoho CRM, HubSpot, Pipedrive, Shopify, Stripe and [many more](/integrations)
 

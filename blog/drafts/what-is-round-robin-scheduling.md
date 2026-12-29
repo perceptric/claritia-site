@@ -12,7 +12,7 @@ For a sales or support team, that idea solves a real problem. Without it, new me
 
 One person gets buried, another sits idle, and leads wait for a reply. Round robin scheduling hands each new meeting to the next person in line, so the work stays even and leads get a time sooner.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that books the right teammate, then share meetings across your team with round robin on Pro.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that books the right teammate, then share meetings across your team with round robin.
 
 This guide explains what round robin means, how round robin scheduling works for meetings and leads, and how to set it up well.
 
@@ -103,9 +103,9 @@ Plain turn-taking is the starting point. Most teams add one or more of these:
 
 It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
 
-The form answers pick the team, and the rotation picks the person. Round robin on Pro comes with weights and priority, team pools, away days and daily and weekly caps.
+The form answers pick the team, and the rotation picks the person. Round robin comes with weights and priority, team pools, away days and daily and weekly caps.
 
-Every meeting shows the rule that matched and why that person was picked, and Business adds owner first.
+Every meeting shows the rule that matched and why that person was picked.
 
 ![A Claritia routing log showing rule 2 sent a lead from Germany to Lena Koch](/assets/blog/ui/ui-routing-why-lena-got-this-lead.webp)
 
@@ -161,12 +161,12 @@ Not quite. Lead routing decides which team or person a lead should go to, often 
 
 ### Do you need a paid plan for round robin scheduling?
 
-Usually, yes. Most tools put round robin on a team plan. In Claritia, it's on Pro, at $39 a seat a month or $31 billed yearly.
+Usually, yes. Most tools put round robin on a team plan. Claritia's paid plans start at $59 a month, or $47 billed yearly, for any number of teammates.
 
 ## Get started with Claritia
 
 Start with a simple rotation, then add weights, caps and away days as your team grows.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first booking form, then turn on round robin with weights and away days on Pro.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first booking form, then turn on round robin with weights and away days.
 
 You can also see how [Claritia routing](/products/routing) picks the meeting and the person, or compare [round robin scheduling software](/blog/best-round-robin-scheduling-software).

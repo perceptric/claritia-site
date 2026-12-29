@@ -186,7 +186,7 @@ GetResponse and ActiveCampaign both send the invitation once it exists. Someone 
 
 ![A campaign task list shared between a team and Claritia](/assets/blog/ui/ui-campaigns-team.webp)
 
-Claritia charges for the emails you send and not for the number of contacts. If she writes to her 5,000 contacts four times a month, it costs $59 a month, billed monthly. The month of the webinar, with 31,000 emails, would need two more packs at $10 each, which makes it $79.
+Claritia charges for the emails you send and not for the number of contacts. If she writes to her 5,000 contacts four times a month, it costs $74 a month, billed monthly. The month of the webinar, with 31,000 emails, would need two more packs of 10,000 at $15 each, which makes it $104.
 
 It doesn't replace either tool completely. Claritia has no webinar room, so she'd host the session somewhere else. It also has no sales pipeline of its own. If you want the event inside your email tool, choose GetResponse, and if you want to manage deals there, choose ActiveCampaign.
 

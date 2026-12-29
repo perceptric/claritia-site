@@ -72,17 +72,18 @@ We don't have A/B tests or heatmaps (pictures that show where people click). If 
 **Pros:**
 - Page, form, emails and posts from one request
 - The form can ask a second question based on the first answer
-- Everyone on the team can use it for the same price
+- Everyone on the team can use a paid plan for the same price
 
 **Cons:**
 - No testing of two versions
 - More than you need for a single page and nothing else
-- A 14-day trial, and then no free plan
+- The Free plan stops at 100 form answers a month and shows our badge on the form
 
 **Pricing:**
-- Growth: $49/month, or $39 billed yearly, with 2,000 form answers a month
+- Free: $0, with 100 form answers a month
+- Growth: $59/month, or $47 billed yearly, with 2,500 form answers a month
 
-**A year for the farm:** $468
+**A year for the farm:** $564
 
 ### 2. Carrd
 
@@ -284,7 +285,7 @@ Framer: 120
 MailerLite: 144
 Unbounce: 264
 Landingi: 288
-Claritia: 468
+Claritia: 564
 Leadpages: 588
 Instapage: 948
 :::

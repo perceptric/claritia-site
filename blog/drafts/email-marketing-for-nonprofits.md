@@ -19,7 +19,7 @@ A small nonprofit should email its supporters about once a month, and more often
 
 - Our calendar has 19 emails in a year: 7 ask for money and 12 don't.
 - Put a number in every appeal, such as 90 rides at $24 each.
-- For 2,500 people, the tools cost from nothing to $49 a month.
+- For 2,500 people, the tools cost from nothing to $59 a month.
 :::
 
 We'll use one made-up charity all the way through. It has 140 volunteers who drive older people to medical appointments, one full-time employee, and 2,500 people on its email list.
@@ -241,7 +241,7 @@ Every tool likes to tell you the size of its nonprofit discount. It's the wrong 
 | [MailerLite](https://www.mailerlite.com/pricing) Comfort | 30% | $23.10 | $34.30 |
 | [Mailchimp](https://mailchimp.com/pricing/marketing/) Essentials | 15% | $38.25 | $63.75 |
 | [Campaign Monitor](https://www.campaignmonitor.com/pricing/) Lite | 15% | $39.95 | $63.75 |
-| [Claritia](/pricing) Growth | None listed | $49 | $59 |
+| [Claritia](/pricing) Growth | None listed | $59 | $74 |
 
 You'll need to prove you're a nonprofit, and terms change, so look at the page again before it goes in a budget.
 
@@ -255,13 +255,13 @@ We make [Claritia](/solutions/nonprofits), and you'll have noticed it's at the b
 
 It starts to make sense when one person writes the emails and does the Instagram and builds the donation form. On GivingTuesday that's the same number in about nine places, and then someone calls at noon to say it's 84 rides and not 90. In Claritia you'd type "GivingTuesday, 90 rides at $24 each," and it drafts the emails, the posts and the form together and puts them on one calendar. An owner has to approve each one, so nothing half-finished goes out.
 
-It keeps the jobs a computer can't do on the same list, like taking the photo or calling the sponsor, and you can give those to people. Logins for volunteers are free. This one's from a restaurant, but a charity's looks the same:
+It keeps the jobs a computer can't do on the same list, like taking the photo or calling the sponsor, and you can give those to people. Logins for volunteers are free on paid plans. This one's from a restaurant, but a charity's looks the same:
 
 ![A shared to-do list in Claritia, with two drafts finished and three jobs given to people](/assets/blog/ui/ui-campaigns-team.webp)
 
-Some details before you decide. Forms can take donations from the Growth plan, through your own Stripe, PayPal or Square account, and each one can start the thank-you. The newsletter goes out from your own domain on every plan, but the automatic thank-you after a form only does that on Pro, at $149. It isn't a donor database, so pledges, giving history and tax receipts stay where they are now. We don't have a nonprofit discount on our pricing page, but you can ask at hello@tryclaritia.com.
+Some details before you decide. Forms can take donations from the Growth plan, through your own Stripe, PayPal or Square account, and each one can start the thank-you. The newsletter goes out from your own domain on every plan, but the automatic thank-you after a form only does that on Pro, at $199. It isn't a donor database, so pledges, giving history and tax receipts stay where they are now. We don't have a nonprofit discount on our pricing page, but you can ask at hello@tryclaritia.com.
 
-The price follows what you send. With 5,000 people and our calendar, that's $49 in a normal month and $59 in November and December.
+The price follows what you send. With 5,000 people and our calendar, that's $59 in a normal month and $74 in November and December.
 
 ## Conclusion
 

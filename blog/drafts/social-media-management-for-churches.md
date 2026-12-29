@@ -197,14 +197,14 @@ If you have any questions before then, just reply. It comes to a real person.
 
 You can do everything in this article with the Facebook app and a sheet of paper on the office wall. Tools start to earn their place when several people post, because then you want each to have a login, and Kim wants a button that says yes.
 
-We read these prices on December 22, 2026. The middle column is for our example, with Facebook, Instagram and three helpers.
+We read these prices on December 22, 2026, and our own on December 29. The middle column is for our example, with Facebook, Instagram and three helpers.
 
 | Tool | Per month | What you get |
 |---|---|---|
 | [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | Facebook and Instagram only |
 | [Buffer](https://buffer.com/pricing) Free | Free | Three accounts, one login, 10 waiting posts on each account |
 | [Buffer](https://buffer.com/pricing) Team | $24, or $12 with the nonprofit discount | Unlimited logins, approvals |
-| [Claritia](/pricing) Growth | $49 | Unlimited logins, approvals, email and forms |
+| [Claritia](/pricing) Growth | $59 | Unlimited logins, approvals, email and forms |
 
 ### Meta Business Suite
 
@@ -226,7 +226,7 @@ You pay $12 a month for each account, so two are $24 and five are $60. Nonprofit
 
 [Claritia](/solutions/nonprofits) is our product, so read this one with that in mind. It makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Nothing is sent or posted until an owner in your workspace approves it. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
 
-Growth is $49 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.
+Growth is $59 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.
 
 If you only need posts, go with Buffer. We don't have a nonprofit discount, and theirs brings it down to $12. Claritia also only posts to Facebook, Instagram, X and LinkedIn, so your YouTube videos would still be a separate job.
 

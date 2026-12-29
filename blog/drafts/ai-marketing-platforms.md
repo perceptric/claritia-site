@@ -12,7 +12,7 @@ The number matters more than you'd think. In one of these platforms, an ordinary
 
 So that's how we compared these eight. How much AI do you get, what does a normal month use, what can it send or post for you, and where does it stop and wait for a person?
 
-We read the prices on December 22, 2026, and the rules about credits on December 28. Claritia is on the list, and we make it. It's first for small teams that want the emails, posts and forms from one place, and there are at least three kinds of business in this list who should skip it. We'll say who.
+We read the prices on December 22, 2026, and the rules about credits on December 28. Claritia's own numbers are from December 29. Claritia is on the list, and we make it. It's first for small teams that want the emails, posts and forms from one place, and there are at least three kinds of business in this list who should skip it. We'll say who.
 
 ## What Is an AI Marketing Platform?
 
@@ -45,7 +45,7 @@ Here's what Priya's month uses on the platforms that count:
 
 | Platform | You get each month | Priya's month | What happens when it's gone |
 |---|---|---|---|
-| [Claritia](/pricing) Growth | 1,000 credits | 230 at the very most | AI waits for the next month or a bigger plan |
+| [Claritia](/pricing) Growth | 2,000 credits | 230 at the very most | You buy 1,000 more for $25, or wait for the next month |
 | [Blaze](https://www.blaze.ai/pricing) Creator | 600 credits | About 60, without the form | Paid work pauses until the 1st |
 | [Sintra](https://help.sintra.ai/en/articles/12606895-plans-and-pricing) | 250 credits | About 15, without the form | You buy more |
 | [ActiveCampaign](https://help.activecampaign.com/hc/en-us/articles/31101726158492-Active-Intelligence-Credits-FAQs) Plus | 50 credits | 19 to 27, without the posts | The basic AI carries on, the fancier parts stop |
@@ -81,25 +81,26 @@ Two things jump out. For most small businesses, running out of AI isn't the prob
 
 She changes "exciting" to something she'd actually say, moves an email from Monday to Tuesday, and approves it. Until she does, nothing is sent and nothing is posted. That's the same on every plan.
 
-About the credits, since we made such a fuss about them. A small change is 1 credit and a whole new form is 10. If every one of Priya's 17 pieces cost as much as a form, and she then made 60 small changes, she'd use 230 out of 1,000.
+About the credits, since we made such a fuss about them. A small change is 1 credit and a whole new form is 10. If every one of Priya's 17 pieces cost as much as a form, and she then made 60 small changes, she'd use 230 out of 2,000.
 
 There's plenty we don't do. Claritia won't write blog articles for your website, run your ads or edit video. It isn't a CRM (a program where salespeople keep track of customers), so a team that lives on phone calls and deals should look at HubSpot. And if you want TikTok, it can't post there.
 
 **Pros:**
 - Email, social posts, forms and pages from one request
 - Somebody approves everything first
-- Unlimited teammates, and no limit on contacts
+- Unlimited teammates on paid plans, and no limit on contacts
 - More AI than a small team is likely to use
 
 **Cons:**
 - Four social networks only
 - No blog writing, ads or video
-- No free plan after the 14-day trial
+- A small Free plan: 500 emails, 100 credits and one person
 
 **Pricing:**
-- Growth: $49/month, 10,000 emails, 1,000 credits, 5 social accounts
-- Pro: $149/month, 50,000 emails, 5,000 credits, 15 social accounts
-- Scale: $399/month, 200,000 emails, 15,000 credits, 50 social accounts
+- Free: $0, 500 emails, 100 credits, 1 social account
+- Growth: $59/month, 10,000 emails, 2,000 credits, 5 social accounts
+- Pro: $199/month, 50,000 emails, 7,500 credits, 15 social accounts
+- Scale: $499/month, 200,000 emails, 20,000 credits, 50 social accounts
 
 ### 2. Blaze
 
@@ -296,7 +297,7 @@ This is Priya's bill: 2,500 families and a newsletter every week, so about 10,00
 
 | Platform | Sends email | Posts to social media | Waits for your yes | For 2,500 contacts |
 |---|---|---|---|---|
-| [Claritia](/pricing) | Yes | 4 networks | Always | $49 |
+| [Claritia](/pricing) | Yes | 4 networks | Always | $59 |
 | [Blaze](https://www.blaze.ai/pricing) Creator | Not that we found | 19 platforms | Ask them; the page isn't clear | $49 |
 | [ActiveCampaign](https://www.activecampaign.com/pricing) Plus | Yes | Not on its pricing page | You switch campaigns on | $95, billed yearly |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | Yes | On a bigger plan | Each step | $60 |
@@ -342,7 +343,7 @@ Claritia, if your news has to go out by email and on social media and you don't 
 
 ### Is there a free AI marketing platform?
 
-Blaze has a free plan with 25 credits a month. Klaviyo is free for up to 250 people and Mailchimp for up to 250 contacts, but Mailchimp's writing AI starts on Standard. Most others give you a trial of 14 or 30 days.
+Blaze has a free plan with 25 credits a month, and Claritia has one with 100 credits and 500 emails. Klaviyo is free for up to 250 people and Mailchimp for up to 250 contacts, but Mailchimp's writing AI starts on Standard. Most others give you a trial of 14 or 30 days.
 
 ### Can an AI marketing platform run by itself?
 

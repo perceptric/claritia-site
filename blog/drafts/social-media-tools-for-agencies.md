@@ -12,7 +12,7 @@ Both of those are real totals from the list below, for the same agency and the s
 
 Nobody thinks about this when they sign up, because at that point there are three clients and one laptop. Then it works, more clients come, and moving 60 accounts to a new tool is a job for a very quiet August.
 
-So we took a made-up agency of four people and gave it 3 clients, then 8, then 15. Every client has four accounts, for example Instagram, Facebook, LinkedIn and TikTok. Then we worked out what each of the 8 tools would charge. Prices were read on December 22, 2026, on each company's own pages, and Social Champ's again on December 26. One of the tools is ours. Claritia is number 8, because if you only manage social media, it's the most expensive choice here. We'll explain when it makes sense anyway.
+So we took a made-up agency of four people and gave it 3 clients, then 8, then 15. Every client has four accounts, for example Instagram, Facebook, LinkedIn and TikTok. Then we worked out what each of the 8 tools would charge. Prices were read on December 22, 2026, on each company's own pages, and Social Champ's again on December 26. One of the tools is ours, with prices from December 29. Claritia is number 8, because if you only manage social media, it's the most expensive choice here. We'll explain when it makes sense anyway.
 
 ## What Is a Social Media Tool for Agencies?
 
@@ -38,7 +38,7 @@ This is the whole table, before we talk about any of them. Each total is a month
 | [Pallyy](#5-pallyy) | $109 | $109 | $159 | Clients and people |
 | [Planable](#6-planable) | $117 | $312 | $585 | Clients |
 | [Kontentino](#7-kontentino), billed yearly | €109 | €109 | €199 | People and accounts |
-| [Claritia](#8-claritia), with email | $147 | $392 | $735 | Clients |
+| [Claritia](#8-claritia), with email | $177 | $472 | $885 | Clients |
 
 Take the last column seriously. If your clients have two accounts each, a tool that charges for accounts gets a lot cheaper. If they have eight, look for one that charges for clients. And if you're planning to hire, be careful with the ones that count people.
 
@@ -254,9 +254,9 @@ The analytics are included in Pro. Below that they cost at least €54 more, so 
 
 **Best for:** agencies that also run their clients' emails
 
-[Claritia](/solutions/agencies) is an AI marketing platform for emails, social posts, forms and campaigns, and it's our own product. Every client needs their own workspace with their own plan, which is $49 a month. If you do social media and nothing else, that's far more than the seven tools above, and we'd send you to SocialPilot.
+[Claritia](/solutions/agencies) is an AI marketing platform for emails, social posts, forms and campaigns, and it's our own product. Every client needs their own workspace with their own plan, which is $59 a month. If you do social media and nothing else, that's far more than the seven tools above, and we'd send you to SocialPilot.
 
-The sum changes when a client also gets a newsletter from you. For that $49 the client has five social accounts, 10,000 emails a month and forms for the website, so there's no separate email tool to pay for. And one piece of news becomes the posts and the email in one go, written in that client's voice. You keep each client's plan apart, so you can put it on their invoice as it is, or have them pay for it.
+The sum changes when a client also gets a newsletter from you. For that $59 the client has five social accounts, 10,000 emails a month and forms for the website, so there's no separate email tool to pay for. And one piece of news becomes the posts and the email in one go, written in that client's voice. You keep each client's plan apart, so you can put it on their invoice as it is, or have them pay for it.
 
 It posts to LinkedIn, Instagram, X and Facebook. Three of our example client's four accounts would be fine, and the TikTok would need another tool. The reports cover reach, engagement, top posts and sign-ups. They don't compare a client with competitors.
 
@@ -273,8 +273,8 @@ It posts to LinkedIn, Instagram, X and Facebook. Three of our example client's f
 - No agency discount on our pricing page
 
 **[Pricing](/pricing) (per client):**
-- Growth: $49/month for each client, or $39 billed yearly, including 5 accounts and 10,000 emails
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Growth: $59/month for each client, or $47 billed yearly, including 5 accounts and 10,000 emails
+- Pro: $199/month, 15 accounts, 50,000 emails
 
 If you'd like to compare tools for the whole agency, from email to project planning, that's in our list of [marketing software for agencies](/blog/marketing-software-for-agencies).
 
@@ -289,7 +289,7 @@ If you'd like to compare tools for the whole agency, from email to project plann
 | Pallyy | $25, for one client | Custom reports from $99 | Yes |
 | Planable | $39 a client | Ask | Yes |
 | Kontentino | €49 | Ask | Ask |
-| [Claritia](/) | $49 a client | No | No |
+| [Claritia](/) | $59 a client | No | No |
 
 ## How to Get Clients to Approve on Time
 

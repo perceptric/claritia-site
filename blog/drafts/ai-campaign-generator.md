@@ -81,7 +81,7 @@ You can save a finished [campaign](/platform/campaigns) as a template. Next Sept
 **Pros:**
 - Shows you the plan before it writes
 - Emails, posts, form and landing page
-- Every teammate included
+- Every teammate included on paid plans
 
 **Cons:**
 - No ads, no blog posts, no TikTok
@@ -89,11 +89,12 @@ You can save a finished [campaign](/platform/campaigns) as a template. Next Sept
 - More than you need if it's one email
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
+- Free: $0, 500 emails a month, no payments
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
 - 14-day trial without a card
 
-**The orchard pays:** $49 for the month
+**The orchard pays:** $59 for the month
 
 ### 2. GetResponse
 
@@ -292,8 +293,8 @@ The four emails come to 1,350 sends at most: 70 to last year's visitors, 380 to 
 | GetResponse Starter | $19 | The emails and a page | The post, and a way to pay |
 | Ocoya Starter | $29 | The post, everywhere | The emails and the form |
 | Predis.ai Core | $32 | The picture and caption | The rest |
-| [Claritia](/) Growth | $49 | Emails, post and a form that takes payment | A photo |
 | Anyword Starter | $49 | The words | Everything else |
+| [Claritia](/) Growth | $59 | Emails, post and a form that takes payment | A photo |
 | HubSpot Professional | $890, plus $3,000 | The tools for all of it | Ask in the demo |
 
 If you've got one event a year, a small list and a free evening, use Mailmodo and write the Instagram post yourself. You don't need us for that.

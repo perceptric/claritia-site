@@ -192,22 +192,22 @@ There is also one thing Buffer doesn't do at any price, which is brand monitorin
 
 The two tools are priced in different ways. Buffer charges for each account, so its price rises in small, even steps. Claritia has set plans that include a number of accounts, so its price stays flat for a while and then rises in one large step. As a result, neither is cheaper for every team.
 
-The chart compares monthly prices for a team. It uses Buffer's Team plan, because Claritia includes unlimited teammates on every plan. Claritia is the Growth plan up to 5 accounts, and the Pro plan, which includes 15, above that:
+The chart compares monthly prices for a team. It uses Buffer's Team plan, because Claritia includes unlimited teammates on every paid plan. Claritia is the Growth plan up to 5 accounts, and the Pro plan, which includes 15, above that:
 
 :::chart
 title: Monthly price for a team, by number of social accounts
 unit: $
 series: Buffer Team | Claritia
-3 accounts: 36 | 49
-4 accounts: 48 | 49
-5 accounts: 60 | 49
-8 accounts: 96 | 149
-10 accounts: 120 | 149
+3 accounts: 36 | 59
+4 accounts: 48 | 59
+5 accounts: 60 | 59
+8 accounts: 96 | 199
+10 accounts: 120 | 199
 :::
 
-At three accounts, Buffer costs less. At four, the prices are almost the same, and at five Claritia costs $11 less. The sixth account needs our Pro plan, so Buffer is cheaper again from six to ten. If you work alone, you'd use Buffer's Essentials plan at half these prices, and it costs less than Claritia at every size in the chart.
+At three and four accounts, Buffer costs less. At five, the prices are almost the same, with Claritia $1 lower. The sixth account needs our Pro plan, so Buffer is much cheaper again from six to ten. If you work alone, you'd use Buffer's Essentials plan at half these prices, and it costs less than Claritia at every size in the chart.
 
-If you only need to schedule posts, that is most of the answer. The calculation changes when you also send email. Suppose a team of three has five social accounts and a mailing list of 2,500 people, and writes to the list four times a month. Buffer Team would cost $60. Its plans don't list newsletters, so the team needs a second tool, and Mailchimp's Standard plan for a list of that size is [another $60](https://mailchimp.com/pricing/marketing/). Together that is $120 a month. Four emails to 2,500 people is 10,000 emails, which is what Claritia's Growth plan includes, so the same team would pay $49 for both.
+If you only need to schedule posts, that is most of the answer. The calculation changes when you also send email. Suppose a team of three has five social accounts and a mailing list of 2,500 people, and writes to the list four times a month. Buffer Team would cost $60. Its plans don't list newsletters, so the team needs a second tool, and Mailchimp's Standard plan for a list of that size is [another $60](https://mailchimp.com/pricing/marketing/). Together that is $120 a month. Four emails to 2,500 people is 10,000 emails, which is what Claritia's Growth plan includes, so the same team would pay $59 for both.
 
 In Claritia, the posts and emails for a campaign are planned on one calendar, and nothing is published until you approve it:
 

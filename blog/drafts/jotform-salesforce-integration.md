@@ -146,7 +146,7 @@ It gets awkward when a different tool sends your emails. Mrs. Okoro says yes on 
 
 [Claritia](/) is our own marketing platform, and it's made for that situation. Its form creates the lead or contact, matched by email, and changes in Salesforce come back to it every five minutes, so the emails know what sales knows. The owner and the lead status stay as Salesforce has them. Every form answer and email appears on the record as a completed task.
 
-It costs a lot more. The [Salesforce sync](/integrations/salesforce) is only on our Scale plan, at $399 a month or $319 billed yearly, and you'd have to rebuild your form, because we don't take answers from Jotform. If it replaces an email tool and a social media tool you already pay for, do the sum. If you only want form answers in Salesforce, stay with Jotform. Silver at $39 does that.
+It costs a lot more. The [Salesforce sync](/integrations/salesforce) is only on our Scale plan, at $499 a month or $399 billed yearly, and you'd have to rebuild your form, because we don't take answers from Jotform. If it replaces an email tool and a social media tool you already pay for, do the sum. If you only want form answers in Salesforce, stay with Jotform. Silver at $39 does that.
 
 ## Conclusion
 

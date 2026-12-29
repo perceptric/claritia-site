@@ -346,7 +346,7 @@ End each review with one sentence: "People responded to ___, so we'll do more of
 
 You can start for free. Everything in the eight steps can be done with the networks' own apps and a notebook. A tool saves you time once posting by hand becomes a chore, which usually happens when you add a second network or a second person. Paid tools for one person begin at about $15 a month.
 
-These are the prices for one person with three accounts, read on each company's page on December 22, 2026:
+These are the prices for one person with three accounts, read on each company's page on December 22, 2026 (ours on December 29):
 
 | Tool | Monthly price | Good to know |
 |---|---|---|
@@ -355,7 +355,7 @@ These are the prices for one person with three accounts, read on each company's 
 | [Metricool](https://metricool.com/pricing/) Free | Free | 20 posts a month, without LinkedIn or X |
 | [Zoho Social](https://www.zoho.com/social/pricing.html) Standard | $15 | One brand on many networks |
 | [Buffer](https://buffer.com/pricing) Essentials | $18 | $6 for each account, unlimited posts |
-| [Claritia](/pricing) Growth | $49 | 5 accounts, plus email, forms and unlimited teammates |
+| [Claritia](/pricing) Growth | $59 | 5 accounts, plus email, forms and unlimited teammates |
 
 The three free options have different limits. Meta Business Suite only covers Facebook and Instagram. Buffer's free plan limits how many posts can wait at a time, and Metricool's limits how many you publish in a month. With three posts a week on two networks, most small businesses can stay within one of them.
 
@@ -366,7 +366,7 @@ title: Price a month for one person with three accounts
 pick: Claritia Growth
 Zoho Social Standard: 15
 Buffer Essentials: 18
-Claritia Growth: 49
+Claritia Growth: 59
 :::
 
 The cheapest tool isn't always the right one, because they don't do the same job. Choose by the work you need done:

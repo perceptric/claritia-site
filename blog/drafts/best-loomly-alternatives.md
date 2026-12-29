@@ -12,7 +12,7 @@ So the fourth person gets screenshots. Somebody pastes next week's calendar into
 
 If you're looking for a way out of that, the 8 tools below can all take a fourth person without a bill like that. Most people like Loomly for the calendar and the approvals, so approvals are what we looked at most closely. For each tool you'll see how a post actually gets its yes: who gives it, where, and whether they need an account to do it.
 
-We read the plans and prices on December 22, 2026. Claritia is ours, and it's first because it's the only one here where an email or a form waits for the same yes as the post. If you only do social posts, Planable is probably the one you want, and that's number 2.
+We read the plans and prices on December 22, 2026, and ours on December 29. Claritia is ours, and it's first because it's the only one here where an email or a form waits for the same yes as the post. If you only do social posts, Planable is probably the one you want, and that's number 2.
 
 ## What Is a Loomly Alternative?
 
@@ -63,16 +63,16 @@ It's a simple yes from an owner. If you need the lawyer first and the brand mana
 **Pros:**
 - One approval list for posts, emails, forms and pages
 - Writes the first drafts for you
-- As many teammates as you like
+- As many teammates as you like on a paid plan
 
 **Cons:**
 - LinkedIn, Instagram, X and Facebook only
 - One approval step
-- Ten accounts need the $149 plan
+- Ten accounts need the $199 plan
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 5 accounts, 10,000 emails
-- Pro: $149/month, 15 accounts, 50,000 emails
+- Growth: $59/month, 5 accounts, 10,000 emails
+- Pro: $199/month, 15 accounts, 50,000 emails
 
 **How a post gets approved:** it waits as a draft until an owner of the workspace says yes
 
@@ -275,7 +275,7 @@ Four people, one brand, ten accounts, paid by the month.
 | Tool and plan | A month | Room for more people? | Posts to X? |
 |---|---|---|---|
 | Loomly Beyond | $332 | Unlimited | Not on its list |
-| [Claritia](/) Pro | $149, with email | Unlimited | Yes |
+| [Claritia](/) Pro | $199, with email | Unlimited | Yes |
 | Planable Pro | $59 | Unlimited | Yes |
 | HeyOrca Basic | $59 | Unlimited | Not on its list |
 | Social Champ Professional | $59 | One more | Yes |

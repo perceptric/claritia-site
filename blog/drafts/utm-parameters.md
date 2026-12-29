@@ -218,7 +218,7 @@ Claritia is ours. When you send emails and posts for a campaign with it, [the li
 
 ![Results of a campaign in Claritia, with a bar for each email and post showing how many sign-ups it brought](/assets/blog/ui/ui-campaigns-results.webp)
 
-It can't read your Google Analytics, though. It can [send form views, starts and answers to it](/integrations/google-analytics), but if you want to know what people did on the rest of your website, you'll look that up in Google Analytics yourself. And it doesn't know about your posters. For those, for your signature and for anything the hiking club shares, you'll still want the sheet. After a 14-day trial it costs $49 a month, so if tagged links are all you're after, Google's free builder is the better deal.
+It can't read your Google Analytics, though. It can [send form views, starts and answers to it](/integrations/google-analytics), but if you want to know what people did on the rest of your website, you'll look that up in Google Analytics yourself. And it doesn't know about your posters. For those, for your signature and for anything the hiking club shares, you'll still want the sheet. The Free plan covers 500 emails a month and one social account, and after that it costs $59 a month. If tagged links are all you're after, Google's free builder is the better deal.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to send a campaign with its links already tagged. There's no card to enter.
 

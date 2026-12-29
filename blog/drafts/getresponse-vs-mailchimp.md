@@ -150,7 +150,7 @@ Omar's monthly class only works if people hear about it. Every month, that means
 
 ![A campaign in Claritia with nine pieces planned from Monday to Friday](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-The price depends on how many emails you send, and your list can be any size. If Omar writes to his 5,000 contacts four times a month, he pays $59 a month. If he has an assistant, that person can use the account at no extra charge.
+The price depends on how many emails you send, and your list can be any size. If Omar writes to his 5,000 contacts four times a month, he pays $74 a month. If he has an assistant, that person can use the account at no extra charge.
 
 Claritia doesn't host webinars or courses, so he'd teach the class in the video tool he already uses. Our page on [filling a webinar](/solutions/webinar) shows how the promotion works step by step.
 

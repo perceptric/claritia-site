@@ -187,13 +187,13 @@ Here are the three teams from this guide in both tools, at yearly rates. In Clar
 
 | Team | Later | Claritia |
 |---|---|---|
-| 1 person, 4 accounts | $18.75 | $39 (Growth) |
-| 3 people, 8 accounts, 2 brands | $41.25 | $78 (Growth for each brand) |
-| 4 people, 25 accounts, 6 clients | $82.50 | $234 (Growth for each client) |
+| 1 person, 4 accounts | $18.75 | $47 (Growth) |
+| 3 people, 8 accounts, 2 brands | $41.25 | $94 (Growth for each brand) |
+| 4 people, 25 accounts, 6 clients | $82.50 | $282 (Growth for each client) |
 
 On social posts alone, Later is cheaper in every row. This changes when the same business also sends a newsletter, because then Later is only one of the tools it pays for.
 
-Suppose three people run one shop with four accounts and 2,500 newsletter subscribers, and they write to everyone once a week. Later costs $41.25 for three people. An email tool comes on top, and [MailerLite's](https://www.mailerlite.com/pricing) Comfort plan for a list of that size is $29.70 a month, billed yearly. Together, the two tools cost $70.95. Four emails a month to 2,500 people is 10,000 emails, which Claritia's Growth plan includes. The shop would pay $39 a month for both jobs, and all three people could log in at no extra cost.
+Suppose three people run one shop with four accounts and 2,500 newsletter subscribers, and they write to everyone once a week. Later costs $41.25 for three people. An email tool comes on top, and [MailerLite's](https://www.mailerlite.com/pricing) Comfort plan for a list of that size is $29.70 a month, billed yearly. Together, the two tools cost $70.95. Four emails a month to 2,500 people is 10,000 emails, which Claritia's Growth plan includes. The shop would pay $47 a month for both jobs, and all three people could log in at no extra cost.
 
 The other difference is in how the work gets done. In Claritia, you describe an announcement once, and it drafts a version for each network and an email to go with it. You edit what you want, and nothing is published until you approve it:
 

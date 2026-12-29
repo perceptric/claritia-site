@@ -10,7 +10,7 @@ Facebook already has a post scheduler. It's free, it's decent, and a good number
 
 So we'll do that first. Then, for everyone who's bumped into its edges, there are six others. Maybe you've started a LinkedIn page and Meta's tool pretends it doesn't exist. Maybe your nephew's writing the posts now and you'd like to see them before the town does.
 
-We've used a hardware store as the example all the way through. It's one we made up, on a high street, with a Facebook Page, an Instagram account and an owner who knows a lot about hinges. Prices are from each company's own page on December 22, 2026. Claritia, first on the list, is our product. It's $49 a month, and if all you want is for Tuesday's post to go up on Tuesday, please don't pay us $49 for it.
+We've used a hardware store as the example all the way through. It's one we made up, on a high street, with a Facebook Page, an Instagram account and an owner who knows a lot about hinges. Prices are from each company's own page on December 22, 2026, and ours on December 29. Claritia, first on the list, is our product. It's $59 a month once you need more than one social account, and if all you want is for Tuesday's post to go up on Tuesday, please don't pay us $59 for it.
 
 ## How to Schedule a Facebook Post for Free
 
@@ -75,12 +75,12 @@ We don't replace Meta's app. Messenger, Stories and ads aren't things we do, so 
 **Cons:**
 - No Messenger, Stories or ads
 - Four networks
-- A trial, then $49. No free plan
+- The free plan has one social account, and after that it's $59
 
 **[Pricing](/pricing):**
-- Growth: $49/month, with 5 social accounts and 10,000 emails
-- Pro: $149/month, with 15 social accounts and 50,000 emails
-- Paid yearly, those are $39 and $119
+- Growth: $59/month, with 5 social accounts and 10,000 emails
+- Pro: $199/month, with 15 social accounts and 50,000 emails
+- Paid yearly, those are $47 and $159
 
 ### 2. Meta Business Suite
 
@@ -247,7 +247,7 @@ One Page, one Instagram account. First with the owner doing it all, then with th
 
 | Tool | On his own | With the nephew | What comes into the inbox |
 |---|---|---|---|
-| Claritia | $49 | $49 | Comments |
+| Claritia | $59 | $59 | Comments |
 | Meta Business Suite | Free | Free, no approvals mentioned | Messages |
 | Publer | Free | See its slider | None listed |
 | Buffer | Free | $24 | Comments |
@@ -255,7 +255,7 @@ One Page, one Instagram account. First with the owner doing it all, then with th
 | Sendible | $35 | $99 | Comments, and the ones on ads |
 | Statusbrew | $69, yearly | $229, yearly | Comments, with hiding |
 
-On his own, he should use Meta's tool and keep his money. With the nephew, Buffer at $24 is hard to argue with. Claritia is $25 more than that, and the only good reason to pay it is that you'd use the emails and the form.
+On his own, he should use Meta's tool and keep his money. With the nephew, Buffer at $24 is hard to argue with. Claritia is $35 more than that, and the only good reason to pay it is that you'd use the emails and the form.
 
 ## What Should You Schedule?
 

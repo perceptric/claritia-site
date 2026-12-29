@@ -343,7 +343,7 @@ This is what a form with logic costs each way:
 :::stats
 title: A form with logic that sends leads to HubSpot
 $0 | on Fillout's free plan, up to 1,000 responses a month
-$39 | a month on Claritia Growth, billed yearly
+$47 | a month on Claritia Growth, billed yearly
 $800 | a month on HubSpot Professional, billed yearly
 :::
 
@@ -363,7 +363,7 @@ To save time on the call, reply with the date you need it finished and the numbe
 pop: flow | Chosen by her answer | Regular cleaning gets its own email
 :::
 
-Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags and popup embeds are on every plan, the free trial included. The [HubSpot integration](/integrations/hubspot) is on every plan too. After the trial, plans start at $49 a month, or $39 billed yearly. The integration covers four jobs:
+Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags and popup embeds are on every plan, the free one included. The [HubSpot integration](/integrations/hubspot) is on every paid plan and in the free trial. Paid plans start at $59 a month, or $47 billed yearly. The integration covers four jobs:
 
 - **Contacts without duplicates:** each submission creates a HubSpot contact or updates the one with that email.
 - **Field mapping:** you match each question to a HubSpot property, such as company or job title.
@@ -374,7 +374,7 @@ The screen below shows a report download form in Claritia, with a note from Tia,
 
 ![A report download form in Claritia, beside a chat where Tia says each new lead goes to HubSpot and the team hears about it in Slack](/assets/blog/ui/ui-app-forms.webp)
 
-Growth also lets you write follow-up emails in your own words and set their timing. Sending them from your own domain needs Pro, at $149 a month or $119 billed yearly.
+Growth also lets you write follow-up emails in your own words and set their timing. Sending them from your own domain needs Pro, at $199 a month or $159 billed yearly.
 
 HubSpot still decides who owns each lead, because Claritia doesn't assign owners. It's also a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It doesn't book meetings, so add your HubSpot meeting link to the thank-you screen.
 
@@ -418,7 +418,7 @@ Yes, on Marketing Hub or Content Hub Professional or Enterprise. Rules can show 
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Fillout includes HubSpot on its free plan. Claritia has conditional logic on every plan, and sends each submission to HubSpot as a contact.
+Yes. Fillout includes HubSpot on its free plan. Claritia has conditional logic on every plan, and on its paid plans it sends each submission to HubSpot as a contact.
 
 ## Get started with Claritia
 

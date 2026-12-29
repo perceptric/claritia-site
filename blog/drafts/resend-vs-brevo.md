@@ -151,9 +151,9 @@ The arrangement becomes less comfortable when the jobs begin to overlap. The day
 
 ![An email being drafted in Claritia, with two versions to choose from](/assets/blog/ui/ui-email-write.webp)
 
-It also gives Tom forms, and a calendar for posts to LinkedIn, Instagram, X and Facebook. The price is $49 a month for 10,000 emails. App emails and newsletters share that number, as they do on Brevo, and you can add 10,000 more for $10 a month.
+It also gives Tom forms, and a calendar for posts to LinkedIn, Instagram, X and Facebook. The price is $59 a month for 10,000 emails. App emails and newsletters share that number, as they do on Brevo, and you can add 10,000 more for $15 a month.
 
-This makes Claritia the most expensive of the three for a very small app. If you only need sign-in codes and one newsletter, Resend and Brevo will cost you less. Claritia begins to make sense when Tom would otherwise buy a social media scheduler and a form tool as well, and when both of them would like to work in one place.
+This makes Claritia the most expensive of the three for a very small app that outgrows its Free plan of 500 emails a month. If you only need sign-in codes and one newsletter, Resend and Brevo will cost you less. Claritia begins to make sense when Tom would otherwise buy a social media scheduler and a form tool as well, and when both of them would like to work in one place.
 
 ## FAQs about Resend vs Brevo
 

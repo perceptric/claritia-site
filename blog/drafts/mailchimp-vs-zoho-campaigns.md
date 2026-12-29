@@ -137,7 +137,7 @@ Both tools send the emails you give them. In a small team, the harder part comes
 
 ![A month of social posts on a calendar in Claritia](/assets/blog/ui/ui-social-calendar.webp)
 
-It costs more than Zoho Campaigns at every size. For 2,500 people at four emails a month, it's $49 a month, which is $20 more than Zoho Professional. If someone on your team enjoys writing and has the time, Zoho is the better value. If your campaigns keep getting postponed because nobody has time to write them, the $20 pays for the drafts.
+It costs more than Zoho Campaigns at every size. For 2,500 people at four emails a month, it's $59 a month, which is $30 more than Zoho Professional. If someone on your team enjoys writing and has the time, Zoho is the better value. If your campaigns keep getting postponed because nobody has time to write them, the $30 pays for the drafts.
 
 ## FAQs about Mailchimp vs Zoho Campaigns
 

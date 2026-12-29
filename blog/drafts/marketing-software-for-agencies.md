@@ -12,7 +12,7 @@ Then the invoices came. The scheduler wanted $16 more for four extra accounts. T
 
 That's the thing about software for agencies. The feature lists are easy to compare. What's hard to see is what each tool charges *for*. One goes up when you win a client, another when you hire somebody, and a third sits still for a year and then jumps by $100.
 
-So for each of the 9 tools below, we've worked out what client number six does to your bill. We read the prices on December 22, 2026, from each company's own page, and we haven't run client accounts in them. Claritia is our own product. It's first for agencies that turn the same piece of news into an email, some posts and a form for every client. If you only sell social, or only email, go straight to the tool that does that.
+So for each of the 9 tools below, we've worked out what client number six does to your bill. We read the prices on December 22, 2026 (ours on December 29), from each company's own page, and we haven't run client accounts in them. Claritia is our own product. It's first for agencies that turn the same piece of news into an email, some posts and a form for every client. If you only sell social, or only email, go straight to the tool that does that.
 
 ## What Is Marketing Software for Agencies?
 
@@ -60,12 +60,12 @@ Each client needs their own workspace and their own plan. That's easy to put on 
 
 Clients who log in will see our name, since there's no white label. Posts go to LinkedIn, Instagram, X and Facebook. A client who lives on TikTok will need something else.
 
-**When you sign client six:** $49 more a month
+**When you sign client six:** $59 more a month
 
 **Pros:**
 - One idea becomes the email, the posts and the form
 - Every client has their own voice, list and calendar
-- Clients and freelancers log in for free
+- Clients and freelancers log in for free on paid plans
 
 **Cons:**
 - The bill grows with every client
@@ -73,8 +73,8 @@ Clients who log in will see our name, since there's no white label. Posts go to 
 - Four social networks
 
 **[Pricing](/pricing) (one client):**
-- Growth: $49/month, or $39 billed yearly
-- Pro: $149/month, or $119 billed yearly
+- Growth: $59/month, or $47 billed yearly
+- Pro: $199/month, or $159 billed yearly
 
 ### 2. ClickUp
 
@@ -303,7 +303,7 @@ Same agency in every row: four people, five clients.
 
 | Tool | Its job | Five clients, per month | Client six adds |
 |---|---|---|---|
-| Claritia Growth | Email, posts, forms | $245 | $49 |
+| Claritia Growth | Email, posts, forms | $295 | $59 |
 | ClickUp Core | Running the work | $48 | $0 |
 | SocialPilot Agency | Social posts | $80 | $16 |
 | Sendible Premium | Social posts | $199 | $0 |
@@ -322,10 +322,10 @@ Nobody runs an agency on one of these. If you sell email and social, you need so
 | Your tools | 3 clients | 5 clients | 10 clients |
 |---|---|---|---|
 | ClickUp, SocialPilot and Campaign Monitor | $269 | $363 | $678 |
-| ClickUp and Claritia | $195 | $293 | $538 |
+| ClickUp and Claritia | $225 | $343 | $638 |
 | ClickUp and HighLevel, before usage | $145 | $345 | $345 |
 
-The winner changes, and then it changes back. With three clients HighLevel is cheapest, because its $97 plan covers all three. With five it needs the $297 plan, and Claritia comes out ahead. With ten it's HighLevel again, by a distance, until you add the texts.
+The winner changes, and then it changes back. With three clients HighLevel is cheapest, because its $97 plan covers all three. With five it needs the $297 plan, and Claritia comes out $2 ahead, or a bit more once you add HighLevel's usage. With ten it's HighLevel again, by a distance, until you add the texts.
 
 The first row always costs the most. It's also the easiest to walk away from. If one of the three annoys you, you swap that one and keep the others.
 
@@ -337,7 +337,7 @@ Get out your last invoices as well. Write "client", "person", "account" or "flat
 
 Then try the new tool on one client, and not the easy one. Pick somebody who tells you when things are confusing.
 
-And do the sum again when you grow. At seven clients we'd cost you $343, and HighLevel is still $297. The right tool at three clients can be the wrong one at seven, and we're not an exception.
+And do the sum again when you grow. At seven clients we'd cost you $413, and HighLevel is still $297. The right tool at three clients can be the wrong one at seven, and we're not an exception.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website, and see next month's emails and posts drafted in their voice. No card for the first 14 days.
 
@@ -353,7 +353,7 @@ Campaign Monitor if email is what you sell. Claritia if the same client also pay
 
 ### Can I run all my clients on one Claritia plan?
 
-No. Each client brand needs its own workspace and its own plan, at $49 a month, or $39 billed yearly.
+No. Each client brand needs its own workspace and its own plan, at $59 a month, or $47 billed yearly.
 
 ### Is GoHighLevel worth it for a small agency?
 
@@ -361,4 +361,4 @@ If you sell websites, follow-up and a CRM together, yes. If your clients want a 
 
 ### Do clients have to pay for a login?
 
-Mostly not. Planable, Sendible, Campaign Monitor and Claritia don't charge for people. SocialPilot has free client seats from Agency, and Ziflow's reviewers are free.
+Mostly not. Planable, Sendible, Campaign Monitor and Claritia's paid plans don't charge for people. SocialPilot has free client seats from Agency, and Ziflow's reviewers are free.

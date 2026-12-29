@@ -81,20 +81,20 @@ An example shows how the two limits work together. We'll use a summer camp, with
 
 The director fits on Pro, because one login and 1,500 entries are both within its limits. With four staff the camp is no busier than before, but it needs Team for the logins. With eight staff it needs Business, again because of the logins, since Team's 10,000 entries would have been enough.
 
-We've put the price of Claritia, our own product, next to each one. The two tools charge for different things, so the comparison helps to show what you're paying for. Claritia doesn't limit the number of users, and its plan depends on the number of form answers and emails instead. The camp would be on Growth at the first two sizes, and on Pro at the third because it has more than 2,000 answers a month.
+We've put the price of Claritia, our own product, next to each one. The two tools charge for different things, so the comparison helps to show what you're paying for. Claritia doesn't limit the number of users on its paid plans, and the plan you need depends on the number of form answers and emails instead. The camp would be on Growth at the first two sizes, and on Pro at the third because it has more than 2,500 answers a month.
 
 :::chart
 title: Monthly price at three sizes, billed monthly
 unit: $
 series: Cognito Forms | Claritia
-One director: 24 | 49
-Four staff: 62 | 49
-Eight staff: 129 | 149
+One director: 24 | 59
+Four staff: 62 | 59
+Eight staff: 129 | 199
 :::
 
-For the director working alone, Cognito Forms costs less than half as much, and there's no reason to pay more for the forms alone. With four staff, Claritia is $13 a month cheaper, because adding three people doesn't change its price. With eight staff and thousands of entries, Cognito Forms is cheaper again, this time by $20. Yearly billing lowers all six prices, but the cheaper tool stays the same at each size.
+For the director working alone, Cognito Forms costs less than half as much, and there's no reason to pay more for the forms alone. With four staff, Claritia is $3 a month cheaper, because adding three people doesn't change its price. With eight staff and thousands of entries, Cognito Forms is cheaper again, this time by $70. Yearly billing lowers all six prices, but the cheaper tool stays the same at each size.
 
-For anything larger, the difference grows. Cognito Forms has unlimited entries on Enterprise at $199 a month, and Claritia's plan with unlimited answers is $399.
+For anything larger, the difference grows. Cognito Forms has unlimited entries on Enterprise at $199 a month, and Claritia's plan with unlimited answers is $499.
 
 There is one more point that applies to camps in particular. Registration forms for children often ask about allergies and medicines, and health details can be covered by privacy rules. Cognito Forms offers HIPAA on Enterprise only, and Claritia doesn't support it at all. If you collect this kind of information, find out which rules apply to you before you compare prices, because the answer may leave you with one plan to choose from.
 
@@ -189,7 +189,7 @@ It suits you less when most of the work starts after the form is sent. Suppose y
 
 ## Claritia as an alternative to Cognito Forms
 
-[Claritia](/) is our marketing platform for email, social posts and forms. It starts at $49 a month, or $39 billed yearly, and includes 2,000 form answers, 10,000 emails and unlimited teammates. Its [forms](/platform/forms) have conditional questions, price calculations, and save and finish later on every plan. They take payments through Stripe, PayPal or Square from Growth, which is the first paid plan.
+[Claritia](/) is our marketing platform for email, social posts and forms. The Growth plan costs $59 a month, or $47 billed yearly, and includes 2,500 form answers, 10,000 emails and unlimited teammates. Its [forms](/platform/forms) have conditional questions, price calculations, and save and finish later on every plan. They take payments through Stripe, PayPal or Square from Growth, which is the first paid plan.
 
 The main difference is what happens after someone presses the button. In Claritia, a form answer can start a series of emails. For the camp, it could look like this:
 
@@ -205,7 +205,7 @@ The director writes or approves these emails once. After that, every new family 
 
 ![A report download form with three things switched on for each new answer: add to HubSpot, post in Slack and send the report](/assets/blog/ui/ui-app-forms.webp)
 
-Claritia doesn't do everything that Cognito Forms does. It has no client portal and no approval steps for requests, and it has no free plan after the 14-day trial. If those are the reasons you're considering Cognito Forms, it's the better choice for you. The same is true if you work alone and only need forms, because Pro costs less.
+Claritia doesn't do everything that Cognito Forms does. It has no client portal and no approval steps for requests, and its Free plan doesn't take payments or e-signatures. If those are the reasons you're considering Cognito Forms, it's the better choice for you. The same is true if you work alone and only need forms, because Pro costs less.
 
 ## FAQs about Cognito Forms pricing
 

@@ -12,7 +12,7 @@ Then it's the busy month. There's the weekly newsletter, an invitation, a remind
 
 So you either pay $42 more every month for the sake of October, or you skip the reminder about the rain.
 
-Or you look around, which is what we did. Below are eight tools and what each one charges for that kind of month, with three people logged in. The prices are from December 22, 2026, and we've left Campaign Monitor's holiday sale out of it. Claritia is ours and it's listed first, for teams that have a whole event to get ready and not only the emails about it. Four of the others are cheaper for this job, and we say which.
+Or you look around, which is what we did. Below are eight tools and what each one charges for that kind of month, with three people logged in. The prices are from December 22, 2026 (ours from December 29), and we've left Campaign Monitor's holiday sale out of it. Claritia is ours and it's listed first, for teams that have a whole event to get ready and not only the emails about it. Six of the others are cheaper for this job, and we say which.
 
 ## Is It Worth Leaving Over One Month?
 
@@ -53,24 +53,25 @@ That's how a lot of Campaign Monitor teams work, and it's a good way to work. Th
 
 [Claritia](/platform/email) is an AI marketing platform that does that first round, and it's our own product. You tell it about the supper and the date. It drafts the invitation, the reminder, the posts and the form. Your checker leaves comments and fixes the start time. The owner opens the card, sees what it says, who's getting it and when, and approves it. She does have to approve it, or it doesn't go.
 
-There's no limit of five or ten or twelve per person. You pay for the emails you send, so October costs more than February. For the orchard, that's $59 in an ordinary month and $79 in the autumn.
+There's no limit of five or ten or twelve per person. You pay for the emails you send, so October costs more than February. For the orchard, that's $74 in an ordinary month and $104 in the autumn.
 
 **Pros:**
-- Unlimited users, as you have now
+- Unlimited users on paid plans, as you have now
 - The posts and the form are part of the job
 - A quiet month costs less
 
 **Cons:**
-- If email is all you need, four tools below cost less
+- If email is all you need, six tools below cost less
 - No reselling to clients under your own logo
 - No phone support
 
 **[Pricing](/pricing):**
-- Growth: $49/month with 10,000 emails ($39 billed yearly)
-- Extra emails: $10/month per 10,000
-- Pro: $149/month, 50,000 emails
+- Free: $0, 500 emails, 1 person
+- Growth: $59/month with 10,000 emails ($47 billed yearly)
+- Extra emails on Growth: $15/month per 10,000, up to three times
+- Pro: $199/month, 50,000 emails
 
-**The orchard in October:** $79
+**The orchard in October:** $104
 
 ### 2. Zoho Campaigns
 
@@ -269,9 +270,9 @@ If good timing is all you want, look at Campaign Monitor's own Premier plan befo
 | Moosend Pro | $48 | Unlimited | 5 |
 | MailerLite Comfort | $49 | About 10 | 3 |
 | Mailchimp Essentials | $75 | 10 | 3 |
-| [Claritia Growth](/) and three packs | $79 | You pay by the email | Unlimited |
 | Benchmark Email Pro | $79 | 10 | 3, two of them extra |
 | Flodesk Everything | $99 | Unlimited | 3 |
+| [Claritia Growth](/) and three packs | $104 | You pay by the email | Unlimited |
 | **Campaign Monitor Essentials** | **$117** | **Unlimited** | **Unlimited** |
 | ActiveCampaign Pro, billed yearly | $205 | 12 | 3 |
 
@@ -302,7 +303,7 @@ If the limit is your only complaint, Zoho Campaigns removes it for $31 and Moose
 
 And if you only go over once a year, just pay for the extra emails and enjoy the cider.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next event. Thirty days is enough to go from the invitation to the thank-you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next event. The 14-day trial is enough to draft everything from the invitation to the thank-you.
 
 ## FAQ
 

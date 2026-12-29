@@ -157,7 +157,7 @@ Both tools assume that someone has time to run them. In many small shops nobody 
 
 The Instagram and Facebook posts are made in the same place, and they wait for your approval in the same way. You can connect your store during the free trial, so you can see an email start from a real Shopify order before you pay.
 
-Claritia charges for the emails you send. If you write to everyone four times a month, 2,500 people cost $49 and 5,000 cost $59, billed monthly, and your helpers can have their own logins. That is $3 and $13 more than Flodesk for the same lists. You'd pay the difference for the social posts, the forms and the help with writing, so if you only need newsletters, Flodesk costs less.
+Claritia charges for the emails you send. If you write to everyone four times a month, 2,500 people cost $59 and 5,000 cost $74, billed monthly, and your helpers can have their own logins. That is $13 and $28 more than Flodesk for the same lists. You'd pay the difference for the social posts, the forms and the help with writing, so if you only need newsletters, Flodesk costs less.
 
 There are also things it does less well than the other two. It can remind a Shopify customer about an unfinished checkout after an hour, if they entered their email address, but it doesn't do that for other store platforms and it can't react to product views. For emails based on browsing, Klaviyo is the better choice. Claritia has no checkout pages of its own either, so if you want to sell without a store, choose Flodesk.
 

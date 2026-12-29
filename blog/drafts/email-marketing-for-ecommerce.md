@@ -275,18 +275,18 @@ Put a second reminder in your calendar for the day the sale ends, to change it a
 
 ## What Does Ecommerce Email Marketing Cost?
 
-It depends on what you're charged for. Some tools count the emails you send. Others count the people on your list, whether you write to them or not. We worked it out for a store that emails everybody four times a month, using monthly prices we read on December 22, 2026.
+It depends on what you're charged for. Some tools count the emails you send. Others count the people on your list, whether you write to them or not. We worked it out for a store that emails everybody four times a month, using monthly prices we read on December 22, 2026, and our own from December 29.
 
 | Tool | 5,000 people | 10,000 people | Charges for |
 |---|---|---|---|
 | [Shopify Messaging](https://www.shopify.com/email-marketing) | $10 | $30 | Emails. The first 10,000 a month are free, then it's $1 per 1,000 |
-| [Claritia](/pricing) Growth | $59 | $79 | Emails. Social posts and forms are included |
+| [Claritia](/pricing) Growth | $74 | $104 | Emails. Social posts and forms are included |
 | [Omnisend](https://www.omnisend.com/pricing/) Standard | $81 | $132 | People |
 | [Klaviyo](https://www.klaviyo.com/pricing) Email | $100 | $150 | People, meaning everyone it's able to email |
 
 Automatic emails count as well. If the bird shop has 300 orders a month and each one leads to four emails, that's 1,200 more. On the tools that charge by the email, leave a little room.
 
-Then compare it with what an order is worth to you. Say the bird shop keeps $14 of its $38 after the seed, the box and the shipping. Claritia at $59 has to bring in five extra orders a month to pay for itself, and Klaviyo at $100 needs eight. With 5,000 people on the list, either is possible, so the price shouldn't settle it. If you keep $2 an order, that same $59 takes 30 orders, and you should start with the cheapest thing that works.
+Then compare it with what an order is worth to you. Say the bird shop keeps $14 of its $38 after the seed, the box and the shipping. Claritia at $74 has to bring in six extra orders a month to pay for itself, and Klaviyo at $100 needs eight. With 5,000 people on the list, either is possible, so the price shouldn't settle it. If you keep $2 an order, that same $74 takes 37 orders, and you should start with the cheapest thing that works.
 
 ## Which Tool Should You Use?
 

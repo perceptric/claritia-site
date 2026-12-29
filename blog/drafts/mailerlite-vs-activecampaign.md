@@ -149,7 +149,7 @@ When people look for a more powerful tool, what they lack is sometimes time. The
 
 ![Two versions of an email tested in Claritia, with the winner sent to the rest](/assets/blog/ui/ui-email-ab-test.webp)
 
-For her 5,000 contacts, Claritia costs $59 a month at four emails each, billed monthly, and every coach can have a login. That is more than MailerLite and less than ActiveCampaign Plus.
+For her 5,000 contacts, Claritia costs $74 a month at four emails each, billed monthly, and every coach can have a login. That is more than MailerLite and less than ActiveCampaign Plus.
 
 Each of the three is the better choice for a different need. If you only send email, MailerLite costs less. If your follow-up ends with a salesperson, choose ActiveCampaign, because Claritia has no pipeline or lead scoring. Claritia fits when the plan is clear and nobody has the time to write all the pieces.
 

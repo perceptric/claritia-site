@@ -110,7 +110,7 @@ The first line fetches the form and the second marks the spot. The script loads 
 
 ![The share panel for a Claritia form, with a link, the embed code and a row of display choices](/assets/blog/ui/ui-forms-share.webp)
 
-Steps, conditional questions and follow-up emails are on every plan, and so are HubSpot and ten other CRMs. Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $49 a month or $39 billed yearly. The trial is 14 days, and after that you need a paid plan.
+Steps, conditional questions and follow-up emails are on every plan. HubSpot and ten other CRMs are on every paid plan and in the trial, and Salesforce is only on Scale. To write the follow-up emails in your own words and choose when they go, you need Growth, at $59 a month or $47 billed yearly. The trial is 14 days, and after that you move to the Free plan, which takes 100 answers a month, shows our badge and doesn't send leads to a CRM.
 
 There's also a middle way. If you love the form you've made in Framer, Claritia can receive its answers and send the follow-up, and you keep your design. There's more about that on our [Framer page](/integrations/framer).
 
@@ -156,9 +156,9 @@ For the glass studio, with yearly prices all round:
 
 - **Framer's form, sending email:** $10
 - **Framer's form and Zapier, into a CRM:** about $30
-- **Framer and an embedded Claritia form, with follow-up emails:** $49
+- **Framer and an embedded Claritia form, with follow-up emails:** $57
 
-If the CRM is all you're missing, the second one is the better deal. The third earns its extra $19 when you also want the questions to change and the email to go out.
+If the CRM is all you're missing, the second one is the better deal. The third earns its extra $27 when you also want the questions to change and the email to go out.
 
 ## Before You Publish
 

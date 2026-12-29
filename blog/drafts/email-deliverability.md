@@ -174,7 +174,7 @@ Stay on the shared one, and choose an email tool that's strict about who it lets
 
 ## Where Claritia Fits In
 
-We make [Claritia](/platform/email), so this is us talking about our own tool. Campaigns go out from your own domain, and you can see that SPF, DKIM and DMARC pass. From the Pro plan, at $149 a month, it also shows bounces and spam complaints for each mailbox provider, so number 4 on the monthly check has some company. Opens and clicks made by software aren't counted. A new domain starts at 500 emails a day, and the limit doubles each week.
+We make [Claritia](/platform/email), so this is us talking about our own tool. Campaigns go out from your own domain, and you can see that SPF, DKIM and DMARC pass. From the Pro plan, at $199 a month, it also shows bounces and spam complaints for each mailbox provider, so number 4 on the monthly check has some company. Opens and clicks made by software aren't counted. A new domain starts at 500 emails a day, and the limit doubles each week.
 
 It has limits. It can't promise you the inbox, and it can't show you which folder an email landed in. If you want test inboxes, you'll need a separate tool. You'd still set up Google Postmaster Tools yourself, too.
 

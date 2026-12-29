@@ -12,7 +12,7 @@ When a website says it has an "AI social media manager," it's fair to ask how ma
 
 Usually it's three or four. Writing is the easy one, and they all do it. Deciding what to write about is harder, and that's where the better ones earn their money. Answering comments is where most of them go quiet.
 
-So for each of the 7 tools below, we looked at the same thing: what it does by itself, and what's still your job afterwards. We read the prices on December 22, 2026, and went through each company's help pages on December 28. We haven't run an account with them for a month, so we won't tell you whose captions are funniest. Claritia is ours, and it's first for businesses that want posts and emails planned together. It doesn't make pictures. If you need those, start at number 2.
+So for each of the 7 tools below, we looked at the same thing: what it does by itself, and what's still your job afterwards. We read the prices on December 22, 2026 (ours on December 29), and went through each company's help pages on December 28. We haven't run an account with them for a month, so we won't tell you whose captions are funniest. Claritia is ours, and it's first for businesses that want posts and emails planned together. It doesn't make pictures. If you need those, start at number 2.
 
 ## What Is an AI Social Media Manager?
 
@@ -75,8 +75,9 @@ She doesn't make images or videos. You'd use your own, and for glass that's no h
 - More than you need if you never send email
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, 5 accounts, 1,000 AI credits
-- Pro: $149/month, 15 accounts, 5,000 AI credits
+- Free: $0, 1 account, 100 AI credits
+- Growth: $59/month, or $47 billed yearly, 5 accounts, 2,000 AI credits
+- Pro: $199/month, 15 accounts, 7,500 AI credits
 - 14-day trial, no card
 
 **Still your job:** the photos, the facts, and saying yes

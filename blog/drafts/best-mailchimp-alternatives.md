@@ -10,7 +10,7 @@ Mailchimp charges you for people who asked you to stop emailing them. It won't s
 
 Most people find this out by accident. The bill goes up, the list hasn't really grown, and somebody finally opens the audience page and sees two numbers where they expected one.
 
-So before we show you nine other tools, we'll show you how to fix that for free. For some of you it'll be enough, and you can close this tab in five minutes. For everyone else, we've priced all nine with the same bookshop's list, today and at 10,000 people. We read the prices on December 22, 2026. One of the nine is ours. Claritia goes first because it suits shops that do email and social media with the same two pairs of hands, and we've written down where Mailchimp is still better than us.
+So before we show you nine other tools, we'll show you how to fix that for free. For some of you it'll be enough, and you can close this tab in five minutes. For everyone else, we've priced all nine with the same bookshop's list, today and at 10,000 people. The prices are from December 22, 2026, except ours, which are from December 29. One of the nine is ours. Claritia goes first because it suits shops that do email and social media with the same two pairs of hands, and we've written down where Mailchimp is still better than us.
 
 ## Try This Before You Leave Mailchimp
 
@@ -54,24 +54,25 @@ An author is coming to the bookshop in May. That's one newsletter, a reminder, s
 
 The bill follows the emails you send. Those 450 people who left would cost you nothing here, archived or not.
 
-Mailchimp is ahead of us in a few places. It connects to more than 300 apps and we connect to about 65, so check for the ones you can't live without. It has a free plan. And if you run a big online store, Klaviyo knows more about your shoppers than we do. There's a longer [comparison with Mailchimp](/compare/mailchimp) if you're deciding between the two.
+Mailchimp is ahead of us in a few places. It connects to more than 300 apps and we connect to about 65, so check for the ones you can't live without. And if you run a big online store, Klaviyo knows more about your shoppers than we do. There's a longer [comparison with Mailchimp](/compare/mailchimp) if you're deciding between the two.
 
 **Pros:**
 - Emails, posts and forms get written together
 - You don't pay for contacts, subscribed or otherwise
-- Everybody at the shop can log in
+- Everybody at the shop can log in, on any paid plan
 
 **Cons:**
 - Far fewer integrations than Mailchimp
-- A 14-day trial, and no free plan after it
+- A small Free plan: 500 emails a month, for one person
 - No TikTok, YouTube or Pinterest
 
 **[Pricing](/pricing):**
-- Growth: $49/month, or $39 billed yearly, for 10,000 emails
-- Pro: $149/month for 50,000 emails
-- Scale: $399/month for 200,000 emails
+- Free: $0 for 500 emails
+- Growth: $59/month, or $47 billed yearly, for 10,000 emails
+- Pro: $199/month for 50,000 emails
+- Scale: $499/month for 200,000 emails
 
-**What the bookshop pays:** $49 a month
+**What the bookshop pays:** $59 a month
 
 ### 2. MailerLite
 
@@ -304,7 +305,7 @@ Here's the bookshop now, and the bookshop with 10,000 people if things go well. 
 | Tool | 2,200 people | 10,000 people | Do unsubscribed people count? |
 |---|---|---|---|
 | Mailchimp Standard | $60 after a cleanup | $135 | Yes, until you archive them |
-| [Claritia](/) | $49 | $79 | No |
+| [Claritia](/) | $59 | $104 | No |
 | MailerLite Comfort | $33 | $89 | No |
 | EmailOctopus Pro | $20 | $44.50 | Ask them |
 | Klaviyo Email | $60 | $150 | No |
@@ -314,9 +315,9 @@ Here's the bookshop now, and the bookshop with 10,000 people if things go well. 
 | beehiiv Lite | $79 | $139 | Ask them |
 | AWeber Lite | $35 | $100 | Ask them |
 
-Read the two columns together. MailerLite is $16 cheaper than us for the small list and $10 dearer for the big one. ActiveCampaign nearly quadruples. Flodesk just sits there.
+Read the two columns together. MailerLite is $26 cheaper than us for the small list and $15 cheaper for the big one. ActiveCampaign nearly quadruples. Flodesk just sits there.
 
-Ours moves with how often you write. If the shop got excited and emailed 10,000 people twice a week, we'd cost $109 and most of the others wouldn't change. Multiply your people by your emails before you compare anything.
+Ours moves with how often you write. If the shop got excited and emailed 10,000 people twice a week, we'd cost $229 and most of the others wouldn't change. Multiply your people by your emails before you compare anything.
 
 ## Which Free Plan Holds the Most People?
 
@@ -330,6 +331,7 @@ Mailchimp's free plan stops at 250 contacts and 500 emails a month, which is one
 | [Mailjet](https://www.mailjet.com/pricing/) | 1,000 | 6,000 | 200 emails a day |
 | [Zoho Campaigns](https://www.zoho.com/campaigns/pricing.html) | 500 | 2,000 | Few emails |
 | MailerLite | 250 | 2,500 | As small as Mailchimp's |
+| Claritia | No limit | 500 | One user, and as few emails as Mailchimp |
 
 Watch Mailjet's daily limit. A newsletter to 1,000 people takes five days to go out, so the last 200 hear about Saturday's event on Monday.
 

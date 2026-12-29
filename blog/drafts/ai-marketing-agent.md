@@ -29,7 +29,7 @@ You'll probably end up using all three. The agent plans the class, the automatio
 
 | Agent | Type the request and you get | Does it wait for you? | Starts at |
 |---|---|---|---|
-| [Claritia](#1-claritia) | A dated plan, with the emails, posts and form drafted | Yes, every time | $49/month |
+| [Claritia](#1-claritia) | A dated plan, with the emails, posts and form drafted | Yes, every time | $59/month |
 | [Brew](#2-brew) | A designed email, or a series | It doesn't say | $99/month |
 | [Jasper](#3-jasper) | Copy that sounds like your brand | It only writes, so yes | $69/month a person |
 | [Simplified](#4-simplified) | Posts, pictures and email copy | Yes | $19/month, billed yearly |
@@ -58,17 +58,18 @@ It won't buy ads or write blog articles, and it doesn't post to TikTok. If your 
 **Pros:**
 - Emails, posts and the form come from the same plan
 - The form can take payment through Stripe on any paid plan
-- One price for everyone in the shop
+- One price for everyone in the shop on a paid plan
 
 **Cons:**
 - Four social networks, none of them for video
 - Payments in forms aren't part of the trial
-- No free plan once the 14 days are up
+- The Free plan stops at 500 emails a month and one person
 
 **[Pricing](/pricing):**
-- Growth: $49/month, 10,000 emails
-- Pro: $149/month, 50,000 emails
-- Scale: $399/month, 200,000 emails
+- Free: $0, 500 emails a month
+- Growth: $59/month, 10,000 emails
+- Pro: $199/month, 50,000 emails
+- Scale: $499/month, 200,000 emails
 
 ### 2. Brew
 
@@ -277,7 +278,7 @@ If the plan is good and the writing is a bit flat, keep that one. You can fix a 
 
 ## Is It Worth the Money?
 
-A full class is 16 places at $45, so $720 before the cost of the tools and the tea. Two places bring in $90. If an agent fills two chairs that would have stayed empty, a $49 plan is paid for that month.
+A full class is 16 places at $45, so $720 before the cost of the tools and the tea. Two places bring in $90. If an agent fills two chairs that would have stayed empty, a $59 plan is paid for that month.
 
 We can't tell you it will. Nobody can, and some of those 16 would have come anyway. Give everyone a link you can trace and count at the end.
 

@@ -174,7 +174,7 @@ Be careful with two things when you connect them.
 
 **Two unsubscribe links.** If somebody in sales sends a little newsletter from HubSpot's free tools, a customer can opt out there and still hear from you here. Do all your marketing from one place.
 
-It's $49 a month, or $39 paid yearly, for 10,000 emails and as many people on your team as you like. The connection is part of the free trial, so you can try it with your own contacts. You'd be giving up ads management, lead scoring and the kind of reports Professional is good at. If you'd like to see what else works next to a CRM, we've written about [HubSpot alternatives](/blog/best-hubspot-alternatives).
+It's $59 a month, or $47 paid yearly, for 10,000 emails and as many people on your team as you like. The connection is part of the free trial, so you can try it with your own contacts, but it isn't on the Free plan that comes after. You'd be giving up ads management, lead scoring and the kind of reports Professional is good at. If you'd like to see what else works next to a CRM, we've written about [HubSpot alternatives](/blog/best-hubspot-alternatives).
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild one follow-up series while HubSpot is still running.
 
