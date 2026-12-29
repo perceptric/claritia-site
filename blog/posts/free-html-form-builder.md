@@ -220,7 +220,7 @@ Plans are priced mainly by monthly email volume, and none of them charges for fo
 - **Free trial:** 14 days of the Pro plan for $0, and you don't need a card. You can send 1,000 emails and collect 250 submissions.
 - **Free:** $0, for 500 emails and 100 submissions a month, with Claritia's badge on your forms.
 - **Growth:** $59 a month, or $47 billed yearly, for 10,000 emails and 2,500 submissions a month. HubSpot and other CRMs, e-signatures, Stripe payments, a redirect after submit and your own wording for follow-up emails start here.
-- **Pro:** $199 a month, or $159 billed yearly, for 50,000 emails and 10,000 submissions a month. Partial answers and follow-up emails sent from your own domain are included.
+- **Pro:** $199 a month, or $159 billed yearly, for 50,000 emails and 10,000 submissions a month. Follow-up emails sent from your own domain are included.
 - **Scale:** $499 a month, or $399 billed yearly, for 200,000 emails and unlimited submissions a month. Salesforce and forms on your own domain start here.
 - **Enterprise:** Custom.
 

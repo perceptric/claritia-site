@@ -237,7 +237,7 @@ The trial lasts 14 days, needs no card, and covers 1,000 emails, 250 form submis
 
 - **Free:** $0 for one person, with 500 emails, 100 submissions and 100 AI credits a month. Forms carry a Claritia badge.
 - **Growth:** $59 a month, or $47 when you pay for the year. The monthly limits are 10,000 emails, 2,500 submissions and 2,000 AI credits. Your own email wording and timing start here, along with CRM connections, e-signatures and Stripe payments.
-- **Pro:** $199 a month, or $159 when you pay for the year. The limits rise to 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds partial answers and a custom sending domain for follow-ups.
+- **Pro:** $199 a month, or $159 when you pay for the year. The limits rise to 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds a custom sending domain for follow-ups.
 - **Scale:** $499 a month, or $399 when you pay for the year. Submissions are unlimited, with 200,000 emails and 20,000 AI credits a month. Salesforce and forms on your own domain are the main additions.
 - **Enterprise:** custom volume and a named account manager.
 

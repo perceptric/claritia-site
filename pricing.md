@@ -30,7 +30,6 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 | Custom brand | – | Yes | Yes | Yes | Yes |
 | e-Signatures | – | Yes | Yes | Yes | Yes |
 | Payments | – | Yes | Yes | Yes | Yes |
-| Partial answers, with the question each person stopped on | – | – | Yes | Yes | Yes |
 | Your own domain for forms | – | – | – | Yes | Yes |
 | **Email** | | | | | |
 | Follow-up emails after each submission | Yes | Yes | Yes | Yes | Yes |

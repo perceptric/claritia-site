@@ -165,7 +165,7 @@ Plans differ mainly in how many emails you can send each month:
 - **Free trial:** 14 days of Pro, no card. It covers 1,000 emails, 250 form submissions and 100 AI credits.
 - **Free:** $0 for one person. You get 500 emails, 100 submissions and 100 AI credits a month.
 - **Growth:** $47 a month billed yearly, or $59 monthly. You get 10,000 emails, 2,500 submissions, 2,000 AI credits and connections to HubSpot and other CRMs.
-- **Pro:** $159 a month billed yearly, or $199 monthly. You get 50,000 emails, 10,000 submissions, 7,500 AI credits and partial answers.
+- **Pro:** $159 a month billed yearly, or $199 monthly. You get 50,000 emails, 10,000 submissions, and 7,500 AI credits.
 - **Scale:** $399 a month billed yearly, or $499 monthly. You get 200,000 emails, 20,000 AI credits, unlimited submissions, Salesforce and your own domain for forms.
 - **Enterprise:** a custom plan with a named account manager.
 

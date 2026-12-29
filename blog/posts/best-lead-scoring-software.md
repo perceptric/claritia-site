@@ -233,7 +233,7 @@ The price follows how many emails you send, and seats are free on every paid pla
 - **Free trial:** 14 days with 1,000 emails, 250 form submissions and 100 AI credits. You can connect a CRM, apart from Salesforce.
 - **Free:** $0 for one person, with 500 emails, 100 submissions and 100 AI credits a month, but no CRM connections.
 - **Growth:** $59 a month, or $47 billed yearly, with 10,000 emails, 2,500 submissions and 2,000 AI credits a month. HubSpot and most other CRM connections start here.
-- **Pro:** $199 a month, or $159 billed yearly, with 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds partial answers and follow-up emails from your own domain.
+- **Pro:** $199 a month, or $159 billed yearly, with 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds follow-up emails from your own domain.
 - **Scale:** $499 a month, or $399 billed yearly, with 200,000 emails, unlimited submissions and 20,000 AI credits. Salesforce sync starts here.
 - **Enterprise:** custom volume and a named account manager.
 

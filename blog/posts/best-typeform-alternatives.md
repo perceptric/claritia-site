@@ -180,7 +180,7 @@ You pay for the emails you send, and every plan has forms and social posts. Paid
 - **Free trial:** 1,000 emails, 250 form submissions and 100 AI credits over 14 days, with no card. Then you move to Free.
 - **Free, $0:** 500 emails, 100 submissions and 100 AI credits a month for one person, with a Claritia badge on your forms.
 - **Growth, $59 a month ($47 on yearly billing):** 10,000 emails, 2,500 submissions and 2,000 AI credits a month. It includes HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro, $199 a month ($159 on yearly billing):** 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds partial answers and your own sending domain for follow-ups.
+- **Pro, $199 a month ($159 on yearly billing):** 50,000 emails, 10,000 submissions and 7,500 AI credits. It adds your own sending domain for follow-ups.
 - **Scale, $499 a month ($399 on yearly billing):** 200,000 emails, 20,000 AI credits, unlimited submissions and Salesforce.
 - **Enterprise:** custom limits and a named account manager.
 

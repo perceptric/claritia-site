@@ -193,7 +193,7 @@ You pay by the number of emails you send. Every plan includes forms and social p
 - **Free trial:** 14 days at no cost. It covers 1,000 emails, 250 submissions and 100 AI credits.
 - **Free:** $0. One person gets 100 submissions, 500 emails and 100 AI credits a month. It has no CRM sync, and forms show a Claritia badge.
 - **Growth:** $59 a month ($47 billed yearly), with 10,000 emails, 2,500 submissions and 2,000 AI credits a month. CRMs such as HubSpot, e-signatures and Stripe payments start here.
-- **Pro:** $199 a month ($159 billed yearly), with 50,000 emails, 10,000 submissions and 7,500 AI credits a month. It adds partial answers, a custom tracking domain, inbox health and follow-up emails from your own domain.
+- **Pro:** $199 a month ($159 billed yearly), with 50,000 emails, 10,000 submissions and 7,500 AI credits a month. It adds a custom tracking domain, inbox health and follow-up emails from your own domain.
 - **Scale:** $499 a month ($399 billed yearly), with 200,000 emails, 20,000 AI credits and unlimited submissions a month. You can also connect Salesforce and show forms on your own web address.
 - **Enterprise:** custom volume and a named account manager.
 

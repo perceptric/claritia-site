@@ -344,7 +344,7 @@ Claritia's price depends on how many emails you send, and social posts are inclu
 | Free trial | $0 for 14 days | $0 for 14 days | 250 form submissions, 1,000 emails and 100 AI credits for the whole trial, no card needed |
 | Free | $0 | $0 | 100 submissions, 500 emails and 100 AI credits for one person, with a Claritia badge on forms |
 | Growth | $59 a month | $47 a month | 2,500 submissions, 10,000 emails, 2,000 AI credits, HubSpot and other CRMs, e-signatures, Stripe payments |
-| Pro | $199 a month | $159 a month | 10,000 submissions, 50,000 emails, 7,500 AI credits, partial answers, inbox health, a custom tracking domain, follow-up emails from your own domain |
+| Pro | $199 a month | $159 a month | 10,000 submissions, 50,000 emails, 7,500 AI credits, inbox health, a custom tracking domain, follow-up emails from your own domain |
 | Scale | $499 a month | $399 a month | Unlimited submissions, 200,000 emails, 20,000 AI credits, Salesforce, your own domain for forms |
 | Enterprise | Custom | Custom | Custom volume and a named account manager |
 

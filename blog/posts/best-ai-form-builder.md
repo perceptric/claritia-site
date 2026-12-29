@@ -188,7 +188,7 @@ Plans differ mainly by email volume. All of them include forms and social posts,
 | Scale | $499 | $399 a month | 200,000 | Unlimited | 20,000 |
 | Enterprise | Custom | Custom | Custom | Unlimited | Custom |
 
-Outside the trial, the limits are monthly. CRM connections are on every paid plan and in the trial, and e-signatures and Stripe payments start on Growth. Pro adds partial answers and follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 more emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
+Outside the trial, the limits are monthly. CRM connections are on every paid plan and in the trial, and e-signatures and Stripe payments start on Growth. Pro adds follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. If you run short, 10,000 more emails cost $15 a month on Growth, $10 on Pro and $7 on Scale.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and type the sentence you would use to explain your form to a colleague.
 

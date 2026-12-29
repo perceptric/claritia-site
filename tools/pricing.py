@@ -30,7 +30,7 @@ PLANS = [
      "emails": 50000, "credits": 7500, "forms": 10000, "social": 15, "users": None, "pack": (10, 5), "credit": 22,
      "btn": ("Start free trial", SIGNUP, "primary"), "plus": "Growth",
      "top": [("mail", "Follow-ups from your own domain"), ("link", "Your own domain on tracked links"), ("chart", "Inbox health, so you know emails land"),
-             ("list", "Half-finished answers, saved"), ("chat", "Priority email help")]},
+             ("plus", "Lower price for extra emails"), ("chat", "Priority email help")]},
     {"id": "scale", "name": "Scale", "for": "For big lists and a sales team", "m": 499, "y": 399,
      "emails": 200000, "credits": 20000, "forms": None, "social": 50, "users": None, "pack": (7, None), "credit": 18,
      "btn": ("Start free trial", SIGNUP, "ghost"), "plus": "Pro",
@@ -75,7 +75,6 @@ GROUPS = [
         ("star", "Custom brand", [N, Y, Y, Y, Y]),
         ("pen", "e-Signatures", [N, Y, Y, Y, Y]),
         (["stripe.svg", "paypal.svg", "square.svg"], "Payments", [N, Y, Y, Y, Y]),
-        ("list", "Partial answers, with the question each person stopped on", [N, N, Y, Y, Y]),
         ("globe", "Your own domain for forms", [N, N, N, Y, Y]),
     ]),
     ("Email", [

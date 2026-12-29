@@ -195,7 +195,7 @@ You pay for the emails you send, with no charge per form, or per person on a pai
 - **Free trial:** $0 for 14 days, with 1,000 emails, 250 form submissions and 100 AI credits. No card needed.
 - **Free:** $0, for one login. The monthly limits are 100 submissions, 500 emails and 100 AI credits. Google Sheets is included.
 - **Growth:** $59 a month ($47 billed yearly). It includes 10,000 emails, 2,500 submissions and 2,000 AI credits a month, along with HubSpot and other CRMs, e-signatures and Stripe payments.
-- **Pro:** $199 a month ($159 billed yearly) for 50,000 emails, 10,000 submissions and 7,500 AI credits. Partial answers, inbox health and follow-ups from your own domain start here.
+- **Pro:** $199 a month ($159 billed yearly) for 50,000 emails, 10,000 submissions and 7,500 AI credits. Inbox health and follow-ups from your own domain start here.
 - **Scale:** $499 a month ($399 billed yearly) for 200,000 emails, 20,000 AI credits and unlimited submissions, plus Salesforce and your own domain for forms.
 - **Enterprise:** custom volume and a named account manager.
 

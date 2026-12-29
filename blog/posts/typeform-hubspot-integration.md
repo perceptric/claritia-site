@@ -316,7 +316,7 @@ The full list is on our [HubSpot integration page](/integrations/hubspot).
 The 14-day free trial takes 250 submissions, with conditional logic and multi-page forms included. It connects to both HubSpot and Typeform. After it, the Free plan takes 100 submissions a month and still works with Typeform, but HubSpot needs a paid plan:
 
 - **Growth costs $59 a month, or $47 billed yearly.** It adds HubSpot and your own wording and timing for follow-ups.
-- **Pro costs $199 a month, or $159 billed yearly.** It adds follow-up emails from your own domain, plus partial answers.
+- **Pro costs $199 a month, or $159 billed yearly.** It adds follow-up emails from your own domain.
 
 You can compare the rest on our [pricing page](/pricing).
 

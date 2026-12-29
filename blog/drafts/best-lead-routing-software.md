@@ -97,7 +97,7 @@ You can start on the free plan with no card. Paid plans have one price for the w
 
 - **Free:** $0 for 1 person, with 500 emails and 100 submissions a month.
 - **Growth:** $59 a month ($47 billed yearly). Adds unlimited teammates, CRM sync, payments and e-signatures on forms, 10,000 emails and 2,500 submissions a month.
-- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain and partial answers, with 50,000 emails and 10,000 submissions a month.
+- **Pro:** $199 a month ($159 billed yearly). Adds follow-ups from your own domain, with 50,000 emails and 10,000 submissions a month.
 - **Scale:** $499 a month ($399 billed yearly). Adds Salesforce and your own domain for forms, with 200,000 emails and unlimited submissions a month.
 
 ## 2. LeanData

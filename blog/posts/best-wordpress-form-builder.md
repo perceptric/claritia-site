@@ -176,7 +176,7 @@ Plans go mostly by emails sent, so extra forms don't change the price, and neith
 | Free trial | $0 for 14 days | $0 | 1,000 emails, 250 submissions and 100 AI credits in total | Logic, calculations, file uploads |
 | Free | $0 | $0 | 500 emails, 100 submissions, 100 AI credits, for one person | Logic, calculations, file uploads, with a Claritia badge |
 | Growth | $59 | $47 | 10,000 emails, 2,500 submissions, 2,000 AI credits | HubSpot and other CRMs, e-signatures, Stripe payments |
-| Pro | $199 | $159 | 50,000 emails, 10,000 submissions, 7,500 AI credits | Partial answers, inbox health, follow-ups from your own domain |
+| Pro | $199 | $159 | 50,000 emails, 10,000 submissions, 7,500 AI credits | Inbox health, follow-ups from your own domain |
 | Scale | $499 | $399 | 200,000 emails, unlimited submissions, 20,000 AI credits | Salesforce, forms on your own domain |
 
 Enterprise has custom volume and a named account manager. In a busy month, you can add 10,000 emails for $15 on Growth, $10 on Pro or $7 on Scale.

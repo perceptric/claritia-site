@@ -96,7 +96,7 @@ You can start on the Free plan with no card. Paid plans have one price for the w
 
 - **Free:** $0 for 1 person, with 100 form submissions and 500 emails a month.
 - **Growth:** $59 a month ($47 billed yearly) for 2,500 submissions and 10,000 emails. Adds payments with Stripe or PayPal.
-- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions and 50,000 emails. Adds partial answers and follow-ups from your own domain.
+- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions and 50,000 emails. Adds follow-ups from your own domain.
 - **Scale:** $499 a month ($399 billed yearly) for unlimited submissions and 200,000 emails. Adds your own domain for forms.
 
 ## 2. Acuity Scheduling

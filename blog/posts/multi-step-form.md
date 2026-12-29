@@ -216,7 +216,7 @@ button: Finish my form
 
 A related feature, usually called save and finish later, puts the visitor in charge. They ask for a link by email, and it opens the form where they stopped. It suits long forms where people need to go and find a document.
 
-In Claritia, saving to finish later and seeing which page people leave from are on every plan. Partial answers, with the question each person stopped on, start on Pro.
+In Claritia, saving to finish later and seeing which page people leave from are on every plan.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to see which page of your form people leave from, so you know what to fix.
 
@@ -349,7 +349,7 @@ All five tools can split a form into pages. The biggest difference is what you p
 
 | Tool | Multi-step forms start on | Partial answers start on |
 |---|---|---|
-| Claritia | Free plan, 100 submissions a month | Pro, $199 a month ($159 billed yearly) |
+| Claritia | Free plan, 100 submissions a month | Save and finish later, on every plan |
 | [Typeform](https://www.typeform.com/pricing) | Free plan, 10 responses a month | Basic, $28 a month billed yearly |
 | [Fillout](https://www.fillout.com/pricing) | Free plan, 1,000 responses a month | Business, $75 a month billed yearly |
 | [Tally](https://tally.so/pricing) | Free plan, unlimited within fair use | Pro, $29 a month ($24 billed yearly) |
@@ -367,7 +367,6 @@ What each plan gives a multi-step form:
 
 - **Every plan, including Free:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, and a thank-you screen. The Free plan takes 100 submissions a month.
 - **From Growth, $59 a month ($47 billed yearly):** answers sent to your CRM, and 2,500 submissions a month.
-- **From Pro:** partial answers, with the question each person stopped on.
 
 It has gaps. Claritia is newer than the other tools here, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you pair it with a scheduling tool.
 
@@ -444,7 +443,7 @@ As many as the questions need. A 15-question form might have three to five steps
 
 ### Can a multi-step form save answers if someone leaves?
 
-Yes, on many builders, usually on a paid plan. Typeform saves partial answers from Basic, Claritia and Tally from Pro, Fillout on Business, and Gravity Forms with its Partial Entries add-on on Elite.
+Yes, on many builders, usually on a paid plan. Typeform saves partial answers from Basic, Tally from Pro, Fillout on Business, and Gravity Forms with its Partial Entries add-on on Elite. In Claritia, people can save a form and finish it later on every plan.
 
 ### Which multi-step form builder is free?
 

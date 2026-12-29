@@ -215,7 +215,7 @@ You pay for the emails you send. Unlimited forms are part of each plan, and so a
 What each step up adds:
 
 - **Growth** removes the Claritia badge and adds CRMs, e-signatures, Stripe payments, and your own wording and timing for follow-ups.
-- **Pro** adds partial answers, a custom tracking domain, inbox health and follow-ups sent from your own domain.
+- **Pro** adds a custom tracking domain, inbox health and follow-ups sent from your own domain.
 - **Scale** adds Salesforce and your own domain for forms.
 - **Enterprise** has custom prices and volumes, with a named account manager.
 

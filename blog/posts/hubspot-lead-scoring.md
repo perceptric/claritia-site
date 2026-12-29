@@ -386,7 +386,7 @@ Hidden fields can carry UTM tags, the page and the referrer, so you can score by
 What you get depends on the plan:
 
 - **Every paid plan, from $59 a month ($47 yearly):** form calculations, which add up points as someone answers, and the HubSpot connection. The free trial has both. The Free plan has the calculations and no HubSpot.
-- **Pro, $199 a month ($159 yearly):** partial answers, so you see where each person stopped.
+- **Pro, $199 a month ($159 yearly):** follow-ups from your own domain, and inbox health.
 - **Scale, $499 a month ($399 yearly):** unlimited form submissions, and Salesforce sync that works both ways.
 
 Your scores still live in HubSpot, so you need a HubSpot plan that has them. Claritia's answers arrive as contact properties, which suit fit rules, so test any rule that counts form submissions before you rely on it. Claritia's marketplace is also smaller than HubSpot's, and its Zapier and Make apps aren't listed yet.

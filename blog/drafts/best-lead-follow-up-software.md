@@ -98,7 +98,7 @@ You can start on the free plan with no card. Paid plans are priced per seat, and
 - **Free:** $0 for 1 seat and 250 submissions a month. Includes reminders a day and an hour before each meeting.
 - **Starter:** $15 a seat a month ($12 billed yearly). Adds follow-up the next day until they book, your own wording and times, and emails from your own Gmail or Outlook.
 - **Pro:** $39 a seat a month ($31 billed yearly). Adds the no-show follow-up and the thank-you after a held meeting.
-- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce, partial answers and owner first.
+- **Business:** $79 a seat a month ($63 billed yearly). Adds Salesforce and owner first.
 
 ## 2. HubSpot Sales Hub
 

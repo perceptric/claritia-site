@@ -101,7 +101,7 @@ You can start on the Free plan with no card. Paid plans have one price for the w
 
 - **Free:** $0 for 1 person, 100 submissions and 500 emails a month.
 - **Growth:** $59 a month ($47 billed yearly) for 2,500 submissions and 10,000 emails. Adds HubSpot, Pipedrive and many other CRMs.
-- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions and 50,000 emails. Adds partial answers and follow-ups from your own domain.
+- **Pro:** $199 a month ($159 billed yearly) for 10,000 submissions and 50,000 emails. Adds follow-ups from your own domain.
 - **Scale:** $499 a month ($399 billed yearly) for unlimited submissions and 200,000 emails. Adds Salesforce.
 
 ## 2. Default
