@@ -37,7 +37,7 @@ Most of the hours are in the top half of that table. Researching five competitor
 Before you compare prices, ask these questions about each tool:
 
 - **Which channels does it cover?** Some tools only write articles, and others only do social posts. Make sure the one you pick covers the place your customers already pay attention to.
-- **Does anything go out without my approval?** This matters most for ads, where a mistake costs money as well as looking bad. If the website doesn't say, ask before you connect an account.
+- **Does anything go out without my approval?** This matters most for ads, where a mistake costs money as well as looking bad. If the website isn't clear about it, ask before you connect an account.
 - **Does it do the work or only recommend it?** A list of things to fix is useful if someone on your team has time to fix them. If nobody does, look for a tool that produces the finished email, post or article.
 - **What does the entry plan leave out?** Several tools here advertise a feature on the homepage that only comes with the second or third plan.
 
@@ -68,7 +68,7 @@ Prices come from each company's own pricing page, read in the last week of Decem
 
 After that, a set of AI agents gets to work on different parts of the plan. One looks after search, one writes posts for X, and another creates Google and Meta ads that are "built and launched for you," according to the pricing page. Articles can be published straight to WordPress, Webflow, Framer, Wix or HubSpot, and suggested website fixes can arrive as GitHub pull requests for you to review.
 
-What the page doesn't make clear is how much of this waits for your approval. The question is listed on Okara's own page, but we couldn't find an answer to it. Before you connect an ad account, ask their team directly.
+You stay in charge of what gets published. Okara's [introduction to the product](https://okara.ai/blog/introducing-okara-ai-cmo) says every agent drafts and you approve, and that nothing goes to your blog, Reddit or a social account until you've reviewed it. It doesn't describe the same step for ads, so ask how that works before you connect an ad account.
 
 #### Okara pros and cons
 
@@ -82,7 +82,7 @@ However, if email is how you reach your customers, you'll need a second tool, si
 - **The trial is cheap**: A week costs $1 on either self-serve plan, which is enough time to read the strategy and see if it sounds like your business.
 
 **What could be improved:**
-- **Approvals aren't explained**: The pricing page doesn't say whether posts and ads wait for you. That's a big thing to leave open when real ad money is involved.
+- **The free plan is easy to miss**: Okara's introduction describes one with the website analysis and 30-day strategy, but the pricing page only shows the $1 trial. Check which one you're offered when you sign up.
 - **Lite leaves out a lot**: Articles, Reddit replies, and LinkedIn and Facebook posts all need the $249 Pro plan, so the $129 price only covers part of what the homepage shows.
 - **The trial renews at full price**: Once the $1 week ends, you're charged for the plan unless you cancel.
 
@@ -149,7 +149,7 @@ Compared with Okara, Claritia does much less of the strategy. It will turn your 
 
 #### Claritia pros and cons
 
-If your marketing runs on email and social posts and the problem is getting it all done, Claritia replaces an email tool, a social scheduler and a form builder with one subscription.
+If your marketing runs on email and social posts and the problem is getting it all done, Claritia can replace an email tool, a social scheduler and a form builder with one subscription.
 
 If you're still working out who your customers are, though, it's not the right first step. You'd get more from Okara's strategy or a few long conversations with Gemini.
 
@@ -356,7 +356,7 @@ No. It can take over a good part of the desk work, including research, plans, dr
 
 ### How much does an AI CMO cost?
 
-Okara, the only one here that uses the name, starts at $129 a month. Paid plans for the other tools start between $4.99 and $99 a month, and three of them have a free plan.
+Okara, the only one here that uses the name, starts at $129 a month. Paid plans for the other tools start between $4.99 and $99 a month, and three of those have a free plan. Okara's introduction mentions a free plan as well, for the website analysis and strategy.
 
 ### Is there a free AI CMO?
 

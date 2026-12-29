@@ -6,38 +6,32 @@ kind: email
 date: 2027-03-10
 ---
 
-You went to build a fourth automation, and AWeber said no.
+AWeber's Lite plan includes three automations, three landing pages and one email list. That's fine for the first year or two. Then you have a welcome series, a reminder and a thank-you, you want to add a fourth, and there isn't room for it.
 
-That's how it usually starts. AWeber's Lite plan stops at three automations, three landing pages, three users, one list and one saved group of people. For the first year you don't notice. Then you've got a welcome series, a reminder and a thank-you, and there's no room left.
+You could move to another email tool at that point. You could also upgrade to AWeber Plus, which removes nearly all of those limits and costs $20 a month more for most small lists. For many people that's the better choice, so this guide starts there.
 
-You could switch. You could also pay for Plus, stay exactly where you are, and be done by lunchtime. A page about AWeber alternatives isn't supposed to say that, but for a lot of people it's the right answer, so we'll go through it first.
+If Plus is still too expensive, or AWeber doesn't do something you need, we've compared eight alternatives below. For each one we look at which of Lite's limits it fixes, what it costs from 1,000 to 5,000 subscribers, and what you'd lose by moving.
 
-After that come the 8 alternatives, each with the limit it fixes and the reason you might regret it. We read the prices on December 22, 2026, and our own on December 29. One of the eight is ours, Claritia. It costs more than most of the others, so it's only worth it if you want help with the work as well as more room.
+## Which AWeber limit did you hit?
 
-## Which Limit Did You Hit?
+Most people who've outgrown Lite are short of one or two things. If you know which, you can ignore every tool that's good at something else. Here's an example for a small business with 2,500 subscribers:
 
-People say "I've outgrown it" when they've really run out of one thing. It's worth knowing which, because then you can buy more of that and nothing else.
-
-Take a dog trainer with 2,500 subscribers. She made her account a few years ago and she's on Lite. This is her year:
-
-| | Lite allows | She uses | She'd like |
+| | Lite allows | In use now | Needed next year |
 |---|---|---|---|
 | Automations | 3 | 3 | 5 |
-| Landing pages | 3 | 3 (puppies, adults, scent work) | 6 |
-| Saved groups | 1 | 1 | 3 |
-| People who log in | 3 | 2 | 3 |
+| Landing pages | 3 | 3 | 6 |
+| Saved segments | 1 | 1 | 3 |
+| Users | 3 | 2 | 3 |
 | Lists | 1 | 1 | 1 |
-| Emails per person, per month | 10 | 5 | 6 |
+| Emails per subscriber, per month | 10 | 5 | 6 |
 
-She's short of automations, pages and groups. Logins are fine, and so are emails. So a tool that brags about unlimited users would be solving a problem she doesn't have.
+This business needs more automations, pages and segments. It has enough logins and emails, so a tool that advertises unlimited users wouldn't solve anything. Fill in the last two columns for your own account before you compare prices. It takes about five minutes.
 
-Open your account and fill in the last two columns for yourself. It's five minutes, and it'll cross out half of this list.
+## Is AWeber Plus enough?
 
-## Would AWeber Plus Do?
+Plus gives you unlimited automations, landing pages, lists, segments and users. It also raises the sending limit from 10 to 12 emails per subscriber each month and adds priority support by phone, chat and email. Nothing you've built has to move.
 
-Plus takes away nearly every one of those limits. Unlimited automations, pages, lists, groups and logins, twelve emails a month per person, and you go to the front of the queue when you call for help. Everything you've built stays where it is.
-
-What it adds to your bill depends on your list:
+This is what the upgrade costs, billed monthly:
 
 | Subscribers | Lite | Plus | Difference |
 |---|---|---|---|
@@ -47,128 +41,184 @@ What it adds to your bill depends on your list:
 | 10,000 | $100 | $135 | $35 |
 | 50,000 | $375 | $400 | $25 |
 
-For the dog trainer it's $20 a month. On the other side of the scale she'd be exporting her list, rebuilding three automations, replacing the form on her website and learning where everything is. If she likes AWeber, she should pay the $20 and go walk the dogs.
+At 2,500 subscribers, you'd pay $20 a month to avoid exporting your list, rebuilding your automations and replacing the form on your website. If you like AWeber otherwise, that's money well spent.
 
-If you sell through AWeber's pages, there's a bit more in it. AWeber keeps 1% of each sale on Lite and 0.6% on Plus. Sell $5,000 a month and the difference covers the upgrade.
+Selling through AWeber changes the sum a little. It takes 1% of each sale on Lite and 0.6% on Plus, so at $5,000 of sales a month, the lower fee covers the $20 by itself.
 
-Still not convinced? Maybe $55 is just more than you want to pay for 2,500 people. Or you want something AWeber doesn't do at all. Then read on.
+It's worth looking elsewhere if $55 is more than you want to pay for 2,500 subscribers, or if you need something AWeber doesn't offer on either plan.
 
-## The 8 Best AWeber Alternatives in 2027
+## The 8 best AWeber alternatives in 2027
 
-### Quick match
+This table shows the first paid plan of each tool, or $0 where a free plan covers that many subscribers. Prices are per month, billed monthly:
 
-| What you ran out of | Start with |
-|---|---|
-| Time to write it all | [Claritia](#1-claritia) |
-| Automations and landing pages | [MailerLite](#2-mailerlite) |
-| Logins | [EmailOctopus](#3-emailoctopus) |
-| Budget | [Zoho Campaigns](#4-zoho-campaigns) |
-| Emails, because you write nearly every day | [GetResponse](#5-getresponse) |
-| Patience with the fee on your sales | [Systeme.io](#6-systeme-io) |
-| Reasons to pay anything | [Sender](#7-sender) |
-| Interest in selling anything but the newsletter | [beehiiv](#8-beehiiv) |
+| Tool | Best for | 1,000 | 2,500 | 5,000 |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Getting campaigns written and produced | $59 | $59 | $74 |
+| [MailerLite](#2-mailerlite) | More automations and landing pages | $19 | $33 | $49 |
+| [EmailOctopus](#3-emailoctopus) | More logins | $13.50 | $20 | $31.50 |
+| [Zoho Campaigns](#4-zoho-campaigns) | A newsletter at a very low price | $7 | $17 | $31 |
+| [GetResponse](#5-getresponse) | Sending very often | $19 | $29 | $54 |
+| [Systeme.io](#6-systeme-io) | Selling courses without a fee | $0 | $17 | $17 |
+| [Sender](#7-sender) | A free plan with automations | $0 | $0 | $39 |
+| [beehiiv](#8-beehiiv) | Earning money from a newsletter | $59 | $79 | $109 |
+
+Claritia's prices assume four emails a month to everyone. beehiiv's are for Lite, the first plan with automations, though its free plan covers 2,500 subscribers too. We read all of these pages on December 22, 2026, and Claritia's on December 29.
+
+[AWeber Lite](https://www.aweber.com/pricing.htm) costs $25, $35 and $60 at the same three sizes. Six of the eight tools beat it at 2,500 subscribers, so a lower price alone won't help you choose.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams who have enough room and not enough hours
+- **Best for:** small teams that need help producing campaigns as well as sending them
+- **Pricing:** Free plan; Growth from $59/month; 14-day free trial of Pro
+- **What stands out:** it plans a whole campaign from one goal, then drafts the emails, posts and form
 
-[Claritia](/) is an AI marketing platform that plans your campaigns and drafts what goes in them. It's our own product. You can count AWeber's limits. What's harder to count is the evening that goes into every new class: the page, three emails, two Instagram posts, and the reminder you think of on the morning itself.
+[Claritia](/) is an AI marketing platform for email, social posts and forms with landing pages. AWeber gives you the tools to build and send emails, and the writing is up to you. Claritia takes on more of that work. If you run a dog training school, you could type "fill the May scent work class," and it would lay out what to send and when on a calendar, with a draft of each piece.
 
-The dog trainer could type "fill the May scent work class." Claritia works out what should go out and when, writes it in the tone of her website and puts it on a calendar. She reads it through, changes a few sentences and approves it. If a friend checks her spelling, the friend gets a login too, and it doesn't cost anything.
+You then read the drafts, change what you want and approve them. Nothing goes out before that. The wording and design follow your website, which the AI agent, Tia, reads when you set up your account.
+
+You can also hand parts of a campaign to other people. One person might check the email while another finds a photo for Instagram, and both can log in at no extra cost on a paid plan.
 
 ![A task list in Claritia for a spring menu, with three of five jobs done and two waiting for people](/assets/blog/ui/ui-campaigns-team.webp)
 
-Don't take it for a newsletter alone. Nearly everything else on this page does that for less. And if you've ever phoned AWeber and felt better afterward, know that we answer by email, and by chat on the Scale plan.
+Because it includes social posts and forms, Claritia is priced above the plain newsletter tools here. If you only send a weekly email, you'd be paying for a lot you won't use.
 
-**Pros:**
-- Writes the emails, the posts and the form, and you approve them
-- No limit on contacts, and everyone can log in on a paid plan
-- [Email](/platform/email), social and landing pages on every plan
+#### Claritia pros and cons
 
-**Cons:**
-- Costs more than Lite at 1,000, 2,500 and 5,000 people
-- No phone support
-- The free plan is small: 500 emails a month and one login
+Claritia is a sensible replacement if your real limit is time. A new class or sale usually means a landing page, a few emails and some posts, and it drafts all of them together.
 
-**Pricing:**
-- Free: 500 emails a month, 1 person
-- Growth: $59/month, 10,000 emails, which is one a week to 2,500 people
-- Extra emails: $15 for 10,000 on Growth
+If you came here because Lite is too expensive, choose something else. MailerLite and EmailOctopus both cost less than Lite, and Claritia costs more than Lite at all three sizes in the table.
+
+**Where Claritia shines:**
+- **It does the first draft**: You start each campaign with something to edit. AWeber has AI connections too, but you'd still assemble the campaign yourself.
+- **There's no contact limit**: The price depends on emails sent, so old subscribers you rarely write to don't push you up a plan.
+- **More than email is included**: [Email](/platform/email), social posts and landing pages come with every plan, so you may be able to cancel another tool.
+
+**What could be improved:**
+- **No phone support**: Help is by email, with chat on the Scale plan. If you've relied on AWeber's phone line, you'll notice.
+- **The Free plan is only for trying it out**: You get 500 emails a month and one user, which won't stretch to a list of 1,000.
+- **No built-in booking**: Coaches and trainers who take appointments will still need a separate booking page.
+
+#### Claritia pricing
+
+For a small list, these are the two [plans](/pricing) to look at:
+
+- **Free**: one person can send 500 emails a month, with 100 AI credits for drafting.
+- **Growth**: $59/month, or $47 billed yearly. The 10,000 emails cover one a week to 2,500 people, and another 10,000 cost $15.
+
+Pro ($199) and Scale ($499) are for larger sending, at 50,000 and 200,000 emails a month.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** most people who've hit a wall on Lite
+- **Best for:** most people who've run out of automations or pages on Lite
+- **Pricing:** Free plan up to 250 subscribers; Comfort $33/month and Power $49/month at 2,500; 14-day free trial
+- **What stands out:** 50 automations on a plan that costs less than AWeber Lite
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with automations, forms and landing pages. It's the same kind of thing as AWeber, so there isn't much to relearn. The first paid plan has 50 automations and ten sites or pages, where Lite has three and three.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with automations, sign-up forms, landing pages and websites. It's the most direct swap for AWeber on this list. You'd be doing the same things in a similar way, with a lot more room.
 
-For the dog trainer that's the automations and the pages sorted. (We didn't see a number for saved groups, so she should look at those in the trial.) Her bill would be $33 a month, two dollars less than she pays now and $22 less than Plus. If you only try one tool from this list, we'd understand if it's this one.
+Its first paid plan, Comfort, allows 50 automations, 10 forms and 10 sites. AWeber Lite allows three automations and three landing pages. At 2,500 subscribers you'd pay $33 a month, which is $2 less than Lite and $22 less than Plus.
 
-Comfort has three logins, same as Lite. So if people are what you're short of, keep scrolling.
+Logins are the one place where nothing improves. Comfort has three users, the same as Lite, and you'd need Power to go beyond that. We also didn't find a limit on saved segments anywhere on the page, so if that's what you're short of, check it during the trial.
 
-**Pros:**
-- 50 automations and ten pages on the first paid plan
-- A little cheaper than Lite at every size here
-- You stop paying for people who unsubscribe
+#### MailerLite pros and cons
 
-**Cons:**
-- Still three logins
-- No phone line, and chat is on the bigger plan
+If you only try one tool from this list, MailerLite is a safe one to pick. It fixes the two limits people hit most often and lowers the bill slightly.
 
-**Pricing (2,500 subscribers):**
-- Comfort: $33/month
-- Power: $49/month, with no limits on automations, pages or users
+It won't help if you need more people in the account, or if you like calling support. EmailOctopus is better for the first, and staying with AWeber is better for the second.
+
+**Where MailerLite shines:**
+- **Plenty of space on the first plan**: Fifty automations is more than most small businesses will ever build, so you're unlikely to hit this limit again.
+- **Unsubscribed people don't count**: Your bill follows the people you can still email. AWeber's page doesn't mention how it counts them.
+- **It's cheaper than Lite at each size here**: The gap is between $2 and $11 a month, so you get more room and still save a little.
+
+**What could be improved:**
+- **Three users on Comfort**: You get the same number as on Lite, and unlimited users need the Power plan.
+- **Less personal support**: Comfort has email support, and live chat starts on Power. We didn't find a phone number.
+
+#### MailerLite pricing
+
+All three [options](https://www.mailerlite.com/pricing) below are for a list of 2,500, except the free one:
+
+- **Free**: 250 subscribers and 2,500 emails a month, with three automations.
+- **Comfort**: $33/month, or $29.70 billed yearly, with 50 automations and 3 users.
+- **Power**: $49/month, or $44.10 billed yearly, with no set limits on emails, automations, pages or users.
 
 ### 3. EmailOctopus
 
 [![EmailOctopus' homepage with the words "Email marketing made easy"](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Best for:** clubs and small shops where people take turns
+- **Best for:** clubs and small shops where several people share the newsletter
+- **Pricing:** Free for up to 2,500 subscribers; Pro $20/month at the same size
+- **What stands out:** unlimited users on Pro, at just over a third of the price of AWeber Plus
 
-[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. Its Pro plan lets in everybody: unlimited users, forms and landing pages. It's $20 a month at 2,500 people, which is $15 less than Lite for more or less the part of AWeber you were using.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool from a UK company. You choose a template or bring your own HTML, write your email and send it. It can spread a campaign over up to 24 hours, or send it when each person is most likely to open.
 
-We didn't see any way to take a payment. If you sell from your AWeber pages, that'll need a new home.
+The free plan is generous with subscribers, at 2,500, and allows 10,000 emails a month. It comes with one user, one form and one landing page, and there's EmailOctopus branding on what you send. Pro takes away those limits for $20 a month at 2,500 subscribers, and that's $15 less than AWeber Lite.
 
-**Pros:**
-- Unlimited logins on Pro
-- A bit over a third of what AWeber Plus costs
-- A free plan with 2,500 subscribers
+You lose the selling tools, though. AWeber lets you sell products and subscriptions from a landing page, and we couldn't find any way to take payment in EmailOctopus. If you use that feature, it would have to move to another tool.
 
-**Cons:**
-- No sales or checkout that we could find
-- Simple on purpose, so don't expect clever automations
+#### EmailOctopus pros and cons
 
-**Pricing:**
-- Starter: free, one login
-- Pro: $20/month for 2,500 subscribers
+EmailOctopus is a good home for a straightforward newsletter that several people work on. A sports club or parents' group can give everyone a login without thinking about it.
+
+If you left AWeber because three automations weren't enough, MailerLite is the safer pick. EmailOctopus keeps things simple on purpose, and its pricing page doesn't say much about what its automations can do.
+
+**Where EmailOctopus shines:**
+- **Everyone can have a login**: Pro includes unlimited users, forms and landing pages, which on AWeber takes the Plus plan.
+- **It's inexpensive as you grow**: Going from 2,500 to 5,000 subscribers adds $11.50 a month, compared with $25 on AWeber Lite.
+- **The free plan has no end date**: You can stay on it as long as your list and sending fit.
+
+**What could be improved:**
+- **No selling tools that we could find**: AWeber's checkout pages don't have a replacement here.
+- **Reports disappear on the free plan**: They're kept for 30 days, so you can't compare this spring with last spring unless you pay.
+
+#### EmailOctopus pricing
+
+There are just [two plans](https://emailoctopus.com/pricing), and only one of them costs anything:
+
+- **Starter**: $0 for up to 2,500 subscribers and one user.
+- **Pro**: $20/month for 2,500 subscribers, or $18 billed yearly. Unlimited users, forms and pages, and reports that don't expire.
 
 ### 4. Zoho Campaigns
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Best for:** getting the bill down as far as it'll go
+- **Best for:** bringing the bill down as far as possible
+- **Pricing:** Free plan up to 500 contacts; Standard $17/month and Professional $29/month at 2,500; 14-day free trial
+- **What stands out:** both paid plans cost less than AWeber Lite
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email, text and WhatsApp marketing tool from Zoho. The price is so low that you may want to check it yourself: $7 a month for 1,000 people and $17 for 2,500, with unlimited emails and ten logins.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email, text and WhatsApp marketing tool. It's one of many products from Zoho, a company that also makes accounting, sales and office software for small businesses.
 
-Automations that branch are on the next plan up, Professional. That one's $29 for 2,500 people, so it's still under what the dog trainer pays today. If you're leaving because of automations, that's the price to compare.
+The prices are low enough that you may want to check them yourself. Standard is $7 a month for 1,000 contacts and $17 for 2,500, with unlimited emails and 10 users. That's half of what Lite costs at 2,500 subscribers, and you no longer have to watch a sending limit.
 
-It's one of a great many Zoho products. If you already use one or two of the others, that's another reason to pick it.
+If automations are your reason for leaving, look at Professional. The workflows with branches, the detailed segments and the dynamic content are all on that plan. It's $29 for 2,500 contacts, which is still $6 under Lite.
 
-**Pros:**
-- The lowest paid prices here
-- Ten logins and unlimited emails on Standard
-- Can build texts and WhatsApp messages
+What you'd miss from AWeber is the feeling of a small, focused tool. Zoho has a large family of products with menus that link to each other, and it takes some getting used to.
 
-**Cons:**
-- Advanced workflows and segments need Professional
-- Texts and WhatsApp are paid for with credits on top
+#### Zoho Campaigns pros and cons
 
-**Pricing (2,500 contacts):**
-- Standard: $17/month
-- Professional: $29/month
+Zoho Campaigns is for people who care about cost first and don't mind learning a new system. If your business already runs on another Zoho app, it's an even easier decision.
+
+If you'd rather pay a bit more for something that feels familiar from the first day, go with MailerLite at $33.
+
+**Where Zoho Campaigns shines:**
+- **Very low prices**: A year of Professional at 2,500 contacts, paid monthly, costs $348. AWeber Plus would be $660.
+- **Sending is unlimited**: Both of AWeber's plans cap how much you can send, and Zoho's paid plans don't.
+- **More than email**: You can also create text and WhatsApp campaigns, paid for with separate credits.
+
+**What could be improved:**
+- **The best automations aren't on Standard**: Compare Professional with your AWeber plan, or the price will look better than it is.
+- **There's more to learn**: Expect to spend a few evenings finding your way around before it feels normal.
+
+#### Zoho Campaigns pricing
+
+Yearly billing saves 25% on either of the paid [plans](https://www.zoho.com/campaigns/pricing.html). For 2,500 contacts:
+
+- **Standard**: $17/month, or $12.75 billed yearly, with 10 users and A/B tests.
+- **Professional**: $29/month, or $21.75 billed yearly, with 20 users and advanced workflows.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next class, sale or event drafted from start to finish.
 
@@ -176,157 +226,199 @@ It's one of a great many Zoho products. If you already use one or two of the oth
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** people who write a lot
+- **Best for:** people who email their list several times a week
+- **Pricing:** Starter $29/month and Marketer $69/month at 2,500 contacts; 14-day free trial
+- **What stands out:** no plan limits how many emails you send
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform where every plan has unlimited emails. AWeber counts them on both of its plans. Ten a month per person is plenty for a weekly letter and hopeless for a daily one. If the dog trainer ran a "30 days with your puppy" series by email, she'd be out on day ten.
+[GetResponse](https://www.getresponse.com/) is an email platform with landing pages, popups, sales funnels and, on higher plans, webinars and courses. For someone leaving AWeber, the main attraction is that every plan has unlimited emails.
 
-Now the bad news, and it's quite specific to you. GetResponse's cheap plan comes with a welcome series and one automation of your own. You're here because three wasn't enough. For more you need Marketer, at $69 a month for 2,500 people, and by then Plus looks cheap. We go into that in our [GetResponse alternatives](/blog/best-getresponse-alternatives).
+AWeber allows 10 emails per subscriber each month on Lite and 12 on Plus. That's plenty for a weekly newsletter. A daily series, such as "30 days with your new puppy," would use up Lite's allowance on day 10.
 
-**Pros:**
-- Send as often as you like
-- Landing pages and popups on the first plan
+There's a catch if you're leaving because of automations, however. GetResponse's Starter plan has a welcome series and just one automation of your own, so you'd have less room than you do now. Unlimited automations start on Marketer, at $69 a month for 2,500 contacts, and AWeber Plus costs $14 less than that.
 
-**Cons:**
-- One automation on Starter, fewer than you have now
-- The next plan costs more than AWeber Plus
+#### GetResponse pros and cons
 
-**Pricing (2,500 contacts):**
-- Starter: $29/month
-- Marketer: $69/month
+Choose GetResponse if you write often and don't automate much. Starter costs $6 less than Lite at 2,500 contacts and never counts your emails.
+
+If you need more automations, it's the wrong move. MailerLite gives you 50 for $33, and our list of [GetResponse alternatives](/blog/best-getresponse-alternatives) covers the other options.
+
+**Where GetResponse shines:**
+- **Daily emails are fine**: You can run a long series or a busy launch month without checking a counter.
+- **Popups and landing pages come with Starter**: The page doesn't mention a limit of three, as AWeber Lite has.
+- **There's room to grow into teaching**: Creator adds webinars and courses if you decide to offer those later.
+
+**What could be improved:**
+- **One custom automation on Starter**: This is the tightest automation limit of any paid plan here.
+- **A big gap between plans**: Going from Starter to Marketer more than doubles the price at this size.
+
+#### GetResponse pricing
+
+[Costs](https://www.getresponse.com/pricing) for 2,500 contacts, with 18% off if you pay yearly:
+
+- **Starter**: $29/month, for unlimited emails, landing pages and one automation.
+- **Marketer**: $69/month, for unlimited automations, sales funnels and abandoned cart emails.
+- **Creator**: $79/month, for webinars and online courses on top of that.
 
 ### 6. Systeme.io
 
 [![Systeme.io's homepage](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** selling courses without giving anybody a slice
+- **Best for:** selling courses without giving up a share of each sale
+- **Pricing:** Free plan up to 2,000 contacts; Startup $17/month; Webinar $47/month; Unlimited $97/month
+- **What stands out:** 0% transaction fees on every plan, including the free one
 
-[Systeme.io](https://systeme.io/) is a tool for sales pages, checkouts and online courses, with email built in. Suppose the dog trainer records a puppy course and it brings in $2,000 a month. AWeber would keep $20 of that on Lite, or $12 on Plus. Systeme.io keeps nothing. (The card company still takes its bit. It always does.)
+[Systeme.io](https://systeme.io/) is an all-in-one tool for selling online. It has sales funnels, checkout pages, courses, websites and blogs, with email included. People who use AWeber mainly to sell something will find more to work with here.
 
-The plan she'd need is $17 a month for up to 5,000 contacts, and it has ten automations and ten sales funnels.
+The fees show the difference. Say you sell a course that brings in $2,000 a month. AWeber would take $20 of that on Lite, or $12 on Plus, and Systeme.io takes nothing. You'd still pay the usual card processing fees with either one.
 
-If the newsletter is the heart of what you do, you'll find the email side rather plain. It's there to sell the course.
+The Startup plan covers 5,000 contacts for $17 a month, with 10 automation rules, 10 funnels and unlimited emails. AWeber Lite costs $60 for a list that size. The email side is fairly basic, though, since its job is to support the sales pages.
 
-**Pros:**
-- No fee on sales, on any plan
-- $17 for 5,000 contacts
-- A free plan with a course and three funnels
+#### Systeme.io pros and cons
 
-**Cons:**
-- One automation and one tag for free
-- Built for selling first, and for letters second
+Systeme.io suits coaches, trainers and course creators who want the sales page, the checkout and the lessons in one place. You could cancel more than one tool by moving to it.
 
-**Pricing:**
-- Free: 2,000 contacts
-- Startup: $17/month, 5,000 contacts
+If the newsletter itself is what people come to you for, you'd be better off with MailerLite or beehiiv, where the writing and design tools get more attention.
+
+**Where Systeme.io shines:**
+- **You keep the whole sale**: There's no transaction fee, however much you sell, so the bill stays the same in a good month.
+- **The price is flat up to 5,000 contacts**: Growing from 1,000 to 5,000 subscribers would add $35 a month on AWeber Lite.
+- **The free plan can really sell**: It includes one course and three funnels, which is enough to launch something small.
+
+**What could be improved:**
+- **The free plan is tight on email features**: You get one automation rule, one campaign and one tag.
+- **It's built around selling**: If you don't have a product or course, most of the menu won't be relevant to you.
+
+#### Systeme.io pricing
+
+Emails are unlimited on all four [plans](https://systeme.io/pricing), and the limits are on contacts and features:
+
+- **Free**: $0 for 2,000 contacts, 3 funnels and 1 course.
+- **Startup**: $17/month for 5,000 contacts, with 10 automation rules, 10 funnels and 5 courses.
+- **Webinar**: $47/month for 10,000 contacts and recorded webinars that run by themselves.
+- **Unlimited**: $97/month, with no limits on contacts, funnels or courses.
 
 ### 7. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** free, with automations
+- **Best for:** paying nothing and still having automations
+- **Pricing:** Free for up to 2,500 subscribers; paid plans from $9/month for 500
+- **What stands out:** the free plan includes automations with unlimited steps
 
-[Sender](https://www.sender.net/) is an email and text marketing tool, and its free plan is the most generous one here for somebody leaving AWeber. You get 2,500 subscribers, 15,000 emails a month, and automations with no limit on steps. The support team answers at any hour, on the free plan as well, so you may not even miss AWeber's.
+[Sender](https://www.sender.net/) is an email and text marketing tool with automations, popups, forms and landing pages. Its free plan gives you more of what AWeber Lite has than any other free plan on this list, at a list size where Lite costs $35 a month.
 
-Free emails have Sender's logo on them, and only one person can log in. You can live with the first for a while. The second depends on who helps you.
+You get 2,500 subscribers and 15,000 emails a month, which is six emails to each person. Automations, popups and 10 landing pages are included. You can also reach support by email or live chat at any hour without paying, which softens the loss of AWeber's phone line.
 
-**Pros:**
-- 2,500 subscribers for nothing
-- Automations and popups on the free plan
-- Help by chat and email at any hour
+In exchange, your emails carry Sender's branding, only one person can log in, and there are no A/B tests. Paid plans remove those limits, and at 5,000 subscribers the cheapest one costs $39 a month.
 
-**Cons:**
-- Their logo on your emails until you pay
-- One login on the free plan
-- We only saw paid prices for 500 subscribers
+#### Sender pros and cons
 
-**Pricing:**
-- Free: 2,500 subscribers, 15,000 emails a month
-- Standard: $9/month for 500 subscribers, before any sale
+Sender is a good answer for a one-person business with fewer than 2,500 subscribers. You may find you don't need a paid tool at all.
+
+It's less of a bargain once your list outgrows the free plan. EmailOctopus is also free for 2,500 subscribers, and at 5,000 it costs $31.50 a month to Sender's $39.
+
+**Where Sender shines:**
+- **Free automations**: EmailOctopus doesn't make clear whether its free plan has them, beehiiv's doesn't, and MailerLite's stops at three with five steps each.
+- **Support at all hours**: Email and live chat run 24/7 on every plan, so free users get help as well.
+- **Popups are included**: You can use exit-intent and spin-to-win popups to collect subscribers.
+
+**What could be improved:**
+- **Sender's logo is on free emails**: Removing it means moving to Standard.
+- **A single login**: If a colleague checks your emails, you'll need a paid plan, which includes three users.
+- **A big first step up**: You go from $0 to $39 a month once you pass 2,500 subscribers.
+
+#### Sender pricing
+
+Sender was running a sale until December 31, so these are the full [prices](https://www.sender.net/pricing/) for 500 subscribers:
+
+- **Free**: 2,500 subscribers, 15,000 emails a month and one user.
+- **Standard**: $9/month, with 3 users, A/B tests and no Sender branding. It's $39 at 5,000 subscribers.
+- **Professional**: $15/month, with 10 users and texts inside automations.
 
 ### 8. beehiiv
 
 [![beehiiv's homepage](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-**Best for:** AWeber users who turned out to be writers
+- **Best for:** writers whose newsletter is the business
+- **Pricing:** Free up to 2,500 subscribers; Lite $79/month and Pro $149/month at that size
+- **What stands out:** paid subscriptions, ads and recommendations are part of the tool
 
-[beehiiv](https://www.beehiiv.com/) is a newsletter platform for people who want to earn from the newsletter itself. Other newsletters recommend yours, you can run ads, and readers can pay for a subscription that beehiiv takes no cut of.
+[beehiiv](https://www.beehiiv.com/) is a newsletter platform with a website, podcasts and digital products. AWeber helps a business send email. beehiiv helps you grow a newsletter and earn money from it, so it only makes sense if that's your plan.
 
-It's free for 2,500 subscribers with as many emails as you like. Automations aren't in the free plan, though, and the plan that has them is $79 a month at that size. If you came here looking for a fourth automation, that's an expensive one. There are simpler options in our list of [beehiiv alternatives](/blog/best-beehiiv-alternatives).
+It has a network where other newsletters can recommend yours, which the other tools here don't mention. On paid plans you can run ads and charge readers for a subscription, and beehiiv doesn't take a share of what they pay.
 
-**Pros:**
-- Helps you find readers
-- 0% of what they pay you
-- Free up to 2,500 people
+The free plan includes unlimited emails to 2,500 subscribers but no automations. Those start on Lite, at $79 a month for 2,500 people. If all you need is a fourth automation, that's an expensive way to get one, and there are simpler choices in our list of [beehiiv alternatives](/blog/best-beehiiv-alternatives).
 
-**Cons:**
-- Automations start at $79 for 2,500 people
-- Not much here for a business that sells something else
+#### beehiiv pros and cons
 
-**Pricing (2,500 subscribers):**
-- Free: $0
-- Lite: $79/month
-- Pro: $149/month
+If you started an email list for your business and found that you enjoy the writing more than the business, beehiiv is worth a look. The free plan gives you a proper chance to try it.
 
-## AWeber Alternatives Comparison
+For a shop, a studio or a service business, it's a poor fit. You'd pay $44 a month more than AWeber Lite at 2,500 subscribers for features aimed at publishers.
 
-The first paid plan of each, or $0 where a free plan covers that many people:
+**Where beehiiv shines:**
+- **It helps new readers find you**: Recommendations from other newsletters are part of every plan, including the free one.
+- **You keep your subscription income**: beehiiv takes 0% of paid subscriptions, though the usual card fees still apply.
+- **Emails aren't counted**: You can write to 2,500 subscribers every day of the month without paying, and AWeber Lite would stop you at 10 each.
 
-| Tool | 1,000 people | 2,500 | 5,000 |
-|---|---|---|---|
-| [AWeber Lite](https://www.aweber.com/pricing.htm) | $25 | $35 | $60 |
-| AWeber Plus | $45 | $55 | $90 |
-| [Claritia](/pricing), four emails a month | $59 | $59 | $74 |
-| [MailerLite Comfort](https://www.mailerlite.com/pricing) | $19 | $33 | $49 |
-| [EmailOctopus Pro](https://emailoctopus.com/pricing) | $13.50 | $20 | $31.50 |
-| [Zoho Campaigns Standard](https://www.zoho.com/campaigns/pricing.html) | $7 | $17 | $31 |
-| [GetResponse Starter](https://www.getresponse.com/pricing) | $19 | $29 | $54 |
-| [Systeme.io](https://systeme.io/pricing) | $0 | $17 | $17 |
-| [Sender](https://www.sender.net/pricing/) | $0 | $0 | Ask |
-| [beehiiv Lite](https://www.beehiiv.com/pricing) | $59 | $79 | $109 |
+**What could be improved:**
+- **Automations are expensive**: They cost $79 a month at 2,500 subscribers, when MailerLite includes them for $33.
+- **Lite keeps beehiiv's branding**: You'd need Pro, at $149, to remove it.
 
-At 2,500 people, six of these cost less than Lite. So "cheaper than AWeber" doesn't narrow it down much. Your table from the beginning does.
+#### beehiiv pricing
 
-## If You Do Move
+The [plans](https://www.beehiiv.com/pricing) are priced by subscribers. With 2,500 of them:
 
-Don't move everything on a Sunday night. Start a trial, rebuild one automation, the welcome email, and sign yourself up. If it arrives and looks right, move the list.
+- **Free**: $0 for one user, one newsletter and landing pages.
+- **Lite**: $79/month, or $69 billed yearly. Automations, A/B tests, ads and paid subscriptions.
+- **Pro**: $149/month, or $129 billed yearly. 10 users, webinars and no beehiiv branding.
 
-1. **Export everyone,** and the people who unsubscribed too. Upload those first in the new tool, so it knows who to leave alone.
-2. **Rebuild the other automations.** Copy the text out of AWeber and note how many days apart they go.
-3. **Swap the form on your website.** Then fill it in, from your phone, as if you'd never seen it.
-4. **Keep AWeber for one more month.** There's always a form on some old page still sending people there.
+## Which AWeber alternative should you choose?
 
-AWeber will even move people to its own tool for free, so ask the new company if they'd do the same for you. It's a fair question and it might save your weekend.
+- You like AWeber and only need more automations: **AWeber Plus**
+- You need help writing and producing campaigns: **Claritia**
+- You want more automations and pages for a little less money: **MailerLite**
+- You need more people in the account: **EmailOctopus**
+- You want the cheapest paid newsletter tool: **Zoho Campaigns**
+- You email your list almost every day: **GetResponse**
+- You sell courses and want to keep the whole sale: **Systeme.io**
+- You want to pay nothing: **Sender**
+- You want to earn money from the newsletter itself: **beehiiv**
 
-## Conclusion
+## How to move from AWeber
 
-If you like AWeber and it's only the automations, pay for Plus. If you'd rather pay less, MailerLite does it for $33 at the dog trainer's size. If too many people need to get in, EmailOctopus. If you're selling a course, Systeme.io.
+Start with one automation. Rebuild your welcome email in the new tool's trial and sign yourself up. If it arrives and looks right, move the rest in this order:
 
-And if you looked at that first table and thought "I don't need a fourth automation, I need somebody to write the third one", that's what we made Claritia for.
+1. **Export all your contacts, including the people who unsubscribed.** Import the unsubscribed ones first and mark them that way, so the new tool never emails them by accident.
+2. **Rebuild your other automations.** Copy the text out of AWeber and write down how many days there are between emails.
+3. **Replace the form on your website.** Then fill it in yourself from your phone to make sure it works.
+4. **Keep AWeber open for one more month.** There's often an old page somewhere with a form that still sends people there.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. No card, and bring whoever helps you.
+AWeber moves new customers to its own tool for free, so it's reasonable to ask the new company whether they'd do the same for you.
 
-## FAQ
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and invite whoever helps you with marketing.
+
+## AWeber alternatives FAQs
 
 ### Does AWeber have a free plan?
 
-We couldn't get a straight answer from its website. It mentions a free option, but the pricing page only shows a 14-day trial of Lite and Plus. Sender and EmailOctopus are clearer about theirs.
+It isn't clear. The site mentions a free option, but the pricing page only lists paid plans with a 14-day trial. Sender and EmailOctopus both have free plans for up to 2,500 subscribers.
 
 ### What is the best cheap AWeber alternative?
 
-EmailOctopus Pro for a plain newsletter, at $20 a month for 2,500 people. MailerLite at $33 if you need automations and pages. Zoho Campaigns is cheaper than both, as long as you don't need advanced automations.
+For a plain newsletter, EmailOctopus Pro at $20 a month for 2,500 subscribers. If you need automations and landing pages, MailerLite at $33. Zoho Campaigns costs less than either on Standard, as long as you don't need advanced automations.
 
 ### Is AWeber outdated?
 
-No. It connects to ChatGPT and Claude, and it still answers the phone. People tend to leave over a limit or a price.
+No. It has official connections to ChatGPT and Claude, and it still offers phone support on Plus. People usually leave because of a limit or the price.
 
 ### Can I pay less and stay on AWeber?
 
-Yes, by paying for the year. At 1,000 subscribers, Lite goes from $25 to $20.83 a month and Plus from $45 to $37.50.
+Yes, if you pay for a year at once. At 1,000 subscribers, Lite drops from $25 to $20.83 a month and Plus from $45 to $37.50.
 
 ### Will I lose my subscribers if I switch?
 
-No. The list is yours, and it comes out as a file. The unsubscribed people have to come along too, so you don't email them by accident.
+No. You can export your list as a file and import it into the new tool. Bring the list of people who unsubscribed as well.
 
 ### Which AWeber alternative is best for coaches?
 
-If you sell a course, Systeme.io. If you run classes and workshops that need filling, Claritia. If you send a letter with a link to book a call, MailerLite is plenty, and you can spend the rest of the evening on [what to write about](/blog/newsletter-ideas).
+Systeme.io if you sell a course, and Claritia if you run classes or workshops that need filling. If you mostly send a newsletter with a link to book a call, MailerLite is enough, and our list of [newsletter ideas](/blog/newsletter-ideas) can help with what to put in it.

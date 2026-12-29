@@ -6,318 +6,393 @@ kind: workflow
 date: 2027-05-20
 ---
 
-Go and look at the homepage of whatever you send your newsletters with. There's a fair chance it says "agentic" now, or "autonomous," or something about agents working while you sleep. A year ago it said "drag and drop."
+Many email and marketing tools now call themselves "agentic" or "autonomous." In practice, it usually means you can type a goal, such as "win back people who haven't ordered since spring," and the software will suggest who to write to, what to say and when to send it.
 
-The newsletter tool didn't become a different product overnight. What changed is that you can type a goal, like "win back people who haven't ordered since spring," and the software will have a go at the whole thing: who to write to, what to say, and when.
+How good that suggestion is depends mostly on what the software knows. If your orders are in Shopify, your wholesale customers are in a spreadsheet and your biggest client is only in your inbox, the AI will plan a campaign around whichever part it can see.
 
-Whether that attempt is any good comes down to something none of the homepages mention. The AI only knows what's in the system. If your orders are in Shopify, your wholesale customers are in a spreadsheet and your best client is in somebody's head, it will plan a confident campaign around the third of your business it can see.
+So this guide compares seven platforms on three things: what each one knows about your customers, how much of the planning its AI does, and what you'd pay at 10,000 and 15,000 contacts. The second size is there because some of these bills rise much faster than others as a list grows.
 
-So we've sorted these seven by that. For each one, what does it know about your customers, and what does it do with it? Then what does it cost, at 10,000 contacts and again at 15,000, because lists grow and prices don't always grow politely. The other six companies' prices are from December 22, 2026, and ours are from December 29. Claritia is our product. It's at the top for small teams whose information is a bit all over the place, and it's the wrong choice if you have salespeople.
+If you'd like the short answer, online stores should start with Klaviyo, companies with a sales team should look at HubSpot, and small teams that run launches across email, social and forms should try Claritia.
 
-## What Is an Agentic Marketing Platform?
+## What is an agentic marketing platform?
 
-An agentic marketing platform is marketing software where the AI starts from a goal and prepares the campaign, using the contacts and results it already has. You check the work and say yes or no.
+An agentic marketing platform is marketing software where the AI starts from a goal and prepares the campaign for you, using the contacts and results it already has. You check the work and decide whether it goes out.
 
-It's different from an AI writing tool in one important way. Ask a writing tool for an email and you get an email. Ask an agentic platform to sell the last of the winter stock and it should come back with a group of people, two or three emails, some dates and a question or two. You're still in charge. You just start with something on the page. (If you want the longer version, we wrote [a guide to agentic marketing](/blog/agentic-marketing).)
+That's more than an AI writing tool does. If you ask a writing tool for an email, you get one email. If you ask an agentic platform to sell the last of your winter stock, it should come back with a group of customers, two or three emails and some dates. Our [guide to agentic marketing](/blog/agentic-marketing) goes through that process step by step.
 
-Most of them have:
+Most of these platforms include:
 
-- Your contacts, and some history for each one
-- An AI that turns a sentence into a campaign
+- Your contacts, with some history for each one
+- An AI that turns a written request into a campaign
 - Email, and sometimes texts, social posts or forms
-- A step where a person approves it
+- A step where a person approves the work
 
-They all write a decent email. The first item on that list is where they really differ.
+## What to look for in an agentic marketing platform
 
-## The 7 Best Agentic Marketing Platforms in 2027
+- **Where does your customer data live today?** Pick a platform that connects to that place, because the AI can't plan around orders or conversations it never sees.
+- **How much does the AI plan by itself?** Some of these build a whole campaign, some build automations, and some only help with the writing.
+- **Who approves the work?** Check whether approval comes with your plan. One platform here only lists email approvals on its most expensive tier.
+- **What makes the bill go up?** It could be contacts, emails, users, clients or AI credits. Work out which of those will grow fastest for you.
 
-### Quick match
+## The 7 best agentic marketing platforms in 2027
 
-| Where your customers are written down | Start with |
-|---|---|
-| Forms, a store, a few spreadsheets | [Claritia](#1-claritia) |
-| Shopify or another online store | [Klaviyo](#2-klaviyo) |
-| A CRM your salespeople live in | [HubSpot](#3-hubspot) |
-| An email list, and you want lots of automatic follow-up | [ActiveCampaign](#4-activecampaign) |
-| Mailchimp, for years | [Mailchimp](#5-mailchimp) |
-| A long list you rarely write to | [Brevo](#6-brevo) |
-| Other people's businesses, because you're an agency | [HighLevel](#7-highlevel) |
+The two cost columns assume you email everyone on your list about four times a month:
 
-One company goes through all seven. It makes hiking socks. 9,700 people have bought them online, through Shopify, and 300 outdoor shops order them by the box. The shops are in a spreadsheet called "shops FINAL 2." Everybody gets about four emails a month.
+| Platform | Best for | What it knows best | 10,000 contacts | 15,000 contacts |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Launches across email, social and forms | Form answers, uploads, connected stores | $104 | $209 |
+| [Klaviyo](#2-klaviyo) | Online stores | Orders | $150 | $350 |
+| [HubSpot](#3-hubspot) | Sales and marketing teams that share customers | Deals, calls and notes | From $890 | Ask for a quote |
+| [ActiveCampaign](#4-activecampaign) | Lots of automatic follow-up | What people do with your emails | $189 | $265 |
+| [Mailchimp](#5-mailchimp) | Teams already using Mailchimp | Your list and its email history | $135 | $230 |
+| [Brevo](#6-brevo) | Long lists you email now and then | Your list | Not shown | Not shown |
+| [HighLevel](#7-highlevel) | Agencies | Each client's customers | $147 plus usage | $147 plus usage |
+
+The Claritia figures are for Growth and then Pro, with extra emails added. Klaviyo is its Email plan, ActiveCampaign is Plus billed yearly, Mailchimp is Standard, and HighLevel is Starter with one AI Employee add-on. Claritia's prices were read on December 29, 2026, and the others on December 22.
 
 ### 1. Claritia
 
 [![The Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams that launch things and currently make each piece in a different app
+- **Best for:** small teams that make each part of a launch in a different app today
+- **Pricing:** free for 500 emails a month; paid plans at $59, $199 and $499; 14 days of Pro to try, without a card
+- **What stands out:** one request produces the emails, the posts and the form
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms, and it's ours. Tell it "Launch the merino sock on September 9" and it comes back with the emails, posts for LinkedIn, Instagram, Facebook and X, a sign-up form and a landing page, planned around that day. They come from one request, so they agree with each other. If you've ever had the right date in the email and the wrong one on Instagram, you'll know why we care about that.
+[Claritia](/) is an AI marketing platform for email, social posts, and forms with landing pages. You describe the result you're after, such as "launch the merino sock on September 9," and it plans a set of emails, posts and a sign-up form around that day and puts them on a calendar.
 
-**What it knows:** whatever comes in through your forms, the contacts you upload, and the store or CRM you connect. The sock company could connect Shopify and upload "shops FINAL 2," and then ask for a group in plain words and see how many people match.
+What it knows about your customers comes from your forms, the contacts you upload, and the store or CRM you connect. You can then ask for a group in plain words, like "people who asked about wholesale," and use it for an email. With Shopify connected, a workflow can also start when someone becomes a customer, places an order, or leaves a checkout unfinished for an hour.
 
-[The AI](/platform/ai) never sends by itself. An owner approves every piece.
+The AI agent, Tia, learns your colors, fonts and tone from your website. [It drafts the work](/platform/ai) and then waits, because nothing sends or posts until you've approved it.
 
-What it doesn't have is a CRM. No deals, no pipeline, no scores. If you've got people whose job is calling those 300 shops, they'll need one, and HubSpot is two sections down.
+The biggest gap is sales. Claritia has no pipeline or deal tracking, so it can't tell you that a buyer has been on the phone with a colleague all week. HubSpot is the better place for that information.
 
-**Pros:**
-- One goal turns into email, posts, a form and a page
-- You pay for emails, never for contacts or teammates
-- Nothing goes out without a yes
+#### Claritia pros and cons
 
-**Cons:**
-- No CRM
-- The Free plan is for one person and 500 emails a month
-- Salesforce only connects on the biggest plan
+Claritia suits a business whose marketing comes in bursts, with a launch one month and a sale the next. Each of those usually needs emails, posts and a form at the same time, and it's easier to keep the dates and the offer consistent when they're made together.
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails
-- Growth: $59/month, 10,000 emails
-- Pro: $199/month, 50,000 emails
-- Scale: $499/month, 200,000 emails
-- 10,000 more emails: $15 on Growth, $10 on Pro, $7 on Scale
+If you have salespeople who call accounts every day, you'll want a CRM first, and HubSpot covers both jobs. If almost all your income is repeat orders from an online store, Klaviyo can work from much deeper order history.
 
-**The sock company pays:** $104 a month. At 15,000 contacts, $209, because it needs Pro by then
+**Where Claritia shines:**
+- **The pieces match each other**: The email, the Instagram post and the landing page come from the same plan. If the date changes, you can see on the calendar what else has to change.
+- **Contacts and teammates don't raise the bill**: Paid plans charge by emails sent. A list of 15,000 costs the same as a list of 5,000 if you send the same number of emails.
+- **It covers social posts as well as email**: Klaviyo keeps full social marketing for its more expensive plan, and HubSpot starts social tools at $890 a month.
+
+**What could be improved:**
+- **There's no CRM inside**: You can send form answers to one from Growth up, but Salesforce only connects on Scale at $499.
+- **Social stops at four networks**: LinkedIn, Instagram, X and Facebook are covered. TikTok, YouTube, Pinterest and Threads aren't.
+- **Frequent senders pay more**: Eight emails a month to 10,000 people comes to $229, up from $104 for four. Klaviyo's $150 already includes ten per person.
+
+#### Claritia pricing
+
+[The plans](/pricing) differ mainly in how many emails you can send each month:
+
+- **Free**: $0 for 500 emails, one person and one social account.
+- **Growth**: $59/month for 10,000 emails. You can add 10,000 more for $15, up to three times.
+- **Pro**: $199/month for 50,000 emails. Up to five extra packs of 10,000 cost $10 apiece.
+- **Scale**: $499/month for 200,000 emails, then $7 for every 10,000 on top.
+
+Paying yearly brings those down to $47, $159 and $399 a month.
 
 ### 2. Klaviyo
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-**Best for:** online stores
+- **Best for:** online stores that want campaigns based on past orders
+- **Pricing:** $150/month for 10,000 profiles on the Email plan, or $195/month on Marketing; free for 250
+- **What stands out:** its AI plans around what people have bought
 
-[Klaviyo](https://www.klaviyo.com/) is an email and text marketing platform built around what people buy. Its agent is called Composer. It goes through your store's data, finds something worth doing and plans a campaign around it, and Klaviyo says you approve each step.
+[Klaviyo](https://www.klaviyo.com/) is an email, text and WhatsApp marketing platform built around customer data, mostly for online stores and other consumer brands. Its AI agent, Composer, looks through your store's data and plans campaigns from it. Klaviyo says you approve each step.
 
-**What it knows:** orders. That's a bigger advantage than it sounds. Say "promote the winter socks" to an AI with no order history and it'll write a cheerful email to everyone. Klaviyo can find the people who bought winter socks last November and haven't been back. Their socks have holes in them by now. That's an email with a reason to exist.
+Order history makes a real difference here. An AI that only has a list of addresses will send your winter sock promotion to everybody. Klaviyo can find the people who bought winter socks last November and haven't been back, and write to them. It can also predict how much a customer is likely to spend, which helps you decide who's worth a discount.
 
-It doesn't know the shops, though, because they don't check out online.
+It knows much less about customers who don't buy through your website. If you also sell to shops by invoice, those buyers would only be names on a list.
 
-Then there's the bill. It goes by the number of people you could email, and between 10,000 and 15,000 it jumps from $150 to $350. You'd grow by half and pay more than double. The AI is on a meter as well. Ten dollars of Composer a month is included, and after that you buy more.
+The price depends on active profiles, meaning anyone in your account you're able to market to. That's reasonable up to 10,000 people, at $150 a month. At 15,000 it becomes $350, so a list that grows by half costs more than twice as much.
 
-**Pros:**
-- Works from real orders
-- Email, texts and WhatsApp together
-- More than 400 integrations
+#### Klaviyo pros and cons
 
-**Cons:**
-- That jump after 10,000
-- You pay for heavy AI use
-- Not much for you if you sell to businesses
+For a store on Shopify or a similar platform, Klaviyo is the best starting point in this guide. The AI has something useful to work with from the first day, and the automated flows cover the usual store emails.
 
-**[Pricing](https://www.klaviyo.com/pricing) (Email plan):**
-- Free: 250 profiles
-- 5,000 profiles: $100/month
-- 10,000 profiles: $150/month
+If you sell services, or mostly to other businesses, you'd be paying for order data you don't have. ActiveCampaign or HubSpot would suit you better.
 
-**The sock company pays:** $150 a month. At 15,000 contacts, $350
+**Where Klaviyo shines:**
+- **Groups based on real purchases**: You can target people by what they bought and when. That tends to be more useful than who opened your last email.
+- **Three channels in one account**: Email, texts and WhatsApp share the same customer records, although messages to phones are billed separately.
+- **Plenty of connections**: It lists more than 400 integrations, so your reviews, loyalty or help desk app may well be covered.
+
+**What could be improved:**
+- **A steep step after 10,000 profiles**: The Email plan goes from $150 to $350 between 10,000 and 15,000. Clean your list before you reach that point.
+- **AI use is metered**: Each month includes $10 of Composer, and heavier use costs extra.
+- **Social is limited on the Email plan**: Social marketing covers 250 profiles there. The Marketing plan covers your whole list, at $195 for 10,000 people.
+
+#### Klaviyo pricing
+
+[Klaviyo bills monthly](https://www.klaviyo.com/pricing), and both paid plans let you send ten emails per profile:
+
+- **Free**: 250 profiles and 500 emails a month.
+- **Email**: $20/month for 500 profiles, $100 for 5,000 and $150 for 10,000.
+- **Marketing**: $25/month for 500 profiles, $130 for 5,000 and $195 for 10,000. Adds social marketing for the full list and more reviews.
+- **Custom**: quoted by sales for more than 150,000 profiles.
 
 ### 3. HubSpot
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-**Best for:** companies where sales and marketing write to the same people
+- **Best for:** companies where sales and marketing talk to the same people
+- **Pricing:** Free tools; Starter $20/seat/month; Professional $890/month; Enterprise $3,600/month
+- **What stands out:** marketing can see every deal, call and note
 
-[HubSpot](https://www.hubspot.com/) is a CRM with marketing tools and AI agents on top. When a salesperson has been talking to the buyer at an outdoor shop for three weeks, marketing can see it, and doesn't send her a "Hi, have you heard of us?" the day before she signs.
+[HubSpot](https://www.hubspot.com/) is a CRM with marketing software and AI agents built on top. The marketing side covers email, forms, ads, social media, automation and reports, and it all works from the same customer records your salespeople use.
 
-**What it knows:** every deal, call and note, provided somebody typed it in. For those 300 shops, nothing else here comes close. The shoppers would just be contacts.
+That shared record is the reason to choose it. If someone in sales has been talking to a buyer for three weeks, marketing can see that and leave the buyer out of an introductory campaign. The AI has the same information to work with, as long as your team remembers to write things down.
 
-Bring your wallet. Professional is $890 a month plus a required $3,000 to get started, so the first year comes to $13,680, and you're in for the year even if you pay monthly. That covers 2,000 marketing contacts. The page doesn't say what 10,000 costs. Also ask who approves what the AI writes, because email approvals only show up on Enterprise, at $3,600 a month.
+The cost is the hard part. Full automation, social media and A/B tests start on Professional, at $890 a month plus a required $3,000 onboarding fee. Paid monthly, the first year comes to $13,680, and you're committed for the whole year. That price includes 2,000 marketing contacts, and the page doesn't say what 10,000 would cost.
 
-**Pros:**
-- Sales and marketing look at the same customer
-- More than 2,000 integrations
-- Contacts you don't market to are free
+#### HubSpot pros and cons
 
-**Cons:**
-- Required onboarding fee
-- Email approvals need Enterprise
-- AI agents run on credits that don't roll over
+HubSpot makes sense when each customer is worth a lot and several people deal with them before they buy. In that situation, one missed deal can cost more than the software.
 
-**[Pricing](https://www.hubspot.com/pricing/marketing):**
-- Starter: $20/month per seat
-- Professional: $890/month, plus $3,000 once
-- Enterprise: $3,600/month, plus $7,000 once
+A small shop or a two-person team would be paying for a sales system it doesn't need. Mailchimp or Claritia would handle the email for a fraction of the price.
 
-**The sock company pays:** from $890 a month, and it would need a quote for its list.
+**Where HubSpot shines:**
+- **One history per customer**: Emails, calls, deals and form answers are kept together, so you don't have to ask sales who has already been contacted.
+- **You choose who counts**: Contacts you mark as non-marketing are free. You can store a large database and pay only for the people you email or advertise to.
+- **It connects to almost everything**: HubSpot lists more than 2,000 integrations, against 400 or so for Klaviyo.
+
+**What could be improved:**
+- **A big step up from Starter**: Starter allows up to 10 automated actions. The next plan costs $890 a month, and there's nothing in between.
+- **Email approvals are on Enterprise**: That's $3,600 a month. On Professional, ask how the AI's work gets checked before it goes out.
+- **AI credits expire**: Plans include 500, 3,000 or 5,000 credits a month, more cost $10 per 1,000, and unused ones don't roll over.
+
+#### HubSpot pricing
+
+[HubSpot charges](https://www.hubspot.com/pricing/marketing) for seats and for marketing contacts:
+
+- **Free**: 2 users and 2,000 emails a month, with HubSpot branding.
+- **Starter**: $20/month per seat, with 1,000 marketing contacts.
+- **Professional**: $890/month, or $800 billed yearly, plus $3,000 once. 3 seats and 2,000 marketing contacts.
+- **Enterprise**: $3,600/month, plus $7,000 once. 5 seats and 10,000 marketing contacts.
 
 ### 4. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** one busy person who looks after a lot of follow-up
+- **Best for:** one person who looks after a lot of follow-up emails
+- **Pricing:** from $15/month for 1,000 contacts, billed yearly; 14-day trial, no card
+- **What stands out:** you describe an automation and the AI builds it
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email platform known for automation, and its AI now builds the automations for you. "Remind people who haven't ordered in 60 days" used to be half an hour of dragging boxes around. Now it's a sentence and a careful read. It also looks over your account every week for things to improve, and says "Nothing changes until you approve it."
+[ActiveCampaign](https://www.activecampaign.com/) is an email marketing platform best known for automation, with texts, WhatsApp and a CRM alongside. Its AI can now build both campaigns and automations from a description.
 
-**What it knows:** who's on your list and what they do with your emails.
+That saves the most time on the jobs people keep putting off. "Remind anyone who hasn't ordered in 60 days" used to mean opening a builder and connecting each step by hand. Now you can write that sentence, then read through the result and correct it. It also checks your account every week and suggests improvements, and the site says "Nothing changes until you approve it."
 
-If you've had a list of automations you've been meaning to build since you signed up for your current tool, this is probably how they get built. Just check how many of you need to log in. Starter and Plus have one user. The second one means Pro, and at 10,000 contacts that's $375 where Plus was $189.
+What it knows is mostly who's on your list and how they respond to your emails. It doesn't start from orders the way Klaviyo does, so its plans lean on things like who opened and who clicked.
 
-**Pros:**
-- Automation on every plan
-- Moves your contacts over for free
-- The basic AI keeps working when credits run out
+Before you sign up, count how many people need to log in. Starter and Plus each come with one user, and a second person means Pro. At 10,000 contacts, that takes you from $189 to $375 a month.
 
-**Cons:**
-- One user until Pro
-- No AI writing on Starter
-- Sales pipelines cost extra
+#### ActiveCampaign pros and cons
 
-**[Pricing](https://www.activecampaign.com/pricing) (10,000 contacts, billed yearly):**
-- Starter: $149/month
-- Plus: $189/month
-- Pro: $375/month, 3 users
+If you have a list of automations you've been meaning to build for months, ActiveCampaign is a good way to finally get them running. Automation comes with every plan, which isn't true of Brevo.
 
-**The sock company pays:** $189 a month. At 15,000 contacts, $265
+It's less suitable for a team of three or four who all need access. Mailchimp Standard gives you five seats for $135 at the same list size.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next launch planned from one sentence.
+**Where ActiveCampaign shines:**
+- **Automation from the cheapest plan**: Multi-step automations are included on Starter, so you can begin small and still build proper follow-up.
+- **Help with moving**: It transfers your contacts for free, and there are no setup costs.
+- **AI keeps working when credits run out**: Only the advanced AI tools pause. The core ones carry on, so you won't get stuck halfway through a month.
+
+**What could be improved:**
+- **One user on the first two plans**: That's strict for the price, and the page doesn't say what an extra user costs.
+- **Starter has no generative AI**: You need Plus for AI writing, which is the plan most readers of this guide would want.
+- **Sales pipelines are extra**: The CRM pipeline is a paid add-on from Plus upwards.
+
+#### ActiveCampaign pricing
+
+[These prices](https://www.activecampaign.com/pricing) are for 10,000 contacts, billed yearly. The page didn't show month-to-month prices:
+
+- **Starter**: $149/month, with automation and 1 user.
+- **Plus**: $189/month. Adds generative AI, landing pages, texts and WhatsApp.
+- **Pro**: $375/month. Adds 3 users, predictive sending and conditional content.
+- **Enterprise**: $589/month. Adds 5 users, single sign-on and Salesforce.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see what it plans for your next launch.
 
 ### 5. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** people who were about to leave Mailchimp
+- **Best for:** people who already use Mailchimp and find it slow to work in
+- **Pricing:** Free for 250 contacts; Essentials from $13/month; Standard from $20/month; Premium from $350/month
+- **What stands out:** you can run it from a chat in Claude or ChatGPT
 
-[Mailchimp](https://mailchimp.com/) can now be run from a chat with Claude or ChatGPT. You ask for last month's numbers, then a group of people, then a draft, and it shows you each change before making it. If what's been driving you mad is the clicking, try this before you spend a weekend moving your list somewhere else.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool with automation, forms, landing pages and a text message add-on. The agentic part is fairly new: it now connects to Claude and ChatGPT, so you can manage your account by typing what you want.
 
-**What it knows:** your list, and years of who opened what.
+In that chat, you can ask for last month's results, then for a group of people, then for a draft email. If you've been thinking of leaving because everything takes too many clicks, it's worth trying this first. Moving a list and rebuilding your templates somewhere else will probably take you longer.
 
-You need Standard for it. The pricing page puts the chat connection and the AI writing on Standard and Premium. And before you look at the price, archive everyone who has unsubscribed. Mailchimp counts them until you do, so there are people out there who told you to stop emailing them and still cost you money every month.
+Mailchimp knows your list and how each person has responded to your emails, which adds up to a lot if you've used it for years. You need Standard to make use of it here, since the chat connection and the AI writing are limited to Standard and Premium.
 
-**Pros:**
-- You already know where everything is
-- Works from the AI chat you use anyway
-- Five seats on Standard
+Check your contact count before you look at the price. Mailchimp charges for people who have unsubscribed until you archive them, so an old account often costs more than it should.
 
-**Cons:**
-- Charges for unsubscribed people until they're archived
-- No AI writing on Free or Essentials
-- Some agent features are still marked as coming
+#### Mailchimp pros and cons
 
-**[Pricing](https://mailchimp.com/pricing/marketing/) (10,000 contacts):**
-- Essentials: $110/month
-- Standard: $135/month
-- Premium: $350/month
+If your templates, forms and history are already in Mailchimp, staying is a sensible choice. The AI features come to an account your team already knows how to use.
 
-**The sock company pays:** $135 a month. At 15,000 contacts, $230
+If you're starting from nothing, there's less reason to pick it. ActiveCampaign does more with automation, and Klaviyo does more with store data.
+
+**Where Mailchimp shines:**
+- **There's nothing to move**: Existing customers keep their contacts, reports and templates, and only add the chat connection.
+- **It works in a chat app you may already use**: You can ask questions about your list in normal sentences rather than hunting for the right report.
+- **Five seats on Standard**: A small team can share one account without paying per person.
+
+**What could be improved:**
+- **Unsubscribed people count toward the bill**: Archive them regularly, because the charge follows your highest contact count of the month.
+- **The cheaper plans miss the AI**: Free and Essentials have no generative AI, so you need the $135 plan at 10,000 contacts.
+- **Some agent features aren't ready**: A few are still marked as coming, so check that the one you want is live.
+
+#### Mailchimp pricing
+
+[Prices](https://mailchimp.com/pricing/marketing/) go up with the number of contacts you store. For 10,000, before any sale:
+
+- **Essentials**: $110/month. 3 seats, A/B tests and flows of up to 4 steps.
+- **Standard**: $135/month. 5 seats, generative AI and up to 200 flows.
+- **Premium**: $350/month. Unlimited seats, phone support and single sign-on.
+
+The free plan stops at 250 contacts and 500 emails a month, which is only enough to look around.
 
 ### 6. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** big lists that hear from you once a month
+- **Best for:** long lists that hear from you once a month or less
+- **Pricing:** free to start, then from $9/month, or from $18/month with automation
+- **What stands out:** you pay for the emails you send, whatever the size of your list
 
-[Brevo](https://www.brevo.com/) is an email and text tool that charges by the email. Keep 40,000 people in there if you like. If you write to 5,000 this month, you pay for 5,000.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool with a small sales CRM and transactional email. It charges by emails sent. If you have 40,000 contacts and write to 5,000 of them this month, you pay for 5,000 emails.
 
-It's also the least agentic thing on the list. The AI helps with the writing and you can connect ChatGPT or Claude, but who gets it, when, and what comes next is mostly you. If you send one email a month, there isn't that much to plan, and saving money might be more useful than an agent.
+It's the least agentic platform on this list. The AI helps you write, and you can connect ChatGPT or Claude, but choosing the audience, the timing and the next step is still mostly your job. If you only send one email a month, that may be all the help you need.
 
-**What it knows:** your list.
+Brevo knows your list and the segments you set up, which are included on every paid plan. We'd look at Standard rather than Starter, since Starter has no automation. Without it, someone on your team has to send every follow-up by hand.
 
-Take Standard. Starter has no automation, so every follow-up is a job for you, and that defeats the point.
+#### Brevo pros and cons
 
-**Pros:**
-- Cheap to start
-- Old contacts don't raise the price
-- Has a free plan with no end date
+Brevo is the sensible choice for an organization with a long list and little to send, such as a club, a charity or a seasonal business. Paying by contact would cost those senders much more.
 
-**Cons:**
-- You do the planning
-- No automation on Starter
-- From $18, the next plan up is $499
+If the reason you're reading this is to hand over the planning, you'd be disappointed. Claritia also charges by email and does the planning as well, though its paid plans begin at $59.
 
-**[Pricing](https://www.brevo.com/pricing/):**
-- Starter: from $9/month, 5,000 emails
-- Standard: from $18/month, 5,000 emails
-- Professional: from $499/month, 150,000 emails
+**Where Brevo shines:**
+- **Quiet contacts are free**: People who only hear from you at Christmas don't raise your monthly price.
+- **A very low starting price**: Automation and A/B tests are available from $18 a month, as long as 5,000 emails is enough for you.
+- **It sends order emails too**: Receipts and password resets come out of the same monthly allowance as your campaigns, so you don't need a second service.
 
-**The sock company pays:** we can't say. It needs 40,000 emails, and the page we read only showed us the price for 5,000
+**What could be improved:**
+- **The AI doesn't plan campaigns**: It writes, and you decide who gets what.
+- **Starter is missing the basics**: There's no automation or A/B testing, and removing the Brevo logo costs $10.80 a month more.
+- **A large gap between plans**: After Standard, the next plan starts at $499 a month for 150,000 emails.
+
+#### Brevo pricing
+
+[Every price](https://www.brevo.com/pricing/) depends on your monthly emails. These are the starting points:
+
+- **Free**: $0, with no end date and no card needed.
+- **Starter**: from $9/month for 5,000 emails.
+- **Standard**: from $18/month for 5,000 emails. Adds automation, A/B tests and one landing page.
+- **Professional**: from $499/month for 150,000 emails. Adds 10 seats, WhatsApp and phone support.
+
+The page we read only gave the 5,000-email price for Standard, so we can't tell you what 40,000 or 60,000 would cost.
 
 ### 7. HighLevel
 
-**Best for:** agencies
+- **Best for:** agencies that run marketing for several clients
+- **Pricing:** Starter $97/month; Unlimited $297/month; AI Employee $50 or $97/month per client; 14-day trial
+- **What stands out:** each client has a separate account under one login
 
-[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform made for people who do marketing for other people. Every client gets their own space, with their own contacts, funnels, email and texts, and you see all of them from one login.
+[HighLevel](https://www.gohighlevel.com/pricing), also called GoHighLevel, is a CRM and marketing platform made mainly for agencies. Every client gets a sub-account with its own contacts, funnels, website, forms, email and texts, and you can open any of them from the same login.
 
-**What it knows:** each client's customers, kept well away from the other clients' customers.
+Its AI does a different job from the others here. It answers messages, takes phone calls and handles reviews. For a client like a plumber or a dentist who misses calls during the day, that could bring in more business than a well-planned email campaign.
 
-Its AI has a different job from the rest. It answers messages, picks up calls and asks for reviews. If your clients are plumbers and dentists who miss half their calls, that's worth more to them than a clever campaign. If they need campaigns, it isn't, and one [Claritia plan per client](/solutions/agencies) is easier to budget.
+It knows each client's customers and keeps them apart from everyone else's. The page also says its AI needs setup and "ongoing human oversight," so plan for someone at your agency to spend time on that for every client.
 
-You pay for the AI per client. Three clients on the $50 option is $97 for the plan and $150 for the AI, so $247 a month before anyone sends a text. HighLevel says its AI needs "ongoing human oversight," which is fair, and which somebody at your agency will be doing.
+Costs add up per client. Three clients with the $50 AI option come to $247 a month: $97 for Starter and $150 for the AI. Emails, texts, phone numbers and AI use are charged on top.
 
-**Pros:**
-- Every client kept separate
-- Unlimited contacts and users
-- Calls, texts and email in one place
+#### HighLevel pros and cons
 
-**Cons:**
-- AI is charged for each client
-- Usage fees on top, possibly during the trial too
-- Three clients at most on Starter
+An agency that already sets up funnels and follow-up for local businesses will get a lot from HighLevel. It replaces several tools per client, and contacts and users are unlimited.
 
-**Pricing:**
-- Starter: $97/month, 3 clients
-- Unlimited: $297/month
-- AI Employee: $50 or $97/month per client
+If your clients mainly need campaigns, with emails and posts planned around a date, a separate [Claritia plan for each client](/solutions/agencies) is easier to budget. If you're a single business, the client accounts won't help you, and any of the other six would be simpler.
 
-**The sock company pays:** $147 a month plus usage, and it isn't an agency, so no
+**Where HighLevel shines:**
+- **Clients stay separate**: Contacts, messages and pages don't mix between accounts, which matters when two clients are in the same trade.
+- **It answers the phone**: Voice AI and message replies help clients who lose work because nobody picked up.
+- **A flat plan price**: Your bill for the plan stays the same whether a client has 500 contacts or 15,000.
 
-## Agentic Marketing Platform Comparison
+**What could be improved:**
+- **AI is charged for every client**: At $97 for the bigger option, ten clients would cost $970 a month for AI alone.
+- **Usage fees are hard to estimate**: The pricing page doesn't give a price per email or text, and usage may be charged during the trial.
+- **Starter stops at three clients**: The fourth one means the $297 plan.
 
-The sock company again: 10,000 contacts, four emails a month each, and then the same company after a good year.
+#### HighLevel pricing
 
-| Platform | 10,000 people | 15,000 people | Who it would know best |
-|---|---|---|---|
-| [Claritia](/) Growth, then Pro, with extra emails | $104 | $209 | Whoever you connect or upload |
-| Mailchimp Standard | $135 | $230 | The list |
-| HighLevel Starter, one AI Employee | $147, plus usage | $147, plus usage | Whoever you bring in |
-| Klaviyo Email | $150 | $350 | The shoppers |
-| ActiveCampaign Plus, billed yearly | $189 | $265 | The list |
-| HubSpot Professional | From $890 | Ask them | The shops |
-| Brevo Standard | Not shown to us | Not shown to us | The list |
+There are three plans you can sign up for, and billing starts automatically after the trial:
 
-Ours is the cheapest at 10,000 people because of how we charge, and you should know when it isn't. At 15,000, HighLevel's plan costs less, before usage. And we count emails. Send eight a month to 10,000 people and that $104 becomes $229. Klaviyo's $150 already covers ten emails a person, so if you write to people all the time, do this sum again with your own numbers.
+- **Starter**: $97/month, with 3 sub-accounts.
+- **Unlimited**: $297/month, with as many sub-accounts as you need.
+- **Founder**: $497/month. Lets you resell HighLevel as your own software.
+- **AI Employee add-on**: $50 or $97/month for each sub-account that uses it.
 
-And read the last column before you read the prices a second time. Where does the money come from? If it's shoppers buying another pair, Klaviyo. If those 300 shops pay the rent, HubSpot, expensive or not. If the good months are the ones when something new comes out, that's what we're for.
+## Which agentic marketing platform should you choose?
 
-## How to Choose
+Think about which customers bring in most of your income, then choose the platform that knows them best:
 
-Write down three campaigns you'd hand to an agent next month. Next to each one, write where the information is. The sock company's would look like this:
+- You run launches and sales across email, social and forms: **Claritia**
+- You sell online and most income is repeat orders: **Klaviyo**
+- You have salespeople and high-value customers: **HubSpot**
+- You want a lot of automatic follow-up, run by one person: **ActiveCampaign**
+- You've been on Mailchimp for years: **Mailchimp**
+- You have a long list and rarely write to it: **Brevo**
+- You do marketing for other businesses: **HighLevel**
+
+Claritia is the cheapest of the platforms we could price at 10,000 contacts, but that depends on how often you send. At 15,000 contacts, HighLevel's plan costs less before usage fees. And if you email 10,000 people five times a month or more, Claritia moves up to its $199 plan and Klaviyo is cheaper at $150.
+
+## Check where your data is before you decide
+
+Write down three campaigns you'd hand to an agent next month. Next to each one, note where the information it needs is kept. For a company that sells socks online and to outdoor shops, the list might look like this:
 
 | Campaign | Where the information is |
 |---|---|
 | New winter socks for last winter's buyers | Shopify |
-| A nudge to shops that haven't ordered in 60 days | "shops FINAL 2" |
-| Launch the merino sock | Nowhere, it's new |
+| A reminder to shops that haven't ordered in 60 days | A spreadsheet |
+| Launch of a new merino sock | Nowhere yet, because it's new |
 
-That's three different platforms. Go with the campaign that brings in the most.
+Those three point to different platforms, so go with the campaign that's worth the most money to you.
 
-If the answer is the spreadsheet, stop and fix the spreadsheet. The best AI in the world can't remind the right shops if nobody wrote down when they last ordered. Somebody did, probably, in an email, in August. Find that first. It's a boring afternoon and it'll do more for you than the software.
+If the answer is a spreadsheet, tidy that up first. The AI can't remind the right shops if the file doesn't say when each one last ordered. It might take an afternoon, and it will help you whichever tool you pick.
 
-Then try your first pick with 200 real contacts. Use people you know. You won't notice when the AI gets an invented customer wrong, but you'll notice right away when it tells Hana she bought hiking socks and you remember that she returned them. Send to 50 of them, wait two days, and count the people who clicked against the number in the report. The platform learns from that number, so it had better be right.
+## How to test one during the trial
 
-## Conclusion
+1. **Upload about 200 real contacts.** Include people you know well, because you'll notice straight away if the AI gets something wrong about them.
+2. **Ask for one campaign you really need.** Look at who it chose before you look at the writing.
+3. **Send it to 50 people.** Wait two days, then compare the clicks in the report with what you see on your own site or in your orders.
+4. **Find the approval setting.** Make sure you know what can go out without you, and test that on your own address.
 
-Stores should start with Klaviyo and keep an eye on the size of the list. Companies with a sales team should look at HubSpot, wince, and then work out what a lost shop costs them. If you're already in Mailchimp, spend an hour with the chat connection before you spend a weekend leaving.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with 1,000 emails to test on real contacts.
 
-If your customers are scattered and your marketing comes in bursts, a launch here and a sale there, try ours. The trial is 14 days with 1,000 emails, and you can connect your store or upload that spreadsheet on the first day.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and read every email and post before you approve it.
-
-## FAQ
+## Agentic marketing platform FAQs
 
 ### What's the best agentic marketing platform for a small business?
 
-For an online store, Klaviyo. For launches that need emails, posts and a form at the same time, we'd say Claritia, which is our own. For one newsletter a month you don't need an agentic platform, and Brevo is cheap.
+It depends on how you sell. Klaviyo is the best fit for an online store, and Claritia suits launches that need emails, posts and a form together. If you only send one newsletter a month, you don't need an agentic platform, and Brevo is cheaper.
 
 ### How much does an agentic marketing platform cost?
 
-For 10,000 contacts, between $104 and $189 a month for the five we could price. HubSpot Professional starts at $890 with fewer contacts than that, plus $3,000 for onboarding.
+For 10,000 contacts and four emails a month, expect between $104 and $189 for the five we could price, with HighLevel's usage fees on top. HubSpot Professional starts at $890 with 2,000 contacts, plus $3,000 for onboarding.
 
-### Will it send emails without asking me?
+### Can these platforms send emails without my approval?
 
-Claritia, no. Klaviyo and ActiveCampaign say you approve things first. With the others, find the approval setting on day one and test it on yourself.
+Claritia won't send anything until you approve it. Klaviyo and ActiveCampaign also say that you approve changes first. For the other four, look for the approval setting before you connect your list.
 
 ### What's the difference between an agentic platform and an AI agent?
 
-The platform keeps your contacts, sends things and remembers what happened. The agent is the part that plans. Some agents are sold on their own and plug into what you have. We compared those in [AI marketing agents](/blog/ai-marketing-agent).
+The platform stores your contacts, sends the messages and records the results, while the agent is the part that plans and writes. Some agents are sold separately and connect to the tools you already have. You can compare several in this guide to [AI marketing agents](/blog/ai-marketing-agent).
 
 ### Do I have to move my whole list to try one?
 
-No, and please don't. A couple of hundred people will show you what you need to know. Leave the rest where they are until you've decided.
+No. A couple of hundred contacts will show you how well the AI understands your customers. Leave the rest in your current tool until you've decided.

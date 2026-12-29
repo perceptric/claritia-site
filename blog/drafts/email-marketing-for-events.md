@@ -270,7 +270,7 @@ One setting is worth getting right, here or in any other tool. The confirmation 
 
 On a paid plan the form can take the money through [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square), straight into your own account. Growth is $59 a month with 10,000 emails, so the bee day fits with room to spare. It runs from August 3 to September 23, which is two months, or $118. That's about 98 cents a guest.
 
-It isn't a ticketing service, so there are no barcodes, seat numbers or scanning, and refunds happen in Stripe or whichever one you use. Invitations and reminders go out from your own domain on every plan, but the automatic confirmation only does from Pro, at $199. The free trial has 1,000 emails in it and doesn't take payments, and neither does the Free plan you move to afterwards. Use it to write everything, and pick a plan when you're ready to invite people.
+It isn't a ticketing service, so there are no barcodes, seat numbers or scanning, and refunds happen in Stripe or whichever one you use. Invitations and reminders go out from your own domain on every plan, but the automatic confirmation only does from Pro, at $199. The free trial has 1,000 emails in it and takes payments, but the Free plan you move to afterwards doesn't. Use the trial to write everything, and pick a plan when you're ready to invite people.
 
 ## Conclusion
 

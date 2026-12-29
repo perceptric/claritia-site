@@ -6,150 +6,202 @@ kind: social
 date: 2027-03-18
 ---
 
-A volunteer at a youth theater takes a wonderful photo at rehearsal and posts it that night. Forty people like it. One of them is a mother who had asked, in writing, for her son not to be shown online.
+Most social media tools are designed for a small marketing team with a lot of accounts. A nonprofit usually has the opposite: three or four accounts, and a long list of volunteers who each help a little. That matters for the bill, because some tools charge for every person who logs in.
 
-Nobody did anything wrong on purpose. The volunteer didn't know, because the note was in the coordinator's inbox and the coordinator was at her sister's birthday.
+It matters for safety as well. Volunteers can't be expected to know that a parent asked for their child not to appear online, or that the last two places in the summer group have gone. A tool that holds each post until the right person has read it will catch most of that.
 
-You can stop that sort of thing with a tool that holds each post until somebody who knows has looked at it. Most social media tools can do this. Unfortunately, most of them also expect you to be a marketing department of three, and some charge for every single person who logs in. A nonprofit has the opposite problem: very few accounts and a lot of people.
+So this guide compares 7 tools on price for a group, approvals and nonprofit discounts. We worked out the cost for one example: a paid coordinator and eight volunteers, with Facebook, Instagram, LinkedIn and X. The cheapest tool that covers all of it is Buffer, at $24 a month with its nonprofit discount.
 
-So we've priced everything for that. Our example is that youth theater, which we made up. It has one paid coordinator, eight volunteers and four accounts: Facebook, Instagram, LinkedIn and X. The cheapest tool that covers all of it costs $24 a month. The dearest is $351, and it can't even hold a post for approval at that price. We checked the prices on December 22, 2026, and Claritia's a week later.
+## What is a social media management tool for nonprofits?
 
-Claritia is ours. We don't have a nonprofit discount, and if you only need social posts you should choose Buffer. We're on the list for groups that email their supporters as well.
+It's a place where your team writes posts, plans them on a calendar, publishes them to several networks and answers comments, without sharing the password to each account.
 
-## What Is a Social Media Management Tool for Nonprofits?
+There isn't a special nonprofit edition. You'd use the same software as any company, sometimes at a lower price. What changes is what you should look for:
 
-It's a place where your team writes posts, plans them on a calendar, publishes them to several networks and answers comments, without anybody needing the Facebook password.
+- **Can everyone who helps have a login?** Look for a plan with unlimited users, or count what each extra person costs. A volunteer who only helps on Tuesdays costs as much as a full-time employee on some of these tools.
+- **Can posts wait for approval?** With approvals, a new volunteer can start writing on the first day, and a coordinator still sees each post before the public does.
+- **Is there a published discount?** If it's written on the website, you can put a number in next year's budget without a sales call.
 
-There's no nonprofit edition. You'd be using the same thing as the pizza place across the street, sometimes for less money. But you should look for different things than they do:
+## Do you need one?
 
-- **A login for everyone who helps,** even if they only help on Tuesdays
-- **Approvals,** so a new volunteer can write on day one without giving you a stomachache
-- **A discount that's written down,** so you can put a number in the budget without a sales call
+If two of you look after a Facebook page and an Instagram account and talk every day, Meta's free tool is enough.
 
-## Do You Need One?
+It becomes useful when people come and go. With one shared password, saying goodbye to a volunteer means changing it and telling everybody else, so it often doesn't happen, and former volunteers keep their access for years. With separate logins, you remove one person and nobody else notices.
 
-Maybe not. If two of you look after a Facebook page and an Instagram account and you talk every day, Meta's free tool does it. Spend the money on costumes.
+It also helps when a single coordinator does everything. Scheduling a week of posts on Thursday morning means the page stays active over a weekend off.
 
-It starts to make sense when people come and go. With one shared password, saying goodbye to a volunteer means changing it and telling eight others, so nobody does. Two years later there are people with access to your page whose names you'd have to look up. With separate logins you remove one person and that's the end of it.
+## The 7 best social media management tools for nonprofits in 2027
 
-It also makes sense when it's all on one person's shoulders. A coordinator who can line up the week on Thursday morning doesn't have to post from her sister's birthday.
+The monthly bill is for four accounts and nine people, all with their own login.
 
-## The 7 Best Social Media Management Tools for Nonprofits in 2027
+| Tool | Best for | Can a coordinator approve posts? | Monthly bill |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Events with posts, emails and a sign-up form | Yes | $59 |
+| [Meta Business Suite](#2-meta-business-suite) | Facebook and Instagram only | Not mentioned | Free, for two of the four accounts |
+| [Buffer](#3-buffer) | One coordinator and many volunteers | Yes | $24 |
+| [Social Champ](#4-social-champ) | Pages that get a lot of comments | Yes | $36 |
+| [Loomly](#5-loomly) | Two or three staff | Yes | $166, without X |
+| [Publer](#6-publer) | One person repeating the same appeals | On a paid plan, ask which | Depends on people, use its slider |
+| [Hootsuite](#7-hootsuite) | Campaigning organizations | No, that's $1,431 on Advanced | $351, billed yearly |
 
-### Quick match
-
-| Your situation | Start with |
-|---|---|
-| You run events and email your supporters too | [Claritia](#1-claritia) |
-| It's only Facebook and Instagram | [Meta Business Suite](#2-meta-business-suite) |
-| One coordinator, lots of volunteers | [Buffer](#3-buffer) |
-| The comments take longer than the posts | [Social Champ](#4-social-champ) |
-| Two or three staff do everything | [Loomly](#5-loomly) |
-| It's just you, and you say the same things every month | [Publer](#6-publer) |
-| You campaign, and need to know who's talking about it | [Hootsuite](#7-hootsuite) |
+Prices were read on December 22, 2026, and Claritia's a week later. The Buffer, Loomly and Hootsuite figures include their nonprofit discounts. Check with Buffer and Loomly that the discount applies to monthly billing before you put it in a budget.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/solutions/nonprofits)
 
-**Best for:** small teams where the same person writes the posts, the emails and the sign-up form
+- **Best for:** small teams where the same person writes the posts, the emails and the sign-up form
+- **Pricing:** Free plan; Growth from $59/month, with a 14-day trial of Pro
+- **What stands out:** it prepares everything for an event together, from invitation to form
 
-[Claritia](/solutions/nonprofits) is an AI marketing platform that plans and drafts a campaign from one line. It's our own product. Take auditions. The youth theater has to email the parents it knows, tell everybody else on social media, and give people a form to sign up with. That's the same information written three times, and when the date moves by a week, it's wrong in at least one of them.
+[Claritia](/solutions/nonprofits) is an AI marketing platform that plans and drafts campaigns. You describe what you need in a sentence, such as "invite families to our spring auditions on April 12," and it prepares an email to your supporters, posts for social media and a form where people can sign up.
 
-In Claritia the coordinator types it once. She gets the invitation, posts for Facebook, Instagram, LinkedIn and X, and the form. All eight volunteers can have their own login at no extra cost on a paid plan, and whatever they write waits for an owner to approve it.
+That's useful for nonprofits because an event normally means writing the same information several times. The parents you know get an email, everyone else sees a post, and the form has to match both. When the date moves by a week, it's easy to miss one of them. Here they're all on one calendar, so you can see what needs changing.
 
-If you never email anybody, this is too much tool. Buffer costs less than half as much with its discount and does the posting well. We also don't publish to TikTok, YouTube or Pinterest, so if your teenagers have talked you into TikTok, look further down.
+Volunteers can each have a login on the paid plans, and an owner approves what they write before it goes out. Growth has room for five social accounts and 10,000 emails a month. There's no limit on how many supporters you keep in your list, which helps if you have thousands of names and write to them once a month.
 
-**Pros:**
-- Posts, emails and forms from the same line
-- Any number of people, with approval on everything
-- Your mailing list can be as long as you like
+It isn't the cheapest option for posts alone, and there's no nonprofit discount listed. The networks are limited too, to LinkedIn, Instagram, X and Facebook.
 
-**Cons:**
-- No nonprofit discount listed
-- Four networks
-- Too much if it's only posts you need
+#### Claritia pros and cons
 
-**Pricing:**
-- Free: $0, for 1 person with 1 account and 500 emails
-- Growth: $59/month, or $47 billed yearly, with 5 accounts and 10,000 emails
-- 14-day trial, no card
+It suits groups that run events or fundraisers and reach people by email as well as social media. If you're paying for a newsletter tool and a form tool already, add those up before you compare the $59 with the other prices here.
+
+If you don't email your supporters, Buffer costs less than half as much with its discount and covers 12 networks. The same goes for a group whose young volunteers want to be on TikTok.
+
+**Where Claritia shines:**
+- **An event is prepared once**: The invitation, the posts and the form start from the same details, so there are fewer places for a wrong date to hide.
+- **Volunteers don't raise the price**: Nine people pay the same $59 as two people.
+- **Your supporter list can grow**: You're charged for emails sent and not for the number of names you keep.
+
+**What could be improved:**
+- **No published nonprofit price**: Buffer, Loomly, Publer and Hootsuite all have one.
+- **Four networks**: You'd need something else for TikTok, YouTube or Pinterest.
+- **You can't share the Free plan**: It allows one person, one social account and 500 emails a month.
+
+#### Claritia pricing
+
+Most small nonprofits would be looking at one of these two [plans](/pricing):
+
+- **Free**: $0. One person, 1 social account, 500 emails and 100 form submissions a month.
+- **Growth**: $59/month, or $47 billed yearly. Unlimited people, 5 social accounts, 10,000 emails and 2,500 form submissions.
+
+Pro is $199 a month for organizations that send up to 50,000 emails.
 
 ### 2. Meta Business Suite
 
 [![The Meta Business Suite page](/assets/blog/tools/meta-business-suite.webp)](https://www.facebook.com/business/tools/meta-business-suite)
 
-**Best for:** groups who are on Facebook and Instagram and have no wish to be anywhere else
+- **Best for:** community groups whose supporters are all on Facebook and Instagram
+- **Pricing:** Free
+- **What stands out:** there's no discount to apply for, because there's nothing to pay
 
-[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is Meta's own free tool for planning posts, answering messages and seeing results on Facebook and Instagram. For many community groups that's the whole job. There's no discount to apply for and nothing to explain to the treasurer.
+[Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is the free tool Meta provides for managing a Facebook page and an Instagram account. For a parent group, a choir or a neighborhood association, that may be all the social media there is.
 
-We didn't see approvals anywhere on its page. So you'd need a rule, like "send it to me by Thursday." With two volunteers, a rule is fine. With eight, one of them was away the evening you explained it.
+You can write posts and stories, schedule them, and answer messages and comments from both networks in one place. It also shows how your posts did, and there's a phone app, which suits volunteers who help from wherever they are.
 
-**Pros:**
-- Free, for anybody
-- Messages and posts in the same place
-- Does stories too
+The part to be careful with is teamwork. We didn't find approvals on its page, so a volunteer's post could go live before anyone has checked it. You'd need a rule instead, such as sending every draft to the coordinator by Thursday. That's manageable with two helpers and harder with eight.
 
-**Cons:**
-- No approvals that we could find
-- Two networks, and that's it
+#### Meta Business Suite pros and cons
 
-**Pricing:**
-- Free
+It's a sensible first choice for any group with no budget and two networks, and it's worth trying before you spend a donation on software.
+
+If you're also on LinkedIn, or you want posts to wait for approval, move to Buffer. For four accounts, you'd pay $24 a month there.
+
+**Where Meta Business Suite shines:**
+- **Free for everyone**: You don't have to prove your charity status or explain the cost to a treasurer.
+- **Messages are in the same place as posts**: Families often ask questions in a private message, and you can answer those here.
+- **Stories are included**: You can plan them in advance along with your normal posts.
+
+**What could be improved:**
+- **No approvals that we could find**: The safety check depends on people remembering to ask.
+- **Only two networks**: Your LinkedIn page and X account would still be handled separately.
+
+#### Meta Business Suite pricing
+
+Nothing on the page costs money apart from advertising:
+
+- **Meta Business Suite**: Free, for Facebook, Instagram and Messenger.
 
 ### 3. Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** most nonprofits reading this
+- **Best for:** most nonprofits with a handful of accounts and plenty of volunteers
+- **Pricing:** Free plan; Essentials $3 and Team $6 per account a month, after the 50% discount
+- **What stands out:** you pay for accounts, so any number of people can help
 
-[Buffer](https://buffer.com/) is a scheduling tool that charges for accounts and doesn't mind how many people use them. You can see why we like it for this. The theater's four accounts have been four accounts for years. Its volunteers are a different crowd every September.
+[Buffer](https://buffer.com/) is a tool for planning, scheduling and measuring social media posts. Its pricing fits nonprofits unusually well, because the number of accounts tends to stay the same for years while the group of volunteers changes every season.
 
-Team is the plan you want, with unlimited people and approvals. It's $12 per account, and nonprofits get half off, so $6. Four accounts come to $24 a month. If three more volunteers turn up, it's still $24. If one of them offers to start a TikTok, that's $6 more, and when they go off to college you can switch it off again.
+The plan to look at is Team, which has unlimited users and approvals. It normally costs $12 per account, and nonprofits get half off, so four accounts come to $24 a month. If three more volunteers join, the bill doesn't change. If one of them starts a TikTok account for you, that adds $6, and you can remove it later.
 
-Do the sum differently if you have a lot of local pages. A charity with twelve branches and a Facebook page for each would be at $72 before it added anything else. And the inbox is for comments. We didn't see private messages mentioned, so check that if people tend to write to you quietly.
+Buffer posts to 12 networks, more than Claritia or Loomly, and it has an AI assistant on every plan for when a volunteer is stuck on the wording. You can reply to comments from the same screen.
 
-**Pros:**
-- Unlimited people on Team
-- 50% off for nonprofits
-- 12 networks
-- Free for 3 accounts if you work alone
+There are two things to check. The pricing page doesn't mention private messages, so you may still need to open the apps for those. And because you pay for each account, a charity with 12 branches and a Facebook page for each would pay $72 a month for those pages alone.
 
-**Cons:**
-- Lots of local pages add up
-- Private messages aren't mentioned
-- One login on the free plan
+#### Buffer pros and cons
 
-**Pricing (per account, after 50% off):**
-- Free: 3 accounts
-- Essentials: $3/month, one person
-- Team: $6/month, everyone
+For a coordinator with several volunteers, Buffer is the first one to try. It has the lowest price in this comparison that covers all four accounts, with approvals included.
+
+If comments are what takes your time, compare it with Social Champ, which has a fuller inbox for $12 more. If you have dozens of local pages, ask Buffer for a quote, since its price calculator stops at 10 accounts.
+
+**Where Buffer shines:**
+- **Unlimited volunteers on Team**: Nobody has to share a login, and removing someone who leaves takes a moment.
+- **Half price for nonprofits**: The discount brings the plan with approvals down to $6 per account.
+- **Good free plan for one person**: You get 3 accounts with 10 scheduled posts each, which can be enough for a very small group.
+
+**What could be improved:**
+- **Approvals are only on Team**: Free and Essentials are both for a single user.
+- **Private messages aren't mentioned**: The inbox covers comments, so check this if families tend to write to you privately.
+- **Many local pages add up**: The price rises with each account, however quiet that account is.
+
+#### Buffer pricing
+
+These are the monthly [prices](https://buffer.com/pricing) per account, with the 50% already taken off:
+
+- **Free**: $0. 3 accounts, 1 person and 10 scheduled posts per account.
+- **Essentials**: $3/month. Unlimited scheduling and longer history for one person.
+- **Team**: $6/month. Unlimited people, approvals and branded reports.
 
 ### 4. Social Champ
 
 [![Social Champ's homepage](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Best for:** pages where one photo brings sixty questions
+- **Best for:** pages where a single photo brings in dozens of questions
+- **Pricing:** Free plan; Starter $5 and Growth $9 per account a month; larger bundles from $29/month
+- **What stands out:** an inbox and a small design editor are on every plan
 
-[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox and a small design editor on every plan. An animal rescue would understand immediately. You post one picture of a brown dog, and for the next two days people ask if he's still available. The posting took five minutes. Somebody has to answer sixty people, and quickly, because one of them is going to take him home.
+[Social Champ](https://www.socialchamp.com/) is a social media scheduler with an inbox, analytics and a design editor. It's similar to Buffer in how you pay, and the difference is in what happens after a post goes out.
 
-A volunteer can do all of that here: make the picture, schedule it, and sit with the comments in the evening. Growth is $9 per account with unlimited people and approvals. For four accounts that's $36, twelve dollars more than Buffer with its discount.
+An animal rescue is a good example. One photo of a dog can bring sixty comments asking whether he's still available, and answering them takes far longer than posting did. In Social Champ, a volunteer can make the picture, schedule it and then work through the replies without switching tools.
 
-There's no nonprofit price on its page. Ask anyway. There's an email further down you can use.
+For a group, the Growth option is the one that fits. It costs $9 per account with unlimited users and approvals, so four accounts come to $36 a month. That's $12 more than Buffer with its discount. It posts to 12 networks, from Facebook and Instagram to TikTok, Mastodon and Telegram.
 
-**Pros:**
-- An inbox on every plan, even the free one
-- Unlimited people on Growth
-- Make simple pictures without leaving
+We couldn't find a nonprofit discount on its page. It does run general sales, though, so it's worth asking, and there's an email you can use further down.
 
-**Cons:**
-- No nonprofit discount that we could find
-- The free plan is one person and 15 scheduled posts
+#### Social Champ pros and cons
 
-**Pricing (per account):**
-- Free: 3 accounts
-- Starter: $5/month, one person
-- Growth: $9/month, unlimited people
+It's a good match for shelters, helplines, food banks and other groups that get a steady stream of questions under their posts.
+
+If you post news and get a few likes, you won't use the inbox enough to pay for it. Buffer does the posting for less.
+
+**Where Social Champ shines:**
+- **Replies on every plan**: Even the free plan has an inbox, so you can see whether it helps before paying.
+- **Unlimited people on Growth**: Evening and weekend volunteers can share the comments between them.
+- **Simple graphics without another tool**: The built-in editor is enough for an event picture with a date on it.
+
+**What could be improved:**
+- **No published nonprofit discount**: Buffer, Publer and Loomly all take 50% off.
+- **The free plan is limited**: It allows one person and 15 scheduled posts.
+
+#### Social Champ pricing
+
+You can pay by account, which is usually the better [deal](https://www.socialchamp.com/pricing/) for a small group:
+
+- **Free**: $0. 3 accounts, 1 person and 15 scheduled posts.
+- **Starter**: $5/month per account, for one person.
+- **Growth**: $9/month per account. Unlimited people and approvals.
+
+There are also bundles, starting at $29 a month for six accounts and two people.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next event as posts, an invitation and a sign-up form.
 
@@ -157,115 +209,150 @@ There's no nonprofit price on its page. Ask anyway. There's an email further dow
 
 [![Loomly's homepage](/assets/blog/tools/loomly.webp)](https://www.loomly.com/)
 
-**Best for:** two or three staff who check each other's work
+- **Best for:** two or three staff who check each other's work
+- **Pricing:** Starter $32.50/month; Beyond $166/month, both after the 50% discount
+- **What stands out:** the nonprofit discount is for life
 
-[Loomly](https://www.loomly.com/) is a content calendar with approvals on its first plan. Many companies keep those for the expensive one, so it's good to see. Nonprofits get 50% off for as long as they stay, which makes next year's budget easy to write.
+[Loomly](https://www.loomly.com/) is a social media calendar with post creation, approvals, replies and analytics. It works best for a small, stable team where one person writes and another signs off.
 
-Starter comes to $32.50 a month for 12 accounts and three people.
+Approvals are part of the cheapest plan, along with unlimited calendars and 12 social accounts. You could keep one calendar for your programs and another for fundraising. Nonprofits that send proof of their status get half off for as long as they stay, which makes it easy to budget for.
 
-Then the fourth person asks for a login. The next plan is $166, so that one login costs $133.50 a month. It lets in everybody after that, but so does Buffer, for $24. Choose Loomly if you're three people and you'll still be three next year. X isn't among the networks it lists, either. We've compared it with a few others in our [Loomly alternatives](/blog/best-loomly-alternatives).
+At $32.50 a month, Starter compares well with Social Champ, but it stops at three users. The next plan costs $166. So if a fourth person needs a login, that one person adds $133.50 a month, and for nine people Loomly costs almost seven times as much as Buffer.
 
-**Pros:**
-- Half price for good
-- Approvals on the cheapest plan
-- 12 accounts on Starter
+X isn't among the networks Loomly lists on its integrations page. If you post there, look at our comparison of [Loomly alternatives](/blog/best-loomly-alternatives).
 
-**Cons:**
-- A very expensive fourth person
-- No X on its list
-- No free plan
+#### Loomly pros and cons
 
-**Pricing (after 50% off):**
-- Starter: $32.50/month, 3 people
-- Beyond: $166/month, unlimited people
+Choose Loomly if you're a staff of two or three, you expect to stay that size, and you want a proper approval process without paying much for it.
+
+With a wider circle of volunteers, the user limit becomes a problem quickly. Buffer and Social Champ both let everybody in at a much lower price.
+
+**Where Loomly shines:**
+- **Approvals on the first plan**: Hootsuite keeps them for a plan that costs nonprofits $159 per person.
+- **The discount doesn't expire**: You won't be surprised by a full-price renewal in the second year.
+- **Plenty of accounts**: Twelve on Starter leaves room for a few local pages.
+
+**What could be improved:**
+- **Three users on Starter**: There's no small step between three people and unlimited people.
+- **No X on its list**: Ask them before you sign up if you need it.
+- **No free plan**: There's a trial, but after that you have to pay.
+
+#### Loomly pricing
+
+With the discount applied to the monthly [prices](https://www.loomly.com/pricing), you'd pay:
+
+- **Starter**: $32.50/month. 12 accounts, 3 people and approvals.
+- **Beyond**: $166/month. 60 accounts, unlimited people and your own approval steps.
 
 ### 6. Publer
 
 [![Publer's homepage](/assets/blog/tools/publer.webp)](https://publer.com/)
 
-**Best for:** one person who has to ask for the same thing every month
+- **Best for:** one person who has to repeat the same appeal every month
+- **Pricing:** Free plan; Professional from $5/month; Business from $10/month, before a 50% discount
+- **What stands out:** it can publish your best posts again
 
-[Publer](https://publer.com/) is a scheduler that can put your best posts out again. A food bank needs tins in March and it needs them again in April. It feels a bit silly to repeat yourself, but most people didn't see it the first time, and the ones who did have forgotten.
+[Publer](https://publer.com/) is a social media scheduler with AI writing, bulk posting and analytics. It's a practical choice for organizations whose message doesn't change much. A food bank needs donations in March and again in April, and most followers won't have seen the first request.
 
-You can upload a whole batch from a spreadsheet and let it go round. That gives you time for the post that's really about this week. Charities get 50% off. Send your papers before you subscribe, since that has to be arranged first.
+You can recycle older posts so they go out again, and upload a whole batch from a spreadsheet. That covers the regular appeals, and you can spend your time on the post about this week's news. It supports 13 networks, including WordPress and Google Business Profiles.
 
-It isn't the one for the youth theater. Each extra person costs extra, we couldn't find an inbox, and X is only on paid plans.
+Publer's price depends on how many accounts and people you have. The figures on the page are for one account and no extra members, so use the slider there to get your own number. Charities get 50% off, but you need to send your papers before you subscribe.
 
-**Pros:**
-- Repeats the posts that matter
-- 50% off for charities
-- 13 networks, and a free plan with 3 accounts
+For a team, it's less convenient. Each extra person costs more, and we didn't find an inbox, so comments would have to be answered in each app.
 
-**Cons:**
-- Extra people cost money
-- No inbox that we could see
+#### Publer pros and cons
 
-**Pricing (one account, before the discount):**
-- Free: 10 scheduled posts per account
-- Professional: from $5/month
-- Business: from $10/month
+Publer works well for a coordinator who does everything alone and wants to line up a month of posts in an afternoon.
+
+It isn't the right one for a group with eight volunteers, since every login is charged. Buffer's Team plan has no such limit, and it has replies too.
+
+**Where Publer shines:**
+- **Repeating posts is easy**: Regular appeals can go around again without anyone copying them by hand.
+- **Half price for charities**: The discount is published, so you know about it before you ask.
+- **A free plan with three accounts**: You can schedule 10 posts per account at no cost, although X isn't included.
+
+**What could be improved:**
+- **Extra people cost extra**: The page doesn't show a simple price per person, so it's hard to plan for a growing team.
+- **No inbox listed**: You'd need Meta Business Suite or the apps themselves for replies.
+- **Analytics need Business**: Free and Professional don't include reports.
+
+#### Publer pricing
+
+These [plans](https://publer.com/plans) are shown for one account, before the nonprofit discount:
+
+- **Free**: $0. 3 accounts, 1 person and 10 scheduled posts per account.
+- **Professional**: from $5/month. Unlimited scheduling, and X becomes available.
+- **Business**: from $10/month. Adds analytics, reports and unlimited AI.
 
 ### 7. Hootsuite
 
 [![Hootsuite's homepage](/assets/blog/tools/hootsuite.webp)](https://www.hootsuite.com/)
 
-**Best for:** campaigning organizations with trained staff
+- **Best for:** campaigning organizations with trained staff
+- **Pricing:** Essentials $27; Standard $39 and Advanced $159 per person a month, at nonprofit prices billed yearly
+- **What stands out:** it follows what people say about your cause
 
-[Hootsuite](https://www.hootsuite.com/) is a social media tool that also listens. From the Standard plan it finds public posts about your cause, even when nobody tags you. A housing charity needs that. When rents are on the news at noon, it wants to have said something by two. A choir doesn't, and would be paying to find out that nobody mentioned it.
+[Hootsuite](https://www.hootsuite.com/) is a large social media tool for scheduling, replies, reports and monitoring. The monitoring is the reason a nonprofit might pay for it. From the Standard plan, it can follow mentions of your organization, even when nobody tags you.
 
-Nonprofits get up to 60% off, and it's still the most expensive tool here for a group with volunteers, because it charges per person. Standard is $39 a month each. Nine people is $351. And approvals are only on Advanced, at $159 each, so what the theater needs would be $1,431 a month. That's a lot of costumes.
+For a housing charity, that can be important. When rents are in the news, the communications team wants to know what's being said and respond the same day. A choir or a youth club has much less use for it.
 
-[Not everyone qualifies](https://www.hootsuite.com/pages/landing/non-profit-discount-application), by the way. Schools, hospitals, government bodies and political groups are out, though a hospital's foundation can apply.
+Hootsuite also has AI for captions and images on every plan. Its nonprofit program takes up to 60% off with yearly billing. [Not everyone qualifies](https://www.hootsuite.com/pages/landing/non-profit-discount-application): schools, hospitals, government bodies and political groups are excluded, although a hospital's foundation can apply.
 
-**Pros:**
-- Hears what people say about your cause
-- Up to 60% off if you qualify
-- AI for captions and pictures on every plan
+Even with the discount, paying per person makes it expensive for volunteers. Nine people on Standard cost $351 a month. Approvals are only on Advanced, and there the same nine people would cost $1,431.
 
-**Cons:**
-- Every volunteer is another $39
-- Approvals only on Advanced
-- The discount needs a yearly bill
+#### Hootsuite pros and cons
 
-**Pricing (nonprofit prices, billed yearly):**
-- Essentials: $27/month, one person
-- Standard: $39/month per person
-- Advanced: $159/month per person
+If you have two or three trained staff and public debate affects your work, Hootsuite does something the other tools here mostly don't.
 
-One more, if you're on your own with no budget: [Metricool](https://metricool.com/pricing/) is free for one organization and 20 posts a month, without LinkedIn or X.
+For a group run by volunteers, the cost is hard to defend. Buffer gives the whole team logins and approvals for less than the price of one Hootsuite Standard seat.
 
-## Social Media Tools for Nonprofits Comparison
+**Where Hootsuite shines:**
+- **It listens as well as posts**: You can find out about a conversation while there's still time to join it.
+- **A large discount**: Up to 60% off is the biggest on this list, if you qualify.
+- **AI on every plan**: One person on Essentials can draft captions and make images for $27 a month.
 
-The youth theater in every row: four accounts, nine people, everybody with a login.
+**What could be improved:**
+- **Every login is charged**: Each volunteer on Standard adds $39 a month.
+- **Approvals cost four times as much**: You'd need Advanced at $159 per person to hold a post for review.
+- **You have to pay for a year**: The nonprofit price needs yearly billing, which may mean asking your board first.
 
-| Tool | Monthly bill | Can the coordinator approve posts? |
-|---|---|---|
-| Meta Business Suite | Free, for two of the four accounts | Not mentioned |
-| Buffer Team | $24 | Yes |
-| Social Champ Growth | $36 | Yes |
-| Claritia Growth | $59 | Yes |
-| Loomly Beyond | $166, without X | Yes |
-| Hootsuite Standard | $351, billed yearly | No, that's $1,431 on Advanced |
-| Publer | Depends on people, use its slider | On a paid plan, ask which |
+#### Hootsuite pricing
 
-We've taken the Buffer and Loomly discounts off the monthly price. Check with them that it works that way before you write it in a budget.
+The [nonprofit prices](https://www.hootsuite.com/plans) are per month, billed yearly:
 
-If a price per person is what's hurting you, look at who really needs to get in. Two of the theater's volunteers only take photos. They can drop them in a shared folder and never open the tool. That alone takes Hootsuite from $351 to $273. It wouldn't make us choose it, but the same trick could keep you under Loomly's limit of three.
+- **Essentials**: $27/month. One person and 5 accounts, without an inbox.
+- **Standard**: $39/month per person. 10 accounts, inbox and monitoring.
+- **Professional**: $79/month per person. Unlimited accounts and custom reports.
+- **Advanced**: $159/month per person. Adds approvals and message routing.
 
-## Who Gives a Nonprofit Discount, and What They Want to See
+## Which tool should your nonprofit choose?
 
-| Tool | Discount | Have this ready |
+Start by counting the people who write posts or answer comments. Those who only send you photos can use a shared folder and don't need a login. On Hootsuite Standard, for example, taking two photographers off the list brings $351 down to $273.
+
+- You have several volunteers and a few accounts: **Buffer**
+- You're only on Facebook and Instagram: **Meta Business Suite**
+- Comments take longer than posts: **Social Champ**
+- Two or three staff check each other's work: **Loomly**
+- You work alone and repeat the same appeals: **Publer**
+- You email supporters and run sign-ups too: **Claritia**
+- You campaign and need to follow the conversation: **Hootsuite**
+
+If you're on your own with no budget, [Metricool](https://metricool.com/pricing/) is another one to know about. It's free for one organization and 20 posts a month, without LinkedIn or X.
+
+Before you decide, ask your least technical volunteer to write a post and send it for approval without help. If that works, the tool will probably work for everyone.
+
+## Nonprofit discounts and what you need to apply
+
+| Tool | Discount | What to have ready |
 |---|---|---|
 | [Buffer](https://buffer.com/pricing) | 50% | Ask them how to apply |
 | [Publer](https://publer.com/plans) | 50% | Your 501(c)(3) letter or similar, before you subscribe |
 | [Loomly](https://www.loomly.com/pricing) | 50%, for life | Your determination letter or another official paper |
 | [Hootsuite](https://www.hootsuite.com/plans) | Up to 60%, billed yearly | A charity number, which a partner company checks |
-| [Social Champ](https://www.socialchamp.com/pricing/) | None published | A nice email |
+| [Social Champ](https://www.socialchamp.com/pricing/) | None published | An email asking for one |
 | [Claritia](/pricing) | None listed | Nothing |
 
-Apply first and pay second. Money you've already paid tends to stay paid.
-
-And if there's nothing on the website, write to them. Plenty of prices are more flexible than the page makes them look, and it's one short email.
+Apply before you pay, because a discount may not cover months you've already bought. If the website doesn't mention one, a short email is still worth sending:
 
 :::copy Ask for a nonprofit price
 **Subject:** Nonprofit price for [number] social accounts
@@ -280,54 +367,41 @@ Thank you,
 [Your name]
 :::
 
-Do ask about monthly. A discount that needs a year up front may need your board, and your board may meet in six weeks.
+The question about paying monthly matters if a yearly bill has to go to your board first.
 
-## Getting Volunteers to Help Without Losing Sleep
+## How to get volunteers started
 
-The tool can hold a post back. It can't tell people what you'd like them to do, so do these four things before you hand out logins.
+Before you hand out logins, four things will save you trouble later:
 
-**Give each person one job.** "Could you help with our social media?" scares people off. "Could you take photos on Tuesdays?" gets a yes, and they know when they're done.
-
-**Keep a folder of photos that are safe to use.** Only pictures where everybody has agreed, with their names in the file. A short [photo permission form](/templates/general-photo-ok) takes care of the asking. Then a volunteer who needs a picture at nine in the evening can take any one of them without ringing you.
-
-**Write down what never gets posted.** For the theater: children's full names, which school they go to, anyone's phone number, and anything about who didn't get a part. Half a page is enough. Nobody can be expected to guess it.
-
-**Pick one time for approvals.** Drafts in by Wednesday, you read them Thursday morning with a coffee. Then you're not doing it all week, and they know when to expect an answer. Name a second person who can say yes, too, or everything stops when you have the flu.
-
-You'll catch more than typos. A volunteer writes a lovely post: two places left in the summer group! It's well written, it has a good photo, and both places went on Monday. Only somebody who knows would spot that.
-
-## Conclusion
-
-Count the people who write or reply. Leave out the ones who only send you photos.
-
-If that's one person, stay free: Meta, or Buffer's free plan. Two or three staff can be happy on Loomly for a long time. With four or more, take Buffer, or Social Champ if you get a lot of comments. If the same people also write to your supporters and run your sign-ups, try ours and see if one tool can replace three.
-
-Before you decide, have your least technical volunteer write a post and send it for approval while you're out of the room. If it's there when you come back, you're done looking.
+1. **Give each person one job.** "Could you take photos on Tuesdays?" is easier to say yes to than "Could you help with our social media?"
+2. **Keep a folder of photos that are safe to use.** Only add pictures where everyone in them has agreed. A short [photo permission form](/templates/general-photo-ok) takes care of asking.
+3. **Write down what never gets posted.** For a youth group, that might be children's full names, their schools and anyone's phone number. Half a page is enough.
+4. **Set one time for approvals.** If drafts are due on Wednesday, you can read them all on Thursday morning. Name a second person who can approve, so posts don't stop when you're ill.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with all your volunteers. You don't need a card.
 
-## FAQ
+## FAQs
 
 ### Is there free social media management software for nonprofits?
 
-Meta Business Suite is completely free. Buffer, Publer, Social Champ and Metricool have free plans, mostly for one person. If several of you need to get in, please pay for the cheap plan and don't pass the free password around.
+Yes. Meta Business Suite is completely free for Facebook and Instagram. Buffer, Publer, Social Champ and Metricool have free plans, mostly for one person, so a group that needs several logins will usually have to pay.
 
 ### How much is the nonprofit discount on social media tools?
 
-Usually half. Buffer, Publer and Loomly all take 50% off, and Hootsuite goes up to 60% if you pay for the year.
+It's usually half. Buffer, Publer and Loomly each take 50% off, and Hootsuite goes up to 60% if you pay for a year.
 
 ### How many volunteers should have access to our accounts?
 
-Everybody who writes or replies in a normal week. Nobody else. When someone leaves, remove their login that same week.
+Give access to the people who write or reply in a normal week. When someone leaves, remove their login that same week.
 
 ### Does a small nonprofit need a paid tool?
 
-Try a free one for two months and keep a list of what annoyed you. If the same thing is on it every week, pay to fix that. If the list is empty, you have your answer.
+Not always. Use a free one for two months and note what gets in your way. If the same problem keeps coming up, such as missing approvals, choose a paid plan that fixes it.
 
 ### What should a nonprofit post on social media?
 
-What you did with people's money and time, as specifically as you can. "Thanks to you, eleven kids got costumes that fit" beats "Thank you for your support". There are more ideas in our guide to [social media for churches](/blog/social-media-management-for-churches), and most of them work outside a church.
+Show what people's money and time achieved, as specifically as you can. "Thanks to you, eleven kids got costumes that fit" says more than "Thank you for your support." You'll find more ideas in our guide to [social media for churches](/blog/social-media-management-for-churches), and most of them work for other groups too.
 
 ### Should a nonprofit use email or social media?
 
-Both. New people find you on social media. The ones who already care give when you write to them. Here's our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits).
+Use both if you can. Social media helps new people find you, and email reaches the ones who already care. Our guide to [email marketing for nonprofits](/blog/email-marketing-for-nonprofits) covers the second part.

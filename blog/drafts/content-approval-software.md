@@ -6,235 +6,304 @@ kind: campaign
 date: 2027-06-03
 ---
 
-Four thousand cans arrive on a Thursday, and the badge on them is last season's badge. Everybody goes back through their email. There it is, three weeks ago: "Looks great!" It's from the right person. It's in a thread with four attachments, and nobody can say which one she was looking at.
+Most teams approve content by email, and it works until something goes wrong. A label is printed with last season's logo, everyone looks for the message where it was approved, and there it is: "Looks great!" The trouble is that the thread has four attachments, and nobody can say which one the person had open.
 
-That's the whole problem content approval software is there to solve. It keeps the draft, the yes, and the version the yes was for in the same place, so that nobody has to be a detective on a Thursday.
+Content approval software keeps the draft, the comments and the final yes in one place, attached to the right version. That way you can check what was approved, by whom, before the file goes to the printer or the email goes to your list.
 
-The tools do it in quite different ways, though, and most of them are good at only half of it. Some are for files, like labels and posters and videos. Some are for things that get sent, like emails and posts. For each of the 6 below we looked at which half it does, what somebody outside your company has to do to say yes, and what's left to look at afterwards. We read their pages on December 22, 2026 (ours on December 29). One of them, Claritia, is ours. It's for emails and posts, and if you mostly approve artwork you should skip to number 2.
+This guide compares 6 tools on three things: what kind of content they handle, what someone outside your company has to do to approve it, and what record you're left with. If you're in a hurry, Ziflow is the strongest for files, HeyOrca is the easiest for clients who approve social posts, and Claritia fits emails and posts that you also want to send from the same place.
 
-## What Is Content Approval Software?
+## What is content approval software?
 
-Content approval software is a tool where people look at a draft, comment on it, and say yes or no before it goes out. The yes sticks to that draft. If there's a new version tomorrow, you can see that nobody has said yes to it yet.
+Content approval software is a tool where people look at a draft, comment on it, and say yes or no before it goes out. The approval belongs to that version. If someone uploads a new one tomorrow, you can see that it still needs a yes.
 
-There are two kinds:
+There are two kinds, and they do quite different jobs:
 
-- **Proofing tools** are for files. A reviewer clicks on the exact spot and types "this badge is old", and the designer doesn't have to guess what "this" is. When it's approved, you take the file and print it yourself.
-- **Publishing tools** hold an email or a post until it's approved, and then send it. They're usually weaker at drawing circles on things. But nobody has to copy the approved text into another program, which is where version 2 likes to sneak back in.
+- **Proofing tools** are for files such as designs, videos and packaging. A reviewer clicks on the exact spot and writes a note, and once the file is approved you download it and print or publish it yourself.
+- **Publishing tools** hold an email or a social post until it's approved and then send it. They're usually weaker at marking up images, but nobody has to copy the approved text into another program, which is where old versions tend to come back.
 
-If you make both posters and emails, you may end up with one of each. It can be cheaper than it sounds.
+If you make both posters and emails, you may need one of each. That doesn't have to be expensive, because Ziflow has a free plan.
 
-## Why Do Teams Bother?
+## What to look for in an approval tool
 
-- **"Looks great" isn't a decision.** It's a nice thing to say. It doesn't mention a version, and there was a new one an hour before.
-- **You can see who's sitting on it.** When something is late, people blame whoever made it. Quite often it was finished on Monday and has been in somebody's inbox since.
-- **The right file goes out.** One person approves version 3, another uploads version 2, and both of them did exactly what they were asked.
+- **Can outsiders approve without an account?** Clients and partners are often the slowest part of the process, and asking them to register makes it slower. The tools here range from a simple link to a paid seat.
+- **Is approval required or optional?** On some plans, a post can still go out without a yes. Check this if approvals are the reason you're buying.
+- **How long is the history kept?** Some plans keep it for 30 or 60 days, others for a year. If you might need proof later, make sure it'll still be there.
+- **What happens after the yes?** If the tool also sends or publishes, the approved version is the one that goes out. If not, someone has to move it.
 
-It won't fix everything. If two people both believe they have the last word, the software will record their argument beautifully and do nothing about it. Decide who says yes before you buy anything. One person for each kind of thing. Everyone else can comment.
+Software won't settle who's in charge, though. Before you buy anything, choose one person who has the last word on each kind of content. Everyone else can comment.
 
-## The 6 Best Content Approval Tools in 2027
+## The 6 best content approval tools in 2027
 
-### Quick match
+| Tool | Best for | How an outsider approves | What record you keep | Price |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Emails and social posts | Free sign-in | Comments on each piece | $59 a month |
+| [Ziflow](#2-ziflow) | Labels, posters, videos, packaging | No license needed | 60 days on Free, up to a year on Pro | Free, or $199 a month |
+| [Planable](#3-planable) | The wording of social posts | Free account | 30 days of old versions on Pro | $59 a month per brand |
+| [HeyOrca](#4-heyorca) | Posts that many people want to see | From a link | Audit trail, ask which plan | $59 a month per brand |
+| [Kontentino](#5-kontentino) | Clients who approve on their phone | A seat, or an emailed link | Activity log from Standard | From €49 a month |
+| [Asana](#6-asana) | Approvals inside a larger project | Free guest | Audit logs on Enterprise | $24.99 a month per person |
 
-| What you're usually approving | Start with |
-|---|---|
-| Emails and social posts | [Claritia](#1-claritia) |
-| Labels, posters, videos, packaging | [Ziflow](#2-ziflow) |
-| The wording of posts, with opinions | [Planable](#3-planable) |
-| Posts, and twelve people want to look | [HeyOrca](#4-heyorca) |
-| Posts, and your client is always on a train | [Kontentino](#5-kontentino) |
-| One step in a big project | [Asana](#6-asana) |
-
-We'll use one job to compare them. A small brewery with 5 people is bringing out a beer with the local football club. There's a can label, a poster, an email to its customers and two weeks of posts. The club wants to see everything with its badge on it, and the person who decides at the club has never met half the brewery and doesn't want another password.
+The prices are for the plan you'd need for approvals. We read them on the companies' own pages on December 22, 2026, with Claritia's added on December 29. Ziflow, Kontentino and Asana show yearly billing.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams where one person has the last word on emails and posts
+- **Best for:** small teams where one person has the last word on emails and posts
+- **Pricing:** from $59 a month on Growth, or $47 billed yearly
+- **What stands out:** approval is always on, for people and for the AI
 
-[Claritia](/platform/campaigns) is a marketing platform that writes, plans and sends emails and social posts, and it's our own product. Approval isn't a setting in it. Nothing is sent, scheduled or published until an owner says yes, and that includes everything the AI writes. You couldn't skip it on a busy day if you tried.
+[Claritia](/platform/campaigns) is a marketing platform that writes, plans and sends emails and social posts. Approval is part of how it works and can't be switched off. Nothing is sent, scheduled or published until an owner says yes, and that includes everything the AI writes.
 
-What we like most about it is a bit boring. The thing you approve is the thing that goes out. You open the email, look at the subject line, the list and the time, and approve that email. Nobody copies it anywhere afterwards. If something's wrong, you comment next to it and it waits.
+The person approving opens the finished email with its subject line, its recipients and its sending time, and approves exactly that. There's no exporting afterward, so an older version can't slip in between the yes and the sending. If something needs changing, they leave a comment beside it and the email waits.
 
-For the brewery, there are two snags. The club's person would have to sign in to say yes. It's free, but it's still a sign-in. And you can't draw on a picture, so the can label has to be approved somewhere else.
+Social posts work the same way, so a campaign with three emails and ten posts can be checked in one sitting. Teammates and reviewers are unlimited on paid plans.
 
-**Pros:**
-- What you approve is what gets sent
-- Emails and posts work the same way
-- Unlimited teammates and reviewers on every paid plan
+It's less convenient for people outside your company, who have to sign in to approve. That's free, but HeyOrca only needs a link. You also can't draw on an image or stop a video to leave a note, so labels and posters need a proofing tool like Ziflow.
 
-**Cons:**
-- People outside your company need to sign in
-- No marking up images or video
-- No approval record you can download
+#### Claritia pros and cons
 
-**Pricing:**
-- Growth: $59/month, or $47 billed yearly, 10,000 emails
-- Pro: $199/month, or $159 billed yearly, 50,000 emails
+It's a good match if you send your own emails and posts, and want the check and the sending to happen in the same tool.
+
+If you only need approvals and you're happy with your current email tool, it's more than you need. Choose HeyOrca for posts, or Ziflow's free plan for files.
+
+**Where Claritia shines:**
+- **The approved version is the one that's sent**: Nobody copies it into another program, which removes a common cause of mistakes.
+- **It covers email**: The other publishing tools on this list are made for social posts, so newsletters would be approved somewhere else.
+- **You can't skip it by accident**: Planable needs its more expensive plan before approval is required.
+
+**What could be improved:**
+- **Outsiders have to sign in**: A client who dislikes accounts may put it off.
+- **No marking up of images or video**: Comments go beside the piece, and not on a spot in the picture.
+- **No approval record to download**: If you need a formal log, you'd keep it yourself.
+
+#### Claritia pricing
+
+You can try it free for 14 days without a card. After that, the paid [plans](/pricing) that suit a team start here:
+
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 5 social accounts and unlimited reviewers.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
 
 ### 2. Ziflow
 
 [![Ziflow's homepage](/assets/blog/tools/ziflow.webp)](https://www.ziflow.com/)
 
-**Best for:** anything you'd print, film or wrap around a can
+- **Best for:** anything you'd print, film or put on a package
+- **Pricing:** Free for 2 users, then $199 or $329 a month with yearly billing
+- **What stands out:** reviewers are free and unlimited on every plan
 
-[Ziflow](https://www.ziflow.com/) is an online proofing tool, and for files it's the strongest one here. The club's person opens the label, clicks on the badge, and types "this is last year's". That's it. The designer sees the comment sitting on the badge.
+[Ziflow](https://www.ziflow.com/) is an online proofing tool, and it's the strongest option here for files. A reviewer opens the design, clicks on the logo and types "this is last year's." The designer sees that comment on the exact spot, with no need for a long email describing where to look.
 
-When version 3 comes in, Ziflow compares it with version 2 pixel by pixel. So you can check that the badge changed, and also that the ingredients didn't slide off the edge while someone was changing the badge. It opens more than 1,200 kinds of file, and video, and live web pages.
+When a new version arrives, Ziflow compares it with the previous one pixel by pixel. You can confirm that the logo was changed, and also that nothing else moved by mistake. It opens over 1,200 types of file, including video, Adobe files and live web pages.
 
-Reviewers are free, as many as you like, without a license. If your approvals depend on people who don't work for you, that might be the best thing on this whole page.
+You only pay for people who create and manage proofs. Clients, partners and printers can review without a license, which makes it one of the easiest tools to use with outsiders.
 
-Then there's the price. The free plan lets two people upload things, with one round of review. The next one is $199. There's nothing in between, and we looked.
+The price jumps sharply, though. The free plan has two users, one review stage and 60 days of history. The next plan is $199 a month, with nothing in between.
 
-**Pros:**
-- Free, unlimited reviewers
-- Compares versions for you
-- Keeps a record: 90 days on Standard, a year on Pro
+#### Ziflow pros and cons
 
-**Cons:**
-- From $0 to $199 in one step
-- Automatic reminders are only on Enterprise
-- Doesn't send or publish anything
+Ziflow suits designers, video teams and product companies, where a mistake in print costs far more than the software. Two people can run it for free for as long as the limits allow.
 
-**[Pricing](https://www.ziflow.com/pricing) (billed yearly):**
-- Free: 2 users, 1 stage, 60 days of history
-- Standard: $199/month, 15 users, 2 stages
-- Pro: $329/month, 20 users, 3 stages
+If you mostly approve social posts or emails, it isn't the right tool, because it doesn't send or publish anything. Planable and HeyOrca show posts the way followers will see them.
+
+**Where Ziflow shines:**
+- **Comments on the exact spot**: Vague feedback like "the top part looks off" becomes a note on a particular line or second.
+- **Version comparison**: It finds small, unintended changes that people tend to miss on the fifth round.
+- **A useful free plan**: Outside reviewers aren't limited, so a small team can use it for real projects.
+
+**What could be improved:**
+- **A large step to paid**: A third person who uploads files means going from $0 to $199.
+- **Manual reminders**: On Standard you have to chase late reviewers yourself, since automatic reminders are an Enterprise feature.
+- **The history expires**: It's kept for 90 days on Standard and a year on Pro, so save anything important.
+
+#### Ziflow pricing
+
+These [prices](https://www.ziflow.com/pricing) are per month with yearly billing:
+
+- **Free**: $0. 2 users, 1 stage and 60 days of history.
+- **Standard**: $199/month. 15 users, 2 stages and deadlines.
+- **Pro**: $329/month. 20 users, 3 stages and links to Slack and Teams.
 
 ### 3. Planable
 
 [![Planable's homepage](/assets/blog/tools/planable.webp)](https://planable.io/)
 
-**Best for:** people who'll rewrite your caption, nicely
+- **Best for:** teams that go back and forth over the wording of posts
+- **Pricing:** Basic $39 or Pro $59 per brand a month; the first 50 posts are free
+- **What stands out:** reviewers can suggest edits directly in the text
 
-[Planable](https://planable.io/) is a social media tool that shows each post the way it'll look when it's live. A reviewer can select three words and suggest three others. "Can we make this friendlier?" has ruined many afternoons. This gives you the actual words they'd like.
+[Planable](https://planable.io/) is a social media tool that shows each post the way it will look when it's live. Reviewers can comment, and they can also select a few words and suggest others. Instead of a note saying "a bit friendlier, please," you get the wording they'd prefer and can accept it.
 
-Someone outside can leave comments from a one-time link. To approve, [they need an account](https://planable.io/approvals/), though it's free. The club's person will happily comment. Whether she'll register is a different matter, and you should ask her before you pay for this.
+Your team and your clients can all take part, since users are unlimited. Someone outside can comment from a one-time link. To approve, [they need an account](https://planable.io/approvals/), which is free, so it's a good idea to ask your client whether they'd mind.
 
-Get the $59 plan if approvals are why you're here. On the cheaper one, [approval is optional](https://planable.io/guides/content-approvals-in-planable/), so a post can go out without it. People skip optional things on exactly the days they shouldn't.
+Pay attention to which plan you choose. On Basic, [approval is optional](https://planable.io/guides/content-approvals-in-planable/), so a post can be published without it. If approvals are the reason you're looking, you need Pro at $59.
 
-You pay for each brand separately. With several, look at some [alternatives to Planable](/blog/best-planable-alternatives) too.
+You pay for each brand separately, which gets expensive for agencies. We've compared some [alternatives to Planable](/blog/best-planable-alternatives) if you have several.
 
-**Pros:**
-- Suggested edits right on the post
-- Unlimited people
-- First 50 posts are free, with no time limit
+#### Planable pros and cons
 
-**Cons:**
-- Every brand is another subscription
-- Required approval starts on Pro
-- Reports and the inbox cost extra
+It's a very good fit when the text matters and several people have opinions about it, for example a brand team and its legal reviewer.
 
-**[Pricing](https://planable.io/pricing/) (per brand):**
-- Basic: $39/month, or $33 billed yearly, 60 posts
-- Pro: $59/month, or $49 billed yearly, 150 posts
+If your clients simply say yes or no, HeyOrca costs the same $59 per brand and doesn't make them register.
+
+**Where Planable shines:**
+- **Suggested edits**: Changes to the wording are specific, so you need fewer rounds.
+- **Realistic previews**: People approve what followers will see, and problems with line breaks or cropping show up early.
+- **Plenty of time to test**: There's no deadline on the free 50 posts, so you can run a real approval with a real client.
+
+**What could be improved:**
+- **Required approval costs more**: It starts on Pro, which is $20 a month above Basic.
+- **Each brand is another subscription**: Three brands on Pro come to $177 a month.
+- **Reports and the inbox are add-ons**: They cost $14 and $9 a month per brand.
+
+#### Planable pricing
+
+You'll see [prices](https://planable.io/pricing/) per workspace, which means per brand:
+
+- **Basic**: $39/month, or $33 billed yearly. 60 posts and optional approval.
+- **Pro**: $59/month, or $49 billed yearly. 150 posts and required approval.
+- **Enterprise**: custom pricing, with approvals on several levels.
 
 ### 4. HeyOrca
 
 [![HeyOrca's homepage](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-**Best for:** clients who won't sign up for anything
+- **Best for:** clients who don't want to sign up for anything
+- **Pricing:** Free plan; Basic $59 and Pro $149 per brand a month
+- **What stands out:** an outsider can approve from a link, with no account
 
-[HeyOrca](https://www.heyorca.com/) is a social media calendar with unlimited people on its paid plans. You send the club a link. They open it and [approve or reject each post](https://help.heyorca.com/en/articles/8864260-approve-content-shared-with-you), with no account and no password. For posts, nothing else on this list makes it that easy to get a yes out of a stranger.
+[HeyOrca](https://www.heyorca.com/) is a social media calendar where teams and agencies plan, approve and publish posts. You send your client a link, they open it, and they [approve or reject each post](https://help.heyorca.com/en/articles/8864260-approve-content-shared-with-you) without creating an account. For social posts, no other tool on this list makes it that simple.
 
-It's also good when everyone wants to look. If the brewery's owner, his wife, and his wife's brother who used to work in advertising all have views on Instagram, you can let all of them in and the price stays the same.
+It also works well when many people want to look. Paid plans have unlimited users, so you can let in the owner, the sales manager and two colleagues without changing the price. Once a post is approved, HeyOrca publishes it to networks such as Facebook, Instagram, LinkedIn, TikTok and Pinterest.
 
-Two questions to ask before you buy. The page lists a default way of approving and a custom one, and we couldn't tell which plan has which. There's an audit trail too, and the same goes for that.
+There are two things to ask before you pay. The pricing page mentions default and custom approvals without making clear which plan has which, and it's the same with the audit trail. If you need a record of who approved what, get an answer in writing.
 
-**Pros:**
-- Approve from a link, with no account
-- Unlimited people from Basic
-- Support answers in about five minutes on paid plans
+#### HeyOrca pros and cons
 
-**Cons:**
-- X isn't on its list of networks
-- Unclear which plan has the audit trail
-- Reports and the inbox are extra on Basic
+HeyOrca is the one to choose if your approvals depend on busy people outside your company, and what they approve is social media.
 
-**[Pricing](https://www.heyorca.com/pricing) (per brand):**
-- Free: 1 person, 15 posts a month
-- Basic: $59/month
-- Pro: $149/month
-- 15% off if you pay yearly
+If X is one of your main channels, it won't work, because X isn't on its list of networks. Planable supports it, with a daily limit on Basic.
+
+**Where HeyOrca shines:**
+- **No account for clients**: There's nothing to remember or install, so you get answers sooner.
+- **Unlimited people**: Large groups of reviewers cost the same as one.
+- **Quick support**: The pricing page says support answers within five minutes on paid plans, which helps when a client is stuck.
+
+**What could be improved:**
+- **Details about approvals are unclear**: You have to ask which plan includes the audit trail.
+- **Extras on Basic are expensive**: Reports are $79 and the inbox $39 a month per brand, so Pro at $149 is cheaper if you want both.
+- **The free plan is small**: One person can schedule 15 posts a month, so it's only enough for a look around.
+
+#### HeyOrca pricing
+
+These are monthly [prices](https://www.heyorca.com/pricing) per brand, and paying yearly takes 15% off:
+
+- **Free**: $0. One user, two profiles and up to 15 scheduled posts a month.
+- **Basic**: $59/month. Unlimited people and posts, and 10 profiles.
+- **Pro**: $149/month. Adds reports, listening and the inbox.
 
 ### 5. Kontentino
 
 [![Kontentino's homepage](/assets/blog/tools/kontentino.webp)](https://www.kontentino.com/)
 
-**Best for:** agencies with clients who live on their phones
+- **Best for:** agencies with clients who do everything on their phones
+- **Pricing:** €49, €109 or €199 a month, billed yearly, with a 14-day trial
+- **What stands out:** an iPhone and Android app that can approve posts
 
-[Kontentino](https://www.kontentino.com/) is a planning and approval tool for social media teams, with an app for iPhone and Android. People can approve from the app. A client who hasn't opened a laptop since Tuesday will still look at her phone between two meetings, and that's when you get your answer.
+[Kontentino](https://www.kontentino.com/) is a planning, approval and publishing tool for social media teams. Its clearest advantage for approvals is the phone app. A client who hasn't opened a laptop all day can still check a post between two meetings and say yes.
 
-Now the seats. Its [help center](https://help.kontentino.com/en/articles/12542666-faqs-everything-you-need-to-know-about-kontentino) says a client you invite takes up one of your user seats. Its blog says a client who approves through an emailed link doesn't. Starter comes with three seats, so the difference is most of your plan. Ask them, and ask which plan client approval starts on while you're at it, because their own pages don't agree on that either.
+Your team plans posts in a calendar or list, sends them for approval, and publishes them afterward. AI can help with captions, translations and images. Unlike Planable and HeyOrca, it charges for a plan with a number of people and accounts instead of for each brand, and that's better value if you have a lot of clients.
 
-The log of who did what starts on Standard. On Starter you'll get your yes, but you won't have much to point to later.
+Check how seats are counted before you sign up. Its [help center](https://help.kontentino.com/en/articles/12542666-faqs-everything-you-need-to-know-about-kontentino) says a client you invite takes one of your user seats, while its blog says a client who approves through an emailed link doesn't. Starter only has three seats, so this makes a real difference.
 
-**Pros:**
-- Approve from a phone
-- 14-day trial without a card
-- Made for agencies with clients
+It's also worth asking which plan client approval starts on, because we found different answers on its pages.
 
-**Cons:**
-- Clients may use up your seats
-- No activity log on Starter
-- Reports cost extra below Pro
+#### Kontentino pros and cons
 
-**[Pricing](https://www.kontentino.com/pricing/) (in euros, billed yearly):**
-- Starter: €49/month, shown with 3 users
-- Standard: €109/month, shown with 10 users
-- Pro: €199/month
+It works best for an agency with several clients and up to ten people, billed in euros, where approvals by phone would save a lot of waiting.
+
+If you have one brand, €49 a month for a year is a bigger commitment than you need, and HeyOrca can be paid monthly.
+
+**Where Kontentino shines:**
+- **Approval from anywhere**: The app suits shop owners, chefs and builders, who don't sit at a desk.
+- **One price for many clients**: Standard covers 40 profiles for €109, where Planable would charge per brand.
+- **A trial without a card**: Two weeks is enough to send a few posts to a real client.
+
+**What could be improved:**
+- **Clients can use up seats**: Unless they approve from the emailed link, they count toward your limit.
+- **No activity log on Starter**: You'd get your approval but have little to show for it later, since the log starts on Standard.
+- **Reports cost extra**: Analytics are an add-on from €54 a month below Pro.
+
+#### Kontentino pricing
+
+The [plans](https://www.kontentino.com/pricing/) are listed in euros, before tax, with yearly billing:
+
+- **Starter**: €49/month. 3 users and 10 profiles.
+- **Standard**: €109/month. 10 users, 40 profiles and the activity log.
+- **Pro**: €199/month. Unlimited profiles, with analytics included.
 
 ### 6. Asana
 
 [![Asana's homepage](/assets/blog/tools/asana.webp)](https://asana.com/)
 
-**Best for:** teams that are already in Asana all day
+- **Best for:** teams that already plan their work in Asana
+- **Pricing:** Advanced costs $24.99 per person a month, billed yearly
+- **What stands out:** everyone can see what's waiting for the approval
 
-[Asana](https://asana.com/) is a project management tool with approvals and proofing on its Advanced plan. What it does better than the others is explain why you're being asked. "Approve the label" sits right above "Send label to the printer, Friday", and anyone can see that the second one can't happen without the first. That works better on people than a reminder does.
+[Asana](https://asana.com/) is a project management tool, and its Advanced plan includes approvals and proofing. What it does better than the others here is show the reason for a deadline. "Approve the label" sits next to "Send label to the printer, Friday," so people understand why they're being asked now.
 
-Guests are free, so the club can come in and look.
+You add the file to a task, reviewers mark it up, and the approval is a task of its own with an owner and a date. Because it's all in the project, the manager can see at a glance which pieces are late and who has them.
 
-We wouldn't buy it only for this. Approvals are on the $24.99 plan, so for five people that's $124.95 a month, and it doesn't mention sending or posting anything once it's approved. If you're already on Advanced, though, you own an approval tool. Go and try it before you pay for another.
+Guests are free from Starter up, so clients and freelancers can join a project without a paid seat. The page doesn't mention publishing, however, so an approved email or post still has to be moved to another tool.
 
-**Pros:**
-- Shows what's waiting on each yes
-- Free guests from Starter
-- Marking up files and tasks in one place
+Cost is the main reason not to choose it for approvals alone. Five people on Advanced come to $124.95 a month, more than twice what Claritia or HeyOrca costs.
 
-**Cons:**
-- Approvals need the $24.99 plan
-- No word on publishing
-- Audit logs aren't on the normal plans
+#### Asana pros and cons
 
-**[Pricing](https://asana.com/pricing) (per person, billed yearly):**
-- Personal: free for 2 people
-- Starter: $10.99/month, no approvals
-- Advanced: $24.99/month
+If you're already paying for Advanced, you have an approval tool, so try that before you buy another.
 
-You may be wondering about Filestage. Its website wouldn't open for us, so we couldn't check anything and left it out.
+If you aren't using Asana today, it's a lot to set up just to get a yes. Ziflow's free plan handles files with much less effort.
 
-## Content Approval Software Comparison
+**Where Asana shines:**
+- **Approvals have context**: A reviewer sees what depends on their answer, and that's often better than a reminder.
+- **Free guests**: You can bring in a client or a printer for one project.
+- **Everything in one project**: Briefs, files, deadlines and decisions are together, so there's less searching afterward.
 
-What each one would do for the brewery and the football club:
+**What could be improved:**
+- **Approvals need Advanced**: Starter, at less than half the price, doesn't have them.
+- **It stops at the yes**: Nothing on the pricing page suggests that it sends or publishes content.
+- **Audit logs aren't on the normal plans**: For a formal record, you'd have to talk to sales.
 
-| Tool and plan | Covers | How the club says yes | What's kept | A month |
-|---|---|---|---|---|
-| [Claritia](/pricing) Growth | Email and posts | Free sign-in | Comments on each piece | $59 |
-| Ziflow Free | Label and poster | No license needed | 60 days of history | $0 |
-| Planable Pro | Posts | Free account | 30 days of old versions | $59 |
-| HeyOrca Basic | Posts | From a link | Audit trail, ask which plan | $59 |
-| Kontentino Standard | Posts | A seat, or an emailed link | Activity log | €109, billed yearly |
-| Asana Advanced | Label, poster, tasks | Free guest | Audit logs on Enterprise | $124.95, billed yearly |
+#### Asana pricing
 
-Not one of them can mark up the can and also send the email. Ours can't either.
+[Prices](https://asana.com/pricing) are per person each month, billed yearly:
 
-We'd tell the brewery to put the label and the poster through Ziflow's free plan, where the club can point at the badge, and do the email and the posts in Claritia. That's $59 a month. If the club won't sign in anywhere, and the brewery already has an email tool it likes, HeyOrca costs the same and is the easier life.
+- **Personal**: $0 for up to 2 people.
+- **Starter**: $10.99/month. Free guests and timelines, without approvals.
+- **Advanced**: $24.99/month. Adds approvals and proofing.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an email and its posts, and see them wait for you before anything goes out.
+Filestage is another name that comes up often in this category. We left it out because its website wouldn't load for us, so we couldn't check its plans.
 
-## Keep a Log Anyway
+## Which content approval software should you choose?
 
-Whatever you buy, some of the answers will come from somewhere else. The club's chairman says yes in the parking lot. Someone replies by text. So keep one list, in a spreadsheet, and write down every answer, including the nos.
+- You approve emails and posts and want to send them from the same tool: **Claritia**
+- You approve designs, videos, labels or packaging: **Ziflow**
+- Several people want to change the wording: **Planable**
+- Your clients won't create an account: **HeyOrca**
+- Your clients answer fastest on their phone: **Kontentino**
+- You already use Asana's Advanced plan: **Asana**
+
+No single tool here can mark up a printed label and also send an email. If you need both, Ziflow's free plan for files and Claritia for emails and posts come to $59 a month together. If you already have an email tool you like, Ziflow with HeyOrca costs the same.
+
+It also helps to look at the last piece that went out late or wrong and find where it got stuck. If it was with someone outside, pick a tool that lets them answer without an account. If the wrong version went out after approval, pick one that also does the sending.
+
+Then test it with your slowest reviewer. Send them a real draft on a Wednesday and see whether you have an answer by Friday without a reminder. If you approve only three things a month, you probably don't need software at all, and the log and the email below will be enough.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an email and its posts, and see how they wait for you before anything is sent.
+
+## Keep an approval log
+
+Some answers will always arrive another way, such as by text or in a conversation. A simple spreadsheet keeps them all in one place, including the times someone said no:
 
 | Piece | Version | Answer | Who | When | Where |
 |---|---|---|---|---|---|
@@ -243,15 +312,13 @@ Whatever you buy, some of the answers will come from somewhere else. The club's 
 | Launch email | 2 | Yes | Dana | June 11 | Comment on the draft |
 | Match day post | 1 | No, wrong kickoff time | Marcus | June 14 | Text message |
 
-The second column is the one that saves you. "Dana approved the label" is how you end up with four thousand cans. "Dana approved version 3 on June 9" is how you get the printer to pay for new ones.
+The version number is the most useful column. "Dana approved the label" doesn't help much when there were three of them, but "Dana approved version 3 on June 9" tells you and the printer exactly where the mistake happened.
 
-In some lines of work this isn't optional. Brokers in the US, for example, have [FINRA's Rule 2210](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210) about who approves what before the public sees it. If you're in finance, health or law, ask your compliance person before you choose a tool, because they may choose it for you.
+In some industries, a record is required. Brokers in the US, for example, follow [FINRA's Rule 2210](https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210) on who approves material before the public sees it. If you work in finance, health or law, ask your compliance person before you choose a tool.
 
-## How to Get a Yes by Thursday
+## How to get approvals faster
 
-A lot of slow approvals start with "Any thoughts?" It's a kind question, and it can be answered in a hundred ways, so people save it for when they have time. They never have time.
-
-Tell them what to look at, what's already settled, and when you need it.
+"Any thoughts?" is hard to answer, so people leave it for later. You'll get a quicker reply if you say what to check, what's already decided, and when you need an answer:
 
 :::copy Approval request
 **Subject:** [Can label]: two things to check by [Thursday noon]
@@ -273,44 +340,32 @@ Thanks,
 [Your name]
 :::
 
-Two things to check sounds like five minutes, so she'll do it now. "Yes, version 3" is a sentence you can put straight in the log. And telling her what to ignore saves you a second conversation about the colors.
+Agree in advance what happens if nobody answers. An everyday post can go out anyway, but anything with a partner's logo, a price or a legal claim should wait.
 
-Agree beforehand what happens if nobody answers. An ordinary post can go out anyway. Anything with somebody else's badge on it waits.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and invite the person who approves your emails.
 
-## How to Choose
-
-Think of the last thing that went out late or wrong, and follow it back until you find the spot where it got stuck.
-
-- **It was stuck with someone outside.** You need a tool where they can answer without an account. Ziflow for files, HeyOrca for posts.
-- **It was stuck with a colleague who didn't know.** You need a list everybody can see. You may already have one in Asana.
-- **It was approved, and then the wrong one went out.** You need approval and sending in the same tool. That's Claritia, or one of the social ones.
-
-Then try it on your slowest person. Not the keen one who answers everything in four minutes. Send the slow one a real draft on a Wednesday and see if you've got an answer by Friday without chasing. If you have, buy it.
-
-And if you only approve three things a month, don't buy anything. Use the log and the email.
-
-## FAQ
+## FAQs
 
 ### Can a client approve without an account?
 
-With HeyOrca they can, from a link, and Ziflow's reviewers don't need a license. In Planable they can comment from a link but need a free account to approve. In Claritia they sign in with the email address you invited.
+Yes, with some tools. HeyOrca lets them approve from a link, and Ziflow's reviewers don't need a license. In Planable they can comment from a link but need a free account to approve, and in Claritia they sign in with the email address you invited.
 
 ### Is there free content approval software?
 
-Ziflow's free plan is the most useful one for files, with two users and unlimited reviewers. Planable gives you 50 posts for free with no deadline, which is enough to find out if your client will use it.
+Ziflow's free plan is the most useful one for files, with two users and unlimited reviewers. Planable gives you 50 free posts with no deadline, and HeyOrca has a free plan for one person.
 
 ### How many people should approve something?
 
-One. Others can comment. When three people share the decision, each of them thinks one of the others checked the phone number.
+One person should decide, and others can comment. When three people share the decision, each of them may assume that one of the others checked the phone number.
 
 ### What's the difference between proofing and approval?
 
-Proofing is marking what's wrong. Approval is the last yes. A label might go through proofing five times and gets approved once.
+Proofing means marking what needs to change, and approval is the final yes. A label might be proofed five times and approved once.
 
-### How long should we keep the records?
+### How long should we keep approval records?
 
-For everyday marketing, at least until you've looked at the results, because that's when somebody asks. Regulated industries have their own rules, so ask your compliance team.
+For everyday marketing, keep them at least until you've looked at the results. Regulated industries have their own rules, so check with your compliance team.
 
-### Who approves what the AI wrote?
+### Who should approve content written by AI?
 
-The same person who approves everything else, and they should slow down for prices, dates and claims. AI is very good at sounding right. We wrote more about [checking AI marketing](/blog/ai-marketing-assistant) if you need a list.
+The same person who approves everything else, with extra care for prices, dates and claims, since AI can get those wrong and still sound convincing. Our article on [checking AI marketing](/blog/ai-marketing-assistant) has more on this.

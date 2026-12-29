@@ -6,309 +6,402 @@ kind: integration
 date: 2027-04-21
 ---
 
-A woman pays a deposit on Tuesday to have her grandmother's piano restored. On Thursday she gets your newsletter: "Is it time to restore your piano?"
+If your sales notes are in one program and your newsletter goes out from another, sooner or later a customer gets the wrong email. Someone pays a deposit on Tuesday, and on Thursday your newsletter asks if they've thought about booking. It's a small embarrassment, and it's worse for the person who's still waiting for a quote.
 
-Nobody did anything wrong. Sales wrote the deposit down in one program, the newsletter went out from another, and the two have never met. She'll probably laugh about it. The customer who's still waiting for a quote won't.
+A CRM with email marketing keeps both in one place, so you can see who has an open quote and write to exactly those people. There are plenty of them, but most are strong at one half and only acceptable at the other. The question to ask is which half matters more to you.
 
-A CRM with email marketing keeps both in one place. There are plenty of them, and nearly all of them are good at one half and passable at the other, so the useful question is which half you can live with being passable. We've gone through 8, and priced each one for the same small company. All the CRM prices were read on December 22, 2026.
+This guide compares eight CRMs, from simple contact lists to full sales systems. We worked out what each would cost a four-person company with 2,500 contacts, and we've noted what's still missing at that price. If your team already has a CRM it likes, there's a section on keeping it and improving only the emails.
 
-We make Claritia, which sends emails and isn't a CRM. So it isn't on the list. It gets a section further down, for people who already have a CRM they like.
+## What is a CRM with email marketing?
 
-## What Is a CRM With Email Marketing?
-
-A CRM with email marketing is software that remembers your customers and also writes to them. One half knows who called, what they asked for and what you quoted. The other half sends the newsletter and the automatic emails.
+It's software that keeps track of your customers and also sends them email. One half remembers who called, what they asked for and what you quoted. The other half sends newsletters and automatic emails.
 
 Most of them have:
 
 - A page for each person, with their calls, notes and quotes
-- A pipeline, so you can see which deals are open
+- A pipeline that shows which deals are open
 - Newsletters and automated emails
-- Lists you can build from sales information, such as "has a quote, hasn't answered"
+- Lists built from sales information, such as "has a quote and hasn't answered"
 
-That last one is the reason to buy it. A newsletter tool can tell you who clicked. It has no idea who's sitting at the kitchen table comparing two quotes.
+That last one is the main reason to have both halves together. A newsletter tool can tell you who clicked a link, but it doesn't know who's comparing two quotes this week.
 
-## Why Keep Them Together?
+If you only have about 40 customers and know them all by name, you probably don't need one yet. A spreadsheet will do.
 
-- **You stop writing the wrong thing.** Leave everyone with an open quote out of the "ask for a quote" email. One filter, and it's done.
-- **You can write to eleven people.** An email called "Three things to check before you say yes to a quote" is useful to whoever has a quote this week, and odd for everyone else.
-- **Anyone can pick up the phone.** The person who answers can see what your colleague promised last week.
+## What to look for in a CRM with email marketing
 
-If you have 40 customers and you know them all by name, you don't need this yet. A spreadsheet and a good memory will do.
+- **How many people need to log in?** Most CRMs charge for each user, so a team of four can pay four times the advertised price. HighLevel is one that doesn't.
+- **How long do your customers take to decide?** If it's weeks, you'll want good automations and a proper pipeline. If they buy on the first visit, you can manage with much less.
+- **Are both halves on the plan you're looking at?** Pipelines, automations or newsletters are often a separate product or a paid extra.
+- **What happens to contacts you don't email?** Some tools let you store them for free, and others count everyone.
 
-## The 8 Best CRMs With Email Marketing in 2027
+## The 8 best CRMs with email marketing in 2027
 
-### Quick match
+The monthly prices are for four users, 2,500 contacts and two emails a month to everyone:
 
-| If this sounds like you | Start with |
-|---|---|
-| "We're growing, and I only want to choose once" | [HubSpot](#1-hubspot) |
-| "I do all the selling myself" | [Brevo](#2-brevo) |
-| "People take weeks to decide" | [ActiveCampaign](#3-activecampaign) |
-| "Our customers never read email, but they answer texts" | [HighLevel](#4-highlevel) |
-| "It has to be cheap" | [Systeme.io](#5-systeme-io) |
-| "We need a proper sales pipeline" | [Zoho CRM](#6-zoho-crm) |
-| "We had a CRM and nobody used it" | [Capsule](#7-capsule) |
-| "We sell houses" | [Follow Up Boss](#8-follow-up-boss) |
-| "We like our CRM, it's the emails that are bad" | [Keep them separate](#when-to-keep-your-crm-and-emails-separate) |
+| Tool | Best for | Monthly price for four people | What that price leaves out |
+|---|---|---|---|
+| [HubSpot](#1-hubspot) | Teams that plan to grow | $80 on Starter, from $935 on Professional | 1,500 extra marketing contacts on Starter |
+| [Brevo](#2-brevo) | One person doing the selling | $18, or about $111 with four sellers | How contacts are counted isn't clear |
+| [ActiveCampaign](#3-activecampaign) | Long decisions that need several emails | $149, billed yearly | Pipelines and a fourth user |
+| [HighLevel](#4-highlevel) | Customers who answer texts, not emails | $97 | Every email and text you send |
+| [Systeme.io](#5-systeme-io) | Selling from a web page on a tight budget | $17 | A detailed sales pipeline |
+| [Zoho CRM](#6-zoho-crm) | Sales teams that want a full pipeline | $68.75 with Zoho Campaigns, billed yearly | Nothing major |
+| [Capsule](#7-capsule) | Teams that found other CRMs too complicated | $117 with Mailchimp | Automations in the CRM |
+| [Follow Up Boss](#8-follow-up-boss) | Real estate agents | $232, billed yearly | Calling, at $33 a user |
 
-Our example is a workshop that restores old pianos. Four people work there, and there are 2,500 past customers and inquiries in a file somewhere. A restoration costs a lot, so people think about it for a month or two. They'd like to send two emails a month and stop losing quotes.
+All prices were read on December 22, 2026. Several of these companies don't publish the price of the part that's missing, so ask for it in writing before you sign up.
 
 ### 1. HubSpot
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-**Best for:** teams that want to choose a system once and grow into it
+- **Best for:** growing teams that would rather choose one system now than switch later
+- **Pricing:** free for 2 users; Starter $20/month per person; Professional from $890/month
+- **What stands out:** the CRM and the marketing tools are both good
 
-[HubSpot](https://www.hubspot.com/) is a CRM with marketing tools built on top of it. Forms, emails and deals all land on the same record, and both halves are good. That's rarer than it should be.
+[HubSpot](https://www.hubspot.com/) is a CRM with marketing, sales and service tools built on top of it. Forms, emails and deals all end up on the same customer record, so a salesperson can see which emails someone opened before calling them.
 
-You can start for nothing. Two people get the CRM and 2,000 emails a month, with HubSpot's branding on them. It's worth doing even if you end up somewhere else, because a few weeks in there will teach you which features you really use.
+You can start for free with two people, the CRM and 2,000 emails a month that carry HubSpot's branding. Even if you end up choosing something else, a few weeks on the free plan is a good way to learn which features you'd really use.
 
-It's also sensible about who counts. You pay for the people you plan to email. The supplier, the man who asked one question in 2019 and your old landlord can all stay in the CRM for free.
+It's also fair about who counts. You pay for "marketing contacts," meaning the people you email or advertise to. Suppliers, old inquiries and anyone else you just want on record can stay in the CRM for free.
 
-Then there's the gap. Starter is $20 a person and stops an automation at ten steps. The next plan is $890 a month for a year, with $3,000 on top to get going. If you can already see yourself needing it, budget for it now. If you'd rather not, read our list of [HubSpot alternatives](/blog/best-hubspot-alternatives) before you move your customers in.
+The difficulty is what happens when you grow. Starter stops an automation at ten steps, and the next plan is $890 a month on a yearly commitment, plus $3,000 for onboarding. If you can see yourself needing Professional within a year, put it in your budget now, or look at some [HubSpot alternatives](/blog/best-hubspot-alternatives) before you move your customers in.
 
-**Pros:**
-- Sales and marketing on one record
-- Free for two people
-- Contacts you don't email are free
+#### HubSpot pros and cons
 
-**Cons:**
-- Nothing between $20 a person and $890
-- One marketing contact too many moves you up until renewal
-- You can't leave Professional halfway through the year
+HubSpot is the strongest all-round choice here if you can afford where it leads. It connects to more than 2,000 other apps, and you're unlikely to outgrow it.
 
-**[Pricing](https://www.hubspot.com/pricing/marketing):**
-- Free: 2 users, 2,000 emails a month
-- Starter: $20/month per person, 1,000 marketing contacts
-- Professional: $890/month, 3 seats, plus $3,000 once
+If your budget will stay under a few hundred dollars a month, you may get stuck on Starter. Zoho CRM with Zoho Campaigns covers a similar range for less, and there isn't such a steep step later.
 
-**The piano workshop pays:** $80 a month for four, plus whatever HubSpot charges for 1,500 more marketing contacts. We couldn't see that price, so ask.
+**Where HubSpot shines:**
+- **One record for each person**: Marketing and sales see the same history, so nobody has to ask around before writing to a customer.
+- **The free version is useful**: Two people can run a small CRM on it for as long as they like.
+- **You choose who you pay for**: Contacts marked as non-marketing are free to keep.
+
+**What could be improved:**
+- **There's no middle plan**: You go from $20 a person to $890 a month.
+- **Tiers only go up during the year**: One marketing contact over your limit moves you to a higher tier until you renew.
+- **You can't leave Professional early**: It's a yearly commitment, even when you pay by the month.
+
+#### HubSpot pricing
+
+These are the [Marketing Hub plans](https://www.hubspot.com/pricing/marketing), which come with the CRM:
+
+- **Free**: $0 for 2 users, with 2,000 emails a month.
+- **Starter**: $20/month per person, with 1,000 marketing contacts. We couldn't find the price for more.
+- **Professional**: $890/month for 3 users and 2,000 marketing contacts, plus $3,000 once. A fourth user is from $45 a month.
+- **Enterprise**: $3,600/month for 5 users, plus $7,000 once.
 
 ### 2. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** businesses where one person does the selling
+- **Best for:** businesses where the owner or one colleague handles all the sales
+- **Pricing:** Starter $9/month; Standard $18/month; free plan
+- **What stands out:** a small sales pipeline that's free for one person
 
-[Brevo](https://www.brevo.com/) is an email and text marketing tool with a small sales pipeline attached. If you're the owner, the salesperson and the one who locks up at night, you don't need forecasts. You need to see which quotes are open and who to ring on Monday. Brevo has that, with one sales seat free, and the newsletter goes out of the same account.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool with a simple sales pipeline included. If you run the business and do the selling yourself, you probably don't need forecasts. You need to see which quotes are open and who to call on Monday, and Brevo covers that.
 
-You pay by the email here. A customer whose piano you restored in 2015 costs nothing to keep, and next to nothing to write to twice a month.
+You pay for the emails you send. A customer from ten years ago costs next to nothing to keep, even if you write to them twice a month along with everyone else.
 
-It gets more expensive when a second person starts selling. The help center puts paid sales seats at [$31 a month each](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons), so work out the price for the team you'll have next year.
+Automations start on the $18 Standard plan, and there's no limit on how many you build. You could, for example, send a short series to everyone who asks for a quote. Text messages can be added too, and they're charged separately.
 
-**Pros:**
-- One free sales seat
-- Old customers don't raise the bill
-- Unlimited automations on Standard
+It becomes more expensive when other people start selling. The help center lists paid sales seats at [$31 a month each](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons), so four sellers would come to around $111 a month, assuming the first seat stays free.
 
-**Cons:**
-- More salespeople cost extra
-- No automation on the $9 plan
-- The page mentions 500 contacts on Starter and doesn't say what happens above that
-- Contact scoring is on the $499 plan
+#### Brevo pros and cons
 
-**[Pricing](https://www.brevo.com/pricing/) (5,000 emails a month):**
-- Starter: $9/month
-- Standard: $18/month
+For a one-person sales team with a long list, Brevo is hard to beat. You get real email marketing and enough of a CRM to stay organized, for $18 a month.
 
-**The piano workshop pays:** $18 a month with one person in the pipeline. With all four it's around $111, if the first seat stays free.
+If several people sell, or you want lead scoring, it stops being a bargain. Zoho CRM gives each salesperson far more for $14.
+
+**Where Brevo shines:**
+- **Old customers are cheap to keep**: Your bill depends on sending, so a long history isn't a burden.
+- **Plenty of email features for the price**: Standard includes A/B tests, automations and send time optimization.
+- **Receipts and newsletters together**: Transactional emails use the same account and the same allowance.
+
+**What could be improved:**
+- **More sellers cost extra**: The CRM side is priced for one person, and each new seat costs more than the Standard plan itself.
+- **The contact limit isn't explained**: The pricing page mentions 500 contacts on Starter without saying what happens above that.
+- **Lead scoring is out of reach**: It's on the $499 Professional plan.
+
+#### Brevo pricing
+
+The [first two plans](https://www.brevo.com/pricing/) start at 5,000 emails a month, which matches our example company:
+
+- **Free**: $0, with [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan).
+- **Starter**: $9/month, without automations.
+- **Standard**: $18/month, with unlimited automations.
+- **Professional**: from $499/month, with 150,000 emails and 10 users.
 
 ### 3. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** slow decisions that need a few good emails along the way
+- **Best for:** businesses whose customers take weeks to say yes
+- **Pricing:** $39 to $255/month for 2,500 contacts, billed yearly; 14-day trial
+- **What stands out:** long, detailed automations, even on the cheapest plan
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email automation tool with a CRM you can add. Somebody asks what it costs to restore an upright from 1910. They get the quote, then a week later some photos of one just like it. In week three, an honest answer to "is it even worth it?" In week five, an invitation to come and hear one that's finished. ActiveCampaign was made for that kind of patience, and it does it on the cheapest plan.
+[ActiveCampaign](https://www.activecampaign.com/) is an email automation tool that you can add a CRM to. The email side is what it's known for, and it's particularly good when a decision takes time.
 
-The CRM is the weaker half. Pipelines are a paid add-on from Plus up, and the page doesn't say what they cost. Plus also comes with one login. So the price you see is the price for one marketer without a pipeline, and there are four of you.
+Imagine you restore old pianos, and someone asks what theirs would cost. They get the quote, then photos of a similar piano a week later. In week three they get an honest answer to "is it even worth it?" and in week five an invitation to come and hear one that's finished. ActiveCampaign can run all of that by itself once you have set it up.
 
-Ask for a quote in writing with the pipelines and the people in it. Then compare.
+The CRM is the weaker half. Pipelines are a paid add-on from the Plus plan up, and the pricing page doesn't say how much they cost. Plus also includes only one user, so a team needs Pro, which has three.
 
-**Pros:**
-- Long automations on every plan
-- They'll move your contacts over for free
-- 14-day trial without a card
+That makes the real price hard to work out from the page. Ask for a written quote that includes the pipelines and everyone who needs to log in.
 
-**Cons:**
-- You pay extra for the CRM part, and the price isn't shown
-- One user on Starter and Plus
-- Only yearly prices on the page
+#### ActiveCampaign pros and cons
 
-**[Pricing](https://www.activecampaign.com/pricing) (2,500 contacts, billed yearly):**
-- Starter: $39/month
-- Plus: $95/month
-- Pro: $149/month, 3 users
+If patient follow-up emails are how you win customers, ActiveCampaign does them better than any other tool on this list.
 
-**The piano workshop pays:** $149 a month, then the pipelines, then a fourth person
+If your team spends its day in the pipeline and email is secondary, you'd be paying extra for the part you use most. HubSpot or Zoho CRM would suit you better.
+
+**Where ActiveCampaign shines:**
+- **Automations are on every plan**: You can build a long, branching follow-up for $39 a month.
+- **Moving in is free**: Their team transfers your contacts at no charge.
+- **It covers more than email**: Texts and WhatsApp can be part of the same follow-up from Plus.
+
+**What could be improved:**
+- **The CRM costs extra**: You won't know the full price until you ask for it.
+- **Few users included**: You get one on Starter and Plus, and three on Pro.
+- **Only yearly prices are shown**: We couldn't find what it costs if you pay month to month.
+
+#### ActiveCampaign pricing
+
+For 2,500 contacts, the page shows these [monthly rates with yearly billing](https://www.activecampaign.com/pricing):
+
+- **Starter**: $39, with 1 user.
+- **Plus**: $95, with 1 user, landing pages and the option to add pipelines.
+- **Pro**: $149, with 3 users and predictive sending.
+- **Enterprise**: $255, with 5 users and single sign-on.
 
 ### 4. HighLevel
 
-**Best for:** roofers, clinics, gyms and anyone else whose customers live in their text messages
+- **Best for:** local businesses whose customers reply to texts
+- **Pricing:** Starter $97/month; Unlimited $297/month; both plus usage; 14-day trial
+- **What stands out:** unlimited users and contacts at a flat price
 
-[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform with texts, calls, emails and deals in one place. You know your own customers. If five emails get silence and one text gets "yes tuesday works", buy the tool that takes texts seriously.
+[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform that brings texts, calls, emails and deals together. It's a good fit for roofers, clinics, gyms and similar businesses, where five emails might get no answer and one text gets a "yes, Tuesday works."
 
-It's $97 a month whether you're four people or fourteen. Contacts aren't counted either.
+All the messages with a customer sit next to their deal, whichever way they were sent. You also get funnels, websites, forms and automated workflows, and it can manage social media posts and reviews.
 
-There's a lot in there, though. HighLevel was designed with marketing agencies in mind, and a small workshop will walk past a good number of menus it never opens. And the $97 is only the start. Every email, text and phone number is charged on top, at rates we couldn't find on the pricing page.
+The plan price doesn't depend on your team or your list. It's $97 a month for four people or fourteen, which looks better the more staff you have.
 
-**Pros:**
-- Unlimited users and contacts
-- Texts and calls sit next to the deal
-- Funnels, websites and forms included
+Two things make it less simple than that sounds. HighLevel was designed with marketing agencies in mind, so a small business will find a lot of menus it never uses. And every email, text and phone number is charged on top, at rates we couldn't find on the pricing page.
 
-**Cons:**
-- Emails and texts are extra
-- Takes a while to learn
-- The trial becomes a paid plan by itself
+#### HighLevel pros and cons
 
-**[Pricing](https://www.gohighlevel.com/pricing):**
-- Starter: $97/month, plus usage
-- Unlimited: $297/month, plus usage
+If you do most of your business by phone and text, and several people need access, HighLevel is worth a serious look. You'd pay for each user almost anywhere else.
 
-**The piano workshop pays:** $97 a month, plus about 5,000 emails at a rate it'll have to ask for
+If you mainly send newsletters, or you want something your team can learn in a day, try Brevo or Capsule first.
+
+**Where HighLevel shines:**
+- **Texts are treated as seriously as email**: You can reply to customers and automate messages in the channel they use.
+- **Everyone can log in**: Adding staff never changes the plan price.
+- **It replaces several tools**: Funnels, websites, forms and follow-ups are all included.
+
+**What could be improved:**
+- **Usage costs are hard to predict**: Ask for the price per email and per text before you compare it with anything else.
+- **It takes time to learn**: There's far more in it than a four-person company needs.
+- **Watch the end of the trial**: Billing starts automatically after 14 days, and usage fees can apply even during the trial.
+
+#### HighLevel pricing
+
+[HighLevel's plans](https://www.gohighlevel.com/pricing) are flat monthly rates, with messages charged separately:
+
+- **Starter**: $97/month, for up to 3 sub-accounts.
+- **Unlimited**: $297/month, with unlimited sub-accounts.
+- **Founder**: $497/month, with the right to resell HighLevel as your own software.
+
+A single business only needs Starter, because sub-accounts are meant for agencies with several clients.
 
 ### 5. Systeme.io
 
 [![Systeme.io's homepage](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** one or two people who sell from a web page
+- **Best for:** one or two people who sell directly from a web page
+- **Pricing:** free for 2,000 contacts; Startup $17/month; Webinar $47/month
+- **What stands out:** unlimited emails on every plan, including the free one
 
-[Systeme.io](https://systeme.io/) is an all-in-one tool for funnels, email, websites and courses, with a simple contact list that does some CRM work. It's $17 a month for 5,000 contacts and as many emails as you like.
+[Systeme.io](https://systeme.io/) is an all-in-one tool for sales funnels, email, websites and online courses. It has a simple contact list with tags, which does some of the work of a CRM.
 
-You can also stay on the free plan for a good while. It has 2,000 contacts, unlimited emails, one campaign and one automation, and it doesn't run out.
+A typical setup is a page that sells something, a form for people who aren't ready yet, and a series of emails that follows up. You can build all of that here without connecting anything else, and there are no transaction fees when somebody pays.
 
-The CRM is where you'll feel the price. If people read your page, click and pay, there's hardly a deal to manage and you won't miss it. If you're nursing twenty open quotes, each with a phone call behind it, you will.
+The free plan doesn't expire. It covers 2,000 contacts, one email campaign and one automation, so you can test an idea properly before paying. Startup raises that to 5,000 contacts for $17 a month.
 
-**Pros:**
-- The lowest bill on this list
-- Unlimited emails, even on the free plan
-- Extra logins are free
+You'll notice the low price on the CRM side. If people read your page and buy, there aren't many deals to manage. If you have 20 open quotes that each need a phone call, you'll miss having a proper pipeline with notes.
 
-**Cons:**
-- Basic as a CRM
-- Ten automations on Startup
-- Past 10,000 contacts you need the $97 plan
+#### Systeme.io pros and cons
 
-**[Pricing](https://systeme.io/pricing):**
-- Free: 2,000 contacts
-- Startup: $17/month, 5,000 contacts
-- Webinar: $47/month, 10,000 contacts
+For online sellers, coaches and anyone with a small budget, Systeme.io offers a lot for $17 a month. It's the cheapest option on this list for our example company.
 
-**The piano workshop pays:** $17 a month, and keeps the quotes in a notebook
+If you sell through conversations and quotes, it isn't the right tool, however attractive the price. Zoho CRM costs more and will save you a lot of confusion.
+
+**Where Systeme.io shines:**
+- **Emails are unlimited**: You can write to your whole list every week, even on the free plan.
+- **Helpers don't cost extra**: Assistant accounts are unlimited on every plan.
+- **You can sell with it straight away**: Funnels, payment connections and courses are part of the package.
+
+**What could be improved:**
+- **It's basic as a CRM**: Don't expect forecasts, call logs or detailed deal records.
+- **Automations are limited on Startup**: You get ten rules, and the $47 plan raises that to 100.
+- **The price jumps at 10,000 contacts**: Past that size you need the $97 plan.
+
+#### Systeme.io pricing
+
+A yearly discount is available, although we couldn't see how much it is. The [monthly prices](https://systeme.io/pricing) are:
+
+- **Free**: $0 for 2,000 contacts, 3 funnels and 1 automation.
+- **Startup**: $17/month for 5,000 contacts, 10 funnels and 10 automations.
+- **Webinar**: $47/month for 10,000 contacts, 50 funnels and automated webinars.
+- **Unlimited**: $97/month with no limit on contacts, funnels or automations.
 
 ### 6. Zoho CRM
 
 [![Zoho CRM's homepage](/assets/blog/tools/zoho-crm.webp)](https://www.zoho.com/crm/)
 
-**Best for:** sales teams that want a full pipeline and have a small budget
+- **Best for:** sales teams that want a full CRM on a small budget
+- **Pricing:** free for 3 users; Standard $14/month per user, billed yearly
+- **What stands out:** how much sales software you get for $14 a person
 
-[Zoho CRM](https://www.zoho.com/crm/) is a CRM for salespeople, with several pipelines, forecasts and calling for $14 a person. The same plan sends mass emails. If your newsletter is four paragraphs and a phone number, you may be finished here.
+[Zoho CRM](https://www.zoho.com/crm/) is made for salespeople first. The Standard plan has several pipelines, forecasts, calling and web forms for collecting leads, and it connects to Gmail and Outlook.
 
-For designed emails and automations you'd add Zoho Campaigns, which is a separate product with its own small bill. Then you have two apps from one company. That's fine when the salespeople stay in the CRM and one person opens Campaigns twice a month. When the same person does both, it's a lot of clicking back and forth.
+It can also send mass emails from that same plan. If your newsletter is a few paragraphs and a phone number, you may not need anything else.
 
-**Pros:**
-- A real sales CRM for $14 a person
-- Free for 3 users
-- The email tool comes from the same family
+For designed newsletters and automated campaigns you'd add Zoho Campaigns, a separate product that costs $12.75 a month for 2,500 contacts. For four users, the two together come to $68.75 a month.
 
-**Cons:**
-- Proper newsletters are a second product
-- No mass emails listed on the free plan
-- Tax is on top
+Having two apps works well when salespeople stay in the CRM and one person handles the newsletter. It's more annoying when the same person does both, because you'll be switching between them all day.
 
-**[Pricing](https://www.zoho.com/crm/zohocrm-pricing.html) (per user, billed yearly):**
-- Free: 3 users
-- Standard: $14/month
-- Professional: $23/month
-- Zoho Campaigns: $12.75/month for 2,500 contacts
+#### Zoho CRM pros and cons
 
-**The piano workshop pays:** $68.75 a month for both, and has nothing left to add
+For a team of several salespeople, this is the best value in the guide. You get a full pipeline and proper email marketing for less than HubSpot Starter costs, and nothing important is missing at that price.
+
+If you want everything on one screen, HubSpot does that better. And if your team tends to avoid complicated software, Capsule will be easier to get used to.
+
+**Where Zoho CRM shines:**
+- **A complete sales CRM**: Several pipelines and forecasting for $14 a person is unusual.
+- **Free for three users**: You can run a small team's contacts and tasks without paying.
+- **The email tool belongs to the same family**: You're not connecting products from two different companies.
+
+**What could be improved:**
+- **Newsletters need a second app**: It's another product to learn and another bill, even if it's a small one.
+- **No mass email on the free plan**: You'll need Standard to write to a group from the CRM.
+- **Tax is added on top**: The final bill will be a little higher than the prices shown.
+
+#### Zoho CRM pricing
+
+[Zoho's prices](https://www.zoho.com/crm/zohocrm-pricing.html) are per user a month, with yearly billing:
+
+- **Free**: $0 for 3 users.
+- **Standard**: $14. Pipelines, forecasting and mass emails.
+- **Professional**: $23. Adds quotes, inventory and AI agents.
+- **Enterprise**: $40. Adds approvals and custom functions.
+- **Zoho Campaigns**: $12.75/month for 2,500 contacts, bought separately.
 
 ### 7. Capsule
 
 [![Capsule's homepage](/assets/blog/tools/capsule.webp)](https://capsulecrm.com/)
 
-**Best for:** teams that bought a big CRM once and quietly stopped opening it
+- **Best for:** teams that bought a big CRM before and stopped using it
+- **Pricing:** free for 2 users; Starter $18/month per user, billed yearly
+- **What stands out:** it's simple enough that people keep it up to date
 
-[Capsule](https://capsulecrm.com/) is a simple CRM with contacts, pipelines and tasks. Most CRMs don't get canceled. They just get a bit less true every week, because adding a note takes six clicks and the phone's ringing. By spring nobody believes what's in there. Capsule asks for less, so it has a better chance.
+[Capsule](https://capsulecrm.com/) is a straightforward CRM with contacts, pipelines, tasks and projects. Teams often give up on a CRM because adding a note takes too many clicks, and after a few months nobody trusts what's in there. Capsule asks for less, so it has a better chance of being used.
 
-It doesn't send newsletters itself, as far as we could see. You connect Mailchimp, or Transpond, which is Capsule's own email tool. Quotes live in one and the newsletter in the other.
+On a normal day you'd open it to see your tasks, update a deal and check the last few emails with a customer. It works with Gmail and Outlook, and AI can fill in details like someone's job title or sum up the recent history on a record.
 
-Automations start on Growth, at $36 a person. If you'll want those, compare it at that price.
+It doesn't mention sending newsletters itself. You'd connect Mailchimp, or Transpond, which is made by Capsule, so your quotes would be in one tool and your newsletter in the other.
 
-**Pros:**
-- Small enough that people keep it up to date
-- Works with Gmail, Outlook and Mailchimp
-- 30,000 contacts on the first paid plan
+Automations aren't on the Starter plan. They begin on Growth at $36 a person, so if you want them, compare Capsule at that price.
 
-**Cons:**
-- Newsletters need a second tool
-- Automations cost double
-- The free plan stops at 250 contacts
+#### Capsule pros and cons
 
-**[Pricing](https://capsulecrm.com/signup/) (per user, billed yearly):**
-- Free: 2 users, 250 contacts
-- Starter: $18/month
-- Growth: $36/month
+Choose Capsule if your main problem is getting people to use a CRM at all. A simple one that's kept up to date is more useful than a powerful one that isn't.
 
-**The piano workshop pays:** $117 a month (four seats at $18, and Mailchimp Essentials at $45)
+If you were hoping for one bill and one login, Capsule plus Mailchimp costs $117 a month for our example, which is more than Zoho's pair. HubSpot also keeps both halves in one place.
+
+**Where Capsule shines:**
+- **Little training needed**: Contacts, pipelines and tasks are easy to understand on the first day.
+- **Generous contact limit**: The first paid plan holds 30,000.
+- **It connects to what small teams use**: Gmail, Outlook, QuickBooks, Xero and Mailchimp are all covered.
+
+**What could be improved:**
+- **Email marketing isn't built in**: You need a second tool, and a second subscription.
+- **Automations double the price**: Growth costs $36 a person against $18 for Starter.
+- **The free plan is small**: 250 contacts won't last long.
+
+#### Capsule pricing
+
+[Capsule charges per user](https://capsulecrm.com/signup/), and these are the rates when you pay yearly:
+
+- **Free**: $0 for 2 users and 250 contacts.
+- **Starter**: $18/month for 30,000 contacts.
+- **Growth**: $36/month for 60,000 contacts, with automations and reports.
+- **Advanced**: $54/month for 120,000 contacts and 50 pipelines.
 
 ### 8. Follow Up Boss
 
 [![The homepage of Follow Up Boss](/assets/blog/tools/follow-up-boss.webp)](https://www.followupboss.com/)
 
-**Best for:** real estate teams whose leads come from everywhere at once
+- **Best for:** real estate teams with leads coming from many places
+- **Pricing:** Grow $58/month per user; Pro $416/month for 10 users; both billed yearly
+- **What stands out:** every new lead is assigned to an agent automatically
 
-[Follow Up Boss](https://www.followupboss.com/) is a CRM for real estate agents. Leads arrive from the listing sites, two agents see the same one, and each assumes the other has called. Follow Up Boss takes in leads from more than 200 sources and puts a name next to every one of them.
+[Follow Up Boss](https://www.followupboss.com/) is a CRM for real estate agents and teams. A common problem in that business is that two agents see the same lead and each assumes the other has called. Follow Up Boss collects leads from more than 200 sources and gives each one to a particular person.
 
-It can email a group and send automatic follow-ups. For a designed newsletter you'd connect Mailchimp.
+You can share them out in turn, by whoever claims them first, or by price and ZIP code. Smart Lists then show each agent who to contact next, and automated follow-ups keep in touch with people who aren't ready to buy.
 
-It's priced for people who already spend money on leads and hate wasting them. If you restore pianos, keep walking.
+It can email a group and run a series of automatic emails. We didn't see a newsletter designer, though, so for a monthly market update with photos you'd connect Mailchimp.
 
-**Pros:**
-- Every lead gets an agent
-- Unlimited contacts
-- No contract
+The price only makes sense in its own field. Agents already spend money on leads, and losing one can cost thousands in commission.
 
-**Cons:**
-- Only makes sense if you sell property
-- Calling is $33 more per person on Grow
-- No newsletter designer that we saw
+#### Follow Up Boss pros and cons
 
-**[Pricing](https://www.followupboss.com/pricing) (billed yearly):**
-- Grow: $58/month per user
-- Pro: $416/month for 10 users
+If you run a real estate team and leads get lost between the listing sites and your agents' phones, this is the tool here that solves it.
 
-**The piano workshop pays:** nothing, we hope. Four agents would pay $232.
+For any other business, there's no reason to choose it. HighLevel offers similar texting and calling without being tied to property.
 
-Freshsales nearly made it. It starts at [$11 a user](https://www.freshworks.com/crm/pricing/), read on December 26, 2026, but we haven't looked at its marketing emails closely enough to rank it. The pages for Salesforce and Pipedrive didn't show us prices we could read.
+**Where Follow Up Boss shines:**
+- **Clear ownership of leads**: Each one has a name next to it, so nobody waits for someone else to call.
+- **Unlimited contacts and lead sources**: You can connect every site you advertise on without paying more.
+- **No contract**: You can cancel at any time.
 
-## CRMs With Email Marketing Compared
+**What could be improved:**
+- **It's only for real estate**: The features assume you're selling homes.
+- **Calling costs extra on Grow**: It's $33 a month per user, so a caller really costs $91.
+- **Newsletters need another tool**: Group emails are there, but nothing for designing them that we could see.
 
-Same workshop in every row: four people, 2,500 contacts, two emails a month.
+#### Follow Up Boss pricing
 
-| Tool | Monthly bill | What's still missing |
-|---|---|---|
-| Systeme.io | $17 | A pipeline you'd enjoy |
-| Brevo | $18, or about $111 with four sellers | A clear answer on contacts |
-| Zoho CRM and Campaigns | $68.75, billed yearly | Nothing |
-| HubSpot Starter | $80 | 1,500 marketing contacts |
-| HighLevel | $97 | Every email and text |
-| Capsule and Mailchimp | $117, Capsule billed yearly | Automations in the CRM |
-| ActiveCampaign Pro | $149, billed yearly | Pipelines, and a fourth user |
-| Follow Up Boss | $232, billed yearly | A house to sell |
-| HubSpot Professional | From $935 | $3,000 once, and 500 more contacts |
+[Yearly billing](https://www.followupboss.com/pricing) includes two months free. Without it, plans start at $69 a month:
 
-Read the last column first. Three of these companies don't publish the price of the bit that's missing, and it's usually the bit that grows when you do. Get it in an email before you sign.
+- **Grow**: $58/month per user, or $232 for four agents.
+- **Pro**: $416/month for 10 users, with unlimited calling and texting.
+- **Platform**: $833/month for 30 users, with priority support.
 
-## When to Keep Your CRM and Emails Separate
+### CRMs we left out
 
-Open the laptop of whoever sells the most and see what's on the screen at nine in the morning. If it's the CRM, leave it alone.
+Freshsales starts at [$11 a user](https://www.freshworks.com/crm/pricing/), read on December 26, 2026, but we don't have enough detail about its marketing emails to rank it. Salesforce and Pipedrive aren't here because their pages didn't show us prices we could read.
 
-There are years of notes in there. Moving them so the newsletter looks better is like moving house because you don't like the curtains. Connect a separate email tool and let sales carry on.
+## Which CRM with email marketing should you choose?
 
-That's the job we built [Claritia](/) for. You type what you want to happen, it drafts the emails, the social posts and the form, and nothing goes out until you approve it. Your deals stay where they are. What passes between the two depends on [which CRM you have](/integrations):
+Think about who does the selling and how your customers like to be contacted:
+
+- You're planning to grow and want one system: **HubSpot**
+- You do all the selling yourself: **Brevo**
+- Customers need weeks and several emails to decide: **ActiveCampaign**
+- Customers answer texts and ignore email: **HighLevel**
+- You sell online and need the lowest price: **Systeme.io**
+- You have several salespeople and a modest budget: **Zoho CRM**
+- Your team stopped using its last CRM: **Capsule**
+- You sell homes: **Follow Up Boss**
+
+If your team already uses a CRM and likes it, the next section is for you.
+
+## When to keep your CRM and emails separate
+
+If your salespeople open the same CRM every morning and it has years of notes in it, don't move them because the newsletter could look better. Connect a separate email tool and leave the CRM alone.
+
+[Claritia](/) is one tool that works this way. It isn't a CRM, so it's not on the list above. You describe a campaign, it drafts the emails, social posts and form, and you approve them before they go out. What it shares with your CRM depends on [which one you have](/integrations):
 
 | Your CRM | What the connection does | Plan |
 |---|---|---|
@@ -316,27 +409,31 @@ That's the job we built [Claritia](/) for. You type what you want to happen, it 
 | [Pipedrive](/integrations/pipedrive), [Zoho CRM](/integrations/zoho-crm), [Attio](/integrations/attio) | Sends new form answers to the CRM | Every paid plan, from $59 |
 | [Salesforce](/integrations/salesforce) | Leads, contacts and accounts in both directions | Scale, $499 |
 
-If the workshop were already happy in HubSpot Starter, it could stay there for $80, add Claritia for $59 and email all 2,500 people four times a month. That's $139 a month. HubSpot Professional does more than the two of them together, with lead scoring and far deeper reports. It also starts at $935 for a team of four.
+As an example, our four-person company could keep HubSpot Starter for $80 and add Claritia for $59. That's $139 a month, and enough to email all 2,500 people four times. HubSpot Professional does more than the two together, including lead scoring and much deeper reports, but it starts at $935 for a team of four.
 
-Don't buy Claritia if you have no CRM and need one. You'd still have to get the other half.
+If you don't have a CRM yet and need one, Claritia won't fill that gap. Start with the list above.
 
-## How to Choose
+Whenever you use two tools, test the unsubscribe link before you import anyone. Unsubscribe yourself in the email tool, then check whether the CRM knows about it. If it doesn't, sort that out first.
 
-Give every tool on your shortlist the same job during the trial: *email everyone who's had a quote for more than two weeks and hasn't answered.*
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put better emails next to the CRM you already have. You can try it for 14 days before you pay or enter a card.
 
-It sounds small. But the tool has to know who has a quote, how old it is and who replied, and then write to exactly those people. If you can do it in ten minutes, you've found your CRM. If you're exporting a file, you've found the problem you already have.
+## How to test a CRM during the trial
 
-Here's an email you can use for it:
+Give every tool on your shortlist the same task: email everyone who's had a quote for more than two weeks and hasn't answered.
+
+It sounds simple, but the tool has to know who has a quote, how old it is and who replied, and then write to only those people. If you can set it up in ten minutes, that's a very good sign. If you end up exporting a spreadsheet, the two halves aren't really connected.
+
+Here's an email you can use for the test:
 
 :::copy For people with an open quote
 **Subject:** Three things to check before you say yes to a quote
 
 Hi [First name],
 
-You have our quote for [the piano], and I'd guess you have one or two others. These three questions make them easier to compare:
+You have our quote for [the job], and I'd guess you have one or two others. These three questions make them easier to compare:
 
 - Is [collection and delivery] in the price?
-- What happens if you find [something worse] once it's open?
+- What happens if you find [something worse] once you've started?
 - How long is the work guaranteed?
 
 Our answers are on page [number]. If anything's unclear, reply here and I'll call you.
@@ -344,32 +441,22 @@ Our answers are on page [number]. If anything's unclear, reply here and I'll cal
 [Your name]
 :::
 
-It's useful even to someone who ends up choosing the other workshop, which is why people don't mind getting it.
+It's useful to the reader even if they choose someone else, so people rarely mind receiving it.
 
-If you go with two tools, test one more thing. Unsubscribe yourself in the email tool, then look in the CRM. If the CRM still thinks you'd love to hear from it, sort that out before you import anybody else.
-
-## Conclusion
-
-One seller and a long list: Brevo. Four sellers and a tight budget: Zoho. If you're planning to be twenty people, HubSpot, with your eyes open about the second price. And if you've been burned before, Capsule.
-
-If your team already loves its CRM, count yourself lucky and fix the emails.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put better emails next to the CRM you already have. It's 14 days, without a card.
-
-## FAQ
+## CRM with email marketing FAQs
 
 ### Which CRM with email marketing is best for a small business?
 
-Brevo if one person sells, Zoho CRM with Zoho Campaigns if several do. HubSpot's free tools are a good place to look around if you aren't sure yet.
+Brevo is a good choice if one person does the selling, and Zoho CRM with Zoho Campaigns if several people do. If you're not sure what you need yet, start with HubSpot's free tools.
 
 ### Is there a free CRM with email marketing?
 
-There are three here. Systeme.io has 2,000 contacts and unlimited emails. HubSpot covers two users and 2,000 emails a month. Brevo has one free sales seat and sends [300 emails a day](https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan) on its free plan.
+Yes, there are three on this list with free plans that send email marketing. Systeme.io has 2,000 contacts and unlimited emails. HubSpot covers two users and 2,000 emails a month. Brevo has one free sales seat and up to 300 emails a day.
 
 ### Is Mailchimp a CRM?
 
-Not really. It stores people and lets you tag them, but its pricing page doesn't mention deals. It works well next to a CRM.
+Not really. It stores contacts and lets you tag them, but its pricing page doesn't mention deals or pipelines. It works well next to a CRM such as Capsule.
 
 ### Does Claritia have a CRM?
 
-No. It keeps the people you email and passes leads to the CRM you use. For deals, calls and forecasts you need another tool.
+No. It keeps a list of the people you email and passes new leads to the CRM you use. For deals, calls and forecasts, you'd need one of the tools in this guide.

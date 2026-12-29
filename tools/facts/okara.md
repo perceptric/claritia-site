@@ -19,9 +19,10 @@ Raw: okara.txt
 - Makes: a 30-day marketing strategy, articles, social posts, ad videos and website fixes.
 - Sends or publishes: lists automatic publishing for articles, X and LinkedIn, and publishing for Facebook, Instagram and TikTok. Google and Meta ads are "built and launched for you".
 - Connects to: WordPress, Webflow, Framer, Wix, HubSpot, Sanity and GitHub for articles, plus Search Console and GA4.
-- Approval: Reddit replies are listed as drafts. Website fixes arrive as GitHub pull requests you can review.
+- Approval, read December 29 (https://okara.ai/blog/introducing-okara-ai-cmo): "Every agent drafts, and you approve. Nothing posts to Reddit, your blog, or any social account until you've reviewed it." Ads aren't named. The same page mentions a free plan (website analysis, positioning, 30-day strategy) that the pricing page doesn't show.
+- Also on the pricing page: Reddit replies are listed as drafts. Website fixes arrive as GitHub pull requests you can review.
 
 **Limits to know:**
 - Lite's card has no articles, Reddit, LinkedIn or Facebook posts.
 
-**Not on the page:** email sending, whether posts wait for your approval (the question is listed, the answer isn't), which plans include Instagram and TikTok.
+**Not on the page:** email sending, which plans include Instagram and TikTok.

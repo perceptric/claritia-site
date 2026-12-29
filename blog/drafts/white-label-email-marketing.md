@@ -6,309 +6,379 @@ kind: campaign
 date: 2027-04-20
 ---
 
-Your client forwards you an email. The subject line is "Is this a scam?"
+If you run email marketing for clients, sooner or later one of them will ask about the name at the bottom of an email or the logo on a login page. You've presented the service as yours, and there's another company's brand on it.
 
-It's a password reset. She clicked "forgot password" on your platform, the one with your logo on it, and the reply came from a software company she's never heard of. You ring her and explain that it's fine, it's just the system you use. "Oh," she says. "I thought you made it."
+White label tools are meant to solve that, but vendors use the term for very different things. Some let you put your logo on the whole platform and charge clients for access. Others only remove their name from the footer of your emails. The first can cost $297 a month and the second is often included in a $19 plan, so it's worth working out which one you need before you book a demo.
 
-White label email marketing is supposed to prevent that phone call. You use a tool somebody else built, and everything your client sees has your name on it. At least, that's one meaning. For other vendors it only means they'll take their logo off the bottom of the emails, and they'll use the same two words for it on the pricing page.
+This guide compares seven tools and answers the same question for each: whose name does your client see, and where? It also shows what each one would cost for an agency with six clients. If you only need clean emails without a vendor's logo, Brevo and Mailjet are the cheapest answers. If clients need to log in and see your brand, go straight to HighLevel.
 
-So we've gone through 7 tools and asked of each one: whose name does the client see, and where? Then we've priced them for an agency with six clients. It all comes from the companies' own pages, read on December 22, 2026 (ours on December 29). We didn't open accounts. Claritia is ours, and it isn't a white label tool. It's in second place for agencies whose clients never log in to anything, and we'll explain why that might be you.
+## What is white label email marketing?
 
-## What Is White Label Email Marketing?
+White label means that one company makes a product and another puts its own name on it. In email marketing, agencies use the term for three things:
 
-White label means one company makes the product and another puts its name on it. With email, agencies use it for three different things:
+- **A platform with your logo.** Clients log in, see your brand, and often pay you a monthly fee for the software.
+- **Emails without a vendor's logo.** You use the tool under its real name, and nothing in the emails says "Sent with" somebody else.
+- **A service done by another agency.** Someone else writes and sends the emails, and you present the work as yours. That's a hiring decision more than a software one, so we cover it in our guide to [outsourcing email marketing](/blog/outsource-email-marketing).
 
-- **A platform with your logo.** Clients log in, see your brand, and often pay you a monthly fee for it.
-- **Emails with nobody's logo.** You use the tool under its real name. The emails don't say "Sent with" anything at the bottom.
-- **Somebody else doing the work.** Another agency writes and sends, and you put your name on it.
+This article is about the first two.
 
-The first one costs real money. The second one is often included in a $19 plan. People buy the first when they needed the second, and it happens because nobody asked the next question. (The third is about hiring, and we've covered it in our guide to [outsourcing email marketing](/blog/outsource-email-marketing).)
+## Do your clients ever log in?
 
-## Does Your Client Ever Log In?
+Before you compare tools, list your clients and write down when each of them last logged in to something you run for them. The answer decides which kind of white label you should pay for.
 
-Don't answer from memory. Make a list of your clients and write down when each of them last logged in to anything you run for them.
+Many agencies find that hardly anybody does. If one client out of six logs in once a month to look at a chart, you could email him a PDF report and save the cost of a branded platform. In that case you need clean emails and forms, and the login page doesn't matter.
 
-Our example agency looks after six driving schools. Four of them have never logged in. One did, two years ago, to change a phone number. One owner logs in most months, because he likes the graph.
+If most of your clients were in there last week, on the other hand, they should be seeing your name.
 
-That agency was about to spend $297 a month so that one man could look at a graph under the right logo. A PDF would make him just as happy.
+## What to check before you choose
 
-If your list looks like that, you need clean emails and forms, and you can stop reading about logins. If most of your clients were in there last week, then yes, they should be seeing your name.
+- **What does "white label" cover?** Ask whether it's the app, the login address, the emails, or only the footer.
+- **How are clients kept apart?** Some tools give you separate accounts under one bill. With others you need a new plan for each client.
+- **What do six clients cost, or twenty?** A flat fee looks expensive with three clients and cheap with thirty.
+- **Who answers support questions?** If your logo is on the platform, clients will come to you when something breaks.
 
-## The 7 Best White Label Email Marketing Tools in 2027
+## The 7 best white label email marketing tools in 2027
 
-### Quick match
+The price column is for an agency with six clients, where each client has 1,500 contacts and sends two emails a month. That's 3,000 emails a client and 18,000 in total.
 
-| Your agency | Start with |
-|---|---|
-| Clients log in, or you want to sell software | [HighLevel](#1-highlevel) |
-| You do the work and they say yes | [Claritia](#2-claritia) |
-| You only sell email, and hate sending small invoices | [Campaign Monitor](#3-campaign-monitor) |
-| Clients who sell courses | [Systeme.io](#4-systeme-io) |
-| Lots of tiny clients, one bill | [Mailjet](#5-mailjet) |
-| Clients who should own their own account | [Brevo](#6-brevo) |
-| You build websites that send emails | [MailerSend](#7-mailersend) |
+| Tool | Best for | Your logo in the app | Vendor's name off the emails | Six clients, per month |
+|---|---|---|---|---|
+| [HighLevel](#1-highlevel) | Selling software under your brand | Yes, from $297 | Not stated | $297 and usage |
+| [Claritia](#2-claritia) | Email, posts and forms for clients who don't log in | No | Form badge comes off, no email badge listed | $354 |
+| [Campaign Monitor](#3-campaign-monitor) | Billing clients through the tool | "Private labeling" | Not stated | Ask |
+| [Systeme.io](#4-systeme-io) | Clients who sell courses | Not clear | Not stated | $47, if they can share |
+| [Mailjet](#5-mailjet) | Many small clients on one bill | Not stated | Yes, from $19 | A bit over $29 |
+| [Brevo](#6-brevo) | Clients who own their account | Not stated | Yes, from $18 | $108 |
+| [MailerSend](#7-mailersend) | Emails sent by client websites | Not stated | Yes, from $35 | $35, website emails only |
 
-Each of the six driving schools has 1,500 people on its list and sends two emails a month. That's 3,000 emails a school, and 18,000 altogether.
+"Not stated" means the pricing page doesn't say, so it isn't necessarily a no. Everything comes from the companies' own pages, read on December 22, 2026, or December 29 for Claritia.
 
 ### 1. HighLevel
 
-**Best for:** agencies that want a software business on the side
+- **Best for:** agencies that want to offer a branded platform or resell software
+- **Pricing:** Starter $97/month; Unlimited $297/month; Founder $497/month, all plus usage
+- **What stands out:** the only tool here with a public price for your logo on the app
 
-[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform made for agencies, with email, texts, funnels and forms in it. It's first because it's the only one of the seven that puts a price on the thing you came for. Your logo on the desktop app starts at $297 a month. For $497 you can sell the whole thing as your own product and charge what you like. A phone app with your name on it is another $497 on top, so check that anyone wants one.
+[HighLevel](https://www.gohighlevel.com/pricing) is a CRM and marketing platform made for agencies. It includes email, texts, funnels, forms, websites and calendars, and each client gets a separate sub-account inside yours.
 
-The awkward part comes after launch. Once it's your platform, it's your support desk. When something doesn't load at eight in the evening, they won't write to HighLevel, because as far as they know there's no such thing. Learn it properly on your own account first.
+Its white label options are clearer than anyone else's. From the $297 Unlimited plan, the desktop app can carry your brand, and you can add as many clients as you like. The $497 Founder plan goes further and lets you sell HighLevel as your own software, at whatever price you choose. A mobile app with your name on it costs another $497 a month, so make sure clients want one first.
 
-Emails, texts and AI cost extra by use, and the page doesn't say what one email costs. You need that number before you can set a price of your own.
+What agencies sometimes underestimate is the support. Once the platform has your name on it, clients will bring every question to you, because they've never heard of HighLevel. You'll want to know the product well before you invite anyone in, and there's a lot of it to learn.
 
-**The name your client sees:** yours, in the app, from $297
+You also pay for emails, texts and AI as they're used. The pricing page doesn't say what a single email costs, and you need that figure before you can set your own prices.
 
-**Pros:**
-- Your brand on the desktop app
-- You can resell it at your own price
-- Any number of clients from Unlimited
+#### HighLevel pros and cons
 
-**Cons:**
-- The $97 plan doesn't list any rebranding
-- No public price per email
-- It takes a good while to learn
+If clients use the platform regularly, or you'd like software fees to become part of your income, HighLevel is the obvious choice. The flat price also gets better with every client you add.
 
-**Pricing (plus usage):**
-- Starter: $97/month, 3 clients
-- Unlimited: $297/month
-- Founder: $497/month
+If your clients just want their marketing done, you'd be paying for a login page that nobody visits. Brevo or Mailjet would give them clean emails for a fraction of the cost.
 
-**Six driving schools:** $297 a month, plus 18,000 emails
+**Where HighLevel shines:**
+- **It's real white label**: Your brand is on the software itself, which none of the other six promise in plain terms.
+- **Client numbers don't change the price**: From Unlimited, your tenth client costs the same as your third, apart from usage.
+- **You can sell more than email**: Texts, websites and booking calendars give you other services to offer from the same account.
+
+**What could be improved:**
+- **The $97 plan doesn't mention rebranding**: It covers three sub-accounts and the core features, so the real starting price for white label is $297.
+- **Usage costs are hard to plan**: You have to ask for email prices before you can quote a client.
+- **It takes time to learn**: Set it up for your own agency first, so you aren't learning it in front of a client.
+
+#### HighLevel pricing
+
+There's a 14-day trial. After that the [three main plans](https://www.gohighlevel.com/pricing) are:
+
+- **Starter**: $97/month for up to three clients, without a listed white label option.
+- **Unlimited**: $297/month for any number of clients, with your brand on the desktop app.
+- **Founder**: $497/month, with the right to resell it as your own product.
+
+Emails, texts, phone numbers and AI are charged separately on all of them.
 
 ### 2. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** agencies whose clients want the marketing and have no interest in the software
+- **Best for:** agencies that make the emails, posts and forms for clients who never log in
+- **Pricing:** from $59/month for each client; Free plan for trying it out
+- **What stands out:** drafts start in the client's own colors, fonts and tone
 
-[Claritia](/solutions/agencies) is an AI marketing platform for email, social posts and forms, and it's our own product. It reads a client's website and picks up their colors, their font and the way they talk. Then you type something like "get people to book their test before the summer", and it drafts the email, a few posts and a form that look like they came from the driving school. You edit, the client says yes, and it goes out from the client's own domain.
+[Claritia](/solutions/agencies) is an AI marketing platform for email, social posts and forms. It isn't a white label product, because the app shows Claritia's name and no plan changes that. It's on this list for agencies whose clients only ever see the finished work.
 
-What lands in the learner driver's inbox looks like the driving school. The app looks like us, and it says so. If you invite the owner in to approve something, she'll see the word Claritia, and there's nothing on our plan page that changes that. If you want to say "this is our platform", buy HighLevel.
+You begin by giving it the client's website. Claritia learns their colors, fonts and way of writing from it, and keeps notes that you can correct. Then you describe what you need, such as "get people to book their driving test before the summer," and it drafts an email, some posts and a form that look like they belong to that business. You edit them, the client approves, and the campaign goes out from the client's own domain.
 
-A couple of things need a bigger plan. Thank-you emails after a form come from the client's domain on Pro, and forms on the client's own web address need Scale. Each client also needs their own plan.
+So the client's customers see only the client's brand. If you invite the client in to approve something, however, they'll see Claritia in the app. If you want clients to believe the software is yours, choose HighLevel instead.
 
-**The name your client sees:** the client's own on emails and forms, ours in the app
+Some of the branding depends on the plan. Automatic emails after a form is filled in come from the client's domain on Pro, and putting forms on the client's own web address needs Scale.
 
-**Pros:**
-- Drafts start in the client's colors and voice
-- Email, posts and forms together
-- Clients join for free on paid plans, and nothing goes out without a yes
+#### Claritia pros and cons
 
-**Cons:**
-- You can't put your logo on the app
-- One plan per client
-- No agency discount on the page (write to hello@tryclaritia.com and ask)
+It's a good match if you sell clients a monthly package that includes email and social media, since the same tool drafts all of it and collects the approvals.
 
-**[Pricing](/pricing) (one client):**
-- Growth: $59/month, 10,000 emails, 5 social accounts
-- Pro: $199/month
-- Scale: $499/month
+If you only send newsletters for them, it's too expensive. Six clients cost $354 a month here, compared with $108 on Brevo.
 
-**Six driving schools:** $354 a month, or $282 billed yearly
+**Where Claritia shines:**
+- **It gets close to the client's style early**: You spend less time setting up brand colors and rewriting drafts for each new account.
+- **Approvals happen inside the tool**: Clients can join a paid plan for free, and nothing goes out until somebody says yes.
+- **It covers more of a retainer**: You can plan the email, posts and form for a campaign together, where an email tool would leave the social posts to you.
+
+**What could be improved:**
+- **You can't add your logo to the app**: If that's a requirement, it rules Claritia out.
+- **Each client needs a plan**: Three clients cost $177 a month and twelve cost $708, while HighLevel stays at $297 before usage.
+- **No agency discount is listed**: You can write to hello@tryclaritia.com to ask about one.
+
+#### Claritia pricing
+
+These are the [prices](/pricing) for one client brand:
+
+- **Growth**: $59/month or $47 billed yearly. 10,000 emails and 5 social accounts, which is enough for each client in our example.
+- **Pro**: $199/month or $159 billed yearly. 50,000 emails, 15 social accounts and form follow-ups from the client's domain.
+- **Scale**: $499/month or $399 billed yearly. 200,000 emails, 50 social accounts and forms on the client's web address.
+
+With yearly billing, six clients on Growth come to $282 a month.
 
 ### 3. Campaign Monitor
 
 [![Campaign Monitor's homepage, an email tool with features for agencies](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
 
-**Best for:** agencies that sell email and nothing else
+- **Best for:** agencies that sell email campaigns and want clients to pay through the tool
+- **Pricing:** agency accounts by quote; normal plans from $47/month for 2,500 contacts
+- **What stands out:** client billing with your own markup
 
-[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with a proper agency side. You can share templates between clients and bill them through the tool, with your markup already in there. If you've ever chased a driving school for $40, you'll see the appeal.
+[Campaign Monitor](https://www.campaignmonitor.com/) is an email marketing tool with features made for agencies. You can manage several clients, share templates between them, and set what each one pays. The client is billed through the tool with your markup already included, so you have fewer small invoices to send and chase.
 
-On Premier you can lock parts of a design. The owner can change the date without also, somehow, making the logo enormous.
+It's also good at keeping designs intact. On the Premier plan you can lock sections of a template, so a client can change a date or a photo without moving the logo or picking a new font. If your clients like to edit things themselves, that will save you some repairs.
 
-It [lists private labeling](https://www.campaignmonitor.com/pricing/) as well. What that covers, the page doesn't say, and it doesn't say what agencies pay either. It might be your logo at the login, or it might only be a clean footer. Ask before you get excited. If the answer's disappointing, we have a list of [Campaign Monitor alternatives](/blog/best-campaign-monitor-alternatives).
+The pricing page [lists private labeling](https://www.campaignmonitor.com/pricing/) as well, but it doesn't explain what's included. It might mean your logo on the login page, or only an email footer without Campaign Monitor's name. It doesn't show what agencies pay either, so you'll need to ask about both.
 
-**The name your client sees:** "private labeling", whatever that turns out to mean
+#### Campaign Monitor pros and cons
 
-**Pros:**
-- Clients pay through the tool
-- Unlimited users
-- Locked sections on Premier
+It's worth a call if email is the main thing you sell and billing takes up too much of your month. Having clients pay through the tool could save you an evening of invoicing.
 
-**Cons:**
-- No public agency price
-- No details on the private label
-- The yearly discount leaves agencies out
+If you'd rather know the price before you speak to anyone, Mailjet and Brevo both publish theirs. We also have a list of [Campaign Monitor alternatives](/blog/best-campaign-monitor-alternatives).
 
-**Pricing:**
-- Agency accounts: ask for a quote
-- Normal plans: from $47/month for 2,500 contacts
+**Where Campaign Monitor shines:**
+- **Billing is part of the product**: You set the markup once, and clients pay without a separate invoice from you.
+- **There's no limit on users**: Your whole team and the client's team can have logins on any plan.
+- **Templates can be reused**: A design that works for one client can be shared with the next.
 
-**Six driving schools:** ask for a quote
+**What could be improved:**
+- **Private labeling isn't explained**: Ask to see what a client sees when they log in.
+- **Agency prices aren't public**: You can't compare it with the others until you have a quote.
+- **Agencies don't get the yearly discount**: The 10% off for paying yearly leaves out agency plans.
+
+#### Campaign Monitor pricing
+
+Agency accounts need a quote. For comparison, a single business with up to 2,500 contacts would pay:
+
+- **Lite**: $47/month, with sends of five times your contacts.
+- **Essentials**: $74/month, with unlimited emails.
+- **Premier**: $182/month, with locked template sections and phone support.
 
 ### 4. Systeme.io
 
 [![Systeme.io's homepage, with funnels, email and courses](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** agencies whose clients sell courses online
+- **Best for:** agencies whose clients sell courses or digital products
+- **Pricing:** Free for 2,000 contacts; paid plans at $17, $47 and $97 a month
+- **What stands out:** unlimited sub-accounts on every plan, including the free one
 
-[Systeme.io](https://systeme.io/) is an all-in-one tool for funnels, email, websites and courses. [Its pricing page](https://systeme.io/pricing) lists unlimited sub-accounts and unlimited emails on every plan, and yes, that includes the free one. A separate space for each client at no charge is something nobody else here offers.
+[Systeme.io](https://systeme.io/) is an all-in-one tool for sales funnels, email, websites and online courses. If your clients are coaches or trainers, it could replace several tools for each of them.
 
-The site's menu has a white label page. The pricing page doesn't say what it changes or what it costs, so we can't tell you.
+[Its pricing page](https://systeme.io/pricing) lists unlimited sub-accounts and unlimited emails on all four plans. No other tool here gives you a separate space for each client at no charge, so it's a very cheap way for a new agency to get started.
 
-Send them two questions. What does my client see when they log in? And do all my clients' contacts count together? Six schools have 9,000 people between them. If they share one allowance, you need the $47 plan.
+It's less clear about the white label side. The website has a white label page in its menu, but the pricing page doesn't say what it changes or what it costs. We couldn't find out what a client would see when they log in.
 
-**The name your client sees:** we couldn't find out
+There's a second thing to ask about, which is whether all your clients' contacts count toward one limit. The six in our example have 9,000 people between them. If they share an allowance, you'd need the $47 plan, which holds 10,000.
 
-**Pros:**
-- Unlimited sub-accounts on every plan
-- Unlimited emails
-- No cut of what your clients sell
+#### Systeme.io pros and cons
 
-**Cons:**
-- No clear answer on branding
-- One campaign on the free plan
-- Past 10,000 contacts it's $97
+It suits an agency that builds course sales pages and launch emails, particularly while there are only a few clients and money is tight.
 
-**Pricing:**
-- Free: 2,000 contacts
-- Startup: $17/month, 5,000 contacts
-- Webinar: $47/month, 10,000 contacts
-- Unlimited: $97/month
+If branding is the reason you're looking, the missing answers are a problem. HighLevel costs a lot more, but it tells you exactly what gets your name.
 
-**Six driving schools:** $47 a month, if they can share
+**Where Systeme.io shines:**
+- **You can start for nothing**: The free plan includes 2,000 contacts, three funnels and as many emails as you like.
+- **It doesn't take a share of sales**: Clients keep what they earn, apart from what the payment provider charges.
+- **Courses are built in**: A client can teach, sell and send email from one place.
+
+**What could be improved:**
+- **The branding is unclear**: Get a screenshot of the client's login page before you promise anything.
+- **Free only allows one email campaign**: That's enough to try it, but not to run several clients.
+- **Bigger lists need the top plan**: Once you pass 10,000 contacts, you're on Unlimited at $97 a month.
+
+#### Systeme.io pricing
+
+The number of contacts is what usually decides the plan:
+
+- **Free**: 2,000 contacts and one automation rule.
+- **Startup**: $17/month for 5,000 contacts and ten rules.
+- **Webinar**: $47/month for 10,000 contacts, 100 rules and evergreen webinars.
+- **Unlimited**: $97/month without limits on contacts, funnels or rules.
 
 ### 5. Mailjet
 
 [![Mailjet's homepage](/assets/blog/tools/mailjet.webp)](https://www.mailjet.com/)
 
-**Best for:** agencies with a lot of very small clients
+- **Best for:** agencies that send for a lot of very small clients
+- **Pricing:** Essential $19/month and Premium $29/month, for 15,000 emails
+- **What stands out:** up to 20 sub-accounts on one bill
 
-[Mailjet](https://www.mailjet.com/) is an email tool that charges by the email, and on Premium you can split one account into [up to 20 smaller ones](https://www.mailjet.com/pricing/). Every client's list stays in its own box and you get one bill.
+[Mailjet](https://www.mailjet.com/) is an email tool for both newsletters and transactional email, and it charges by the number of emails sent. On the Premium plan you can split your account into [as many as 20 sub-accounts](https://www.mailjet.com/pricing/). Each client's contacts stay separate, and you still get a single bill.
 
-Its logo comes off the emails at $19 a month. If you do all the sending and your clients never see the tool, that might be all the white label you need, and you've saved $278 on HighLevel. You'd move up to Premium for the sub-accounts, automations or landing pages.
+Its logo is removed from the $19 Essential plan upward. If you do all the sending and clients never open the tool, this may be all the white label you need, for $278 a month less than HighLevel. You'd choose Premium if you want the sub-accounts, automations or landing pages.
 
-There's nothing on the page about your logo at the login. When a client wants to see results, send a report.
+Paying by volume works well for small clients. One with 1,500 contacts and two emails a month only uses 3,000 emails, and the number of contacts is unlimited from Essential. Five of them would fit in the smallest Premium plan, and the sixth would take you just over it.
 
-**The name your client sees:** nobody's on the emails, Mailjet's if they log in
+The page doesn't mention your logo on the login. When a client wants to see results, you'd send a report.
 
-**Pros:**
-- 20 sub-accounts on Premium
-- Clean emails for $19
-- Unlimited contacts from Essential
+#### Mailjet pros and cons
 
-**Cons:**
-- No rebranded app that we found
-- Automations need Premium
-- Bigger volumes are on a slider
+For an agency that does the work itself and wants to keep costs and admin low, Mailjet is one of the two best choices here.
 
-**Pricing (15,000 emails):**
-- Essential: $19/month
-- Premium: $29/month
+If clients want to log in and look around, it's not made for that, at least not under your name. And if they'd like to own the account, Brevo is a better fit.
 
-**Six driving schools:** a bit above $29 a month, since 18,000 emails is over the first step
+**Where Mailjet shines:**
+- **Clients are separate but billing isn't**: You avoid mixing lists, and you avoid paying for six subscriptions.
+- **Clean emails don't cost much**: $19 a month takes Mailjet's name off everything you send.
+- **Large lists don't raise the price**: You can store all of a client's contacts and only pay for what you send.
+
+**What could be improved:**
+- **We couldn't find a branded login**: Treat it as a tool for your team, and don't promise access to clients.
+- **Automations need Premium**: Welcome series and similar emails aren't on Essential.
+- **Higher volumes aren't listed in text**: They're on a slider, so check the price for your own total.
+
+#### Mailjet pricing
+
+Yearly billing is 10% cheaper. Month to month, you'd pay:
+
+- **Free**: $0 for 6,000 emails a month, with a limit of 200 a day.
+- **Starter**: $9 for 8,000 emails and 2,000 contacts.
+- **Essential**: $19 for 15,000 emails. No Mailjet logo and unlimited contacts.
+- **Premium**: $29 for 15,000 emails. Adds sub-accounts, automations and landing pages.
 
 ### 6. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** agencies that would rather the client owned everything
+- **Best for:** agencies whose clients should own their account and their list
+- **Pricing:** Standard from $18/month for each client
+- **What stands out:** automation and logo-free emails at a low price
 
-[Brevo](https://www.brevo.com/) is an email and text tool priced by the emails you send. Standard takes "Sent with Brevo" off the bottom and adds automation, [from $18 a month](https://www.brevo.com/pricing/). At that price you can open an account for each client, in the client's name.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool priced by emails sent. The Standard plan removes "Sent with Brevo" from the footer and adds automations, [starting at $18 a month](https://www.brevo.com/pricing/). That's cheap enough to open a separate account for each client in the client's own name.
 
-This is the opposite of white label, and some clients love it. The list is theirs, the login is theirs, and if they leave you there's nothing to argue about. Saying that in the first meeting wins trust that a logo can't.
+In a way this is the opposite of white label, because the client knows exactly which tool you use. Some clients prefer it. The contacts and the login belong to them, and if they stop working with you, there's nothing to hand over. Being open about that in the first meeting can also build a lot of trust.
 
-You'll be logging in and out a lot, though. Running several accounts from one place is an Enterprise feature, from $2,499 a month. With six schools it's a nuisance. With twenty it's a job.
+The drawback is the daily work. You'd be logging in and out of a different account for every client. Brevo does offer several accounts under one roof, but only on Enterprise, which starts at $2,499 a month. It's manageable with six clients and tiring with twenty.
 
-**The name your client sees:** Brevo's, on an account that's really theirs
+Ask about contact limits too. The page mentions 500 contacts with the smallest plan and doesn't explain what happens above that, and each client in our example has 1,500.
 
-**Pros:**
-- Cheap per client
-- Clean emails and automation at $18
-- Nothing to hand over when they leave
+#### Brevo pros and cons
 
-**Cons:**
-- A separate login for each client
-- No mention of your logo in the app
-- It mentions 500 contacts with the smallest plan and doesn't explain what's above that
+It works best for a small agency with a handful of clients who want a proper email tool and might want to run it themselves one day.
 
-**Pricing (one client, 5,000 emails):**
-- Starter: from $9/month, with Brevo's logo
-- Standard: from $18/month
+If you'd rather have everything under one login, choose Mailjet Premium. You'd pay less in total, and you wouldn't need six passwords.
 
-**Six driving schools:** $108 a month, once you've asked about those 500 contacts
+**Where Brevo shines:**
+- **Low cost per client**: Six clients come to $108 a month, and each has its own automations.
+- **Clean handovers**: The client keeps the account, the contacts and the history when the project ends.
+- **Clients pay only for what they send**: Small businesses that email twice a month aren't charged for a big list.
+
+**What could be improved:**
+- **There's no affordable agency view**: You can't see all your clients in one place without Enterprise.
+- **Your logo isn't mentioned**: Clients will see Brevo when they log in.
+- **Starter keeps the Brevo logo**: You'd want Standard for client work.
+
+#### Brevo pricing
+
+For one client sending up to 5,000 emails a month:
+
+- **Starter**: from $9/month, with Brevo's name in the footer and no automations.
+- **Standard**: from $18/month, without the logo and with automations and A/B tests.
+- **Professional**: from $499/month for 150,000 emails.
 
 ### 7. MailerSend
 
 [![MailerSend's homepage](/assets/blog/tools/mailersend.webp)](https://www.mailersend.com/)
 
-**Best for:** web agencies
+- **Best for:** web agencies that look after the emails a client's website sends
+- **Pricing:** Starter $35/month and Professional $110/month, for 50,000 emails
+- **What stands out:** ten client domains on the Starter plan
 
-[MailerSend](https://www.mailersend.com/) sends the emails a website sends by itself: "your lesson is booked", "reset your password". If you built the driving school's website, those are your problem, even though nobody told you so. On the $35 plan you can look after 10 client domains, with no MailerSend logo anywhere on them.
+[MailerSend](https://www.mailersend.com/) is a transactional email service. It sends the messages a website or app triggers by itself, such as booking confirmations, receipts and password resets. If you built the client's website, you're probably the one they call when those emails don't arrive.
 
-There's a $110 plan the company describes as [for agencies and white-label resellers](https://www.mailersend.com/pricing). We couldn't find what a reseller gets to put their name on. For three times the price, ask.
+On the $35 Starter plan you can manage ten client domains, and none of the emails carry MailerSend's logo. There's a drag-and-drop editor on every plan, so you can design a booking confirmation that matches the client's site without writing HTML.
 
-It isn't for newsletters, so you'd still want one of the others.
+The company describes the $110 Professional plan as [for agencies and white-label resellers](https://www.mailersend.com/pricing). We couldn't find what a reseller gets to rebrand. Since it costs about three times as much, ask what the difference is before you choose it for that reason.
 
-**The name your client sees:** their own, on the emails their website sends
+It doesn't do newsletters. You'd pair it with one of the other tools if clients want those too.
 
-**Pros:**
-- Ten client domains on Starter
-- No logo from $35
-- A drag-and-drop editor on every plan
+#### MailerSend pros and cons
 
-**Cons:**
-- Website and app emails only
-- Not clear what resellers can rebrand
-- A week of history on Starter
+For a web agency with up to ten client sites, Starter is a tidy way to handle all their system emails for one modest fee.
 
-**Pricing (50,000 emails):**
-- Starter: $35/month
-- Professional: $110/month
+For marketing emails, it's the wrong kind of tool. Mailjet sends both kinds from the same account, so look there if you'd like to avoid having two.
 
-**Six driving schools:** $35 a month, for the website emails only
+**Where MailerSend shines:**
+- **Several clients fit on one plan**: Ten domains for $35 works out at $3.50 a client.
+- **The emails look like the client's**: There's no vendor logo from Starter, and you can design each one.
+- **Extra emails are affordable**: Going over your limit costs $1.30 per 1,000 on Starter, and sending doesn't stop.
 
-## White Label Email Marketing Compared
+**What could be improved:**
+- **It only covers website and app emails**: Campaigns and newsletters need something else.
+- **Reseller branding is vague**: The page uses the term without saying what's included.
+- **History is short**: Starter keeps seven days of activity, so check problems quickly.
 
-| Tool | Your logo when they log in | Vendor's name off the emails | Six schools, per month |
-|---|---|---|---|
-| HighLevel | Yes, from $297 | Not stated | $297 and usage |
-| Claritia | No | Form badge comes off, no email badge listed | $354 |
-| Campaign Monitor | "Private labeling" | Not stated | Ask |
-| Systeme.io | Not clear | Not stated | $47, if they can share |
-| Mailjet | Not stated | Yes, from $19 | A bit over $29 |
-| Brevo | Not stated | Yes, from $18 | $108 |
-| MailerSend | Not stated | Yes, from $35 | $35, website emails only |
+#### MailerSend pricing
 
-"Not stated" means the page didn't say. It doesn't mean no.
+[Prices](https://www.mailersend.com/pricing) go by emails sent, and yearly billing saves 10%:
 
-If these six schools only want two emails a month, Brevo is the sensible answer, or Mailjet if you'd like one bill. We cost more than three times what Brevo does, and that only makes sense if you're also selling them posts and forms.
+- **Free**: 500 emails a month and one domain.
+- **Hobby**: $7/month for 5,000 emails and one domain.
+- **Starter**: $35/month for 50,000 emails, ten domains and no logo.
+- **Professional**: $110/month for 50,000 emails, unlimited domains and 30 days of history.
 
-HighLevel and Claritia cost about the same at five clients, and then they part ways. With three, we're $177. With six we're $354, and with twelve we're $708, while HighLevel is still $297 before its emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's website, and see how close the first drafts come to their style.
 
-## Can You Make Money Reselling HighLevel?
+## Which white label tool should you choose?
 
-It's a lovely idea. Clients pay you for software every month while you sleep. So let's say you take the $497 plan and charge each client $99:
+- You want clients to log in to a platform with your name on it: **HighLevel**
+- You want to produce email, social posts and forms that clients only approve: **Claritia**
+- You want clients to pay for their email through the tool: **Campaign Monitor**
+- You want a cheap base for clients who sell courses: **Systeme.io**
+- You want many small clients on one bill: **Mailjet**
+- You want each client to own their account: **Brevo**
+- You want to manage the emails that client websites send: **MailerSend**
 
-- With five clients you bring in $495, and you're $2 down.
-- With six you're $97 up.
-- With twenty you're $1,483 up.
+For six clients who only send two newsletters a month, Brevo or Mailjet is the sensible choice. HighLevel and Claritia cost about the same at five clients. Below that Claritia is cheaper, and above it HighLevel's flat fee wins, before its usage charges.
 
-That's before emails and texts, and before you. If six clients ask you two hours of questions in a month, that $97 is less than $50 an hour, for answering things like "where did my button go". It can be a good business at twenty clients. At six it's a hobby.
+## Can you make money reselling HighLevel?
 
-## Where the Vendor's Name Slips Out
+You can, but it takes more clients than people expect. Say you take the $497 plan and charge each client $99 a month:
 
-The logo in the corner is what they show you in the demo. These are the places nobody brings up:
+- **Five clients** bring in $495, so you lose $2.
+- **Six clients** leave you with $97.
+- **Twenty clients** leave you with $1,483.
 
-| Look here | Who'll notice |
+Those figures don't include usage fees or your own time. If six clients ask for two hours of help between them in a month, that $97 works out at less than $50 an hour. With twenty clients it can be a good second income, provided someone has time for the support.
+
+## Where the vendor's name can still show up
+
+The logo in the app is the part you'll see in a demo. These places are easier to miss:
+
+| Where to look | Who will notice |
 |---|---|
 | The web address of the login page | Your client |
 | Password reset emails | Your client |
-| Help articles and replies from support | Your client |
+| Help articles and support replies | Your client |
 | The invoice | Your client, if they pay the vendor |
-| The bottom of the emails | Everyone on their list |
+| The footer of the emails | Everyone on their list |
 | The address behind each link | Anyone who hovers over it |
-| The unsubscribe page | The people already on their way out |
+| The unsubscribe page | People who are leaving the list |
 
-If your clients never log in, skip the first four. Nobody gets to skip the last three.
+If your clients never log in, you can ignore the first four. The last three matter to everyone.
 
-Password resets catch everyone, because you'd never see one unless you forgot your password. So forget one on purpose. Make a test client, click the link, and look at who it's from.
+Password resets are the ones agencies tend to forget, since you only see them when you lose your password. During the trial, create a test client, click "forgot password," and check who the email comes from.
 
-Then send every vendor on your shortlist the same email. How quickly and how clearly they answer is worth knowing too:
+It also helps to send the same questions to every vendor on your shortlist. You'll learn something from how clearly they reply:
 
 :::copy Four questions for a white label vendor
 **Subject:** Four questions before we book a demo
@@ -328,34 +398,28 @@ Thanks,
 [Your name], [agency]
 :::
 
-One name should never be hidden, and that's your client's. People have to know which business is writing to them. In the US, the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender, a postal address and a way to unsubscribe. That's the driving school's address, not yours.
+There's one name you should never hide, and that's your client's. People need to know which business is writing to them. In the US, the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) asks for an honest sender name, a postal address and a way to unsubscribe. The address should be your client's, not your agency's.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and use it to draft one real campaign for a client.
 
-If clients log in, or you want to sell software, go to HighLevel and learn it before they do. If they don't, save your money. Get Brevo or Mailjet for plain email, or Claritia if you're making the posts and forms as well.
-
-Either way, reset a password before you sign.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client's web address, and see if the first draft could pass for theirs. It's 14 days and no card.
-
-## FAQ
+## FAQs
 
 ### What is the best white label email marketing platform?
 
-HighLevel, if clients will log in or you're reselling. It's the only one here with a public price for your logo on the app. If nobody logs in, Brevo or Mailjet will do for a lot less.
+HighLevel, if clients will log in or you want to resell software. It's the only one in this guide that publishes a price for your logo on the app. If nobody logs in, Brevo or Mailjet costs much less.
 
 ### Can I white label Mailchimp?
 
-We didn't see it on Mailchimp's pricing page. If you've already promised somebody their own login with your logo, look at HighLevel.
+We didn't see that option on Mailchimp's pricing page. If you've promised clients a login with your own logo, look at HighLevel.
 
 ### Does Claritia have a white label plan?
 
-No. Emails and forms carry your client's brand, and the app has our name on it.
+No. Emails and forms can carry your client's brand, but the app itself always shows the Claritia name.
 
 ### How many clients can I put on one Claritia plan?
 
-One. Every client brand has its own workspace and its own plan, so three clients are $177 a month.
+One. Every client brand has its own workspace and its own plan, so three clients on Growth cost $177 a month.
 
 ### Are there white label tools for social media?
 
-[Sendible](https://www.sendible.com/pricing) sells it as an add-on to its two biggest plans, from $299 a month before the add-on. There are more tools like that in our list of [marketing software for agencies](/blog/marketing-software-for-agencies).
+Yes. [Sendible](https://www.sendible.com/pricing) sells white label as an add-on to its two largest plans, which start at $299 a month before the add-on. You'll find similar tools in our list of [marketing software for agencies](/blog/marketing-software-for-agencies).

@@ -62,8 +62,8 @@ def inline(t: str) -> str:
 
 
 # A quote that is just "**[Try Claritia free](signup link)** to ..." becomes a banner people can click.
-FORMS_SUB = "Forms and follow-up emails in one app. 30‑day free trial, no card needed."
-WHOLE_SUB = "Email, social, forms and campaigns in one place. 30‑day free trial, no card needed."
+FORMS_SUB = "Forms and follow-up emails in one app. 14‑day free trial, no card needed."
+WHOLE_SUB = "Email, social, forms and campaigns in one place. 14‑day free trial, no card needed."
 CTA_RE = re.compile(r"^>\s*\*\*\[([^\]]+)\]\((https://app\.tryclaritia\.com/[^)\s]*)\)\*\*\s*(.*)$")
 
 

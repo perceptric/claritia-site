@@ -6,360 +6,445 @@ kind: campaign
 date: 2027-02-25
 ---
 
-Somewhere on your computer there's a folder of things Jasper wrote for you. A few of them are really good. How many did a customer ever read?
+Jasper is good at writing marketing copy in your brand's voice. Most people who look for an alternative don't complain about the writing. They've either outgrown the $69 plan, which is for one person, or they have a folder full of drafts that nobody ever got around to sending.
 
-If that stings a bit, you're in the right place. Jasper writes well. Then it hands you the draft, and someone still has to paste it into the email tool, find a picture, pick a date and press the button. The other reason people come looking is simpler: the $69 plan is for one person, and now there are three of you.
+Those are two different problems, and they lead to different tools. If the price is what bothers you, one option in this guide gives five people an AI writer for $29 a month. If your drafts never reach customers, a cheaper writer won't change that, and you'd be better off with a tool that also sends or publishes what it writes.
 
-Those two problems have different answers. If it's the price, one of these tools gives you five seats for $29 and you can be done by lunch. If it's the folder, you want something that also sends or posts what it writes, and a cheaper writer will only fill the folder faster.
+We compared eight alternatives on what they write, where the finished text goes, and what three people would pay each month. Blog posts, emails, social captions and ads are all covered, though not by the same tool.
 
-Below are 8 tools, each with what three people would pay and what happens to the draft once it's written. We read the pricing pages on December 22, 2026, and our own on December 29. Claritia AI is ours, and it's first for teams with the folder problem. It doesn't write blog posts, so if that's what you use Jasper for, start with Averi.
+## What is a Jasper alternative?
 
-## What Is a Jasper Alternative?
+A Jasper alternative is an AI tool that writes marketing copy in your brand's voice. Jasper does more than that, though. It also edits images and comes with over 100 ready-made agents for marketing tasks, so the right replacement depends on which parts you used.
 
-A Jasper alternative is an AI tool that writes your marketing copy in your brand's voice. Jasper also edits images and comes with over 100 ready-made agents for marketing jobs, so what counts as an alternative depends on which bit you were using.
-
-For most people it's one of these:
+For most people, it was one or two of these:
 
 - Emails and newsletters
-- Social captions
+- Social media captions
 - Blog posts and web pages
 - Ads and headlines
-- Pictures to go with all of it
+- Images to go with the text
 
-## Why Do People Leave Jasper?
+It's worth scrolling through your last month in Jasper before you compare anything. You may find that nearly everything you made was one type of content, and that makes the choice much simpler.
 
-- **Everyone needs their own account.** Pro is a single-user plan at $69 a month. Three people is $207.
-- **It stops at the draft.** Its pricing page talks about making content and mentions Webflow, Google Docs and Slack. It doesn't mention sending an email or posting anything.
-- **The team features are behind a sales call.** Style guides, custom agents and working on a document together are on the Business plan, and there's no price for it on the site.
-- **You use a tenth of it.** In which case you've been paying quite a lot for a chat box.
+## Why look for a Jasper alternative?
 
-## The 8 Best Jasper Alternatives in 2027
+- **The price is per person**: Pro costs $69 a month for a single user, so three separate accounts come to $207.
+- **It stops at the draft**: The pricing page lists connections to Webflow, Google Docs and Slack, but it doesn't mention sending email or posting to social networks.
+- **Team features need a sales call**: Style guides, custom agents and shared documents are on the Business plan, which has no public price.
+- **You use very little of it**: If you mostly type requests into a chat box, a general AI assistant can do that for less.
 
-### Quick match
+## The 8 best Jasper alternatives in 2027
 
-| What's bothering you | Start with |
-|---|---|
-| Good drafts that never get sent | [Claritia AI](#1-claritia-ai) |
-| $69 for every single person | [Copy.ai](#2-copy-ai) |
-| You need articles, regularly | [Averi](#3-averi) |
-| Ten headlines and no idea which | [Anyword](#4-anyword) |
-| Social and the website, in one go | [Blaze](#5-blaze) |
-| It was only ever captions | [Buffer](#6-buffer) |
-| You'd miss the image editing | [Simplified](#7-simplified) |
-| You'd rather just talk to an AI | [Claude](#8-claude) |
+The last column shows what each tool costs a small company where three people each write some of the marketing.
 
-We've used one small company for the sums. It runs ghost tours in an old town. Edith writes the emails, Tom does Instagram, and a student called Bea updates the website on Thursdays. Everything has to sound spooky but fine for a nine-year-old, which is harder than it looks.
+| Tool | Best for | Where the draft goes | Three people pay a month |
+|---|---|---|---|
+| [Claritia AI](#1-claritia-ai) | Emails and posts that need to go out | Sent by email, posted to four networks | $59 |
+| [Copy.ai](#2-copy-ai) | A shared AI writer at a low price | You copy it | $29 |
+| [Averi](#3-averi) | Blog articles | Published on your website | $199 |
+| [Anyword](#4-anyword) | Ads and headlines | You copy it | $99 |
+| [Blaze](#5-blaze) | Social media and website pages | 19 platforms and your website | $149 |
+| [Buffer](#6-buffer) | Social captions | Posted to your channels | $48 for four channels |
+| [Simplified](#7-simplified) | Images and design | Posted on social media | $39, billed yearly |
+| [Claude](#8-claude) | General writing with your own instructions | You copy it | $60 |
+
+We read these prices on each company's website on December 22, 2026, and Claritia's on December 29. Except for Simplified, they're for monthly billing.
 
 ### 1. Claritia AI
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** teams whose drafts are fine and whose customers never see them
+- **Best for:** teams with good drafts that rarely get sent
+- **Pricing:** a Free plan, then $59/month for Growth or $199/month for Pro
+- **What stands out:** what it writes goes out from the same place, once you approve it
 
-[Claritia AI](/platform/ai) is part of our own marketing platform, and it starts from a different place than Jasper. You don't ask it for an email. You tell it what you want, say "Fill the October tours," and it works out that this needs two emails, a few posts and a booking form, and drafts them all. It reads your website first, so it has a go at your voice, and you can open what it learned and put it right.
+[Claritia AI](/platform/ai) is the AI agent inside [Claritia](/), a marketing platform for campaigns, email, social posts and forms. You can use it like Jasper and ask for a single piece of copy, but it works best when you give it a goal. If a company that runs ghost tours types "fill the October tours," it plans the emails, the posts and a booking form that a campaign like that needs, and drafts all of them.
 
-Ask for a single email and you get two versions, with the finished design next to the chat. Pick one, change the line about the crying nun, approve it, and it goes out on the day you chose. The same goes for the posts. Nobody copies anything into anything.
+The agent is called Tia. It reads your website to learn your tone, colors and fonts, and keeps notes on what it finds. Jasper asks you to set up brand voices yourself, while here you check what was picked up and correct it.
 
-It's no use for articles. Bea would still write those herself or with something else on this list. And it posts to LinkedIn, Instagram, X and Facebook, so if Tom gets serious about TikTok, he'll need another app.
+The finished email appears next to the chat, already designed. You can change a line, approve it and choose a day for it to go out. Social posts work the same way, so nobody has to move text from one tool into another.
 
-**Where the draft goes:** out, once you approve it.
+It isn't a replacement for everything Jasper does. It doesn't write blog articles, and there's no image editor for removing backgrounds or enlarging photos.
 
-**Pros:**
-- Sends the email and publishes the post
-- Everyone on the team is included in a paid plan
-- A form and a landing page can come with it
+#### Claritia AI pros and cons
 
-**Cons:**
-- No blog writing
-- No image editor like Jasper's
-- The free plan is for one person
+Choose Claritia if most of what you wrote in Jasper was emails and social posts, and several people work on them. You'd be replacing the writer and the sending tool at once.
 
-**[Pricing](/pricing):**
-- Free: 1 person, 500 emails and 100 AI credits a month
-- Growth: $59/month, or $47 billed yearly
-- Pro: $199/month
-- 14-day trial, no card
+If you used Jasper mainly for blog posts, go with Averi. If you only need captions, Buffer is simpler, cheaper and covers more networks.
 
-**Three people pay:** $59 a month
+**Where Claritia AI shines:**
+- **Drafts turn into sent emails**: The step where most copy gets forgotten isn't there, because the text is already in the tool that sends it.
+- **Three people cost the same as one**: Growth has unlimited teammates, while three Jasper Pro accounts cost $148 more each month.
+- **It plans as well as writes**: You can start from a goal, and it suggests which emails and posts you need.
+
+**What could be improved:**
+- **No blog writing**: You'd need a second tool, or a person, for articles.
+- **Fewer image features than Jasper**: If you regularly edit photos, Simplified is a closer match.
+- **Only four social networks**: Those are LinkedIn, Instagram, X and Facebook. Blaze and Buffer both go much further.
+
+#### Claritia AI pricing
+
+Everyone on your team is included in the [paid plans](/pricing). Paying for a year brings each of them down:
+
+- **Free**: $0 for one person, with 500 emails and 100 AI credits a month.
+- **Growth**: $59/month, or $47 on a yearly plan, with 10,000 emails and 2,000 credits.
+- **Pro**: $199/month, or $159 on a yearly plan, with 50,000 emails and 7,500 credits.
+- **Scale**: $499/month, or $399 on a yearly plan, with 200,000 emails and 20,000 credits.
+
+The trial covers Pro for 14 days, and there's no card to enter.
 
 ### 2. Copy.ai
 
 [![The homepage of Copy.ai, which describes a platform for sales and marketing teams](/assets/blog/tools/copy-ai.webp)](https://www.copy.ai/)
 
-**Best for:** small teams who were happy with Jasper and unhappy with the invoice
+- **Best for:** small teams that like how Jasper works and want to pay less
+- **Pricing:** Chat $29/month for five seats; Enterprise by quote
+- **What stands out:** five people pay less than half the price of one Jasper seat
 
-[Copy.ai](https://www.copy.ai/) is an AI chat for sales and marketing teams, and $29 a month gets you five seats with unlimited words. That's less than half of one seat at Jasper. Edith, Tom and Bea all get in, and there are two chairs left over for whoever comes next summer.
+[Copy.ai](https://www.copy.ai/) is an AI chat and workflow tool for marketing and sales teams. For most Jasper users it's the simplest swap, because the daily routine hardly changes. You ask for copy, you get a draft, and you keep adjusting it. There's a brand voice feature, too, so you don't lose that when you move.
 
-You can switch between models from OpenAI, Anthropic and Google in the middle of things. When a draft comes out sounding like a bank, give the same request to another one. It costs nothing to try and it works more often than arguing with the first.
+The Chat plan has five seats and no limit on words. You can also switch between AI models from OpenAI, Anthropic and Google. If a draft sounds too stiff, you can give the same request to a different model, which is often quicker than trying to fix the first version.
 
-Have a look at where the company's going before you settle in. The homepage talks to big sales teams now, and the plan after $29 has no price on it. Its Workflows, which run several steps by themselves, need credits, and we couldn't tell if the $29 plan has any.
+Copy.ai also has workflows that run several steps in a row, such as researching a topic and then drafting from it. These use credits, and we couldn't tell from the page whether the $29 plan comes with any. The homepage is now aimed at larger sales teams, so the cheaper plan doesn't get much explanation.
 
-**Where the draft goes:** wherever you paste it.
+It has the same limit as Jasper when it comes to finished work. The page talks about drafts, and it doesn't say that anything gets sent or posted.
 
-**Pros:**
-- Cheapest way here to give three people an AI writer
-- Unlimited words in chat
-- Several AI models in one place
+#### Copy.ai pros and cons
 
-**Cons:**
-- Doesn't say it sends or posts anything
-- After five seats, you're talking to sales
-- No trial shown
+Copy.ai is the right choice when price is your main complaint. If you already have an email tool and a social scheduler that you like, you'd save $178 a month compared with three Jasper accounts, and nothing else has to change.
 
-**[Pricing](https://www.copy.ai/prices):**
-- Chat: $29/month, 5 seats
-- Enterprise: by quote
+If you don't have those other tools, remember to add them to the $29. In that case, Claritia for email or Buffer for social media may work out simpler.
 
-**Three people pay:** $29 a month
+**Where Copy.ai shines:**
+- **A very low price per person**: With all five seats in use, it's under $6 each.
+- **Unlimited words**: Nobody has to save up requests for the end of the month.
+- **Several models in one account**: You can compare how they write without paying for each one separately.
+
+**What could be improved:**
+- **No trial that we could find**: You'd have to pay for a month to see whether it suits you.
+- **Nothing between five seats and Enterprise**: A sixth person means booking a demo.
+- **No image tools are mentioned**: Jasper's image editing would be missed if you relied on it.
+
+#### Copy.ai pricing
+
+The [price page](https://www.copy.ai/prices) shows two plans, and says that paying yearly saves 20%:
+
+- **Chat**: $29/month for five seats, unlimited words and unlimited projects.
+- **Enterprise**: custom pricing, with guided setup and links to your sales and marketing systems.
 
 ### 3. Averi
 
 [![Averi's homepage](/assets/blog/tools/averi.webp)](https://www.averi.ai/)
 
-**Best for:** companies that live on search traffic
+- **Best for:** companies that rely on blog articles to be found
+- **Pricing:** $99/month for one person or $199/month for a team, after 14 free days
+- **What stands out:** it plans, writes, scores and publishes each article
 
-[Averi](https://www.averi.ai/) writes articles, and it takes the whole job. It decides what to write about, writes it, scores it for Google and for AI search, and puts it on your website. With Jasper you were getting the second of those four.
+[Averi](https://www.averi.ai/) is an AI content tool built around articles. Jasper can write a blog post when you ask for one, but you still have to choose the topic, check it for search and put it on your website. Averi takes on those parts as well.
 
-Both plans come with a one-to-one strategy session. If you've been publishing for two years and still can't say why one article gets all the visits, that hour might be the best part of it.
+It begins with a content strategy and a list of topics. The drafts come with links to your other articles, and each one gets a score for Google and for AI search. When a piece is ready, it can be published to your website on a schedule. After that, a weekly report shows your traffic and the searches people used to find you.
 
-It's a lot of money for someone who posts twice a year. The ghost tour people have eleven pages on their website, and one of them is about parking.
+Both plans include a one-to-one strategy session. That's helpful if you've been publishing for a while and can't explain why one article gets most of the visits.
 
-**Where the draft goes:** onto your website.
+Averi also writes LinkedIn content, but the page doesn't mention email, images or other social networks. You'd be replacing one part of Jasper with something more complete, and dropping the rest.
 
-**Pros:**
-- Plans the topics as well as writing them
-- Unlimited drafts
-- Won't bill you after the trial unless you say so
+#### Averi pros and cons
 
-**Cons:**
-- $199 for a team, and three teammates is the limit
-- The shared editor was still marked "coming soon"
-- Doesn't mention email
+Averi suits a company that wants to publish every week and has customers who search before they buy. The higher price makes sense when it saves you from hiring someone to manage a blog.
 
-**[Pricing](https://www.averi.ai/pricing):**
-- Solo: $99/month
-- Team: $199/month
-- 14-day trial
+It's too much for a business that adds an article twice a year. Claude can help you draft those for $20 a month or less, and you'd publish them yourself.
 
-**Three people pay:** $199 a month
+**Where Averi shines:**
+- **It covers the steps around the writing**: You get topics, internal links, scoring and publishing in one place.
+- **Unlimited drafts**: You can write as often as you like on either plan.
+- **You won't be billed by accident**: The page says that you're only charged after the trial if you agree to it.
+
+**What could be improved:**
+- **A team costs $199 a month**: That's close to the $207 you'd pay for three Jasper accounts, so you wouldn't save much.
+- **Three teammates at most**: Larger teams have no listed option.
+- **The shared editor isn't ready**: It was marked "coming soon" when we read the page.
+
+#### Averi pricing
+
+You can choose between two [monthly plans](https://www.averi.ai/pricing):
+
+- **Solo**: $99/month, with strategy, unlimited drafts, publishing and analytics.
+- **Team**: $199/month, with up to three teammates and separate roles for admins, editors and viewers.
 
 ### 4. Anyword
 
 [![Anyword's homepage, an AI copywriting tool with performance scores](/assets/blog/tools/anyword.webp)](https://www.anyword.com/)
 
-**Best for:** people who write ads all day and lose arguments about them
+- **Best for:** people who write a lot of ads, headlines and subject lines
+- **Pricing:** Starter $49/month; Data-Driven $99/month; custom plans above that
+- **What stands out:** it predicts how well each version will perform
 
-Any AI can give you ten headlines. Then three people stand around a screen and pick the one the loudest person likes. [Anyword](https://www.anyword.com/) puts a number next to each one, its guess at how well it'll do, so at least you're arguing about something.
+[Anyword](https://www.anyword.com/) is an AI copywriting tool that puts a score next to what it writes. Most AI writers will happily give you ten headlines, and then leave you to pick one. Anyword estimates how each of them is likely to do, so you have something to go on besides personal taste.
 
-It is a guess. Check it against your real clicks for a month before you start trusting it over Edith.
+It has more than 100 templates for different types of copy, and it writes blog posts with a plagiarism checker built in. On the Data-Driven plan, the prediction updates while you edit, so you can see whether a change helped.
 
-The guesses are rationed, too. The three-seat plan has 100 a month, so about 33 each. That's plenty for subject lines and ads, and nowhere near enough for everything you write.
+Keep in mind that the score is a prediction. Compare it with your real clicks for a month or so before you let it overrule someone who knows your customers.
 
-**Where the draft goes:** back to you, with a score on it.
+Predictions are also limited. Data-Driven has 100 a month for three people, or about 33 each. That's enough for ads and subject lines, but you'd run out if you scored everything you write.
 
-**Pros:**
-- Helps you choose, which most writers don't
-- Three seats on the $99 plan
-- Unlimited words
+#### Anyword pros and cons
 
-**Cons:**
-- 100 predictions run out quickly
-- Doesn't say it publishes
-- Extra seats are $59 a month
+Anyword is a good replacement if you used Jasper for ads and often disagree in your team about which version to run. Three people get access for $99, which is less than half of what three Jasper accounts cost.
 
-**[Pricing](https://www.anyword.com/pricing):**
-- Starter: $49/month, 1 seat
-- Data-Driven: $99/month, 3 seats
-- 7-day trial
+For long emails, newsletters or articles, the score matters less. Copy.ai would be cheaper, and Averi goes deeper on articles.
 
-**Three people pay:** $99 a month
+**Where Anyword shines:**
+- **It helps you choose**: That's often harder than the writing, and few tools here offer any help with it.
+- **Three seats on the $99 plan**: With Jasper, a second person means another account or the Business plan.
+- **Unlimited words**: Only the predictions are counted.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get your next draft out of the folder and into an inbox.
+**What could be improved:**
+- **Few predictions for a team**: A busy week of ad testing could use up a large part of the 100.
+- **Extra seats are expensive**: Each one is $59 a month on top of Data-Driven, or $49 billed yearly.
+- **Publishing isn't mentioned**: You'd copy the winning version into your ad or email tool.
+
+#### Anyword pricing
+
+Both [self-serve plans](https://www.anyword.com/pricing) come with a 7-day trial. These are the prices for monthly billing:
+
+- **Starter**: $49/month for one seat, 50 predictions and one brand voice.
+- **Data-Driven**: $99/month for three seats, 100 predictions and live scores as you edit.
+- **Business**: custom pricing, with 250 predictions and five brand voices.
+- **Enterprise**: custom pricing, with API access and single sign-on.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and take one of your unsent drafts all the way to an inbox.
 
 ### 5. Blaze
 
 [![Blaze's homepage, AI marketing software for teams of one](/assets/blog/tools/blaze.webp)](https://www.blaze.ai/)
 
-**Best for:** one login for Instagram and the website
+- **Best for:** running social media and a website from one login
+- **Pricing:** Creator $49/month for one user; Growth $149/month for any number of users
+- **What stands out:** it writes blog posts and pages as well as publishing to 19 platforms
 
-[Blaze](https://www.blaze.ai/) writes social posts and publishes them on 19 platforms. On the Growth plan it writes pages and blog posts too, and puts them on your site. For the tour company that's Tom's job and Bea's job in one place. Edith, with her emails, is left standing in the corridor. Blaze doesn't mention email.
+[Blaze](https://www.blaze.ai/) is AI marketing software for very small businesses. It writes social posts, edits photos, makes short videos and publishes the results. On the Growth plan it also writes web pages and blog posts and puts them on your site. Of all the tools here, it covers the most of what Jasper writes while also getting it published.
 
-The plan to look at is Growth. Creator is $49, but it's one user and no blog posts, so the moment you're two people you're paying $149.
+You pay for the AI work in credits. Writing uses them, a photo edit costs 3 and a video costs 70. Publishing is free, and unused credits stay available for another month. If you run out, the AI pauses until the 1st and you're never charged extra.
 
-It never charges you more than your plan, which we appreciate. When the credits are gone, the AI stops until the 1st. Posts you've already made still go out.
+Which plan you need depends on two things. Creator is for one user and has no blog posts, so if a second person joins or you want articles, you'll be paying $149.
 
-**Where the draft goes:** to 19 platforms and your website. Ask whether it waits for you first, because the pages don't make that clear.
+Email is the biggest gap, since the pages we read don't mention it. Also, its [approval feature](https://help.blaze.ai/en/articles/12998604-how-to-use-approvals) is only on Growth and has to be switched on, so on Creator you'd check the calendar yourself.
 
-**Pros:**
-- More networks than anyone else here
-- Writes for your website as well
-- No surprise charges
+#### Blaze pros and cons
 
-**Cons:**
-- $149 as soon as there are two of you
-- No email
-- Videos use a lot of credits, 70 each
+Blaze suits a small business that wants regular posts and a more active website without hiring anyone. If your customers use TikTok, YouTube or several other networks, it's a better fit than Claritia.
 
-**[Pricing](https://www.blaze.ai/pricing):**
-- Creator: $49/month, 1 user
-- Growth: $149/month, unlimited users
-- Small free plan, though it doesn't write for you
+If email brings in most of your sales, it isn't the right replacement. Claritia sends campaigns, and Copy.ai can write them for much less if you already have an email tool.
 
-**Three people pay:** $149 a month
+**Where Blaze shines:**
+- **Wide coverage**: Social posts, videos, pages and articles all come from the same place.
+- **A strategy to start from**: It suggests what to post, which Jasper leaves mostly to you.
+- **No surprise charges**: Running out of credits stops the work and doesn't add to your bill.
+
+**What could be improved:**
+- **Expensive for a team of two or three**: Growth is the first plan with more than one user.
+- **Videos use a lot of credits**: On Creator's 600 credits, eight videos would take up 560 of them.
+- **The free plan doesn't write**: You need Creator, or its 7-day trial, to find out how good the posts are.
+
+#### Blaze pricing
+
+The two main [plans](https://www.blaze.ai/pricing) are cheaper if you commit to 12 months:
+
+- **Free**: $0, with 25 credits and three accounts, but no AI-written posts.
+- **Creator**: $49/month, or $39 with a 12-month term. 10 accounts and 600 credits.
+- **Growth**: $149/month, or $99 with a 12-month term. 25 accounts, 2,000 credits, website pages and blog posts.
+- **Blaze Pro**: $499/month, with a specialist and a new website.
 
 ### 6. Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** people who look back and realize it was all captions
+- **Best for:** people who mostly used Jasper for social media captions
+- **Pricing:** free for 3 channels; Essentials $6 and Team $12 a month per channel
+- **What stands out:** an AI assistant on every plan, inside a full social scheduler
 
-Open Jasper and scroll through last month. If it's Instagram, Instagram, LinkedIn, Instagram, you don't need an AI writer. You need a scheduler with one inside, and [Buffer](https://buffer.com/) has that on every plan, including the free one. You write the caption in the box where you schedule it.
+[Buffer](https://buffer.com/) is a tool for planning, scheduling and measuring social media posts. It isn't an AI writer first, but it has an assistant that helps with captions in the same box where you schedule them. If most of your Jasper drafts were for Instagram or LinkedIn, that may be all the AI you need.
 
-It also posts to places we don't: TikTok, YouTube, Pinterest, Threads and a few more.
+It posts to 12 networks, including TikTok, YouTube, Pinterest and Threads. You can reply to comments in the same app and see how your posts are doing.
 
-You pay per channel instead of per person. On Team that's $12 for each social account, for as many people as you like, with approvals. Four accounts is $48 whether three of you use it or ten.
+You pay per channel, which means per social account, and not per person. On the Team plan each channel costs $12, and any number of people can work on it. Four channels come to $48 a month, whether three of you use it or ten. Team also adds approvals, so a colleague can check a post before it's scheduled.
 
-**Where the draft goes:** onto your social accounts.
+The writing help is lighter than Jasper's. Expect help with a caption or an idea, not a plan for a whole campaign.
 
-**Pros:**
-- Three channels free, for as long as you like
-- Covers nearly every network
-- The writing happens where the posting happens
+#### Buffer pros and cons
 
-**Cons:**
-- Social media only
-- Approvals need the Team plan
-- Every new account adds to the bill
+Buffer is an easy choice when your Jasper history turns out to be nearly all captions. It costs less, and the posts get published.
 
-**[Pricing](https://buffer.com/pricing) (per channel):**
-- Free: 3 channels
-- Essentials: $6/month, 1 user
-- Team: $12/month, unlimited users
+It won't help with emails, articles or ads. If you need those as well, look at Claritia for email or Blaze for website content.
 
-**Three people pay:** $48 a month for four accounts
+**Where Buffer shines:**
+- **A useful free plan**: Three channels with up to 10 scheduled posts each are enough for many small businesses.
+- **You write where you publish**: There's no copying from an AI tool into a scheduler.
+- **It covers most networks**: Only Blaze lists more platforms among these eight tools.
+
+**What could be improved:**
+- **Social media only**: Anything else you used Jasper for needs another tool.
+- **Approvals start on Team**: Essentials is for one user.
+- **Many accounts cost more**: At $12 each, 10 channels on Team are $120 a month.
+
+#### Buffer pricing
+
+[Prices](https://buffer.com/pricing) are per channel, and yearly billing gives you two months free:
+
+- **Free**: 3 channels, one user and 10 scheduled posts per channel at a time.
+- **Essentials**: $6 per channel a month, or $5 yearly, with unlimited scheduling for one user.
+- **Team**: $12 per channel a month, or $10 yearly, with unlimited users and approvals.
 
 ### 7. Simplified
 
 [![Simplified's homepage, with its design and AI tools](/assets/blog/tools/simplified.webp)](https://simplified.com/)
 
-**Best for:** anyone who used Jasper for the pictures too
+- **Best for:** people who used Jasper for images as much as for text
+- **Pricing:** Pro $19/month billed yearly, plus $10 for each extra user; pay as you go without a subscription
+- **What stands out:** design, video, writing and posting in one app
 
-It's easy to forget that Jasper does images until you've canceled it and need the lamp post taken out of a photo. [Simplified](https://simplified.com/) has design, video, writing and a posting calendar in one app. Tom could make the poster, write the caption and schedule it without opening another tab.
+[Simplified](https://simplified.com/) is a design app that also writes and schedules social media posts. It's easy to forget that Jasper edits images until you've canceled it, and Simplified is the closest replacement here for that side of it. You can make a poster, write the caption and schedule the post without opening another tool.
 
-It has AI agents that prepare posts, and you approve what they make before it goes out.
+Pro connects up to seven social accounts and includes a calendar, analytics and an inbox. It also has AI agents that prepare posts for you, and you approve what they make before it's published. For video, there are tools for cutting clips and adding subtitles.
 
-The $19 on the pricing page is for one person paying for the year. Each extra person is $10, so three of you come to $39. Scheduling posts in bulk is another $19. We couldn't find a month-to-month price.
+The $19 price needs a closer look. It's for one user who pays for the year, and we couldn't find a monthly-billing price. Two more people bring it to $39. Scheduling posts in bulk is another $19 a month, so check which extras you need before you compare it with the others.
 
-**Where the draft goes:** onto social media, with a picture attached.
+#### Simplified pros and cons
 
-**Pros:**
-- Images, video and words in the same place
-- Seven social accounts on Pro
-- A pay-as-you-go option without a subscription
+Simplified is good value for a small team that makes a lot of visual content and doesn't want separate tools for design and scheduling. Even with three users, it costs less than one Jasper seat.
 
-**Cons:**
-- Small add-ons pile up
-- Yearly billing for the price they show
-- Doesn't replace an email tool
+If your work is mostly text, you'd be paying for a design tool you don't need. Copy.ai or Claude would be a more natural choice.
 
-**[Pricing](https://simplified.com/pricing):**
-- Pay As You Go: no monthly fee
-- Pro: $19/month for one user, billed yearly
-- Extra user: $10/month
+**Where Simplified shines:**
+- **Images and words together**: The picture, the caption and the posting date are all handled in one place.
+- **Seven social accounts on Pro**: On Buffer's Team plan, seven channels would cost $84 a month.
+- **You can try it without a plan**: On Pay As You Go, the features that don't use AI are free, and you only pay for the AI you use.
 
-**Three people pay:** $39 a month, billed yearly
+**What could be improved:**
+- **Extras add up**: Users, social accounts and bulk scheduling are all charged separately.
+- **Some prices are missing**: The Business price didn't load for us, and there's no monthly price for Pro.
+- **It doesn't replace an email tool**: You'd need something else for newsletters.
+
+#### Simplified pricing
+
+You can start without a subscription, and the [paid plans](https://simplified.com/pricing) have a 7-day trial:
+
+- **Pay As You Go**: no monthly fee. You pay for the AI you use.
+- **Pro**: $19/month billed yearly, for one user, seven social accounts and 10,000 AI credits.
+- **Business**: price not shown when we looked. Three users, 15 social accounts and 30,000 AI credits.
+- **Add-ons**: $10 a month for a user, $5 for a social account and $19 for bulk scheduling.
 
 ### 8. Claude
 
-**Best for:** people who don't mind explaining themselves
+- **Best for:** people who are happy to write their own instructions
+- **Pricing:** Free plan; Pro $20/month per person
+- **What stands out:** one assistant for long, short and unusual writing jobs
 
-[Claude](https://claude.com/) is a general AI assistant. It has no marketing templates and no list of agents to click on, and for some people that's a relief. You tell it who you are, who your customers are and how spooky is too spooky, keep that in a project, and ask for what you need.
+[Claude](https://claude.com/) is a general AI assistant. You won't find marketing templates or a menu of agents here. You explain who you are, who your customers are and how you want to sound, save that in a project with a few examples, and then ask for whatever you need.
 
-The first hour is work. Jasper had all that set up for you. After that, you'd be surprised how much of Jasper was a good set of instructions.
+The first hour takes some effort, because Jasper gives you more structure for this. Once it's set up, though, you may find that good instructions were doing most of the work. Claude can also handle jobs that don't fit a template, such as answering a difficult review or turning a long interview into a case study.
 
-It isn't really made for sharing at this price. On the personal plans, everyone keeps their own copy of the instructions, so if Edith decides the nun is now a monk, Tom and Bea have to be told.
+Sharing is the weak point for a team. Personal plans have no shared projects, so each person keeps a copy of the instructions. When one of you changes the tone, the other two have to update theirs.
 
-**Where the draft goes:** its pricing page doesn't mention sending or posting. It does connect to other apps, so check if yours is one of them.
+Its pricing page doesn't say that it sends emails or posts to social networks. It does connect to other apps, even on the free plan, so check whether yours is among them.
 
-**Pros:**
-- Good at longer, trickier writing
-- Free plan
-- Reads your files and remembers your notes
+#### Claude pros and cons
 
-**Cons:**
-- You set everything up yourself
-- No shared projects on personal plans
-- We couldn't find a team price on the page
+Claude suits a person who writes many kinds of things and doesn't mind setting it up. For one person, it's also an easy way to spend less, at $20 a month instead of $69.
 
-**[Pricing](https://claude.com/pricing):**
-- Free: $0
-- Pro: $20/month a person
+For three people, Copy.ai costs less than half as much and saves you from keeping separate copies of everything. If you want the text sent or published too, look at one of the tools above.
 
-**Three people pay:** $60 a month
+**Where Claude shines:**
+- **It isn't limited to marketing**: You can use the same subscription for proposals, research and spreadsheets.
+- **It works from your own files**: Give it past emails or a style guide and it'll follow them.
+- **You can start for nothing**: The free plan includes projects, files and connectors, with limits.
 
-## Jasper Alternatives Comparison
+**What could be improved:**
+- **You build the setup yourself**: There's no guided way to create a brand voice.
+- **No shared projects on personal plans**: Teams have to keep their instructions in step by hand.
+- **No fixed message count**: Limits depend on how long your chats are and how large your files get, so heavy days are hard to plan.
+
+#### Claude pricing
+
+Each person needs their own [plan](https://claude.com/pricing). We couldn't find a team price on the page:
+
+- **Free**: $0, for occasional writing.
+- **Pro**: $20/month, or $17 when billed yearly, for regular use.
+- **Max**: $100/month, for five times as much use as Pro.
+- **Ultra**: $200/month, for the heaviest use.
+
+## What three people pay, compared with Jasper
+
+Sorted from the highest price to the lowest:
 
 | Tool | Three people pay | What happens to the draft |
 |---|---|---|
 | Jasper Pro, three accounts | $207 | You copy it somewhere |
 | Averi Team | $199 | Published on your website |
-| Blaze Growth | $149 | Published on social and your website |
+| Blaze Growth | $149 | Published on social media and your website |
 | Anyword Data-Driven | $99 | You copy it somewhere |
 | Claude Pro | $60 | You copy it somewhere |
-| [Claritia AI](/) | $59 | Sent as email, posted to four networks |
-| Buffer Team, four accounts | $48 | Posted on social |
-| Simplified Pro | $39, billed yearly | Posted on social |
+| Claritia Growth | $59 | Sent as email, posted to four networks |
+| Buffer Team, four channels | $48 | Posted on social media |
+| Simplified Pro | $39, billed yearly | Posted on social media |
 | Copy.ai Chat | $29 | You copy it somewhere |
 
-Before you pick from the bottom, add up what's around it. If the ghost tours went with Copy.ai, they'd save $178 a month, and they'd still need something to send the emails and something to schedule the posts. If you already pay for both and like them, $29 is a great deal. If you don't, it isn't $29.
+For the tools where you copy the text yourself, add the price of whatever sends or publishes it. If you already pay for an email tool and a scheduler, that costs you nothing extra. If you don't, the cheapest writer may not be the cheapest setup.
 
-## When You Should Keep Jasper
+## Which Jasper alternative should you choose?
 
-If you're one person and you write all day, stay. $69 for two brand voices, the image tools and all those agents is fair, and nothing here is so much better that it's worth a week of moving.
+- You have email and social drafts that never get sent: **Claritia AI**
+- You want the same kind of tool for less money: **Copy.ai**
+- You need articles on your website every week: **Averi**
+- You write ads and want help picking the best one: **Anyword**
+- You want social posts and web content from one tool: **Blaze**
+- You only ever wrote captions: **Buffer**
+- You'd miss the image editing: **Simplified**
+- You prefer a general assistant that you can shape yourself: **Claude**
 
-Stay too if a lot of people write under one name and someone gets phone calls when the logo is the wrong blue. The Business plan has style guides and permissions for that. And if you write in several languages, Jasper lists more than 30.
+To test your choice, take one real email or post and time how long it takes from the first request until a customer could read it. Include the copying, the formatting and the search for a picture. That tells you more than comparing two drafts.
 
-Not sure? Write the same email in Jasper and in whatever you're considering. Show both to someone who knows your customers and don't say which is which. If they can't tell, take the cheaper one.
+## When you should keep Jasper
 
-## Before You Cancel Jasper
+If you're one person who writes all day, Jasper is still a reasonable deal. $69 pays for two brand voices, the image tools and all those agents, and moving takes time.
 
-Get these out while you can still log in:
+It also makes sense for a larger company where many people write under one name. The Business plan has the style guides and admin controls you'd need, and Jasper says it writes in more than 30 languages.
 
-1. **Your brand voices.** Copy the descriptions into a normal document. Whatever comes next will ask you the same questions.
-2. **Your knowledge files.** Make sure you have the originals somewhere.
-3. **Anything half finished.** Document history only goes back seven days.
-4. **Your best prompts.** You think you have fifty. You have five.
+If you're unsure, write the same email in Jasper and in the tool you're considering. Show both to someone who knows your customers, without saying which is which. If they can't tell them apart, choose the cheaper one.
 
-## Conclusion
+## Before you cancel Jasper
 
-If the drafts never leave the building, try Claritia AI for email and social together, or Buffer if it's only social. If it's about money, Copy.ai. For articles, Averi, as long as you'll publish enough of them to earn back $199.
+Save these while you can still log in:
 
-Then time yourself. Take one real email, write it in your new favorite, and stop the clock when a customer could open it. The copying, the formatting and the hunting for the photo all count. That's the number you were trying to change.
+1. **Your brand voices**: Copy the descriptions into a document, since the next tool will ask for the same information.
+2. **Your knowledge files**: Make sure you have the originals somewhere else.
+3. **Unfinished drafts**: Document history only goes back seven days, so copy the latest versions.
+4. **Your best prompts**: Keep the handful you use every week and leave the rest behind.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and bring the other two along. Teammates don't cost extra.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your whole team, and bring one of your saved brand voices along.
 
-## FAQ
+## Jasper alternatives FAQs
 
 ### What is the best Jasper alternative?
 
-For a small team that wants the copy sent as well as written, we'd say Claritia AI, and we make it. For the lowest price per person it's Copy.ai, and for articles it's Averi.
+Claritia AI is a good choice for a small team that wants its emails and posts sent as well as written. Copy.ai has the lowest price for several people, and Averi is the strongest for articles.
 
 ### Is there a free Jasper alternative?
 
-Claude and Buffer both have free plans that don't run out. Jasper has a 7-day trial and no free plan.
+Yes. Claude and Buffer both have free plans without a time limit, and Claritia has one for a single person. Jasper itself only offers a 7-day trial.
 
 ### Can Jasper post to social media or send email?
 
-Its pricing page doesn't mention either. It lists connections to Webflow, Google Docs and Slack. Ask them before you buy it for that.
+Its pricing page doesn't mention either. The connections it lists are Webflow, Google Docs and Slack, so ask the company before you buy it for that purpose.
 
 ### Is ChatGPT a good Jasper alternative?
 
-For drafts, yes. It's the same trade as with Claude: you write the instructions and you move the text yourself. OpenAI's pricing page wouldn't open for us, so we haven't put a price on it.
+It can be, for drafts. As with Claude, you write the instructions yourself and move the text to wherever it's needed. We couldn't open OpenAI's pricing page to confirm what it costs, so it isn't in our comparison.
 
 ### Which Jasper alternative is best for blog posts?
 
-Averi, then Blaze on its Growth plan. Ours doesn't write them.
+Averi, because it also chooses topics and publishes the articles. Blaze writes blog posts too, starting with its Growth plan. Claritia doesn't write them.
 
 ### Do I need an AI writer at all?
 
-Maybe not. If you're after help with something else, like planning or design, have a look at our list of [AI marketing tools](/blog/ai-marketing-tools), sorted by job.
+You may not. If the thing slowing you down is planning, design or scheduling, a different kind of tool will help more. Our list of [AI marketing tools](/blog/ai-marketing-tools) is sorted by job.

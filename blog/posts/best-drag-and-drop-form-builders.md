@@ -4,110 +4,32 @@ description: Compare the 8 best drag and drop form builder tools for 2027. See h
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
-A drag and drop form builder lets you make an online form by placing fields on a page, with no code and no developer. Jotform is the first one to try for its templates, Fillout has a large free plan, and WPForms fits a WordPress site. If you would rather not place fields at all, Claritia drafts the form from a sentence.
+Most drag and drop form builders make a great first impression. You pull a few fields onto a page, the form looks tidy, and you're done before your coffee gets cold. The trouble usually starts later, when the form has grown to 15 questions and someone asks you to add one in the middle.
 
-All of these editors feel easy with three fields on the page. The differences show up around question ten, when you need to move a page, read an old rule or hand the form to a colleague.
+That's why it's hard to choose from a product tour. Every editor handles a contact form well. They're much less alike once you have several pages, rules that hide questions, a signature, and a colleague who needs to change something while you're on vacation.
 
-This guide explains how to test an editor, then compares eight of them by how they work, what the free plan allows and what the paid plans cost.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form by describing it in one sentence, then change any question by hand or by asking.
-
-## Key takeaways
-
-- The editors differ in what you can drag, how you set logic, and how easy a long form is to manage.
-- Most free plans let you try the full editor. The limits are on the number of forms, monthly answers and certain fields.
-- Signatures and payments are the fields most likely to need a paid plan, so check those first.
-- Top picks: [Claritia](/), [Jotform](https://www.jotform.com/), [Fillout](https://www.fillout.com/), [WPForms](https://wpforms.com/), [Zoho Forms](https://www.zoho.com/forms/), [Formstack](https://www.formstack.com/), [Cognito Forms](https://www.cognitoforms.com/) and [Google Forms](https://www.google.com/forms/about/).
-- [Claritia](/) suits you if describing a form sounds easier than dragging fields, and each answer should start a follow-up email.
-
-Prices come from each company's own pricing page, read on December 22, 2026, or December 29 for Claritia. The Zoho Forms prices are older, from November 2026.
+This guide looks at eight form builders with that longer form in mind. We compare how you build in each one, what you can do for free, and which plan you'd need for payments and signatures. Jotform is the one to open first if you want a template for nearly everything, Fillout gives you the most room at no cost, and WPForms is the natural fit for a WordPress site.
 
 ## What is a drag and drop form builder?
 
-A drag and drop form builder is a visual editor for online forms. You drag fields such as name, email, dropdown or file upload from a list onto the form, then set up each one in a side panel. What you see while building is close to the finished form.
+It's a visual editor for online forms. There's a list of fields on one side, such as name, email, dropdown and file upload, and you drag the ones you want onto the form. Clicking a field opens its settings, where you change the label, add help text or make it required. What you see while you work is close to what your visitors will see.
 
-Most of these editors share the same parts:
+Nearly all of them come with templates, a preview, and a way to set conditional logic, which means a question only appears when an earlier answer calls for it.
 
-- A list of basic and advanced fields
-- Questions and pages you reorder by dragging
-- A settings panel for each field, with its label, help text and checks, and whether it's required
-- A visual way to set conditional logic, which shows a question only when an earlier answer calls for it
-- A live preview, and templates to start from
+There are two other kinds of editor, in case dragging doesn't sound like you. In a document-style builder such as [Tally](https://tally.so/), you type the form like a note. With an [AI form builder](/blog/best-ai-form-builder), you describe what you want and correct the draft. Several of the tools below offer both ways of working. If you'd rather compare features and prices more broadly, start with our list of the [best form builders](/blog/best-form-builder).
 
-This article concentrates on the editors. For a wider look at features and prices, read our comparison of the [best form builders](/blog/best-form-builder).
+## What to look for in a drag and drop editor
 
-## How to choose a drag and drop form builder
+- **Can you find your way around a long form?** Look for an outline that shows all the pages and questions at once. You'll be glad of it next year, when you need to change one line and can't remember where it is.
+- **Can you read the logic later?** Setting a rule is easy, but understanding someone else's rule isn't. Good editors mark the question that has one and let you test it in the preview.
+- **Are your must-have fields on the plan you'd buy?** The field list often shows everything, including fields that stay locked until you upgrade. Payments and signatures are the usual ones.
+- **Does it work on a phone?** Fill in the form on your own phone, and watch for tiny date pickers and long dropdowns that should have been three buttons.
+- **What does the free plan stop at?** It's usually the number of forms, answers a month or logins. Compare that with your busiest month, since an average month will always look fine.
 
-Build something close to your real form before you decide. A test with three fields hides every problem you will meet later.
-
-Here is a form you can borrow. The details are illustrative. A small summer camp for children expects 180 sign-ups, nearly all in April, and its form has about 15 questions on two pages:
-
-- **Page 1, the child:** name, age, week, T-shirt size, allergies, medicine, and whether they can swim.
-- **Page 2, the parent:** name, email, phone, a second contact, who can pick up, a signed permission, a photo of the health card, and the deposit.
-
-A parent, Elena, starts with the first page. The last question below appears only because she answered "Yes" to the one before it:
-
-:::form
-title: Tell us about your camper
-text: Page 1 of 2
-Child's name | Mateo
-Age | 8
-Which week? | *July 12* / July 19 / July 26
-Any medicine at camp? | *Yes* / No
-Which medicine, and how much? | Inhaler, one puff before sports
-button: Next: about you
-pop: flow | Shown after a "Yes" | Other parents skip this question
-:::
-
-The form tests an editor thoroughly, because it has a rule, a file, a signature and a payment. It also collects health details about children, so ask only for what your staff need, limit who can open the answers, and keep those details out of automatic emails.
-
-Build it in the two editors you like most and compare them on six points.
-
-### 1. See if you can still find a question on a long form
-
-Check how the editor behaves once the form is long. Someone at the camp will add a week or change a T-shirt size every year, and that edit should take seconds.
-
-A good editor gives you an outline of the whole form, similar to this:
-
-:::board
-title: Camp sign-up form, outline
-columns: Question | Field | Setting
-group: Page 1: the child
-Which week? | Choice | Required
-Any medicine at camp? | Yes or no | Required
-Which medicine, and how much? | Short text | #Has a rule
-group: Page 2: the parent
-Signed permission | Signature | Required
-Deposit | Payment | Required
-pop: list | Both pages in one view | You find any question without scrolling
-:::
-
-While you build, also move a question to another page, copy one you have already set up, and undo a mistake.
-
-### 2. Make sure you can read the logic later
-
-Setting a rule is easy. Working out what it does six months later, with a parent on the phone, is harder.
-
-Test it with this rule: "If the child takes medicine, ask for the name and the dose." Then check that the editor marks the question as having a rule, that you can test it without sending a real answer, and that a rule can skip a page as well as a question.
-
-:::compare
-left: A rule that is hard to maintain
-right: A rule that is easy to maintain
-Hidden three clicks deep in a menu | Marked on the question itself
-Named "Condition 4" | Written as a sentence
-Tested on a real parent | Tested in the preview
-:::
-
-The second kind matters most when somebody else takes over the form.
-
-### 3. Check that your must-have fields are on the plan you'd buy
-
-A field list often shows everything, including fields you can't use until you pay. Payments, file uploads, signatures, calculations and booking calendars are the usual ones.
-
-Write down the two or three you can't do without and look each one up on the pricing page. The starting plan varies more than you might expect:
+The third question catches the most people out. Here's where four common fields start on three of the tools in this guide:
 
 | Field | Fillout | WPForms | Claritia |
 |---|---|---|---|
@@ -116,77 +38,40 @@ Write down the two or three you can't do without and look each one up on the pri
 | Payments | Free | Pro | Growth |
 | Signatures | Starter | Pro | Growth |
 
-The camp needs a signature, so none of these three would cover its form without paying.
-
-### 4. Fill in the form on your own phone
-
-Many people will answer on a phone, often while doing something else. Send yourself the link and look for these problems:
-
-- Text you have to zoom in to read
-- A date picker that is hard to tap
-- A long dropdown where three buttons would do
-- A submit button hidden below the keyboard
-
-***Pro tip:** Ask someone who hasn't seen the form to fill it in on their phone while you watch. Rewrite any question where they stop to think about what it means.*
-
-### 5. Try putting it on a real page
-
-Test the form on your own website before you commit. Most tools give you a link to share, a code snippet for a page, or a plugin for your site builder.
-
-Use a hidden page for the test. You will see within minutes whether the form fits the width and colors of the site.
-
-### 6. Compare what the free plan stops at
-
-Free plans are generous with the editor and careful with volume. Check how many forms you can have, how many answers you can collect each month, how many people can log in, and whether the tool's badge shows on the form.
-
-Compare the monthly limit with your busiest month. For the camp, that is 180 sign-ups in April:
-
-:::board
-title: Can a free plan hold 180 sign-ups in April?
-columns: Free plan | Answers a month | Fits April?
-Jotform Starter | 100 | -No, 80 too many
-Cognito Forms Individual | 100 | -No, 80 too many
-Zoho Forms | 500 | +Yes
-Fillout | 1,000 | +Yes
-pop: cal | Check the busiest month | The camp is quiet for the other eleven
-:::
-
-If dragging fields doesn't appeal to you, there are two other kinds of editor. In a document-style builder such as [Tally](https://tally.so/), you type the form like a note, and [AI form builders](/blog/best-ai-form-builder) draft it from a sentence.
-
-You can also start from a camp form that already has its questions:
-
-:::banner photo
-title: Start from a finished camp sign-up form
-text: It signs campers up by the week and takes a deposit. You can change any question.
-button: Open the summer camp form
-link: /templates/education-summer-camp
-show: hands-in-the-air
-:::
-
 ## The 8 best drag and drop form builders in 2027
 
-The last column shows how you spend your time in each editor:
+The second column describes what building feels like, which is the part a price list can't tell you:
 
-| Tool | Best for | Free plan | Paid from | Editor style |
+| Tool | How you build | Best for | Free plan | Paid from |
 |---|---|---|---|---|
-| [Claritia](/) | Forms that start follow-up | 100 submissions a month | $47 a month, billed yearly | Describe it to Claritia, then edit by hand or by asking |
-| [Jotform](https://www.jotform.com/) | A template for every need | 5 forms, 100 submissions a month | $34 a month, billed yearly | Drag and drop with widgets |
-| [Fillout](https://www.fillout.com/) | A big free allowance | 1,000 responses a month | $15 a month, billed yearly | Drag and drop or AI |
-| [WPForms](https://wpforms.com/) | WordPress sites | WPForms Lite | $99 a year, or $49.50 for the first | Drag and drop inside WordPress |
-| [Zoho Forms](https://www.zoho.com/forms/) | High answer volume | 3 forms, 500 submissions a month | $10 a month, billed yearly | No-code drag and drop |
-| [Formstack](https://www.formstack.com/) | Larger teams with documents | No, free trial | $83 a month, billed yearly | No-code drag and drop |
-| [Cognito Forms](https://www.cognitoforms.com/) | Forms with math | 100 entries a month | $19 a month, billed yearly | Drag and drop with calculations |
-| [Google Forms](https://www.google.com/forms/about/) | Quick internal forms | Free with a Google account | Comes with Google Workspace | Simple drag to reorder |
+| [Claritia](#1-claritia) | Describe the form, then edit by hand or by asking | Forms that start follow-up emails | 100 submissions a month | $47 a month, billed yearly |
+| [Jotform](#2-jotform) | Drag and drop, with widgets | A template for almost anything | 5 forms, 100 submissions a month | $34 a month, billed yearly |
+| [Fillout](#3-fillout) | Drag and drop, or AI | Teams on a small budget | 1,000 responses a month | $15 a month, billed yearly |
+| [WPForms](#4-wpforms) | Drag and drop inside WordPress | WordPress sites | WPForms Lite | $99 a year, or $49.50 for the first |
+| [Zoho Forms](#5-zoho-forms) | Drag and drop | A large number of answers | 3 forms, 500 submissions a month | $10 a month, billed yearly |
+| [Formstack](#6-formstack) | Drag and drop | Bigger organizations with paperwork | No, free trial | $83 a month, billed yearly |
+| [Cognito Forms](#7-cognito-forms) | Drag and drop, with calculations | Order forms and totals | 100 entries a month | $19 a month, billed yearly |
+| [Google Forms](#8-google-forms) | Add questions and drag to reorder | Quick internal forms | Free with a Google account | $7 a user a month with Workspace |
+
+We took these prices from the companies' pricing pages on December 22, 2026. Claritia's and Zoho's were read on December 29.
 
 ## 1. Claritia
 
-[Claritia](/) is an agentic marketing platform with an AI form builder inside. We make it, so weigh this review accordingly. It suits you if you already know what to ask and would rather say it than build it field by field.
-
-You might type "a sign-up form for a kids' summer camp, with allergies, pickup contacts and a permission box", and Claritia writes the questions and pages. You then change any question by hand, ask Claritia to add or fix one, or start from one of 1,000 templates instead.
-
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Claritia also drafts the emails that follow a form, and you approve them before anything is sent. Elena could receive a packing list without anyone in the camp office having to remember it:
+- **Best for:** people who'd rather describe a form than place every field
+- **Pricing:** Free plan; paid plans at $59, $199 and $499/month; 14 days of Pro to try first
+- **What stands out:** you start with a finished draft and change it, so there's no blank page
+
+[Claritia](/) is an AI marketing platform that covers forms, email, social posts and campaigns. Its form builder works the other way round from most of this list. You type something like "a sign-up form for a kids' summer camp, with allergies, pickup contacts and a permission box," and it writes the questions and splits them into pages.
+
+After that, it's an ordinary editor. You can change any question by hand, or ask Claritia to add or fix one for you. There are 36 field types, and multi-page forms, show-if rules and calculations are available on every plan. If you'd like to see what's possible first, you can look through 1,000 [form templates](/templates) without an account.
+
+Putting the form on your site is one copy and paste. The Share panel gives you a link, a short piece of code, and five ways to show the form:
+
+![Claritia's Share panel with a form link, a short embed code and five ways to show the form](/assets/blog/ui/ui-forms-share.webp)
+
+What the other editors here don't focus on is the emails that come after. Claritia drafts those too, and once you've approved them, they go out whenever someone submits. For a summer camp, that could be a packing list:
 
 :::email
 from: Your summer camp
@@ -197,51 +82,45 @@ button: See the full packing list
 pop: shield | No health details here | Those stay with the camp office
 :::
 
-Email campaigns and social posts are on the same plan, and each lead can go to your CRM on a paid one.
+### Claritia pros and cons
 
-### Key features
+Claritia is a good match if you know what you need to ask but don't enjoy building forms, and if each answer should lead to an email. You can also run your newsletters and social posts from the same subscription, which helps to justify the price.
 
-- **Claritia's AI form builder:** it turns a sentence into a form, and adds or fixes questions when you ask.
-- **36 field types:** file uploads are included on every plan.
-- **Pages and logic:** multi-page forms, show-if rules, page skips and calculations are on every plan.
-- **1,000 templates and 108 styles:** you can browse the [form templates](/templates) without an account.
+If you like arranging every field yourself, a classic editor such as Jotform will feel more natural. Fillout is also far cheaper if the form is all you're after.
 
-Putting the form on a website takes one copy and paste. This is the Share panel, with the link, the code and five ways to show the form:
+**Where Claritia shines:**
+- **The first version is quick**: Correcting a draft takes less time than building from an empty form, especially when there are 15 questions.
+- **The important fields aren't all behind a paywall**: File uploads, logic and calculations are included on Free, so you can build most of a real form before paying.
+- **Everyone can help**: Unlimited teammates come with each paid plan, where Cognito Forms and Zoho Forms start with a single user.
 
-![Claritia's Share panel with a form link, a short embed code and five ways to show the form](/assets/blog/ui/ui-forms-share.webp)
+**What could be improved:**
+- **Payments and signatures need Growth**: They're in the 14-day trial, but the Free plan you move to afterwards doesn't have them.
+- **Fewer connected apps**: It's a newer product, and Zapier and Make apps aren't listed yet.
+- **No appointment booking**: If people need to pick a time slot, you'll have to add a scheduling tool.
 
-### Pros
+### Claritia pricing
 
-- **A fast first draft:** you edit a complete form instead of filling a blank page.
-- **Logic without an upgrade:** rules and calculations also work in the trial.
-- **The whole team can join:** teammates are free and unlimited on paid plans.
+You pay by how many emails you send, and [each plan](/pricing) comes with a monthly number of form submissions:
 
-### Cons
+- **Free**: $0 for one person. Unlimited forms with a Claritia badge, 100 submissions, 500 emails and 100 AI credits.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, plus e-signatures, Stripe payments, HubSpot and other CRMs.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 50,000 emails, and follow-ups sent from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. No submission limit, 200,000 emails, Salesforce and forms on your own domain.
+- **Enterprise**: custom volume with a named account manager.
 
-- **A different way to build:** describing the form is the quickest path. If you want to place every field yourself, compare it with a classic editor such as Jotform.
-- **A newer tool:** the app marketplace is smaller, and Zapier and Make apps aren't listed yet.
-- **No meeting booking:** you would pair it with a scheduling tool.
-
-### Pricing
-
-You can try Pro for 14 days without a card. After that, the plan you need depends on how many emails you send.
-
-- **Free trial:** $0, with 1,000 emails, 250 form submissions and 100 AI credits.
-- **Free:** $0 for one person. It includes 500 emails, 100 submissions and 100 AI credits a month, with unlimited forms and a Claritia badge on them.
-- **Growth:** $59 a month, or $47 billed yearly. It includes 10,000 emails, 2,500 submissions and 2,000 AI credits a month, plus e-signatures, Stripe payments, HubSpot and other CRMs.
-- **Pro:** $199 a month, or $159 billed yearly. It raises the limits to 50,000 emails, 10,000 submissions and 7,500 AI credits, and adds follow-ups from your own domain.
-- **Scale:** $499 a month, or $399 billed yearly. It has 200,000 emails, 20,000 AI credits and unlimited submissions, plus Salesforce and your own domain for forms.
-- **Enterprise:** custom volume and a named account manager.
-
-On Growth, 10,000 extra emails cost $15 a month. The camp could build both pages in the trial, and it would need Growth for the signed permission and the deposit.
+The trial needs no card and has room for 250 submissions. Another 10,000 emails cost $15 a month on Growth.
 
 ## 2. Jotform
 
-[Jotform](https://www.jotform.com/) is a classic drag and drop form builder with more than 20,000 templates. Choose it if you like a head start, because a common form such as a camp sign-up is likely to exist already.
+[![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-You drag fields and widgets onto the form, then change the colors and layout. Widgets are small add-ons for jobs a normal field can't do.
+- **Best for:** one person who looks after many different forms
+- **Pricing:** Free plan; Bronze $34/month; Silver $39/month; Gold $99/month (billed yearly)
+- **What stands out:** more than 20,000 templates to start from
 
-A template still needs editing. Go through it question by question before you change the design, as in this example:
+[Jotform](https://www.jotform.com/) is probably what most people picture when they think of a drag and drop form builder. You pull fields and widgets onto the form, then adjust the colors and layout. Widgets are small add-ons for things a normal field can't do, and there are a lot of them.
+
+The template library is the biggest reason to choose it. Whatever you're making, somebody has likely made one like it, so you're editing from the start. Do read a template properly before you style it, though. They tend to ask for more than you need, and they can't know the questions that are particular to you:
 
 :::board
 title: Editing a camp template
@@ -253,29 +132,26 @@ Medicine at camp | ~Add | It wasn't in the template
 pop: pen | Questions first, colors later | Every extra question slows parents down
 :::
 
-Jotform also handles recurring payments, prefilled fields, translations, signatures and PDFs made from submissions, and it has related tools for tables, approvals and reports.
+Jotform also does a lot beyond the form. It takes recurring payments, collects signatures, makes PDFs from submissions, and has related tools for tables, approvals and reports. Conditional logic is free, and a question can repeat something the person wrote earlier.
 
-[![Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
+### Jotform pros and cons
 
-### Key features
+Jotform is a strong choice for an office manager or an administrator who makes a new form every few weeks and wants a head start each time. The breadth is hard to match, and you're unlikely to hit a job it can't do.
 
-- **Conditional logic and answer piping:** rules are free, and a question can reuse an earlier answer.
-- **150+ integrations:** they include CRMs and spreadsheets.
-- **Embed code:** you paste it into your site builder.
+It isn't a good fit if several of you edit forms, because every plan below Enterprise is for one user. Fillout has unlimited logins on its free plan, and Cognito Forms gives you five for $49.
 
-### Pros
+**Where Jotform shines:**
+- **You rarely start from nothing**: With this many templates, even an unusual form probably has a starting point.
+- **Widgets fill the gaps**: They add field types that simpler editors don't have, so you can keep everything in one form.
+- **Answers go where you need them**: It lists 150+ integrations, including CRMs and spreadsheets.
 
-- **A huge template library:** you rarely start from nothing.
-- **Widgets for unusual needs:** they add many field types beyond the basics.
+**What could be improved:**
+- **The free plan is small**: You get 5 forms, 100 submissions and 10 payments a month, with Jotform branding on the form.
+- **Payments have their own limit**: Bronze stops at 100 a month, whatever your submission count is. If you collect deposits in one busy month, check this number first.
 
-### Cons
+### Jotform pricing
 
-- **A small free plan:** it stops at 5 forms, 100 submissions and 10 payments a month, and shows Jotform branding.
-- **One user below Enterprise:** only one person at the camp could edit the forms.
-
-### Pricing
-
-Prices are billed yearly, and each limit is per month except the number of forms:
+The number of forms is a total, and the other limits are monthly. Prices are for yearly billing:
 
 | Plan | Price a month | Forms | Submissions | Payments |
 |---|---|---|---|---|
@@ -284,52 +160,59 @@ Prices are billed yearly, and each limit is per month except the number of forms
 | Silver | $39 | 50 | 2,500 | 250 |
 | Gold | $99 | 100 | 10,000 | 1,000 |
 
-Payments have their own limit. Bronze stops at 100 a month and the camp expects 180 deposits in April, so it would need Silver.
-
 ## 3. Fillout
-
-[Fillout](https://www.fillout.com/) is an online form builder that doesn't charge for seats. It fits offices where several people look after forms: at the camp, the director, the activities lead and the nurse could each manage their own.
-
-The free plan covers 1,000 responses a month, which is ten times what Jotform and Cognito Forms allow for free. You can drag fields into place or describe the form and let the AI make the first version.
 
 [![Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-Logic, payments, calculations and PDFs are free too. Signatures, login forms and redirects start on Starter, and a custom domain needs Business. Scheduling forms can sync with Google Calendar or Outlook.
+- **Best for:** small offices where several people build and edit forms
+- **Pricing:** Free plan; Starter $15, Pro $40 and Business $75 a month, billed yearly
+- **What stands out:** unlimited forms and logins, even at $0
 
-### Key features
+[Fillout](https://www.fillout.com/) is an online form builder where you can drag fields into place or let the AI make a first version from your description. It never charges by the seat, so the person who runs events and the person who handles complaints can each look after their own forms.
 
-- **Unlimited seats and forms:** on every plan.
-- **Login forms:** people can come back and edit what they sent.
-- **Embedding:** you can add a form to your site on the free plan.
+The free plan is big enough to be your only plan for a while. You get 1,000 responses a month, which is ten times what Jotform and Cognito Forms allow, and that includes logic, payments, calculations, PDFs and embedding the form on your website. Scheduling forms can sync with Google Calendar or Outlook as well.
 
-### Pros
+Upgrades are mostly about polish and a few specific fields. Signatures, redirects and login forms begin on Starter. Login forms are worth knowing about, because they let people come back later and edit what they sent. To see how far people got before giving up, you need Business.
 
-- **A large free allowance:** a busy month is unlikely to stop your form.
-- **No charge for colleagues:** the bill stays the same as the team grows.
+### Fillout pros and cons
 
-### Cons
+If you don't know which tool to try and you don't use WordPress, try this one. You can build your real form, share it with colleagues and collect live answers before you decide whether to pay.
 
-- **Branding on lower plans:** free forms show a Fillout badge, and Starter shows lighter branding.
-- **Partial submissions cost more:** they start on Business.
+Template lovers may miss Jotform's library, though. And if your form has repeating items, such as three children on one sign-up, Cognito Forms is built for that.
 
-### Pricing
+**Where Fillout shines:**
+- **A busy month won't close the form**: Past the limit, it keeps collecting, and the count resets on the 1st. You can upgrade at your own pace.
+- **The team doesn't change the price**: Ten people pay the same as one, which is rare among the tools here.
+- **Payments work before you upgrade**: With WPForms, you'd need the Pro license for that, or you'd pay a fee on each payment in the free version.
 
-- **Free:** 1,000 responses a month.
-- **Starter:** $15 a month billed yearly, or $19 monthly, for 2,000 responses.
-- **Pro:** $40 a month billed yearly, or $49 monthly, for 5,000 responses.
-- **Business:** $75 a month billed yearly, or $89 monthly, for unlimited responses.
+**What could be improved:**
+- **Branding hangs around**: Free forms have a Fillout badge, and Starter keeps a lighter one. It goes away on Pro.
+- **Unfinished answers are expensive to see**: Partial submissions start at $75 a month, on Business.
+
+### Fillout pricing
+
+Yearly billing saves about 20%:
+
+- **Free**: $0, for 1,000 responses a month.
+- **Starter**: $15/month billed yearly, or $19 month to month. 2,000 responses, signatures and login forms.
+- **Pro**: $40/month billed yearly, or $49 month to month. 5,000 responses and your own branding only.
+- **Business**: $75/month billed yearly, or $89 month to month. Unlimited responses, partial submissions and a custom domain.
 
 ## 4. WPForms
 
-[WPForms](https://wpforms.com/) is a form plugin for WordPress. Its drag and drop editor sits in the WordPress dashboard next to your pages and posts, and the entries are stored there too, so there is no second login.
-
-You can start from a template or let its AI write a draft. Every paid license has unlimited forms, submissions and users, along with conditional logic, multi-page forms and file uploads.
-
 [![WPForms homepage](/assets/blog/tools/wpforms.webp)](https://wpforms.com/)
 
-Payments, calculations, signatures and saved progress start on Pro. HubSpot and Salesforce need Elite.
+- **Best for:** anyone who already manages a WordPress site
+- **Pricing:** Basic $99/year; Plus $199/year; Pro $399/year; Elite $599/year, with 50% off the first year
+- **What stands out:** no limits on forms, submissions or users with any license
 
-Budget for the second year before you buy. The first-year price is a sale, and renewals are at full price:
+[WPForms](https://wpforms.com/) is a plugin, so the editor lives in your WordPress dashboard beside your pages and posts. Entries are stored there too, and there's no second login to remember. You drag fields onto the form, start from a template, or have its AI write a draft.
+
+Because you pay for a license and not for volume, a busy season doesn't cost you anything extra. Every paid license includes conditional logic, file uploads and forms with several pages. That's a different deal from the hosted tools here, where more answers eventually mean a bigger plan.
+
+The higher licenses unlock features one group at a time. Plus connects to email tools such as Mailchimp, Klaviyo and Brevo. Pro adds payments, calculations, signatures and saved progress. HubSpot and Salesforce only come with Elite.
+
+Before you buy, look at the second year. The price on the page is a first-year sale, and it renews at the full amount:
 
 :::chart
 title: What a WPForms license costs a year
@@ -340,50 +223,44 @@ Pro: 199.50 | 399
 Elite: 299.50 | 599
 :::
 
-For other plugins, see our comparison of [WordPress form builders](/blog/best-wordpress-form-builder).
+### WPForms pros and cons
 
-### Key features
+If your website runs on WordPress and you look after it yourself, WPForms keeps everything in a place you already know. The yearly price for Basic is lower than almost any hosted tool.
 
-- **WPForms AI:** it drafts forms you can then edit.
-- **Email marketing links:** Mailchimp, Klaviyo and Brevo start on Plus.
+If your site is on another platform, you can't use it at all. And if you only need a signature or a payment on one form, Fillout covers both for $180 a year without a plugin. Our comparison of [WordPress form builders](/blog/best-wordpress-form-builder) has more options that work inside the dashboard.
 
-### Pros
+**Where WPForms shines:**
+- **Nothing is counted**: You can collect ten answers or ten thousand on the same license.
+- **There's a free version to practice on**: WPForms Lite lets you get a feel for the editor before you pay.
+- **You can back out**: Paid licenses have a 14-day money-back guarantee.
 
-- **No limits on answers:** a busy season costs nothing extra.
-- **A free version:** WPForms Lite lets you try the editor.
+**What could be improved:**
+- **The price doubles after a year**: Pro goes from $199.50 to $399, so budget for the second figure.
+- **Payments cost extra on Lite**: The free version took 3% of each payment when we read about it in November 2026.
+- **CRM connections are at the top**: Sending leads to HubSpot takes the $599 license.
 
-### Cons
+### WPForms pricing
 
-- **WordPress only:** it won't work with other site builders.
-- **The price doubles:** the second year costs twice the first.
-- **A fee in the free version:** Lite took 3% of each payment when we read about it in November 2026.
+All four are yearly licenses, shown at the regular price with the first-year sale after it:
 
-### Pricing
+- **Basic**: $99, or $49.50 for the first year. 1 site.
+- **Plus**: $199, or $99.50 for the first year. 3 sites and email marketing tools.
+- **Pro**: $399, or $199.50 for the first year. 5 sites, payments, signatures and calculations.
+- **Elite**: $599, or $299.50 for the first year. Unlimited sites, HubSpot and Salesforce.
 
-- **Basic:** $49.50 for the first year, then $99, for 1 site.
-- **Plus:** $99.50 for the first year, then $199, for 3 sites.
-- **Pro:** $199.50 for the first year, then $399, for 5 sites.
-- **Elite:** $299.50 for the first year, then $599, for unlimited sites.
-
-The camp would need Pro, because both the signature and the deposit start there.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to compare a described form with a dragged one, using your own questions.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see whether describing a form suits you better than dragging one together.
 
 ## 5. Zoho Forms
 
-[Zoho Forms](https://www.zoho.com/forms/) is a drag and drop form builder that belongs to Zoho's set of business apps. Consider it if you collect a large number of answers or already use other Zoho apps. Basic costs $10 a month and accepts 10,000 submissions, five times as many as Fillout Starter at $15.
-
-The editor has templates, conditional logic, subforms and payments. The features around the form are where it stands out:
-
-- Approvals with several levels, for requests someone has to sign off
-- Paper forms turned into online ones from a PDF or a photo
-- Business cards or IDs read to fill in fields
-- A mobile app that collects entries offline
-- Data that flows into Zoho CRM
-
 [![Zoho Forms homepage](/assets/blog/tools/zoho-forms.webp)](https://www.zoho.com/forms/)
 
-The last two device features help on arrival day, when parents are waiting and the phone signal is weak:
+- **Best for:** teams that collect thousands of answers a month
+- **Pricing:** Free plan; Basic $10/month; Standard $25/month; Professional $50/month; Premium $90/month (billed yearly)
+- **What stands out:** a mobile app that collects entries without a signal
+
+[Zoho Forms](https://www.zoho.com/forms/) belongs to Zoho's large set of business apps. The editor has what you'd expect, including templates, conditional logic and payments, and it also has subforms, which are small forms that sit inside a bigger one.
+
+It's at its best when forms are part of a working day away from a desk. The mobile app collects entries offline, so staff can check people in at a field or a loading dock and let the entries go through later. The app can also read a business card or an ID and fill in the fields. Ask whoever is holding the phone to check the scan before saving:
 
 :::steps
 title: Check-in at the camp gate
@@ -393,27 +270,26 @@ search | They photograph the parent's ID | Fields fill in for checking
 save | The entry is kept | Collected offline
 :::
 
-Have a staff member confirm each scanned field before saving it.
+Back at the office, entries can pass through several levels of approval and end up as records in Zoho CRM. It can build a form from a prompt, a PDF or a photo too, so an old paper form doesn't have to be retyped.
 
-### Key features
+### Zoho Forms pros and cons
 
-- **Form from a prompt:** the AI can write the first version.
-- **Field types and subforms:** a form can hold smaller forms inside it.
-- **Zoho CRM link:** answers arrive as records your team can use.
+The numbers make a good case for Zoho Forms. Basic accepts 10,000 submissions a month for $10, while Fillout Starter takes 2,000 for $15. If you're running registrations, inspections or feedback at that scale, it's the best value here.
 
-### Pros
+It makes less sense for one or two simple forms, particularly if you don't use anything else from Zoho. You'd be learning a business suite's way of doing things for a contact page that Google Forms or Fillout could handle.
 
-- **A low entry price:** few hosted tools take this many answers for $10.
-- **Room to grow:** higher plans add users and submissions.
+**Where Zoho Forms shines:**
+- **Very high limits**: Even the free plan's 500 submissions beat Jotform, Cognito Forms and Claritia.
+- **It works in the field**: Offline collection and card scanning are uncommon in this list, and very handy if your team is on the move.
+- **Forms can wait for a sign-off**: Leave requests and purchase orders can go through more than one approver.
 
-### Cons
+**What could be improved:**
+- **You need Standard to work together**: Both the free plan and Basic are for one user, so a second person takes you from $10 to $25.
+- **Three free forms isn't many**: It's enough to learn the editor and not much else.
 
-- **A small free plan:** it allows one user and three forms.
-- **Basic is also for one user:** a team needs Standard.
+### Zoho Forms pricing
 
-### Pricing
-
-Prices were read in November 2026 and are billed yearly. The submission limits were read on December 26.
+The prices were read in November 2026 and assume yearly billing. We read the submission limits on December 26:
 
 | Plan | Price a month | Users | Submissions a month |
 |---|---|---|---|
@@ -425,7 +301,15 @@ Prices were read in November 2026 and are billed yearly. The submission limits w
 
 ## 6. Formstack
 
-[Formstack](https://www.formstack.com/) is a form builder for larger teams that need forms, documents and signatures in one place. Its purpose is to replace a whole paper process:
+[![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
+
+- **Best for:** larger organizations replacing a paper process
+- **Pricing:** Forms from $83/month; Suite from $250/month (billed yearly); custom Salesforce and Enterprise plans
+- **What stands out:** a form can turn into a finished document and then a signed one
+
+[Formstack](https://www.formstack.com/) combines a form builder with tools for documents and e-signatures. The editor is drag and drop with conditional logic, and you don't need your IT department to use it. It also has AI form creation, prefilled links, branded themes and approvals by a group.
+
+The builder is only half of what you're paying for. In the Suite plan, the answers from a form fill in a contract, and the contract goes to the client for a signature. If your team still prints, signs and scans, that's a lot of steps gone:
 
 :::steps
 title: A paper contract process in Formstack Suite
@@ -434,86 +318,95 @@ page | A document is created | With the answers in place
 pen | The client signs it | Online
 :::
 
-The builder is drag and drop with conditional logic, and you don't need help from IT. It also offers AI form creation, prefilled links, branded themes, group approvals and connections to CRMs.
+There's also a separate version for companies that run on Salesforce, where the forms and documents are built inside it.
 
-[![Formstack homepage](/assets/blog/tools/formstack.webp)](https://www.formstack.com/)
+### Formstack pros and cons
 
-Documents and e-signatures come with the Suite plan. For the camp, that means $250 a month to add one signature, so a lighter tool makes more sense.
+Formstack is worth a look if you're a hospital, a university or any organization where a form is the first page of a file. Having the document and the signature under one contract is simpler than connecting three products.
 
-### Key features
+A small business would pay a lot for things it won't touch. Documents and signatures cost $250 a month here, while Cognito Forms adds e-signatures for $19 and Fillout for $15.
 
-- **Documents and unlimited e-signatures:** on Suite.
-- **300+ integrations:** on Forms and Suite.
-- **Salesforce forms:** a separate plan runs inside Salesforce.
+**Where Formstack shines:**
+- **It finishes the paperwork**: Suite includes unlimited e-signatures and 250 document deliveries a month.
+- **Plenty of connections**: Both main plans list more than 300 integrations.
+- **The trial is low risk**: You can test the editor without entering a card.
 
-### Pros
+**What could be improved:**
+- **No free plan**: When the trial ends, the cheapest option is $83 a month.
+- **Forms is limited for the price**: It covers one builder user and 25 forms, with 1,000 submissions for each form.
+- **HIPAA costs extra**: It's sold as an add-on, and the page doesn't show the price.
 
-- **Built for bigger teams:** one contract covers forms, documents and signatures.
-- **A trial without a card:** you can test the editor first.
+### Formstack pricing
 
-### Cons
+Paying yearly saves two months, and these are the yearly rates:
 
-- **No free plan:** once the trial ends, you pay.
-- **Tight limits on Forms:** one builder user, 25 forms and 1,000 submissions per form.
-
-### Pricing
-
-- **Forms:** from $83 a month, billed yearly.
-- **Suite:** from $250 a month, billed yearly, for 3 builder users and 100 forms.
-- **Salesforce and Enterprise:** custom pricing.
+- **Forms**: from $83/month. 1 builder user, 25 forms and 2 GB of storage.
+- **Suite**: from $250/month. 3 builder users, 100 forms, documents and signatures.
+- **Salesforce**: custom pricing.
+- **Enterprise**: custom pricing, with single sign-on, API access and unlimited users.
 
 ## 7. Cognito Forms
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that is strong at math. Repeating sections and tables make it a good match for quotes, orders and any form with a total.
+[![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-The camp needs exactly that. Elena is signing up three children, and she shouldn't have to fill in the form three times. She adds a section for each child, and the deposit of $75 a child adds up as she goes:
+- **Best for:** registrations and order forms where the total has to be right
+- **Pricing:** Free plan; Pro $19/month; Team $49/month; Business $99/month; Enterprise $149/month (billed yearly)
+- **What stands out:** sections that repeat as many times as the customer needs
+
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with a talent for math. You can add calculations for prices, totals and dates, and use tables or repeating sections for lists of people or items.
+
+Repeating sections are easiest to explain with an example. When a parent signs up three children for camp, most forms make them start again for each child. Here, they click to add another, fill in the same few questions, and the deposit adds up as they go:
 
 :::board
-title: Elena's sign-up, one form
+title: One family, one form
 columns: Child | Week | Deposit
 Mateo, 8 | July 12 | $75
 Lucia, 10 | July 12 | $75
 Nico, 6 | July 19 | $75
 Total to pay | 3 places | #$225
-pop: grid | 3 children × $75 | She sees the total before paying
+pop: grid | 3 children × $75 | The parent sees the total before paying
 :::
 
-Even the free plan takes payments, through Square, Stripe, PayPal or its own Cognito Pay.
+Payments are available on every plan, the free one included, through Square, Stripe, PayPal or Cognito Pay. From the Team plan, entries can also move through approval steps, and one form can look up data collected by another.
 
-[![Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
+### Cognito Forms pros and cons
 
-The work can continue after each entry. Approval workflows and lookups from your other forms start on Team. HIPAA features are on Enterprise only. For a three-question contact form, a simpler editor is quicker.
+This is the one to pick for group registrations, quotes and wholesale orders. A total that works itself out saves you from checking sums by hand and from awkward emails about an extra $75.
 
-### Key features
+For a three-question contact form, the builder feels heavier than it needs to, and Google Forms or Fillout will get you there sooner. If the look of the form matters a lot, you may also prefer something more design-minded.
 
-- **Calculations:** prices, totals and dates.
-- **Repeating sections and tables:** for lists of items or people.
-- **E-signatures and saved progress:** from Pro.
+**Where Cognito Forms shines:**
+- **Families and bulk orders are easy**: People enter everything in one go, and you get one tidy entry.
+- **You can charge money for free**: There's no need to upgrade before your first paid registration.
+- **Signatures are affordable**: Pro includes them, along with the option to save a form and finish it later.
 
-### Pros
+**What could be improved:**
+- **The free plan is limited**: You get 100 entries a month for one user, with Cognito Forms branding.
+- **Working together costs $49**: Pro is still a single login, so a second person means Team.
 
-- **Good at totals:** families, order lines and extras all add up in one form.
-- **Payments before you upgrade:** you can sell from the free plan.
+### Cognito Forms pricing
 
-### Cons
+| Plan | Billed yearly | Billed monthly | Entries a month | Users |
+|---|---|---|---|---|
+| Individual | $0 | $0 | 100 | 1 |
+| Pro | $19 | $24 | 2,000 | 1 |
+| Team | $49 | $62 | 10,000 | 5 |
+| Business | $99 | $129 | 25,000 | 10 |
+| Enterprise | $149 | $199 | Unlimited | 20 |
 
-- **A small free plan:** 100 entries a month, one user and Cognito Forms branding.
-- **More detail than a quick form needs:** the builder suits long forms better than short, styled ones.
-
-### Pricing
-
-- **Individual:** free, for 100 entries a month and 1 user.
-- **Pro:** 2,000 entries and 1 user for $19 a month billed yearly, or $24 monthly.
-- **Team:** 10,000 entries and 5 users for $49 a month billed yearly, or $62 monthly.
-- **Business and Enterprise:** $99 and $149 a month, billed yearly.
-
-***Pro tip:** If your form shows a price, enter the largest order you can think of and check the total by hand. Formula mistakes usually appear in unusual orders.*
+HIPAA features are only on Enterprise. If you put prices in a form, enter the largest order you can imagine and check the total by hand, since that's where formula mistakes tend to hide.
 
 ## 8. Google Forms
 
-[Google Forms](https://www.google.com/forms/about/) is Google's free form tool, and it keeps things basic. It is the quickest choice when you need a few answers from people you already know.
+[![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
 
-You choose question types and drag them into order. You can show questions based on earlier answers, make a quiz, and share the form by email, by link or on a page. Results appear as live charts. If the camp asks its 24 counselors for T-shirt sizes, the answer is ready to order from:
+- **Best for:** quick questions to people you already know
+- **Pricing:** Free with a Google account; Google Workspace from $7/user/month
+- **What stands out:** there's almost nothing to learn
+
+[Google Forms](https://www.google.com/forms/about/) keeps things simple. You add a question, choose its type, and drag questions up or down to change the order. There isn't a panel of fields to place, which makes it less of a true drag and drop builder than the others, but it's also why most people get it right first time.
+
+You can make quizzes, share a form by email or link, or put it on a web page. Several people can edit the same form, and the answers appear as live charts or in a Google Sheet. For something like ordering staff T-shirts, you'd have what you need by lunchtime:
 
 :::board
 title: T-shirt sizes from 24 counselors
@@ -524,44 +417,58 @@ Large | 7 of 24
 Extra large | 3 of 24
 :::
 
-It has no payments or booking and few design options, so it suits internal forms better than a branded form for customers.
+There are clear limits once customers are involved. It has no payments and no booking, and you can change very little about the design.
 
-[![Google Forms homepage](/assets/blog/tools/google-forms.webp)](https://www.google.com/forms/about/)
+### Google Forms pros and cons
 
-### Key features
+Use Google Forms for staff polls, class sign-ups and anything you'd otherwise ask in a group chat. It's free, and nobody needs instructions.
 
-- **Google Sheets:** answers go straight to a spreadsheet.
-- **Embed code:** you copy it and paste it on your site.
-- **Shared editing:** several people can work on one form.
+For a form on your company's website, choose something else. Fillout is also free, looks more like your own brand, and can take a payment.
 
-### Pros
+**Where Google Forms shines:**
+- **You can start right away**: If you have a Google account, you already have it.
+- **Sharing the work is simple**: Colleagues can edit a form with you, the same way they would a document.
+- **Results need no setup**: Charts are made for you, and the raw answers can go to a spreadsheet.
 
-- **Free and familiar:** with a Google account, you can start in minutes.
+**What could be improved:**
+- **It always looks like Google Forms**: There are few design options, so it's hard to match your site.
+- **Logic is basic**: You can send people to a different section, but you can't show or hide a single question.
 
-### Cons
+### Google Forms pricing
 
-- **Few design options:** every form looks like a Google form.
-- **Simple logic:** branching works by section only.
+- **Personal**: free with a Google account.
+- **Business**: part of Google Workspace, from $7 a user each month when you commit to a year.
 
-### Pricing
+## Which drag and drop form builder should you choose?
 
-- **Personal:** free with a Google account.
-- **Business:** included in Google Workspace, from $7 a user a month with a one-year commitment.
+Think of the hardest thing your form has to do, because almost all of these can manage the easy parts:
 
-## Which drag and drop form builder should you pick?
+- You'd like a draft written for you, and emails that follow it: **Claritia**
+- You want a template to start from, whatever the form is: **Jotform**
+- You need a generous free plan that the whole team can use: **Fillout**
+- Your site runs on WordPress and you want to stay in the dashboard: **WPForms**
+- You collect thousands of answers, or collect them offline: **Zoho Forms**
+- You need forms, documents and signatures for a big organization: **Formstack**
+- You need accurate totals and repeating items: **Cognito Forms**
+- You just want to ask your colleagues something: **Google Forms**
 
-Start from the hardest thing your form has to do, since almost any of these handles the easy parts:
+## What a real form costs in each tool
 
-- **A form drafted for you that starts a follow-up email:** [Claritia](/).
-- **A template for almost anything:** [Jotform](https://www.jotform.com/).
-- **A big free plan for the whole team:** [Fillout](https://www.fillout.com/).
-- **A form inside your WordPress dashboard:** [WPForms](https://wpforms.com/).
-- **Thousands of answers a month at a low price:** [Zoho Forms](https://www.zoho.com/forms/).
-- **Forms, documents and signatures for a larger team:** [Formstack](https://www.formstack.com/).
-- **Prices and totals:** [Cognito Forms](https://www.cognitoforms.com/).
-- **A quick internal survey:** [Google Forms](https://www.google.com/forms/about/).
+Starting prices only tell you so much, so here's a worked example with made-up numbers. A summer camp expects 180 sign-ups, nearly all of them in April. Its form asks about the child on one page and the parent on the next, and it needs a signed permission and a deposit.
 
-For the camp, the hardest parts are the signature, the 180 deposits and the total for families with several children. This is the cheapest plan that covers the signature and the deposits in five of the tools. Zoho Forms is missing because we couldn't confirm which of its plans include signatures.
+A free plan's monthly limit is the first thing to check:
+
+:::board
+title: Can a free plan hold 180 sign-ups in April?
+columns: Free plan | Answers a month | Fits April?
+Jotform Starter | 100 | -No, 80 too many
+Cognito Forms Individual | 100 | -No, 80 too many
+Zoho Forms | 500 | +Yes
+Fillout | 1,000 | +Yes
+pop: cal | Check the busiest month | The camp is quiet for the other eleven
+:::
+
+The signature is what pushes the camp onto a paid plan. This is the cheapest one that covers both the signature and 180 deposits in five of the tools:
 
 :::board
 title: One year of the camp form
@@ -574,42 +481,53 @@ Claritia | Growth | $564
 pop: grid | Repeating sections decide it | Families pay for all children at once
 :::
 
-Fillout costs the least, and WPForms rises to $399 in its second year. Cognito Forms is the better first try for $48 more, because its repeating sections let a family pay for every child in one form. Claritia costs the most of the five, and it earns that only if the camp also wants its emails and social posts in the same place.
+Fillout is the cheapest, and WPForms goes up to $399 in its second year. For this particular form, Cognito Forms is probably worth the extra $48, because a family can register all their children together. Claritia costs the most, and it only earns that back if the camp also uses it for emails and social posts. We left Zoho Forms out because we couldn't confirm which of its plans include signatures.
 
-Whichever two you prefer, build the same form in both. Keep the one you finish faster without looking for help.
+If you're building something similar, this template already has the questions, and you can change any of them:
+
+:::banner photo
+title: Start from a finished camp sign-up form
+text: It signs campers up by the week and takes a deposit. You can change any question.
+button: Open the summer camp form
+link: /templates/education-summer-camp
+show: hands-in-the-air
+:::
+
+One more thing if you collect health details, as a camp would: ask only for what your staff will use, limit who can see the answers, and keep those details out of automatic emails.
+
+## How to test an editor before you commit
+
+Pick two tools and build the same form in both, with the number of questions you really need. Then try the following in each:
+
+1. Move a question to a different page, copy one, and undo a mistake.
+2. Add one rule, such as "if the child takes medicine, ask for the name and dose," and test it in the preview.
+3. Put the form on a hidden page of your website and check the width and colors.
+4. Ask someone who hasn't seen it to fill it in on their phone while you watch.
+
+Go with the one you finished sooner without searching for help. You'll be back in that editor many times after launch day.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and build your test form from one sentence.
+
+There's a closer look at the editor on the [Claritia forms](/products/forms) page.
 
 ## FAQs about drag and drop form builders
 
 ### What is the easiest drag and drop form builder?
 
-Google Forms and Jotform are both easy to learn for a simple form. To skip dragging altogether, describe the form to Claritia and edit the draft.
+For a short form, Google Forms is the easiest and Jotform isn't far behind. If you'd rather not drag anything, you can describe the form to Claritia and edit what it writes.
 
 ### Is there a free drag and drop form builder?
 
-Yes. Jotform, Fillout, Zoho Forms, Cognito Forms and Google Forms have free plans, and WPForms has a free Lite version. Claritia's Free plan has unlimited forms and 100 submissions a month. Our comparison of [free form builders](/blog/best-free-form-builder) shows what each free plan includes.
+Yes, several. Fillout, Zoho Forms, Jotform, Cognito Forms, Claritia and Google Forms all have a free plan, and WPForms has its Lite version. We compare their limits in the guide to [free form builders](/blog/best-free-form-builder).
 
 ### Can I add a drag and drop form to my website?
 
-Yes, usually with a link or an embed code. A Claritia form goes on any site with one script tag, on every plan and in the trial.
+You can. Most tools give you a link to share or a piece of code to paste into a page, and WPForms adds the form inside WordPress. Claritia uses one script tag, which works on every plan.
 
 ### Do drag and drop form builders support conditional logic?
 
-Most do. It is on every Claritia plan, on the free plans of Fillout and Jotform, and on every paid WPForms license. Google Forms can only branch by section.
+Most of them do. Fillout, Jotform and Claritia include it for free, and WPForms has it on every paid license. Google Forms can only send people to a different section.
 
 ### What's the difference between a drag and drop and an AI form builder?
 
-In a drag and drop builder, you place each field yourself. An AI form builder drafts the whole form from your description, and you edit the result. Fillout, Jotform and Claritia offer AI drafting along with manual editing.
-
-## Get started with Claritia
-
-Choose the editor that stays easy when the form gets long, because that is the form you will be changing next year.
-
-To find out whether describing a form suits you better than dragging one, try this:
-
-1. Write one sentence that says who the form is for and what you need to know.
-2. Read the draft as if you were the person filling it in.
-3. Change anything unclear, by hand or by asking.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your first form from one sentence, free for 14 days.
-
-You can also browse the [1,000 form templates](/templates) or see how [Claritia forms](/products/forms) work.
+With drag and drop, you place each field yourself. With AI, you describe the form and get a complete draft to correct. You don't always have to choose, since Fillout, Jotform and Claritia let you do both.

@@ -6,31 +6,331 @@ kind: logic
 date: 2027-06-18
 ---
 
-There's a kind of form that nobody dares to touch. It has prices in it. It knows about the family discount, and the thing with the T-shirts, and it's worked since the day somebody's nephew set it up. If you use Cognito Forms, you probably have one.
+Cognito Forms is good at forms that do sums. It can add up an order, repeat the same questions for each child in a family, and take the payment at the end, and its Pro plan costs $24 a month. If one person looks after your forms and everything works, there's no strong reason to move.
 
-And it's a good tool for that. It adds things up, repeats the same questions for each child, takes the payment, and costs $24 a month. If one person looks after your forms, you'll have a hard time finding a better deal, and we've looked.
+Most people start looking around for one of two reasons. The first is a second login: Individual and Pro are for one user, so adding a colleague takes you from $24 to $62 a month. The second is what happens after the form. Once someone has signed up, you still have to send the details, the reminders and next year's invitation, and that usually means another tool.
 
-It gets less good when a second person needs a login, because then it's $62. Or when everybody who signs up should hear from you afterwards, and it's you writing those emails at ten at night. Those are the two reasons most people end up here. So below are 7 alternatives, what each one costs for a team of three, and one test sign-up with a known answer, so you can find out if a new tool can count before a customer does. We read the prices on December 22, 2026, and ours on December 29. The first tool, Claritia, is ours, and it's for the ten-at-night problem.
+This guide compares seven alternatives on how well they handle prices, whether they can repeat a group of questions, and what they cost for a team of three. There's also a sample sign-up with a known answer, so you can check that a new form counts correctly before a customer uses it.
 
-## What Your Form Needs to Do
+## What is Cognito Forms?
 
-A contact form only has to catch what people type. A form with prices has to think. Before you look at any tool, check which of these yours does:
+[![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-- Multiplies things, like days and children
-- Gives a discount, but only sometimes
-- Takes a deposit, or the whole amount
-- Repeats a group of questions, once for each child or room
-- Lets people stop and come back later
+Cognito Forms is an online form builder with payments, approvals and a client portal. The free Individual plan has 100 entries a month and already takes payments. Pro raises that to 2,000 entries and adds e-signatures, along with a way for people to save a form and finish it later. Team adds approvals, the client portal and five users.
 
-The fourth one is the hard one. Cognito Forms calls it a repeating section. A parent fills in one child, presses a button, and the same questions appear for the next. Of the seven tools here, we only found something like it on the pages of two, and both are for WordPress.
+Its repeating section is the feature that's hardest to replace. A parent fills in one child's details, presses a button, and the same questions appear again for the next child. We only found something similar on the pages of two tools in this list, and both are for WordPress.
 
-There's a way around it. Ask "How many children?" first, and then show that many blocks. It's more work for you, because you build each block by hand, and you have to decide where to stop. But if nobody has ever signed up more than four kids at once, make four and don't tell anyone.
+## What to look for in a Cognito Forms alternative
 
-## The Test: One Sign-Up With a Known Answer
+Before you compare prices, look at what your current form does and check these points:
 
-"Calculations: yes" on a features page doesn't tell you much. So take a sign-up where you already know what it should come to, and type it in.
+- **Does it need to repeat questions?** If it does, start with the WordPress plugins below. The workaround elsewhere is to ask "How many children?" and then show that many blocks of questions. You have to build each block by hand, but it's manageable if nobody ever signs up more than four.
+- **What does the price depend on?** Multiplying days by children is easy for most calculators. A discount that only applies sometimes, or a deposit worked out from the total, is where you need to test.
+- **How many people need to log in?** Some tools here charge nothing for extra users, and one of them only allows a single user until you reach a custom plan.
+- **Do people stop halfway?** Long sign-ups often need a save-and-finish-later option, and it's sometimes kept for the paid plans.
 
-Here's one you can borrow. A football camp charges $35 a day and $18 for the shirt. A parent signs up three kids for two days each. Three or more kids get 10% off, and half is due today.
+## The 7 best Cognito Forms alternatives in 2027
+
+The last column is the cheapest paid plan that suits three people, billed yearly. "Not listed" means we couldn't find the feature on the company's own pages, so ask or look during a trial.
+
+| Tool | Best for | Adds up prices | Takes payments | Repeats a section | Finish later | Three people, a year |
+|---|---|---|---|---|---|---|
+| Cognito Forms | Comparison | Yes | Free plan | Yes | Pro | $588 |
+| [Claritia](#1-claritia) | Emails after the sign-up | Every plan | Growth | Not listed | Every plan | $564 |
+| [Fillout](#2-fillout) | Extra logins at no cost | Free plan | Free plan | Not listed | Free plan | $180 |
+| [Gravity Forms](#3-gravity-forms) | Repeating questions | Not listed | Pro | Yes | Not listed | $159 |
+| [WPForms](#4-wpforms) | Paid forms on WordPress | Pro | Pro | In its updates | Pro | $399 |
+| [Tally](#5-tally) | Simple orders for free | Free plan | Free plan | Not listed | Not listed | $288 |
+| [Paperform](#6-paperform) | Selling with photos | Pro | Free plan | Not listed | Free plan | $588 |
+| [Jotform](#7-jotform) | Schools and templates | Not listed | Free, 10 a month | Not listed | Not listed | Ask |
+
+We read Claritia's prices on December 29, 2026, and all the others on December 22.
+
+### 1. Claritia
+
+[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+
+- **Best for:** sign-ups that need several emails afterwards
+- **Pricing:** free for one person; form payments start on Growth at $59/month
+- **What stands out:** the form and the emails that follow it are set up in the same place
+
+[Claritia](/platform/forms) is an AI marketing platform that combines forms and landing pages with email, social posts and campaigns. You can describe a form in a sentence or two and have it built for you, or start from a template and drag the questions into place.
+
+For a paid sign-up, the useful part is what comes next. A completed form can start an email workflow that confirms the booking, sends a packing list a few days later, and follows a different path depending on the answers. Because everyone who signs up is saved as a contact, you can also invite last summer's families back in the spring.
+
+The form builder includes calculations, conditional questions and save-and-finish-later on every plan. You can charge the full amount or a deposit through [Stripe](/integrations/stripe), PayPal or Square, but payments only start on Growth. On the Free plan you can check that the price is right, although you can't collect it.
+
+Compared with Cognito Forms, Claritia does more after the form and less inside it. There's no repeating section, client portal or approval process for entries.
+
+#### Claritia pros and cons
+
+Claritia fits a small team that writes the same set of emails after every sign-up. At $47 a month billed yearly, it costs a little less than Cognito Forms' Team plan and includes the email tool.
+
+If your form depends on repeating sections, look at Gravity Forms instead. If outside clients log in to see their entries, you're better off staying on Cognito Forms.
+
+**Where Claritia shines:**
+- **Follow-up runs by itself**: Confirmations, reminders and thank-you emails can all start from the form, so nobody has to export a list and write to people by hand.
+- **Teammates are included**: Paid plans have unlimited users, while Cognito Forms' Team plan stops at five.
+- **Pricing logic isn't held back**: Calculations work on the Free plan, so you can rebuild your form and check the sums before you pay.
+
+**What could be improved:**
+- **No repeating section**: You'd need to build a block of questions for each child or room and show the right number.
+- **Free forms can't take money**: Payments start at $59 a month, which is a big step if you only have a few paid sign-ups a year.
+- **It's more than a form builder**: If you never plan to send marketing emails, you'd be paying for a lot you don't use.
+
+#### Claritia pricing
+
+[Plans](/pricing) go by the size of your marketing, and the form limits rise with them:
+
+- **Free**: $0 for one person, with 100 submissions and 500 emails a month.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails and form payments.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions and 200,000 emails.
+
+### 2. Fillout
+
+[![A look at Fillout's homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
+
+- **Best for:** small teams that mainly need more than one login
+- **Pricing:** Free plan; Starter $19/month; Pro $49/month; Business $89/month
+- **What stands out:** unlimited users on every plan, the free one included
+
+[Fillout](https://www.fillout.com/) is an online form builder with payments, scheduling and workflows. It charges for responses and features, and it doesn't count users at all. That makes it the most direct answer if the jump from $24 to $62 is what's bothering you.
+
+The free plan is generous for this kind of form. It includes conditional logic, calculations and payments, and it allows 1,000 responses a month, compared with 100 on Cognito Forms. People can also stop and come back to a half-finished form without you paying for it.
+
+There are two things to look into first. The pricing page doesn't say which payment processors Fillout works with, so make sure yours is supported. It also takes the $49 plan to remove Fillout's name completely, while Cognito Forms takes its branding off at $24.
+
+#### Fillout pros and cons
+
+If your form has prices in it but doesn't repeat any questions, Fillout could replace Cognito Forms for nothing. Three people can share the free account, and a busy sign-up week is unlikely to reach the limit.
+
+It's not a match if entries need approval, or if customers expect a portal. Cognito Forms' Team plan has both, and we didn't find the same pair in any of the tools here.
+
+**Where Fillout shines:**
+- **Users cost nothing**: You can add the whole team without changing plans, so shared passwords aren't needed.
+- **Prices and payments work for free**: You can build the real form, charge real customers and only upgrade when you want the extras.
+- **Forms stay open past the limit**: Fillout keeps collecting responses, and you can upgrade or wait for the count to reset on the 1st.
+
+**What could be improved:**
+- **Payment details are thin**: Neither the processors nor any fees are given on the pricing page.
+- **No repeating questions that we could find**: A family sign-up would need a separate block for each child.
+- **Removing the branding is expensive**: Starter only makes the badge lighter, and it goes away on Pro.
+
+#### Fillout pricing
+
+Yearly billing takes 20% off [the paid plans](https://www.fillout.com/pricing):
+
+- **Free**: $0, with 1,000 responses a month.
+- **Starter**: $19/month, or $15 billed yearly. 2,000 responses and signatures.
+- **Pro**: $49/month, or $40 billed yearly. 5,000 responses and no Fillout branding.
+- **Business**: $89/month, or $75 billed yearly. Unlimited responses, and answers from people who didn't finish.
+
+### 3. Gravity Forms
+
+[![A look at Gravity Forms' homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
+
+- **Best for:** WordPress sites with a form that repeats questions
+- **Pricing:** from $59/year, but you need the $159 Pro license to take payments
+- **What stands out:** a repeater field, like Cognito Forms' repeating section
+
+[Gravity Forms](https://www.gravityforms.com/) is a form plugin for WordPress. You install it on your own site, build forms in the WordPress dashboard, and connect payment or email services through add-ons. The license you buy decides which add-ons you get.
+
+It lists a repeater field, which is the "add another child" button that Cognito Forms users tend to rely on. If you can't do without that, this is the closest replacement we found. Ask to see it in the demo with your own questions, especially if the total has to change each time someone adds a row.
+
+Running your own plugin is a different kind of job from using an online tool. Cognito Forms handles updates for you. With Gravity Forms, someone on your side has to keep the plugin current and notice if a change breaks the sign-up page.
+
+#### Gravity Forms pros and cons
+
+Gravity Forms makes sense when your website already runs on WordPress and someone looks after it. The Pro license works out at about $13 a month, which is less than Cognito Forms charges for a single user.
+
+Without a WordPress site, you can't use it at all, and Fillout is the easier move. The same goes if you want something you can try for free tonight, since there's no free plan.
+
+**Where Gravity Forms shines:**
+- **It can repeat a group of questions**: That saves you from building separate blocks for the first child, the second child and so on.
+- **Four ways to get paid**: Pro includes add-ons for Stripe, Square, PayPal Checkout and Mollie.
+- **The bill stays small**: You pay once a year for the license, and no limit on entries is listed.
+
+**What could be improved:**
+- **The cheapest license can't charge anyone**: Basic has no payment add-ons, so skip it if your form takes money.
+- **Upkeep is your job**: A missed update or a clash with another plugin can stop sign-ups until somebody spots it.
+- **Some extras need Elite**: Coupons, signatures and partial entries are only on the $259 license.
+
+#### Gravity Forms pricing
+
+[Licenses](https://www.gravityforms.com/pricing/) are sold by the year:
+
+- **Basic**: $59 for 1 site, with email tools and HubSpot but no payments.
+- **Pro**: $159 for 3 sites. Adds payments, Zapier and Slack.
+- **Elite**: $259 for unlimited sites. Adds Salesforce, coupons, signatures and priority support.
+
+The page doesn't mention a limit on users, so confirm that before you buy it for a team.
+
+### 4. WPForms
+
+[![A look at WPForms' homepage](/assets/blog/tools/wpforms.webp)](https://wpforms.com/)
+
+- **Best for:** WordPress sites that want every paid-form feature in one license
+- **Pricing:** Basic $99/year; Plus $199/year; Pro $399/year; Elite $599/year, with half off the first year
+- **What stands out:** calculations, coupons, signatures and payments all come with Pro
+
+[WPForms](https://wpforms.com/) is the other well-known form plugin for WordPress. Where Gravity Forms asks you to think about which add-ons you need, WPForms puts nearly everything for a paid sign-up into its Pro license. That covers calculations, coupons, signatures, save and resume, and five payment services.
+
+Forms, submissions and users are unlimited on every license, so a busy week or a new colleague doesn't change what you pay. The pricing page also says there are no transaction fees from WPForms. Its product updates mention repeating fields, but the pricing page doesn't explain how they work, so check that they do what your current form does.
+
+Look at the price carefully, because you'll most likely see it at half off. The discount only covers the first year. Pro costs $199.50 to start with and renews at $399.
+
+Our guide to [WordPress form builders](/blog/best-wordpress-form-builder) compares the two plugins in more detail.
+
+#### WPForms pros and cons
+
+This is a good choice for a WordPress site where several people manage forms and nobody wants to plan around limits. You buy one license and the features are there.
+
+If you're watching costs, Gravity Forms Pro takes payments for $159 a year, less than half of WPForms' normal price. And if you don't use WordPress, neither plugin will help you.
+
+**Where WPForms shines:**
+- **Everything for paid forms is together**: You won't get halfway through building and find that coupons or signatures need another license.
+- **No counting**: Unlimited submissions suit camps and events, where most of the year's entries arrive within a few days.
+- **There's time to change your mind**: Purchases have a 14-day money-back guarantee, which is long enough to rebuild one form.
+
+**What could be improved:**
+- **Paid forms start at Pro**: Basic and Plus include logic and file uploads, but no payments or calculations.
+- **The second year costs double**: Compare the full $399 with other tools and treat the first-year price as a bonus.
+- **No trial on the pricing page**: You have to buy it first and ask for a refund if it doesn't work out.
+
+#### WPForms pricing
+
+These are the normal [yearly prices](https://wpforms.com/pricing/), which apply from the second year:
+
+- **Basic**: $99 for 1 site, with conditional logic and file uploads.
+- **Plus**: $199 for 3 sites. Adds email marketing tools, Slack and Notion.
+- **Pro**: $399 for 5 sites. Adds payments, calculations, signatures and save and resume.
+- **Elite**: $599 for unlimited sites, with HubSpot, Salesforce and webhooks.
+
+### 5. Tally
+
+[![A look at Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
+
+- **Best for:** simple order forms when there's no budget
+- **Pricing:** free for one person; Pro $29/month for a team
+- **What stands out:** calculations and Stripe payments with no set limit on submissions
+
+[Tally](https://tally.so/) is an online form builder that works like a text document. You type your questions on a blank page and add answer fields as you go, so there's very little to learn.
+
+Its free plan covers more than you'd expect. You get conditional logic, calculations, Stripe payments and unlimited submissions, within fair use guidelines. Plenty of order forms are really a price list with a button underneath, and those can run on Tally without costing you anything.
+
+Deposits are the part to check. Tally can do sums and it can take payments, but its pages don't say whether the payment amount can come from a calculation. If it can't, a form that charges half of a discounted total won't work, so make that the first thing you try.
+
+#### Tally pros and cons
+
+Tally suits one person with a fairly simple form who'd like to stop paying for it. It's also a good place to test an idea before you spend money on anything else.
+
+For a sign-up with discounts, deposits and brothers and sisters, it may be too light. Fillout is also free and lets the whole team in, while Gravity Forms can handle the repeated questions.
+
+**Where Tally shines:**
+- **Submissions aren't counted**: Cognito Forms' free plan ends at 100 entries a month, and Tally gives no fixed number.
+- **No fee on top of Stripe**: You pay Stripe's own charges, and Tally doesn't add a cut.
+- **Quick to pick up**: Anyone who can write a document can put a form together, which helps if the job gets passed around.
+
+**What could be improved:**
+- **Stripe is the only processor named**: If your customers expect to pay with PayPal or Square, look elsewhere.
+- **Sharing the work costs $29**: Unlimited team members come with Pro, and the free plan is for one person.
+- **Not much office process**: We didn't see approvals or a client portal on its pages.
+
+#### Tally pricing
+
+You pay for [extra features](https://tally.so/pricing), and yearly billing gives you two months off:
+
+- **Free**: $0, with unlimited forms and submissions.
+- **Pro**: $29/month, or $24 billed yearly. No Tally branding, unlimited teammates and partial submissions.
+- **Business**: $89/month, or $74 billed yearly. Adds email verification and automatic deletion of old answers.
+
+### 6. Paperform
+
+[![A look at Paperform's homepage](/assets/blog/tools/paperform.webp)](https://paperform.com/)
+
+- **Best for:** orders where customers need to see what they're choosing
+- **Pricing:** Free plan; Pro $49/month billed yearly; Business $124/month billed yearly
+- **What stands out:** forms that look like a web page, with stock, coupons and changing prices
+
+[Paperform](https://paperform.com/) is a form builder where the form reads like a page. You can put photos and paragraphs between the questions, which helps when people are still making up their minds. A dropdown that says "Chocolate (L)" doesn't sell a birthday cake nearly as well as a picture of one.
+
+The Pro plan is where it handles real orders. It has product lists that keep track of stock, coupons, subscriptions, and prices that change with the answers. Users are unlimited on every plan, and payments go through Stripe, PayPal, Square or Braintree.
+
+Pro costs $49 a month billed yearly, exactly what Cognito Forms charges for its five-person Team plan. So for a small team it comes down to which extras you'd use: photos and products from Paperform, or approvals and a client portal from Cognito Forms.
+
+#### Paperform pros and cons
+
+Paperform is the best fit here for shops, bakers and anyone else whose form is also their sales page. It can stop taking orders for something that's sold out, so you're not left refunding people.
+
+If you work alone, the cost is hard to justify. Cognito Forms Pro is $19 a month on yearly billing, and it already does the sums. Tally or Fillout would cover a simple order for free.
+
+**Where Paperform shines:**
+- **It shows the product**: Photos and descriptions sit beside each choice, so customers don't need a second tab open to decide.
+- **Stock is counted for you**: Product lists know when something has run out, which is useful for limited places or sizes.
+- **Four payment services on every plan**: Even the free plan can use them, and Paperform doesn't add its own transaction fee.
+
+**What could be improved:**
+- **Prices need Pro**: Calculations, products and subscriptions aren't on the free plan.
+- **The free plan is very small**: Thirty submissions a month is enough for testing and not much else.
+- **Monthly prices aren't shown**: The page only gives the yearly rate, so ask before you count on paying month to month.
+
+#### Paperform pricing
+
+All of these [prices](https://paperform.com/pricing/) are for yearly billing:
+
+- **Free**: $0, with 30 submissions a month.
+- **Pro**: $49/month, with unlimited submissions under a fair use policy.
+- **Business**: $124/month. Adds single sign-on, user roles and one custom domain.
+- **Enterprise**: custom pricing.
+
+### 7. Jotform
+
+[![A look at Jotform's homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
+
+- **Best for:** schools, and one person who makes many different forms
+- **Pricing:** Free plan; Bronze $34/month, Silver $39/month and Gold $99/month, all billed yearly
+- **What stands out:** more than 20,000 templates and half off for schools and nonprofits
+
+[Jotform](https://www.jotform.com/) is an online form builder with a very large template library, payments and signed documents. You can usually find something close to the form you need and change the wording, which is quicker than starting from an empty page.
+
+The school discount is a real reason to look at it. Cognito Forms has a discount for many nonprofits but leaves schools out. Jotform takes 50% off Bronze, Silver and Gold for both, which brings Bronze down to $17 a month.
+
+Its limits need a close read, though, because payments are counted separately from submissions. Bronze includes 1,000 submissions but only 100 payments a month. A school camp that gets 150 paid sign-ups in its first week would pass that before the week is over.
+
+#### Jotform pros and cons
+
+If you run a school office on your own and need a permission slip, a lunch order and a trip form by Friday, Jotform is easy to recommend. The templates save time, and the discount helps.
+
+For a team it's awkward, because every plan below Enterprise has one user. That's the same problem you had with Cognito Forms Pro, so choose Fillout or Tally if a second login is why you're leaving.
+
+**Where Jotform shines:**
+- **There's a template for almost anything**: That's a big help when you make lots of different forms and each one is only used for a few weeks.
+- **The discount covers schools**: Half off is a large saving, and it applies to the three main paid plans.
+- **You can try payments first**: The free plan includes 10 payments a month, enough to run a proper test.
+
+**What could be improved:**
+- **One user until Enterprise**: Three people would need a custom quote, so we can't give you a yearly price for a team.
+- **Payment limits are low**: They're a tenth of the submission limits on Bronze and Silver, and it's easy to miss.
+- **Forms are limited too**: Bronze stops at 25 forms, while Cognito Forms has no limit on any plan.
+
+#### Jotform pricing
+
+Jotform's [page](https://www.jotform.com/pricing/) shows prices for yearly billing:
+
+- **Starter**: $0, with 5 forms. You can take 100 submissions a month, and 10 of them can be payments.
+- **Bronze**: $34/month. 25 forms, 1,000 submissions and 100 payments.
+- **Silver**: $39/month. 50 forms, 2,500 submissions and 250 payments.
+- **Gold**: $99/month. 100 forms, 10,000 submissions, 1,000 payments and HIPAA features.
+- **Enterprise**: custom pricing, with more than one user.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build your sign-up form and check that the total comes out right.
+
+## Test your new form with a sign-up you've already worked out
+
+A features page that says "calculations" won't tell you whether a form can handle your discount. The best check is an order where you already know the answer. Here's one you can borrow.
+
+A football camp charges $35 a day and $18 for the shirt. A parent signs up three children for two days each. Families with three or more children get 10% off, and half the total is due today.
 
 | Step | Sum | Answer |
 |---|---|---|
@@ -38,285 +338,62 @@ Here's one you can borrow. A football camp charges $35 a day and $18 for the shi
 | Three children | 3 x $88 | $264.00 |
 | Family discount | 10% of $264 | $26.40 off |
 | Total | $264.00 less $26.40 | $237.60 |
-| Today | Half of $237.60 | $118.80 |
+| Due today | Half of $237.60 | $118.80 |
 
-Enter it three times, a bit differently each time:
+Fill in the new form three times, changing it a little each time:
 
-:::checklist Three goes at the same form
-- As it is. It should ask for $118.80 today.
-- With two kids. The discount should vanish, and it should ask for $88.
-- With three kids, then take one away before you finish. It should go back to $88.
+:::checklist Three versions of the same sign-up
+- Three children, as above. It should ask for $118.80 today.
+- Two children. The discount should disappear, and it should ask for $88.
+- Three children, then remove one before you finish. It should go back to $88.
 :::
 
-It's the third one that catches forms out. People change their minds halfway through. The youngest decides she hates football. If the total doesn't notice, you'll be charging somebody for a child who's at home watching cartoons.
+The third version is the one most likely to go wrong, because people do change their minds halfway through. If the total doesn't update, you'd charge someone for a child who isn't coming.
 
-If the first one says $132, the form took half before it took off the discount. That's $13.20 too much, times every big family that signs up.
+If the first version asks for $132, the form has halved the price before taking off the discount. That overcharges the family by $13.20 today.
 
-## The 7 Best Cognito Forms Alternatives in 2027
+## How to move a form that takes payments
 
-### Quick match
+A broken contact form costs you a few messages. A broken payment form means refunds, so it's worth moving slowly:
 
-| Why you're looking | Start with |
-|---|---|
-| You write the same emails after every sign-up | [Claritia](#1-claritia) |
-| Three of you need to get in | [Fillout](#2-fillout) |
-| You can't live without repeating sections | [Gravity Forms](#3-gravity-forms) |
-| You're on WordPress and want it all in one license | [WPForms](#4-wpforms) |
-| It's a price list with a pay button, really | [Tally](#5-tally) |
-| People need to see it before they buy | [Paperform](#6-paperform) |
-| You're a school | [Jotform](#7-jotform) |
+1. **Write down every price and rule.** Old forms often contain exceptions that only one person remembers. Talk to that person before sign-ups open.
+2. **Copy a real order from last month.** Enter it in the new form and compare the totals to the cent.
+3. **Move one part first.** Start with one age group, one week or one product, and leave everyone else on the old form.
+4. **Let people finish what they've started.** Anyone with a half-saved sign-up in Cognito Forms has a link that only works there.
+5. **Download your entries before you downgrade.** Then ask support what you'll still be able to see on the free plan.
 
-[![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
+## Which Cognito Forms alternative should you choose?
 
-### 1. Claritia
+- You want sign-ups to get their emails automatically: **Claritia**
+- You need more logins and nothing else: **Fillout**
+- You're on WordPress and your form repeats questions: **Gravity Forms**
+- You're on WordPress and want every paid-form feature together: **WPForms**
+- You take simple orders and don't want to pay: **Tally**
+- Your customers need to see photos before they choose: **Paperform**
+- You work for a school: **Jotform**
 
-[![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
+For one person, staying put is often the sensible choice. Cognito Forms Pro costs $228 a year on yearly billing. Among the paid plans here that take payments, only Fillout Starter ($180) and Gravity Forms Pro ($159) are cheaper, so you'd save $48 or $69 a year. That may not be worth the work of rebuilding a form that already adds up correctly.
 
-**Best for:** sign-ups that need a few emails after them
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if the emails after the form are what take up your evenings.
 
-[Claritia](/platform/forms) is a marketing platform for small teams, where the form and the emails around it are in one place. It's our own product. You describe the form in a sentence or two and it builds it, sums included. Then the sign-up can start the emails: we've got your payment, here's what to pack, there's parking behind the school.
-
-And next spring, you can write to everyone who came last summer. That's the email nobody ever gets around to, and it could be the one that fills the camp.
-
-Forms do calculations, conditional questions and save-and-finish-later on every plan. Taking money, by [Stripe](/integrations/stripe), PayPal or Square, starts on Growth. So you can run the $118.80 test on the Free plan or in the trial. You just can't charge anyone yet.
-
-We don't have repeating sections, a client portal or approvals. If your form leans on any of those, look further down.
-
-**Pros:**
-- Thank-yous, packing lists and next year's invitation in one place
-- Full amount or a deposit
-- Unlimited teammates on paid plans
-
-**Cons:**
-- No repeating sections
-- No client portal or approvals
-- The Free plan stops at 100 answers a month and doesn't take payments
-
-**Pricing:**
-- Free: $0, 1 person, 100 answers and 500 emails
-- Growth: $59/month, or $47 billed yearly, 2,500 answers and 10,000 emails
-
-**Three people pay:** $564 a year
-
-### 2. Fillout
-
-[![A look at Fillout's homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
-
-**Best for:** small teams that only wanted one more login
-
-[Fillout](https://www.fillout.com/) is an online form builder that doesn't charge for people. On Cognito Forms, the second person moves you from $24 to $62. Here you type in their email address and that's the end of it.
-
-The free plan does sums, takes payments, lets people finish later, and allows 1,000 responses a month. That's ten times what Cognito Forms gives you for free. If your form doesn't use repeating sections, it could be all you need.
-
-Two things to check. The pricing page doesn't say which payment processors it works with, so ask about yours. And getting Fillout's name off the form takes the $49 plan, where Cognito Forms does it for $24.
-
-**Pros:**
-- Unlimited users, even for free
-- Calculations and payments on the free plan
-- Forms stay open past the limit
-
-**Cons:**
-- No processors on the pricing page
-- No repeating sections that we could find
-- Its mark stays until Pro
-
-**[Pricing](https://www.fillout.com/pricing):**
-- Free: 1,000 responses a month
-- Starter: $19/month, or $15 billed yearly
-- Pro: $49/month, or $40 billed yearly
-
-**Three people pay:** $180 a year on Starter, or nothing if 1,000 is enough
-
-### 3. Gravity Forms
-
-[![A look at Gravity Forms' homepage](/assets/blog/tools/gravity-forms.webp)](https://www.gravityforms.com/)
-
-**Best for:** WordPress sites with a form that repeats
-
-[Gravity Forms](https://www.gravityforms.com/) is a form plugin for WordPress, and it lists a repeater field. That's the "add another child" button. If your form can't exist without it, this is the closest you'll get to what you have now.
-
-Everything stays on your own website, which some people like a lot. It also means updates are your problem. Cognito Forms looks after itself. A plugin needs somebody who'll notice that Tuesday's update did something odd to the sign-up page.
-
-Skip the $59 license, because it can't take payments.
-
-**Pros:**
-- A repeater field
-- Stripe, Square, PayPal Checkout and Mollie on Pro
-- One price a year, with no entry limit listed
-
-**Cons:**
-- WordPress only
-- You look after the updates
-- No free plan to test with, only a demo
-
-**[Pricing](https://www.gravityforms.com/pricing/) (per year):**
-- Basic: $59, no payments
-- Pro: $159, 3 sites
-- Elite: $259
-
-**Three people pay:** $159 a year, though the page doesn't say anything about users, so ask
-
-### 4. WPForms
-
-[![A look at WPForms' homepage](/assets/blog/tools/wpforms.webp)](https://wpforms.com/)
-
-**Best for:** WordPress people who don't want to read a list of add-ons
-
-[WPForms](https://wpforms.com/) is the other big WordPress form plugin. Its Pro license has more or less everything a paid sign-up needs in one go: calculations, coupons, signatures, save and resume, and five ways to take payment. Users and submissions are unlimited, and it says it doesn't take a cut. It mentions repeating fields in its updates, so have a look at those in the demo.
-
-You'll probably see it at half price. That's the first year. The second year is $399, so that's the number to compare with.
-
-If you're torn between the two plugins, our guide to [WordPress form builders](/blog/best-wordpress-form-builder) goes into it.
-
-**Pros:**
-- Everything for paid forms in one license
-- Unlimited submissions and users
-- 14-day money-back guarantee
-
-**Cons:**
-- No payments or calculations below Pro
-- Full price from year two
-- WordPress only
-
-**[Pricing](https://wpforms.com/pricing/) (normal price per year):**
-- Basic: $99
-- Plus: $199
-- Pro: $399, 5 sites
-
-**Three people pay:** $399 a year
-
-### 5. Tally
-
-[![A look at Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
-
-**Best for:** simple orders and no budget
-
-[Tally](https://tally.so/) is a form builder that works like a document, and its free plan does calculations, conditions and Stripe payments. Some order forms are really a price list with a button under it. For those, you can stop here and keep your $24.
-
-Make sure you try the deposit part. The sums are free, but Tally's pages don't say if a payment can use the answer. That's what the $118.80 is for.
-
-**Pros:**
-- Free, with no set limit on answers
-- No fee on payments
-- You'll learn it in ten minutes
-
-**Cons:**
-- Only names Stripe
-- Teammates need Pro
-- No approvals or portal that we could see
-
-**[Pricing](https://tally.so/pricing):**
-- Free: $0
-- Pro: $29/month, or $24 billed yearly
-
-**Three people pay:** $288 a year
-
-### 6. Paperform
-
-[![A look at Paperform's homepage](/assets/blog/tools/paperform.webp)](https://paperform.com/)
-
-**Best for:** orders where people are still deciding
-
-[Paperform](https://paperform.com/) is a form builder that looks like a page, with photos and text between the questions. A parent signing up for camp has already decided. Somebody choosing a birthday cake hasn't, and a dropdown that says "Chocolate (L)" isn't going to help them.
-
-Pro has product lists that keep track of stock, coupons, subscriptions, and prices that change with the answers. For three people it costs exactly what Cognito Forms does, so it comes down to photos or approvals. For one person it's a lot more than you're paying now.
-
-**Pros:**
-- Shows what you're selling
-- Knows when you've run out
-- Stripe, PayPal, Square and Braintree on every plan
-
-**Cons:**
-- Anything that adds up needs Pro
-- 30 answers a month for free
-- Costs far more than Cognito if you work alone
-
-**[Pricing](https://paperform.com/pricing/) (billed yearly):**
-- Free: 30 submissions a month
-- Pro: $49/month, unlimited users
-
-**Three people pay:** $588 a year
-
-### 7. Jotform
-
-[![A look at Jotform's homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
-
-**Best for:** schools, and people who make a lot of different forms
-
-[Jotform](https://www.jotform.com/) is an online form builder with more than 20,000 templates and, for schools, half off. That brings Bronze down to $17 a month. It's worth knowing, because Cognito Forms has a nonprofit discount too, and schools aren't included in it.
-
-Look at the payments number before the submissions number. Bronze has 1,000 submissions and 100 payments a month. A camp that opens its doors on the first of March and gets 150 sign-ups that week would be stuck by Wednesday.
-
-**Pros:**
-- 50% off for schools and nonprofits
-- A template to start from, always
-- Ten free payments a month
-
-**Cons:**
-- One user on every plan below Enterprise
-- 100 payments a month on Bronze
-- Limits on forms too
-
-**[Pricing](https://www.jotform.com/pricing/) (billed yearly):**
-- Starter: free, 5 forms
-- Bronze: $34/month, 25 forms, 100 payments
-- Silver: $39/month, 50 forms, 250 payments
-
-**Three people pay:** ask them, because more than one user means Enterprise
-
-## Cognito Forms Alternatives Comparison
-
-What we could find on each tool's own pages, and the lowest plan it's on. "Not listed" means we didn't see it. It might still be there, so look during a trial.
-
-| Tool | Adds up | Takes payments | Repeats a section | Finish later | Three people, a year |
-|---|---|---|---|---|---|
-| Cognito Forms | Yes | Free | Yes | Pro | $588 |
-| [Claritia](/pricing) | Every plan | Growth | Not listed | Every plan | $564 |
-| Fillout | Free | Free | Not listed | Free | $180 |
-| Gravity Forms | Not listed | Pro | Yes | Not listed | $159 |
-| WPForms | Pro | Pro | In its updates | Pro | $399 |
-| Tally | Free | Free | Not listed | Not listed | $288 |
-| Paperform | Pro | Free | Not listed | Free | $588 |
-| Jotform | Not listed | Free, 10 a month | Not listed | Not listed | Ask |
-
-Now do it for one person and the picture turns over. Cognito Forms Pro is $228 a year. Only Fillout and Gravity Forms are cheaper paid plans that take payments, and you'd save $48 or $69. That's a nice dinner. It might not be worth rebuilding the form your nephew made.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe your sign-up in a sentence. See if it gets to $118.80.
-
-## How to Move a Form That Takes Money
-
-If a contact form breaks, you miss a few messages. If this one breaks, you're writing apology emails with refunds in them. So go slowly.
-
-1. **Write every price and rule on paper.** Old formulas have rules in them that one person knows about. Find that person now, and not in June.
-2. **Run a real one from last month.** Type it in and compare to the cent.
-3. **Move one thing first.** One age group, one week, one product. Everyone else stays on the old form.
-4. **Let people finish what they started.** Anybody who saved a half-done sign-up in Cognito Forms has a link that only works there.
-5. **Keep the old account on the free plan.** Someone will want to look up last year. Download the entries first, and ask support what you'll still be able to see.
-
-## Conclusion
-
-If it's the second login, try Fillout. If your form repeats itself and you're on WordPress, Gravity Forms. If the form is fine and it's everything after the form that's eating your evenings, try Claritia.
-
-And if it's only you, and it works, leave it alone. Take your nephew out for that dinner.
-
-## FAQ
+## Cognito Forms alternatives FAQs
 
 ### Is there a free Cognito Forms alternative?
 
-Tally and Fillout both add up prices and take payments for free, and both let you collect more than Cognito Forms' 100 entries. Paperform and Jotform have smaller free plans. Claritia's adds up prices for 100 entries a month, but it can't take the payment.
+Yes. Tally and Fillout both calculate prices and take payments on their free plans, and both allow far more than Cognito Forms' 100 entries a month. Paperform and Jotform have smaller free plans. Claritia's Free plan does the calculations for up to 100 submissions a month, but can't take the payment.
 
-### Which one is best at calculations?
+### Which alternative is best at calculations?
 
-We haven't tested them side by side, so we won't pretend to know. Fillout, Tally and Claritia all do it for free, so you can put the same sign-up into all three and see.
+Fillout, Tally and Claritia all include them for free, so you can enter the sample sign-up above in each one and compare the answers. If you also need repeated questions, Gravity Forms is the first to try.
 
-### Does anything here have a client portal?
+### Does any of these tools have a client portal?
 
-We didn't see one that matches. If people outside your team log in to look at their entries, stay on Cognito Forms' Team plan.
+We didn't find one that matches Cognito Forms'. If people outside your team log in to see their entries, the Team plan there is still your best option.
 
 ### Does Cognito Forms support HIPAA?
 
-Yes, on Enterprise. Jotform has it from Gold, and Claritia doesn't have it. There's a section on health forms in our [Formstack alternatives](/blog/best-formstack-alternatives).
+Yes, on its Enterprise plan. Jotform offers HIPAA features from Gold, and Claritia doesn't have them. Our list of [Formstack alternatives](/blog/best-formstack-alternatives) has a section on health forms.
 
 ### Can I keep Cognito Forms and add follow-up emails?
 
-Yes. Export your entries and import them into an email tool. If that turns into something you do every Monday, it's probably time to have both in one place.
+You can export your entries and import them into an email tool. That works well for a few sign-ups a month. If you find yourself doing it every week, a tool that has both the form and the emails will save you the trouble.

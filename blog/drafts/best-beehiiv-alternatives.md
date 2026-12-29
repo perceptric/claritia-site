@@ -6,27 +6,25 @@ kind: email
 date: 2027-03-08
 ---
 
-beehiiv will help you sell ads in your newsletter, charge people to read it, and get other newsletters to recommend you. If you write for a living, that's a wonderful list.
+beehiiv is a newsletter platform built for publishers. It helps you sell ads, charge people to read, and get recommended by other newsletters, and it does that without taking a cut of your subscriptions. If you write for a living, it's a very good deal.
 
-If you run a bike shop, it's a strange one. Your newsletter exists so that people bring in their bikes before the first warm weekend. Nobody is going to sponsor it. What you could use is a form for booking a service, a couple of Instagram posts that say the same thing as the email, and a nudge to whoever clicked and didn't book. And those live in three other tools, with three other passwords.
+A lot of businesses end up on it too, and for them the fit is less obvious. A repair shop or a consultancy sends a newsletter so that people will book, buy or call. It has no use for sponsors, but it does need a booking form, a few social posts about the same offer, and a follow-up for the readers who clicked and didn't go further. With beehiiv, those usually end up in other tools.
 
-So this list is for the bike shops. The first five alternatives are for businesses whose newsletter brings in customers. The last three are for people who publish, because a few of you will read this page and realize that's what you are.
-
-We make the first one, Claritia. It's there because of who this article is for, and it's a bad choice for a daily newsletter, which we'll show you with numbers. All prices are from each company's own site, read on December 22, 2026, or December 29 for ours.
+This guide compares eight alternatives. The first five are for businesses whose newsletter brings in customers. The last three are for people who publish, in case beehiiv's price is the problem and its purpose isn't. We've also worked out what each one costs if you write weekly, twice a week or every weekday, because that changes the answer more than you might expect.
 
 ## Is Your Newsletter the Product, or Does It Sell One?
 
-Everything else on this page depends on that, and it's an easy question to get wrong. Plenty of companies start a newsletter to find customers and slowly begin to act like a magazine.
+It helps to settle this first, since the right tool depends on it. Think about the last issue you sent and what you hoped people would do when they reached the end.
 
-Think about the last issue you sent. What did you hope people would do when they got to the end?
+If you wanted them to look forward to the next issue, the newsletter is your product. You need more readers, sponsors or paying subscribers, and beehiiv is made for that.
 
-If the answer is "look forward to the next one", it's a product. You need readers, sponsors or subscriptions, and beehiiv was made for you. If the answer is "call us", it's marketing. You need the reader to go somewhere after the email, and that's the part beehiiv leaves to you.
+If you wanted them to get in touch or buy something, the newsletter is part of your marketing. You need a good path from the email to the sale: a form, a landing page, a reply that arrives on time. beehiiv has landing pages, and automations on its paid plans, but most of its paid features are about growing and earning from an audience.
 
 ## How Often Do You Write?
 
-Most comparisons ask how big your list is and stop there. With newsletters, the number of issues can change the answer completely, because beehiiv doesn't count them and some other tools do.
+Most comparisons look only at the size of your list. The number of issues matters as well, because beehiiv doesn't limit how many emails you send and some other tools do.
 
-Here's a list of 5,000 people at three speeds. We counted a weekly letter as 4 issues a month and a weekday one as 22:
+Here's what a list of 5,000 people costs per month at three speeds, billed monthly. A weekly letter counts as 4 issues a month, twice a week as 8, and every weekday as 22:
 
 | Tool | Once a week | Twice a week | Every weekday |
 |---|---|---|---|
@@ -37,9 +35,24 @@ Here's a list of 5,000 people at three speeds. We counted a weekly letter as 4 i
 | [Loops](https://loops.so/pricing) | $49 | $49 | $49 |
 | [GetResponse Starter](https://www.getresponse.com/pricing) | $54 | $54 | $54 |
 
-Ours is the only row that climbs with every email, and at 22 issues a month it's the most expensive one in the table by far. That's 110,000 emails, which only fits our biggest plan. MailerLite's last number is higher because the cheaper plan covers about ten emails a month per person, so a weekday letter needs the next plan up.
+Claritia is the only one here that charges by emails sent, so its price climbs with every issue. A weekday letter to 5,000 people is 110,000 emails a month, which only fits its largest plan, and that makes it the most expensive option in the table by a wide margin. MailerLite goes up too, because its cheaper plan covers about ten emails per person each month.
 
-You may be wondering why anybody pays $109 when $46 is right there. Each of these leaves something out that beehiiv has, and we've written down what that is for every tool below.
+beehiiv costs more than most of these at normal speeds, but it also does things the others don't. Each review below says what you'd lose.
+
+## The 8 beehiiv Alternatives Compared
+
+| Tool | Best for | What you'd gain over beehiiv | Starting price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Newsletters that are one part of a campaign | Social posts and full forms | $59, or a free plan |
+| [MailerLite](#2-mailerlite) | A similar tool for less money | No logo on any paid plan | $12, or a free plan |
+| [Flodesk](#3-flodesk) | Businesses judged on their design | One price at any list size | $46 |
+| [Loops](#4-loops) | Software companies | Product emails and receipts | $49, or a free plan |
+| [GetResponse](#5-getresponse) | People who teach before they sell | Online courses | $19 |
+| [Ghost](#6-ghost) | Writers who want their own site | Open source software you can move | $15, billed yearly |
+| [Substack](#7-substack) | Testing a paid newsletter | No monthly bill at all | 10% of paid subscriptions |
+| [EmailOctopus](#8-emailoctopus) | Clubs and small charities | A much lower bill | $10, or a free plan |
+
+All prices come from each company's own website, read on December 22, 2026, or December 29 for Claritia. Starting prices are for the smallest list each tool sells.
 
 ## 5 beehiiv Alternatives for Newsletters That Sell Something Else
 
@@ -47,144 +60,202 @@ You may be wondering why anybody pays $109 when $46 is right there. Each of thes
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** businesses that would like each issue to do more than land in an inbox
+- **Best for:** businesses that want each issue to lead to bookings, sign-ups or sales
+- **Pricing:** paid plans from $59/month, plus a small Free plan and a 14-day trial of Pro
+- **What stands out:** the newsletter, the social posts and the sign-up form are drafted together from one goal
 
-[Claritia](/) is an AI marketing platform that plans and drafts your emails, social posts and forms together. It's our own product.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. The newsletter is one piece of what it makes. You describe what you want to happen, for example "fill our spring service slots by April 15," and it drafts the email, a few posts that say the same thing, and a form people can book through. Everything sits on a shared calendar, where you edit it and approve each item before it goes out.
 
-Let's say the bike shop's next letter is about getting a bike ready for spring. On beehiiv, it goes out on Tuesday, 5,000 people get it, and that's the end of it. In Claritia, the same idea also turns into a few posts for people who aren't on the list, and a form to book a service. You read all of it, change what you like, and approve it piece by piece. Afterward you can see how many people each piece brought in, and that's a better number to look at over coffee than an open rate.
+The practical difference from beehiiv shows up after you press send. A form submission can start a workflow that replies, waits, and sends something different depending on what the person answered. You can also write to a segment you describe in plain words, such as people who opened the last two issues but haven't filled in the form.
+
+Results are shown by campaign, so you see how many sign-ups came from the email and how many from each post. If your newsletter is supposed to bring in work, that tells you more than an open rate does.
 
 ![Campaign results in Claritia showing how many people each email and post signed up](/assets/blog/ui/ui-campaigns-results.webp)
 
-Your readers can come over from beehiiv with their tags and their unsubscribes. We wrote a [guide to that move](/blog/move-from-beehiiv-to-claritia), including the parts that don't come along.
+If you do switch, your readers can come over with their tags and their unsubscribes. This [guide to moving from beehiiv](/blog/move-from-beehiiv-to-claritia) covers the steps, including the parts that don't transfer.
 
-**What you'd miss from beehiiv:** ads, paid subscriptions, podcasts and other newsletters recommending yours. Also the bigger free plan, because ours stops at 500 emails a month. If your newsletter is a hobby, stay put.
+#### Claritia pros and cons
 
-**Pros:**
-- Email, posts and a form from one idea
-- Shows which piece brought in people
-- No contact limit, and the whole team can log in on a paid plan
+Claritia suits a business that writes weekly or less and also has to keep up a social account and a form or two. It would replace beehiiv plus whichever tools you use for those, and everyone on the team can log in on a paid plan.
 
-**Cons:**
-- Nothing for selling ads or subscriptions
-- Costs over four times as much as beehiiv if you write every weekday
-- The Free plan only covers 500 emails a month
+If your newsletter earns its own money, stay with beehiiv. Claritia has no ad network, no paid subscriptions, no podcast hosting and no recommendations from other newsletters. It's also a poor choice for daily writers, who would pay far less with MailerLite or Flodesk.
 
-**Pricing:**
-- Free: $0, 500 emails a month
-- Growth: $59/month, 10,000 emails, enough for 2,500 readers once a week
-- Extra emails on Growth: $15 for 10,000, up to three times
+**Where Claritia shines:**
+- **The offer stays consistent**: The email, the posts and the form come from the same plan, so you don't have to update a date or a price in three places.
+- **You can follow up on interest**: Readers who signed up and readers who ignored you can get different emails, without exporting anything to another tool.
+- **Your list can grow for free**: There's no contact limit on any plan. You pay for what you send, which works well for a large list that hears from you once or twice a month.
+
+**What could be improved:**
+- **Frequent sending is expensive**: Writing to 5,000 people every weekday costs $499 a month, more than four times beehiiv Lite.
+- **The Free plan is small**: It covers 500 emails a month, while beehiiv lets you send as much as you like to 2,500 subscribers for nothing.
+- **No publishing tools**: You can't sell subscriptions or ad space, so it won't work as the home of a media business.
+
+#### Claritia pricing
+
+The price depends on emails sent per month, and extra emails can be added before you need a bigger [plan](/pricing):
+
+- **Free**: $0 for 500 emails a month and one person.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, which covers 2,500 readers once a week. Another 10,000 costs $15, up to three times.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** companies that like beehiiv and don't like the invoice
+- **Best for:** companies that like how beehiiv works and want to pay less for it
+- **Pricing:** Free plan; Comfort from $12/month; Power from $25/month; 14-day free trial
+- **What stands out:** at 5,000 subscribers it costs less than half of beehiiv Lite
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, landing pages and small websites. In daily use it's the closest thing here to what you have now: write the letter, put a page around it, collect some names.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, landing pages and simple websites. In daily use it's the closest thing to beehiiv in this half of the list. You write the issue, put up a page where people can subscribe, and set up a welcome email for the ones who do.
 
-At 5,000 people it costs $49 a month where beehiiv Lite costs $109. There's a smaller thing that businesses tend to notice first, though. MailerLite takes its logo off your emails on every paid plan. beehiiv keeps its own there until Pro, and Pro is $199 at that size.
+At 5,000 subscribers, the Comfort plan is $49 a month against $109 for beehiiv Lite. MailerLite also takes its logo off your emails on every paid plan. beehiiv keeps its branding there until you reach Pro, which is $199 at that size, so if a clean footer is all you're after, the gap is even wider.
 
-It can also charge readers for a newsletter through Stripe. So if the bike shop ever does start a paid letter about restoring old steel frames, it won't have to move again.
+You can charge readers for a newsletter through Stripe as well. That means a business that later decides to start a paid edition wouldn't have to switch tools again.
 
-**What you'd miss from beehiiv:** the ad network, and new readers arriving through recommendations. The free plan is a lot smaller too, at 250 people.
+What MailerLite can't do is bring you new readers. beehiiv has a network where newsletters recommend each other, and nothing here replaces it. You'd have to grow the list through your own website, events and social accounts.
 
-**Pros:**
-- Less than half the price of beehiiv Lite
-- No logo on paid plans
-- Websites and landing pages included
+#### MailerLite pros and cons
 
-**Cons:**
-- Won't find readers for you
-- You'll be paying almost from the start
-- Daily letters need the Power plan
+For a company newsletter that goes out weekly or twice a week, MailerLite is probably the easiest swap on this page. You keep nearly everything a business would have used on beehiiv and the monthly bill falls.
 
-**Pricing (Comfort):**
-- 2,500 subscribers: $33/month
-- 5,000 subscribers: $49/month
+If you're still on beehiiv's free plan, though, moving here would cost you money. MailerLite's own free plan stops at 250 subscribers, and EmailOctopus is the better free choice for a list between 250 and 2,500.
+
+**Where MailerLite shines:**
+- **Low price for what you get**: Automations, forms and landing pages are all included at $49 for 5,000 people.
+- **Fair counting**: Unsubscribed and bounced addresses don't count, so you only pay for people who can receive your emails.
+- **A website is included**: You can build up to ten sites on Comfort, which is handy if your business only has a social profile today.
+
+**What could be improved:**
+- **No reader network**: There are no recommendations or ads, so growth is up to you.
+- **The free plan runs out quickly**: Sending pauses once you pass 250 subscribers.
+- **Daily senders need the higher plan**: Comfort covers roughly ten emails a month per person. Beyond that you need Power, at $69 for 5,000.
+
+#### MailerLite pricing
+
+Prices follow the number of active subscribers, and paying yearly takes 10% off:
+
+- **Free**: up to 250 subscribers, who can each get about ten emails a month.
+- **Comfort**: $33/month for 2,500 subscribers, $49 for 5,000.
+- **Power**: $49/month for 2,500 subscribers, $69 for 5,000, with unlimited emails and seats.
 
 ### 3. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** studios, stylists and anyone whose clients judge them by how things look
+- **Best for:** studios, stylists and other businesses that clients judge by how things look
+- **Pricing:** Email $46/month; Everything $99/month; 14-day free trial without a card
+- **What stands out:** the price is the same for 500 subscribers or 50,000
 
-[Flodesk](https://flodesk.com/) is an email tool known for its templates. If you design weddings for a living and your newsletter looks thrown together, people will wonder about the weddings. Flodesk takes care of that. You pick a design, or describe one in a sentence, and it looks good before you've changed anything.
+[Flodesk](https://flodesk.com/) is an email tool known for its designs. You choose a template or describe the email in a sentence, and the first version already looks finished. If you run a design studio or plan weddings, that matters, because a messy newsletter makes people wonder about the work.
 
-The price is $46 a month whether 500 people get your letter or 50,000 do. That makes it easy to like and easy to put in a budget.
+The pricing is simple in a way that beehiiv's isn't. The Email plan costs $46 a month whatever the size of your list, and you can send as many emails as you want. Compared with beehiiv Lite, that saves $63 a month at 5,000 subscribers and $153 at 25,000.
 
-Two people who both want to log in will need the $99 plan. And don't be fooled by the word "free" on the pricing page: that plan has forms and pages, but you can't send emails with it.
+Automations come with that plan, including workflows that split in two directions. There are forms, landing pages and a link-in-bio page too, and the higher plan adds checkout pages if you sell products or deposits online.
 
-**What you'd miss from beehiiv:** a free plan that sends, a second login at the lower price, and everything to do with ads.
+The biggest limit is access. Only one person can log in on the Email plan, so if somebody else writes or approves your newsletter, you'll need the $99 plan with three seats.
 
-**Pros:**
-- Beautiful without much effort
-- One price at any list size
-- As many emails as you want
+#### Flodesk pros and cons
 
-**Cons:**
-- One person on the Email plan
-- You pay before your first issue
+Flodesk works best for a one-person business with a list that's growing. You'll get better-looking emails than most small companies send, and you won't have to think about the bill again.
 
-**Pricing:**
-- Email: $46/month, or $38 billed yearly
-- Everything: $99/month, 3 people, with checkouts
+It's harder to justify for a small list. At 1,000 subscribers MailerLite is $19, and beehiiv's free plan costs nothing. Flodesk does have a plan labeled "Free," but it only covers forms and pages and can't send email.
+
+**Where Flodesk shines:**
+- **Good design without a designer**: The templates do most of the work, and you can add your own fonts and colors.
+- **A price you can plan around**: A popular post that brings in 3,000 new subscribers won't change your bill.
+- **No limit on sending**: Weekly and daily writers pay the same amount.
+
+**What could be improved:**
+- **One seat on the Email plan**: Adding a colleague more than doubles the price.
+- **No free way to send**: After the trial you have to pay before your next issue goes out.
+- **Nothing for publishers**: There's no ad network or way to be recommended by other newsletters.
+
+#### Flodesk pricing
+
+Both paid plans include unlimited subscribers and emails:
+
+- **Free**: $0 for forms and landing pages, with no email sending.
+- **Email**: $46/month, or $38 billed yearly. 1 seat.
+- **Everything**: $99/month, or $79 billed yearly. 3 seats, checkouts and sales pages.
 
 ### 4. Loops
 
 [![The homepage of Loops](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-**Best for:** software companies
+- **Best for:** software companies that send product emails as well as a newsletter
+- **Pricing:** Free plan; Growth from $49/month for up to 5,000 contacts
+- **What stands out:** newsletters, onboarding emails and receipts all go out from one place
 
-[Loops](https://loops.so/) is an email platform for software companies. Your users don't only get your newsletter. They get a welcome, a "your trial ends on Friday", a receipt, and probably a password reset at some point. When those come from three tools they look like they come from three companies.
+[Loops](https://loops.so/) is an email platform made for software companies. Your users hear from you in several ways: the newsletter, a welcome when they sign up, a reminder that their trial is ending, a receipt, a password reset. When those come from different tools, they tend to look like they come from different companies.
 
-Loops sends all of them. It can also listen to your app, so when somebody creates their first project, the next tip goes out by itself. You'll need a developer to connect the two.
+Loops sends all of them with the same design. It can also listen to your app, so when someone creates their first project, the next email in the series goes out by itself. You'll need a developer to connect the two, and most of the value depends on that connection.
 
-We couldn't find a public archive for old issues, and nothing about landing pages. If you're a software company you have a website for that already.
+It handles a normal newsletter as well. What we couldn't find is a public archive where old issues live, or any mention of landing pages. A software company probably has a website for that already, but if you use your beehiiv site as your home page, you'd have to replace it.
 
-**What you'd miss from beehiiv:** a home on the web for past issues, and every publishing feature.
+#### Loops pros and cons
 
-**Pros:**
-- Newsletters, product emails and receipts in one place
-- Nothing extra for teammates
-- The free plan has every feature
+If you have an app and a developer who can spare some time, Loops is the most natural choice of the five business tools. Growth includes unlimited emails and doesn't charge per teammate.
 
-**Cons:**
-- No archive or landing pages that we could find
-- A shop or a studio would use half of it at most
+A shop, a studio or a charity would only use half of it. MailerLite costs the same at 5,000 people and comes with the pages and forms that kind of business needs.
 
-**Pricing:**
-- Free: 1,000 contacts, 4,000 emails every 30 days
-- Paid: from $49/month, up to 5,000 contacts
+**Where Loops shines:**
+- **All your email in one tool**: Marketing and transactional messages share the same contacts, so you can stop sending sales emails to people who've already upgraded.
+- **Emails react to what users do**: Workflows can start on an event in your product, then wait and branch.
+- **Every feature is on the free plan**: You can build and test everything before you pay, with 4,000 emails in any 30 days.
+
+**What could be improved:**
+- **It needs developer time**: Without the connection to your app, it's a fairly plain newsletter tool.
+- **No pages or archive that we could find**: Past issues don't seem to get a home on the web.
+- **Prices above 5,000 contacts aren't on the page text we read**: Check the calculator on their site if your list is larger.
+
+#### Loops pricing
+
+You pay for subscribed contacts, and unsubscribed ones never count:
+
+- **Free**: $0 for up to 1,000 contacts, with a "Powered by Loops" footer.
+- **Growth**: from $49/month for up to 5,000 contacts. Unlimited emails and no Loops branding.
+- **Enterprise**: custom pricing, from 1.5 million contacts.
 
 ### 5. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** coaches, trainers and consultants who teach before they sell
+- **Best for:** coaches, trainers and consultants who teach before they sell
+- **Pricing:** from $19/month for Starter; Marketer from $59; Creator from $69; 14-day free trial
+- **What stands out:** webinars and online courses are built in
 
-[GetResponse](https://www.getresponse.com/) is an email marketing tool that also runs webinars and online courses. If your letter usually ends with "join me on Thursday", you'd have the letter, the sign-up page, the webinar and the follow-up under one roof.
+[GetResponse](https://www.getresponse.com/) is an email marketing tool that can also run webinars and host courses. If your newsletter often ends with an invitation to a live session, you could keep the letter, the sign-up page, the webinar and the follow-up emails in the same account.
 
-You need the Creator plan for that, and Creator is $109 a month at 5,000 contacts. That's what beehiiv Lite costs, to the dollar. So it's a fair swap to think about: would you rather have webinars and courses, or ads and recommendations?
+You'd need the Creator plan for that. At 5,000 contacts it costs $109 a month, exactly what beehiiv Lite costs at the same size, so the choice comes down to what you'd use. Creator gives you webinars, a website builder and courses for up to 500 students. beehiiv Lite gives you ads and recommendations. Both let you charge for a newsletter.
 
-Starter is $54 and fine for sending a letter. It only has one automation, though, and you'll want a second one sooner than you think.
+The Starter plan is about half the price at $54 and sends unlimited emails, so it's fine for a plain weekly letter. However, it only includes a welcome series and one automation of your own, and abandoned cart emails and sales funnels start on Marketer.
 
-**What you'd miss from beehiiv:** the network of other newsletters, and the free plan.
+#### GetResponse pros and cons
 
-**Pros:**
-- Webinars, courses and email together
-- Unlimited emails on every plan
-- Paid newsletters on Creator
+GetResponse makes sense when teaching is how you win clients. It replaces a webinar tool and a course platform along with your newsletter tool, which can pay for the Creator plan on its own.
 
-**Cons:**
-- Starter has one automation
-- The interesting part starts at Creator
+If you'd only use the email part, MailerLite does more for less money. Its Comfort plan is $5 cheaper than Starter at 5,000 people and allows 50 automations.
 
-**Pricing (5,000 contacts):**
-- Starter: $54/month
-- Marketer: $95/month
-- Creator: $109/month
+**Where GetResponse shines:**
+- **Webinars next to your list**: People who register are already contacts, so the reminder and the replay email are easy to send.
+- **Unlimited emails on every plan**: As with beehiiv, writing more often doesn't cost more.
+- **Landing pages from the first plan**: Starter includes pages, forms and popups for collecting new readers.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next issue drafted as an email, a few posts and a form.
+**What could be improved:**
+- **Starter is thin on automation**: One workflow is enough for a welcome or a follow-up, and most businesses want both.
+- **The best features are on the top plan**: Webinars, courses and paid newsletters all need Creator.
+- **No lasting free plan is explained**: The page mentions a free account but doesn't say what it keeps after 14 days.
+
+#### GetResponse pricing
+
+These are the monthly prices for 5,000 contacts, and paying yearly takes 18% off:
+
+- **Starter**: $54/month. Unlimited emails, landing pages and one automation.
+- **Marketer**: $95/month. Unlimited automations, sales funnels and abandoned cart emails.
+- **Creator**: $109/month. Webinars, courses and paid newsletters.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next issue drafted with the posts and the form that go with it.
 
 ## 3 beehiiv Alternatives for People Who Publish
 
@@ -192,131 +263,176 @@ Starter is $54 and fine for sending a letter. It only has one automation, though
 
 [![Ghost's homepage](/assets/blog/tools/ghost.webp)](https://ghost.org/)
 
-**Best for:** writers who want a website of their own, with the newsletter inside it
+- **Best for:** writers who want a website of their own with the newsletter inside it
+- **Pricing:** Starter $15/month; Publisher $29/month; Business $199/month, all billed yearly
+- **What stands out:** it's open source, so you can take the whole site to another host
 
-[Ghost](https://ghost.org/) is open source software for a website, a newsletter and paid memberships. Every issue is also a page on your site, so something you wrote in March can still find people in October.
+[Ghost](https://ghost.org/) is open source software for running a website, a newsletter and paid memberships together. Each issue you send is also a page on your site, so an article from March can still bring in readers in October.
 
-Like beehiiv, it takes nothing from what your members pay you. Unlike beehiiv, you can pick the whole thing up and run it on another server if you ever fall out with the company hosting it. Some people care about that a lot. If you don't, it's no reason to choose Ghost.
+It has the same attitude to money as beehiiv and takes 0% of what your members pay you. Where it differs is ownership. The software can run on a server you choose, so you aren't tied to the company that hosts it. The prices here are for Ghost(Pro), its own hosting.
 
-Paid memberships start on the Publisher plan, so skip Starter if that's the plan. And somebody has to look after the site: the theme, the menu, the page that broke. If nobody enjoys that, beehiiv is less work.
+Paid memberships start on the Publisher plan, so Starter is only suitable for a free newsletter. Publisher also gives you three newsletters, custom themes and your own sending domain.
 
-**What you'd miss from beehiiv:** ads, and a big free plan.
+The cost of having a proper website is that somebody has to look after it. You'll choose a theme, set up the menus and fix things when they look wrong, and beehiiv asks less of you there.
 
-**Pros:**
-- A real website, and it's yours
-- 0% of your membership income
-- Unlimited emails
+#### Ghost pros and cons
 
-**Cons:**
-- No paid memberships on Starter
-- More to set up and take care of
-- We only saw yearly prices
+Ghost is a strong choice if your writing should last and be found through search, and if you like having control of your site. For a small paid newsletter it's also cheaper than beehiiv: $29 a month for 1,000 members, against $49 for Lite at that size, both billed yearly.
 
-**[Pricing](https://ghost.org/pricing/) (billed yearly):**
-- Starter: $15/month, 1,000 members
-- Publisher: $29/month, 1,000 members
-- Business: $199/month, 10,000 members
+If you rely on ads or on other newsletters recommending yours, beehiiv is still the better home. People who only want to write may be happier with Substack.
+
+**Where Ghost shines:**
+- **Your archive keeps working**: Old issues are pages people can find, link to and share.
+- **Members' payments are yours**: Ghost adds no fee of its own, although you'll still pay for card processing.
+- **You can leave with everything**: Members can be imported and exported on every plan.
+
+**What could be improved:**
+- **More setup than the others**: Expect to spend some time on the design and structure before your first issue.
+- **No paid memberships on Starter**: The $15 plan can't take subscriptions or tips.
+- **Only yearly prices are shown**: We couldn't find what it costs to pay month by month.
+
+#### Ghost pricing
+
+You pay by [number of members](https://ghost.org/pricing/), and email sends are unlimited:
+
+- **Starter**: $15/month billed yearly for 1,000 members. 1 newsletter and 1 staff user.
+- **Publisher**: $29/month billed yearly for 1,000 members. Paid subscriptions and 3 staff users.
+- **Business**: $199/month billed yearly for 10,000 members. 10 newsletters and 15 staff users.
 
 ### 7. Substack
 
 [![Substack's homepage](/assets/blog/tools/substack.webp)](https://substack.com/)
 
-**Best for:** finding out if anyone would pay to read you
+- **Best for:** finding out whether anyone would pay to read you
+- **Pricing:** free to publish; 10% of paid subscriptions, plus card fees
+- **What stands out:** there's no monthly plan to choose or pay for
 
-[Substack](https://substack.com/going-paid) is a place to publish a newsletter, a podcast or videos and charge for them. There's no plan to pick and nothing to pay. You could have your first post up before lunch.
+[Substack](https://substack.com/going-paid) is a place to publish a newsletter, a podcast or videos and charge people for a subscription. You sign up, write a post and publish it. When you're ready to charge, you decide which posts are free and which are only for paying readers.
 
-If nobody ever subscribes, it cost you an evening. If they do, Substack keeps 10%, and card fees come on top of that. With 200 people paying $8 a month, you'd bring in $1,600 and Substack would keep $160. beehiiv Lite, for a list of 5,000, would be $109 and none of your income. So the free one can end up as the more expensive one, right when it's going well.
+It's the easiest way on this list to test an idea. If nobody subscribes, you've lost some time and no money. If people do pay, Substack keeps 10% and the card fees are taken as well.
 
-**What you'd miss from beehiiv:** keeping all of what readers pay you.
+That percentage is what to watch as you grow. With 200 people paying $8 a month, you'd bring in $1,600 and Substack's share would be $160. beehiiv Lite costs $109 for a list of 5,000 and takes none of the subscription money, so past a certain point the free option becomes the more expensive one.
 
-**Pros:**
-- Free until somebody pays you
-- Almost no setup
-- The list and the writing stay yours
+#### Substack pros and cons
 
-**Cons:**
-- 10% of subscriptions, for as long as you're there
-- Not much use to a bike shop
+Start on Substack if you have something to say and no idea yet whether people will pay for it. The setup is short and you keep ownership of your writing and your subscriber list.
 
-**Pricing:**
-- Free to publish
-- 10% of paid subscriptions, plus card fees
+It isn't much help to a company with something else to sell. Its page is all about paid subscriptions, so a business newsletter would be better off with one of the first five tools.
+
+**Where Substack shines:**
+- **Nothing to pay up front**: Costs only begin when you start earning, which removes most of the risk.
+- **Very little to set up**: There are no themes or plans to compare before you can write.
+- **Audio and video too**: A podcast or video can go to the same subscribers as your posts.
+
+**What could be improved:**
+- **The fee never stops**: You'd pay 10% for as long as you're there, however large you get.
+- **Few business tools mentioned**: The page we read doesn't cover automations, segments or A/B tests.
+
+#### Substack pricing
+
+There are no tiers, only a share of what you earn:
+
+- **Free posts**: $0.
+- **Paid subscriptions**: 10% of revenue, plus Stripe's card fees.
 
 ### 8. EmailOctopus
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Best for:** clubs, choirs, small charities and anybody who just wants to send the letter
+- **Best for:** clubs, small charities and anyone with a simple letter to send
+- **Pricing:** Free plan for 2,500 subscribers; Pro from $10/month
+- **What stands out:** Pro costs under a third of beehiiv Lite at 5,000 subscribers
 
-[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. You write, you send, and there isn't much else to do.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool from a UK company. You pick one of its templates or paste in your own HTML, write the letter and send it. There's a form and a landing page for collecting subscribers, and not a great deal beyond that.
 
-Its free plan is as roomy as beehiiv's, with space for 2,500 people. The catch is 10,000 emails a month, so a full list can get four letters. A weekly letter fits, except in a month with five Tuesdays.
+Its free plan has room for 2,500 people, the same as beehiiv's. The difference is a limit of 10,000 emails a month, which means a full list can get four issues. A weekly letter would go over in a month with five sending days.
 
-Paid, it's $31.50 a month at 5,000 people. If you've been on beehiiv Lite for a year and never touched the ads, the referrals or the subscriptions, you'd be saving $77.50 every month for no visible difference.
+If your list is larger, the savings are easy to see. EmailOctopus Pro is $31.50 a month for 5,000 people, so you'd save $77.50 a month compared with beehiiv Lite. For somebody who's never used the ads, referrals or paid subscriptions, not much would change.
 
-**What you'd miss from beehiiv:** ads, paid subscriptions and recommendations. If you weren't using them, nothing.
+#### EmailOctopus pros and cons
 
-**Pros:**
-- Less than a third of beehiiv Lite's price at 5,000 people
-- Free for 2,500 subscribers
-- Unlimited logins on Pro
+This is the one to pick if you want your newsletter to stay small and simple. It's cheap, and Pro lets any number of people log in, which suits a committee or a group of volunteers.
 
-**Cons:**
-- 10,000 emails a month on the free plan
-- No ads or paid subscriptions that we could see
+If you earn money from the letter or expect to, stay on beehiiv. We didn't see ads, paid subscriptions or a recommendation network on EmailOctopus' pricing page.
 
-**[Pricing](https://emailoctopus.com/pricing):**
-- Free: 2,500 subscribers, 10,000 emails a month
-- Pro: $31.50/month for 5,000 subscribers
+**Where EmailOctopus shines:**
+- **A generous free plan**: 2,500 subscribers is enough for many local groups to stay free for years.
+- **Unlimited users on Pro**: Nobody has to share a password, and there's no charge for each person.
+- **Easy to hand over**: There are few settings to explain when someone else takes over the newsletter.
 
-Kit comes up a lot in conversations like this one. Its pricing page wouldn't load for us, so it isn't ranked, but have a look if you sell courses or downloads.
+**What could be improved:**
+- **Reports disappear on the free plan**: They're kept for 30 days, so you can't compare this year with last year.
+- **A sending cap on Free**: beehiiv's free plan has no such limit.
+- **EmailOctopus branding on free emails**: You'll need Pro to remove it.
+
+#### EmailOctopus pricing
+
+There are two [plans](https://emailoctopus.com/pricing), and paying yearly takes 10% off Pro:
+
+- **Starter**: free up to 2,500 subscribers, with 10,000 emails a month.
+- **Pro**: $20/month for 2,500 subscribers, $31.50 for 5,000, $44.50 for 10,000.
+
+## Which beehiiv Alternative Should You Choose?
+
+Match the tool to what your newsletter is supposed to do:
+
+- You want the newsletter, the social posts and the form to work together: **Claritia**
+- You want roughly what beehiiv does for a business, at a lower price: **MailerLite**
+- You care most about design and have a growing list: **Flodesk**
+- You run a software product: **Loops**
+- You sell through webinars or courses: **GetResponse**
+- You want your own site and paid memberships: **Ghost**
+- You want to test a paid newsletter without spending anything: **Substack**
+- You send a simple letter and want a small bill: **EmailOctopus**
+
+Kit often comes up in the same conversations, mostly among people who sell courses and downloads. We didn't rank it here, but it's worth a look if that describes you.
 
 ## When to Stay on beehiiv
 
-We'd stay in any of these cases, and we sell one of the alternatives:
+beehiiv is still the better deal in several cases:
 
-- **Readers or sponsors pay you.** beehiiv takes 0% of subscriptions. Don't give that up for a nicer form.
-- **Other newsletters send you subscribers.** None of the first five tools can replace that.
-- **You write every day to a big list.** Unlimited sending is a bargain at that speed.
-- **You're under 2,500 people and don't need automations.** You're paying nothing for something that works. Close this tab.
+- **Readers or sponsors pay you.** It takes 0% of your subscriptions, and giving that up for a better form builder rarely makes sense.
+- **Other newsletters send you subscribers.** None of the five business tools above has a way to replace that.
+- **You write every day to a large list.** Unlimited sending keeps the price steady at any speed.
+- **You have fewer than 2,500 subscribers and don't need automations.** You're paying nothing for something that works.
 
-You can also keep both. Leave the public letter where it is, and send your customer emails from somewhere else. Just decide who belongs on which list, or some poor person will hear from you twice before breakfast.
+You can also run both. Keep the public newsletter on beehiiv and send customer emails from another tool. If you do, decide which list each person belongs on, so nobody gets the same news from you twice.
 
 ## How to Leave beehiiv With Everything You Own
 
-You can export on every plan, even the free one. An admin will find it under Settings, then Export Data.
+Exports are available on every plan, including the free one. An admin will find them under Settings, then Export Data.
 
-1. **Take the full subscriber export.** There's a quick one too, but it leaves out custom fields and statistics.
-2. **Export your posts.** You'll get the drafts and the archived ones as well.
-3. **Download both the same day.** [The links stop working after 24 hours](https://www.beehiiv.com/support/article/12258595483543-exporting-post-content-or-subscriber-data-from-beehiiv).
-4. **Tell your readers.** The first issue from the new place will look a little different and come from a slightly different address. One line at the top is enough: "Same letter, new envelope."
+1. **Take the full subscriber export.** The quick version leaves out custom fields and statistics.
+2. **Export your posts.** Drafts and archived posts are included.
+3. **Download both files the same day.** [The links stop working after 24 hours](https://www.beehiiv.com/support/article/12258595483543-exporting-post-content-or-subscriber-data-from-beehiiv).
+4. **Tell your readers.** The first issue from the new tool will look a little different and may come from a new address. A line at the top saying so will save you some confused replies.
 
 ## Before You Pick One
 
-Whatever tool you're on next month, try this with your next issue. Look at who clicked the main link and didn't get in touch, and write to just those people three days later. Two sentences and the link again. In a newsletter that's supposed to bring in work, that small email often matters more than the letter did, and most businesses never send it.
+Try one experiment with your next issue, whichever tool you're using. Find the readers who clicked the main link and didn't get in touch, and write to them three days later. Two sentences and the same link are enough.
 
-If you like how that goes, you want a tool that makes it easy, so start with Claritia or MailerLite. If you'd rather spend the time on the next issue, you may be a publisher after all. And if it's the writing that holds you up, here are some [newsletter ideas](/blog/newsletter-ideas).
+If that brings in work, look for a tool that makes this kind of follow-up easy, which points to Claritia or MailerLite. If you'd rather spend the time on writing the next issue, you may be more of a publisher than you thought, and Ghost or beehiiv will suit you better. And if finding something to write about is the hard part, this list of [newsletter ideas](/blog/newsletter-ideas) should help.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for two weeks without entering a card.
 
 ## FAQ
 
 ### What is the best free alternative to beehiiv?
 
-EmailOctopus is free for 2,500 people and 10,000 emails a month. [Sender](https://www.sender.net/pricing/) also stops at 2,500, but gives you 15,000 emails and automations. Both put their own branding on what you send.
+EmailOctopus, which is free for 2,500 people and 10,000 emails a month. [Sender](https://www.sender.net/pricing/) also covers 2,500 people and includes 15,000 emails and automations. Both add their own branding to free emails.
 
 ### Is beehiiv good for a business newsletter?
 
-It's good at newsletters. If yours is a media project with its own audience, use it. If it's there to get people to call you, a marketing tool will do more of the job.
+It's good for writing and sending one. If the newsletter is a media project with its own audience, it's an excellent choice. If the goal is to get people to call or buy, a marketing tool with forms and follow-ups will do more of the work.
 
 ### Is Substack or beehiiv better for paid newsletters?
 
-Substack while you're finding out, since it costs nothing. Once the 10% is more than beehiiv's monthly price, beehiiv is cheaper. For a list of 5,000 on Lite, that's when subscriptions pass about $1,090 a month.
+Substack is better while you're testing the idea, since it costs nothing. beehiiv becomes cheaper once Substack's 10% is more than beehiiv's monthly price. For a list of 5,000 on Lite, that happens when your subscriptions bring in more than about $1,090 a month.
 
 ### Which beehiiv alternative also posts to social media?
 
-Claritia, to LinkedIn, Instagram, X and Facebook.
+Claritia does. It posts to LinkedIn, Instagram, X and Facebook, but not to TikTok, YouTube, Pinterest or Threads.
 
 ### Will I lose subscribers if I switch?
 
-Not from the move itself, because the list is a file and the file is yours. A few people may miss the first issue. Send it to your keenest readers a day early and ask them to reply, and you'll know if it's arriving.
+The move itself doesn't lose anyone, because you export the list as a file and import it into the new tool. Some people may miss the first issue if it lands in spam. Send it to a few of your most engaged readers a day early and ask them to reply, so you know it's arriving.

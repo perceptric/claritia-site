@@ -6,288 +6,387 @@ kind: form
 date: 2027-02-24
 ---
 
-You made a landing page on a Tuesday night and it looks better than your actual website. By Thursday, eleven people have signed up. By Friday you find out that none of them got an email, because the thing that sends the email is a different company, and the connection between the two came undone sometime around Wednesday.
+Leadpages is good at making landing pages, and it doesn't send email. When someone fills in your form, a second tool has to add them to a list and write back to them. You pay for both, and you also look after the connection between them.
 
-That's the trouble with Leadpages for a small team, and it isn't really Leadpages' fault. It makes pages. It's very good at pages. What happens after somebody fills one in is up to you, and you'll need another tool, another login and another bill to do it.
+For a small team, that second part is often the reason to look elsewhere. If the connection stops working, people sign up and hear nothing, and you may only find out when one of them asks.
 
-All 8 tools here make the page and send the email. We read their pricing pages on December 22, 2026, and worked out what each one costs with 2,500 people on your list. Claritia is our product, with prices from December 29, and it's first because we built it for exactly this kind of team. If you test headlines for a living, though, none of these will beat Leadpages at it, and we've put that near the top so you can leave early.
+This guide compares eight Leadpages alternatives that build the page and send the email afterward. To make the prices comparable, we worked out what each would cost a business with 2,500 people on its list that emails them about once a week. If you only want a cheaper page and you're happy with your email tool, there's a short section on that near the end.
 
-## Before You Leave Leadpages
+## Should you leave Leadpages at all?
 
-Log in first. [The pricing page](https://leadpages.com/pricing) says that people with an existing account keep their price and now get A/B testing, AI page creation and text that matches your ads, for nothing extra. New customers pay $99 a month before they can test anything. If you signed up years ago, you might be sitting on a very good deal you haven't looked at since.
+Log in and check your account first. The [pricing page](https://leadpages.com/pricing) says existing customers keep their price and now get A/B testing, AI page creation and text that matches your ads at no extra cost. New customers pay $99 a month before they can run a test, so an old account might be a better deal than you remember.
 
-You should probably stay if:
+It probably makes sense to stay if you:
 
-- You spend real money on ads and test your pages every week
-- You already have an email tool, everybody likes it, and leads show up in it
-- You're on an old price
+- Spend real money on ads and test your pages every week
+- Already have an email tool that everyone likes and that receives your leads
+- Are on an older, lower price
 
-And these are the usual reasons to go:
+These are the common reasons to switch:
 
-- **No email.** We didn't find it on any Leadpages plan.
-- **One person can edit.** Business and Grow have a single editing seat. Three seats start at $199 a month.
-- **Five connections.** That's the limit on Business and Grow. An email tool, a CRM, a calendar and a chat app already make four.
+- **There's no email sending.** We couldn't find it on any Leadpages plan.
+- **Only one person can edit.** Business and Grow have a single editing seat, and three seats start at $199 a month.
+- **Connections are limited.** Business and Grow allow five active integrations. An email tool, a CRM, a calendar and a chat app already use four.
 
-## The 8 Best Leadpages Alternatives in 2027
+## What to look for in a Leadpages alternative
 
-### Quick match
+- **What does it cost at your list size?** Leadpages charges for pages, while most of these tools charge for contacts. A tool that's cheap at 500 people can be expensive at 10,000.
+- **How many pages do you get?** Some plans here include three landing pages and others have no limit. Count how many you have live today.
+- **How much automation is on the plan you'd buy?** One welcome email is easy to find. A series of reminders often needs a higher plan.
+- **Who needs to log in?** Two of these tools have the same single-seat problem as Leadpages or come close to it.
 
-| If this is you | Start with |
-|---|---|
-| "I also have to post about it" | [Claritia](#1-claritia) |
-| "We mostly send a newsletter" | [MailerLite](#2-mailerlite) |
-| "I'm paying for this myself" | [Systeme.io](#3-systeme-io) |
-| "The page is for a webinar" | [GetResponse](#4-getresponse) |
-| "I want reminders that run themselves" | [Moosend](#5-moosend) |
-| "It has to be beautiful" | [Flodesk](#6-flodesk) |
-| "I'd like to ask a person" | [AWeber](#7-aweber) |
-| "We sell a course, and then another course" | [ClickFunnels](#8-clickfunnels) |
+## The 8 best Leadpages alternatives in 2027
 
-To compare prices, we gave everybody the same customer: three people who run kayak tours. They have 2,500 people on their list, email them about once a week in season, and need a new page for every trip. Today they'd pay $49 for Leadpages Business and $33 for MailerLite next to it. That's $82 a month, and it's the number to beat.
+All prices below are billed monthly for 2,500 contacts and about 10,000 emails a month. For comparison, Leadpages Business at $49 plus MailerLite Comfort at $33 comes to $82.
+
+| Tool | Best for | Landing pages | Who can log in | Price a month |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Pages, emails and social posts together | On every plan | [Everyone](/pricing) | $59 |
+| [MailerLite](#2-mailerlite) | Simple newsletters | 10 | 3 people | $33 |
+| [Systeme.io](#3-systeme-io) | Small budgets | 10 funnels | Everyone | $17 |
+| [GetResponse](#4-getresponse) | Webinar sign-ups | Included | Not mentioned | $29 |
+| [Moosend](#5-moosend) | Automated reminders | Included | 5 people | $32 |
+| [Flodesk](#6-flodesk) | Design, and large lists | Included | 1 person | $46 |
+| [AWeber](#7-aweber) | Help from a real person | Unlimited on Plus | Everyone on Plus | $55 |
+| [ClickFunnels](#8-clickfunnels) | Selling courses and products | Unlimited funnels, for now | 2 people | $97 |
+
+Prices come from each company's pricing page, read on December 22, 2026 (Claritia's on December 29).
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams with something new to fill every month
+- **Best for:** small teams that promote something new every month
+- **Pricing:** Free for one person; paid plans at $59, $199 and $499 a month; 14-day trial of Pro
+- **What stands out:** the social posts that lead people to the page are part of the same plan
 
-[Claritia](/platform/forms) is an AI marketing platform with forms, landing pages, email and social posts, and it's our own product. You write one line about what you're promoting. "Fill the sunrise paddle on June 12" is enough. It drafts the headline, the text and the form in your colors, along with the email people get when they sign up, and you change whatever sounds wrong before any of it goes out.
+[Claritia](/platform/forms) is an AI marketing platform that covers campaigns, email, social posts, and forms with landing pages. You type in what you're promoting, for example "fill the sunrise paddle on June 12," and it drafts the page, the form and the email people get after they sign up. The drafts use the colors, fonts and tone it picked up from your website.
 
-A page doesn't have visitors just because it exists, which is the part most tools leave to you. So the posts for Instagram, Facebook, LinkedIn and X can come out of the same plan, on the same calendar, pointing to the same page. You publish the page on your own website.
+It can also write posts for Instagram, Facebook, LinkedIn and X from the same plan, and puts everything on one calendar. That's the clearest difference from the other seven tools, which leave social media to you. You can change any draft, and nothing is sent or published before you approve it.
 
-We don't do heatmaps, split tests or pages that change to match an ad. If you know what those are and use them, you're a Leadpages person.
+After the sign-up, an automated workflow can take over. It might send a confirmation, wait two days, and then send a different message to people who answered a question a certain way. The page itself goes on your own website.
 
-**Pros:**
-- The page, the emails and the posts are drafted together
-- Unlimited teammates on every paid plan
-- No limit on contacts
+What you'd miss from Leadpages is the optimization side. Claritia has no heatmaps, no split tests for pages, and no pages that change to match an ad.
 
-**Cons:**
-- No heatmaps or split tests
-- Form follow-ups from your own domain start on Pro, at $199
-- A small Free plan: 500 emails, 100 form answers and one person
+#### Claritia pros and cons
 
-**Pricing:**
-- Growth: $59/month, 10,000 emails, 2,500 form answers
-- Pro: $199/month, 50,000 emails, 10,000 form answers
+Claritia is a good replacement if you were using Leadpages, an email tool and a social scheduler to promote the same few things. At $59, it costs less than Leadpages and MailerLite together, and the work happens in one place.
 
-**The kayak company pays:** $59 a month
+It's a poor swap if you use Leadpages for its tests. You'd be better off staying where you are. If all you send is a plain newsletter, MailerLite costs $26 a month less.
+
+**Where Claritia shines:**
+- **You promote the page from the same tool**: Emails and posts point to the right page from the start, so there's no copying links between apps.
+- **The whole team can edit**: Every paid plan has unlimited teammates, which fixes one of the main complaints about Leadpages.
+- **Your list can grow for free**: Contacts aren't limited on any plan. You pay for the emails you send instead.
+
+**What could be improved:**
+- **Nothing for testing pages**: If you regularly compare headlines, you'll lose a feature you depend on.
+- **Follow-ups from your own domain cost more**: Campaigns go out from your domain on every plan, but form follow-up emails only do so from Pro, at $199.
+- **Four social networks only**: TikTok, YouTube, Pinterest and Threads aren't covered.
+
+#### Claritia pricing
+
+With 2,500 contacts and weekly emails, Growth is the plan you'd need:
+
+- **Free**: $0 for one person. 500 emails and 100 form submissions a month.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 2,500 submissions, with CRM sync.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 10,000 submissions.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and unlimited submissions.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage with its landing page and signup form tools](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** people who already use it next to Leadpages
+- **Best for:** newsletters, especially if you already pay for it alongside Leadpages
+- **Pricing:** Free plan; Comfort $33/month; Power $49/month for 2,500 subscribers
+- **What stands out:** you may be able to cancel Leadpages without buying anything new
 
-[MailerLite](https://www.mailerlite.com/) is an email newsletter tool that also makes landing pages and small websites. A lot of Leadpages customers have it as their other tool. If you're one of them, go and look at the menu on the left, because you might be paying $49 a month for something you already own.
+[MailerLite](https://www.mailerlite.com/) is an email newsletter tool that also makes landing pages and small websites. Many people use it next to Leadpages, so if that's you, look for the page builder in your account before you shop around. You could be paying $49 a month for something you already have.
 
-Comfort comes with ten landing pages, 50 automations and three logins. It lists A/B tests for landing pages too. Ten pages is enough for the kayakers if they take down a trip once it's over, which they should be doing anyway.
+The Comfort plan includes ten sites, ten forms, 50 automations and three logins. A new sign-up goes straight onto your list, and an automation can send the welcome email and any reminders after it.
 
-**Pros:**
-- Easy to learn, so summer staff can use it
-- 30% off for nonprofits
-- People who unsubscribe don't count
+It lists A/B tests for landing pages as well, though they're more basic than what Leadpages offers. For a business that changes its page a few times a year, they're probably enough.
 
-**Cons:**
-- Ten pages on Comfort
-- Lighter testing than Leadpages
-- Nothing for social posts
+The limit to plan around is the ten sites. If you make a page for every event and never take the old ones down, you'll reach it.
 
-**[Pricing](https://www.mailerlite.com/pricing) (2,500 people):**
-- Free: up to 250 people, 1 landing page
-- Comfort: $33/month
-- Power: $49/month, unlimited everything
+#### MailerLite pros and cons
 
-**The kayak company pays:** $33 a month, which is what it pays already
+MailerLite is the easiest move for anyone whose marketing is mostly a newsletter. It's quick to learn, and at $33 it's among the cheaper tools here.
+
+If you need lots of pages at once, compare AWeber Plus, which doesn't limit them. If you also want help with social posts, MailerLite has nothing for that, and Claritia does.
+
+**Where MailerLite shines:**
+- **Simple enough for occasional users**: Someone who sends an email twice a month can find their way back in without relearning it.
+- **Fair counting**: People who unsubscribe or bounce don't count toward your plan.
+- **30% off for nonprofits**: That brings Comfort for 2,500 people down to about $23 a month.
+
+**What could be improved:**
+- **Ten sites on Comfort**: More than that means Power, at $49.
+- **A very small free plan**: It stops at 250 subscribers and one landing page, so most people coming from Leadpages will need to pay.
+- **Sending limits aren't clear**: One help answer says you move up a tier when you pass Comfort's limit, and another says you upgrade or wait.
+
+#### MailerLite pricing
+
+Here's what [MailerLite](https://www.mailerlite.com/pricing) charges for 2,500 subscribers. Yearly billing takes off 10%:
+
+- **Free**: $0, for up to 250 subscribers and 1 landing page.
+- **Comfort**: $33/month. 10 sites, 50 automations and 3 seats.
+- **Power**: $49/month. Unlimited sites, automations, emails and seats.
 
 ### 3. Systeme.io
 
 [![Systeme.io's homepage](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** one person, a small budget and a lot of ideas
+- **Best for:** one person selling online on a small budget
+- **Pricing:** Free plan; Startup $17/month; Webinar $47/month; Unlimited $97/month
+- **What stands out:** the free plan covers 2,000 contacts and unlimited emails
 
-[Systeme.io](https://systeme.io/) is a tool for selling online, with pages, email, courses and a blog in one account. The free plan covers 2,000 contacts, never expires and sends as many emails as you like. We had to read that one again.
+[Systeme.io](https://systeme.io/) puts funnels, email, a website, courses and a blog in one account. It's the cheapest tool here for a list of 2,500, and the free plan has no end date.
 
-Pages here are part of a funnel, which only means that one leads to the next. Somebody books the sunrise paddle, pays, and on the page after that you offer them a dry bag. It suits people who sell things online more than people who take bookings, but it does both.
+Pages are built as part of a funnel, which is just a set of pages that follow each other. Someone signs up on the first page, pays on the second, and sees a related offer on the third. That's helpful if you sell something online. If you only need a sign-up page, you can build one and ignore the rest.
 
-Check the connections before you fall for the price. The list is short: Stripe, PayPal, Google Sheets, Zoom and a few others.
+You can have as many assistant accounts as you like, even on the free plan, so sharing the work costs nothing extra. Systeme.io doesn't take a share of your sales either.
 
-**Pros:**
-- A free plan you could run a small business on
-- Unlimited emails on every plan
-- No fee on sales
+The weak spot is connecting it to other software. The list includes Stripe, PayPal, Google Sheets, Google Calendar, Zoom, ActiveCampaign, SendGrid and Twilio. If you depend on a CRM such as HubSpot, check whether you can work without the link.
 
-**Cons:**
-- Few connections to other tools
-- One automation rule on the free plan
-- Busy, because it tries to do everything
+#### Systeme.io pros and cons
 
-**[Pricing](https://systeme.io/pricing):**
-- Free: 2,000 contacts, 3 funnels
-- Startup: $17/month, 5,000 contacts, 10 funnels
-- Webinar: $47/month, 10,000 contacts
+If you pay your own software bills and want pages, email and perhaps a course in one place, start here. The free plan will tell you within a week whether it suits you.
 
-**The kayak company pays:** $17 a month. It's 500 people too popular for the free plan.
+Look elsewhere if your brand depends on polished design, where Flodesk does better, or if your leads have to land in a CRM your team already uses.
+
+**Where Systeme.io shines:**
+- **A free plan you can actually run on**: 2,000 contacts, three funnels and unlimited emails is enough for many one-person businesses.
+- **Low prices as you grow**: Startup covers 5,000 contacts for $17, while MailerLite would charge $49 for the same list.
+- **Payments are built in**: You can sell a ticket or a course from the page without a separate shop.
+
+**What could be improved:**
+- **Few connections**: The short list may mean moving data by hand.
+- **Little automation on Free**: You get one rule and one campaign, so follow-ups stay basic until you upgrade.
+- **There's a lot on the screen**: Courses, communities and blogs all have their own menus, which can be distracting if you came for a page.
+
+#### Systeme.io pricing
+
+Every [plan](https://systeme.io/pricing) has unlimited emails, and the main difference is how many contacts and funnels you get:
+
+- **Free**: $0. 2,000 contacts, 3 funnels and 1 custom domain.
+- **Startup**: $17/month. 5,000 contacts and 10 funnels.
+- **Webinar**: $47/month. 10,000 contacts, 50 funnels and evergreen webinars.
+- **Unlimited**: $97/month. No limit on contacts or funnels.
 
 ### 4. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** pages that invite people to a webinar
+- **Best for:** landing pages that invite people to a webinar
+- **Pricing:** Starter $29/month; Marketer $69/month; Creator $79/month for 2,500 contacts
+- **What stands out:** the sign-up page, the reminders and the webinar can all run in one account
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform with landing pages, funnels and webinars. If your page says "Join us live on Thursday", this is the one, because the page, the reminder and the webinar itself can all be here. You need the Creator plan for that.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform with landing pages, sales funnels and webinars. If your page exists to fill a live session, it covers the whole process. People sign up on the page, get their reminders by email, and join the webinar in the same tool. Webinars need the Creator plan.
 
-Without a webinar, look at Starter. It has pages, popups, unlimited sending, a welcome series and one automation of your own. One. The day you want a second, it's $69 instead of $29.
+You don't have to run webinars to use it. Starter includes landing pages, forms, popups, AI writing and unlimited emails, so you get pages and email together for $20 less than Leadpages Business on its own.
 
-**Pros:**
-- Unlimited emails on every plan
-- A page builder and popups from the first plan
-- Half price for charities
+The catch is automation. Starter gives you a welcome series and one automation of your own. If you want a reminder before an event and a thank-you after a purchase, you'll need Marketer, and the price goes from $29 to $69.
 
-**Cons:**
-- Big jump for a second automation
-- A long menu, and you'll ignore half of it
-- Webinars only on Creator
+#### GetResponse pros and cons
 
-**[Pricing](https://www.getresponse.com/pricing) (2,500 contacts):**
-- Starter: $29/month
-- Marketer: $69/month
-- Creator: $79/month
+GetResponse is worth a close look if you teach, coach or sell through live sessions. Creator costs $79 and saves you from paying for a separate webinar tool.
 
-**The kayak company pays:** $29 a month
+Without webinars, it's harder to recommend past Starter. Moosend has unlimited automations for $32, so it's a better pick if reminders are what you're after.
+
+**Where GetResponse shines:**
+- **Pages and popups from the first plan**: You can collect sign-ups in two ways without upgrading.
+- **No limit on emails**: You can write to your list as often as you like on any plan.
+- **Charities pay half**: The 50% discount applies to every monthly plan, and it's the largest nonprofit offer on this list.
+
+**What could be improved:**
+- **A steep second step**: Needing just one more automation adds $40 a month.
+- **Funnels and cart emails aren't on Starter**: Online shops should compare prices starting from Marketer.
+- **Lots of menus**: Webinars, courses, funnels and web push all sit alongside email, and most small teams will use only some of it.
+
+#### GetResponse pricing
+
+For 2,500 contacts, these are the monthly [prices](https://www.getresponse.com/pricing), with 18% off if you pay yearly:
+
+- **Starter**: $29/month. Landing pages, popups, unlimited emails and 1 automation.
+- **Marketer**: $69/month. Unlimited automations, sales funnels and abandoned cart emails.
+- **Creator**: $79/month. Adds webinars, courses and a website builder.
 
 ### 5. Moosend
 
 [![Moosend's homepage](/assets/blog/tools/moosend.webp)](https://moosend.com/)
 
-**Best for:** businesses that keep forgetting the reminder
+- **Best for:** businesses that want reminders to go out by themselves
+- **Pricing:** Pro $32/month for up to 3,000 contacts; custom Moosend+ and Enterprise plans
+- **What stands out:** unlimited automations on its only standard plan
 
-[Moosend](https://moosend.com/) is an email tool that's mostly about automation. It comes with ready-made recipes, so you don't have to work out the logic yourself. You pick one and change the words. "Meet us at the north ramp, not the marina" two days before every trip would save the kayak company about forty phone calls a summer. (We made up the forty. Ask anyone who runs tours, though.)
+[Moosend](https://moosend.com/) is an email marketing tool with a strong focus on automation. It's now part of Constant Contact. You get landing pages and sign-up forms alongside ready-made automation recipes, so you can pick a common sequence and change the wording instead of building it from nothing.
 
-There's one plan with a public price, and it has everything most people need: pages, forms, unlimited emails and A/B tests for five people.
+A tour company, for example, could send everyone a note two days before each trip with the meeting point and what to bring. Set that up once and it runs for every booking.
 
-In the trial your page stays unpublished. You can build it, but nobody outside can see it until you pay.
+There's only one plan with a public price, which makes comparing easy. Pro includes unlimited emails, automations, pages and forms, plus A/B tests, an AI writer and five team members.
 
-**Pros:**
-- Automation on the only plan there is
-- Five team members
-- 25% off for nonprofits
+One warning about the trial. It lasts 30 days, which is generous, but your landing page stays unpublished until you pay. You can build and preview it, though you can't collect real sign-ups.
 
-**Cons:**
-- About 80 connections, where Leadpages lists over 200
-- You can't publish a page in the trial
-- No free plan
+#### Moosend pros and cons
 
-**[Pricing](https://moosend.com/pricing/) (up to 3,000 contacts):**
-- Pro: $32/month, or $26 billed yearly
+Moosend gives you more automation for the money than GetResponse, and there's no higher plan to be pushed toward. Teams of up to five will find everything they need in Pro.
 
-**The kayak company pays:** $32 a month
+If you depend on unusual integrations, check the list first, since it has about 80 while Leadpages has over 200. And if you'd like to start for free, Systeme.io is the better option.
+
+**Where Moosend shines:**
+- **Nothing is held back**: Automations, tests and pages all come at $32, so you won't discover halfway through that a feature needs an upgrade.
+- **Five logins**: That's four more editors than Leadpages gives you on Business.
+- **Discounts add up**: Nonprofits get 25% off on top of the 20% saving for yearly billing.
+
+**What could be improved:**
+- **You can't test a live page for free**: The trial won't show you how real visitors respond.
+- **No free plan**: After 30 days, you pay or stop.
+- **Extras need a custom quote**: Transactional email, a dedicated IP and single sign-on aren't part of Pro.
+
+#### Moosend pricing
+
+[Pro](https://moosend.com/pricing/) is priced by contacts, and the bands jump from 2,000 to 3,000:
+
+- **Pro, 3,000 contacts**: $32/month, or $26 billed yearly.
+- **Pro, 5,000 contacts**: $48/month, or $38 billed yearly.
+- **Moosend+ and Enterprise**: custom, for transactional email, single sign-on and larger teams.
 
 ### 6. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** people whose customers judge them by their taste
+- **Best for:** brands where design matters, and people with big lists
+- **Pricing:** Free plan for forms and pages; Email $46/month; Everything $99/month
+- **What stands out:** the price stays the same however many subscribers you have
 
-[Flodesk](https://flodesk.com/) is an email and landing page tool for people who notice fonts. If you photograph weddings for a living, you'll see why it's on this list in about ten seconds.
+[Flodesk](https://flodesk.com/) makes emails, forms, landing pages and checkout pages, with a clear emphasis on looking good. The templates suit photographers, stylists, florists and other businesses whose customers notice typography. An AI builder can also draft a design from a sentence.
 
-It charges the same whether you have 200 people or 200,000. At 2,500 that's nothing special. If your list is big and getting bigger, it could be the cheapest thing here in a couple of years. You can make forms and pages on the free plan, but sending emails needs the paid one.
+Its pricing is unusual. You pay $46 a month whether your list has 200 people or 200,000. At 2,500 contacts, that's more than MailerLite, but the two are nearly level by 5,000, and at 10,000 MailerLite's Comfort costs $89.
 
-Only one person can log in on that plan, so if a single editing seat is why you're leaving Leadpages, you'd be walking into the same room by another door.
+You can publish forms and landing pages on the free plan. Emails and automations need the Email plan, so for this comparison, treat $46 as the starting price.
 
-**Pros:**
-- The nicest templates on this list
-- The price never grows with your list
-- A link-in-bio page too
+Flodesk keeps the single seat you may be trying to get away from. A second person can only log in on Everything, at $99 a month.
 
-**Cons:**
-- One seat until the $99 plan
-- No heatmaps that we could see
-- Free plan doesn't send
+#### Flodesk pros and cons
 
-**[Pricing](https://flodesk.com/pricing) (any list size):**
-- Free: forms and landing pages
-- Email: $46/month
-- Everything: $99/month, 3 seats, checkouts
+Flodesk is a strong choice for someone who works alone, cares about how things look, and expects the list to grow. You'll always know next month's bill.
 
-**The kayak company pays:** $46 a month
+For a team of two or three, it gets expensive. Moosend includes five people for $32, and Claritia includes everyone for $59.
+
+**Where Flodesk shines:**
+- **Attractive templates**: You can publish something that looks designed without hiring a designer.
+- **A flat price**: Growing from 2,500 to 25,000 subscribers doesn't change what you pay.
+- **Useful extras for social media**: A link-in-bio page is included, even on the free plan.
+
+**What could be improved:**
+- **One seat on Email**: Sharing the work means doubling the bill.
+- **Selling costs extra**: Checkouts and subscriptions are only on Everything.
+- **No heatmaps that we could find**: If you study how visitors use a page, you'll miss what Leadpages offers on its higher plans.
+
+#### Flodesk pricing
+
+[Flodesk's prices](https://flodesk.com/pricing) apply to any list size:
+
+- **Free**: $0. Forms, landing pages and link in bio, without sending emails.
+- **Email**: $46/month, or $38 billed yearly. Unlimited subscribers, emails and automations.
+- **Everything**: $99/month, or $79 billed yearly. Adds checkouts, sales pages and 3 seats.
 
 ### 7. AWeber
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-**Best for:** anyone who'd rather talk to someone
+- **Best for:** people who want to reach support at any hour
+- **Pricing:** Lite $35/month; Plus $55/month for 2,500 subscribers
+- **What stands out:** 24/7 support, and AWeber moves your account for free
 
-[AWeber](https://www.aweber.com/) is an email tool with landing pages and support at any hour. They'll also move your account over from your old tool for free. If the last time you connected two pieces of software you ended up lying on the floor, that's worth more than any feature.
+[AWeber](https://www.aweber.com/) is an email tool with landing pages, sign-up forms and simple online sales. What makes it interesting for someone leaving Leadpages is the help you get. Support runs around the clock, and their team will bring your list and account over from another tool at no charge.
 
-Lite has three landing pages and three automations. The kayak company would use up three pages by the middle of May, so it would be on Plus. You can sell from a page as well, and AWeber keeps 1% of the sale on Lite or 0.6% on Plus.
+Lite covers three landing pages and three automations. That's fine for one main offer, but a business with a new page for each event will run out quickly. Plus removes both limits, along with the limit on users.
 
-**Pros:**
-- Support around the clock, and free migration
-- Sell straight from a page
-- Unlimited pages, automations and users on Plus
+You can sell products and subscriptions from a page, too. AWeber takes 1% of each sale on Lite and 0.6% on Plus, so on $1,000 of sales you'd pay $10 or $6.
 
-**Cons:**
-- Three pages on Lite
-- Takes a small cut of sales
-- Emails are capped by your list size
+#### AWeber pros and cons
 
-**[Pricing](https://www.aweber.com/pricing.htm) (2,500 people):**
-- Lite: $35/month
-- Plus: $55/month
+AWeber is a comfortable choice if software frustrates you and you'd like someone to call. There's even a "Done For You" option, where their team builds your first email template, landing page and welcome series.
 
-**The kayak company pays:** $55 a month
+If you're confident setting things up yourself, you can pay less. Moosend includes unlimited pages and automations for $32, compared with $55 for AWeber Plus.
+
+**Where AWeber shines:**
+- **Support when you need it**: Help is available at any hour on Lite, and Plus adds priority phone, chat and email support.
+- **Free migration**: Moving a list is the step many people dread, and here someone else does it.
+- **Plus has very few limits**: Pages, automations, lists and users are all unlimited.
+
+**What could be improved:**
+- **Lite is tight**: Three pages and one list won't last long if you run several offers.
+- **A fee on sales**: Systeme.io doesn't charge one.
+- **Emails are capped**: You can send 10 times your list size on Lite and 12 times on Plus, while Moosend and GetResponse don't set a limit.
+
+#### AWeber pricing
+
+These are the [monthly prices](https://www.aweber.com/pricing.htm) for 2,500 subscribers:
+
+- **Lite**: $35/month, or $29.17 billed yearly. 3 landing pages, 3 automations and 3 users.
+- **Plus**: $55/month, or $45.83 billed yearly. Unlimited pages, automations and users.
 
 ### 8. ClickFunnels
 
 [![ClickFunnels' homepage](/assets/blog/tools/clickfunnels.webp)](https://www.clickfunnels.com/)
 
-**Best for:** businesses that sell in several steps
+- **Best for:** businesses that sell courses or products in several steps
+- **Pricing:** Launch $97/month; Scale $197/month; Optimize $297/month
+- **What stands out:** a store, courses and a sales pipeline come with the pages
 
-[ClickFunnels](https://www.clickfunnels.com/) is a sales funnel builder with a store, courses, email and automations inside. It's the only one here that costs more than the $82 we started with, and it's here because some people came to Leadpages for a page and actually needed a shop.
+[ClickFunnels](https://www.clickfunnels.com/) is a sales funnel builder with landing pages, an online store, courses, appointments, email and automations. It's the only alternative here that costs more than Leadpages and an email tool together.
 
-If the kayak company ever filmed a course on paddling and wanted to sell it to people a thousand miles from any of its boats, then the page, the payment and the lessons could all live here. For one sign-up form about Saturday, it's a very big truck.
+It earns a place because some people outgrow a landing page builder in this direction. If you sell a course and then a more advanced one, you need checkouts, lessons and follow-up emails, and ClickFunnels has all of them under one login.
 
-**Pros:**
-- Checkouts, courses and a store included
-- 10,000 contacts and 50,000 emails on the first plan
-- Unlimited visitors
+Launch is roomy as well, with 10,000 contacts and 50,000 emails a month. A list of 2,500 has plenty of space to grow before the next plan.
 
-**Cons:**
-- $97 is the cheapest plan
-- Two team members on Launch
-- Live chat support starts at $197
+For a page and a confirmation email, though, it's far more software than you need, and you'd be paying for the store whether you use it or not.
 
-**[Pricing](https://www.clickfunnels.com/pricing):**
-- Launch: $97/month
-- Scale: $197/month
-- Optimize: $297/month
+#### ClickFunnels pros and cons
 
-**The kayak company pays:** $97 a month, and mostly for things it doesn't sell
+ClickFunnels makes sense when the page is the start of a sale and you have several products to offer afterward. If you'd otherwise pay for a course platform and a shop, $97 is easier to justify.
 
-## Leadpages Alternatives Comparison
+Try Systeme.io first if you're on a budget. It has funnels, courses and payments from $0, and you can move up later if it feels too limited.
 
-Same company in every row: 2,500 people, about four emails a month, a new page for each trip. All billed monthly.
+**Where ClickFunnels shines:**
+- **Everything for selling is included**: Courses, checkouts and a store come with even the cheapest plan.
+- **Big allowances**: 10,000 contacts on Launch would cost $89 on MailerLite's Comfort plan without any of the selling tools.
+- **Visitors are unlimited**: Like Leadpages, it won't charge you for a busy week.
 
-| Tool | Monthly bill | Landing pages | Who can log in |
-|---|---|---|---|
-| Leadpages Business and MailerLite | $82 | 50 | 1 editor, plus 3 |
-| [Claritia](/pricing) | $59 | On every plan | Everyone |
-| MailerLite Comfort | $33 | 10 | 3 |
-| Systeme.io Startup | $17 | 10 funnels | Everyone |
-| GetResponse Starter | $29 | Included | Not on the page |
-| Moosend Pro | $32 | Included | 5 |
-| Flodesk Email | $46 | Included | 1 |
-| AWeber Plus | $55 | Unlimited | Everyone |
-| ClickFunnels Launch | $97 | Unlimited funnels, for now | 2 |
+**What could be improved:**
+- **High starting price**: $97 is more than five times what Systeme.io's first paid plan costs.
+- **Two people on Launch**: A third teammate means moving to Scale, for another $100 a month.
+- **Live chat support starts at $197**: That's awkward for beginners, who usually need the most help.
 
-Seven of the eight cost less than what the company has now. What you give up for that is the testing. If you've never opened the heatmap, you won't notice.
+#### ClickFunnels pricing
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your next page and the email that goes with it drafted from one line.
+There's a free trial, but the [plans page](https://www.clickfunnels.com/pricing) doesn't say how long it lasts:
 
-## A Page and an Email You Can Copy
+- **Launch**: $97/month, or $81 billed yearly. 10,000 contacts and 2 team members.
+- **Scale**: $197/month, or $164 billed yearly. 75,000 contacts and 5 team members.
+- **Optimize**: $297/month, or $248 billed yearly. 150,000 contacts and 10 team members.
 
-The tool gives you the boxes. What goes in them is still on you, and that's usually where the Tuesday night goes. So here's a page for the sunrise trip:
+## Which Leadpages alternative should you choose?
+
+- You also have to write the emails and posts for each page: **Claritia**
+- You mainly send a newsletter: **MailerLite**
+- You're paying for this yourself and want the lowest bill: **Systeme.io**
+- You fill webinars or live classes: **GetResponse**
+- You want reminders and follow-ups to run by themselves: **Moosend**
+- You care about design and your list is growing fast: **Flodesk**
+- You'd like someone to help you move: **AWeber**
+- You sell courses or products in several steps: **ClickFunnels**
+
+Before you commit, build one real page for something that's coming up, and sign up on it with your own email. If a reply arrives and it sounds like you, the tool is doing its job.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see your next page drafted together with the email that follows it.
+
+## A page and an email you can copy
+
+A new tool won't decide what your page says. Here's a short example for a kayak company that you can adapt:
 
 :::copy The page
 **See the sun come up from the water**
@@ -298,14 +397,14 @@ Saturday, June 12, 5 to 7 am. Eight places. $65, and that's everything.
 
 Your name
 Your email
-Have you been in a kayak before? (Yes / No / I fell out of one)
+Have you been in a kayak before? (Yes / No)
 
 **[Save my place]**
 :::
 
-There's no "unforgettable experience" in it. The headline is the thing you'd see if you went, and the next four lines answer what a nervous beginner would ask: do I need to know how, what do I bring, when is it, and is there anything extra to pay.
+The headline describes what you'd see on the trip. The lines below it answer what a nervous beginner would ask: whether they need experience, what to bring, when it is, and whether anything costs extra.
 
-Name and email would've been enough. The third question is there because the guide will use it. She'll put the first-timers in the wide boats. If you add a question to yours, ask yourself what you'd do differently with the answer. If it's nothing, take it out.
+The third question is there because the guide will use the answer to choose a boat. If you add a question to your own form, make sure you'd do something with the reply. Otherwise, leave it out.
 
 :::copy The email, a minute later
 **Subject:** You're coming on Saturday, Ana
@@ -318,55 +417,51 @@ Wear something that can get wet and bring a warm layer for the first half hour. 
 
 If something comes up, reply by Thursday and we'll give your boat to the next person in line.
 
-See you in the dark,
+See you on the water,
 Jo
 :::
 
-The first line is the only reason Ana opened it, so it goes first. The last part looks like politeness, and it is, but it also saves $65. People will happily tell you they can't come if you make it easy.
+Put the confirmation in the first line, since that's what people open the email to check. The note about canceling helps you as well, because people are more likely to tell you they can't come when it's easy to do.
 
-## If You Only Need the Page
+## If you only need a cheaper page
 
-Maybe your email tool is fine and it's only the page you want to pay less for. Then you don't need any of the above.
+If you're happy with your email tool, you don't need any of the eight tools above.
 
-[Carrd](https://carrd.co/docs/pro/plans) is $19 a year for ten small sites, with forms and your own domain. Not a month. A year. Its forms connect to MailerLite, Mailchimp, Kit, Klaviyo and others. For one page that doesn't change much, we can't think of a reason to pay more.
+[Carrd](https://carrd.co/docs/pro/plans) costs $19 a year for ten small sites with forms and your own domain. Its forms connect to MailerLite, Mailchimp, Kit, Klaviyo and others. For a single page that rarely changes, it's hard to justify paying more.
 
-[Instapage](https://instapage.com/lp) is at the other end, from $79 a month billed yearly. It's for teams with a lot of ads who want a matching page for each one, so it goes after Leadpages at the thing Leadpages does best. If ads aren't a serious line in your budget, you don't need it.
+[Instapage](https://instapage.com/lp) goes the other way, from $79 a month billed yearly. It's for teams that run many ads and want a matching page for each, so it competes with Leadpages on ad pages and testing.
 
-## How to Move Without Losing Sign-Ups
+## How to move without losing sign-ups
 
-Do this while the old account is still open. Leadpages keeps your form answers only as long as you're paying.
+Do this while your old account is still open, because Leadpages only keeps your form answers while you're paying.
 
-1. **Download your leads.** You can export them from Business and up. Do it even if they're all in your email tool already.
-2. **Copy the words and pictures** from your two busiest pages.
-3. **Rebuild those two.** Leave the rest. Half of them are for things that finished in 2024.
-4. **Sign up on both yourself,** and check that the email comes.
-5. **Change the links.** Ads, email signature, and the one in your Instagram bio, which everybody forgets.
-6. **Wait two weeks,** then look at the old pages. If anyone's still signing up there, an old link is out in the world somewhere. Find it before you cancel.
+1. **Download your leads.** You can export them on Business and up. Keep a copy even if they're already in your email tool.
+2. **Save the words and pictures** from your two busiest pages.
+3. **Rebuild those two first.** Many of your old pages are probably for offers that have ended.
+4. **Sign up on both pages yourself** and check that the email arrives.
+5. **Change the links** in your ads, email signature and social media bios.
+6. **Wait two weeks, then check the old pages.** New sign-ups there mean an old link is still out there somewhere. Find it before you cancel.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and rebuild your busiest page before you cancel anything.
 
-If you want to pay as little as possible, Systeme.io. If you mostly write a newsletter, MailerLite. If the page is only one piece of what you have to get done by Friday, with the emails and the posts still to write, try Claritia.
-
-Then build one real page in it, for something that's actually coming up. Sign up on it with your own email. If the reply lands in your inbox and it sounds like you, you're done looking.
-
-## FAQ
+## Leadpages alternatives FAQs
 
 ### Is there a free Leadpages alternative?
 
-Yes. Systeme.io is free for up to 2,000 contacts, with email. [EmailOctopus](https://emailoctopus.com/pricing) has a free plan with one landing page and room for 2,500 subscribers. MailerLite's has one page as well, for up to 250 people.
+Yes. Systeme.io is free for up to 2,000 contacts, with email included. [EmailOctopus](https://emailoctopus.com/pricing) has a free plan with one landing page and up to 2,500 subscribers, and MailerLite's covers one page and 250 people.
 
 ### What's the cheapest Leadpages alternative?
 
-For a page on its own, Carrd at $19 a year. For pages and email with 2,500 people, Systeme.io at $17 a month.
+Carrd, at $19 a year, if you only need the page. For pages and email with a list of 2,500, Systeme.io costs $17 a month.
 
 ### Can I use my own domain?
 
-Usually. Claritia puts the page on your own site, Systeme.io includes one custom domain for free, and ClickFunnels Launch has five. For the others, look for "custom domain" in the plan table before you pay.
+Usually, but check the plan. Claritia puts the page on your website, Systeme.io includes one custom domain for free, and ClickFunnels Launch has five.
 
-### Which one is best for real estate or local services?
+### Which alternative is best for real estate or local services?
 
-You'll want a page for each listing or offer and a quick reply to whoever asks. Claritia and MailerLite both fit. If you're not sure what to ask people, we have some [lead capture form examples](/blog/lead-capture-form-examples).
+You'll want a page for each listing or offer and a fast reply to anyone who asks. Claritia and MailerLite both work well for that. These [lead capture form examples](/blog/lead-capture-form-examples) can help you decide what to ask.
 
 ### Will leaving Leadpages hurt my Google ranking?
 
-Probably not. Pages made for an ad or an email rarely get much from search. If one of yours does, keep the same address or redirect the old one.
+Probably not, since pages made for ads or emails rarely get much search traffic. If one of yours does, keep the same address or redirect the old one.

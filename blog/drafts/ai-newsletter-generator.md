@@ -6,262 +6,355 @@ kind: email
 date: 2027-06-25
 ---
 
-"Summer is here, and there's no better time to think about your garden!"
+An AI can write you a newsletter in about 20 seconds. If all you typed was "write a newsletter for our garden center," it will open with something like "Summer is here, and there's no better time to think about your garden!" There's nothing wrong with that sentence, but nobody is going to forward it to a friend.
 
-You've read that newsletter. Everybody has. It takes an AI about twenty seconds to write, there isn't a single mistake in it, and nobody has ever forwarded it to a friend.
+The result gets much better when you give the tool something real to work with, even if it's one line about a question customers keep asking. That's also the easiest way to choose between these tools, because they expect different things from you. Some turn a single idea into a designed email. Others help you sort a pile of notes, or send out articles you've already published.
 
-The AI isn't really to blame. Somebody typed "write a newsletter for our garden center" and pressed enter, and it did its best with nothing. Give the same tool a sentence from the person who works at the till ("four people this week came in holding split tomatoes") and it has something to say.
+This guide compares seven AI newsletter generators by what you start with, what they leave for you to do, and what each issue ends up costing. At the end you'll find two prompts that work in any of them.
 
-So we've sorted this list by what you'd be handing over: one idea, a messy pile of notes, or articles you've already written. The tools are quite different at each. We read their pricing and help pages on December 22, 2026, and our own on December 29. We haven't run the same issue through all seven, so don't expect scores. We do make one of them, Claritia, and it's first because most small businesses start with one idea.
+## What is an AI newsletter generator?
 
-## What Is an AI Newsletter Generator?
+An AI newsletter generator turns a sentence, some notes or a set of articles into a newsletter you can edit. Most of them design it too, and most can send it to your subscribers.
 
-An AI newsletter generator is a tool that takes a sentence, some notes or a set of articles and turns them into a newsletter you can edit. Most of them design it as well, and most can send it.
+Depending on the tool, it can:
 
-Think of a very fast junior writer on their first day. They'll have a draft on your desk before you've sat down. They've also never met your customers, and they don't know what happened at the last workshop.
+- Write a first draft from an idea or your notes
+- Lay the issue out in your colors
+- Shorten a section or suggest a different opening
+- Summarize a long article you paste in
+- Send the issue to your mailing list
 
-Between them, these tools can:
+Check the last one before you pick. If the tool has no mailing list, you'll be copying text into a second one for every issue.
 
-- Write a first version from an idea or your notes
-- Lay it out in your colors
-- Shorten things, and try a different opening
-- Sum up a long article you paste in
-- Send the issue, if there's a mailing list inside
+## Start with what you already have
 
-Check that last one early. Without a list, you'll be copying text into a second tool every single time.
-
-## What Do You Have to Work With?
-
-Let's say you run a garden center with 1,000 people on your list. The August issue should go out on Tuesday, and this is what's on your desk:
+Picture a garden center with 1,000 people on its list. The August issue is due on Tuesday, and these are the notes:
 
 1. A supplier's page about a battery mower, back in stock on August 2
-2. A note that you're closing early on Saturday, August 7
-3. A post from two summers ago, on your website, about laying a drip hose
-4. A message from Priya at the till: "4 people this week with split tomatoes, all asking what they did wrong"
-5. The seed-saving morning, August 14, 10 to noon, free, 12 places
+2. A reminder that the shop closes early on Saturday, August 7
+3. An article from two summers ago about laying a drip hose
+4. A message from Priya, who works at the till: "4 people this week with split tomatoes, all asking what they did wrong"
+5. A free seed-saving morning on August 14, 10 to noon, with 12 places
 
-If you hand all five to an AI and ask for a newsletter, there's a good chance it opens with the mower. That page has the most words. But no customer came in asking about a mower.
+If you gave all five to an AI and asked for a newsletter, it might well lead with the mower, because that page has the most words. The note that readers would care about is number 4, and it's only one line long.
 
-The one worth reading is number 4, and it's one line long. Keep that in mind when you compare tools, because some of them can help you spot it and others assume you already have.
+So before you compare features, decide which situation is closest to yours:
 
-## The 7 Best AI Newsletter Generators in 2027
+- **One idea**: you know the story, and you need it written, designed and sent.
+- **A pile of notes**: you need help deciding what matters before anything gets written.
+- **Articles on your website**: the content exists, and it only has to reach people.
 
-### Quick match
+## The 7 best AI newsletter generators in 2027
 
-| You're starting with | Try first |
-|---|---|
-| One idea, and it should be on social media too | [Claritia](#1-claritia) |
-| One idea and lovely photos | [Flodesk](#2-flodesk) |
-| One idea, and a list you don't want to move | [Brew](#3-brew) |
-| A question for your readers | [Mailmodo](#4-mailmodo) |
-| A pile like the one above | [Claude](#5-claude) |
-| Articles that are already on your website | [MailerLite](#6-mailerlite) |
-| An association with thousands of members | [rasa.io](#7-rasa-io) |
+| Tool | Best for | Where you start | Price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | A newsletter with matching social posts | One idea | $59, or a free plan |
+| [Flodesk](#2-flodesk) | Photo-led newsletters to a large list | One idea and good pictures | $46 |
+| [Brew](#3-brew) | Better design without changing email tools | One idea | $99 |
+| [Mailmodo](#4-mailmodo) | Getting answers from readers | A question or a sign-up | $99, or a free plan |
+| [Claude](#5-claude) | Sorting notes and long articles | A pile of notes | $20, or a free plan |
+| [MailerLite](#6-mailerlite) | Turning blog posts into an issue | Articles on your site | $19 for 1,000 people |
+| [rasa.io](#7-rasa-io) | Associations with a large membership | Member news from several teams | By quote |
+
+These are monthly prices for the cheapest paid plan that sends newsletters, or that writes them in Claude's case. All of them were read in the last ten days of December 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage, with its request box](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** the person who does the newsletter, and the Facebook page, and everything else
+- **Best for:** people who look after the newsletter, the social media pages and several other jobs
+- **Pricing:** Free plan with 500 emails a month; Growth costs $59/month and Pro $199/month
+- **What stands out:** one idea becomes a newsletter and the posts that go with it
 
-[Claritia](/) is an AI marketing platform for small teams, and it's our own product. You type something like "newsletter about why tomatoes split, using what Priya tells people," and you get a designed issue with a subject line. Your colors and your tone come from your website. What it learned about how you write is kept as notes, and you can open those and correct them. If it has decided you're "playful", you only have to tell it once.
+[Claritia](/) is an AI marketing platform for small teams. You type something like "a newsletter about why tomatoes split, using what Priya tells customers," and you get a designed issue with a subject line. The colors, logo and tone come from your website, so the first version already looks like yours.
 
-Then there's the other half. The tomato answer is just as useful to everybody in town who follows the garden center and never signed up for an email. Claritia writes those posts too, for up to four networks, from the same sentence. An owner approves each piece before it goes anywhere.
+It also keeps notes on what it has learned about your brand, and you can read and correct them. If it has decided that you sound "playful" and you'd rather it didn't, you change the note once and later drafts follow it.
 
-It won't go and collect links for you, so if your newsletter is a roundup of industry news, you'll still be gathering that by hand. And for one email a month with no posts, it's more than you need to spend. The table further down makes that rather clear. Everything it does with email is on the [email page](/platform/email).
+What makes it different from the other newsletter tools here is the social side. The tomato answer is just as useful to people who follow the garden center and never joined the mailing list. Claritia can turn the same idea into posts for Instagram, Facebook, LinkedIn and X, and put everything on one calendar. Each piece waits for approval before it goes out. The [email page](/platform/email) shows how the editor and the sending work.
 
-**Pros:**
-- A finished-looking issue from one sentence
-- Matching posts for Instagram, Facebook, LinkedIn and X
-- You can see and fix what it thinks your voice is
+It won't collect links or articles for you. If your newsletter is a roundup of industry news, you'd have to gather the stories yourself, and Claude would be more help with reading and summarizing them.
 
-**Cons:**
-- Too much tool for one email a month
-- Doesn't gather articles or links
-- The Free plan is small: 500 emails a month, for one person
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails
-- Growth: $59/month, 10,000 emails
-- Pro: $199/month, 50,000 emails
+Claritia works well for a small business that wants to say the same thing by email and on social media without writing it twice. You save the most time when you publish every week.
+
+For one email a month and no social posts, it's more than you need to spend. MailerLite sends to the same 1,000 people for $19, and the free combination in the cost table below is cheaper still.
+
+**Where Claritia shines:**
+- **A finished issue from one sentence**: You get the text, layout and subject line together. After that, you're editing something that already looks right.
+- **Your voice is written down where you can see it**: Most tools guess at your tone. Here you can open the guess and fix it.
+- **Several issues a month don't cost extra**: Growth includes 10,000 emails, so a weekly newsletter to 1,000 people uses less than half of them.
+
+**What could be improved:**
+- **No feed or link gathering**: It can't build an issue from your latest blog posts by itself, which MailerLite can.
+- **The Free plan won't fit many lists**: 500 emails a month is fine for a first test, but not for a list of 1,000.
+- **Four social networks**: TikTok, YouTube, Pinterest and Threads aren't covered.
+
+#### Claritia pricing
+
+Contacts are unlimited on [every plan](/pricing), so the price follows how much you send:
+
+- **Free**: 500 emails, 100 AI credits and one user, at no cost.
+- **Growth**: 10,000 emails and 2,000 AI credits for $59/month, or $47 on yearly billing.
+- **Pro**: 50,000 emails and 7,500 AI credits for $199/month, or $159 on yearly billing.
+- **Scale**: 200,000 emails and 20,000 AI credits for $499/month, or $399 on yearly billing.
 
 ### 2. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** people who'd spend an extra ten minutes on the layout, and enjoy it
+- **Best for:** photographers, florists and other businesses with good pictures to show
+- **Pricing:** Email $46/month; Everything $99/month; 14-day trial without a card
+- **What stands out:** the price stays the same however long your list gets
 
-[Flodesk](https://flodesk.com/) is an email tool with very good-looking templates. Its AI builder turns a sentence into a layout, and then you push things around until you're happy. For a photographer or a florist, that's the fun part. If you'd rather not think about header images at all, you're paying for something you won't use.
+[Flodesk](https://flodesk.com/) is an email marketing tool known here for its designed templates. Its AI builder turns a sentence into a layout, and you then move things around until you're happy with it. If you enjoy that part, it's a pleasant way to spend an afternoon. If you never want to think about a header image, you'd be paying for something you won't use.
 
-It costs $46 a month if 100 people read you, and $46 if 100,000 do. Our garden center has 1,000, which is the wrong end of that deal. MailerLite charges $19 for the same list.
+It also handles more than the newsletter. You get forms, landing pages and a link-in-bio page, and the Email plan adds automations with split paths. If you sell something, the Everything plan includes checkout pages.
 
-There's one login. If Priya wants to fix her own quote, that's the $99 plan.
+The flat rate is the most unusual part. You pay $46 a month with 100 subscribers, and you'd pay $46 with 100,000. That makes Flodesk one of the best deals in this guide for a big list and one of the weaker ones for a small one.
 
-**Pros:**
-- Looks expensive without a designer
-- Same price for any list
-- Unlimited emails
+The first plan has a single login. In the garden center's case, if Priya wanted to fix her own quote in the draft, they'd need the $99 plan.
 
-**Cons:**
-- One login on the Email plan
-- A lot of money for a short list
-- You can't send emails on the free plan
+#### Flodesk pros and cons
 
-**[Pricing](https://flodesk.com/pricing):**
-- Email: $46/month
-- Everything: $99/month, 3 logins and checkout pages
+Choose Flodesk if you have strong photos and a list that's large or growing quickly. You can keep adding readers without ever checking a price table.
+
+With 1,000 subscribers or fewer, compare it with MailerLite first. That costs $19 a month at this size and gives you three logins, though you'd do more of the design work yourself.
+
+**Where Flodesk shines:**
+- **A predictable bill**: The list can double and the price doesn't move. MailerLite's Comfort plan, by comparison, is $89 a month at 10,000 people.
+- **It looks good without a designer**: The templates do most of the work, and the AI builder gives you a starting layout to change.
+- **Unlimited emails**: You can add an extra issue in a busy week without checking a limit.
+
+**What could be improved:**
+- **It's expensive for a short list**: At 1,000 people you pay more than twice what MailerLite charges.
+- **One login on the Email plan**: Sharing the work means moving up to Everything.
+- **You can't send on the free plan**: It covers forms and landing pages, and its plan card marks email sending as not included.
+
+#### Flodesk pricing
+
+Both [paid plans](https://flodesk.com/pricing) have unlimited subscribers and emails:
+
+- **Free**: forms, landing pages and templates, without sending emails.
+- **Email**: $46/month, or $38 if you pay yearly. Newsletters and automations for one user.
+- **Everything**: $99/month, or $79 if you pay yearly. Adds checkouts, sales pages and three logins.
 
 ### 3. Brew
 
 [![Brew's homepage, with emails on a canvas](/assets/blog/tools/brew.webp)](https://brew.new/)
 
-**Best for:** teams that like their email tool and don't like their emails
+- **Best for:** teams that like their email tool and want better-looking emails
+- **Pricing:** Growth $99/month; Pro $249/month; 7-day trial, card needed
+- **What stands out:** it can design the issue and hand it to the tool you send with now
 
-[Brew](https://brew.new/) is an AI email tool that looks at your website and designs in your style. The clever bit is the canvas. You see several versions of an issue next to each other, and you can say "that opening, with that ending." It's so much easier than trying to describe what you want to somebody, or something, that hasn't made it yet.
+[Brew](https://brew.new/) is an AI email tool that studies your website and then designs in your style. You ask for a newsletter, and it lays out several versions on a shared canvas. Your team can compare them, leave comments and ask for the opening of one with the ending of another.
 
-It can send emails, and it can also export them to Klaviyo and about a dozen other tools. So your list and your automations can stay exactly where they are.
+Once you've settled on a version, you have two choices. Brew can send it from your own domain, or you can export it to Klaviyo and other email tools. With the export, your subscribers and automations stay where they are, and you only change how the emails get made. None of the other generators here offers that as clearly.
 
-It's priced for companies that send all the time. $99 a month covers 50,000 emails. The garden center would send 1,000 and leave 98% of that on the table.
+It's priced for companies that send a lot, though. The first plan includes 50,000 emails. A garden center with 1,000 readers and one issue a month would use 2% of that.
 
-**Pros:**
-- Whole versions side by side
-- Works with the email tool you have
-- Unlimited seats
+#### Brew pros and cons
 
-**Cons:**
-- $99 a month, even in a quiet month
-- The trial is 7 days, needs a card, and adds a watermark
+Brew fits a brand that emails its customers several times a week and has more than one person looking at the design. Seats are unlimited, so everyone can take part.
 
-**[Pricing](https://brew.new/pricing) (full price, there was a sale on when we looked):**
-- Growth: $99/month, 50,000 emails
-- Pro: $249/month, 200,000 emails
+A small list with a monthly issue doesn't need it. Flodesk gives you attractive layouts for less than half the price, and Claritia costs $40 less and adds the social posts.
+
+**Where Brew shines:**
+- **You choose from real versions**: Reacting to a finished layout is quicker than describing the one you have in mind.
+- **You don't have to move your list**: The export lets you try new designs without the risk of switching platforms.
+- **The whole team can join**: Seats and contacts are both unlimited, on either plan.
+
+**What could be improved:**
+- **You pay the same in a quiet month**: $99 is the lowest price, whether you send four issues or none.
+- **The trial has strings attached**: It lasts a week, needs a card and puts a watermark on your emails.
+- **It isn't clear how far AI credits go**: Growth includes 10,000, but the page doesn't say how many a newsletter uses.
+
+#### Brew pricing
+
+These are the full [prices](https://brew.new/pricing). When we looked, new customers could get Growth at half price for six months:
+
+- **Growth**: $99/month, with 50,000 emails and up to three brands.
+- **Pro**: $249/month, with 200,000 emails and up to 50 brands.
+- **Enterprise**: custom limits, price on request.
 
 ### 4. Mailmodo
 
 [![Mailmodo's homepage](/assets/blog/tools/mailmodo.webp)](https://www.mailmodo.com/)
 
-**Best for:** newsletters that want an answer back
+- **Best for:** newsletters that ask readers for an answer or a sign-up
+- **Pricing:** Lite is free for 500 contacts; Pro from $99/month; Max by quote
+- **What stands out:** people can fill in a form without leaving the email
 
-[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that puts working forms inside the email. Take the seed-saving morning with its 12 places. In a normal newsletter, people click a button, land on a page and fill in a form there. With Mailmodo they can type their name right in the email and get on with their day.
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that builds interactive emails. In a normal newsletter, a reader who wants a place at the seed-saving morning clicks a button, waits for a page and fills in a form there. With Mailmodo, they can type their name inside the email itself.
 
-You could also ask what readers are growing, or what they'd like to read about in September. If you've been guessing for a year, one question like that will help you more than any AI.
+That's useful for sign-ups, but it's even better for questions. You could ask readers what they're growing, or what they'd like to read about next month, and use the replies to plan the next few issues. If you usually guess what your readers want, their answers will help you more than any AI draft.
 
-Two cautions. Some email apps don't show the interactive parts, so put a normal link underneath. And the free plan stops at 500 contacts, with the next one at $99, also for 500. The garden center would need to ask what 1,000 costs.
+The AI tools cover templates, campaigns, segments and automations, and they come with every plan, including the free one. You can also set up automated journeys, although the free plan only runs one at a time.
 
-**Pros:**
-- Readers answer without leaving the email
-- AI tools on every plan, the free one too
-- No card to start
+Not every email app shows the interactive parts, so put a normal link under each form for the readers who can't see it.
 
-**Cons:**
-- Free to $99 is quite a step
-- Forms don't show up in every email app
-- One person on the free plan
+#### Mailmodo pros and cons
 
-**[Pricing](https://www.mailmodo.com/pricing/) (500 contacts):**
-- Lite: free
-- Pro: $99/month
-- Max: ask them
+Mailmodo is a good match for event organizers, clubs and teachers, or anyone else whose newsletter regularly ends with "let us know". With fewer than 500 contacts, you can use it for free.
+
+If you only want people to read, the interactive features won't add much, and MailerLite or Flodesk would be simpler. It could also get expensive once you pass 500 contacts, since the next plan starts at $99.
+
+**Where Mailmodo shines:**
+- **Fewer steps for the reader**: Each extra page loses a few people, and here there isn't one.
+- **AI is included for free**: MailerLite keeps its writing helper for paid plans, while Mailmodo gives you AI tools from the start.
+- **No card to begin**: You can build and send a real issue before you hand over any payment details.
+
+**What could be improved:**
+- **There's nothing between free and $99**: Both prices are shown for 500 contacts, so it's a big jump.
+- **Some readers won't see the forms**: It depends on their email app, and you can't control that.
+- **Prices for longer lists take some work**: You have to use the slider or ask, and we couldn't confirm the price for 1,000 people.
+
+#### Mailmodo pricing
+
+The [prices shown](https://www.mailmodo.com/pricing/) are for 500 contacts:
+
+- **Lite**: free, with 2,000 sending credits and one team member.
+- **Pro**: $99/month, with 3,000 sending credits, three team members and 10 active journeys.
+- **Max**: custom pricing, with unlimited sending credits and five team members.
 
 ### 5. Claude
 
-**Best for:** the pile
+- **Best for:** turning a messy pile of notes into one clear story
+- **Pricing:** usable for free; Pro is $20/month, or $200 for a year
+- **What stands out:** it can help you decide what to write about before it writes
 
-[Claude](https://claude.com/) is an AI assistant. It isn't a newsletter tool, but it's the one here that we'd use for the hardest part, which is looking at five unrelated notes and deciding which one people will care about. Paste them in and ask. If you don't agree with its pick, say so and ask again.
+[Claude](https://claude.com/) is a general AI assistant that reads, writes and works with files. It isn't newsletter software, but it can help with the hardest part of many newsletters, which is looking at five unrelated notes and working out which one matters. You paste them in, explain who your readers are, and ask for its opinion. If you disagree, say why and ask again.
 
-If you're summing up articles, paste the text and not the link, so you know what it has actually read. And ask it to put the source next to each point. When you check the facts later, you won't have to hunt for where "40%" came from.
+It's also good with long material. You can give it several articles and ask for a short summary of each one. Paste in the text itself, so you know exactly what it has read, and have it name the source beside each point. When you check the facts later, you'll know where every number came from.
 
-There's no mailing list, so the draft has to go somewhere else to be designed and sent. Claritia and MailerLite both [connect to Claude](/platform/mcp), and that saves some of the copying.
+There's no mailing list, so the finished draft has to go into another tool to be designed and sent. Claritia and MailerLite can both [connect to Claude](/platform/mcp), which removes some of that copying.
 
-**Pros:**
-- Helps you choose before it writes
-- Handles long articles and files
-- Free to try, with up to 5 projects
+#### Claude pros and cons
 
-**Cons:**
-- No list, so you'll need a second tool
-- Usage limits, and you'll meet them sooner on the free plan
-- Layout is up to you
+Claude is ideal for a curated newsletter, or for anyone who sits down to write with too much material and no obvious lead. Paired with a free sending tool, it can also be the cheapest option in this guide.
 
-**[Pricing](https://claude.com/pricing):**
-- Free: $0
-- Pro: $20/month
+If you always know what you want to say, you can skip this step. Claritia, Flodesk and Brew go straight from an idea to a designed email.
+
+**Where Claude shines:**
+- **It helps with the choice**: Asking which note to lead with, and why, often improves an issue more than rewriting the text.
+- **Long articles aren't a problem**: You can paste in several and compare them in one conversation.
+- **The free plan includes projects**: You can keep past issues and notes together in up to five of them.
+
+**What could be improved:**
+- **You need a second tool to send**: It has no subscriber list, unsubscribe link or open rates.
+- **The layout is your job**: You get well-organized text, and the design happens elsewhere.
+- **Usage limits**: They refresh every five hours and every week, and pasting in long articles uses them up sooner.
+
+#### Claude pricing
+
+For writing a newsletter, one of the first two [plans](https://claude.com/pricing) is usually enough:
+
+- **Free**: $0, with web search, files and connectors, within limits.
+- **Pro**: $20/month, or $200 up front for a year. More use, plus the Research feature.
+
+Max and Ultra cost $100 and $200 a month and are meant for people who use Claude all day.
 
 ### 6. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** businesses with a good blog that nobody remembers to email about
+- **Best for:** businesses that publish articles and forget to email people about them
+- **Pricing:** Free up to 250 subscribers; Comfort $19/month and Power $39/month for 1,000
+- **What stands out:** it can build an issue from your website's latest posts
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool, and it can build a newsletter from your website's feed. Whatever you've published since the last issue gets pulled in and sent. If somebody at your company writes a useful article every other week, you don't need more writing from an AI. You need the articles to reach people.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, landing pages and automations. Its most useful feature for this list is the [feed newsletter](https://www.mailerlite.com/help/how-to-create-an-rss-campaign). You connect your blog's feed, choose a design once, and whatever you've published since the last issue gets pulled in and sent.
 
-There's a writing helper as well, for the few lines at the top. The [feed newsletters](https://www.mailerlite.com/help/how-to-create-an-rss-campaign) and the [helper](https://www.mailerlite.com/help/ai-writing-assistant) are both on paid plans only, but the 14-day trial lets you try them.
+That suits a business where someone already writes a helpful article every other week. You don't need an AI to produce more text in that case, because the articles are good and people simply aren't seeing them.
 
-It's also simply the cheapest way on this list to send to 1,000 people from one tool. If you're happy to write the thing yourself, that may be all you wanted.
+There's an [AI writing assistant](https://www.mailerlite.com/help/ai-writing-assistant) as well, which can help with a short introduction or a subject line. A newer tool that [makes a whole email from a description](https://www.mailerlite.com/help/heylite-intelligence-toolkit-overview) is still in beta. So if you want to go from one sentence to a finished design, Claritia and Brew are further along.
 
-**Pros:**
-- Turns new posts into an issue by itself
-- $19 a month for 1,000 people
-- Three logins on Comfort
+#### MailerLite pros and cons
 
-**Cons:**
-- No feed newsletters or AI on the free plan
-- [Making an email from a description](https://www.mailerlite.com/help/heylite-intelligence-toolkit-overview) is still in beta
-- Free only covers 250 people
+MailerLite is the best value here for a small list, and it does its main job well. If you're happy to write the newsletter yourself, or your blog provides the content, you may not need anything else.
 
-**[Pricing](https://www.mailerlite.com/pricing) (1,000 subscribers):**
-- Comfort: $19/month
-- Power: $39/month
+It's a weaker choice if you want AI to do most of the work. You'd be using a helper inside an email tool, and the first draft would still mostly come from you.
+
+**Where MailerLite shines:**
+- **Issues that build themselves**: Once the feed is set up, a new article reaches your subscribers without anyone remembering to send it.
+- **A low price for sending**: $19 a month covers 1,000 people, while Flodesk is $46 and Claritia $59.
+- **Three logins on Comfort**: The person who writes and the person who checks can each have their own.
+
+**What could be improved:**
+- **The free plan leaves out the AI**: The writing assistant and feed newsletters are only on paid plans, although you can test them in the 14-day trial.
+- **Free stops at 250 subscribers**: Sending pauses if you go past that.
+- **The price grows with your list**: Comfort is $49 at 5,000 people and $89 at 10,000, so Flodesk becomes cheaper as you grow.
+
+#### MailerLite pricing
+
+Here's what 1,000 subscribers cost on each [plan](https://www.mailerlite.com/pricing). Paying yearly saves 10%:
+
+- **Free**: only up to 250 subscribers, with 2,500 emails a month and two logins.
+- **Comfort**: $19/month, or $17.10 billed yearly. 50 automations, 10 forms and three logins.
+- **Power**: $39/month, or $35.10 billed yearly. Unlimited emails, forms and logins, plus live chat.
 
 ### 7. rasa.io
 
 [![rasa.io's homepage](/assets/blog/tools/rasa-io.webp)](https://rasa.io/)
 
-**Best for:** associations with a huge membership and an office of three
+- **Best for:** associations with many members and a small office
+- **Pricing:** custom, based on your organization's yearly revenue
+- **What stands out:** you can sell your own ads in the emails and keep the money
 
-[rasa.io](https://rasa.io/) is an email platform for associations. Members get something from events, something from education and something about their renewal, all from different systems and often in the same week. rasa.io brings those together. The association can also sell its own ads in the emails and keep the money, which might pay for a good part of it.
+[rasa.io](https://rasa.io/) is an email platform made for associations. Members of a large organization often get one email about events, another about courses and a third about renewing, sometimes all in the same week and from three different systems. rasa.io brings those emails into one place, which is easier on the members and on the people sending them.
 
-The pricing page is short on answers. It asks for your yearly revenue and offers a 20-minute call. It doesn't say how the AI works, so use the call for that, and have them show you how it would pick articles in your own field.
+Associations can also sell advertising in their emails and keep the revenue. For a group with a well-defined profession as its audience, that could pay for part of the software.
 
-If you run a garden center, or a shop of any sort, this isn't meant for you.
+The website doesn't tell you much about the AI. The pricing page doesn't explain how it chooses or writes content, or whether anyone has to approve an email before it goes out. There's a 20-minute call to work out your price, so use it to ask about both, and have them show you an example from a field like yours.
 
-**Pros:**
-- Made for member organizations
-- No fee per contact
-- You keep the ad money
+#### rasa.io pros and cons
 
-**Cons:**
-- No price before a call
-- Says very little about its AI
+If you run a professional or trade association with thousands of members, rasa.io is the only tool here built for you, and the call is worth your time.
 
-**[Pricing](https://rasa.io/pricing/):**
-- By yearly revenue, ask for a quote
+For a shop, a studio or a normal company newsletter, it isn't the right fit. Any of the first six would be quicker to start with, and you'd know the price before you spoke to anyone.
 
-And if the newsletter is your whole business, look at beehiiv. It's free up to 2,500 readers and has [AI in its editor](https://www.beehiiv.com/support/article/15882638374551-using-ai-features-in-the-beehiiv-post-editor) on paid plans. We go into it in our list of [newsletter platforms](/blog/best-newsletter-platforms).
+**Where rasa.io shines:**
+- **Made for member organizations**: It deals with overlapping emails from different departments, which general email tools don't focus on.
+- **No fee per contact**: The price doesn't jump when your membership grows, and connecting your other systems doesn't cost extra.
+- **Ad income stays with you**: You sell the space and keep what it earns.
 
-## AI Newsletter Generator Comparison
+**What could be improved:**
+- **You can't see a price**: Even a rough figure means picking a revenue band and booking a call.
+- **The AI isn't explained**: That's a lot to leave out for something you'd be putting in front of members.
+- **There's no trial on the page**: You'd have to rely on a demonstration.
 
-Here's what one issue costs the garden center, with 1,000 readers. Weekly means four issues a month.
+#### rasa.io pricing
 
-| Tool | A month | One issue a month | One a week |
+There are no fixed plans on the [pricing page](https://rasa.io/pricing/):
+
+- **Custom**: a quote based on yearly revenue (the bands run from under $5 million to over $75 million), the products you use and the amount of work involved.
+
+If your newsletter is the business itself, look at beehiiv too. It's free up to 2,500 readers and has [AI in its editor](https://www.beehiiv.com/support/article/15882638374551-using-ai-features-in-the-beehiiv-post-editor) on paid plans. We cover it in our guide to [newsletter platforms](/blog/best-newsletter-platforms).
+
+## What does each issue cost?
+
+A monthly price is easier to judge once you divide it by the number of issues you send. This is what it looks like for a list of 1,000 people, with four issues a month counted as weekly:
+
+| Tool | A month | One issue a month | Weekly, per issue |
 |---|---|---|---|
 | Claude's free plan, sent with [EmailOctopus](https://emailoctopus.com/pricing) free | $0 | $0 | $0 |
 | MailerLite Comfort | $19 | $19 | $4.75 |
 | Flodesk Email | $46 | $46 | $11.50 |
 | Claritia Growth | $59 | $59 | $14.75 |
 | Brew Growth | $99 | $99 | $24.75 |
-| Mailmodo Pro | Ask | | |
+| Mailmodo Pro | Ask for 1,000 | | |
 | rasa.io | By quote | | |
 
-If you send once a month, take one of the first two rows. Copying some text from one window to another twelve times a year is no hardship, and we'd say so even though our own tool is in row four.
+If you send once a month, one of the first two rows is the sensible choice. Copying a draft from one window to another 12 times a year doesn't take long enough to be worth paying to avoid.
 
-It changes if you send every week, or if the same story also has to become posts. Then add up what those hours are worth to you before you look at the price again.
+The more expensive tools start to make sense when you send every week, or when each issue also has to become social posts. In that case, work out how many hours the copying and designing take you now, and compare that with the price.
 
-## How to Get an Issue Worth Reading Out of Any of Them
+## How to get a newsletter worth reading
 
-This works in every tool above. It's also the best way to compare two of them, because you'll be using your own notes and not their demo.
+These steps work in any of the tools above. They're also a fair way to compare two of them, since you'd be using your own notes and not the company's demo.
 
-### 1. Ask for an opinion before you ask for a draft
+### Step 1: Ask for an opinion before a draft
+
+Here's how the garden center could begin:
 
 :::copy Sort my notes first
 Here are five notes for our August newsletter. Our readers have small gardens nearby, and most of them are beginners.
@@ -269,13 +362,13 @@ Here are five notes for our August newsletter. Our readers have small gardens ne
 Don't write anything yet. Tell me which note would help them most this month, and why. Then tell me which ones belong together, and which one I should leave out.
 :::
 
-You want it to pick the tomatoes. A good answer also notices that the old drip hose post belongs with them, because uneven watering is what splits a tomato. The seed morning needs a button. The mower can have its own email some other day.
+You'd want it to choose the split tomatoes. A good answer would also notice that the drip hose article belongs with them, because uneven watering is what makes tomatoes split. The seed-saving morning needs a sign-up button, and the mower can wait for its own email.
 
-If it leads with the mower, tell it who your readers are again, or do the sorting yourself. Some tools skip this step and start writing straight away.
+If it picks the mower, describe your readers in more detail and ask again. Some tools skip the discussion and start writing at once, so you may have to do this part yourself.
 
-### 2. Go and ask Priya
+### Step 2: Fill in the missing detail
 
-The note says people asked. It doesn't say what she told them, and the AI will happily fill that gap with something from the internet. So walk over to the till.
+The note says that people asked about tomatoes, but not what Priya told them. An AI will gladly fill that gap with general advice, so go and ask her first:
 
 :::chat
 You: What do you tell them about the split tomatoes?
@@ -284,9 +377,9 @@ You: And can they still eat them?
 Priya: Course they can. Just eat those ones first.
 :::
 
-That took a minute, and it's the best paragraph in the newsletter. Every business has a Priya. If you work alone, it's you, and you've probably stopped noticing that what you say all day is interesting.
+That's a one-minute conversation, and it gives you the best paragraph in the issue. If you work alone, write down what you'd say to a customer who asked the same question in person.
 
-### 3. Now ask for the draft
+### Step 3: Ask for the draft
 
 :::copy Write the issue
 Lead with the split tomatoes and use Priya's words. Link to our drip hose guide right after. Then one line about closing early on August 7. Last, the seed-saving morning, with the only button.
@@ -294,7 +387,7 @@ Lead with the split tomatoes and use Priya's words. Link to our drip hose guide 
 Under 170 words in all. Don't add anything I haven't told you.
 :::
 
-The last line does a lot of the work. Here's roughly what you're hoping for. We wrote this one by hand:
+The last instruction is the one to keep in every prompt, because it stops the tool from inventing tips and offers. This example shows the sort of result you're aiming for:
 
 :::email
 from: Your garden center
@@ -306,34 +399,46 @@ And yes, you can still eat them. Eat those ones first.
 button: Save me a place
 :::
 
-### 4. Check the boring parts
+### Step 4: Check the dates, times and names
 
-Dates, times, prices, names. An AI will write "Saturday, August 14" with total confidence whether or not it's a Saturday. (It is. We looked.) This takes two minutes, and it saves you from 12 people turning up on the wrong day.
+An AI can write "Saturday, August 14" whether or not that day is a Saturday. Compare every date, time, price and name with your notes before you send. It takes two minutes, and it's much easier than emailing 1,000 people a correction.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with something a customer asked you this week, and see it as an email and a post.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with a question a customer asked you this week, and see it as an email and a social post.
 
-## FAQ
+## Which AI newsletter generator should you choose?
+
+- You have one idea, and it should go out by email and on social media: **Claritia**
+- You have beautiful photos and a long list: **Flodesk**
+- You want better designs and don't want to leave your email tool: **Brew**
+- You want readers to answer or sign up inside the email: **Mailmodo**
+- You have a pile of notes or articles to make sense of: **Claude**
+- Your blog already has the content, or you want the lowest price: **MailerLite**
+- You run an association with a large membership: **rasa.io**
+
+If you're torn between two, take the notes for your next issue and run them through both. The one that leaves you with less to fix is the better choice, even if it has the shorter feature list.
+
+## AI newsletter generator FAQs
 
 ### What is the best AI newsletter generator?
 
-If you usually have one idea, Claritia or Flodesk. If you have a pile of notes, Claude to sort it and something else to send it. If your website already has the articles, MailerLite.
+It depends on your starting point. Claritia and Flodesk are good for turning one idea into a designed issue, Claude is best for sorting notes, and MailerLite is best if the articles are already on your website.
 
 ### Is there a free AI newsletter generator?
 
-Mailmodo is free up to 500 contacts, AI included. Claritia is free up to 500 emails a month, also with AI. You can also write with Claude's free plan and send with EmailOctopus or MailerLite for nothing. There's more copying and pasting, but it works.
+Mailmodo is free up to 500 contacts and includes its AI tools. Claritia has a Free plan with 500 emails and 100 AI credits a month. You can also write in Claude's free plan and send with EmailOctopus, which is free up to 2,500 subscribers.
 
 ### Can AI write the whole newsletter for me?
 
-It can write all the words. If you give it nothing from your own week, you'll get the one about summer being here.
+It can write all of the text, but it only knows what you tell it. Without a detail or two from your own week, you'll get something any business in your field could have sent.
 
-### Can I use AI to sum up other people's articles?
+### Can I use AI to summarize other people's articles?
 
-Yes. Say it in your own words, link to the original, and add a line about why it matters to your readers. That line is what they can't get anywhere else. Don't paste whole paragraphs, because those belong to somebody.
+Yes, as long as the summary is in your own words and links to the original. Add a sentence about why it matters to your readers, since that's the part they can't get elsewhere. Don't copy whole paragraphs.
 
 ### How long should a newsletter be?
 
-For a small business, 150 to 250 words is plenty. If there's more to say, put it on your website and link to it.
+For a small business, 150 to 250 words is usually enough. If there's more to say, put the full version on your website and link to it.
 
-### What do I write about when I have no notes?
+### What can I write about when I have no notes?
 
-Start a note on your phone called "questions" and add a line each time a customer asks you something. You'll have a month of issues before long. Until then, borrow from our [newsletter ideas](/blog/newsletter-ideas).
+Keep a list of the questions customers ask you, and answer one in each issue. Until you have a few, our list of [newsletter ideas](/blog/newsletter-ideas) will help you get started.

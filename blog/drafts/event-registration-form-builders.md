@@ -6,32 +6,35 @@ kind: form
 date: 2027-09-12
 ---
 
-The hall holds 80 people. The woman making the lunch wants a number by Tuesday, and two of them can't eat gluten, but nobody remembers which two.
+A good registration form tells you who's coming, what they can't eat and whether they've paid. You need all of that before you confirm the caterer, and it's a lot easier to collect through a form than from a pile of emails.
 
-That's what an event registration form is for. People think of it as the thing that sells tickets, and it does that too, but mostly it saves you from standing in a doorway with a list that's wrong.
+For a free event, choosing a tool is simple, because nearly all of them cost nothing. Once you charge for tickets, they become hard to compare. One takes a percentage and a fixed fee, another charges a flat amount, and card processing may or may not be included.
 
-There are a lot of tools for it, and they look alike until money is involved. If your event is free, nearly all of them cost you nothing. If you're charging, the fees run from about $128 to $389 for exactly the same 80 people. They're also written in a way that makes them hard to compare: a percentage here, plus a dollar twenty-nine there, plus "processing."
+To make it easier, this guide works out the cost of the same event in all seven tools: a one-day workshop for 80 people at $45 each. The total ranges from about $128 to $389. We also cover what each tool does besides taking the money, and when the money reaches you.
 
-We did those sums for you. The event we used is a one-day quilting retreat in a village hall, with lunch, 80 places at $45. It's made up, but we'd go. We read the fees on December 28, 2026 (ours on December 29). Claritia is ours. It makes the form and sends the emails around it, and it doesn't scan tickets at the door, so for some events you'll want one of the other six.
+## What is an event registration form builder?
 
-## What Is an Event Registration Form Builder?
+It's a tool for making the page where people sign up for your event. At its simplest, that's a form with a link you can share. The ones made specially for events can also give you:
 
-It's a tool for making the page where people say "I'm coming," with somewhere for the answers to go.
+- An event page with the date, a map and a photo
+- Several ticket types, such as adult and child
+- Card payments
+- A limit on places, sometimes with a waiting list
+- Tickets with a code, and an app to scan them at the door
+- Reminder emails before the day
 
-At the least you get a form with a link you can share. The ones made only for events add more:
+You may not need all of these. Scanning tickets saves time with 400 people, but for 80 a printed list at the door works just as well.
 
-- A page about the event, with the date, a map and a photo
-- Tickets, sometimes in a few types, like adult and child
-- Payment by card
-- A limit, so it stops at 80
-- An email with a ticket in it, and an app that scans it at the door
-- Reminders before the day
+## What to look for in an event registration tool
 
-You'll need fewer of those than you think. A code to scan makes sense for 400 people. For 80 quilters, a printed list and a friendly face are faster.
+- **Who pays the fee?** Eventbrite and Humanitix add it to the buyer's total unless you change the setting. You can also cover it yourself and raise the ticket price a little, so nobody gets a surprise at checkout.
+- **When do you get paid?** Some tools hold the money until after the event. That matters if you have to pay a deposit for the venue first.
+- **Do you need help finding guests?** Only one tool here has a large audience that browses for events. With the others, you share the link yourself.
+- **Who sends the emails?** Check for confirmations and reminders at least. If you also need to send invitations, look at how many emails you can send.
 
-## What Does It Cost for 80 People at $45?
+## What does it cost for 80 people at $45?
 
-If everyone pays, that's $3,600. Here's what disappears on the way to you, or gets added to what your guests pay.
+If everyone pays, that's $3,600 in ticket sales. This table shows the fees, whether they come out of your money or are added to what guests pay:
 
 | Tool | Its own fee | Card fees | Together |
 |---|---|---|---|
@@ -43,218 +46,309 @@ If everyone pays, that's $3,600. Here's what disappears on the way to you, or ge
 | [Luma](https://help.luma.com/p/luma-plus), free plan | $180 | $128.40 | **$308.40** |
 | [Eventbrite](https://www.eventbrite.com/organizer/pricing/) | $276.40 | $112.42 | **$388.82** |
 
-The card fee is what Stripe, the company that handles the payments for most of these, [charges in the US](https://stripe.com/pricing): 2.9% and 30 cents each time somebody pays. We've counted 80 separate payments. If people buy two at once, you save a few 30 centses. Eventbrite does its own payments and charges 2.9% of the whole order, with its fee included in that.
+The card fees use [Stripe's US rate](https://stripe.com/pricing) of 2.9% plus 30 cents, for 80 separate payments. If some guests buy two tickets together, you'd save 30 cents each time. Eventbrite processes payments itself and charges 2.9% of the whole order, with its own fee included in that total.
 
-If your event is free, the last column is $0 for all of them. In Claritia that's the Free plan, which covers 100 form answers and 500 emails a month.
+If your event is free, the cost is $0 in all seven, as long as you stay within each tool's free limits.
 
-There's one more question behind these numbers: who pays them? Eventbrite and Humanitix add the fee for the buyer unless you say otherwise. So a quilter sees $45 on your poster, and $49.86 when she pays with Eventbrite. Some people don't mind. Some close the page. We'd rather put $50 on the poster, swallow the fee ourselves, and have nobody feel tricked.
+We read these fees on December 28, 2026, and Claritia's prices on December 29.
 
-## The 7 Best Event Registration Form Builders in 2027
+## The 7 best event registration form builders in 2027
 
-### Quick match
+| Tool | Best for | When you're paid | Price for a paid event |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Businesses that run events regularly | As people sign up | $59 a month, no percentage |
+| [Eventbrite](#2-eventbrite) | Public events that need to be found | About 3 days after the event | 3.7% + $1.79, plus 2.9% |
+| [Luma](#3-luma) | Free meetups and regular gatherings | As tickets sell | 5%, or $69 a month |
+| [Ticket Tailor](#4-ticket-tailor) | Low ticket fees | As tickets sell | $0.85 a ticket |
+| [Humanitix](#5-humanitix) | Schools and charities | 2 to 5 business days after the event | 5% + $1.29, cards included |
+| [RSVPify](#6-rsvpify) | Private guest lists | Not listed, so ask | 1.95% + $0.90 |
+| [Tally](#7-tally) | A small event that only needs a form | As people sign up | $0 |
 
-| Your event | Start with |
-|---|---|
-| One of several this year, and people need telling about it | [Claritia](#1-claritia) |
-| Open to anyone, and you'd like strangers to find it | [Eventbrite](#2-eventbrite) |
-| Free, friendly, and maybe every month | [Luma](#3-luma) |
-| Ticketed, and you're watching the fees | [Ticket Tailor](#4-ticket-tailor) |
-| For a school or a good cause | [Humanitix](#5-humanitix) |
-| By invitation, with a guest list | [RSVPify](#6-rsvpify) |
-| Small, simple, and you just need the form | [Tally](#7-tally) |
+Card fees come on top, except with Humanitix, which includes them, and Eventbrite, where they're the 2.9%.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** businesses that run events and have to fill them
+- **Best for:** businesses that run several events a year and have to fill the seats
+- **Pricing:** free for up to 100 sign-ups a month; card payments from $59/month
+- **What stands out:** the invitation, reminders and posts are created along with the form
 
-[Claritia](/platform/forms) is an AI marketing platform, and it's our own product. You'd type "Quilting day, Saturday October 16, 80 places, $45 with lunch, beginners welcome," and it drafts the registration form with a page around it, the invitation, the reminder for the week before and a few posts for Facebook and Instagram. You read it all and approve what's good.
+[Claritia](/platform/forms) is an AI marketing platform. You type something like "Quilting day, Saturday October 16, 80 places, $45 with lunch, beginners welcome," and it drafts a registration form with a page around it, an invitation email, a reminder for the week before, and posts for Facebook and Instagram. You edit the drafts and approve the ones you want to use.
 
-The form can ask about lunch, and ask the second question only if somebody says they have an allergy. They pay by card in the same form, through Stripe, PayPal or Square. We don't take a percentage.
+The form can change with the answers. It might ask about lunch, then ask for details only if someone mentions an allergy. People can pay in the same form through Stripe, PayPal or Square, and Claritia doesn't take a percentage of the ticket price.
 
-It's the emails that make it worth considering. A registration page doesn't fill a hall. The invitation does, and the second invitation, and the one that says there are nine places left. If you do four or five events a year, that writing is most of the work.
+The emails are the main reason to consider it. An event usually fills up because of the invitation, the second invitation, and the message that says there are only a few places left. If you hold four or five events a year, writing all that takes longer than making the form.
 
-What we don't have is the door. There's no ticket with a code on it and no app for scanning one. For a festival, that rules us out. And if this is your only event this year, paying a monthly plan for it would be silly.
+It isn't a ticketing system, though. Guests don't get a ticket with a code, and there's no app for checking them in at the door.
 
-**Pros:**
-- Form, page, invitations and reminders in one go
-- No percentage of your ticket money
-- Follow-up emails to the people who came
+#### Claritia pros and cons
 
-**Cons:**
-- No scannable tickets
-- No list of events where strangers can find you
-- Taking payment needs a $59 monthly plan, even for one event
+Claritia works well when events are part of how your business finds customers. You keep everyone who came as a contact, so you can write to them about the next one.
 
-**Pricing:**
-- Free: $0, 100 form answers and 500 emails
-- Growth: $59/month, 2,500 form answers and 10,000 emails
-- Card payments aren't on the Free plan or in the 14-day free trial
+If this is your only event of the year, a monthly plan is more than you need, and Tally or Ticket Tailor will be simpler. For a festival or a large public event, choose one of the ticketing tools.
+
+**Where Claritia shines:**
+- **Promotion is included**: The form, invitations, reminders and social posts all have the same dates and details, because they come from the same description.
+- **No cut of your sales**: On Growth, you pay $59 whether you sell 80 tickets or 800. You only add your payment provider's card fees.
+- **You can stay in touch afterwards**: A thank-you email with a link to the next date can go out by itself.
+
+**What could be improved:**
+- **No scannable tickets**: You'd check people in from a list, which gets slow with a big crowd.
+- **Payments need a paid plan**: Neither the Free plan nor the 14-day trial can charge a card, so a single paid event costs you a full month.
+- **It won't bring in strangers**: There's no public list of events for people to browse.
+
+#### Claritia pricing
+
+What matters for events is how many sign-ups and emails each [plan](/pricing) allows in a month:
+
+- **Free**: $0, for 100 sign-ups and 500 emails, without payments.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 sign-ups, 10,000 emails and card payments.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 sign-ups and 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited sign-ups and 200,000 emails.
 
 ### 2. Eventbrite
 
-**Best for:** public events that need to be discovered
+- **Best for:** public events that need new people to find them
+- **Pricing:** free for free events; 3.7% + $1.79 a ticket, plus 2.9% of the order
+- **What stands out:** people go to Eventbrite to look for something to do
 
-[Eventbrite](https://www.eventbrite.com/) is a ticketing website, and people go there to look for something to do on Saturday. Nobody else here has that. If you're new in town and nobody knows your quilting days exist, being in that list can fill some chairs you couldn't have filled yourself.
+[Eventbrite](https://www.eventbrite.com/) is a ticketing service with a public marketplace. You create an event page, choose your ticket types and share the link. Your event is also listed where people in your area browse for plans, and that's something the other tools here don't offer on the same scale.
 
-You pay for it. It's 3.7% and $1.79 for each ticket, and then the 2.9%. On a $45 ticket that's close to $5. On a $10 ticket it's about $2.50, a quarter of the price, so please don't use it for a bake sale.
+If you're new in town or trying a new kind of event, those extra visitors can be worth paying for. Buyers are likely to know the name as well, which makes them more comfortable entering their card details.
 
-Your guests also become Eventbrite's guests. They'll get suggestions for other events, some of them on the same Saturday as yours. That's how the discovering works, and you're on both ends of it.
+The price for that is the highest in this guide. Fees on a $45 ticket come to nearly $5, and by default the buyer pays them, so your guest sees $49.86 at checkout. Cheap tickets suffer most. A $10 ticket has about $2.50 in fees, which is a quarter of the price.
 
-**Pros:**
-- People browse it to find events
-- Everybody's bought a ticket there before
-- Free for free events
+The marketplace works in both directions, too. Your guests may see other events next to yours, including some on the same day.
 
-**Cons:**
-- The highest fees in our table
-- Your event sits next to everyone else's
-- You're paid [about three days after the event](https://www.eventbrite.com/help/en-us/articles/115913/how-to-request-scheduled-payouts-for-your-events/), unless your account qualifies for earlier
+#### Eventbrite pros and cons
 
-**Pricing:**
-- 3.7% + $1.79 a ticket, plus 2.9% of the order
-- Free events: no fees
+Pay for Eventbrite when you need the audience. You can think of the difference between $388.82 and Ticket Tailor's $196.40 as a $192 advertising bill, and decide if it would bring in enough extra people.
+
+If you already know who you're inviting, you'd pay for visitors you don't need. Ticket Tailor and Luma will both cost you less.
+
+**Where Eventbrite shines:**
+- **It can bring you guests**: This is the only tool in the list where people actively search for events to attend.
+- **Buyers know what to expect**: Many have bought tickets there before, so you'll get fewer questions about how it works.
+- **Free events cost nothing**: You can use the page and the listing without paying if you don't charge for tickets.
+
+**What could be improved:**
+- **High fees**: At $388.82 for our example, it costs about three times as much as Tally.
+- **You wait for your money**: Payouts normally arrive [about three days after the event](https://www.eventbrite.com/help/en-us/articles/115913/how-to-request-scheduled-payouts-for-your-events/), unless your account qualifies for earlier ones.
+- **Your event has competition**: It's shown alongside everyone else's.
+
+#### Eventbrite pricing
+
+There's no monthly fee for selling tickets in the US:
+
+- **Free events**: $0.
+- **Paid tickets**: 3.7% + $1.79 each, plus 2.9% of the order total for processing.
+- **Marketing emails**: optional plans from $15 a month.
 
 ### 3. Luma
 
-**Best for:** meetups, talks, and anything you'd like to do again next month
+- **Best for:** meetups, talks and events you plan to repeat
+- **Pricing:** free with a 5% fee on paid tickets; Luma Plus $69/month without it
+- **What stands out:** an attractive event page in a few minutes
 
-[Luma](https://luma.com/) is an event page builder that makes your event look like something you'd want to go to. You add a title, a picture and a time, and it's done, and it looks lovely. For free events it costs nothing, with as many guests as you like.
+[Luma](https://luma.com/) makes event pages that look good with very little work. You add a title, a picture and a time, and the page is ready to share. For free events there's no charge, and you can have as many events and guests as you like.
 
-It does the small things well. When you're full it can [start a waiting list](https://help.luma.com/p/waitlist), and you choose who gets in when somebody cancels. It sends the reminders. People can follow your calendar, so the next event starts with an audience.
+It also handles the small jobs around an event. Luma sends reminders, and when you're full it can [start a waiting list](https://help.luma.com/p/waitlist), so you can offer a place to someone else if a guest cancels. People can follow your calendar, which means they hear about your next event.
 
-For paid tickets there's a 5% fee on the free plan, plus the card fees. If you sell more than about $1,400 of tickets a month, it's cheaper to pay $69 for Luma Plus, where the 5% goes away. The quilting day sells $3,600, so one month of Plus would bring it from $308.40 down to $197.40.
+Paid tickets have a 5% fee on the free plan, plus card fees. Luma Plus costs $69 a month and removes the 5%, so it becomes cheaper once you sell about $1,400 of tickets in a month. For our example, one month of Plus brings the total from $308.40 down to $197.40.
 
-**Pros:**
-- A beautiful page in five minutes
-- Waiting list and reminders included
-- Money arrives as tickets sell, through your own Stripe
+#### Luma pros and cons
 
-**Cons:**
-- 5% on paid tickets unless you subscribe
-- The style is Luma's, more than yours
-- 500 emails a week on the free plan
+Luma is the best choice here for free events, especially if you run them regularly and want the same people to come back.
 
-**Pricing:**
-- Free: 5% of paid tickets, plus card fees
-- Luma Plus: $69/month, or $59 billed yearly, and no 5%
+It's less suitable if the page has to match your brand closely, because Luma's own style is always recognizable. For a one-off paid event, Ticket Tailor costs less without a subscription.
+
+**Where Luma shines:**
+- **Quick to set up**: You can have a good-looking page online during your lunch break.
+- **Waiting lists and reminders come with it**: Both help you fill the places that people drop out of.
+- **You're paid as tickets sell**: The money goes to your own Stripe account and isn't held until after the event.
+
+**What could be improved:**
+- **The percentage adds up**: At 5%, Luma's fee on a $45 ticket is $2.25, compared with $0.85 at Ticket Tailor.
+- **Limited emails on the free plan**: You can send 500 a week, which a growing calendar may use up.
+- **Less control over the design**: You get a nice page, but it looks like a Luma page.
+
+#### Luma pricing
+
+You choose between a fee per ticket and a monthly payment:
+
+- **Free**: $0, plus 5% of paid tickets. Three admins and 500 emails a week.
+- **Luma Plus**: $69/month, or $59 billed yearly. No ticket fee and 5,000 emails a week.
+
+Stripe's card fees are extra on both.
 
 ### 4. Ticket Tailor
 
-**Best for:** people who've added up what they paid someone else last year
+- **Best for:** paid events where you want to keep the fees low
+- **Pricing:** $0.85 a ticket, or from $0.30 if you buy credits first
+- **What stands out:** the fee doesn't rise with the ticket price
 
-[Ticket Tailor](https://www.tickettailor.com/en-us) is a ticketing tool that charges a flat fee, whatever the ticket costs. In the US it's $0.85 each. A $45 ticket costs you 85 cents, and so does a $300 one. The money goes to your own Stripe account, so you don't have to wait for the event to be over.
+[Ticket Tailor](https://www.tickettailor.com/en-us) is a ticketing tool that charges a flat amount for each ticket. A $45 ticket and a $300 ticket both cost you 85 cents, plus the card fee. That makes it especially good value for workshops, courses and conferences.
 
-You can bring the fee down by buying credits first, 100 at the least, to as little as 30 cents. Charities get half off. And the first five sales are free, so our quilters would really pay about $4 less than the table says.
+You connect your own Stripe, PayPal or Square account, so the money from each sale goes straight to you. You don't have to wait for the event to take place before you can pay the venue.
 
-It doesn't have a crowd. You'll make a neat page and put the link everywhere yourself. For free tickets there's no charge until you've given out 5,000 in a year.
+You can lower the fee by buying credits in advance, with a minimum of 100. Charities get 50% off. The first five sales are free as well, so our example would cost about $4 less than the table shows.
 
-**Pros:**
-- Flat fee, so expensive tickets cost no more
-- You get the money right away
-- Nothing monthly to pay
+What it doesn't have is an audience. You get your own box office page, and it's up to you to send people there.
 
-**Cons:**
-- No visitors of its own
-- For a $5 ticket, 85 cents is a lot
-- Buying credits ahead means guessing
+#### Ticket Tailor pros and cons
 
-**Pricing:**
-- $0.85 a ticket, or less with credits, plus card fees
-- Free tickets: no fee, up to 5,000 a year
+If you have a mailing list or a regular crowd, this is the best value of the true ticketing tools. You'd pay about $87 less than with Humanitix for the same 80 people.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have the registration form, the invitation and the reminders written from one line about your event.
+If you're starting from zero and need strangers to discover you, Eventbrite has more to offer. For tickets under $10 or so, compare the percentages first, because a flat fee is a bigger share of a small price.
+
+**Where Ticket Tailor shines:**
+- **Expensive tickets don't cost more to sell**: A flat fee is easy to plan for, whatever you charge.
+- **Nothing to pay between events**: There's no monthly plan, so it suits people who run something once or twice a year.
+- **Your money isn't held**: You can use ticket sales to cover deposits.
+
+**What could be improved:**
+- **You do the promotion**: Nobody browses it for things to do.
+- **Not ideal for very cheap tickets**: On a $5 ticket, 85 cents is 17% before card fees.
+- **The best price needs planning**: Buying credits means guessing how many tickets you'll sell.
+
+#### Ticket Tailor pricing
+
+These are the US fees, before card processing:
+
+- **Pay as you sell**: $0.85 a ticket, with the first five sales free.
+- **Credits**: from $0.30 a ticket, bought in advance.
+- **Free tickets**: no charge for up to 5,000 a year.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one line about your event into a form, an invitation and reminders.
 
 ### 5. Humanitix
 
-**Best for:** schools, charities, and anyone who'd like the fee to do something useful
+- **Best for:** schools, charities, and organizers who'd like their fees to help someone
+- **Pricing:** 5% + $1.29 a ticket with card fees included; 3.9% + $1.29 for nonprofits and schools
+- **What stands out:** its booking-fee profits go to charity
 
-[Humanitix](https://humanitix.com/us) is a ticketing tool that's a registered charity itself. It charges a booking fee much like the others, and [the profits from those fees](https://humanitix.com/us/impact) go to things like education, healthcare and helping people out of poverty. If you've got to pay somebody 5%, there's something to be said for this somebody.
+[Humanitix](https://humanitix.com/us) is a ticketing service run by a registered nonprofit. The [profits from its booking fees](https://humanitix.com/us/impact) go to causes such as education and healthcare. If you have to pay a fee anyway, that's a good reason to pay it here.
 
-It's a complete ticketing tool, too. It does seating plans, it scans tickets, and the fee of 5% plus $1.29 already includes the card fees. For nonprofits and schools it's 3.9% plus $1.29. A few kinds of payment cost the buyer extra, like PayPal.
+It's a complete ticketing tool as well, with seating plans and ticket scanning at the door. You don't lose much in features by choosing it over Eventbrite, although fewer people will know the name.
 
-For the quilting day it comes to $283.20, or $3.54 for each person. That's about $106 less than Eventbrite for nearly the same thing.
+The fee looks similar to the others until you notice that card processing is already in it. For our 80 people it comes to $283.20, or $3.54 a ticket. That's about $106 less than Eventbrite. Buyers pay a little extra for some methods, including PayPal.
 
-**Pros:**
-- Profits go to charity
-- Card fees are inside the price
-- Cheaper for schools and nonprofits
+#### Humanitix pros and cons
 
-**Cons:**
-- Dearer than Ticket Tailor
-- Paid [2 to 5 business days after the event](https://help.humanitix.com/en/articles/8889219-when-will-my-event-be-paid-out), if you use its own payments
-- Fewer people know the name
+A school fair, a fundraiser or a community concert is a natural fit. Schools and nonprofits pay a lower rate, and it's easy to explain to guests where the fee goes.
 
-**Pricing:**
-- 5% + $1.29 a paid ticket
-- Nonprofits and schools: 3.9% + $1.29
-- Free events: free
+If your only aim is the lowest cost, Ticket Tailor is cheaper, and it doesn't hold your money until after the event either.
+
+**Where Humanitix shines:**
+- **Fees do some good**: That's a nice thing to mention on the event page, particularly for a cause.
+- **One fee to understand**: Card processing is included, so there's no second calculation.
+- **Proper tools for the door**: Seating plans and scanning make it suitable for larger events.
+
+**What could be improved:**
+- **You're paid after the event**: With its own payment system, expect the money [2 to 5 business days later](https://help.humanitix.com/en/articles/8889219-when-will-my-event-be-paid-out).
+- **It costs more than a flat fee**: The 5% makes a bigger difference as your ticket price goes up.
+- **Less name recognition**: Some buyers will be seeing it for the first time.
+
+#### Humanitix pricing
+
+There's no subscription, only a fee on paid tickets:
+
+- **Free events**: $0.
+- **Standard**: 5% + $1.29 a ticket, with card processing included.
+- **Nonprofits and schools**: 3.9% + $1.29 a ticket.
+
+If you connect your own Stripe account, card fees are added to these.
 
 ### 6. RSVPify
 
-**Best for:** events where you decide who comes
+- **Best for:** private events with a guest list
+- **Pricing:** free for up to 100 guests; paid tickets 1.95% + $0.90 each
+- **What stands out:** it keeps track of plus-ones, meals and tables
 
-[RSVPify](https://rsvpify.com/) is a guest list tool. The others start with a public page, and this one starts with a list of names. You invite 60 people, they say yes or no, they tell you who they're bringing and whether that person eats fish, and you can put everybody at a table on a seating chart.
+[RSVPify](https://rsvpify.com/) begins with a list of names, where most of these tools begin with a public page. You invite people, they reply, and they tell you who they're bringing and what everyone would like to eat. You can then seat them on a table plan.
 
-That's perfect for a company dinner, a fundraiser or a big birthday, and strange for a quilting day that anyone can join. It's free for up to 100 guests. If you sell tickets there's no monthly plan to pay. They take [1.95% and 90 cents](https://rsvpify.com/ticket-fee-calculator/) for each one, with the card fees on top, and the check-in with codes is included.
+That's ideal for a company dinner, a fundraising gala or a big family party. For a workshop that anyone can book, most of it would go unused.
 
-Paid plans for events without tickets are where it gets muddled. Business plans start at $39 a month and go up quickly, and the page wasn't consistent when we read it, so ask for the price in writing.
+If you sell tickets, there's no monthly plan to pay. RSVPify takes [1.95% and 90 cents](https://rsvpify.com/ticket-fee-calculator/) for each one, with card fees added, and check-in with codes is included. Our example comes to $270.60, slightly less than Humanitix.
 
-**Pros:**
-- Made for private guest lists
-- Plus-ones, meals and seating
-- Free to 100 guests
+#### RSVPify pros and cons
 
-**Cons:**
-- Prices that take some untangling
-- Not meant for events open to all
+RSVPify is the clear choice if you decide who's invited and need to know about every guest. Up to 100 guests, you can use it for free.
 
-**Pricing:**
-- Free: up to 100 guests
-- Tickets: 1.95% + $0.90 each, plus card fees
+For public events, Luma is easier for guests and Ticket Tailor is cheaper. And if you need a business plan without selling tickets, get the price in writing first, for the reason below.
+
+**Where RSVPify shines:**
+- **It knows about guests of guests**: Plus-ones and their meals are part of the reply, so you don't have to chase anyone.
+- **Seating is built in**: You can plan the tables from the same list, without moving names into a spreadsheet.
+- **Small events are free**: A hundred guests covers most private parties.
+
+**What could be improved:**
+- **Business prices are unclear**: One RSVPify page listed the first plan at $39 a month and another said $24.
+- **The next plans are a big jump**: We saw Plus at $125 a month and Professional at $409.
+- **It isn't made for open events**: You'd be working around the guest list instead of using it.
+
+#### RSVPify pricing
+
+What you pay depends on whether you sell tickets:
+
+- **Free**: up to 100 guests an event.
+- **Ticketed events**: 1.95% + $0.90 a ticket, plus card fees, with no subscription.
+- **Business plans**: listed from $39 a month, but confirm the current price.
 
 ### 7. Tally
 
 [![Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-**Best for:** a form, a payment, and nothing you don't need
+- **Best for:** small events that need a form, a payment and a list
+- **Pricing:** free, plus Stripe's card fees; Pro $29/month
+- **What stands out:** the lowest total cost for a paid event
 
-[Tally](https://tally.so/) is a form builder that isn't about events at all, and for a small one that's no problem. You type your questions as if you were writing a note. It takes card payments through Stripe on the free plan and adds nothing for itself, so for our 80 quilters it's the cheapest way there is.
+[Tally](https://tally.so/) is a general form builder and isn't designed for events, but for a small one that hardly matters. You type your questions as if you were writing a document, add a Stripe payment, and share the link.
 
-It'll [close itself after a number of answers or on a date](https://tally.so/help/form-settings), so you don't end up with 83. Check in your account that this is on your plan before you share the link.
+The free plan covers unlimited forms and answers within fair use, and Tally adds no fee to payments. That's why it's at the top of the cost table, with only the $128.40 in card fees to pay.
 
-After that you're on your own. There's no ticket, no event page with a map, and no reminder. You'll have a tidy spreadsheet of 80 names, and you'll write the emails somewhere else.
+You can set a form to [close on a date or after a number of answers](https://tally.so/help/form-settings), so you won't end up with 83 people for 80 chairs. Check that the setting is available on your plan before you share the link.
 
-**Pros:**
-- No fee of its own on payments
-- Unlimited answers for free
-- Ready in twenty minutes
+After someone signs up, the rest is up to you. Tally won't give them a ticket, show them a map or remind them the day before.
 
-**Cons:**
-- No tickets, reminders or check-in
-- Their name at the bottom until you pay
-- Nobody will find your event through it
+#### Tally pros and cons
 
-**Pricing:**
-- Free: unlimited forms and answers
-- Pro: $29/month
+For a workshop, a class or a club dinner, Tally does the essential parts for free. You'll have a tidy list of names that you can print.
 
-## What About Google Forms?
+Once you find yourself copying addresses into an email program for every event, it's time for something bigger. Luma sends reminders for free, and Claritia can handle the invitations too.
 
-If your event is free and small, yes, use it. It costs nothing, everybody can fill it in, and since January 2026 you can [make it stop on a date or after a set number of answers](https://workspaceupdates.googleblog.com/2026/01/forms-stop-collecting-responses.html). Google says a few extra can slip in if several people press the button at the same moment, so set it to 78 if the hall really holds 80.
+**Where Tally shines:**
+- **You keep more of the ticket price**: Only the card fee comes out, which nothing else here can match for a single event.
+- **Quick and simple**: Most people can build a registration form in under half an hour.
+- **Ask whatever you like**: You aren't tied to a standard ticket form, so questions about food or experience are easy to add.
 
-It can't take money. You'd end up writing "please pay by bank transfer" and then spending your evenings matching names to payments. If you're charging, use Tally or [another form that takes payments](/blog/online-form-with-payment).
+**What could be improved:**
+- **No event features**: There are no tickets, reminders or check-in.
+- **Emails to guests need Pro**: On the free plan, you'd confirm places yourself.
+- **Tally's name on the form**: That goes away on Pro as well.
 
-## When Do You Get the Money?
+#### Tally pricing
 
-Nobody thinks about this until the caterer wants a deposit.
+Most small events won't need more than the first one:
 
-With Eventbrite and Humanitix, the ticket money normally arrives a few days after the event. There's a good reason: if you cancel, the refunds have to come from somewhere. But it means you pay for the hall, the lunch and the fabric out of your own pocket first. For the quilting day that could easily be $2,000.
+- **Free**: unlimited forms and answers, with Stripe payments.
+- **Pro**: $29/month, or $24 billed yearly. Emails to guests and no Tally branding.
+- **Business**: $89/month, or $74 billed yearly. Email verification and automatic deletion of old answers.
 
-With Luma, Ticket Tailor, Tally and Claritia, the money goes into your own payment account as people sign up, and Luma says Stripe [usually pays that out in about two days in the US](https://help.luma.com/p/luma-vs-eventbrite). You'll have the deposit. You also have to be good, and not spend it all, because if a pipe bursts in the hall you'll be sending it back.
+## What about Google Forms?
 
-So decide about refunds before the first person asks, and put it on the form. Here's one you can use:
+For a small, free event, it's a good choice. It costs nothing, most people have used it before, and since January 2026 you can [close a form on a date or after a set number of answers](https://workspaceupdates.googleblog.com/2026/01/forms-stop-collecting-responses.html). Google says a few extra answers can get through if several people submit at once, so set the limit slightly below your real one.
+
+Google Forms isn't suited to paid events. You'd have to ask for a bank transfer and match each payment to a name yourself. If you're charging, use Tally or [another form that takes payments](/blog/online-form-with-payment).
+
+## When do you get the money?
+
+With Eventbrite and Humanitix, ticket money normally arrives a few days after the event. It protects buyers if you have to cancel, but it also means you pay for the venue and the food out of your own pocket first.
+
+With Luma, Ticket Tailor, Tally and Claritia, payments go to your own account as people sign up. Luma says Stripe [usually pays out in about two days in the US](https://help.luma.com/p/luma-vs-eventbrite). That helps with deposits, but keep enough aside to refund everyone if you have to call the event off.
+
+Decide on your refund rules before registration opens and put them on the form. You can adapt this:
 
 :::copy Refunds, for your registration form
 Can't make it? Tell us by [date, a week or two before] and we'll give you all your money back.
@@ -262,46 +356,53 @@ After that we've already paid for your lunch, so we can't refund you, but you ca
 If we have to cancel, you'll get everything back within [number] days.
 :::
 
-## What to Ask on the Form
+## What to ask on the form
 
-Every question is a small reason to give up, so ask only what changes something you'll do.
+Only ask for things that will change what you do. For most events that means:
 
-Name and email, always. A phone number, if you might have to reach people on the morning. Food, if there's food. "Have you quilted before?" is worth asking, because then you know how many people to put next to someone patient.
+- Name and email
+- A phone number, if you might need to reach people on the day
+- Dietary needs, if you're serving food
+- One question that helps you plan, such as "Have you done this before?"
 
-You don't need their address, their job or how they heard about you. Well, maybe that last one. But make it optional.
+"How did you hear about us?" is useful for your marketing, but make it optional. You can skip home addresses and job titles.
 
-Then write the emails before you open the doors to anyone. The confirmation, the reminder and the "here's where to park" are all easier now than on the last Thursday, and we've got [all of them written out](/blog/email-marketing-for-events).
+It's also worth writing your emails before you open registration. Our guide to [email marketing for events](/blog/email-marketing-for-events) has the confirmation, the reminder and the practical details written out for you.
 
-## Which One Should You Choose?
+## Which event registration tool should you choose?
 
-Is it free? Luma, if you want a pretty page and reminders. Google Forms, if you don't.
+- You run events regularly to win customers: **Claritia**
+- You need people who don't know you yet: **Eventbrite**
+- Your event is free and you'd like a nice page: **Luma**
+- You sell tickets to your own audience: **Ticket Tailor**
+- You're a school or a charity: **Humanitix**
+- You have a private guest list with meals and seating: **RSVPify**
+- You want a paid sign-up at the lowest cost: **Tally**
 
-Is it paid and you've already got your crowd? Ticket Tailor if you want proper tickets, Tally if a list will do. If you need strangers to come, pay Eventbrite's fees and think of them as advertising. For a school, Humanitix.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe your next event to see the form and emails it drafts.
 
-And if events are part of how your business gets customers, so you're doing this again in spring, and again in fall, then it's worth having the form, the invitation and the reminders come from the same place. That's Claritia.
-
-## FAQ
+## Event registration FAQs
 
 ### What is the best free event registration form?
 
-Luma for a free event with a nice page and reminders. Tally if you only want the form. Google Forms if you want what everybody already knows.
+Luma is the best free option if you want an event page and reminders. Tally is better if you only need a form, and Google Forms is fine if you want something familiar.
 
 ### How much does Eventbrite take from a $45 ticket?
 
-$4.86 in the US, if the buyer pays the fees: $3.46 in ticket fees and $1.41 for processing, give or take a cent for rounding. So the buyer pays $49.86 and you get $45.
+About $4.86 in the US. That's $3.46 in ticket fees and $1.41 for processing, with a cent of rounding. If the buyer pays the fees, they're charged $49.86 and you receive $45.
 
 ### How do I stop registrations when the event is full?
 
-All the ticketing tools here let you set the number of tickets. Google Forms and Tally can close after a set number of answers. Leave a little room for the friend who turns up anyway.
+The ticketing tools here let you set the number of tickets. Google Forms and Tally can close after a set number of answers. Keep one or two places back in case of a mistake.
 
 ### Can people register and pay in the same form?
 
-Yes, in all seven. In Claritia it works on the paid plans, and not on the Free plan or in the free trial.
+Yes, in all seven tools. In Claritia it works on the paid plans, but not on the Free plan or during the trial.
 
 ### Do I need tickets with QR codes?
 
-For more than about 150 people, or for more than one door, they save a lot of time. Below that, print the list in alphabetical order by last name and bring two pens.
+They save time once you have more than about 150 people, or more than one entrance. For smaller events, an alphabetical list by last name is enough.
 
 ### How far ahead should registration open?
 
-Six weeks is comfortable for something people pay for. For a free evening, three weeks is plenty, because people don't decide much earlier than that.
+About six weeks works well for a paid event. For a free evening event, three weeks is usually enough, since people tend to decide later.

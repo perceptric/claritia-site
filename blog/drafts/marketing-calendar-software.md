@@ -6,17 +6,17 @@ kind: campaign
 date: 2027-03-25
 ---
 
-Every marketing calendar is right on the day you make it. It's color-coded. Somebody has given the emails a little envelope. Everyone says how nice it is to finally have everything in one place.
+A marketing calendar is easy to make and hard to keep up to date. On the first day, every email, post and event has a date and a name next to it. Then the launch moves to Monday, someone changes the date in two of the three places where it's written down, and after a month nobody quite trusts the calendar anymore.
 
-Then the launch moves to Monday. You change it on the calendar, and in the email tool, and in the thing that does the Instagram posts, or at least you change it in two of those. By the end of the month there's a Tuesday on there that never happened, people have started asking each other "when does that go out?" again, and the calendar is something you update for the calendar's sake.
+The tool you choose has a lot to do with this. Some calendars only show the plan, so each email and post also has to be scheduled somewhere else, and every change has to be made twice. Others send the emails or publish the posts themselves, so there's a single date to change.
 
-So when we compared these 7 tools, we asked one question that the feature pages don't answer: when a date moves, how many times do you have to move it? Some calendars only show you the plan. Others send the emails and publish the posts themselves, so there's only one date to change. We read all the pricing pages on December 22, 2026 (ours on December 29). Claritia is our own tool and it's one of the second kind. If your calendar is mostly people doing tasks, you'll be happier with one of the first kind, and a couple of them are free.
+This guide compares 7 tools, two that publish and five that show the plan. You'll find what each costs for a team of five, what you'd pay on top for email and social posting, and how many changes it takes when an event has to move because of rain.
 
-## What Is Marketing Calendar Software?
+## What is marketing calendar software?
 
-Marketing calendar software puts your emails, posts, events and deadlines on one schedule that the whole team can see, with a date and a name next to each one.
+Marketing calendar software puts your emails, posts, events and deadlines on one schedule that the whole team can see, with a date and an owner for each item.
 
-Here's what a week might look like. An open-air cinema with 5 people and 1,800 email subscribers opens for the season on Friday, May 14:
+As an example, this could be the opening week of an open-air cinema with a team of five and 1,800 email subscribers:
 
 :::week
 title: Opening week at the open-air cinema
@@ -27,227 +27,322 @@ Thu 13 | users | Show the new ushers around | 16:00
 Fri 14 | mail | "We're open tonight" email, and a post on X | 9:00
 :::
 
-The ushers aren't marketing, but they're on there, because if nobody's trained, nobody's opening.
+A shared calendar like this helps in three ways:
 
-A shared calendar like that does three simple things for you:
+- **You can see when things collide.** If the newsletter and a price increase are both planned for the 1st, you'll notice before your customers do.
+- **You can see the gaps.** Nothing reminds you of an email you didn't plan, but three empty weeks in a row are hard to miss.
+- **People can find dates themselves.** Nobody has to ask when something goes out.
 
-- **It shows you crashes.** One person plans the newsletter for the 1st. Another decides prices go up on the 1st. Each idea is fine until a customer gets both before breakfast.
-- **It shows you gaps.** Nothing reminds you of an email you didn't plan. Three empty weeks in a row do.
-- **It answers "when does that go out?"** In a team of five, somebody's asking that every day.
+## What to look for in a marketing calendar
 
-All of this only works while people believe it. And people stop believing it the first time it's wrong.
+- **Does it send, or only show?** If most of your week is emails and posts, a calendar that sends them saves you from keeping two schedules. If it's mostly events, shoots and meetings, a planning tool is a better fit.
+- **Which plan has the calendar view?** Some tools leave it off the cheaper plans. With monday.com it starts on Standard.
+- **What does it cost for the whole team?** A price per person looks low until you multiply it by five. A calendar that half the team can't open won't be used.
+- **Can people outside the team see it?** Photographers, freelancers and venues often need to check a date too.
 
-## The 7 Best Marketing Calendar Tools in 2027
+## The 7 best marketing calendar tools in 2027
 
-### Quick match
+The totals are per month for five people, billed yearly.
 
-| What fills your calendar | Start with |
-|---|---|
-| Emails and posts | [Claritia](#1-claritia) |
-| Social posts, on every network there is | [CoSchedule](#2-coschedule) |
-| All sorts, and there's no budget | [ClickUp](#3-clickup) |
-| Work with photographers and freelancers | [Asana](#4-asana) |
-| Whatever's in the spreadsheet now | [monday.com](#5-monday-com) |
-| Drafts, mostly | [Notion](#6-notion) |
-| Four hundred things in two languages | [Airtable](#7-airtable) |
+| Tool | Best for | Does it send or publish? | Price for five people |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Weeks full of emails and posts | Emails and social posts | $47 |
+| [CoSchedule](#2-coschedule) | Social posts on many networks | Social posts | From $69 |
+| [ClickUp](#3-clickup) | A free calendar for the whole team | No | Free, or $45 |
+| [Asana](#4-asana) | Work with freelancers and guests | No | $54.95 |
+| [monday.com](#5-monday-com) | Teams moving on from a spreadsheet | No | $70 |
+| [Notion](#6-notion) | Teams that mostly write | No | $50 |
+| [Airtable](#7-airtable) | Very large plans | No | $100 |
 
-The first two send things. The other five show you the plan, and then a person does each thing somewhere else. Neither is better. A calendar that sends emails is no use to a team whose week is all photo shoots.
+All the pricing pages were read on December 22, 2026, except Claritia's, which was read on December 29.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams whose week is mostly emails and posts
+- **Best for:** small teams whose week is mostly emails and social posts
+- **Pricing:** Free plan for one person; Growth $59 a month, or $47 billed yearly
+- **What stands out:** moving an email on the calendar moves the email itself
 
-[Claritia](/platform/campaigns) is a marketing platform that plans, writes and sends emails and social posts from one calendar, and it's our own product. On most calendars, the box on Tuesday is a note about an email that lives somewhere else. Here, the box is the email. Drag it to Wednesday and it goes out on Wednesday.
+[Claritia](/platform/campaigns) is a marketing platform that plans, writes and sends emails and social posts from one calendar. On most calendars, the entry on Tuesday is a note about an email that's stored somewhere else. Here it is the email. If you drag it to Wednesday, that's when it goes out.
 
-You can start from one line, like "Open the cinema for the season on May 14". It drafts the emails, the posts, a sign-up form and a few tasks for the team, puts a date on each, and then you push things around until it looks right. That's a lot less lonely than an empty month.
+You can start with a line such as "open the cinema for the season on May 14." Claritia then drafts emails, posts, a sign-up form and a few tasks for the team, and gives each one a date. You move things around until the plan makes sense, using a calendar, table, board or timeline.
 
-You might be a bit nervous about a calendar that can write to 1,800 people because somebody's hand slipped. Fair enough. Nothing goes out until an owner has approved it, wherever it's been dragged to.
+Dragging things around on a calendar that can email 1,800 people might sound risky. An owner has to approve each piece first, so an unapproved draft won't go out just because someone dropped it on the wrong day.
 
-It posts to Instagram, Facebook, LinkedIn and X. If you're on TikTok, look at the next one. And its tasks are simple. If you need timesheets, or forty steps that depend on each other, that's a job for Asana or ClickUp.
+Its tasks are simple. If you need timesheets, or long chains of tasks that depend on each other, ClickUp and Asana are much stronger there.
 
-**Pros:**
-- One date to change, because the calendar is what sends
-- Calendar, table, board and timeline views
-- One price for the whole team on each paid plan
+#### Claritia pros and cons
 
-**Cons:**
-- Four social networks
-- No budgets or timesheets
-- The Free plan is for one person, with 500 emails a month
+It's a good fit for a small team that sends a newsletter, posts a few times a week, and is tired of updating dates in several tools.
 
-**Pricing:**
-- Growth: $59/month, or $47 billed yearly, 10,000 emails, 5 social accounts
-- Pro: $199/month, or $159 billed yearly, 15 social accounts
+If your calendar is mostly events and production work, you'd be paying for sending features you don't use. ClickUp's free plan would do the job. And if TikTok or YouTube matter to you, CoSchedule publishes to both.
+
+**Where Claritia shines:**
+- **There's only one date**: You don't have to remember to change the email tool and the social scheduler as well.
+- **It fills the empty calendar for you**: You start from a drafted campaign and adjust it, so there's no blank month to stare at.
+- **The price is per plan**: Five people pay the same as two, unlike the per-person tools further down.
+
+**What could be improved:**
+- **Four social networks**: It posts to Instagram, Facebook, LinkedIn and X.
+- **No budgets or timesheets**: You'd track costs and hours elsewhere.
+- **One person on the Free plan**: To share the calendar with your team, you need Growth.
+
+#### Claritia pricing
+
+[Paid plans](/pricing) have unlimited teammates, so the difference is mostly in volume:
+
+- **Free**: $0. One person, 500 emails a month and 1 social account.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 5 social accounts.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
 
 ### 2. CoSchedule
 
 [![CoSchedule's homepage](/assets/blog/tools/coschedule.webp)](https://coschedule.com/)
 
-**Best for:** teams that live on social media
+- **Best for:** teams whose marketing is mostly on social media
+- **Pricing:** Free plan; Starter $39 and Professional $59 a month; Suite from $69
+- **What stands out:** it publishes to 11 networks and can repeat older posts by itself
 
-[CoSchedule](https://coschedule.com/) is a marketing calendar that publishes to 11 social networks, TikTok, YouTube, Pinterest and Threads included. It can also bring old posts back by itself, which helps in the weeks when nobody has had an idea since Monday.
+[CoSchedule](https://coschedule.com/) is a marketing calendar that also publishes your social posts. It covers 11 networks, including TikTok, YouTube, Pinterest and Threads, so it reaches a lot further than Claritia does. A feature called ReQueue puts older posts back into the schedule, which helps in weeks when nobody has had time to write.
 
-Be careful with the name, because there are two things behind it. Starter and Professional are calendars for social posts. The one with campaigns and projects on it is in Suite, and for that you talk to sales. A lot of people come for the second and look at the prices of the first.
+You plan posts on the calendar, let it suggest the best times, and answer comments from the same place. Professional adds post approvals, custom reports, and a read-only calendar you can share with people who only need to look.
 
-Your team might decide it for you, though. Starter is for one person. Professional goes up to three. Five people at a cinema means Suite, from $69.
+The name covers two different products, which can be confusing. Starter and Professional are calendars for social posts. The version that also has content projects on it is part of Suite, and you have to talk to sales to get it.
 
-It lists Mailchimp as a connection, but we couldn't see if those emails show up on the calendar. If email matters to you, that's your first question in the demo.
+Team size may make the choice for you. Starter is for one person and Professional stops at three, so a team of five needs Suite, from $69 a month.
 
-**Pros:**
-- 11 networks
-- Reposts old posts by itself
-- Read-only calendars you can share, from Professional
+#### CoSchedule pros and cons
 
-**Cons:**
-- Three people at most below Suite
-- The trial wants a card
-- No sign that it sends newsletters
+If you're one to three people and social media takes up most of your week, CoSchedule is a strong calendar with very good network coverage.
 
-**[Pricing](https://coschedule.com/pricing):**
-- Free: 1 profile, 15 scheduled posts at a time
-- Starter: $39/month, or $29 billed yearly, 1 user
-- Professional: $59/month, or $49 billed yearly, 2 users
-- Suite: custom, from $69
+If email is a big part of your plan, look carefully. It lists Mailchimp as a connection, but we couldn't tell whether those emails appear on the calendar. Claritia sends them itself.
+
+**Where CoSchedule shines:**
+- **Wide network support**: Eleven networks is the most here, and paid plans publish to them without a limit.
+- **Older posts keep working**: Useful tips and evergreen articles can go out again without extra effort.
+- **Easy to share**: The read-only calendar on Professional lets a manager or client follow along without a seat.
+
+**What could be improved:**
+- **Few users below Suite**: Two are included on Professional, and a third costs $29 a month.
+- **The full calendar has no public price**: You only see "from $69" and need a demo.
+- **The trial asks for a card**: Cancel within 14 days if you don't want to continue.
+
+#### CoSchedule pricing
+
+[Plans](https://coschedule.com/pricing) are based on users and social profiles:
+
+- **Free**: $0. 1 profile and up to 15 posts scheduled at a time.
+- **Starter**: $39/month, or $29 billed yearly. 1 user and 3 profiles.
+- **Professional**: $59/month, or $49 billed yearly. 2 users, 5 profiles and approvals.
+- **Suite**: custom pricing, from $69/month billed yearly. Project planning and more users.
 
 ### 3. ClickUp
 
 [![ClickUp's homepage](/assets/blog/tools/clickup.webp)](https://clickup.com/)
 
-**Best for:** getting everyone looking at the same month by this afternoon, for free
+- **Best for:** getting the whole team onto one calendar without paying
+- **Pricing:** Free plan; Core $12 a person a month, or $9 billed yearly
+- **What stands out:** the free plan has a calendar and no limit on people
 
-[ClickUp](https://clickup.com/) is a work management app with tasks, docs, chat and a calendar. The free plan has the calendar view, as many tasks as you want and as many people as you want. That last one is rare. Plenty of tools give you a free shared calendar and then let two of you share it.
+[ClickUp](https://clickup.com/) is a work management app with tasks, documents, chat and a calendar view. It's the best free option here for a team, because the free plan includes unlimited tasks and unlimited members. Asana and monday.com both stop at two people on theirs.
 
-It does a lot, and it shows you all of it at once. The first time you open it you may want to lie down. So don't look. Open the calendar, put next month in, and leave the rest alone until you find yourself missing something.
+Every item is a task with an owner, a due date and room for notes. You can look at the same tasks on a calendar when you're planning the month, or on a board when you want to see what's still being worked on. Core adds Gantt charts, which show how a delay in one task affects the next.
 
-Free also comes with 60 MB of storage, which is a handful of photos from a modern phone. Keep pictures in a shared drive and paste the links.
+It doesn't publish anything, as far as its pricing page says. When a task says "send newsletter," someone opens the email tool and sends it. That's fine if you have a few items a week, and gets tedious with ten or more.
 
-**Pros:**
-- A free calendar for the whole team
-- Unlimited tasks
-- Boards and docs in the same app
+The app has a lot in it, and that can be overwhelming at first. It helps to begin with the calendar and next month's dates, and ignore the other features until you miss something.
 
-**Cons:**
-- Doesn't mention publishing anything
-- Storage on Free is gone in a morning
-- Very full, until you get used to it
+#### ClickUp pros and cons
 
-**[Pricing](https://clickup.com/pricing) (per person):**
-- Free Forever: $0
-- Core: $12/month, or $9 billed yearly
-- Business: $25/month, or $17 billed yearly
+It's a sensible first choice for any team that wants a shared calendar now and hasn't got a budget for one.
+
+If you work with a lot of outside help, Asana's free guests are the better fit. If your team keeps forgetting to update both calendar and sending tool, look at one of the two above.
+
+**Where ClickUp shines:**
+- **Free for everyone on the team**: You don't have to choose which two people can see the plan.
+- **Room to grow**: Documents, boards and chat are already there if you need them later.
+- **Low price for paid features**: At $9 a person, Core is cheaper than Asana's Starter.
+
+**What could be improved:**
+- **Very little storage on Free**: You get 60 MB, so keep photos in a shared drive and paste the links.
+- **It takes some getting used to**: New users see far more menus than a calendar needs.
+
+#### ClickUp pricing
+
+You pay per [person](https://clickup.com/pricing), and the whole team has to be on the same plan:
+
+- **Free Forever**: $0. Unlimited tasks and members, with a calendar view.
+- **Core**: $12/month, or $9 billed yearly. Unlimited storage and Gantt charts.
+- **Business**: $25/month, or $17 billed yearly. Advanced dashboards and private views.
 
 ### 4. Asana
 
 [![Asana's homepage](/assets/blog/tools/asana.webp)](https://asana.com/)
 
-**Best for:** teams with a lot of people who aren't on the team
+- **Best for:** teams that work with photographers, freelancers and other outsiders
+- **Pricing:** Free for 2 people; Starter $10.99 and Advanced $24.99 a person a month, billed yearly
+- **What stands out:** guests are free and unlimited from Starter up
 
-[Asana](https://asana.com/) is a project management tool where the same work can be a list, a board or a calendar. Some people think in lists. Some need to see the month. If a tool only does one, the others quietly keep their own version in a notebook, and now you've got two plans.
+[Asana](https://asana.com/) is a project management tool where the same tasks can be seen as a list, a board or a calendar. That's more useful than it sounds. Some people plan by date and others work from a list, and if a tool only offers one, the rest tend to keep their own version.
 
-It's especially good with outsiders. Guests are free from the Starter plan, so the photographer can see that the shoot is on the 9th, and whether it's still on the 9th, without you paying for her.
+It's particularly good when part of the work is done by people outside your team. A photographer can be a guest in the project, see that the shoot is on the 9th, and notice if it moves. You don't pay a seat for that.
 
-Approvals are on the plan that costs more than twice as much. On Starter you'd write "ok!" in a comment, and for five people that's usually fine.
+Starter adds a timeline, forms for requests and unlimited automations. If your colleagues often ask marketing for things, a form that turns each request into a dated task can replace a lot of messages.
 
-**Pros:**
-- List, board and calendar, even for free
-- Free guests from Starter
-- Timeline views on Starter
+Approvals are kept for Advanced, which costs more than twice as much. On Starter, you'd leave a comment to say that something's fine. As with ClickUp, the page doesn't mention sending or publishing.
 
-**Cons:**
-- The free plan is for two people
-- Approvals need the $24.99 plan
-- No word on sending or publishing
+#### Asana pros and cons
 
-**[Pricing](https://asana.com/pricing) (per person, billed yearly):**
-- Personal: free for 2 people
-- Starter: $10.99/month
-- Advanced: $24.99/month
+Choose Asana if you have a team of three or more, regular help from freelancers, and more going on than emails and posts.
+
+If the budget is zero, ClickUp is better, because Asana's free plan is only for two people. If you need approvals, compare the $24.99 with CoSchedule Professional, which has them for social posts at $49 for two.
+
+**Where Asana shines:**
+- **Free guests**: Outside help can follow the plan without raising the bill.
+- **Several ways to see the plan**: List, board and calendar are on every plan, even Personal.
+- **Request forms**: From Starter, ideas from other teams arrive with the details you need.
+
+**What could be improved:**
+- **Approvals are expensive**: Moving five people from Starter to Advanced adds $70 a month.
+- **No monthly prices shown**: The page only lists what you'd pay with yearly billing.
+- **It doesn't replace your sending tools**: You'll still schedule emails and posts separately.
+
+#### Asana pricing
+
+These [plans](https://asana.com/pricing) are priced per person, billed yearly:
+
+- **Personal**: $0 for up to 2 people. List, board and calendar views.
+- **Starter**: $10.99/month. Timeline, forms and free guests.
+- **Advanced**: $24.99/month. Approvals, goals and time tracking.
 
 ### 5. monday.com
 
 [![monday.com's homepage](/assets/blog/tools/monday.webp)](https://monday.com/)
 
-**Best for:** people whose marketing calendar is currently called "Marketing calendar v4 NEW.xlsx"
+- **Best for:** teams that keep their calendar in a spreadsheet today
+- **Pricing:** Standard $14 a person a month, billed yearly, for at least 3 people
+- **What stands out:** it works like a spreadsheet that can turn into a calendar
 
-[monday.com](https://monday.com/) is a work management tool made of boards, where every row is a thing to do and every column is something about it. If you plan in a spreadsheet now, you'll understand it straight away. It's a spreadsheet that got dressed up, and then you can turn the same rows into a calendar.
+[monday.com](https://monday.com/) is a work management tool made of boards. Each row is something to do, and each column holds a detail, such as the owner, the date or the status. If you plan in a spreadsheet now, you'll recognize the layout right away, and you can view the same rows as a calendar or a timeline.
 
-Don't buy the cheapest plan for this. Basic is $9 and doesn't list a calendar view, which you'd be surprised to find out on a Monday. You need Standard. Paid plans also start at three people.
+The boards use a lot of color, so you can see at a glance which items are done and which are stuck. There are over 200 templates to start from, and on Standard you get guests and 250 automation actions a month for things like status changes and reminders.
 
-**Pros:**
-- You can read it from across the room
-- 200+ templates
-- Automations from Standard
+Be careful with the plans, because the cheapest one won't work for this. Basic costs $9 and doesn't list a calendar view. You need Standard, and paid plans start at three people.
 
-**Cons:**
-- No calendar listed below Standard
-- Three seats at least
-- Only yearly prices on the page
+As a pure planning tool, it costs more than ClickUp and Asana for the same team. Five people on Standard come to $70 a month at the normal price.
 
-**[Pricing](https://monday.com/pricing) (per person, billed yearly):**
-- Basic: $9/month, no calendar view
-- Standard: $14/month, or $12 on the offer we saw. We worked the $14 out from its price for ten people.
+#### monday.com pros and cons
+
+It suits teams that like the freedom of a spreadsheet and want something clearer that several people can update at once.
+
+If you're two people, the minimum of three seats makes it poor value, and Asana's free plan has a calendar. If you want something for nothing for a larger team, go with ClickUp.
+
+**Where monday.com shines:**
+- **Easy to understand**: People who know spreadsheets need very little explanation.
+- **A quick start**: The templates save you from designing your own columns.
+- **Automations are included**: Standard can take over small repeated steps, although 250 a month goes fast in a busy team.
+
+**What could be improved:**
+- **No calendar on Basic**: It's easy to buy the wrong plan if you only look at the price.
+- **Three seats at least**: Smaller teams pay for people they don't have.
+- **Unclear offer prices**: The page showed a discount when we read it, without saying when it ends.
+
+#### monday.com pricing
+
+These are [prices](https://monday.com/pricing) per person each month, billed yearly:
+
+- **Free**: $0 for up to 2 people. 3 boards.
+- **Basic**: $9/month. No calendar view listed.
+- **Standard**: $14/month, or $12 on the offer we saw. Calendar, timeline and automations. We worked the $14 out from the page's price for ten people.
 
 ### 6. Notion
 
 [![Notion's homepage](/assets/blog/tools/notion.webp)](https://www.notion.com/)
 
-**Best for:** teams that write more than they schedule
+- **Best for:** teams that spend most of the week writing
+- **Pricing:** Free plan; Plus $10 and Business $20 a person a month, billed yearly
+- **What stands out:** the draft, the brief and the date are on the same page
 
-[Notion](https://www.notion.com/) is a workspace for documents, notes and databases. On most calendars, you click a date and get a title. In Notion you click it and you're in the draft, with the brief above it and everybody's comments down the side. If your week is mostly writing, that's a good place to be.
+[Notion](https://www.notion.com/) is a workspace for documents, notes and databases that you can turn into a content calendar. When you open an entry, you get a full page, with room for the brief, the draft and your colleagues' comments. In most other calendars, you'd find a title and a link.
 
-You'll be building it yourself, though. Every team has one person who loves this. They make something wonderful in it over a weekend, with icons, and it works perfectly until they go on vacation. If you've got that person and they're staying, choose Notion. If you're not sure who it is, choose something that comes ready-made.
+That makes it a comfortable place for blog posts, newsletters and scripts. Writers don't have to jump between a planning tool and a document, and older drafts are easy to find again.
 
-**Pros:**
-- The draft and the date are the same thing
-- Good for briefs and notes
-- Free to start
+You do have to build the calendar yourself, by deciding on the properties, statuses and views. Many teams have one person who enjoys that and sets it up beautifully. The risk is that only they know how it works, so if they leave or go on vacation, it can fall behind.
 
-**Cons:**
-- You have to build it
-- Nothing about approvals on the pricing page
-- Doesn't mention publishing, either
+The pricing page doesn't mention approvals or publishing, so you'd copy finished text into your email or social tool.
 
-**[Pricing](https://www.notion.com/pricing) (per person, billed yearly):**
-- Free: $0
-- Plus: $10/month
-- Business: $20/month
+#### Notion pros and cons
+
+It's the right choice if writing is the main work and you have someone who'll look after the setup.
+
+If you want something that's ready on the first day, choose Asana or ClickUp. For a team of five, ClickUp's Core plan is $5 a month cheaper in total as well.
+
+**Where Notion shines:**
+- **Writing and planning together**: Everything about a piece is in one place, from the first idea to the final text.
+- **Flexible**: You can add fields for audience, channel or campaign as you need them.
+- **Useful for more than marketing**: Meeting notes and guidelines can be stored in the same workspace.
+
+**What could be improved:**
+- **It needs an owner**: Without someone to maintain it, a home-built calendar gets messy.
+- **Small files on Free**: Uploads are limited to 5 MB each, which rules out most video.
+- **AI costs more**: The full version of Notion AI starts on Business.
+
+#### Notion pricing
+
+[Plans](https://www.notion.com/pricing) are per person each month, billed yearly:
+
+- **Free**: $0. Limited storage and 7 days of page history.
+- **Plus**: $10/month. Larger files, 30 days of history and database automations.
+- **Business**: $20/month. Notion's AI agent, meeting notes and 90 days of history.
 
 ### 7. Airtable
 
 [![Airtable's homepage](/assets/blog/tools/airtable.webp)](https://www.airtable.com/)
 
-**Best for:** plans too big to look at all at once
+- **Best for:** companies with hundreds of items across regions or languages
+- **Pricing:** Free for up to 5 editors; Team $24 a person a month, or $20 billed yearly
+- **What stands out:** you can filter a huge plan down to exactly what you need
 
-[Airtable](https://www.airtable.com/) is a database that looks like a spreadsheet and can show itself as a calendar. Picture a company with shops in nine states and campaigns in two languages. Nobody can read a calendar with four hundred things on it. In Airtable you ask for the Spanish emails for the Texas stores in spring, and that's all you see.
+[Airtable](https://www.airtable.com/) is a database that looks like a spreadsheet and can also show itself as a calendar. It's made for plans that are too big to look at all at once. A company with shops in nine states and campaigns in two languages could ask for the Spanish emails for its Texas shops in spring, and see only those.
 
-For that to work, somebody has to fill in the language, the state and the season on all four hundred. That's worth it at that size. A cinema with six things a week can just look.
+It can do this because every item has proper fields, such as language, region, channel and season. You can also link tables together, so a campaign knows which posts, products and shops belong to it.
 
-Try the free plan before you pay, with five editors and 1,000 records. [Its plan guide](https://support.airtable.com/articles/2277136852-airtable-plans-overview) says the free calendar can't do date ranges, so a three-day festival may not look like three days.
+The work is in filling in those fields. Someone has to design the structure and make sure people use it, and that only pays off at a certain size. With six or seven items a week, you can simply read the calendar.
 
-**Pros:**
-- Finds anything, if you've labeled it
-- Free for five editors
-- Many ways to look at the same plan
+The free plan has five editors and 1,000 records in each base, which is a good way to test it. According to [its plan guide](https://support.airtable.com/articles/2277136852-airtable-plans-overview), the free calendar can't show date ranges, so a three-day event may not look like one.
 
-**Cons:**
-- The most expensive one here for five people
-- Needs planning before you can plan in it
-- No approval step mentioned
+#### Airtable pros and cons
 
-**[Pricing](https://airtable.com/pricing) (per person):**
-- Free: 5 editors, 1,000 records in each base
-- Team: $24/month, or $20 billed yearly
-- Business: $54/month, or $45 billed yearly
+Choose it if you've outgrown other calendars because there's too much in them, and someone on your team likes organizing data.
 
-## Marketing Calendar Software Comparison
+For a small team, it's the most expensive option here and asks for the most preparation. Notion gives you similar flexibility at half the price, with better pages for writing.
 
-Now it rains. On Tuesday evening the forecast for Friday is terrible, and the opening moves to Monday. Everything from Wednesday on has to move with it. That's the Facebook post, the ushers, the "We're open tonight" email and the post on X.
+**Where Airtable shines:**
+- **Powerful filters**: Each person can have a view with just their region, channel or language.
+- **Linked information**: Change a product name once, and it's updated wherever it's used.
+- **Five free editors**: A small team can use it without paying until it reaches the record limit.
 
-The last column is how many times somebody has to change a date. We also added what the cinema would pay for email and posting on top, since most of these don't do either: [MailerLite](https://www.mailerlite.com/pricing) at $29.70 and [Buffer](https://buffer.com/pricing) at $15 for three accounts. Everything is for 5 people, per month, billed yearly.
+**What could be improved:**
+- **High price for a team**: Five people on Team cost $100 a month billed yearly, more than twice ClickUp's Core.
+- **Setup takes thought**: You need to plan the structure before you can plan the marketing.
+- **Nothing about approvals or publishing**: The pricing page mentions neither.
 
-| Tool | Calendar | With email and posting | Dates to change |
+#### Airtable pricing
+
+You pay per [person](https://airtable.com/pricing) who can edit:
+
+- **Free**: $0. 5 editors, 1,000 records in each base.
+- **Team**: $24/month, or $20 billed yearly. 50,000 records and timeline views.
+- **Business**: $54/month, or $45 billed yearly. 125,000 records and single sign-on.
+
+## What happens when a date moves
+
+To see the difference between the two kinds of calendar, go back to the cinema. On Tuesday evening, the forecast for Friday is terrible, so the opening moves to Monday. Four things have to move with it: the Facebook post, the ushers, the "We're open tonight" email and the post on X.
+
+Most of these tools don't send email or publish posts, so the third column adds the cost of doing that separately. Those sums are based on [MailerLite](https://www.mailerlite.com/pricing) at $29.70 and [Buffer](https://buffer.com/pricing) at $15 for three accounts. All prices are per month for five people, billed yearly.
+
+| Tool | Calendar only | With email and posting | Dates to change |
 |---|---|---|---|
 | [Claritia](/pricing) Growth | $47 | $47 | 4 |
 | CoSchedule Suite | From $69 | From $98.70, with MailerLite | 5 |
@@ -258,48 +353,50 @@ The last column is how many times somebody has to change a date. We also added w
 | monday.com Standard | $70 | $114.70 | 7 |
 | Airtable Team | $100 | $144.70 | 7 |
 
-Four things move, so everybody has at least four. With a calendar that only shows the plan, the email and both posts have to be moved a second time in the tools that send them, and that's seven. CoSchedule posts for itself, so it's only the email that's left over.
+With a calendar that only shows the plan, the email and both posts have to be moved a second time in the tools that send them, which makes seven changes instead of four. CoSchedule publishes posts itself, so only the email is left over.
 
-Seven changes is ten minutes, so it isn't about the time. It's that you might do six. And if the one you forget is the email, then on Friday at nine in the morning 1,800 people hear that you're open tonight, and some of them will come and stand in a wet field.
+Three extra changes take a few minutes. The bigger problem is forgetting one. If it's the email, 1,800 people read on Friday morning that you're open tonight, and some of them will turn up in the rain.
 
-It can also cost nothing at all. ClickUp's free calendar, Buffer's free plan and [EmailOctopus](https://emailoctopus.com/pricing)'s free plan would cover this cinema completely. One person has to do all the sending and remember all three places. If your dates hardly ever move, do that. We would.
+It's also possible to do this for nothing. ClickUp's free calendar, Buffer's free plan and [EmailOctopus](https://emailoctopus.com/pricing)'s free plan would cover this cinema, as long as one person does the sending and remembers all three places. If your dates rarely change, that's a perfectly good setup.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put next week's emails and posts on one calendar, and then move something.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put next week's emails and posts on one calendar, then move one and see what changes.
 
-## How to Choose a Marketing Calendar
+## Which marketing calendar should you choose?
 
-Write down everything customers will get from you next week, one thing on each line. Then put a mark next to every line where somebody has to log in to another tool to send it.
+List everything your customers will get from you next week, and mark each line where someone has to log in to another tool to send it. With only one or two marks, any calendar will do. With around ten, a calendar that sends will save you a lot of double work.
 
-- **One or two marks:** any calendar will do, and it can be a free one. Start with ClickUp, or Asana if there are two of you.
-- **Around ten:** get one that sends. CoSchedule if they're all posts, Claritia if some of them are emails.
-- **Hardly any lines at all:** you don't have a calendar problem. You need things to say. Here are [50 newsletter ideas](/blog/newsletter-ideas).
+- Your week is mostly emails and posts: **Claritia**
+- You publish on many social networks: **CoSchedule**
+- You want a free calendar for the whole team: **ClickUp**
+- You work with freelancers and guests: **Asana**
+- You're replacing a spreadsheet: **monday.com**
+- Most of your time goes into writing: **Notion**
+- You have hundreds of items in several regions: **Airtable**
 
-If you've narrowed it down to two, put the same week into both and pretend it's raining. Move the opening by three days and count.
+If the list came out nearly empty, a calendar isn't what you're missing. These [50 newsletter ideas](/blog/newsletter-ideas) may be more useful right now.
 
-## Conclusion
+Whichever you choose, agree on ten minutes every Monday to go through the calendar together. People correct their own dates when they know the whole team is about to look at them, and that does more to keep a calendar accurate than any feature.
 
-The best calendar is the one people still open in week six. For most teams that has less to do with features than with whether it was right the last time they looked.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and invite the people who share your calendar. You don't need a card.
 
-If your week is emails and posts, try one that sends them. If it's people, places and photo shoots, ClickUp for free or Asana for guests. Then agree on ten minutes every Monday to go through it together. That habit will do more for you than any tool here, ours included.
-
-## FAQ
+## FAQs
 
 ### Is there free marketing calendar software?
 
-Yes. ClickUp is the best one for a team, with a calendar view and unlimited people. Asana is free for two. CoSchedule has a free plan for one social profile. Claritia's Free plan is for one person too, with one social account and 500 emails a month.
+Yes. ClickUp is the best free one for a team, with a calendar view and unlimited people. Asana is free for two. CoSchedule's free plan covers one social profile, and Claritia's is for one person with one social account and 500 emails a month.
 
 ### Can I just use Google Calendar?
 
-If you only need dates, go ahead. It gets awkward when every item also has a draft, an owner and a "ready or not", because then you're opening every event to find out.
+You can, if all you need is dates. It gets awkward once each item also has a draft, an owner and a status, because you have to open every event to find them.
 
 ### What's the difference between a marketing calendar and a social media calendar?
 
-A social media calendar has posts on it. A marketing calendar also has the emails, events, sales and deadlines, so you can see when two of them bump into each other. If you only do social, the simple one is enough.
+A social media calendar only has posts on it. A marketing calendar also has emails, events, sales and deadlines, so you can see how they affect each other.
 
-### How far ahead should we plan?
+### How far ahead should you plan your marketing?
 
-Four weeks properly, and three months in pencil, with the dates you already know. Anything finished much earlier tends to get rewritten, because by then the price has changed.
+Plan about four weeks in detail and three months roughly, with the dates you already know. Work finished much earlier than that often has to be redone, because prices or details have changed.
 
-### How do we keep it up to date?
+### How do you keep a marketing calendar up to date?
 
-Look at it together, every Monday, for ten minutes. People fix their own dates when they know someone's about to read them out. And leave one day a week empty. Something will turn up.
+Go through it as a team once a week, and give every item one owner. It also helps to leave a day free each week, since something unplanned nearly always comes up.

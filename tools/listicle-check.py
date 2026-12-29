@@ -27,7 +27,8 @@ for slug in args:
     for l in sorted(links(old) - links(new)):
         if not l.startswith("#"): out.append("lost: " + l)
     tools = lambda s: [re.sub(r"[\[\]]|\(.*?\)", "", t).strip() for t in re.findall(r"^#{2,3} \d+\. (.*)$", s, re.M)]
-    if tools(old) != tools(new): out.append(f"tools changed: {tools(old)} → {tools(new)}")
+    # Older articles numbered their steps too, so only a tool that's gone, or a new order, counts.
+    if [t for t in tools(old) if t in tools(new)] != tools(new): out.append(f"tools changed: {tools(old)} → {tools(new)}")
     for name, rule in (("who makes it", OWN), ("claim", FAKE), ("old style", STYLE)):
         for m in re.finditer(rule, new, re.I if name != "old style" else 0): out.append(f"{name}: …{new[max(0, m.start() - 40):m.end() + 30]!r}")
     if new.count("—") > old.count("—"): out.append("em dash")

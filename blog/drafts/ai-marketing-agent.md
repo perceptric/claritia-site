@@ -6,244 +6,334 @@ kind: campaign
 date: 2027-02-05
 ---
 
-Here's a perfectly normal thing to want from marketing software:
+Imagine you own a bike shop and you type this into an AI marketing agent:
 
-> Fill our bike repair class. Tuesday, March 16 at 6:30 pm, 16 places, $45 each. Tell people who bought a bike from us first.
+> Fill our bike repair class. Tuesday, March 16 at 6:30 pm, 16 places, $45 each. Tell people who've bought a bike here first.
 
-A bike shop owner could type that on her phone while the kettle boils. What she gets back depends entirely on what she typed it into. One tool hands her a nice paragraph. Another gives her a beautiful email with nobody to send it to. A third plans the next three weeks. All of them have "agent" somewhere on the homepage.
+It's an ordinary request, but the results vary a lot between tools. Some will write you a nice announcement and leave the rest to you. Others will design an email, or plan three weeks of messages with a sign-up form. All of them are sold as marketing agents.
 
-So that's how we compared these seven. We took that one request and worked out, from each company's website and pricing page, what would come back and what the owner would still have to do herself. We read the pages on December 22, 2026, and didn't run trials, so treat this as a way to pick the two worth trying. Claritia is ours. It's first because a whole campaign from one line is the thing we built it to do. If you only want better-looking emails or you run an online store, you'll find a better match further down.
+This guide compares seven by what you'd get back from a request like that one, what you'd still have to do yourself, and what you'd pay. It's based on each company's website and pricing page rather than on trials, so use it to choose the two you want to try.
 
-## What Is an AI Marketing Agent?
+If you're in a hurry, Claritia covers a complete campaign, Omnisend is the best match for online stores, Brew makes good-looking emails, and Simplified is the one for visual social posts.
 
-An AI marketing agent is software that takes a goal, works out the steps, and does them or gets them ready for you. "Fill the class" is a goal. "Write me a caption" is an errand.
+## What is an AI marketing agent?
 
-Two other things often get sold under the same name:
+An AI marketing agent is software that takes a goal, works out the steps, and either does them or prepares them for you. "Fill the class" is a goal. "Write me a caption" is a single task, and you don't need an agent for that.
 
-- **A chat tool** answers what you asked. Paste in the request above and you'll get a good announcement. You still have to decide who gets it, build the form, find a photo and remember to send it.
-- **An automation** follows a rule you set up once. "When someone books, send them the address." It's very reliable and has no idea there's a class in March.
+Two other kinds of tool are often sold under the same name:
 
-You'll probably end up using all three. The agent plans the class, the automation confirms each booking, and the chat tool helps you think of another word for "greasy."
+- **Chat tools** answer the question you ask. You'd get a good announcement for the class, but you'd still have to decide who receives it, build the form and send it.
+- **Automations** follow a rule you set up once, such as sending the address to everyone who books. They're reliable, but they won't plan anything new.
 
-## What You Get Back From Each One
+Most small businesses end up using all three. The agent plans the class, the automation confirms each booking, and the chat tool helps with odd bits of writing.
 
-| Agent | Type the request and you get | Does it wait for you? | Starts at |
-|---|---|---|---|
-| [Claritia](#1-claritia) | A dated plan, with the emails, posts and form drafted | Yes, every time | $59/month |
-| [Brew](#2-brew) | A designed email, or a series | It doesn't say | $99/month |
-| [Jasper](#3-jasper) | Copy that sounds like your brand | It only writes, so yes | $69/month a person |
-| [Simplified](#4-simplified) | Posts, pictures and email copy | Yes | $19/month, billed yearly |
-| [Copy.ai](#5-copy-ai) | A draft, or the result of a saved workflow | It only drafts, so yes | $29/month |
-| [Omnisend](#6-omnisend) | Store emails, with who and when | Yes, you press approve | $16/month |
-| [Postiz](#7-postiz) | Posts in a schedule, written by your own AI | It doesn't say | $29/month |
+## What to look for in an AI marketing agent
 
-"It doesn't say" means we couldn't find it on the pages we read. Find out before you connect your real customers to it.
+- **Does it plan, or only write?** Ask for a campaign and see if you get dates and audiences along with the text.
+- **Does it know your customers?** The request above depends on knowing who bought a bike. An agent that can't see your list can't separate those people from everyone else.
+- **Will it wait for you?** Look for a clear statement that you approve things first. If you can't find one, ask before you connect your accounts.
+- **What does the price count?** It could be people, contacts, emails, channels or credits. The cheapest tool today may not be the cheapest when your list doubles.
 
-## The 7 Best AI Marketing Agents in 2027
+## The 7 best AI marketing agents in 2027
+
+| Agent | Best for | What you get from one request | Does it wait for approval? | Starts at |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Whole campaigns | A plan with dates, emails, posts and a form | Yes | $59/month, or free |
+| [Brew](#2-brew) | Better-looking emails | A designed email or series | Not mentioned | $99/month |
+| [Jasper](#3-jasper) | A consistent brand voice | Copy and images | It doesn't publish | $69/month per seat |
+| [Simplified](#4-simplified) | Visual social posts | Posts, images and email copy | Yes | $19/month, billed yearly |
+| [Copy.ai](#5-copy-ai) | Research you repeat | A draft or a finished workflow | It only makes drafts | $29/month |
+| [Omnisend](#6-omnisend) | Online stores | Store emails, with who and when | Yes | $16/month, or free |
+| [Postiz](#7-postiz) | People who use an AI assistant daily | Scheduled posts | Not mentioned | $29/month |
+
+We read the prices on December 22, 2026. Where the table says "not mentioned," the pages we read didn't answer the question.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams with an event, a launch or a sale that needs more than one email
+- **Best for:** small teams with an event, a launch or a sale that needs more than one email
+- **Pricing:** $0 for 500 emails a month; Growth $59/month, Pro $199/month, Scale $499/month
+- **What stands out:** it plans who hears what, and when, before you approve anything
 
-[Claritia](/platform/campaigns) is an AI marketing platform, and it's our own product. From the bike shop's sentence it plans the whole thing: a sign-up form, an email to the people who bought a bike, a second one to everybody else, and posts for LinkedIn, Instagram, X and Facebook. Each piece gets a date and is already written, in the shop's colors and more or less in the owner's voice.
+[Claritia](/platform/campaigns) is an AI marketing platform with an agent called Tia. From the bike shop's request, it would plan the whole campaign: a sign-up form, an email to people who bought a bike, a second email to everyone else, and posts for LinkedIn, Instagram, X and Facebook. Each piece has a date and a first draft in your brand's colors and tone.
 
-Then it stops. For every email and post, she sees what will go out, who'll get it and when, and it stays there until she approves it. Look at the "who" first. A typo is embarrassing for an afternoon, and sending "you bought a bike from us" to 840 people who didn't is embarrassing for longer.
+After that, it waits. For each email or post, you can see what will go out, when, and who'll receive it. Check the audience as carefully as the text. A small typo won't do much harm, but thanking 840 people for a bike they never bought would be awkward.
 
-It won't buy ads or write blog articles, and it doesn't post to TikTok. If your customers live there, this isn't your tool.
+The form can take the $45 through Stripe on any paid plan, so people can book and pay in one step. Once the class is running, a workflow can send the address to everyone who booked and a thank-you to everyone who came.
 
-**What's left for the owner:** a photo of the workshop, and saying yes.
+What's left for you is a photo of the workshop, any corrections and the final approval.
 
-**Pros:**
-- Emails, posts and the form come from the same plan
-- The form can take payment through Stripe on any paid plan
-- One price for everyone in the shop on a paid plan
+#### Claritia pros and cons
 
-**Cons:**
-- Four social networks, none of them for video
-- Payments in forms aren't part of the trial
-- The Free plan stops at 500 emails a month and one person
+If your marketing is mostly launches, classes, events or seasonal sales, Claritia covers more of the work than anything else in this guide. The other six each handle one part, usually email or social.
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails a month
-- Growth: $59/month, 10,000 emails
-- Pro: $199/month, 50,000 emails
-- Scale: $499/month, 200,000 emails
+It's a weaker choice for a store that lives on repeat orders, because Omnisend has more ready-made emails for that. If you're happy with your current email tool and only want nicer designs, Brew is simpler to add.
+
+**Where Claritia shines:**
+- **Different people get different messages**: You can describe a group in plain words, and the plan can treat past buyers and new people separately.
+- **Sign-ups are part of the plan**: The emails and posts lead to a form made for the same campaign. With Brew, Jasper or Copy.ai, you'd have to build one elsewhere.
+- **The whole shop can use it**: Paid plans don't charge for extra teammates, while Jasper costs $69 for each seat.
+
+**What could be improved:**
+- **No video networks**: It doesn't post to TikTok or YouTube, so it won't help much if your customers are mainly there.
+- **Paid sign-ups aren't on Free**: Payments work in the trial, and after that you need Growth to keep charging through a form.
+- **It doesn't manage ads or articles**: You'd still need another tool or a person for paid ads and search traffic.
+
+#### Claritia pricing
+
+What changes [between plans](/pricing) is mainly how much you can send and create in a month:
+
+- **Free**: $0. 500 emails, 100 form submissions and one person.
+- **Growth**: $59/month. 10,000 emails and 2,500 form submissions.
+- **Pro**: $199/month. 50,000 emails and 10,000 form submissions.
+- **Scale**: $499/month. 200,000 emails and unlimited form submissions.
+
+If you pay for the year, Growth costs $47 a month, Pro $159 and Scale $399.
 
 ### 2. Brew
 
 [![Brew's home page](/assets/blog/tools/brew.webp)](https://brew.new/)
 
-**Best for:** people who wince at their own newsletter
+- **Best for:** businesses that want better-designed emails without changing email tools
+- **Pricing:** Growth $99/month; Pro $249/month; 7-day trial with a card
+- **What stands out:** it builds emails in your brand's style from your website address
 
-[Brew](https://brew.new/) is an AI email tool. Give it your website address and it takes your logo, fonts, colors and tone, and from then on whatever you ask for looks like you paid a designer. Getting that first template right is usually the most annoying day of switching email tools, and here it's more or less skipped.
+[Brew](https://brew.new/) is an AI email tool. You give it your website address, and it picks up your logo, fonts, colors and tone. From then on, any email you ask for should look like part of your brand. That saves you the job of building a template from scratch, which is often the slowest part of setting up a new email tool.
 
-You can send from Brew, or export to Klaviyo and a dozen other email tools. We like the second option. If you're happy with whatever sends your email now, you can keep it and just have nicer ones.
+You can ask for a single campaign, an automated series or transactional emails. Your team can compare versions and leave comments on them in the same place.
 
-The bike shop would get a lovely email out of this. It would still need posts, a form, and somebody to make sure all three say the same time.
+You also have a choice about sending. Brew can send from your own domain, or you can export the design to Klaviyo and a dozen or so other email tools. If your list and automations already work well where they are, exporting is the easier route.
 
-**What's left for the owner:** everything that isn't email.
+#### Brew pros and cons
 
-**Pros:**
-- Picks up your brand from your website
-- Unlimited contacts and seats
-- Works with the email tool you already have
+Brew suits a company that sends a lot of email and isn't happy with how it looks. With 50,000 emails on the Growth plan, it also gives you plenty of room to send.
 
-**Cons:**
-- Email only
-- The trial needs a card and puts a watermark on your emails
-- Its pages don't say whether an email waits for approval
+It only handles email, so the bike shop would still need posts, a form and someone to check that the details match. Claritia covers those for $59, although with fewer emails included.
 
-**[Pricing](https://brew.new/pricing):**
-- Growth: $99/month, 50,000 emails (new customers pay $49.50 for the first 6 months)
-- Pro: $249/month, 200,000 emails
-- 7-day trial
+**Where Brew shines:**
+- **Very little design work**: Your brand is applied from the start, so you spend your time on the message.
+- **It works with your current tool**: Exporting lets you keep your list, reports and automations where they are.
+- **No limits on contacts or seats**: You pay for AI credits and emails, so a growing list doesn't raise the price.
+
+**What could be improved:**
+- **Approval isn't covered**: The website doesn't say whether someone has to approve an email before it's sent.
+- **The trial has a watermark**: You also need a card, and it's $99 a month when the 7 days end.
+- **Credits aren't explained**: Growth includes 10,000 AI credits, but the page doesn't say what one credit gets you.
+
+#### Brew pricing
+
+New customers were being offered half price [on Growth](https://brew.new/pricing) when we read the page:
+
+- **Free trial**: $0 for 7 days, with 1,000 emails and a Brew watermark.
+- **Growth**: $99/month, or $49.50 for the first 6 months as a new customer. 50,000 emails and 3 brands.
+- **Pro**: $249/month. 200,000 emails and 50 brands.
+- **Enterprise**: custom pricing, with an account manager.
 
 ### 3. Jasper
 
 [![Jasper's home page](/assets/blog/tools/jasper.webp)](https://www.jasper.ai/)
 
-**Best for:** companies where five people write and it sounds like five people
+- **Best for:** larger teams whose writing doesn't sound consistent
+- **Pricing:** Pro $69/month per seat, or $59 billed yearly; Business by quote; 7-day trial
+- **What stands out:** it learns your brand's voice and uses it in everything it writes
 
-[Jasper](https://www.jasper.ai/) is an AI writing and image tool for marketing teams. You teach it your brand's voice, give it one brief, and it writes versions for the website, the newsletter and the ads that sound like they came from one person on a good day.
+[Jasper](https://www.jasper.ai/) is an AI writing and image tool for marketing teams. You teach it your brand voice and give it background documents, then it can turn one brief into text for your website, newsletter and ads. It can also create and edit images.
 
-Our bike shop has one writer. She sounds like herself already. What Jasper is best at is a problem you get when you grow, so it's hard to recommend to a small shop. Even then, a lot of the good parts, like custom agents and a style guide, sit on the Business plan, and that's priced by quote.
+The point of that setup is consistency. When five people write for the same company, customers can often tell. Jasper gives everyone the same voice and the same facts to start from, and it can rework one piece for several channels.
 
-**What's left for the owner:** choosing who gets it, sending it, posting it, and the form.
+A small business gets less from it. If one person writes everything, the voice is already consistent. Several of the best features, including custom agents, a style guide and document collaboration, are only on the Business plan, which doesn't have a public price.
 
-**Pros:**
-- Keeps a voice consistent across writers
-- Makes and edits images too
-- 7-day trial
+#### Jasper pros and cons
 
-**Cons:**
-- Doesn't send or post
-- Pro is for one person
-- No public price for Business
+Jasper is worth a demo if you have a marketing team, several writers and enough work to justify a Business plan.
 
-**[Pricing](https://www.jasper.ai/pricing):**
-- Pro: $69/month per seat, or $59 billed yearly
-- Business: by quote
+For a single owner or a two-person team, it's hard to recommend at $69 a seat. It doesn't mention sending emails or publishing posts, so you'd still need tools for both. Copy.ai gives you five seats for $29 if you mainly want help with drafts.
+
+**Where Jasper shines:**
+- **A saved brand voice**: Pro includes two, so you could keep one for customers and one for the trade.
+- **Text and images in one tool**: You can write the copy, create a picture and remove its background without switching apps.
+- **Languages**: The pricing page says it writes in more than 30.
+
+**What could be improved:**
+- **It doesn't publish**: You copy the finished text into your email tool, website or scheduler.
+- **Pro is for one person**: Sharing and collaboration start on Business.
+- **The agents cost extra to reach**: Custom agents are on the plan you have to ask for a quote on, so Pro is closer to a writing tool.
+
+#### Jasper pricing
+
+[Jasper charges by seat](https://www.jasper.ai/pricing), and only one plan has a public price:
+
+- **Pro**: $69/month, or $59/month billed yearly. 1 seat, 2 brand voices and 5 knowledge documents.
+- **Business**: custom pricing. Unlimited brand voices, custom agents, API access and admin controls.
 
 ### 4. Simplified
 
 [![Simplified's home page](/assets/blog/tools/simplified.webp)](https://simplified.com/)
 
-**Best for:** brands people look at more than they read
+- **Best for:** brands that rely on pictures and video
+- **Pricing:** pay as you go, or Pro at $19/month billed yearly; 7-day trial of Pro
+- **What stands out:** the design and the caption are made together
 
-[Simplified](https://simplified.com/) is a design, video and social posting app that grew some AI agents. You brief one and it makes posts, email copy and ad pictures in your brand's look. The words and the picture arrive together, which is nicer than it sounds if you've ever had a finished caption and an empty square next to it at 9 pm.
+[Simplified](https://simplified.com/) is a design, video, writing and social media app that also has AI agents. You brief an agent, and it creates posts, ad images and email copy in your brand's style. You can then adjust the design in the same app and put the post on a calendar.
 
-It also says plainly that nothing ships until you say so. We wish everyone put that on their website.
+Having the words and the picture arrive together saves a surprising amount of time. With a writing tool, you still have to find or make an image for every caption.
 
-One person, seven social accounts and one agent for $19 a month, if you pay for the year. If you'd rather not, there's a pay-as-you-go option where the design tools are free and you only pay for the AI you use. Start with that.
+Simplified says that you approve what the agents make before it goes out. The Pro plan covers one user, one AI agent and seven social accounts for $19 a month on yearly billing. If you'd rather not commit, the pay-as-you-go option gives you the design tools for free and charges only for the AI you use.
 
-**What's left for the owner:** the sign-up form, and working out who hears first.
+#### Simplified pros and cons
 
-**Pros:**
-- Pictures, video and captions in one place
-- You approve before it goes out
-- Pay-as-you-go with no subscription
+For a café, a salon or a clothing brand with an active Instagram account, Simplified offers a lot for a low price. We'd start with pay as you go and move to Pro if you use it every week.
 
-**Cons:**
-- One user on Pro, and $10 a month for each extra one
-- We couldn't see a price for the Business plan
-- Bulk scheduling costs extra
+It isn't built for managing a customer list, so it couldn't tell the bike buyers apart from everyone else. Claritia or Omnisend would handle that part.
 
-**[Pricing](https://simplified.com/pricing):**
-- Pay As You Go: no monthly fee
-- Pro: $19/month, billed yearly
+**Where Simplified shines:**
+- **You approve first**: The website says so clearly, which several tools here don't.
+- **There's a low-risk way in**: Pay as you go has no monthly fee, so you can stop at any time.
+- **Video tools are included**: You can cut clips and add subtitles, then schedule them from the same place.
+
+**What could be improved:**
+- **Team members cost extra**: Pro includes one user, and each additional one is $10 a month.
+- **Bulk scheduling is an add-on**: Uploading many posts at once adds $19 a month, which doubles the price of Pro.
+- **The networks aren't named**: The page says it posts to more than 12, but doesn't list them. Check for yours during the trial.
+
+#### Simplified pricing
+
+[The Pro price](https://simplified.com/pricing) below needs yearly billing, and the page didn't show the monthly one:
+
+- **Pay As You Go**: no monthly fee. All the tools without AI are free.
+- **Pro**: $19/month. 7 social accounts, 10,000 AI credits and 1 user.
+- **Business**: 15 social accounts, 3 users and 5 AI agents. We couldn't see a price for it.
 
 ### 5. Copy.ai
 
 [![Copy.ai's home page](/assets/blog/tools/copy-ai.webp)](https://www.copy.ai/)
 
-**Best for:** anyone who does the same research over and over with a different name at the top
+- **Best for:** sales and marketing people who repeat the same research
+- **Pricing:** Chat $29/month for 5 seats; Enterprise by quote
+- **What stands out:** you can save a series of steps and run it again
 
-[Copy.ai](https://www.copy.ai/) is an AI chat and workflow tool for sales and marketing. The chat half is what you'd expect. The other half is more interesting: you save a string of steps, such as "read this company's website, find three things to mention, write a first message," and then run it again tomorrow for someone else.
+[Copy.ai](https://www.copy.ai/) is an AI chat and workflow tool. In the chat, you can draft articles, social posts, sales messages and translations, and choose between models from OpenAI, Anthropic and Google.
 
-If you write to twenty companies a week, that's most of a day back. A bike shop does one class in March and a completely different thing in April, so there's nothing to save and rerun.
+The workflows are what make it different. You save a sequence, such as "read this company's website, find three things to mention, then write a first message," and run it again for the next company. If you contact 20 businesses a week, that could save you most of a day.
 
-Five people share the $29 plan, which works out at under $6 each. Before you buy it for the workflows, though, ask if the plan includes any. They run on credits, and the page doesn't say whether Chat comes with some.
+It's less useful for work that changes each time. A bike shop might run a repair class in March and a group ride in April, so there wouldn't be much to repeat. The page is also unclear about cost here: workflows run on credits, and it doesn't say whether the Chat plan includes any.
 
-**What's left for the owner:** same as Jasper. It writes, you do the rest.
+#### Copy.ai pros and cons
 
-**Pros:**
-- Five seats for $29
-- Good for work that repeats
-- Lets you choose between OpenAI, Anthropic and Gemini models
+Copy.ai is a good fit for a small sales team that does the same preparation before every call or email. Five people can share the $29 plan, which works out at less than $6 each.
 
-**Cons:**
-- Not clear what the workflows cost
-- Only makes drafts
-- No trial on the pricing page
+If you want something to run a campaign, choose another tool on this list. Copy.ai makes drafts, and there's no mention of it sending emails or posting to social networks.
 
-**[Pricing](https://www.copy.ai/prices):**
-- Chat: $29/month, 5 seats
-- Enterprise: by quote
+**Where Copy.ai shines:**
+- **Good value for a small team**: Five seats at this price is far cheaper than five seats of Jasper, which would be $345.
+- **Work you can repeat**: A workflow that gives good results once can be used by everyone.
+- **A choice of AI models**: If one model writes badly for your subject, you can switch to another.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type your own version of the bike shop's sentence.
+**What could be improved:**
+- **Workflow costs are unclear**: Ask what's included before you buy it for that feature.
+- **You do the publishing**: Finished text has to be moved into your other tools.
+- **No trial on the pricing page**: You'd have to pay for a month to test it.
+
+#### Copy.ai pricing
+
+There's [one self-serve plan](https://www.copy.ai/prices), and paying yearly saves 20%:
+
+- **Chat**: $29/month. 5 seats, unlimited words in chat and unlimited projects.
+- **Enterprise**: custom pricing, with guided setup and connections to your sales tools.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it a request like the bike shop's, with your own date and price.
 
 ### 6. Omnisend
 
-**Best for:** online stores
+- **Best for:** online stores that want more sales from email
+- **Pricing:** Free for 250 contacts; Standard from $16/month; Pro from $59/month
+- **What stands out:** it uses your store's orders to suggest who to email
 
-[Omnisend](https://www.omnisend.com/) is an email and text marketing tool that connects to your store. Because it can see who bought what, its agent can suggest who to write to and when, and you approve. It also comes with the emails every store should have and half of them don't: the welcome, the thank-you, the "you left something in your basket."
+[Omnisend](https://www.omnisend.com/) is an email, text and web push marketing tool for online stores. It connects to Shopify, WooCommerce, BigCommerce and Wix. Since it can see who bought what, its agent can suggest who to write to and when, and you approve the suggestion.
 
-The bike shop sells most of its bikes to people standing in front of them. None of that shows up in an online store's records, so Omnisend would be guessing. If you sell inner tubes and lights online all day, that's another story.
+It also comes with ready-made versions of the emails most stores need, including welcome messages, abandoned cart reminders and thank-you notes after a purchase. If you haven't set those up yet, they're usually a better place to start than a new campaign.
 
-**What's left for the owner:** social posts, and most of what makes a class a class.
+It depends on that store data, though. If a bike shop sells most of its bikes over the counter, those buyers may never appear in the online store, and Omnisend couldn't write to them as past customers.
 
-**Pros:**
-- Uses what people really bought
-- Ready-made flows for stores
-- Free plan for up to 250 contacts
+#### Omnisend pros and cons
 
-**Cons:**
-- Not much use without an online store
-- Texts need the Pro plan
-- The price follows the size of your list
+If you sell online, Omnisend should be near the top of your list. It has the lowest starting price of the seven for a plan billed monthly, and the ready-made workflows cover the emails that tend to bring in sales.
 
-**[Pricing](https://www.omnisend.com/pricing/):**
-- Free: up to 250 contacts
-- Standard: $16/month for 500 contacts, $30 for 2,000
-- Pro: $59/month for up to 2,500 contacts
+For a class, a service or an event, most of its features won't apply. It also doesn't cover social posts, so you'd need Simplified or Claritia for those.
+
+**Where Omnisend shines:**
+- **Suggestions based on orders**: You can target people by what they've bought, which works better than guessing from email opens.
+- **Store emails are ready to use**: You adjust the text and design instead of planning each sequence yourself.
+- **Help is always available**: Support runs 24 hours a day, and moving from another tool is free.
+
+**What could be improved:**
+- **It needs an online store**: Without one, the agent has very little to work from.
+- **Texts are only on Pro**: That's $59 a month, and the messages themselves cost extra.
+- **The price follows your list**: Standard goes from $30 at 2,000 contacts to $132 at 10,000.
+
+#### Omnisend pricing
+
+[What you pay](https://www.omnisend.com/pricing/) depends on your number of contacts:
+
+- **Free**: 250 contacts and 500 emails a month.
+- **Standard**: $16/month for 500 contacts, $30 for 2,000 and $81 for 5,000. You can send 12 emails per contact.
+- **Pro**: $59/month for up to 2,500 contacts and $90 for 5,000. Unlimited emails, plus texts.
 
 ### 7. Postiz
 
 [![Postiz's home page](/assets/blog/tools/postiz.webp)](https://postiz.com/)
 
-**Best for:** people who already spend all day talking to an AI assistant
+- **Best for:** people who already work in an AI assistant most of the day
+- **Pricing:** from $29/month for 5 channels to $99/month for 100; 7-day trial
+- **What stands out:** your own AI assistant can run it
 
-[Postiz](https://postiz.com/) is a social media scheduler that other AI can drive. It doesn't bring its own brain. You connect the assistant you already use, ask it for a week of posts, and they turn up in the Postiz calendar.
+[Postiz](https://postiz.com/) is an open-source social media scheduler that's built to work with AI agents. You connect the assistant you already use, ask it for a week of posts, and they appear in your Postiz calendar.
 
-It's open source, so you can read the code or run it yourself, and some companies pick it for that alone. Expect an afternoon of connecting things. And check what happens to a post before it's published, because we didn't find approvals mentioned anywhere and your assistant is about to have the keys to your Instagram.
+That means the quality of the writing depends on your assistant, and Postiz takes care of the scheduling. It can also repeat posts, publish new items from a feed automatically, and group channels by customer if you look after several.
 
-**What's left for the owner:** the emails, the form and the setup.
+Because it's open source, you can read the code or run it on your own server. Setting it up takes more effort than the other tools here, so expect to spend some time connecting things. We also didn't find any mention of approvals, which matters when an assistant can post to your accounts. Check what happens to a post before it goes live.
 
-**Pros:**
-- Works with the AI you already pay for
-- Open source
-- Unlimited posts on every plan
+#### Postiz pros and cons
 
-**Cons:**
-- Social only
-- You put it together yourself
-- Standard has no teammates
+Postiz is a good choice for someone technical who's already happy with their AI assistant and only needs a place to schedule and publish.
 
-**[Pricing](https://postiz.com/pricing):**
-- Standard: $29/month, 5 channels
-- Team: $39/month, 10 channels
-- Pro: $49/month, 30 channels
-- 7-day trial
+If you'd rather sign up and start straight away, Simplified includes its own AI and costs less on yearly billing. Postiz doesn't do email or forms, so it won't fill a class by itself.
 
-### Already paying for Klaviyo or HubSpot?
+**Where Postiz shines:**
+- **No second AI to pay for**: It works with the assistant you have, through a direct connection on every plan.
+- **Unlimited posts**: You're charged for channels, so posting more often doesn't cost more.
+- **You can host it yourself**: That's useful if your company needs to control where its data is kept.
 
-Both have added agents of their own. Try those before you buy anything here, since they already know your customers and everyone else starts from zero. If looking at the bill makes you wonder about the whole thing, we've written about [what Klaviyo costs](/blog/klaviyo-pricing) and [where to go instead of HubSpot](/blog/best-hubspot-alternatives).
+**What could be improved:**
+- **More setup than the others**: You'll need to connect the assistant, your accounts and your brand details yourself.
+- **No teammates on Standard**: Adding anyone means the $39 plan.
+- **Supported networks aren't listed**: The pricing page says "any channel," so confirm yours before paying.
 
-## What a Good Plan Looks Like
+#### Postiz pricing
 
-You'll be shown a plan sooner or later, and it'll look tidy. They all do. So here's one we wrote by hand for the bike shop, to hold next to whatever you get. The shop has 1,100 people on its email list, and 260 of them bought a bike there.
+[Four plans](https://postiz.com/pricing) are available, and each has unlimited posts. These are the monthly rates:
+
+- **Standard**: $29/month for 5 channels and one person.
+- **Team**: $39/month for 10 channels and unlimited teammates.
+- **Pro**: $49/month for 30 channels.
+- **Ultimate**: $99/month for 100 channels.
+
+## Which AI marketing agent should you choose?
+
+- You need a campaign with emails, posts and a form: **Claritia**
+- Your emails work, but they don't look good: **Brew**
+- Several people write, and it shows: **Jasper**
+- You rely on images and video for social media: **Simplified**
+- You do the same research every week: **Copy.ai**
+- You run an online store: **Omnisend**
+- You want your own AI assistant to schedule posts: **Postiz**
+
+If you already pay for Klaviyo or HubSpot, try their built-in agents before you buy anything new. They already have your customer history, which any new tool would have to learn. If the bill is what's bothering you, we have guides to [what Klaviyo costs](/blog/klaviyo-pricing) and [alternatives to HubSpot](/blog/best-hubspot-alternatives).
+
+## What a good campaign plan looks like
+
+Most agents will show you a plan that looks organized, so it helps to know what a good one contains. Here's an example for the bike repair class. The shop has 1,100 people on its email list, and 260 of them have bought a bike there.
 
 | Date | What goes out | Who gets it |
 |---|---|---|
@@ -256,66 +346,62 @@ You'll be shown a plan sooner or later, and it'll look tidy. They all do. So her
 | Mon, March 15 | Address, parking, bring your bike | The 16 who booked |
 | Wed, March 17 | Thanks, and the date of the next one | The 16 who came |
 
-The form comes first because everything else links to it. The two groups get different emails, because someone who's never held a tire lever is wondering "will I be the only one who can't do this?" and a regular isn't. And it carries on after the class, since the easiest people to fill April with are the ones who enjoyed March.
+A few things make this plan work:
 
-It's still not right, and an agent couldn't have known why. The 260 get two days' head start and the email doesn't tell them that. Saturday is the shop's busiest day and nobody thought to put a QR code on the counter. If the class sells out by the 10th, the reminder on the 13th will only annoy people. Those are the things you're there for.
+- **The form is ready first**, because every message links to it.
+- **The two groups get different emails.** Regular customers want to hear they have first choice, while beginners may be worried they'll be the only one who can't fix a puncture.
+- **It continues after the class.** People who enjoyed this one are the easiest to invite to the next.
 
-Read the plan before you read the emails. AI writes nicely even when it's misunderstood you, and once you've started polishing sentences, you'll stop noticing that the whole thing is on the wrong day.
+It would still need a person to check it. The agent might not know that Saturday is the shop's busiest day, or that a sign on the counter would reach people who never open emails. And if the class sells out by March 10, somebody should cancel the reminder.
 
-## How to Test Two of Them
+Read the plan before you read the drafts. Once you start correcting sentences, it's easy to miss that an email is going to the wrong people or on the wrong day.
 
-Pick two from the table and give both the same request on the same day. Use something you've already done. You know what you forgot last time, so you'll see straight away if they forget it too.
+## How to test two agents side by side
 
-Then ask of each plan:
+Choose two from the table and give both the same request on the same day. Use a campaign you've already run, because you'll know what was forgotten last time. Then check each plan:
 
-- Did it use everything you told it, and notice what you left out?
-- Do different people get different messages?
-- Does everything point to one place to sign up?
-- Is there anything left for a human to do? If there isn't, it's missed something. Somebody has to take the photo.
-- Can you tell what will go out, and when, without asking?
+- Did it use everything you told it, and ask about what was missing?
+- Do different groups of people get different messages?
+- Does every message lead to the same place to sign up?
+- Can you see what goes out, when, and to whom?
+- Does it tell you what you still need to do, like taking a photo?
 
-If the plan is good and the writing is a bit flat, keep that one. You can fix a flat sentence in a minute. A plan that emails the same person three times in two days takes longer, and you may only find out from the person.
+If one has the better plan and the other has the better writing, choose the better plan. A flat sentence takes a minute to fix. A schedule that emails the same person three times in two days is harder to spot.
 
-## Is It Worth the Money?
+## Is an AI marketing agent worth the money?
 
-A full class is 16 places at $45, so $720 before the cost of the tools and the tea. Two places bring in $90. If an agent fills two chairs that would have stayed empty, a $59 plan is paid for that month.
+A full class in this example brings in 16 × $45, which is $720. Two places are worth $90, so if an agent helps you fill two that would have stayed empty, a $59 plan has paid for itself that month.
 
-We can't tell you it will. Nobody can, and some of those 16 would have come anyway. Give everyone a link you can trace and count at the end.
+You won't know in advance whether it will, since some people would have come anyway. Use a link you can track in each message and count the bookings at the end.
 
-Check the sending limit as well. That whole plan is about 1,130 emails plus a few reminders, which fits in any plan here that sends email.
+Check the sending limits too. The plan above comes to about 1,130 emails plus a few reminders. That fits within Claritia's Growth plan, Brew's Growth plan, or Omnisend Standard at the 2,000-contact price of $30.
 
-## When You Only Need an Automation
+## When a simple automation is enough
 
-If the same thing should happen the same way every time, don't use an agent for it. Everyone who books gets the address. Everyone gets a receipt. You don't want new wording for each of them, because one of those sixteen versions will have the wrong start time in it.
+If something should happen the same way every time, use an automation. Everyone who books needs the same address and the same receipt, and there's no benefit in having an AI write a new version for each person. It only adds a chance of getting the start time wrong.
 
-Set those up once, test them, and forget about them. Save the agent for the things that are new.
+Set those messages up once, test them, and use the agent for work that's new each time.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one real event from your calendar. You don't need a card.
 
-For a campaign with several moving parts, start with Claritia. If the emails just need to look better, Brew. If you've got an online store, Omnisend, no contest. If you're mostly on Instagram, Simplified, and try it on pay-as-you-go.
-
-And if you try one thing today, type your own version of that sentence, with your event, your date and your price, into whichever two you're curious about. Ten minutes later you'll know more than any list can tell you, including this one.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one real event. There's no card to enter.
-
-## FAQ
+## AI marketing agent FAQs
 
 ### What is the best AI marketing agent?
 
-For a small team running whole campaigns, we'd say Claritia, and we make it. For an online store it's Omnisend, and for brands that live on pictures it's Simplified.
+It depends on what you sell. Claritia is the best option for small teams that run whole campaigns, Omnisend for online stores, and Simplified for brands that depend on images and video.
 
 ### How much does an AI marketing agent cost?
 
-These start between $16 and $99 a month. Look at what the price counts, because it could be people, contacts, emails or credits, and the one that grows with you is the one you'll notice.
+The paid plans here start between $16 and $99 a month. Check whether the price counts people, contacts, emails or credits, because that decides how quickly it will go up.
 
 ### Can an AI agent run my marketing by itself?
 
-It can run the parts you've checked a few times. Keep approving anything the public sees, and always decide on spending and discounts yourself.
+It can handle parts that you've checked several times. You should still approve anything the public will see, and make the decisions about spending and discounts yourself.
 
 ### Is an AI agent better than hiring an agency?
 
-If you have an hour a week to tell it what you want, an agent is much cheaper. If nobody has that hour, an agency will bring its own ideas and chase you for answers, and that's worth paying for.
+An agent is much cheaper if you can spend an hour or so a week telling it what you need. If nobody has that hour, an agency may be worth the higher cost, since it brings its own ideas and reminds you when it needs an answer.
 
 ### What's the difference between an AI agent and marketing automation?
 
-An automation repeats something you've already worked out. An agent works out something new. We go into it properly in [our guide to agentic marketing](/blog/agentic-marketing).
+An automation repeats a process you've already worked out. An agent works out a new one from a goal. You can read more about how that works in our [guide to agentic marketing](/blog/agentic-marketing).

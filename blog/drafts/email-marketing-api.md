@@ -6,321 +6,425 @@ kind: workflow
 date: 2027-05-28
 ---
 
-"Could we send a newsletter from the app too?" It sounds like half a day. You already have an email API for receipts, so you write a loop, call it a few thousand times and go home early.
+Sending a newsletter from your app sounds like a small job. You already have an email API for receipts, so you could loop over your users and call it a few thousand times.
 
-Then somebody unsubscribes. Where do you store that? Somebody else unsubscribes and still needs their receipt tonight. Marketing would like to see who clicked. Marketing would also like to change the headline, now, before the send. By Thursday you're building an email platform, and nobody has noticed yet, including you.
+The work starts after that. Someone unsubscribes, and you need to remember it while still sending them receipts. Marketing asks who clicked, and then asks to change the headline without waiting for a release. Before long you're building your own email platform, which probably wasn't on the roadmap.
 
-An email marketing API is what you use to avoid that week. This guide compares seven, and for each one we've written down the part that matters most to a developer: what you'd still have to build. Prices and limits are from each company's own pages, read on December 22, 2026, and ours on December 29. Claritia is our product. It's first for teams where one person writes the emails and another writes the code. If the same person does both, Loops or Resend will probably suit you better, and we'll say why.
+An email marketing API takes care of those parts for you. This guide compares seven of them. For each one, we look at what it handles, what you'd still have to build yourself, who on your team can edit the emails, and what it would cost for the same app.
 
-## What Is an Email Marketing API?
+## What is an email marketing API?
 
-An email marketing API connects your app to a system that knows people. Your app tells it who signed up and what they did, and it takes care of the list, the unsubscribes, the timing and the reports.
+An email marketing API connects your app to a system that keeps track of people. Your app tells it who signed up and what they did, and it manages the list, the unsubscribes, the timing and the reports.
 
-A plain email API knows messages. You hand it one, it delivers it, and it's done.
+A plain email API is simpler. You give it one message, it delivers that message, and everything else is up to you. Here's how the work is divided:
 
 | The job | Plain email API | Email marketing API |
 |---|---|---|
 | Send one receipt with the right name and total | Yes | Yes |
 | Tell you if it bounced | Yes | Yes |
-| Remember who's subscribed | You | Yes |
-| Stop newsletters but keep receipts coming | You | Yes |
-| Start a series when someone signs up | You | Yes |
-| Let a colleague fix a typo | You, again | Usually |
+| Remember who's subscribed | You build it | Yes |
+| Stop newsletters but keep receipts coming | You build it | Yes |
+| Start a series when someone signs up | You build it | Yes |
+| Let a colleague fix a typo | You build it | Usually |
 
-The word "you" in that middle column is the whole argument. If you only need the first two rows, don't pay for the rest. Amazon SES or Resend will do the job for very little.
+If you only need the first two rows, a plain API such as Amazon SES or Resend's app plan will do, and it will cost you very little.
 
-## Why Use One Instead of Building It?
+## Why use one instead of building it?
 
-- **Your app knows things first.** It knows when a trial starts and when somebody stops logging in. Without a connection, a colleague exports a spreadsheet on Fridays, and a person who joined on Monday gets their welcome four days late.
-- **Permission is harder than it looks.** One person can say no to your newsletter and yes to receipts. Mix those up and you either annoy them or lose their invoice.
-- **You'd like to stop being the editor.** When the words live in your code, every comma needs a release. After a year of that, the welcome email describes a button you removed.
+- **Your app already knows the important moments.** It knows when a trial starts or when someone stops logging in. With a connection, the right email can go out by itself. Without one, somebody ends up exporting a spreadsheet every week.
+- **Consent has details that are easy to get wrong.** A person can say no to your newsletter and still need their invoices. If you mix up the two, you either annoy them or fail to send something they need.
+- **You won't be the only one who can edit an email.** When the text lives in your code, every small change needs a release, and marketing has to wait for you.
 
-It does cost more than sending alone, several times more in some cases. It's still usually cheaper than your time.
+These tools cost more than sending alone. For most small teams that's still cheaper than the developer time it would take to build and maintain the same thing.
 
-## The 7 Best Email Marketing APIs in 2027
+### What to look for
 
-### Quick match
+- **Do you need events?** If your emails depend on what people do in the app, pick a tool that accepts events from your code. If they only depend on sign-ups and orders, you have more choice.
+- **Who writes the emails?** A tool that keeps emails as code is great for a team of developers and awkward once a marketer joins.
+- **How fast can it send?** A newsletter goes to everybody at the same time, so a limit of 10 emails a second can hold up your sign-in codes. There's more on this below.
 
-| Your team | Start with |
-|---|---|
-| A marketer who writes, and a developer who connects | [Claritia](#1-claritia) |
-| All developers, and you like it that way | [Resend](#2-resend) |
-| A small software company with one product | [Loops](#3-loops) |
-| An app that also sends texts and push messages | [Customer.io](#4-customer-io) |
-| Separate product and marketing departments | [SendGrid](#5-sendgrid) |
-| One newsletter in four languages | [Mailjet](#6-mailjet) |
-| Engineers with time, and no budget | [Amazon SES](#7-amazon-ses) |
+## The 7 best email marketing APIs in 2027
+
+| Tool | Best for | What you'd still build | Price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | A marketer who writes and a developer who connects | Little, unless you need app events | $59, or a free plan |
+| [Resend](#2-resend) | Teams of developers | Sign-up forms | $20 for app email, $40 for marketing |
+| [Loops](#3-loops) | Small software companies | Landing pages and texts | $49, or a free plan |
+| [Customer.io](#4-customer-io) | Apps that also need push and texts | The events it reacts to | Pay as you go |
+| [SendGrid](#5-sendgrid) | Separate engineering and marketing teams | Longer delivery history | $19.95 for the API, $15 for marketing |
+| [Mailjet](#6-mailjet) | One email in several languages | Little on Premium | $9, or a free plan |
+| [Amazon SES](#7-amazon-ses) | Engineers with time and a tight budget | Almost everything except sending | $0.16 per 1,000 emails |
+
+Prices and limits are from the companies' own pages, read on December 22, 2026, and on December 29 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** teams where the person with the words and the person with the code aren't the same person
+- **Best for:** teams where one person writes the emails and another writes the code
+- **Pricing:** Free for 500 emails; Growth $59/month for 10,000; Pro $199/month for 50,000
+- **What stands out:** the API sends a design by name, so wording changes never touch your code
 
-[Claritia](/platform/email) is an AI marketing platform with an API, and it's our own product. The API is small on purpose. A marketer designs the receipt and gives it a name. You add one call, `POST /api/v1/emails/send`, with that name, an address and the details to fill in. When the wording changes next month, your code doesn't.
+[Claritia](/platform/email) is an AI marketing platform with an API for transactional email. The API is deliberately small. A marketer designs an email and gives it a name, such as "order-receipt." You call `POST /api/v1/emails/send` with that name, an address and the details to fill in, and Claritia sends it.
 
-The rest of it is for your colleague. They type one line, and Claritia drafts the newsletter, the posts and the sign-up form, and waits for a yes before anything goes out. A series can start when someone fills in a form or joins a list. On paid plans it can also start from a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment.
+After that, the two of you can work separately. If the wording or the logo changes next month, the marketer edits the design and your code stays the same.
 
-Campaigns are planned and approved inside Claritia, so you can't run a whole one from code. It also isn't built around events from your own product, like "project created". If your emails depend on those, talk to us before you plan the work, or go straight to Loops or Customer.io.
+Marketing email is handled inside the app. Your colleague describes a campaign, and Claritia drafts the newsletter, the social posts and a sign-up form for them to edit and approve. Series can start when someone fills in a form or joins a list, or from a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment. Webhooks and an MCP server are available on every plan.
 
-**You'd still build:** very little for receipts and newsletters. For emails based on what people do in your app, ask us first.
+The API doesn't cover everything. Campaigns are planned and approved in Claritia, so you can't run a whole one from code. It also isn't built around custom events from your product, such as "project created."
 
-**Pros:**
-- New wording without a new release
-- App emails, newsletters, posts and forms in one design
-- Webhooks and an MCP server on every plan, too
+**What you'd still build:** very little for receipts, newsletters and sign-up emails. If your series need to react to events in your app, ask about it before you plan the work, or choose Loops or Customer.io.
 
-**Cons:**
-- You can't run campaigns from code
-- Not made for app events
-- Poor value if receipts are all you send
-- At 50,000 emails, the dearest total we could work out
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails
-- Growth: $59/month, 10,000 emails
-- Pro: $199/month, 50,000 emails
-- 100,000 emails: $249/month, Pro with five extra packs
+Claritia suits a company where marketing keeps asking the developers for small changes. The developer does the connection once, and marketing gets a complete tool for campaigns, social posts and forms.
+
+If the same person writes the code and the emails, there's less to gain. Resend or Loops would be a better fit at a lower price.
+
+**Where Claritia shines:**
+- **New wording without a release**: Designs are edited in Claritia, and your API call doesn't need to change.
+- **App emails match your marketing**: Receipts use the same colors, fonts and logo as the newsletter, because they're made in the same editor.
+- **More than email**: Forms, landing pages and social posts are included, so you'd have fewer tools to connect.
+
+**What could be improved:**
+- **You can't run campaigns from code**: Teams that want to automate everything through an API will find this limiting.
+- **No focus on app events**: Product-led email with lots of behavior-based steps is better handled elsewhere.
+- **It has the highest bill in our example**: At 50,000 emails a month, it's $199. Several tools here cost less than half of that.
+
+#### Claritia pricing
+
+[Each plan](/pricing) includes API access, and contacts are unlimited:
+
+- **Free**: $0/month. 500 emails and one user.
+- **Growth**: $59/month. 10,000 emails and unlimited teammates.
+- **Pro**: $199/month. 50,000 emails. With five extra packs, you get 100,000 for $249.
+- **Scale**: $499/month. 200,000 emails, plus two-way Salesforce sync.
 
 ### 2. Resend
 
 [![Resend's homepage](/assets/blog/tools/resend.webp)](https://resend.com/)
 
-**Best for:** developers who'd like their emails in the same repo as everything else
+- **Best for:** developers who want to keep emails in the same code as everything else
+- **Pricing:** 3,000 app emails and 1,000 marketing contacts free; then $20 and $40 a month
+- **What stands out:** you can write emails as React components
 
-[Resend](https://resend.com/) is an email service for developers, for app email and marketing. You can write an email as a React component. It goes through review like any other change, it ships like any other change, and if it's wrong you know who to ask.
+[Resend](https://resend.com/) is an email service for developers that covers both app email and marketing. You can build an email as a React component, so it's reviewed, tested and released like any other change to your product. If something looks wrong, you can see who changed it and when.
 
-That's lovely until a marketer joins. There's a visual editor for newsletters and templates, but the emails you wrote as components stay yours. Decide early which ones live where.
+On the marketing side, you get contacts, segments, automations and broadcasts, which is Resend's name for newsletters. There's a visual editor for newsletters and templates too. The emails you've written as components stay in the code, though, so decide early which emails a marketer should be able to change.
 
-It does have contacts, segments, automations and broadcasts, which is their word for newsletters. They're on a separate plan, priced by contact. Some teams spot that and send the newsletter through the ordinary email call to save $40. It works, and now the unsubscribe page is your problem. You've met that week already.
+Marketing is a separate plan that charges by contact and lets you send as many newsletters as you want. It can be tempting to save the $40 and send newsletters through the ordinary email call. If you do that, storing unsubscribes becomes your job again, which is exactly what you were trying to avoid.
 
-**You'd still build:** sign-up forms. And everything about unsubscribes, if you skip the marketing plan.
+**What you'd still build:** sign-up forms, since the page doesn't mention any. If you skip the marketing plan, you'd build the unsubscribe handling too.
 
-**Pros:**
-- Emails as code
-- Unlimited newsletters to the contacts you pay for
-- A free plan for both kinds of email
+#### Resend pros and cons
 
-**Cons:**
-- Two plans to pay for
-- [Ten requests a second](https://resend.com/docs/knowledge-base/account-quotas-and-limits) for your whole team
-- Sending stops at your limit until an admin allows more
+Resend is a great choice for a team of developers who want email to work like the rest of their code. It's quick to set up, and the free plan covers both kinds of email.
 
-**[Pricing](https://resend.com/pricing):**
-- Free: 3,000 app emails/month, 100 a day, and 1,000 marketing contacts
-- App email: $20/month for 50,000, $35 for 100,000
-- Marketing: $40/month for up to 5,000 contacts
+If you have a marketer who wants to work alone, they'll run into the limits of that setup. Loops gives them more to do without you.
+
+**Where Resend shines:**
+- **Emails go through your normal process**: Version control and code review apply to them as they do to everything else.
+- **Unlimited newsletters**: You pay for contacts, so a weekly send costs the same as a monthly one.
+- **Good value for app email**: 50,000 emails cost $20 a month.
+
+**What could be improved:**
+- **Two plans to pay for**: App email and marketing have separate prices that grow at different speeds.
+- **A limit on requests**: Your whole team shares [10 requests a second](https://resend.com/docs/knowledge-base/account-quotas-and-limits), so large sends should go through broadcasts.
+- **Sending stops at the quota**: An admin has to turn on pay-as-you-go before extra emails are sent.
+
+#### Resend pricing
+
+You choose one plan for each type of email, billed monthly. The [prices](https://resend.com/pricing) are:
+
+- **App email, Free**: 3,000 emails a month, at most 100 a day.
+- **App email, Pro**: $20/month for 50,000 or $35/month for 100,000.
+- **Marketing, Free**: up to 1,000 contacts.
+- **Marketing, Pro**: $40/month for 5,000 contacts or $80/month for 10,000.
 
 ### 3. Loops
 
 [![Loops, an email platform for software companies](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-**Best for:** small software companies that want this solved by Friday
+- **Best for:** small software companies with one product
+- **Pricing:** Free for 1,000 contacts; $49/month for up to 5,000, with unlimited emails
+- **What stands out:** receipts, onboarding and newsletters share one plan
 
-[Loops](https://loops.so/) is an email platform for software companies. Receipts, onboarding and the newsletter are on one plan with one bill.
+[Loops](https://loops.so/) is an email platform for software companies. It combines the three kinds of email an app usually sends, and there's only one bill to pay.
 
-You send it events. "Trial started" begins a series. Loops waits three days, checks whether the person has made anything yet, and picks the next email. "Plan upgraded" ends it, so a new customer isn't asked to upgrade the morning after they did. You wire up the events, and somebody else writes the words.
+It works with events. Your code sends something like "trial started," and Loops begins a series. It can wait three days, check whether the person has created anything yet, and choose the next email based on that. When your app reports "plan upgraded," the series ends, so a new customer isn't asked to upgrade the next morning.
 
-The price goes by subscribed contacts, so think about who those are. 4,000 paying customers on your newsletter for $49 is nothing. 40,000 free users is another matter, because each of them counts just as much as a customer does, and Loops doesn't publish prices that far up.
+You connect the events once, and a colleague can write and rearrange the emails from there. That split is similar to Claritia's, with much better support for what happens inside the product and nothing for social media or forms.
 
-**You'd still build:** landing pages and texts, if you want them. The site doesn't mention either.
+The price depends on subscribed contacts. For 4,000 paying customers, $49 a month with unlimited emails is cheap. For 40,000 free users it's a different matter, because each of them counts, and Loops doesn't publish prices for lists that size.
 
-**Pros:**
-- Every feature on every plan, including the free one
-- Unlimited emails once you pay
-- Up to 1,000 emails a second, and a queue for the rest
+**What you'd still build:** landing pages and text messages, if you need them. The site doesn't mention either one.
 
-**Cons:**
-- No public price above 5,000 contacts
-- Free users cost as much as paying ones
-- A Loops footer on free emails
+#### Loops pros and cons
 
-**[Pricing](https://loops.so/pricing):**
-- Free: up to 1,000 contacts, 4,000 emails in any 30 days
-- Growth: from $49/month, up to 5,000 contacts
+For a small software team that needs trial emails, receipts and a newsletter, Loops is the easiest recommendation here. You could have a working setup without buying anything else.
+
+If you have a large base of inactive free users, compare it with a tool that charges per email. Mailjet has unlimited contacts from $19 a month.
+
+**Where Loops shines:**
+- **Made for product email**: Sign-ups, events and changes to a user's details can all start a workflow.
+- **High sending speed**: Paid accounts can send up to 1,000 emails a second, and anything above that waits in a queue.
+- **All features on every plan**: You can build the whole thing on the free plan and pay when your list grows.
+
+**What could be improved:**
+- **Free users cost as much as customers**: The bill follows your list, whether or not those people bring in money.
+- **You have to ask for larger prices**: Nothing is listed between 5,000 contacts and the Enterprise plan.
+- **Slower on Free**: The free plan sends up to 10 emails a second and adds a Loops footer.
+
+#### Loops pricing
+
+Team seats don't cost extra on any [plan](https://loops.so/pricing):
+
+- **Free**: $0/month. Up to 1,000 contacts, with 4,000 emails in any 30 days.
+- **Growth**: from $49/month. Up to 5,000 contacts, unlimited marketing and transactional email.
+- **Enterprise**: custom. From 1.5 million contacts, with help to migrate.
 
 ### 4. Customer.io
 
 [![The homepage of Customer.io](/assets/blog/tools/customer-io.webp)](https://customer.io/)
 
-**Best for:** apps where some messages can't wait for someone to check their email
+- **Best for:** apps with messages that can't wait until someone checks their email
+- **Pricing:** Pay as you go on Flex, from $0; Premium from $1,000 a month
+- **What stands out:** email, push, texts, WhatsApp and in-app messages in one workflow
 
-[Customer.io](https://customer.io/) is a messaging platform for email, push, texts, WhatsApp and in-app messages. Email is only one of the ways it can get hold of someone.
+[Customer.io](https://customer.io/) is a messaging platform that reacts to what people do. Email is one of several ways it can reach them.
 
-Tonight's rehearsal has moved to the other church. You could email everybody, and a third of them will read it tomorrow. Customer.io can send the email, wait an hour, and send a push message to the ones who haven't opened it. If that sounds like your app, very little else here will do.
+That matters when timing is important. If tonight's rehearsal moves to a different building, some people won't read an email about it until tomorrow. You could build a workflow that sends the email, waits an hour, and sends a push message to anyone who hasn't opened it. None of the other tools here can do that in a single series.
 
-The bill has three moving parts on the Flex plan: emails sent, people active this month and people stored. You buy credit first, and sending pauses if it runs out. Put a reminder in your calendar.
+The data comes from your app, and the quality of your emails depends on it. Agree on names for your events at the start and keep them consistent, or your colleagues won't know which ones to use.
 
-**You'd still build:** the events, and a habit of keeping them tidy. It can only react to what you tell it.
+The Flex plan has three separate charges, for messages, for people active that month and for everyone you store. You buy credit in advance, and sending pauses if it runs out, so set yourself a reminder to check the balance.
 
-**Pros:**
-- Five ways to reach someone, in one series
-- Unlimited users on every plan
-- Data stored in the US or the EU
+**What you'd still build:** the event tracking in your app. Customer.io can only react to what you send it.
 
-**Cons:**
-- Three charges on one bill
-- Sending pauses at a zero balance
-- The next plan up starts at $1,000
+#### Customer.io pros and cons
 
-**[Pricing](https://customer.io/pricing):**
-- Flex: free to start, then $0.55 per 1,000 emails
-- Active people past the first 250: $0.02 each
-- Stored people: from $30/month for 5,000
-- Premium: from $1,000/month, billed yearly
+It's the right choice when a late message causes a real problem and your app already sends push notifications or texts.
+
+If you only plan to send email, it's more complicated and more expensive than you need. Loops covers onboarding emails for less than half the price in our example.
+
+**Where Customer.io shines:**
+- **It reaches people in the right place**: One workflow can switch from email to push to text.
+- **No charge for users**: Your whole team can log in on every plan.
+- **A choice of data region**: Customer data can be stored in the US or the EU.
+
+**What could be improved:**
+- **The bill has several moving parts**: A busy month raises both the message charge and the active-people charge.
+- **Prepaid credit**: An empty balance means your messages stop until someone tops it up.
+- **A big gap between plans**: After Flex, the next plan starts at $1,000 a month on a yearly contract.
+
+#### Customer.io pricing
+
+[Flex](https://customer.io/pricing) includes 250 active and 250 stored people. Beyond that, you pay for:
+
+- **Emails**: $0.55 per 1,000.
+- **Active people**: $0.02 each per month.
+- **Stored people**: from $30/month for 5,000.
+- **Unlimited segments**: $250/month extra on Flex, which includes 50.
+
+Premium starts at $1,000/month and includes unlimited segments and more integrations.
 
 ### 5. SendGrid
 
 [![SendGrid on Twilio's site](/assets/blog/tools/sendgrid.webp)](https://www.twilio.com/en-us/sendgrid)
 
-**Best for:** companies big enough for engineering and marketing to have separate budgets
+- **Best for:** companies where engineering and marketing have separate budgets
+- **Pricing:** Email API from $19.95/month; Marketing Campaigns from $15, or $60 with automation
+- **What stands out:** public prices all the way up to 2.5 million emails a month
 
-[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, and it's two products. Engineers get the Email API. Marketers get Marketing Campaigns. In a big company that's a feature, because nobody in marketing can break the password reset. In a company of six, it's the same six people paying twice.
+[SendGrid](https://www.twilio.com/en-us/sendgrid) is Twilio's email service, and it comes as two products. Engineers use the Email API for app messages, and marketers use Marketing Campaigns for newsletters.
 
-Look past the first price on the marketing side. The $15 plan has no automation, so a welcome series starts at $60.
+In a large company, that separation is useful. Marketing can work freely without any risk of breaking the password reset, and each team pays for its own part. In a company of six, it mostly means paying twice for the same six people.
 
-And do one thing on day one. The Essentials plan lets you search back three days. SendGrid can send every delivery event to a webhook, so catch those and keep them somewhere. In a month, when someone asks about an email from three weeks ago, you'll be glad.
+The marketing product's first price needs a closer look. The $15 plan has forms, segments and A/B tests, but no automation. To send a welcome series, you need Advanced from $60 a month.
 
-**You'd still build:** your own delivery history, if three days isn't enough.
+You should also plan for the short email history. The Essentials plan only lets you search the last three days. SendGrid can send delivery events to a webhook, so store those yourself from the beginning if you'll need to answer questions about older emails.
 
-**Pros:**
-- Public prices up to 2.5 million emails a month
-- Segments and A/B tests on both marketing plans
-- Your own IP address on API Pro
+**What you'd still build:** a place to keep delivery history for longer than three days.
 
-**Cons:**
-- Two products, two bills
-- Automation from $60 a month
-- Only a 60-day trial, with no free plan behind it
+#### SendGrid pros and cons
 
-**[Pricing](https://www.twilio.com/en-us/products/email-api/pricing):**
-- Email API: $19.95/month for 50,000 emails, $34.95 for 100,000
-- Marketing Basic: from $15/month
-- Marketing Advanced: from $60/month, with automation
+SendGrid works best for a company that sends a lot of email and has two teams who'd rather not share a tool.
+
+For a small team that wants app and marketing email together, Mailjet or Loops is easier to manage and costs less.
+
+**Where SendGrid shines:**
+- **You can plan far ahead**: Prices are listed up to 2.5 million emails, so you don't need a sales call to estimate next year's bill.
+- **Marketing and app email can't interfere**: Each team has its own product and its own plan, so a mistake on one side stays there.
+- **A dedicated IP at a fair price**: API Pro includes one, starting at $89.95 a month.
+
+**What could be improved:**
+- **Two bills**: With automation, the smallest combination is $79.95 a month.
+- **Only a trial**: You get 60 days with 100 emails a day, and no permanent free plan.
+- **Little history by default**: Three days on Essentials and seven on Pro won't cover most support questions.
+
+#### SendGrid pricing
+
+The first two are for the [Email API](https://www.twilio.com/en-us/products/email-api/pricing) and the others are for Marketing Campaigns:
+
+- **API Essentials**: $19.95/month for 50,000 emails or $34.95/month for 100,000.
+- **API Pro**: from $89.95/month for 100,000 emails, with a dedicated IP.
+- **Marketing Basic**: from $15/month for 5,000 contacts.
+- **Marketing Advanced**: from $60/month for 10,000 contacts, with automation.
 
 ### 6. Mailjet
 
 [![The Mailjet homepage](/assets/blog/tools/mailjet.webp)](https://www.mailjet.com/)
 
-**Best for:** teams that send the same email in several versions
+- **Best for:** teams that send the same email in several languages or versions
+- **Pricing:** Free for 200 emails a day; paid plans at $9, $19 and $29 a month
+- **What stands out:** one template can hold every version of an email
 
-[Mailjet](https://www.mailjet.com/) is an email tool for campaigns and app email, priced by what you send. The clever part is its template language. Say you write to people in English, French, German and Spanish, and you keep four copies of the newsletter. Someone spots a wrong date. You fix three of them.
+[Mailjet](https://www.mailjet.com/) is an email tool for campaigns and app email, and it charges for the number of emails you send. Marketers get an editor and developers get an API and SMTP.
 
-With one template, the date is in there once, and each reader gets their own language around it. It supports MJML too, which spares you from writing email HTML by hand. Anyone who's done that knows what a kindness it is.
+Its template language is the most interesting part for a developer. Say you write to people in English, French, German and Spanish. With four copies of the newsletter, somebody has to correct a wrong date four times. In Mailjet you can keep a single template that shows each reader their own language, so the date only appears once.
 
-Check the plan before you promise anything to marketing. Automations need Premium.
+It also supports MJML, which lets you write a short, readable layout and get HTML that works in email programs. If you've ever built an email with nested tables, you'll appreciate that.
 
-**You'd still build:** nothing for a campaign and a receipt. Below Premium, the automatic series.
+Before you promise anything to marketing, check the plan. Automations and landing pages are only on Premium, and segments start on Essential.
 
-**Pros:**
-- Campaigns and app email in one account
-- Unlimited contacts from Essential
-- 6,000 free emails a month
+**What you'd still build:** nothing for campaigns and receipts. On plans below Premium, you'd have to build any automatic series yourself.
 
-**Cons:**
-- Automations only from $29 a month
-- The free plan stops at 200 emails a day
-- Bigger volumes are behind a slider
+#### Mailjet pros and cons
 
-**[Pricing](https://www.mailjet.com/pricing/):**
-- Starter: $9/month, 8,000 emails
-- Essential: $19/month, 15,000 emails
-- Premium: $29/month, 15,000 emails
+Mailjet is a good fit for a company that sends in several languages, or a small team that wants campaigns and receipts in one affordable account.
+
+If you need emails that follow each user's activity in your app, it won't go far enough. Loops is made for that.
+
+**Where Mailjet shines:**
+- **Fewer copies to maintain**: Conditional content in one template saves you from correcting the same mistake four times.
+- **Generous free plan**: You get 6,000 emails a month, including API access.
+- **Contacts are unlimited from $19**: A growing list doesn't raise the price unless you send more.
+
+**What could be improved:**
+- **Automation needs the top regular plan**: Premium costs $29 a month.
+- **Daily cap on Free**: 200 emails a day is a problem for newsletters, even though the monthly total is high.
+- **Prices for larger volumes aren't in the list**: You have to move the slider on the page to see them.
+
+#### Mailjet pricing
+
+These are the smallest sizes of each [plan](https://www.mailjet.com/pricing/), and a year up front is 10% cheaper:
+
+- **Free**: 6,000 emails a month and 1,000 contacts.
+- **Starter**: $9/month. 8,000 emails and 2,000 contacts.
+- **Essential**: $19/month. 15,000 emails, segments and 500 address checks.
+- **Premium**: $29/month. 15,000 emails, automations and up to 20 subaccounts.
 
 ### 7. Amazon SES
 
 [![Amazon's SES page](/assets/blog/tools/amazon-ses.webp)](https://aws.amazon.com/ses/)
 
-**Best for:** engineers who read the introduction and thought it sounded fun
+- **Best for:** engineers who want full control and very low sending costs
+- **Pricing:** Pay per email: $0.10 per 1,000 for sending only, $0.16 on Essentials
+- **What stands out:** 50,000 emails cost about $8
 
-[Amazon SES](https://aws.amazon.com/ses/) is Amazon's pay-as-you-go email service. It's a plain email API, and it's on this list because it costs 16 cents per 1,000 emails. At that price, everyone wonders about building the rest.
+[Amazon SES](https://aws.amazon.com/ses/) is Amazon's pay-as-you-go email service. It's a plain email API, and it's on this list because the price makes many developers consider building the rest themselves.
 
-It isn't completely bare. Once a developer sets it up, SES can [keep a contact list and host the unsubscribe page](https://docs.aws.amazon.com/ses/latest/dg/sending-email-subscription-management.html). The series, the editor and a report your marketer can read are yours to make, and yours to look after for as long as the company exists.
+You wouldn't start from zero. Once it's set up, SES can [keep a contact list and host an unsubscribe page](https://docs.aws.amazon.com/ses/latest/dg/sending-email-subscription-management.html). The email editor, the automated series and a report your marketer can read would all be your work, and you'd have to maintain them for as long as you use them.
 
-At 50,000 emails a month you'd save $12 compared with Resend's app plan. That's $144 a year, and the first bug in your unsubscribe page will eat it. At ten million emails a month, it's a completely different conversation, and SES wins it.
+It's worth doing the sums before you begin. At 50,000 emails a month, SES saves you $12 compared with Resend's app plan, or $144 a year. That's less than a day of a developer's time. At several million emails a month, the savings are large enough to pay for the work.
 
-**You'd still build:** nearly everything in the right-hand column of that first table.
+**What you'd still build:** nearly everything in the second half of the table at the top of this guide.
 
-**Pros:**
-- By far the cheapest per email
-- No plan and no contract
-- Sends and receives
+#### Amazon SES pros and cons
 
-**Cons:**
-- No campaign editor or sign-up forms
-- You live inside AWS
-- Whatever you build, you maintain
+SES is for companies that send very large volumes or already have a team working in AWS every day.
 
-**[Pricing](https://aws.amazon.com/ses/pricing/):**
-- Essentials: $0.16 per 1,000 emails, plus $0.12 per GB
-- À la carte: $0.10 per 1,000, with features billed one by one
+If you're choosing it to save money at a small size, reconsider. Loops costs $41 a month more in our example and includes everything you'd otherwise spend weeks building.
 
-## Email Marketing API Comparison
+**Where Amazon SES shines:**
+- **The lowest cost per email**: At 50,000 emails a month, the next cheapest option for app email costs more than twice as much.
+- **No commitment**: There's no contract, and you only pay for what you send.
+- **It can receive email too**: The same service handles incoming messages, so you don't need another one for replies.
 
-Here's one app with all seven. It helps choirs organize rehearsals. It sends 34,000 reminders, sign-in codes and receipts a month, and a weekly newsletter to 4,000 choir leaders, which is another 16,000. It also wants one automatic series for new trials.
+**What could be improved:**
+- **No tools for marketers**: Amazon's page doesn't mention a campaign editor or sign-up forms.
+- **You're responsible for the whole system**: Any problem with unsubscribes or timing is yours to find and fix.
+- **Costs beyond the emails**: Data is billed at $0.12 per GB, and other AWS services are charged separately.
+
+#### Amazon SES pricing
+
+The [rates](https://aws.amazon.com/ses/pricing/) below apply to the first 10 million emails each month:
+
+- **À la carte**: $0.10 per 1,000 emails. You add features one by one.
+- **Essentials**: $0.16 per 1,000. This is what new accounts start with.
+- **Pro**: $0.22 per 1,000 plus $105/month.
+- **Enterprise**: $0.23 per 1,000 plus $500/month.
+
+## What one app would pay
+
+Here's the same app priced on all seven. It helps choirs organize rehearsals. Each month it sends 34,000 reminders, sign-in codes and receipts, plus a weekly newsletter to 4,000 choir leaders, which is another 16,000 emails. It also needs one automated series for new trials.
 
 | Tool | How we got there | Monthly bill | Who can change an email? |
 |---|---|---|---|
-| Amazon SES | 50 × $0.16, plus a little for data | About $8 | You |
+| Amazon SES | 50 × $0.16, plus a little for data | About $8 | Developers |
 | Loops | One plan | $49 | Anyone |
-| Resend | $20 app, $40 marketing | $60 | You, or anyone if it's in the editor |
+| Resend | $20 app, $40 marketing | $60 | Developers, or anyone if it's in the editor |
 | SendGrid | $19.95 app, $60 marketing | $79.95 | Anyone, in two products |
-| Customer.io | $27.50 emails, $75 active, $30 stored | $132.50 | Anyone, after some practice |
+| Customer.io | $27.50 emails, $75 active people, $30 storage | $132.50 | Anyone, with some practice |
 | [Claritia](/pricing) | Pro, with 50,000 emails | $199 | Anyone |
 | Mailjet | Premium, at a bigger size | See their slider | Anyone |
 
-For this app we'd pick Loops. It does everything on the list, and it's $150 a month less than we are. If the choir app's marketer also ran the Instagram page and needed forms, the gap would shrink, because Claritia includes those and Loops would need two friends. $150 a month is still a lot to pay for two friends.
+Loops is the best match for this app. It does everything on the list for $49, which is $150 a month less than Claritia. Claritia would only make sense if the same team also needed social posts and forms, and even then $150 buys quite a lot of other software.
 
-Be careful with the Customer.io row. It counts the 4,000 choir leaders. The singers get most of the reminders, and there are a lot more singers than choir leaders. Store all of them and the bill goes up with every alto.
+The Customer.io total only counts the 4,000 choir leaders. If you also stored every singer who gets a reminder, the bill would be much higher. Ask Loops the same question about people who only receive app emails.
 
-### What happens when you press send
+### Check the sending speed
 
-Receipts trickle out all day. A newsletter is ready to go to everybody at once, so the speed limit suddenly matters.
+App emails go out a few at a time, but a newsletter is ready for everybody at once. This is how long the queue takes at two common limits:
 
 | Newsletter to | At 10 emails a second | At 1,000 a second |
 |---|---|---|
 | 4,000 people | About 7 minutes | 4 seconds |
 | 50,000 people | About 83 minutes | 50 seconds |
 
-Seven minutes is fine. Eighty-three isn't, if your sign-in codes are standing in the same line. On Resend, use broadcasts for the newsletter and keep the normal call for the app. With anyone else, ask what happens to requests over the limit. Loops puts them in a queue. Some APIs send back an error, and then trying again is your job.
+Seven minutes is fine. More than an hour isn't, if your sign-in codes are waiting in the same queue. On Resend, use broadcasts for newsletters and keep the regular API call for app emails. With other tools, ask what happens to requests above the limit. Some place them in a queue, and others return an error and leave the retry to you.
 
-## Four Things to Test Before You Choose
+## Which email marketing API should you choose?
 
-Give this an hour, with the two tools you like best.
+- You want marketers to edit app emails and run campaigns themselves: **Claritia**
+- You want emails to live in your code: **Resend**
+- You run one software product and need everything on one plan: **Loops**
+- You need push, texts and email to work together: **Customer.io**
+- You have separate teams for product and marketing: **SendGrid**
+- You send in several languages on a small budget: **Mailjet**
+- You send millions of emails and have engineers to spare: **Amazon SES**
 
-1. **Unsubscribe yourself, then trigger a receipt.** The newsletter should stop and the receipt should arrive. If either half fails, stop here and try the next tool.
-2. **Leave out the first name.** Real customers skip fields. "Hi ," is a small embarrassment. A receipt with no total should be an error, and you want to know which one you'll get.
-3. **Ask a colleague to change one word.** Don't help. See how long it takes until the new version is live.
-4. **Look for an email from last week.** That's how the first support question will go.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Connect one receipt, then ask a colleague to reword it.
 
-The first one is the one we'd never skip. Everything else is an annoyance, and that one is a promise you made to somebody.
+## Four things to test before you choose
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and hand test number three to your marketer. It's 14 days, with no card.
+Set aside an hour with the two tools you like best:
 
-## Conclusion
+1. **Unsubscribe, then trigger a receipt.** The newsletter should stop and the receipt should still arrive. If either part fails, move on to the next tool.
+2. **Leave out a detail.** Send an email without the first name and a receipt without the total. A missing name should have a fallback, and a missing total should give you an error.
+3. **Ask a colleague to change a sentence.** See whether they can do it without your help, and how long it takes to go live.
+4. **Look up an email from last week.** That's what your support team will need to do when a customer asks about one.
 
-If it's only receipts, use Resend or SES and enjoy the low bill. If you're a software company with one product, start with Loops. If a marketer is waiting for you to be free, so they can change a sentence, have a look at Claritia together.
+The first test matters most. The others show you how convenient a tool is, but that one tells you whether it respects people's choices.
 
-And the next time somebody asks whether the app could just send a newsletter too, you can say yes, and it'll be half a day.
-
-## FAQ
+## Email marketing API FAQs
 
 ### What's the difference between an email API and an email marketing API?
 
-An email API sends what your code asks for. An email marketing API also keeps the list, handles unsubscribes and runs automatic series, so people who don't code can send campaigns.
+An email API sends the messages your code asks for. An email marketing API also stores the list, handles unsubscribes and runs automated series, so people who don't code can send campaigns.
 
 ### Is there a free email marketing API?
 
-Yes. Resend, Loops and Mailjet all have free plans that include newsletters. Check the daily limits before launch day: 100 app emails on Resend, 200 emails on Mailjet.
+Yes. Resend, Loops, Mailjet and Claritia all have free plans that include newsletters. Check the limits before you launch. Resend stops at 100 app emails a day and Mailjet at 200 emails a day.
 
 ### Can I send receipts and newsletters through the same API?
 
-Yes. Use a different subdomain for each, like mail.yourapp.com and news.yourapp.com. If a newsletter gets complaints, your receipts are better protected.
+Yes. Use a different subdomain for each, such as mail.yourapp.com and news.yourapp.com. Complaints about a newsletter are then less likely to affect your receipts.
 
 ### Do I need a developer?
 
-For the setup, yes. Afterwards it depends on the tool. In Loops, Customer.io and Claritia, other people can write and send without touching code.
+You do for the setup. After that it depends on the tool. In Loops, Customer.io and Claritia, other people can write and send emails without touching the code.
 
 ### Which email API is best for app emails only?
 
-Resend is quick to set up, and Amazon SES is the cheapest. Postmark and Mailgun are worth a look too.
+Resend is quick to set up, and Amazon SES is the cheapest. Postmark and Mailgun are worth comparing as well.

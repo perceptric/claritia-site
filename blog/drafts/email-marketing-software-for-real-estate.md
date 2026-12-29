@@ -6,247 +6,317 @@ kind: form
 date: 2027-05-27
 ---
 
-Every open house has one. She isn't buying. She lives four doors down, she's always wondered what they did with the kitchen, and she takes two cookies on the way out.
+Two very different people walk through an open house. One wants to buy this month and will go with whichever agent answers first. The other lives a few doors down and only came to see the kitchen. She isn't selling now, but she might in three years, and she'll probably call an agent whose name she remembers.
 
-It's easy to be polite to her and forget her. But she's owned her house for nineteen years and the stairs are starting to annoy her. One day she'll sell it, and she'll call an agent whose name she remembers. Whether that's you depends on what she's heard from you in the meantime, and too often that's nothing at all.
+You need software for both of them, and most tools are only good at one. Email marketing tools are made for keeping in touch with a long list over time. Real estate CRMs are made for the lead who called an hour ago. If you buy the wrong kind, you'll end up with a lovely newsletter while your leads wait, or the other way round.
 
-Email is how you stay in her life without being strange about it. The trouble is that most email tools were built for shops that want a sale by Friday, and most real estate CRMs were built for the person who called an hour ago. Neither was really thinking about her.
+This guide compares seven tools for real estate agents, including two CRMs. The examples use a list of 2,000 people who get two emails a month, and you'll see what that costs for an agent working alone and for a team of five who all want to log in.
 
-We've compared 7 of them for both kinds of people: the buyer who needs an answer today and the neighbor who'll need you in three years. There's a price for an agent on their own and one for a team of five. We read each company's page on December 22, 2026, and our own on December 29. Claritia is our product, and we haven't used the other six in a real estate office, so take the free trials.
+## Do you need an email tool or a CRM?
 
-## Do You Need an Email Tool or a CRM?
+Think about the last few people who chose another agent, and how long it had been since you'd spoken to them.
 
-Think of the last few people who went with another agent. How long before that had you been in touch?
+- **Only a few days:** They were ready to move and somebody else called back first. You need a CRM, which keeps track of who called, what they said, and who on your team should follow up.
+- **A year or more:** They liked you, but they'd forgotten about you. You need an email tool that sends something useful to everyone you know, for as long as they want it.
 
-- **A few days.** They were ready, and somebody else rang back first. A newsletter won't fix that. You need a CRM, which keeps track of people: who called, what they said, and whose turn it is.
-- **A year or more.** They liked you. They'd just forgotten your name. You need an email tool, which keeps sending something useful to a long list of people for as long as they'll have it.
+Many agents need both, and two small tools can cost less than one big one. Follow Up Boss and MailerLite together, for example, cost a solo agent $91 a month.
 
-A lot of agents turn out to need one of each, and two small tools can cost less than one big one. We'll get to that.
+## What to look for
 
-Whichever you're looking at, it should have a sign-in form for the open house, a way to email people automatically after they fill it in, and separate groups for buyers and neighbors. And check what it costs with twice as many people, because an agent's list only ever gets longer.
+- **Can people sign in at an open house?** You want a form that works on a tablet and adds visitors to your list.
+- **Does it follow up automatically?** The floor plan should go out the same evening, even if you're showing another home.
+- **Can you separate buyers from neighbors?** Buyers want new listings, while homeowners mostly want to know what sold nearby.
+- **What happens to the price as your list grows?** An agent's contact list only gets longer, so check the cost at 5,000 people as well.
 
-## The 7 Best Email Marketing Tools for Real Estate in 2027
+## The 7 best email marketing tools for real estate in 2027
 
-### Quick match
+| Tool | Best for | What it is | Solo agent | Team of five |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Promoting every listing | Email, social posts and forms | $59 | $59 |
+| [MailerLite](#2-mailerlite) | A monthly market update | Newsletters and web pages | $33 | $49 |
+| [Flodesk](#3-flodesk) | Showing off good photos | Designed newsletters | $46 | Stops at 3 logins |
+| [Brevo](#4-brevo) | A long list you rarely email | Email, paid by volume | $18 | Stops at 3 logins |
+| [Mailchimp](#5-mailchimp) | A newsletter beside your CRM | Newsletters | $45 | $60 |
+| [Follow Up Boss](#6-follow-up-boss) | Sharing leads across a team | Real estate CRM | $58, billed yearly | $290, billed yearly |
+| [HighLevel](#7-highlevel) | One system for everything | CRM and marketing | $97 and usage | $97 and usage |
 
-| If this sounds like you | Start with |
-|---|---|
-| "I should promote every listing, and I never have time" | [Claritia](#1-claritia) |
-| "One market update a month is plenty" | [MailerLite](#2-mailerlite) |
-| "Have you seen the photos?" | [Flodesk](#3-flodesk) |
-| "I know thousands of people and rarely write to them" | [Brevo](#4-brevo) |
-| "I have a CRM, I need a newsletter next to it" | [Mailchimp](#5-mailchimp) |
-| "I thought you called them" | [Follow Up Boss](#6-follow-up-boss) |
-| "I want everything in one place, and I've got someone to run it" | [HighLevel](#7-highlevel) |
-
-Both of our examples have 2,000 people on their list and send two emails a month. One works alone. The other is a team of five who all want to log in.
+We read these prices on each company's website on December 22, 2026, and Claritia's on December 29. They're per month.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** agents who know what they should do for each listing and run out of evening
+- **Best for:** agents who never have time to promote each listing properly
+- **Pricing:** Free for one person; $59/month for a solo agent or a whole team
+- **What stands out:** one description of a listing becomes a page, emails, posts and a sign-in form
 
-[Claritia](/solutions/real-estate) is an AI marketing platform for email, social posts and forms, and it's our own product. One open house makes a surprising amount of homework. There's a page for the listing, an email to your buyers, three or four posts, a sign-in form and the floor plan that everyone asks for afterward. Agents do the first two and mean to do the rest.
+[Claritia](/solutions/real-estate) is an AI marketing platform for email, social posts and forms. For an agent, its main use is getting through the small pile of work that comes with every listing: a page, an email to buyers, a few social posts, a sign-in form, and the floor plan that visitors ask for afterwards.
 
-In Claritia you type it once: "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden." You add your photos, and it drafts all of that. You read it and change the bits only someone who's stood in the garden would know. Nothing goes out until you approve it.
+You describe the listing once, for example "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden," and add your photos. Claritia drafts everything and puts it on a calendar. You then add the details that only someone who's been in the house would know, and approve each piece before it goes out.
 
-It isn't a CRM, so if leads are slipping through your fingers you'll need one next to it. Your forms can send people to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several others. Follow Up Boss isn't one of them, and that's a real drawback if your team lives in it. There's no MLS feed either, so you type in the details yourself.
+It can also handle the follow-up. When a visitor fills in the sign-in form, a workflow can send the floor plan that evening and a different message to people who say they're thinking of selling. These automatic emails come from your own domain on the Pro plan, but not on Growth.
 
-**Pros:**
-- One line becomes the page, the emails, the posts and the form
-- The whole team can log in on any paid plan
-- No limit on contacts
+Claritia isn't a CRM, so it won't tell you who to call today. Its forms can pass people on to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several other systems. Follow Up Boss isn't one of them, and there's no MLS feed, so you type in the listing details yourself.
 
-**Cons:**
-- No CRM, no MLS feed, no Follow Up Boss
-- Emails after a form come from your own domain only on Pro
-- The Free plan stops at 500 emails a month and one login
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails
-- Growth: $59/month, 10,000 emails
-- Pro: $199/month, 50,000 emails
+If you know what each listing deserves but usually stop after one email and one post, Claritia does most of the drafting for you. Teams also benefit, because five agents pay the same as one.
 
-**On your own:** $59 a month. **Team of five:** $59 a month.
+If you're losing leads because nobody calls them back, start with Follow Up Boss. And if you only plan to send a monthly update, MailerLite costs a lot less.
+
+**Where Claritia shines:**
+- **Listings get full promotion**: The page, emails, posts and form are drafted together, so the later ones don't get skipped when the week fills up.
+- **Everyone on the team can log in**: Paid plans have no limit on teammates, whereas Flodesk and Brevo both stop at three.
+- **A bigger list costs nothing extra**: You pay for emails sent, so you can keep every past client and neighbor on file.
+
+**What could be improved:**
+- **It doesn't replace a CRM**: You'll need a separate one for calls, deals and notes from viewings.
+- **It doesn't connect to Follow Up Boss**: That's a real drawback if your team already runs on it.
+- **There's no calendar booking**: Visitors can fill in a form, but they can't pick a viewing time without another tool.
+
+#### Claritia pricing
+
+All [plans](/pricing) include AI drafting, and 2,000 people twice a month comes to 4,000 emails:
+
+- **Free**: $0, with 500 emails and a single login.
+- **Growth**: $59/month ($47 on yearly billing) for 10,000 emails, 5 social accounts and unlimited logins.
+- **Pro**: $199/month ($159 on yearly billing) for 50,000 emails, plus automatic follow-ups from your own domain.
+- **Scale**: $499/month ($399 on yearly billing) for 200,000 emails.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** one good market update a month
+- **Best for:** agents who want to send one good market update a month
+- **Pricing:** $33/month for up to 2,500 people, or $49/month with unlimited logins
+- **What stands out:** simple newsletters with sign-up pages and automations included
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with sign-up pages and automations. If your plan is "what sold around here, for how much, and one photo", you don't need anything bigger. It has a template for it, a page where people can sign up and a welcome email that sends itself.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool that also builds landing pages and small websites. If your plan is to tell homeowners what sold nearby, for how much, with a photo or two, it does everything you need.
 
-It also has manners about people who leave. You sell somebody's house, they move three states away, they unsubscribe. In MailerLite they stop costing you money. That's not true everywhere on this list.
+You'd make a page where people can sign up for the update, set a welcome email to send itself, and reuse the same layout each month. After the first one, most of your time goes into finding the numbers.
 
-It won't remember that the Hendersons need a garage and can't do stairs. Put that in a CRM, or a document, or on the back of your hand.
+It's also fair about people who move on. Once you've sold someone's house and they've left the area, they may well unsubscribe. MailerLite stops counting them when that happens. Mailchimp doesn't, which can add up over a long career.
 
-**Pros:**
-- 50 automations on Comfort
-- Unsubscribed people don't count
-- The same main tools on both paid plans
+What it can't do is remember the details that matter in this business. There's no obvious place to note that one couple needs a garage and can't manage stairs. That belongs in a CRM.
 
-**Cons:**
-- Three logins on Comfort
-- Nowhere obvious for notes from viewings
-- The free plan stops at 250 people
+#### MailerLite pros and cons
 
-**[Pricing](https://www.mailerlite.com/pricing) (2,500 people):**
-- Comfort: $33/month
-- Power: $49/month, unlimited logins
+For a solo agent who wants to stay in touch with past clients and neighbors, this is the easiest recommendation on the list.
 
-**On your own:** $33 a month. **Team of five:** $49, because of the logins.
+A team of five has to take the more expensive Power plan for its extra logins. At $49 a month that's still reasonable, unless you also want help with listings and social posts.
+
+**Where MailerLite shines:**
+- **It fits a monthly habit**: Pages, a welcome email and a newsletter cover the whole job, and you can learn them in an afternoon.
+- **There's plenty of automation**: Comfort allows 50 automations, so buyers, sellers and past clients can each have their own series.
+- **People who leave don't cost you**: Neither unsubscribed nor bounced contacts count toward your plan.
+
+**What could be improved:**
+- **Comfort has three logins**: The fourth agent moves everyone to Power.
+- **Free is only for testing**: The limit is 250 people, and most agents know more than that.
+
+#### MailerLite pricing
+
+Your 2,000 contacts fall into the 2,500 tier on [both paid plans](https://www.mailerlite.com/pricing):
+
+- **Comfort**: $33/month, or $29.70 if you pay yearly. Three logins.
+- **Power**: $49/month, or $44.10 if you pay yearly. Unlimited logins and emails.
 
 ### 3. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** agents who already pay a photographer
+- **Best for:** solo agents with professional photos and a growing list
+- **Pricing:** $46/month for one login, whatever the size of your list
+- **What stands out:** large, clean templates that give photos room
 
-[Flodesk](https://flodesk.com/) is an email tool with templates that get out of the way of a good picture. You paid for those photos. In most newsletters they end up the size of a stamp.
+[Flodesk](https://flodesk.com/) is an email tool that puts design first. If you already pay a photographer for each listing, its templates make sure people see the results, where a more crowded newsletter might shrink them to thumbnails.
 
-The price is the other reason to look at it. It's $46 a month if you have 200 people, and it's $46 if you have 20,000. For somebody who meets a few more neighbors every Sunday, that's a nice thing to never think about again. Of course, with 200 people it's an expensive way to start.
+Forms, landing pages and automations are all part of the Email plan. You can set up a sign-in form for an open house and have a follow-up go out by itself, with a different path for buyers and for neighbors if you like.
 
-One person can log in. The $99 plan has room for three.
+The price is the other attraction. It's $46 a month for 200 people and still $46 for 20,000. You'll meet new people every weekend for years, so it's nice to know that adding them won't change the bill.
 
-**Pros:**
-- The price never moves with your list
-- Unlimited emails
-- Forms and automations included
+It isn't built for teams, however. The Email plan has one login and the $99 Everything plan has three.
 
-**Cons:**
-- One login, or three at most
-- The free plan doesn't send emails
-- Poor value for a short list
+#### Flodesk pros and cons
 
-**[Pricing](https://flodesk.com/pricing) (any size list):**
-- Email: $46/month
-- Everything: $99/month
+It's a good option for an agent who works alone, cares about presentation, and already has a decent number of contacts.
 
-**On your own:** $46 a month. **Team of five:** doesn't fit.
+If you're just starting out, you'd be paying for a list you don't have yet. MailerLite costs $12 a month for your first 500 people, and you can move later.
+
+**Where Flodesk shines:**
+- **Photos look their best**: That matters more in real estate than in almost any other newsletter.
+- **You can plan years ahead**: No list size changes the price, so there's no jump at 5,000 or 10,000 contacts.
+- **You can write as often as you like**: Emails are unlimited, so weekly listing alerts don't cost more than a monthly update.
+
+**What could be improved:**
+- **It's for very small teams**: More than three people can't have their own login.
+- **New agents overpay**: With 200 contacts, you're spending 23 cents a month on each one.
+- **You can't send from the free plan**: It only covers things like forms and landing pages.
+
+#### Flodesk pricing
+
+[The price](https://flodesk.com/pricing) depends on which features you want:
+
+- **Email**: $46/month, or $38 billed yearly. Unlimited contacts, emails and automations.
+- **Everything**: $99/month, or $79 billed yearly. Three logins and tools for selling online, which most agents won't need.
 
 ### 4. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** a long list and short sentences
+- **Best for:** experienced agents with a long list who write once or twice a month
+- **Pricing:** $18/month with automations, for 5,000 emails
+- **What stands out:** the lowest price here, plus a small sales pipeline
 
-[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges by the email. You've been doing this for twelve years, you know everybody, and you write to them once a month at most. That's exactly who it's cheap for. Standard is $18 with automations, and there's a small sales pipeline with one free seat, which is enough to keep an eye on three or four deals.
+[Brevo](https://www.brevo.com/) is an email and text marketing tool that charges for the emails you send. An agent who has been in business for twelve years may know thousands of people but only write to them once a month, and that's the kind of customer Brevo is cheapest for.
 
-Ask one question before you move in. The pricing page mentions 500 contacts at the starting price and doesn't explain what happens above that. If 2,000 is fine, nothing here comes close on price. Get the answer in writing.
+The $18 Standard plan includes automations, so visitors can get a follow-up without any work from you. It also has a sales pipeline with one free seat. It won't replace a real estate CRM, but it's enough to keep track of three or four deals.
 
-**Pros:**
-- The lowest price on this list
-- Automations for $18
-- A free seat in the sales pipeline
+Before you import your contacts, ask Brevo one question. The pricing page mentions 500 contacts at the starting price, and it doesn't say what happens above that. If 2,000 is fine, nothing else on this list comes close on cost. Get the answer in writing either way.
 
-**Cons:**
-- That question about contacts
-- One landing page on Standard
-- Three logins at most, and the second and third are $12 each
+#### Brevo pros and cons
 
-**[Pricing](https://www.brevo.com/pricing/) (5,000 emails a month):**
-- Starter: $9/month, no automations
-- Standard: $18/month
+Brevo makes sense for a solo agent who wants to stay in touch with a lot of people for very little money, and who doesn't mind a plainer tool.
 
-**On your own:** $18 a month. **Team of five:** doesn't fit.
+A bigger team won't fit, since Standard stops at three logins and charges $12 for each of the last two. MailerLite's Power plan would be simpler for them.
+
+**Where Brevo shines:**
+- **It's very cheap for occasional email**: Two emails a month to 2,000 people is 4,000, which is inside the smallest volume.
+- **Follow-ups are included**: You don't have to move to an expensive plan for automatic emails after an open house.
+- **Texts are available too**: They're sold separately, but you can send them from the same account.
+
+**What could be improved:**
+- **The contact limit is unclear**: This is the biggest question to settle before you commit.
+- **One landing page on Standard**: If you want a page for each listing, look at MailerLite or Claritia.
+- **Starter leaves out automation**: At $9 a month it's only good for newsletters you send by hand.
+
+#### Brevo pricing
+
+These [prices](https://www.brevo.com/pricing/) are for 5,000 emails a month:
+
+- **Starter**: $9/month. Newsletters, forms and segments, with the Brevo logo on your emails.
+- **Standard**: $18/month. Adds automations, A/B tests and one landing page.
+- **Professional**: $499/month, for much larger senders.
 
 ### 5. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** the newsletter next to your CRM
+- **Best for:** agents who already have a CRM and want a newsletter next to it
+- **Pricing:** $45/month for up to 2,500 contacts, or $60 for a team of five
+- **What stands out:** it connects to Follow Up Boss and more than 300 other tools
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to more than 300 others, and Follow Up Boss is one of them. So the CRM can look after the people you're showing houses to this month, and Mailchimp can write to everyone else.
+[Mailchimp](https://mailchimp.com/) is a general email marketing tool with templates, forms, landing pages and automated emails. Nothing about it is made for real estate, but it connects to a lot of the software agents use.
 
-By itself it's a harder sell. Mailchimp charges for everybody you haven't archived, people who unsubscribed included. A real estate list is full of people who've moved away. If nobody clears them out, you'll be paying for a town that no longer lives there. Put ten minutes in the calendar each month.
+Follow Up Boss is one of those connections, and that makes a sensible pair. The CRM looks after the people you're showing homes to this month, and Mailchimp keeps in touch with everybody else. You don't have to maintain two separate lists by hand.
 
-**Pros:**
-- Works with Follow Up Boss
-- Most people have used it before
-- AI writing on Standard
+It's harder to recommend by itself, because of how it counts contacts. You pay for everyone you haven't archived, including people who have unsubscribed. Real estate lists fill up with clients who've moved away, so plan to clean yours every month or you'll keep paying for them.
 
-**Cons:**
-- Unsubscribed people stay on the bill
-- Automations stop at four steps on Essentials
-- An old list gets expensive
+#### Mailchimp pros and cons
 
-**[Pricing](https://mailchimp.com/pricing/marketing/) (2,500 contacts):**
-- Essentials: $45/month, 3 logins
-- Standard: $60/month, 5 logins
+If your CRM works with Mailchimp and you've used it before, the extra cost buys you a setup that needs little attention.
 
-**On your own:** $45 a month. **Team of five:** $60 a month.
+If you don't have a CRM to connect, MailerLite does the same newsletter for $12 a month less and doesn't charge for people who've left.
+
+**Where Mailchimp shines:**
+- **It works alongside Follow Up Boss**: New contacts can move between the two without anybody exporting a list.
+- **A team of five fits on Standard**: It has exactly five logins, at $60 a month.
+- **You may not need training**: A lot of agents and assistants have already used it in another job.
+
+**What could be improved:**
+- **You pay for people who unsubscribed**: They only stop counting once you archive them.
+- **Short automations on Essentials**: They end after four steps, and AI writing needs Standard.
+- **A long list gets expensive**: At 5,000 contacts, the two plans cost $75 and $100 a month.
+
+#### Mailchimp pricing
+
+For a list between 1,500 and 2,500 contacts, you'd pay [this much](https://mailchimp.com/pricing/marketing/):
+
+- **Essentials**: $45/month, with three logins.
+- **Standard**: $60/month, with five logins, AI writing and longer automations.
 
 ### 6. Follow Up Boss
 
 [![Follow Up Boss's homepage, a real estate CRM](/assets/blog/tools/follow-up-boss.webp)](https://www.followupboss.com/)
 
-**Best for:** teams where leads fall between two agents
+- **Best for:** teams that lose leads because nobody's sure who should call
+- **Pricing:** Grow $58/month per person, billed yearly; Pro $416/month for ten people
+- **What stands out:** it gives every new lead to a specific agent
 
-[Follow Up Boss](https://www.followupboss.com/) is a CRM made for real estate. A lead comes in from a listing site at ten past nine. Two agents see it. Each one thinks, "she'll get that." At noon the buyer is in somebody else's car.
+[Follow Up Boss](https://www.followupboss.com/) is a CRM made for real estate agents and teams. It solves a common problem: a lead comes in from a listing site, two agents see it, and each one assumes the other will call. By lunchtime the buyer is talking to somebody else.
 
-Follow Up Boss takes in leads from more than 200 sources and gives every one of them to a person, by turn, by price or by ZIP code. There are automatic follow-ups and group emails, and calls and texts sit next to each contact. We didn't see a newsletter designer or landing pages on the page. It does connect to Mailchimp.
+It collects leads from more than 200 sources, then assigns each one by turn, by price, by ZIP code, or to whoever claims it first. From there you can text and email the person, set up automatic follow-ups, and see the whole conversation on one contact record. There are AI summaries and suggested tasks too.
 
-Do the sum before you add people. Grow is $58 a person and Pro is $416 for ten, so from eight people Pro is cheaper. If everybody calls from the app, that's $33 more each on Grow, and then five people already pay $455.
+It can send emails to groups, but we didn't see a newsletter designer or landing pages on its site. If you want a polished monthly update, you'd connect it to Mailchimp.
 
-**Pros:**
-- Made for how agents work
-- Every lead gets a name next to it
-- No contract
+Since Grow charges per person, it's worth doing the sum for your team. Five people cost $290 a month. If all five also want to call from the app, that's another $33 each, which brings it to $455. Pro costs $416 for ten people with calling included, so it can be cheaper even for a team of five.
 
-**Cons:**
-- You pay per person on Grow
-- Calling is extra until Pro
-- No newsletter designer that we saw
+#### Follow Up Boss pros and cons
 
-**[Pricing](https://www.followupboss.com/pricing) (billed yearly):**
-- Grow: $58/month per person ($69 if you pay monthly)
-- Pro: $416/month for 10 people
+It's the best choice here for a team with a steady flow of new leads. Knowing who's responsible for each one is worth more than a prettier newsletter.
 
-**On your own:** $58 a month. **Team of five:** $290 a month.
+An agent whose business comes mostly from past clients would be paying for the wrong half of the job. An email tool will do more for them.
+
+**Where Follow Up Boss shines:**
+- **It's made for agents**: Leads, routing and follow-ups work the way a real estate team does, without having to adapt a general sales tool.
+- **No lead is left without an owner**: Everyone can see whose turn it is, so buyers get a call.
+- **There's no contract**: You can cancel at any time, and there's a 14-day trial.
+
+**What could be improved:**
+- **Grow gets expensive with calling**: The add-on raises the price from $58 to $91 a person.
+- **Newsletters need a second tool**: Budget for one if you want to keep in touch with a long list.
+- **AI relies on call data**: Many of the AI features use calls, which cost extra on Grow.
+
+#### Follow Up Boss pricing
+
+Contacts and lead sources are unlimited, and [these prices](https://www.followupboss.com/pricing) are for yearly billing:
+
+- **Grow**: $58/month per person, or $69 if you pay monthly.
+- **Pro**: $416/month for ten people, then $41 for each extra person. Calling is included.
+- **Platform**: $833/month for 30 people, then $17 for each extra person.
 
 ### 7. HighLevel
 
-**Best for:** teams with one person who likes setting things up
+- **Best for:** teams with someone who enjoys setting up software
+- **Pricing:** Starter $97/month plus usage; Unlimited $297/month plus usage
+- **What stands out:** CRM, email, texts, websites and calendars in one account
 
-[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform with nearly everything in it: funnels, websites, forms, texts, calls, calendars, social posts. Twelve agents pay the same $97 as one.
+[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform that covers almost everything an agent might want: websites, funnels, forms, email, texts, phone calls, calendars and social posts. Contacts and users are unlimited, so a team of twelve pays the same $97 as one person.
 
-You'll pay in weeks. It was built for marketing agencies as much as for businesses, and somebody has to decide which parts you're using, build them and teach the others. If you work alone and you're busy, there's a fair chance you'll be paying for something that's always nearly ready.
+Having it all in one place means a lead from your website can go straight into the CRM, get a text, and book a viewing without passing through other tools. That's hard to put together from separate products.
 
-Emails, texts and phone numbers are extra, by use, and the page doesn't say what an email costs. Ask before you compare.
+Setting it up is the difficult part. HighLevel was built for marketing agencies as well as for businesses, so there are a lot of options. Someone has to decide which parts you'll use, build them, and teach the rest of the team. A busy agent working alone could be paying for months before it's all running.
 
-**Pros:**
-- CRM, email, texts and pages in one account
-- Unlimited people and contacts
-- 14-day trial
+You also pay for emails, texts and phone numbers as you use them. The page doesn't give the price of an email, so ask before you compare it with the flat plans here.
 
-**Cons:**
-- Every email and text is on top
-- Weeks to set up
-- The most expensive one here if you're on your own
+#### HighLevel pros and cons
 
-**[Pricing](https://www.gohighlevel.com/pricing):**
-- Starter: $97/month, plus usage
-- Unlimited: $297/month, plus usage
+A team with a full-time assistant or operations person can get great value from it, particularly if it replaces a website builder, a CRM and an email tool at once.
 
-**On your own:** $97 a month and usage. **Team of five:** the same.
+For a solo agent, Follow Up Boss with MailerLite costs $6 a month less before usage fees, and you'd have two simple tools to learn.
 
-## Real Estate Email Software Compared
+**Where HighLevel shines:**
+- **It covers more than any other tool here**: You can run calls, texts, bookings and email campaigns from one login.
+- **The team can grow for free**: Adding agents doesn't raise the monthly price, while Follow Up Boss charges for each one on Grow.
+- **Booking is built in**: Buyers can choose a viewing time from your calendar.
 
-| Tool | What it is | On your own | Team of five |
-|---|---|---|---|
-| Brevo | Email, paid by volume | $18 | Stops at 3 logins |
-| MailerLite | Newsletters | $33 | $49 |
-| Mailchimp | Newsletters | $45 | $60 |
-| Flodesk | Pretty newsletters | $46 | Stops at 3 logins |
-| Follow Up Boss | CRM | $58, billed yearly | $290, billed yearly |
-| Claritia | Email, posts and forms | $59 | $59 |
-| HighLevel | CRM and nearly everything | $97 and usage | $97 and usage |
+**What could be improved:**
+- **It takes weeks to set up well**: Plan for that time, or for paying someone to do it.
+- **The final bill is hard to predict**: Usage fees come on top of the plan, and they can apply during the trial too.
+- **It's the highest starting price for one person**: You'd need to use a good part of it to make $97 worthwhile.
 
-If you need one of each kind, Follow Up Boss and MailerLite come to $91 a month for an agent on their own. That's a bit under HighLevel before a single text, and you'd have two simple tools to learn.
+#### HighLevel pricing
 
-Then think about the list you'll have in five years. Here's a whole year of writing once a month to 5,000 people:
+There's a 14-day trial, and billing starts automatically when it ends. The [plans](https://www.gohighlevel.com/pricing) most teams would look at are:
+
+- **Starter**: $97/month plus usage, with room for three separate accounts.
+- **Unlimited**: $297/month plus usage, with as many accounts as you need. This one is aimed at agencies.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe your next listing to see the page, emails and posts it drafts.
+
+## What a longer list costs
+
+Your list will keep growing for as long as you work, so it helps to see the cost with more people on it. This is a year of sending one email a month to 5,000 people:
 
 :::chart
 title: A year of one email a month to 5,000 people
@@ -259,13 +329,23 @@ Flodesk Email: 552
 Brevo Standard: 216
 :::
 
-Brevo wins easily, if it's happy with 5,000 contacts. If you'd rather write every week, the order changes, and Flodesk starts to look clever.
+Brevo is the cheapest by a long way, as long as it accepts 5,000 contacts at that price. If you'd rather write every week, Flodesk becomes better value, because its price doesn't change with either the list or the number of emails.
 
-## Try It at One Open House
+## Which real estate email tool should you choose?
 
-You don't need to move your whole list to find out if a tool suits you. One Sunday will do it, because an open house uses all of it at once: a form, a group and an email that sends itself.
+- You want each listing promoted by email, on social media and with a form: **Claritia**
+- You want to send past clients and neighbors a monthly update: **MailerLite**
+- You want your photos to look great and you work alone: **Flodesk**
+- You want to reach a very long list for the lowest price: **Brevo**
+- You want a newsletter that connects to Follow Up Boss: **Mailchimp**
+- You want every new lead to get a call from the right person: **Follow Up Boss**
+- You want one system for the whole business and have someone to run it: **HighLevel**
 
-Put a tablet by the door with five questions on it. Our [open house form](/templates/real-estate-open-house) is a start:
+## Test it at one open house
+
+You can try any of these without moving your whole list. One open house uses all the important parts: a form, a group, and an email that sends itself.
+
+Put a tablet by the door with five questions. Our [open house form](/templates/real-estate-open-house) is a good starting point:
 
 1. First name
 2. Email
@@ -273,11 +353,9 @@ Put a tablet by the door with five questions on it. Our [open house form](/templ
 4. When are you thinking of moving?
 5. Would you like my monthly email?
 
-Don't add a sixth. There's a line behind them and they can see the kitchen from here.
+Question three separates buyers from neighbors. Question five is their permission to hear from you again. If they say no, send the floor plan and leave it there. It's best to stop at five, since people will be waiting behind them.
 
-Number three sorts the buyers from the neighbors. Number five is permission, and without a yes there you send the floor plan and nothing else.
-
-### The email for everyone, that same evening
+### An email for everyone, the same evening
 
 :::copy The floor plan
 **Subject:** The floor plan for [address]
@@ -293,9 +371,9 @@ If you'd like to see it again, send me a day that suits you. If it wasn't the on
 [Your name]
 :::
 
-People open it for the floor plan. They remember it for the second paragraph, because you listened. That means writing down who asked what before you lock up. By Monday every conversation will have been about the roof.
+Most people will open this for the floor plan, but the second paragraph is what shows you were listening. Write down who asked what before you lock up, because it's easy to mix people up by the next morning.
 
-### The email for the neighbor, when it sells
+### An email for the neighbor, when it sells
 
 :::copy It sold
 **Subject:** [Address] has sold
@@ -309,46 +387,38 @@ If you're ever curious what that means for your own place, ask me. I'm happy to 
 [Your name]
 :::
 
-Most agents' newsletters are about houses the reader will never visit. This one's about her street. She'll open it, she'll tell her sister, and she'll do a small sum in her head. That's all it has to do.
-
-Ask your broker which sale details you can share, and when.
+This works because it's about her own street, and it gives her an easy reason to write back. Check with your broker which sale details you can share, and when.
 
 :::note Before you press send
-Describe the house and leave the buyer out of it. "Perfect for a young family" can break [fair housing rules](https://www.law.cornell.edu/cfr/text/24/100.75). "Three bedrooms and a fenced garden" tells the same people the same thing. Check AI drafts for this too, ours included. Marketing emails also need a postal address and a working unsubscribe link, and the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) has the rest.
+Describe the house and leave the buyer out of it. "Perfect for a young family" can break [fair housing rules](https://www.law.cornell.edu/cfr/text/24/100.75), while "three bedrooms and a fenced garden" gives people the same information. Check AI drafts for this too, whichever tool wrote them. Marketing emails also need a postal address and a working unsubscribe link, and the FTC's [CAN-SPAM guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) covers the rest.
 :::
 
-There are more ideas in our guides to [email marketing for real estate](/blog/email-marketing-for-real-estate) and [marketing automation for real estate](/blog/marketing-automation-for-real-estate).
+You'll find more ideas in our guides to [email marketing for real estate](/blog/email-marketing-for-real-estate) and [marketing automation for real estate](/blog/marketing-automation-for-real-estate).
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** at your next open house, and have the sign-in form and floor plan email ready before Sunday.
 
-If buyers get away because nobody rang, buy Follow Up Boss and don't think about newsletters for a while. If past clients have forgotten you, get MailerLite and write once a month. If you know exactly what every listing deserves and never have the evening for it, that's the job we made Claritia for.
-
-And next Sunday, ask the lady from four doors down for her email address.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** on your next open house. It drafts the sign-in form, the floor plan email and the posts, and you fix what it couldn't know.
-
-## FAQ
+## FAQs
 
 ### What is the best email marketing software for real estate agents?
 
-For new leads, Follow Up Boss. For a monthly update, MailerLite. For agents who want the emails, posts and forms for each listing written for them, we'd say Claritia, and we make it.
+It depends on the problem you have. Follow Up Boss is the strongest for handling new leads, MailerLite is the easiest for a monthly update, and Claritia is the best fit if you want emails, posts and forms drafted for each listing.
 
 ### Do real estate agents need a CRM and an email tool?
 
-Once you have more than a handful of active clients, usually both. The CRM tells you who to ring today. The email tool looks after everyone who isn't ready.
+Usually, once you have more than a handful of active clients. The CRM reminds you who to call today, and the email tool keeps in touch with everyone who isn't ready yet.
 
 ### What's the cheapest email software for a real estate agent?
 
-Brevo, if its contact limit works for you: $9 a month, or $18 with automations. After that it's MailerLite, at $33 for a list of 2,000.
+Brevo, if its contact limit works for you. It costs $9 a month, or $18 with automations. After that it's MailerLite, at $33 for a list of 2,000.
 
 ### How often should a real estate agent email their list?
 
-Once a month for nearly everybody. Active buyers can hear from you every week, as long as the homes are ones they'd want.
+Once a month suits most people. Active buyers can hear from you weekly, provided the homes are ones they'd actually consider.
 
 ### What should I send to past clients?
 
-Things a homeowner would use. What sold on their street, a plumber who turns up, a reminder to clean the gutters. A short note on the day they got the keys is nice as well.
+Send things a homeowner can use, such as recent sales on their street, the name of a reliable plumber, or a reminder to clean the gutters before winter. A short note on the anniversary of moving in is a nice touch too.
 
 ### Can I add open house visitors to my newsletter?
 
-Only the ones who said yes to it. Everybody else gets the floor plan, and that's all.
+Only if they said yes to it. Everyone else should get the floor plan they came for and nothing more.

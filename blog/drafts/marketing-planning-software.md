@@ -6,268 +6,358 @@ kind: campaign
 date: 2027-05-14
 ---
 
-It was a good meeting. There were nine ideas on the whiteboard and everyone left in a good mood. That was two weeks ago, and so far somebody has taken a photo of the whiteboard.
+Most marketing plans don't fail because the ideas were bad. They fail after the meeting, when nobody turns the ideas into a list of tasks with names and dates. By the time someone asks how it's going, there are three weeks left and everything has to be done at once.
 
-Most marketing plans go this way. Nobody decides against them. They just never turn into a list with names on it, and by the time anyone asks, there are three weeks left and it all has to happen at once.
+Marketing planning software can help with that in two ways. Some tools write the plan for you, and a few also write the emails and posts in it. Others give you a clear place to put your own plan, with owners, deadlines and reminders. The right kind for you depends on where things usually go wrong. Do plans never get written, or do they get written and then ignored?
 
-Marketing planning software is meant to close that gap, and it does it in one of two ways. Some tools write the plan for you, and a few of them write the emails and posts that are in it. The others give you a tidy place to put your own plan and then nag everyone politely until it's done. So which part goes wrong at your place? Do plans never get written, or do they get written and ignored?
+This guide compares 7 tools, four that write the plan with you and three that help you keep to it. All the totals are for a team of four, and there's a one-page brief at the end that you can copy and use with any of them.
 
-We've sorted 7 tools by that. Each company's pricing page was read on December 22, 2026 (ours on December 29), and all the prices are for a team of four. We haven't run a campaign in all seven. Claritia is ours, and it's first for teams where the person making the plan is also the one who has to write everything in it.
+## What is marketing planning software?
 
-## What Is Marketing Planning Software?
+It's software that takes you from an idea like "we should do something about the summer" to a list of tasks, each with an owner and a date. Whatever tool you use, a workable plan has five parts:
 
-It's software that takes you from "we should do something about the summer" to a list of things to do, each with a name and a date. Whatever tool you use, a plan that works has five parts:
+- **A number.** "180 more runners" is a goal you can check. "More runners" isn't.
+- **A deadline.**
+- **The tasks** that will get you there.
+- **One owner for each task.** With two names, each person may assume the other is doing it.
+- **A check halfway through,** when you compare the number with where you should be by then.
 
-- A number. "More runners" isn't one. "180 more runners" is.
-- A deadline
-- The tasks
-- One name next to each task. With two names, each thinks the other's doing it.
-- A day around the middle when you look at the number and are honest about it
+The first three are easy to remember. The last two are the ones people leave out, and they're usually why a plan slips.
 
-Everybody remembers the first three. The last two are why plans fail.
+You can do all of this in a spreadsheet, and for one campaign at a time that's fine. It gets harder when two or three overlap and late photos hold up a page, which holds up an email. A spreadsheet won't show you that chain.
 
-You can do all of this in a spreadsheet, by the way, and for one campaign at a time you probably should. It gets messy when there are two or three running together, because the photos are late, so the page is late, so the email's late, and a spreadsheet only tells you about the photos.
+## What to look for
 
-## Quick Match
+- **Does it write anything?** If writing is where you get stuck, a board full of neatly dated tasks won't help. Look at the first four tools.
+- **Which channels does it cover?** Of the four that write, one does emails, one focuses on articles, one on social media, and one on search, X and ads.
+- **Is the price per person or per team?** For four people, ClickUp's $9 a person is $36, and Asana's $24.99 is almost $100.
+- **Will everyone update it?** A simple tool the whole team uses is better than a powerful one that a single person understands.
 
-| What usually happens | Start with |
-|---|---|
-| Nobody has time to write the plan, or the emails | [Claritia](#1-claritia) |
-| You want people to find you on Google, eventually | [Averi](#2-averi) |
-| Your customers are on Instagram and read reviews | [Blaze](#3-blaze) |
-| You sell software and would rather not do marketing | [Okara](#4-okara) |
-| One late task takes three others with it | [ClickUp](#5-clickup) |
-| You run several campaigns and can't see which one's in trouble | [Asana](#6-asana) |
-| The last tool was too complicated | [Trello](#7-trello) |
+## The 7 best marketing planning tools in 2027
 
-To see the difference, we gave every tool the same goal. A town has a 10K race every September. There are 300 places, 120 of last year's runners have already signed up again, and four volunteers need to find the other 180 in six weeks.
+| Tool | Best for | Who writes the plan | Who writes the emails and posts | Four people, per month |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Email and social campaigns | Claritia, and you edit | Claritia, and you edit | $47 |
+| [Averi](#2-averi) | Being found through search | Averi | Averi, mostly articles | $199 |
+| [Blaze](#3-blaze) | Local businesses on social media | Blaze | Blaze, posts only | $99 |
+| [Okara](#4-okara) | Software founders | Okara | Its agents, on X | $108 |
+| [ClickUp](#5-clickup) | Tasks that depend on each other | You | You | $36 |
+| [Asana](#6-asana) | Several campaigns at once | You | You | $99.96 |
+| [Trello](#7-trello) | Teams that want something simple | You, from a starter board | You | $20 |
 
-## 4 Tools That Write the Plan With You
+These are prices with yearly billing or a 12-month term, except for Averi, which only shows a monthly price. Averi's Team plan includes "up to 3 teammates", so ask whether that counts you. Okara doesn't say how many people can log in. We read each pricing page on December 22, 2026, and Claritia's a week later.
+
+## 4 tools that write the plan with you
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams where one person plans it and then has to write it
+- **Best for:** small teams where the person who plans the campaign also has to write it
+- **Pricing:** Growth is $59 a month, or $47 billed yearly, for any number of people
+- **What stands out:** the plan arrives with first drafts of everything in it
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. It's our own product. You type the goal and it comes back with emails, posts and a sign-up form on a calendar, and tasks for the people on your team. You approve the plan, and after that you approve each piece.
+[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. You type your goal, for example "fill 180 more places in our September race," and it returns emails, posts and a sign-up form on a calendar, along with tasks for people on your team. You approve the plan first, and then each piece.
 
-Think about a task called "write email 1". On a board it's one small card. In real life it needs a quiet hour, and nobody at a volunteer race committee has had one since spring. So it sits there and everything behind it waits. In Claritia, the email's already written when the plan arrives. It won't be perfect. But fixing a draft at the kitchen table is a lot easier than starting one.
+The drafts are the main difference between this and a project tool. A task called "write email 1" looks small on a board, but it needs a quiet hour, and in a busy team it can wait for weeks while everything after it waits too. Here there's already a version to work on. It won't be perfect, but editing is much quicker than starting from nothing.
 
-It only knows what you tell it. If half the town is away in the second week of August, say so, or it'll send your best email to an empty town. And it does marketing only. The road closures, the medals and the portable toilets need to live somewhere else.
+Once the campaign is running, workflows can follow up with people who fill in your form, and the results show which email or post brought them in. That gives you the number you need for your halfway check.
 
-**What it does with the goal:** turns it into emails, posts and a sign-up form, with dates
+It only knows what you tell it, so mention the things that matter, such as a local holiday in the second week. It also only handles marketing. Permits, suppliers and staff rotas for the same event would need to be planned somewhere else.
 
-**Pros:**
-- The drafts come with the plan
-- One price for the whole team
-- Learns your voice from your website
+#### Claritia pros and cons
 
-**Cons:**
-- Marketing only
-- No ads and no blog articles
-- Posts to Instagram, Facebook, LinkedIn and X, and nowhere else
+It fits teams that run campaigns by email and social media and keep running out of time to write them.
 
-**[Pricing](/pricing):**
-- Growth: $59/month, or $47 billed yearly
-- Pro: $199/month, or $159 billed yearly
+If someone on your team enjoys writing and the problem is keeping track, you don't need the drafts. Trello would save you $27 a month for four people. For a plan built around articles, choose Averi.
+
+**Where Claritia shines:**
+- **Drafts come with the dates**: You can start editing on the same day you set the goal.
+- **It writes emails**: None of the other three AI tools here mention email on their pricing pages.
+- **It's one price for the team**: Four people pay $47 with yearly billing, and a fifth wouldn't change that.
+
+**What could be improved:**
+- **No ads and no blog articles**: Okara covers ads, and Averi covers articles.
+- **Only four networks**: Posts go to Instagram, Facebook, LinkedIn and X.
+- **Not for general projects**: It has simple tasks, but nothing like ClickUp's Gantt charts.
+
+#### Claritia pricing
+
+You can try Pro for 14 days without a card, then choose one of the [plans](/pricing):
+
+- **Free**: $0 for one person, with 100 AI credits and 500 emails a month.
+- **Growth**: $59/month, or $47 billed yearly. 2,000 AI credits, 10,000 emails and 5 social accounts.
+- **Pro**: $199/month, or $159 billed yearly. 7,500 AI credits, 50,000 emails and 15 social accounts.
 
 ### 2. Averi
 
 [![Averi's homepage](/assets/blog/tools/averi.webp)](https://www.averi.ai/)
 
-**Best for:** companies that want to be found through search
+- **Best for:** companies that want customers to find them through search
+- **Pricing:** $99 a month for one person, or $199 for a team
+- **What stands out:** a content plan and unlimited drafts, plus a session with a real person
 
-[Averi](https://www.averi.ai/) is an AI content tool that works out a content strategy and then writes the articles in it. You get a roadmap, as many drafts as you want, and a report each week on which pages people found. It can publish to your website by itself.
+[Averi](https://www.averi.ai/) is an AI content tool that works out a content strategy and then writes the articles in it. You get a roadmap of topics, drafts with links between them, and a score for how each one is likely to do in Google and AI search. It can publish finished articles to your website by itself.
 
-Both plans include a one-to-one session with a human being. Use it to ask who you're writing for. AI will happily suggest forty topics, and it can't always tell you which ones bring in customers.
+Every week it reports on visits, pages and the searches people used, so you can adjust the plan. That's more feedback than you'd get from a tool that only holds your tasks.
 
-Articles are slow. If you want more customers next year than this year, that's fine. If registration closes in six weeks, it isn't.
+Both plans include a one-to-one strategy session. Use it to go through your topics and ask which ones are likely to bring in customers, because an AI can suggest forty ideas without knowing which of them matter to your business.
 
-**What it does with the goal:** turns it into a content strategy, and the race is over before Google notices
+The limit is time. Articles usually need months to attract visitors, so Averi helps with next year's goals more than with an event six weeks away.
 
-**Pros:**
-- Unlimited drafts
-- A strategy session with a person
-- No surprise charge after the trial
+#### Averi pros and cons
 
-**Cons:**
-- No email on the pricing page
-- Team stops at 3 teammates
-- The shared editor is still "coming soon"
+It's a good option for a company with a long sales cycle, or one whose customers search for answers before buying.
 
-**[Pricing](https://www.averi.ai/pricing):**
-- Solo: $99/month
-- Team: $199/month
+If you have a deadline this season, plan around people you can reach directly, by email or on social media. Claritia and Blaze are both better for that.
+
+**Where Averi shines:**
+- **A complete content process**: It takes an article from topic to published page, with little left to organize.
+- **You get to talk to someone**: The strategy session is rare at this price and helps you avoid the wrong topics.
+- **The trial ends cleanly**: After 14 days the account pauses unless you agree to pay.
+
+**What could be improved:**
+- **Email isn't mentioned**: A campaign that needs a newsletter would need a second tool.
+- **The team plan is small**: It stops at three teammates.
+- **Working together is limited for now**: The shared editor is listed as coming soon.
+
+#### Averi pricing
+
+Averi shows monthly [prices](https://www.averi.ai/pricing) only:
+
+- **Solo**: $99/month. Strategy, unlimited drafts, publishing and analytics.
+- **Team**: $199/month. Up to three teammates with different roles.
 
 ### 3. Blaze
 
 [![Blaze's homepage](/assets/blog/tools/blaze.webp)](https://www.blaze.ai/)
 
-**Best for:** local businesses that need to post all the time
+- **Best for:** local businesses that have to post regularly
+- **Pricing:** Creator $49 a month for one person; Growth $149, or $99 on a 12-month term
+- **What stands out:** it plans, writes and publishes to 19 platforms
 
-[Blaze](https://www.blaze.ai/) is AI marketing software that makes a social strategy, writes the posts and publishes them, to 19 platforms. Growth adds web pages, blog posts and Google reviews, with no limit on users. For a hair salon or a bakery, that's most of what people look at before they come in.
+[Blaze](https://www.blaze.ai/) is AI marketing software that creates a social strategy, writes the posts and publishes them. For a hair salon or a bakery, that covers most of what people look at before they visit. It can also edit photos, make short videos and draft replies to comments.
 
-Everything it makes costs credits, and videos eat them. Growth has 2,000 a month and a video takes 70, so 28 videos and you're nearly out. A photo edit takes 3. If you mostly post pictures, you'll never think about it.
+A team of four needs Growth, because Creator only allows one user. Growth also adds web pages, blog posts and Google reviews.
 
-**What it does with the goal:** turns it into a social strategy. The emails to last year's runners would come from another tool.
+Most of what it makes uses credits. Growth has 2,000 a month, and a video takes 70, so 28 videos would use nearly all of them. Photo edits are only 3 each, and publishing is free. If you mostly share pictures with a short text, you're unlikely to reach the limit.
 
-**Pros:**
-- Posts to a lot of places
-- Unlimited users on Growth
-- Leftover credits last another month
+There's no mention of email, so for a campaign aimed at past customers you'd have to write and send that part with another tool.
 
-**Cons:**
-- No email on the pricing page
-- Videos are expensive in credits
-- The good price needs a 12-month term
+#### Blaze pros and cons
 
-**[Pricing](https://www.blaze.ai/pricing):**
-- Free: 25 credits, and it won't write posts for you
-- Creator: $49/month, or $39 on a 12-month term, 1 user
-- Growth: $149/month, or $99 on a 12-month term
+It makes sense if social media brings in most of your customers and nobody has time to plan it.
+
+If you want to see exactly what goes out, ask about approvals first, because the page only mentions them for the $499 plan. Claritia asks for a yes before every post, although on four networks rather than 19.
+
+**Where Blaze shines:**
+- **Very wide reach**: You can plan for networks that Claritia and Okara don't cover.
+- **Unlimited users on Growth**: Your whole team can log in for one price.
+- **No surprise bills**: AI work pauses when credits run out, and unused ones last another month.
+
+**What could be improved:**
+- **Videos use a lot of credits**: One costs as much as 23 photo edits.
+- **The lower price needs a commitment**: Without the 12-month term, Growth is $50 a month more.
+- **The free plan doesn't write**: You can look around, but it won't make posts for you.
+
+#### Blaze pricing
+
+Both Creator and Growth begin with a free week, and the [price](https://www.blaze.ai/pricing) depends on how long you commit:
+
+- **Free**: $0. 25 credits, 3 accounts and 1 user.
+- **Creator**: $49/month, or $39 on a 12-month term. 600 credits and 10 accounts.
+- **Growth**: $149/month, or $99 on a 12-month term. 2,000 credits and 25 accounts.
 
 ### 4. Okara
 
 [![Okara's homepage](/assets/blog/tools/okara.webp)](https://okara.ai/)
 
-**Best for:** software founders who'd like marketing to happen while they build
+- **Best for:** software founders who'd rather spend their time on the product
+- **Pricing:** Lite $129 or Pro $249 a month; a 7-day trial costs $1
+- **What stands out:** it writes a 30-day strategy and then starts carrying it out
 
-[Okara](https://okara.ai/) calls itself an AI CMO. It reads your website, writes a 30-day strategy, and then its agents start working on it: search fixes for your site, posts on X, ads. That's a good deal more than planning. We've written about the whole idea in our guide to [AI CMO tools](/blog/ai-cmo).
+[Okara](https://okara.ai/) describes itself as an AI CMO, short for chief marketing officer. It reads your website, looks at your competitors and writes a marketing strategy for 30 days. Then several AI agents begin on the tasks, including search improvements for your site, posts on X, and Google and Meta ads.
 
-It makes sense if your customers are online all day and some of them are on X. A 10K finds its runners at the school gate and the parkrun.
+That goes well beyond planning, and it suits a business whose customers are online all day. Changes to your website arrive as GitHub pull requests, which a developer can review like any other code. For a local event or a shop, much of this won't apply.
 
-There's one thing to clear up before you connect anything. The pricing page asks whether posts wait for your approval, and we couldn't see the answer. These agents write in your name, so find out.
+Clear up one thing before you connect your accounts. The pricing page raises the question of whether posts wait for your approval, but we couldn't find the answer. Since the agents write in your company's name, ask.
 
-**What it does with the goal:** turns it into a 30-day strategy, and starts
+For more on this kind of tool, see our guide to [AI CMO tools](/blog/ai-cmo).
 
-**Pros:**
-- A strategy from reading your site
-- Website fixes arrive as suggestions you can review
-- A 7-day trial for $1
+#### Okara pros and cons
 
-**Cons:**
-- No email on the pricing page
-- LinkedIn and Facebook posts need Pro
-- Not clear if posts wait for you
+Okara is a reasonable choice for a small software company with a budget for ads and no marketing person.
 
-**[Pricing](https://okara.ai/pricing):**
-- Lite: $129/month, or $108 billed yearly
-- Pro: $249/month, or $208 billed yearly
+If your customers are local, or you reach them by email, you'd pay for channels that don't help you. Look at Blaze for local social media, or Claritia for email.
 
-## 3 Tools That Keep You to It
+**Where Okara shines:**
+- **It gives you a direction**: You start with a strategy based on your own website and competitors, which the planning boards below can't offer.
+- **It includes ads**: No other tool in this guide says it sets them up for you.
+- **A cheap first look**: For $1, you can read the strategy and decide if it makes sense.
+
+**What could be improved:**
+- **Approval isn't explained**: You need to know this before the agents start posting.
+- **LinkedIn and Facebook need Pro**: Lite covers X, search and ads.
+- **It's the most expensive way to start**: Billed monthly, Lite is $30 more than Averi's Solo plan and more than twice Claritia's Growth.
+
+#### Okara pricing
+
+There are two [plans](https://okara.ai/pricing) you can buy online, and a custom one for larger companies:
+
+- **Lite**: $129/month, or $108 billed yearly. Strategy, search work, X posts and ads.
+- **Pro**: $249/month, or $208 billed yearly. Adds articles, Reddit replies, and LinkedIn and Facebook posts.
+
+## 3 tools that help you keep to the plan
 
 ### 5. ClickUp
 
 [![ClickUp's homepage](/assets/blog/tools/clickup.webp)](https://clickup.com/)
 
-**Best for:** plans where everything depends on something else
+- **Best for:** campaigns where one late task holds up several others
+- **Pricing:** Free plan; Core $12 a person each month, or $9 billed yearly
+- **What stands out:** Gantt charts and goals at a low price
 
-[ClickUp](https://clickup.com/) is a work app with tasks, boards, calendars and Gantt charts. The Gantt chart is the reason to be here. The photographer moves from Wednesday to Friday. The page needs the photos and the email needs the page. On a list, one thing is late. On the chart you can see all three slide, while there's still time to use last year's picture.
+[ClickUp](https://clickup.com/) is a work app with tasks, boards, calendars and Gantt charts. For planning, the Gantt chart is the most useful part. It shows tasks as bars on a timeline, with the links between them.
 
-It arrives empty and it can do almost anything, which is a dangerous combination. We'd give it tasks, names and dates, run one campaign, and leave everything else in the menu alone.
+Suppose the photographer moves from Wednesday to Friday. The web page needs the photos, and the email needs the page. In a list, you'd see one late task. In the chart, you can see that all three will be late, while there's still time to use last year's picture instead.
 
-**What it does with the goal:** tracks it. You write everything.
+ClickUp starts empty, and there's a lot you could set up. It's better to begin with tasks, names and dates for a single campaign, and add goals or automations later. You'll write the plan and all the content yourself.
 
-**Pros:**
-- Goals and Gantt charts from $9 a person
-- Free plan with unlimited people
-- Cheap for four
+#### ClickUp pros and cons
 
-**Cons:**
-- It won't write the plan
-- Goals aren't on the free plan
-- You can lose a week to setting it up
+It's a very good choice if you already know what needs to be done, and need to see how the pieces depend on each other.
 
-**[Pricing](https://clickup.com/pricing) (per person):**
-- Free Forever: $0
-- Core: $12/month, or $9 billed yearly
+If you don't have a plan yet, it won't give you one, so start with one of the four tools above. If your list is short and nothing depends on anything else, Trello is easier.
+
+**Where ClickUp shines:**
+- **You see delays early**: The timeline shows which later tasks are affected, so you can react before the deadline.
+- **Good value for four**: Core costs $36 a month in total, where Asana Advanced is almost $100.
+- **A real free plan**: Everyone can join and use tasks and calendars at no cost.
+
+**What could be improved:**
+- **The free plan has no goals**: You need Core to track your number next to the tasks.
+- **Setup can take over**: It's easy to spend days arranging the tool when you should be working on the campaign.
+- **No approval step mentioned**: You'd have to agree on your own way of signing things off.
+
+#### ClickUp pricing
+
+Its [plans](https://clickup.com/pricing) are charged for each member of the team:
+
+- **Free Forever**: $0. Unlimited tasks and people, boards and calendars.
+- **Core**: $12/month, or $9 billed yearly. Gantt charts, goals and unlimited storage.
+- **Business**: $25/month, or $17 billed yearly. Timesheets and advanced dashboards.
 
 ### 6. Asana
 
 [![Asana's homepage](/assets/blog/tools/asana.webp)](https://asana.com/)
 
-**Best for:** managers with five campaigns and one pair of eyes
+- **Best for:** managers who follow several campaigns at the same time
+- **Pricing:** Starter $10.99 and Advanced $24.99 a person each month, billed yearly
+- **What stands out:** a portfolio shows how every campaign is doing on one page
 
-[Asana](https://asana.com/) is a project and task manager. Its best trick for marketing is the portfolio, a single page that shows every campaign and how it's going. You find the one that's late without asking five people "how's it going?" and getting "good!" five times.
+[Asana](https://asana.com/) is a project and task manager. Each campaign is a project with tasks, owners and dates, and you can look at it as a list, a board or a calendar. On the Advanced plan, a portfolio collects all your projects on one page and shows which are on track.
 
-Portfolios, goals and approvals are all on Advanced, at $24.99 a person. That's more than twice Starter. With one campaign at a time you've nothing to put in a portfolio, so take Starter and write the number at the top of the project in capital letters.
+If you're responsible for five campaigns, that saves a lot of asking around. You can see which one is late and open it to find out why. Advanced also has goals, approvals and time tracking.
 
-**What it does with the goal:** tracks it, on Advanced. You write everything.
+Starter is less than half the price and has timelines, forms and unlimited automations. For a single campaign, that's plenty. You have nothing to compare in a portfolio, and you can write the goal at the top of the project.
 
-**Pros:**
-- All your campaigns on one page
-- Approvals on Advanced
-- Guests are free from Starter
+As with ClickUp and Trello, the plan and the content are up to you. Nothing on the pricing page mentions publishing.
 
-**Cons:**
-- Goals need the $24.99 plan
-- Free for two people only
-- It won't write the plan
+#### Asana pros and cons
 
-**[Pricing](https://asana.com/pricing) (per person, billed yearly):**
-- Personal: free for 2 people
-- Starter: $10.99/month
-- Advanced: $24.99/month
+Asana Advanced is worth the money if you run several campaigns with different owners and have to report on them.
+
+If you're a team of four with one campaign, it costs almost three times as much as ClickUp Core, and you wouldn't use what you're paying extra for.
+
+**Where Asana shines:**
+- **A clear overview**: You can check on every campaign without calling a meeting.
+- **Approvals are part of the plan**: On Advanced, "approved by" can be a task with a date, like any other.
+- **Outside help is free**: From Starter, designers and freelancers can join as guests.
+
+**What could be improved:**
+- **Goals and portfolios need Advanced**: The best planning features are on the $24.99 plan.
+- **The free plan stops at two people**: A team of four has to pay from the first day.
+
+#### Asana pricing
+
+The page shows [prices](https://asana.com/pricing) for each person, billed yearly:
+
+- **Personal**: free for 2 people. Unlimited tasks and projects.
+- **Starter**: $10.99/month. Timelines, forms and automations.
+- **Advanced**: $24.99/month. Portfolios, goals, approvals and proofing.
 
 ### 7. Trello
 
 [![Trello's homepage](/assets/blog/tools/trello.webp)](https://trello.com/)
 
-**Best for:** teams who've already been defeated by a bigger tool
+- **Best for:** teams that gave up on a more complicated tool
+- **Pricing:** Free for 10 people; Standard $6 and Premium $12.50 a person each month
+- **What stands out:** almost nobody needs training to use it
 
-[Trello](https://trello.com/) is a board with cards on it. You drag them from "To do" to "Done", and it feels good every time. Nobody needs training, and that matters more than any feature here, since a plan is only as good as the least interested person who's supposed to update it.
+[Trello](https://trello.com/) is a board with cards that you drag from one list to the next, such as "To do", "Doing" and "Done". Each card can have an owner, a due date, a checklist and files. Most people understand it within a few minutes.
 
-On Standard you can describe a goal and its AI makes you a starter board. It's a first list to argue with. You still write the emails.
+That's a bigger advantage than it sounds, because a plan is only useful if everyone updates it. The least enthusiastic person on the team is more likely to move a card than to fill in a form with eight fields.
 
-Dates are its weak spot. The board's calendar and timeline are on Premium, at $10 a person. ClickUp has both for $9.
+On Standard, you can describe a goal and let its AI create a starter board. It gives you a first list of tasks to change, and you still write the emails and posts yourself.
 
-**What it does with the goal:** makes a starter board, if you ask. The rest is yours.
+Dates are its weaker side. The board calendar and timeline are only on Premium, at $10 a person billed yearly. ClickUp has a calendar for free and a timeline for $9.
 
-**Pros:**
-- Nothing to learn
-- Free for up to 10 people
-- Names and due dates on every plan
+#### Trello pros and cons
 
-**Cons:**
-- Board calendar only on Premium
-- No AI on the free plan
-- No approval step that we saw
+It's the best choice for one campaign at a time, a short list of tasks, and a team that doesn't like software.
 
-**[Pricing](https://trello.com/pricing) (per person):**
-- Free: 10 people, 10 boards
-- Standard: $6/month, or $5 billed yearly
-- Premium: $12.50/month, or $10 billed yearly
+When tasks begin to depend on each other, or you run several campaigns, you'll outgrow it. ClickUp is the natural next step at a similar price.
 
-## Marketing Planning Software Compared
+**Where Trello shines:**
+- **Simple to use**: There's very little to set up, so you can have a plan on the board this afternoon.
+- **Generous free plan**: Up to 10 people and 10 boards is enough for many small teams.
+- **The lowest total here**: Four people on Standard pay $20 a month billed yearly.
 
-| Tool | Who writes the plan | Who writes the emails and posts | Four people, per month |
-|---|---|---|---|
-| Trello Standard | You, from a starter board | You | $20 |
-| ClickUp Core | You | You | $36 |
-| Claritia Growth | Claritia, and you edit | Claritia, and you edit | $47 |
-| Blaze Growth | Blaze | Blaze, posts only | $99 |
-| Asana Advanced | You | You | $99.96 |
-| Okara Lite | Okara | Its agents, on X | $108 |
-| Averi Team | Averi | Averi, mostly articles | $199 |
+**What could be improved:**
+- **Calendar views cost more**: You need Premium to see the board by date.
+- **No AI on the free plan**: The starter board from a goal begins with Standard.
+- **No approvals mentioned**: You could use a list called "Approved," but anyone can move a card there.
 
-These are yearly or 12-month prices, except Averi, which only shows a monthly one. Averi's Team plan covers "up to 3 teammates", so ask if that includes you. Okara doesn't say how many people can log in.
+#### Trello pricing
 
-For the race, it's between two of them. If one of the four volunteers likes writing, get Trello and save $27 a month. If all four go quiet when you ask who'll do the emails, that's what Claritia is for.
+It's priced per [user](https://trello.com/pricing), and the free plan is a good place to begin:
 
-## Turn the Goal Into a Number for This Week
+- **Free**: $0. Up to 10 people and 10 boards.
+- **Standard**: $6/month, or $5 billed yearly. Unlimited boards and AI features.
+- **Premium**: $12.50/month, or $10 billed yearly. Calendar, timeline and dashboard views.
 
-"180 runners by September 3" is a good goal and a terrible thing to look at on a Monday morning. Most people sign up in the last few days, so for a month you won't know if you're fine or in trouble. Work backward until you get something you can count every week.
+## Which marketing planning tool should you choose?
 
-The race committee looks at last year. About one in six people who opened the race page signed up. So:
+If the plan and the writing never get done, choose one of the first four:
+
+- You need emails, posts and a sign-up form: **Claritia**
+- You want articles that bring in search traffic: **Averi**
+- You mostly need social posts: **Blaze**
+- You sell software and want search, X and ads handled: **Okara**
+
+If the writing is fine and deadlines slip, choose one of the last three:
+
+- One late task delays the others: **ClickUp**
+- You're watching several campaigns: **Asana**
+- You have a short list and want to keep it simple: **Trello**
+
+If you mainly want to see what goes out on which day, that's a calendar, and we've compared [marketing calendar software](/blog/marketing-calendar-software) separately.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** by pasting in your goal, and see the plan and first drafts it comes back with.
+
+## How to turn a goal into a weekly number
+
+A goal like "180 runners by September 3" is clear, but it doesn't tell you on a Monday morning whether you're doing well. Work backward until you have something you can count each week.
+
+Here's an example. A town has a 10K race with 300 places. 120 of last year's runners have signed up again, so four volunteers need to find 180 more in six weeks. Last year, about one in six people who opened the race page signed up:
 
 - 180 runners × 6 = 1,080 visits to the page
-- One week goes on building the page, which leaves five
+- The first week goes into building the page, which leaves five
 - 1,080 ÷ 5 = 216 visits a week
 
-And that changes the plan before anyone's done a thing. They have 700 past runners on their email list, and somebody had said "we'll just email everyone". Even if all 700 clicked, which has never happened in the history of email, they'd be 380 visits short. So they need posters at the gym, the running club, and the headmaster. Better to find out in July.
+This already changes the plan. The team has 700 past runners on its email list, and even if every one of them clicked, they'd still be 380 visits short. So they also need posters, the local running club and social posts, and it's much better to know that in July than in late August.
 
-Then they pick the honest day. By Friday, August 20, three of the five weeks have gone, so there should be about 108 new runners. If there are 60, nobody has to have a feeling about it. There are two weeks left and they know what to do with them.
+Then they set the halfway check. By Friday, August 20, three of the five weeks have passed, so there should be about 108 new runners. If there are only 60, they have two weeks left to do something about it.
 
 :::board
 title: The first four tasks
@@ -279,9 +369,9 @@ Posters at the gym and the school | Bea | Aug 6 | +On track
 pop: flag | August 20 | 108 new runners by then
 :::
 
-## A One-Page Brief to Copy
+## A one-page marketing brief to copy
 
-Write this before you try any of the tools. It takes twenty minutes, and all seven work better with it.
+Fill this in before you try any of the tools. It takes about twenty minutes, and it will improve the results you get from an AI tool as well as the plan you make yourself.
 
 :::copy One-page marketing brief
 **The number:** [180 more runners]
@@ -298,43 +388,33 @@ Write this before you try any of the tools. It takes twenty minutes, and all sev
 
 **Who does what:** [Rosa, Lars and Imani, and Bea on Thursdays]
 
-**The honest day:** [August 20. We should have 108]
+**The halfway check:** [August 20. We should have 108]
 :::
 
-"What's stopping them" is the line people leave blank, and it's the best one. You can post pictures of the lovely flat course all summer. The person who's afraid of coming last needs to hear that someone comes last every year, and that they get the loudest cheer of the day. If you don't know what's stopping your customers, ask three of them.
+"What's stopping them" is the line most people leave blank, and it's often the most useful. Pictures of a flat course won't convince someone who's afraid of finishing last, but a post about how friendly the finish line is might. If you don't know what holds your customers back, ask three of them.
 
-## So Which One?
+If you can't finish the brief, wait before you buy software. It usually means the team doesn't agree on the goal yet, or doesn't know its customers well enough, and a conversation will help more than a tool.
 
-How did the brief go?
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your finished brief. You don't need a card.
 
-If you couldn't finish it, no software's going to help yet. You don't agree on the goal, or you don't know your customers well enough. Have that conversation first.
-
-If you finished it and then felt tired, because now somebody has to write it all, get one of the first four. Claritia for emails, posts and a form. Blaze for social only. Averi for articles. Okara for software.
-
-If the writing's fine and things just slip, get one of the last three. Trello if it's a short list, ClickUp if one thing holds up another, and Asana if you're watching several campaigns at once.
-
-If you mostly want to see what goes out on which day, that's a calendar, and we've compared [marketing calendar software](/blog/marketing-calendar-software) separately.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** by pasting in your brief, and see the plan and the first drafts it comes back with. You get 14 days and don't need a card.
-
-## FAQ
+## FAQs
 
 ### Can AI write a marketing plan?
 
-It can write a decent first one, if you give it a number, a deadline and the thing that's stopping people. It doesn't know about the school holidays. Check every date.
+Yes, it can write a decent first version if you give it a number, a deadline and what holds people back. Check every date yourself, because it won't know about local holidays or your team's vacations.
 
 ### Is there a free marketing planning tool?
 
-Trello is free for 10 people, and ClickUp's free plan doesn't limit people at all. Both do names and due dates, which is enough for a first campaign.
+Trello is free for up to 10 people, and ClickUp's free plan has no limit on people. Both let you give tasks an owner and a due date, which is enough for a first campaign.
 
 ### What's the difference between a marketing plan and a marketing calendar?
 
-The plan says what you want and how you'll know. The calendar says what goes out on Thursday. A full calendar with no plan behind it just means you're busy.
+A plan says what you want to achieve and how you'll know if it's working. A calendar shows what goes out on each day. You need the plan first, or the calendar only tells you that you're busy.
 
 ### How long should a marketing plan be?
 
-One page and a list of tasks. If people don't read it before the weekly meeting, it's too long.
+One page and a list of tasks is enough for most small teams. If it's longer than that, people are unlikely to read it again.
 
-### How often should you check it?
+### How often should you check your marketing plan?
 
-The tasks, ten minutes a week. The number, properly, once in the middle.
+Look at the tasks for ten minutes every week, and at the main number about halfway through. If the number is behind at that point, you still have time to change something.

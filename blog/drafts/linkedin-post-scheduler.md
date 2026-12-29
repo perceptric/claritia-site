@@ -6,358 +6,419 @@ kind: social
 date: 2027-01-22
 ---
 
-Your last LinkedIn post is from October. It did well, too. Eleven comments, one of them from somebody you'd love to work with. Then a client needed something, and now it's January.
+LinkedIn rewards people who post regularly, and that's the hard part. You publish something good, a few of the right people comment, and then client work takes over and you don't post again for three months.
 
-A LinkedIn post scheduler won't write that next post, but it does fix the other half of the problem. You sit down once, on a quiet morning, and the next two weeks are taken care of. Whatever happens on Tuesday, Tuesday's post goes out.
+A LinkedIn post scheduler helps by letting you write several posts in one quiet hour and spread them over the next few weeks. Nearly every social media tool says it supports LinkedIn, but what they mean by that varies a lot. Some can publish PDF carousels and others can't. Some bring comments into an inbox, and others leave you to go and look for them.
 
-Nearly every scheduler says it supports LinkedIn. What they mean by it varies a lot. One can publish the swipeable slides everybody makes, and another can't. One shows you the comments, and with another you're back on LinkedIn to look for them. So we went through eight of them for LinkedIn only and skipped the rest of the brochure. We read the companies' own pages on December 22, 2026 (ours on December 29), and we didn't run hands-on tests. Claritia is ours. It's first for people whose posts usually have an event or an offer behind them, and if all you need is a queue of posts, number 2 is free.
+This guide compares eight tools on LinkedIn features only, and works out what each costs for one personal profile and one company page. If you want the short answer, Buffer's free plan is enough for most people. If LinkedIn is where most of your clients come from, look at Taplio.
 
-## What Is a LinkedIn Post Scheduler?
+## What is a LinkedIn post scheduler?
 
-A LinkedIn post scheduler is a tool where you write posts ahead of time and pick when they go live, on your own profile, your company page or both. Most of them now do a bit more than that:
+It's a tool where you write LinkedIn posts ahead of time and choose when they go live, on your own profile, a company page or both. Most of them also give you a calendar, simple results for each post, and some AI help with writing. Several can show comments, so you can reply without opening LinkedIn.
 
-- A calendar with everything you've got coming up
-- Comments from your posts, so you can answer without opening LinkedIn
-- Simple results for each post
-- AI help, for the days when nothing comes
+LinkedIn has a basic scheduler of its own. If you post once a week from one profile, open a new post and look for the option to choose a later time. That may be all you need.
 
-Before you go any further, open a new post on LinkedIn and look for a way to choose a later time. If you post once a week from one profile, LinkedIn's own window may be all the scheduler you need.
+## What to look for in a LinkedIn post scheduler
 
-## What Matters on LinkedIn (and Nowhere Else)
+- **Does it count your profile and page separately?** Most tools treat them as two accounts, and some charge for each one. Work out the price for both before you compare.
+- **Can it post PDF carousels?** The slides people swipe through on LinkedIn are a document you upload. If you make them, a tool that only accepts photos and video won't do.
+- **Can it add the first comment?** Many people put their link there so the post itself stays clean. If the tool can schedule that comment, you don't have to be online when the post goes out.
+- **Will you see replies?** A comment such as "do you do this in Leeds?" could be a new client. It's worth paying a little more to see it the same day.
 
-Most lists compare schedulers by how many networks they cover. You came here for one. These are the things that will annoy you if they're missing:
+You may not need all four. If you've never made a carousel, for example, don't pay more to have the option.
 
-- **Your profile and your page are two accounts.** They look like one to you. Your scheduler may count them as two and charge you that way.
-- **Carousels are PDFs.** Those slides people swipe through are a document you upload. A tool that only takes photos and video can't post them.
-- **The link goes in the first comment.** A lot of people like to keep links out of the post itself. If your tool can add that first comment for you, you don't have to be sitting there when it goes out.
-- **Somebody has to answer.** A comment like "do you do this in Leeds?" is a sales lead wearing a very thin disguise. You want to see it today.
+## The 8 best LinkedIn post schedulers in 2027
 
-You probably don't need all four. If you've never made a carousel and don't plan to, cross it off and don't pay for it.
+The last column is the monthly price for one person with a personal profile and a company page, posting about nine times a month between them.
 
-## The 8 Best LinkedIn Post Schedulers in 2027
+| Tool | Best for | PDF carousels | First comment | Replies | Price a month |
+|---|---|---|---|---|---|
+| [Claritia](#1-claritia) | Posts with an email and form behind them | Not listed | Not listed | Yes | $59 |
+| [Buffer](#2-buffer) | Most people starting out | Not listed | Paid plans | Yes | Free, or $12 |
+| [Taplio](#3-taplio) | People who find clients on LinkedIn | Yes, with a maker | Yes | Yes | From $39 |
+| [Typefully](#4-typefully) | Writers | Yes | Yes | Not listed | Free |
+| [Publer](#5-publer) | Carousels on a small budget | Yes | Paid plans | Not listed | Free, or set by a slider |
+| [SocialPilot](#6-socialpilot) | Teams with a manager who approves | Yes | Yes | Yes | $40 |
+| [Metricool](#7-metricool) | Monthly reports | PDFs, but it doesn't say where | Not listed | Yes | $25 |
+| [HeyOrca](#8-heyorca) | Posts that several people work on | Not listed | Yes | $39 extra on Basic | Free, or $59 |
 
-### Quick match
-
-| How you use LinkedIn | Start with |
-|---|---|
-| Every post has an email or a sign-up behind it | [Claritia](#1-claritia) |
-| You post as yourself and like to answer people | [Buffer](#2-buffer) |
-| Most of your clients come from LinkedIn | [Taplio](#3-taplio) |
-| You write long posts and hate clutter | [Typefully](#4-typefully) |
-| You've got a folder full of slides | [Publer](#5-publer) |
-| Somebody signs off your posts | [SocialPilot](#6-socialpilot) |
-| Your boss asks for numbers every month | [Metricool](#7-metricool) |
-| Four people touch every post | [HeyOrca](#8-heyorca) |
-
-We'll use one person to compare prices. Freya is made up, but you may know someone like her: she runs a small recruitment firm that finds vets for animal clinics. She posts from her own profile on Tuesdays and from the company page on Thursdays. That's two accounts and around nine posts a month.
+"Not listed" means we couldn't find the feature on the company's website, so ask before you rely on it. Publer and SocialPilot mention first comments without saying they work on LinkedIn in particular. We read all of this on December 22, 2026, and Claritia's page on December 29.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small businesses whose LinkedIn posts are usually announcing something
+- **Best for:** small businesses whose LinkedIn posts usually promote something
+- **Pricing:** Free plan; paid plans from $59/month, or $47 on yearly billing
+- **What stands out:** a LinkedIn post, an email and a sign-up form drafted from one goal
 
-[Claritia](/) is an AI marketing platform that writes and schedules your posts, and the emails and forms that go with them. It's our own product.
+[Claritia](/) is an AI marketing platform that covers social posts, email and forms. It schedules to LinkedIn like the other tools here, but its main purpose is to run a whole campaign, with LinkedIn as one part.
 
-Say Freya is running a breakfast for clinic owners. Her post will reach the people who follow her. The clinics she worked with two years ago probably won't see it, so they need an email. And both groups need somewhere to say they're coming. She can type "20 clinic owners at our March breakfast" and Claritia drafts all three and puts them on one calendar. She reads them, changes the bits that don't sound like her, and approves them. Nothing goes out before that.
+Say you run a recruitment firm and you're hosting a breakfast for clinic owners. Your LinkedIn post will reach some of the people who follow you. Clients from two years ago probably won't see it, so they need an email, and everyone needs a place to say they're coming. You type "20 clinic owners at our March breakfast," and Claritia drafts all three on one calendar. You change what doesn't sound like you and approve it, and nothing is published before then.
 
-LinkedIn comments land in a [shared inbox](/platform/social), so anyone on the team can pick one up. Afterwards she can see whether the post or the email filled the room.
+Comments on your LinkedIn posts come into a [shared inbox](/platform/social), so a colleague can answer if you're busy. After the event, you can check whether the post or the email brought in more sign-ups.
 
-There are two gaps you should know about. Our plan page doesn't list PDF carousels or first comments. If you depend on either, go with Publer or SocialPilot. And if Freya only wanted her Tuesday post to go out on Tuesday, she'd be paying us for a lot of things she doesn't open.
+For LinkedIn on its own, there are two gaps. PDF carousels and first comments aren't listed on the plans page. If you use either one regularly, Publer or SocialPilot will suit you better.
 
-**Pros:**
-- The post, the email and the form come from one idea
-- Drafts follow the voice on your website
-- Your whole team can log in for the same price on a paid plan
+#### Claritia pros and cons
 
-**Cons:**
-- No carousels or first comments listed
-- Only LinkedIn, Instagram, X and Facebook
-- The Free plan has one social account, so Freya's two need Growth
+If you promote events, reports, offers or consultations on LinkedIn, Claritia takes care of the pieces that usually get forgotten, such as the form and the invitation email. The price includes your whole team.
 
-**[Pricing](/pricing):**
-- Free: $0, for one person with 1 social account and 500 emails
-- Growth: $59/month, or $47 billed yearly, 5 social accounts and 10,000 emails
-- Pro: $199/month, 15 social accounts
+If you only want one post to go out each Tuesday, it's more than you need. Buffer will do that for nothing.
 
-**Freya pays:** $59 a month
+**Where Claritia shines:**
+- **It's more than a post**: The form and email are ready at the same time, so interested readers have somewhere to go.
+- **It writes in your tone**: The AI agent learns from your website, and you can edit the notes it keeps if it gets something wrong.
+- **Any colleague can help**: Paid plans have unlimited teammates, where Buffer and SocialPilot charge more for extra people.
+
+**What could be improved:**
+- **No carousels or first comments listed**: These are two of the most used LinkedIn features.
+- **One social account on Free**: You can connect your profile or your page, but not both.
+- **High price for scheduling only**: Taplio does much more on LinkedIn itself for $39.
+
+#### Claritia pricing
+
+[Every plan](/pricing) includes social posts, email and forms:
+
+- **Free**: $0 for 1 person and 1 social account, with 500 emails and 100 AI credits a month.
+- **Growth**: $59/month, or $47 on yearly billing.  Up to 5 social accounts, 10,000 emails and 2,000 AI credits a month.
+- **Pro**: $199/month, or $159 on yearly billing. Up to 15 social accounts, 50,000 emails and 7,500 AI credits a month.
+- **Scale**: $499/month, or $399 on yearly billing. Up to 50 social accounts, 200,000 emails and 20,000 AI credits a month.
 
 ### 2. Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** pretty much anyone who's starting
+- **Best for:** people who post as themselves and like to answer comments
+- **Pricing:** Free for up to 3 accounts; $6 or $12 a month per account after that
+- **What stands out:** LinkedIn replies are included on the free plan
 
-[Buffer](https://buffer.com/) is a social media scheduler that's been pleasantly boring for years. You connect an account, write something and pick a time. There isn't much to learn, which matters when you're doing this between other jobs.
+[Buffer](https://buffer.com/) is a simple social media scheduler that works with both LinkedIn profiles and company pages. You connect an account, write a post and pick a time, and there's very little to learn.
 
-The free plan is the reason to start here. It covers three accounts, and each one can have ten posts waiting. Freya posts once a week on each of hers, so ten posts would take her into spring. She can also reply to LinkedIn comments from inside Buffer, on the free plan. Some of the paid tools below charge extra for that or don't list it at all.
+Its free plan covers three accounts with ten waiting posts on each. If you post once a week from your profile and once from your page, that's about ten weeks of content. You can also reply to LinkedIn comments from Buffer without paying, which some paid tools on this list charge extra for or don't list at all.
 
-She'd start paying on the day she wants a link in the first comment. That's $6 per account, and Buffer charges for every account you've connected, so hers would be $12.
+You'd start paying when you want to schedule a first comment. That needs Essentials at $6 an account, and Buffer charges for every connected account, so a profile and a page come to $12 a month.
 
-It has one odd gap. Buffer's deeper LinkedIn reports cover company pages and leave out personal profiles, and for most people the profile is where the good stuff happens. You'd check those numbers on LinkedIn.
+There's one gap to know about. The deeper LinkedIn reports cover company pages but leave out personal profiles. For many people the profile gets more attention than the page, so you'd have to check those numbers on LinkedIn.
 
-**Pros:**
-- A free plan you can stay on for a long time
-- Profiles and company pages
-- Replies to comments on every plan
+#### Buffer pros and cons
 
-**Cons:**
-- No document posts on its plan page
-- Reports skip personal profiles
-- A second person means the Team plan, at twice the price per account
+Start here unless you already know you need something specific. It's free for as long as you like, and it covers the basics of LinkedIn well.
 
-**[Pricing](https://buffer.com/pricing) (per account):**
-- Free: 3 accounts, 10 scheduled posts each
-- Essentials: $6/month
-- Team: $12/month, unlimited people
+If you make carousels, choose Publer instead, because document posts aren't on Buffer's plan page. If you want reports on a personal profile, HeyOrca lists them.
 
-**Freya pays:** nothing, or $12 a month once she wants first comments
+**Where Buffer shines:**
+- **You can stay on Free**: A profile, a page and one more network all fit.
+- **Comments in one place**: You don't have to open LinkedIn and get distracted by the feed.
+- **Low first step**: At $12 for a profile and a page, it costs less than half of Taplio's cheapest plan.
+
+**What could be improved:**
+- **Profile reports are missing**: You can only see detailed numbers for a company page.
+- **No PDF posts listed**: Slides are popular on LinkedIn, so this rules Buffer out for some people.
+- **A colleague doubles the price**: Team costs $12 an account, compared with $6 on Essentials.
+
+#### Buffer pricing
+
+These are the [prices for each account](https://buffer.com/pricing):
+
+- **Free**: $0, up to 3 accounts, with 10 scheduled posts on each.
+- **Essentials**: $6/month, or $5 on yearly billing, for 1 person. Adds first comments and longer history.
+- **Team**: $12/month, or $10 on yearly billing. Unlimited people and approvals.
 
 ### 3. Taplio
 
-**Best for:** consultants, recruiters and founders who live on LinkedIn
+- **Best for:** consultants, recruiters and founders who win clients on LinkedIn
+- **Pricing:** Starter $39/month; Growth $69/month; Pro $199/month; 7-day trial
+- **What stands out:** it's made only for LinkedIn
 
-[Taplio](https://taplio.com/pricing) is a LinkedIn tool and nothing else. The others have to think about Pinterest. Taplio gets to be fussy about the one network you care about, so it does polls, tags people and companies, formats your text, and has a carousel maker built in.
+[Taplio](https://taplio.com/pricing) works with LinkedIn and no other network. Because of that, it covers details that general schedulers skip, such as polls, tagging people and companies, text formatting and a built-in carousel maker. It can add the first comment for you, and you can send someone a preview link before a post goes out.
 
-It's also the one that helps when you're stuck. There's a library of more than five million popular posts to search through. Use it for the shape of a post, not the words, or you'll end up sounding like the other people who searched for the same thing.
+It also helps when you don't know what to write. There's a library of over 5 million popular posts you can search by topic. It's best used to see how good posts are structured, since copying the wording will make you sound like everyone else who searched for the same thing.
 
-Freya is a recruiter, so this is her natural habitat, and $39 a month is easy to justify if one placement comes out of it. AI writing doesn't start until the $69 plan, though. The $199 plan adds automated outreach, which sends messages on your behalf. You've received those messages. You know how you feel about them.
+Pay attention to what each plan includes. Starter has scheduling, analytics and the library, but AI writing is listed from the $69 Growth plan. The $199 Pro plan adds automated outreach, which contacts leads for you. Many people find those messages annoying to receive, so think carefully before you use it.
 
-**Pros:**
-- Made for LinkedIn from top to bottom
-- Carousels, polls, tagging and first comments
-- A preview link you can send to somebody before you post
+#### Taplio pros and cons
 
-**Cons:**
-- LinkedIn only, so your other accounts need another tool
-- AI writing from $69
-- The trial is 7 days, which is about two posts
+If one new client from LinkedIn is worth hundreds or thousands of dollars to you, $39 a month is easy to justify. You'll get more out of it than a general tool if you post several times a week.
 
-**Pricing:**
-- Starter: $39/month
-- Growth: $69/month, with AI writing
-- Pro: $199/month, with automated outreach
+If LinkedIn is only one of your networks, you'd need a second scheduler for the rest. Metricool covers LinkedIn and most of the other big networks for $25.
 
-**Freya pays:** from $39 a month. The page doesn't say what a second account adds.
+**Where Taplio shines:**
+- **Complete LinkedIn support**: Polls, carousels, tags and first comments are all there.
+- **A carousel maker**: You don't need separate design software to make slides.
+- **Help with ideas**: Searching past posts on your subject is a good way to get past a blank page.
+
+**What could be improved:**
+- **AI writing costs $30 more**: You need Growth for it, which takes the price to $69.
+- **A short trial**: Seven days is only enough to publish two or three posts.
+- **Unclear cost for a second account**: The page doesn't say what counts as one LinkedIn account or how much another costs.
+
+#### Taplio pricing
+
+Yearly billing takes 25% off these monthly prices:
+
+- **Starter**: $39/month. Scheduling, analytics and the post library.
+- **Growth**: $69/month. Adds AI writing, quicker replies and teamwork.
+- **Pro**: $199/month. Adds ten times the AI use, automated outreach and priority support.
 
 ### 4. Typefully
 
 [![Typefully's homepage](/assets/blog/tools/typefully.webp)](https://typefully.com/)
 
-**Best for:** people who write, and care where the line breaks fall
+- **Best for:** people who enjoy writing and want a clean place to do it
+- **Pricing:** Free plan with 10 posts a month; paid plans are billed yearly
+- **What stands out:** an exact preview of your post as you write it
 
-[Typefully](https://typefully.com/) is a writing tool that happens to schedule. You get a clean page and an exact preview, so you'll notice that your lovely opening paragraph is seven lines long on a phone before everyone else does.
+[Typefully](https://typefully.com/) is a writing tool that also schedules. The editor is very simple, and the preview shows how your post will look on LinkedIn. That helps you notice when your opening paragraph is too long before your readers do.
 
-One draft can go to X, Threads, Bluesky and Mastodon as well. If you think out loud in public for a living, that's a real time saver. It lists PDF carousels and first comments for LinkedIn, too, and marks them as premium, so check which plan has them.
+You can send the same draft to X, Threads, Bluesky and Mastodon. If you share similar thoughts on several of those, it saves a good deal of copying and pasting. For LinkedIn, it lists PDF carousels and first comments, both marked as premium, so check which plan has them.
 
-What we can't tell you is the price. The paid plans didn't load when we read the page. The free one gives you ten posts a month from one set of accounts, and Freya writes nine. If her page and her profile both fit in that set, she may never find out what the paid plans cost.
+The free plan gives you ten posts a month from one set of accounts. That's enough for two posts a week, with one or two to spare. We couldn't see the prices of the paid plans when we read the page, so you'll have to look at the site for those.
 
-**Pros:**
-- The nicest place on this list to write
-- Carousels and first comments on LinkedIn
-- Connects to AI tools, even on the free plan
+#### Typefully pros and cons
 
-**Cons:**
-- Detailed results are for X
-- No inbox listed for LinkedIn
-- No Instagram or Facebook
+Typefully is a good match for writers, consultants and founders who care about how a post reads. If your profile and page both fit into one set of accounts, you may never need to pay.
 
-**[Pricing](https://typefully.com/pricing):**
-- Free: 10 posts a month, 1 person
-- Creator and Business: billed yearly, see the page
+It's less helpful after a post goes out. We found no LinkedIn inbox, and the detailed analytics are for X. Buffer or Metricool would be better if replies and results matter to you.
 
-**Freya pays:** nothing, if both her accounts fit
+**Where Typefully shines:**
+- **Comfortable to write in**: There's little on the screen apart from your words and the preview.
+- **One draft for several networks**: You can publish to four other text-based networks as well.
+- **AI connections on Free**: You can link tools such as Claude through its API or MCP without upgrading.
+
+**What could be improved:**
+- **LinkedIn results are thin**: The analytics on the page focus on X.
+- **Replies aren't covered**: You'll answer comments on LinkedIn itself.
+- **No Instagram or Facebook**: You'd need another tool for either one.
+
+#### Typefully pricing
+
+The [paid plans](https://typefully.com/pricing) are only sold by the year:
+
+- **Free**: $0, with 10 posts a month from 1 set of accounts.
+- **Creator**: 1,000 posts a month and AI writing for 1 person.
+- **Business**: up to 50 sets of accounts, unlimited people, comments and team roles.
 
 ### 5. Publer
 
 [![Publer's homepage](/assets/blog/tools/publer.webp)](https://publer.com/)
 
-**Best for:** anyone with old slide decks and a small budget
+- **Best for:** people who make carousels and want to spend as little as possible
+- **Pricing:** Free plan; Professional from $5/month; Business from $10/month, going up with each account
+- **What stands out:** PDF carousels for profiles and pages at a low price
 
-[Publer](https://publer.com/) is a low-cost scheduler for a long list of networks. What we like is that its plan page tells you what works on each one. Lots of tools say "LinkedIn: yes" and let you find out the rest after you've paid. Publer says profiles, pages and PDF carousels, and on paid plans a follow-up comment too.
+[Publer](https://publer.com/) is a low-cost scheduler for 13 networks. Its plan page is clearer than most about LinkedIn. It names personal profiles, company pages and PDF carousels, and says that paid plans can add a follow-up comment.
 
-If you've ever given a talk, you own a carousel. Take the six slides people photographed, export them as a PDF, make the text bigger than feels reasonable and schedule it.
+If you've ever given a talk, you probably have material for a carousel already. Pick the six slides that got the most questions, make the text larger, export them as a PDF and schedule it. Publer can also bring older posts back later, which works well for advice that doesn't change.
 
-The free plan is the same size as Buffer's, with three accounts and ten posts waiting on each. So choose by habit. If you make slides, Publer. If you'd rather answer comments in the same place, Buffer, because Publer doesn't list an inbox.
+The free plan is the same size as Buffer's, with three accounts and ten waiting posts on each. The choice between the two is fairly simple. Publer has carousels, and Buffer has comment replies.
 
-**Pros:**
-- Clear about what it can post to LinkedIn
-- Free plan with 3 accounts
-- Can bring old posts back around
+#### Publer pros and cons
 
-**Cons:**
-- No inbox listed
-- Results need the Business plan
-- You have to move a slider to see your own price
+Go with Publer if slides are a regular part of what you post and you don't mind answering comments on LinkedIn. It does that job for far less than Taplio or SocialPilot.
 
-**[Pricing](https://publer.com/plans) (first account):**
-- Free: 3 accounts
-- Professional: from $5/month
-- Business: from $10/month
+If quick replies are important to you, the lack of an inbox will be frustrating. SocialPilot has both, though it starts at $40 a month.
 
-**Freya pays:** nothing, or whatever the slider says for two accounts
+**Where Publer shines:**
+- **Clear about formats**: You can check what works on LinkedIn before you sign up.
+- **A useful free plan**: Your profile, your page and one more account fit without paying.
+- **Reposting**: A good post can be scheduled again for people who missed it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn your next piece of news into a post, an email and a sign-up form.
+**What could be improved:**
+- **No inbox listed**: You won't be told about new comments in the tool.
+- **Results cost more**: Analytics start on the Business plan.
+- **You have to work out your price**: It depends on accounts and people, and the page's slider is the only place to see it.
+
+#### Publer pricing
+
+The [plans](https://publer.com/plans) start at these prices for a single account:
+
+- **Free**: $0, up to 3 accounts and 10 scheduled posts on each.
+- **Professional**: from $5/month, or $4 on yearly billing. Unlimited scheduling and follow-up comments.
+- **Business**: from $10/month, or $8 on yearly billing. Analytics, reports and unlimited AI.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn your next announcement into a LinkedIn post, an email and a sign-up form.
 
 ### 6. SocialPilot
 
 [![SocialPilot's homepage](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-**Best for:** teams where one person writes and another says yes
+- **Best for:** teams where one person writes and another approves
+- **Pricing:** Business $40/month; Agency $80/month; Agency Plus $200/month; 14-day trial
+- **What stands out:** documents, first comments, replies and approvals on the cheapest plan
 
-[SocialPilot](https://www.socialpilot.co/) is a scheduler with an inbox and approvals, and the cheapest plan has the whole LinkedIn list: documents, first comments, replies, and a step where a manager checks the post. Publer has the slides without the inbox. Buffer has the inbox without the slides. If you want both, it's this one.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler for small teams and agencies, and it covers the whole LinkedIn checklist from its first plan. You can post documents, schedule a first comment, answer comments from the inbox, and have a manager check each post before it goes out.
 
-You do pay for room you may not need. $40 gets you ten accounts, and Freya has two. It starts to look sensible for a company with a main page, a jobs page, two founders who post, and an Instagram account that somebody's niece set up.
+No other general tool here has all of that at $40. Publer has the carousels but no inbox. Buffer has the comments but doesn't list carousels, and its approvals need the Team plan.
 
-**Pros:**
-- PDFs, first comments and an inbox on the first plan
-- Approvals included
-- 14-day trial without a card
+You do pay for more room than one person needs. The Business plan includes ten accounts and two people. That's a good fit for a company with a main page, a page for jobs, two directors who post, and an Instagram account. For a single profile, you'd use a small part of it.
 
-**Cons:**
-- $40 is the minimum, even for one profile
-- Two people on the first plan
-- Only keeps three months of results there
+#### SocialPilot pros and cons
 
-**[Pricing](https://www.socialpilot.co/pricing):**
-- Business: $40/month, 10 accounts, 2 people
-- Agency: $80/month, 20 accounts, 5 people
+SocialPilot is the one to try first if you have a small marketing team and LinkedIn is a serious channel for you. Ten accounts for $40 also compares well with Buffer's Team plan, which would be $120 for the same number.
 
-**Freya pays:** $40 a month
+If you're on your own, the price is harder to defend. Buffer's free plan and a few minutes on LinkedIn each day would cover most of the same ground.
+
+**Where SocialPilot shines:**
+- **Nothing important is held back**: The inbox, approvals and documents are all on Business.
+- **Good value for many accounts**: Each of the ten works out at $4 a month.
+- **An easy trial**: SocialPilot's 14-day trial starts without a card, so you can test a carousel first.
+
+**What could be improved:**
+- **No small plan**: $40 is the minimum, even for one profile.
+- **Two people on Business**: You need Agency at $80 to go further.
+- **Three months of data**: That's short if you'd like to compare this year with last year.
+
+#### SocialPilot pricing
+
+These are [monthly prices](https://www.socialpilot.co/pricing), with no contract:
+
+- **Business**: $40/month for 10 accounts and 2 people, with manager approval.
+- **Agency**: $80/month for 20 accounts and 5 people, with client approval and white label reports.
+- **Agency Plus**: $200/month for 50 accounts and unlimited people.
 
 ### 7. Metricool
 
 [![Metricool's homepage](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-**Best for:** whoever has to explain the numbers on the first of the month
+- **Best for:** people who report on LinkedIn results every month
+- **Pricing:** Starter $25/month; Advanced from $67/month; the free plan doesn't include LinkedIn
+- **What stands out:** reports you can export as a PDF or slides
 
-[Metricool](https://metricool.com/) is a scheduling tool with very good analytics. On a paid plan it holds on to your LinkedIn history and turns a month into a PDF or a set of slides, so you're not taking screenshots at 4:45.
+[Metricool](https://metricool.com/) is a scheduling tool with detailed analytics. On a paid plan it keeps your LinkedIn history and turns a month's results into a PDF or PowerPoint file, so you don't have to collect screenshots.
 
-That history is more useful than it sounds. One month tells you nothing much. Put six next to each other and you'll see that every post about, say, night shifts got twice the comments, and now you know what to write in April.
+Having the history is useful for your own planning too. One month of numbers doesn't tell you much, but six months might show that one subject always gets twice as many comments. Then you know what to write about next.
 
-People get caught out by the free plan. It's a good one, but LinkedIn isn't on it. And Metricool counts brands, with one LinkedIn account in each, so Freya's profile and page would take two of the five brands she gets on Starter. She'd still have three left.
+The pricing works by brand, and each brand holds one LinkedIn account. A personal profile and a company page therefore take up two brands. Starter includes five for $25, so there's room for both, but it's something to know if you manage several people's profiles. LinkedIn comments come into the inbox as well.
 
-**Pros:**
-- Reports you can hand to somebody as they are
-- LinkedIn comments in the inbox
-- Room for five brands on the first paid plan
+#### Metricool pros and cons
 
-**Cons:**
-- No LinkedIn on the free plan
-- Approvals start at $67
-- X costs $10 extra
+Metricool is worth paying for when someone expects a report from you, such as a manager, a board or a client. It's also a good price if you post to other networks and want all the numbers together.
 
-**[Pricing](https://metricool.com/pricing/):**
-- Free: 1 brand, without LinkedIn
-- Starter: $25/month, 5 brands
-- Advanced: $67/month, 15 brands, approvals
+If you don't need reports, you'd get by with Buffer for less. Metricool's page mentions PDFs but doesn't say whether that means LinkedIn carousels, so ask if you make those.
 
-**Freya pays:** $25 a month
+**Where Metricool shines:**
+- **Ready-made reports**: You can export one and send it without any editing.
+- **Room for several profiles**: Five brands on the first paid plan covers a small company's page and its directors.
+- **Replies are included**: You can answer LinkedIn comments from the same tool.
+
+**What could be improved:**
+- **The free plan skips LinkedIn**: You can't try LinkedIn features without paying.
+- **Approvals cost $67**: SocialPilot includes them at $40.
+- **X is an extra $10 a month**: You pay that for each X account you connect.
+
+#### Metricool pricing
+
+The price [depends on how many brands you add](https://metricool.com/pricing/):
+
+- **Free**: $0 for 1 brand, without LinkedIn or X.
+- **Starter**: $25/month, or $20 on yearly billing. 5 brands, LinkedIn and exported reports.
+- **Advanced**: $67/month, or $53 on yearly billing. 15 brands, approvals and team roles.
 
 ### 8. HeyOrca
 
 [![HeyOrca's homepage](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-**Best for:** teams where a post passes through several pairs of hands
+- **Best for:** teams where several people work on the same post
+- **Pricing:** Free plan; Basic $59/month; Pro $149/month; Agency is custom
+- **What stands out:** unlimited people and approvals on every paid plan
 
-[HeyOrca](https://www.heyorca.com/) is a shared social media calendar for planning and approving posts. Paid plans have unlimited people and unlimited approvals. So the founder, the designer and the person who actually writes the thing can all look at the same version, and nobody has to search a chat thread for "final_v3".
+[HeyOrca](https://www.heyorca.com/) is a shared calendar for planning, reviewing and approving social posts. A founder, a designer and a writer can all look at the same draft, leave comments and approve it, so nobody has to ask which version is the latest.
 
-It also reports on LinkedIn profiles and company pages separately. If your founder's profile does better than the company page (it usually feels that way), you'll be able to see by how much.
+It supports first comments on LinkedIn, and it reports on personal profiles and company pages separately. That's helpful if you want to know whether a founder's posts do better than the company's, which Buffer's reports can't tell you.
 
-On Basic, the inbox is $39 more and reports are $79 more, so the $59 plan turns into $177 if you want everything. For one person that's silly. For one person, though, there's a free plan with two accounts and fifteen posts a month, and Freya fits inside it with six posts to spare.
+On the Basic plan, the inbox costs $39 more a month and reports cost $79 more. Adding both takes the price from $59 to $177, which is more than the $149 Pro plan that already includes them. If you need both, go straight to Pro.
 
-**Pros:**
-- Unlimited people and approvals on paid plans
-- First comments on LinkedIn
-- A free plan that fits one profile and one page
+#### HeyOrca pros and cons
 
-**Cons:**
-- Inbox and reports are extra on Basic
-- No X
-- Expensive if you work alone
+HeyOrca makes most sense for a company or agency where posts need input from several people. Since you pay per brand, a team of eight costs the same as a team of two.
 
-**[Pricing](https://www.heyorca.com/pricing) (per brand):**
-- Free: 2 accounts, 15 posts a month
-- Basic: $59/month, 10 accounts
-- Pro: $149/month, inbox and reports included
+If you work alone, the paid plans aren't for you, but the free one might be. It has two accounts and 15 posts a month, which is enough for a profile and a page. SocialPilot is the cheaper option for a team of two.
 
-**Freya pays:** nothing, or $59 a month with a team
+**Where HeyOrca shines:**
+- **Easy group reviews**: Feedback sits next to the post, not in a long email chain.
+- **Separate profile reports**: You can compare a person's account with the company page.
+- **The free plan suits LinkedIn**: One profile and one page use both of its accounts.
 
-## LinkedIn Post Schedulers Comparison
+**What could be improved:**
+- **Add-ons on Basic**: The inbox and reports aren't included in the $59.
+- **X isn't on the network list**: You'd need another tool if you post there too.
+- **Carousels aren't mentioned**: We didn't find PDF posts for LinkedIn on its site.
 
-Same person in every row: one profile, one company page, about nine posts a month. "Not listed" means we didn't find it on the company's page, so ask them or try it.
+#### HeyOrca pricing
 
-| Tool | PDF carousels | First comment | Reply to comments | Freya's bill |
-|---|---|---|---|---|
-| [Claritia](/pricing) | Not listed | Not listed | Yes | $59 |
-| Buffer | Not listed | Paid plans | Yes | Free, or $12 |
-| Taplio | Yes, with a maker | Yes | Yes | From $39 |
-| Typefully | Yes | Yes | Not listed | Free |
-| Publer | Yes | Paid plans | Not listed | Free, or see its slider |
-| SocialPilot | Yes | Yes | Yes | $40 |
-| Metricool | PDFs, but it doesn't say where | Not listed | Yes | $25 |
-| HeyOrca | Not listed | Yes | $39 extra on Basic | Free, or $59 |
+Each brand has its own workspace, and [prices](https://www.heyorca.com/pricing) are for one:
 
-Publer and SocialPilot list first comments without saying they work on LinkedIn in particular. If that's the reason you're choosing one, schedule a single post and go look underneath it.
+- **Free**: $0. 1 person, 2 accounts and 15 posts a month.
+- **Basic**: $59/month. 10 accounts, unlimited people and unlimited approvals.
+- **Pro**: $149/month. Adds the inbox, reports and listening.
+- **Agency**: custom pricing, with training and an account manager.
 
-## What to Schedule First
+## Which LinkedIn post scheduler should you choose?
 
-People get the tool, open the calendar and close it again, because the calendar is empty. So start with something small and true. Here's one Freya could write in five minutes:
+- Your posts promote events or offers that need an email and a form: **Claritia**
+- You post as yourself and want to start for free: **Buffer**
+- Most of your clients come from LinkedIn: **Taplio**
+- You care about the writing and don't need an inbox: **Typefully**
+- You make carousels and have a small budget: **Publer**
+- A manager signs off your posts: **SocialPilot**
+- You have to report results every month: **Metricool**
+- Three or more people work on each post: **HeyOrca**
+
+If you're still unsure, use Buffer's free plan for a month. You'll find out how often you really post, and whether you miss carousels or reports. If LinkedIn is only part of your plan, read our [small business guide to social media](/blog/social-media-marketing-for-small-business), or compare a few [Buffer alternatives](/blog/best-buffer-alternatives).
+
+## What to schedule first
+
+An empty calendar puts a lot of people off, so begin with something small from your own work. Here's an example from a recruiter who finds vets for animal clinics:
 
 :::post linkedin
-from: Freya, who finds vets for clinics
+from: A recruiter who works with animal clinics
 when: Tuesday at 8:30
-I asked a vet last week what would make her stay at a clinic. I was ready for "money".
+I asked a vet last week what would make her stay at a clinic. I expected her to say money.
 She said a rota that's right two weeks in advance.
-If you run a clinic, that one's free.
+If you run a clinic, that's one thing you can fix this month.
 :::
 
-It comes from a real conversation, somebody can use it, and it doesn't ask for anything. You've had three conversations like that this month. Write them down before you forget who said what.
+It comes from a real conversation, it's useful to the people she wants to reach, and it doesn't ask for anything. You've probably had a few conversations like that this month, so write them down while you remember them.
 
-Post an invitation now and then as well, when you have something to invite people to. Say how many places there are, when it is, and what happens after they sign up. If you need the form to go with it, we've collected some [short ones that work](/blog/lead-capture-form-examples).
+It's fine to post an invitation now and then too. Say when it is, how many places there are and what happens after someone signs up. If you need a form for it, these [short lead capture form examples](/blog/lead-capture-form-examples) are a good place to start.
 
-## How to Test One in a Week
+## How to test a LinkedIn scheduler in a week
 
-You can learn most of this in one trial, with real posts:
+You can check the important things with a few real posts:
 
-1. **Connect your profile and your page.** Watch whether the counter goes up by one or two.
-2. **Upload a three-page PDF,** if you make carousels. Then look at it on your phone.
-3. **Tag a company.** It should turn into a link. Sometimes it's just a word in bold hope.
-4. **Schedule a first comment,** and check that it showed up.
-5. **Ask a friend to comment.** Time how long it takes until your tool tells you.
+1. **Connect your profile and your page.** See whether the tool counts one account or two.
+2. **Upload a three-page PDF** if you make carousels, then look at it on your phone.
+3. **Tag a company.** It should become a link once the post is live.
+4. **Schedule a first comment** and check that it appeared.
+5. **Ask a friend to comment.** Note how long it takes before the tool shows you.
 
-The last one is the one to be strict about. You can live without tagging. You can't do much with a question you find on Friday that was asked on Monday.
+The last test matters most. You can manage without tags, but a question from a possible client shouldn't sit there for days.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and see how it handles a real event from your calendar.
 
-Start with Buffer's free plan. We make one of the other tools on this list and we'd still tell most people that. If you make slides, use Publer. If LinkedIn pays your mortgage, give Taplio its seven days. Teams should look at SocialPilot first and HeyOrca second.
-
-Come to us when the post is part of something bigger, and you're tired of writing the same news three times. For everything outside LinkedIn, our [small business guide to social media](/blog/social-media-marketing-for-small-business) is a good next read, and so is our list of [Buffer alternatives](/blog/best-buffer-alternatives).
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed. Bring one real event and see what it drafts.
-
-## FAQ
+## LinkedIn post scheduler FAQs
 
 ### What is the best LinkedIn post scheduler?
 
-For most people posting as themselves, Buffer. It's free for three accounts and shows you the comments. If LinkedIn is your main source of clients, Taplio goes further, from $39 a month.
+Buffer, for most people who post from their own profile. It's free for three accounts and shows you the comments. If LinkedIn is your main source of clients, Taplio does more, from $39 a month.
 
 ### Is there a free LinkedIn post scheduler?
 
-Yes, five on this list: Buffer, Typefully, Publer, HeyOrca and Claritia, though ours covers only one social account. Metricool has a free plan too, but you can't connect LinkedIn on it.
+Yes. Buffer, Typefully, Publer, HeyOrca and Claritia all have free plans that work with LinkedIn, although Claritia's covers only one social account. Metricool has a free plan too, but it leaves LinkedIn out.
 
 ### Can you schedule posts to a personal LinkedIn profile?
 
-Yes. Buffer and Publer both say they post to profiles and company pages. With the others, connect your own profile on day one of the trial and see.
+Yes. Buffer and Publer both say they post to profiles as well as company pages. With other tools, connect your profile on the first day of the trial to make sure.
 
 ### Can you schedule a LinkedIn carousel?
 
-You can if the tool accepts PDFs. Publer, SocialPilot and Typefully all name LinkedIn documents, and Taplio has a carousel maker.
+Yes, if the tool accepts PDF files. Publer, SocialPilot and Typefully all name LinkedIn documents, and Taplio has its own carousel maker.
 
 ### When is the best time to post on LinkedIn?
 
-When your readers are at a desk, so a weekday is a sensible start. Keep one time for a month, then try another and compare the comments. Freya's vets are in surgery at 10. Yours might not be.
+A weekday when your readers are likely to be at a desk is a sensible start. Keep to one time for a month, then try another and compare the comments you get.
 
 ### Do scheduled posts get less reach on LinkedIn?
 
-We couldn't find a source that settles it. If it worries you, post four by hand and four with a tool, on similar topics, and look at the difference yourself.
+We couldn't find a source that settles it. If you're worried, publish four posts by hand and four with a tool, on similar subjects, and compare them.

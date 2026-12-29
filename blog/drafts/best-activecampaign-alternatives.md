@@ -6,308 +6,387 @@ kind: workflow
 date: 2027-02-03
 ---
 
-It's seven in the morning, and someone is standing outside a climbing gym with her shoes in her hand. The welcome email said it opens at seven. The gym changed its hours on Monday. Everyone who works there knows, but the email lives in ActiveCampaign, and the one person with a login is on a plane.
+ActiveCampaign is one of the strongest automation tools a small business can buy. It's also built so that, on the two cheaper plans, only one person can log in. If that person is on holiday when your opening hours change, the welcome email keeps sending the old ones until they're back.
 
-We made that gym up. The one login is real, though. ActiveCampaign's two cheaper plans come with a single user each, and at 5,000 contacts the first plan with three users costs $205 a month. So the automations end up belonging to one person, and everyone else has to ask.
+For many teams that's the point where they start looking around. At 5,000 contacts, the first ActiveCampaign plan with more than one user costs $205 a month, and plenty of tools let a whole team in for a quarter of that. What you give up is depth, so the useful question is how much of ActiveCampaign you really use.
 
-If that's roughly where you are, this list is for you. We picked 8 tools and gave each of them our climbing gym: 5,000 members and past visitors, about four emails a month to everyone, and three people who should be able to log in. All prices come from the companies' own pages, read on December 22, 2026. One of the eight, Claritia, is ours. It's first because it's made for small teams who share the work, and we'll be clear about what it doesn't do.
+This guide compares eight alternatives on their automations, their logins and their price. To keep the prices fair, we worked out the bill for the same small business each time: 5,000 contacts, about four emails a month to everyone, and three people who need access.
 
-## What Is an ActiveCampaign Alternative?
+## What is an ActiveCampaign alternative?
 
-It's a tool that sends your newsletters and runs your automations, which are the emails that go out by themselves when something happens. Someone buys a day pass and gets a welcome. They don't come back for a month and get a nudge.
+It's a tool that can send your newsletters and also run your automations, meaning the emails that go out by themselves when something happens. A new customer gets a welcome, for example, and someone who hasn't visited for a month gets a reminder.
 
-ActiveCampaign is very good at this, and it can go further than most of the tools below. It has long branches, predicted send times and different content for different readers. A fair question before you leave is how much of that you've used since summer.
+Most of the tools below cover that everyday work: newsletters to all or part of your list, automations with waits and conditions, and sign-up forms, usually with landing pages. Fewer of them match ActiveCampaign's advanced features, such as predicted send times and emails that show different content to different readers.
 
-The tools here cover the everyday part:
+## Why do people leave ActiveCampaign?
 
-- Newsletters to your whole list or a piece of it
-- Automations with waits and conditions
-- Sign-up forms, and usually landing pages
-- More than one person in the account, in most cases
+- **Only one person can log in.** Starter and Plus come with one user, and Pro comes with three. [The pricing page](https://www.activecampaign.com/pricing) doesn't say what an extra user costs, so ask their team first. A reasonable answer could save you the move.
+- **The feature you want is often on the next plan.** AI writing and landing pages start on Plus, while conditional content and predictive sending start on Pro. A sales pipeline is a paid add-on from Plus up.
+- **The price climbs with the list.** Billed yearly, Starter is $15 a month at 1,000 contacts, $79 at 5,000 and $149 at 10,000.
 
-## Why Do People Leave ActiveCampaign?
+People also say ActiveCampaign is complicated, which is fair, though some of that may be your own account. After a few years, any automation tool fills up with half-finished drafts and old versions, and a new tool will do the same unless you clear them out before you move.
 
-- **One login.** Starter and Plus have one user. Pro has three. [The pricing page](https://www.activecampaign.com/pricing) doesn't say what an extra user costs, so ask them before you do anything else. If the answer is reasonable, you've saved yourself a move.
-- **The next feature is a plan away.** AI writing and landing pages start on Plus. Conditional content and predictive sending start on Pro. A sales pipeline is a paid add-on from Plus up.
-- **The list keeps growing.** Starter is $15 at 1,000 contacts and $79 at 5,000. At 10,000 it's $149.
+## What to look for in an alternative
 
-One thing people also say is that it's complicated. That's partly true and partly your account. After three years, any tool is full of half-finished automations with names like "Reminder v2 FINAL".
+- **How many people need to get in?** Count everyone who writes, approves or checks results, and add one for the next person you hire. Included logins on this list range from one to unlimited.
+- **Which automation features do you use every month?** Write them down before you look at any pricing page. If the list is "welcome, reminder, thank-you", almost anything here will do.
+- **What does the price follow?** Most tools charge by contacts. Brevo and Claritia charge by the emails you send, which is better for a big list you rarely write to and worse for a small list you email daily.
+- **Do you need a CRM?** If your sales team works from ActiveCampaign's deals, an email tool alone won't replace it.
 
-## The 8 Best ActiveCampaign Alternatives in 2027
+## The 8 best ActiveCampaign alternatives in 2027
 
-### Quick match
+Here's what each tool costs a month for 5,000 contacts, four emails each and three users, billed monthly:
 
-| If you'd like to... | Start with |
-|---|---|
-| Have the whole team in, and have the emails drafted for you | [Claritia](#1-claritia) |
-| Keep building automations yourself, with less around them | [MailerLite](#2-mailerlite) |
-| Sell a class or a course | [GetResponse](#3-getresponse) |
-| Stop reading feature tables | [Moosend](#4-moosend) |
-| Give everyone in the building a login | [Zoho Campaigns](#5-zoho-campaigns) |
-| Keep sales and email in one place | [HubSpot Starter](#6-hubspot-starter) |
-| Run an online store | [Omnisend](#7-omnisend) |
-| Email a big list once a month | [Brevo](#8-brevo) |
+| Tool | Best for | Who can log in | Price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Teams that want campaigns drafted for them | Unlimited | $74 |
+| [MailerLite](#2-mailerlite) | Building automations by hand | 3 people | $49 |
+| [GetResponse](#3-getresponse) | Selling classes and courses | Not on the page | $95 |
+| [Moosend](#4-moosend) | Getting every main feature on one plan | 5 people | $48 |
+| [Zoho Campaigns](#5-zoho-campaigns) | Lots of logins on a small budget | 20 people | $52 |
+| [HubSpot Starter](#6-hubspot-starter) | Sales and email in one place | $20 each | $60, plus extra contacts |
+| [Omnisend](#7-omnisend) | Online stores | Not on the page | $81 |
+| [Brevo](#8-brevo) | Big lists you email now and then | Up to 3 people | More than $42 |
+
+For comparison, ActiveCampaign costs $79 a month on Starter with one user, or $205 on Pro with three, and those are its yearly prices because the page doesn't show monthly ones. We read all of these on each company's own pages on December 22, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams where the person who knows the customer isn't the person who builds the automations
+- **Best for:** small teams that share the marketing and want the first draft done for them
+- **Pricing:** Free plan; Growth from $59/month; Pro $199/month; Scale $499/month; 14-day free trial of Pro
+- **What stands out:** you describe an automation in a sentence and get it back with the emails written
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms, and it's our own product. ActiveCampaign hands you a very capable builder and waits. In Claritia you write a sentence, like "Welcome everyone who fills in the day pass form, and invite them back a week later," and you get the workflow back with its emails already written.
+[Claritia](/) is an AI marketing platform that covers email, social posts and forms. Where ActiveCampaign gives you a powerful builder to work in, Claritia starts from a request. You might type "Welcome everyone who fills in the day pass form, and invite them back a week later," and its AI agent, Tia, drafts the workflow along with each email in it.
 
-It all arrives as a draft. Somebody reads it, fixes the part that sounds nothing like your gym, and an owner approves it. The person at the desk doesn't have to learn what a branch is to notice that the opening hours are wrong. He can log in, too, because teammates don't cost anything on a paid plan.
+Everything arrives as a draft, and nothing sends until someone approves it. That makes it easier to involve people who'd never open an automation builder. Whoever works at the front desk can read the welcome email, notice that the opening hours are wrong and fix them, because teammates are unlimited on every paid plan.
 
-You give up some depth. Workflows start when somebody does something, like filling in a form, joining a list or placing a Shopify order. Claritia has no lead scoring, no predictive sending and no CRM. If you enjoy sitting with a big automation and adjusting every path in it, you'll miss ActiveCampaign.
+Workflows can have branches and delays, and they start when somebody does something, such as filling in a form, joining a list or placing a Shopify order. The same account also handles [social posts](/platform/social) and landing pages, which you'd need separate tools for with MailerLite or Moosend if you want the social side too.
 
-**Pros:**
-- Everyone can have a login, on every paid plan
-- [Social posts](/platform/social), forms and landing pages come with it
-- Contacts are free to store, and you pay by the emails you send
+The trade-off is depth. Claritia has no lead scoring, no predictive sending and no CRM, so a team that relies on those would be taking a step down from ActiveCampaign. Texts only work through a Twilio account of your own.
 
-**Cons:**
-- No scoring, pipeline or predictive sending
-- Texts only work through your own Twilio account
-- At 1,000 contacts, ActiveCampaign Starter is $15 and we're $59
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: $0 for 500 emails a month and one person
-- Growth: $59/month for 10,000 emails, and $15 for every 10,000 more, up to three times
-- Pro: $199/month for 50,000 emails
-- Scale: $499/month for 200,000 emails
+Claritia suits a team where the person who knows the customers isn't the person who builds the automations. If writing and producing the emails takes more of your week than planning the logic, it'll save you the most time of the tools here.
 
-**The gym pays:** $74 a month, for 20,000 emails
+If you like building detailed automations yourself and adjusting every path, choose MailerLite, or stay where you are. MailerLite is also $25 a month cheaper at this size.
+
+**Where Claritia shines:**
+- **The whole team can work in it**: Paid plans don't limit users, so adding a fourth or fifth person doesn't change the bill. On ActiveCampaign Pro, the limit is three.
+- **You start with a draft**: Tia learns your colors, fonts and tone from your website, so the first version of an email already looks like it came from you. You still need to check the facts in it.
+- **Storing contacts is free**: You pay for emails sent, which helps if you have thousands of old contacts you seldom write to.
+
+**What could be improved:**
+- **No scoring, pipeline or predictive sending**: These are the main reasons to pay for ActiveCampaign's higher plans, and there's no equivalent here.
+- **It costs more for a small list**: With 1,000 contacts, ActiveCampaign Starter is $15 a month and Claritia's first paid plan is $59.
+- **Automated emails from your own domain need Pro**: Growth sends your newsletters from your domain, but workflow emails only do that on the $199 plan. Check this before you compare the $74 price with the others.
+
+#### Claritia pricing
+
+The [plans](/pricing) differ mainly in how many emails you can send. These are the monthly prices:
+
+- **Free**: $0 for 500 emails a month, one social account and one person.
+- **Growth**: $59, or $47 billed yearly, for 10,000 emails. Each extra 10,000 costs $15, up to three times, so 20,000 emails come to $74.
+- **Pro**: $199, or $159 billed yearly, for 50,000 emails.
+- **Scale**: $499, or $399 billed yearly, for 200,000 emails.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage with its email and automation tools](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** people who like building automations by hand
+- **Best for:** people who enjoy building automations themselves
+- **Pricing:** Free plan up to 250 subscribers; Comfort from $12/month; Power from $25/month; 14-day free trial
+- **What stands out:** a visual builder that works much like the one you're leaving
 
-[MailerLite](https://www.mailerlite.com/) is an email tool with a visual automation builder, landing pages and an AI writer. Moving here from ActiveCampaign feels like moving to a smaller apartment. You own less, and you know where everything is.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with automations, forms, landing pages and simple websites. Of everything on this list, it's the closest to ActiveCampaign's way of working, only with fewer features around the builder.
 
-The builder works the way you're used to. Something starts the automation, then you add waits, conditions and emails, up to 100 steps. Our gym's follow-up after a first visit would take four:
+You choose what starts an automation, then add waits, conditions and emails, up to 100 steps. Most small businesses never get near that number. A follow-up after someone's first visit to a gym, for example, needs four:
 
 :::steps
 title: After a first day pass
-form | Priya fills in the day pass form | The automation starts
+form | A visitor fills in the day pass form | The automation starts
 mail | A thank-you that evening | With the real opening hours
 cal | Wait one week | No email
-flow | Did she open it? | Yes: a class to try. No: one short hello
+flow | Did they open it? | Yes: a class to try. No: one short hello
 :::
 
-Comfort has three seats, and the gym needs three. That's lucky, and it's worth thinking about who you'll hire next, because a fourth person means the Power plan.
+The Comfort plan allows 50 active automations and three users, so a team of three fits exactly. If you're about to hire a fourth, you'd need Power, which costs $20 more at 5,000 subscribers and removes the limits on both.
 
-**Pros:**
-- AI writing and landing pages on both paid plans
-- People who unsubscribe don't count
-- A 14-day trial without a card
+MailerLite stays an email tool, though. We couldn't find a sales pipeline, texts or contact scoring on its pages, so it won't replace ActiveCampaign for a sales team.
 
-**Cons:**
-- No sales pipeline, texts or scoring that we could find
-- Three seats and 50 automations on Comfort
+#### MailerLite pros and cons
 
-**[Pricing](https://www.mailerlite.com/pricing) (5,000 subscribers):**
-- Free: up to 250 people, three automations
-- Comfort: $49/month, or $44.10 billed yearly
-- Power: $69/month, or $62.10 billed yearly, with unlimited seats
+Choose MailerLite if you're happy with how ActiveCampaign works and just want something smaller and cheaper. You'll recognize the builder, and the monthly price at 5,000 contacts is about a quarter of ActiveCampaign Pro's.
 
-**The gym pays:** $49 a month
+It's a weaker choice if you score leads or manage deals. HubSpot Starter covers the deals, and Zoho Campaigns Professional includes scoring.
+
+**Where MailerLite shines:**
+- **Little to relearn**: Triggers, waits and conditions work the way you'd expect, so rebuilding a welcome series is mostly copying your text across.
+- **You pay for people you can email**: Unsubscribed and bounced contacts don't count toward your plan. ActiveCampaign's page doesn't say how it treats them.
+- **Both paid plans have the same main tools**: AI writing and landing pages come with Comfort, while ActiveCampaign saves them for Plus.
+
+**What could be improved:**
+- **Three users on Comfort**: It's enough for a small team today, but one new hire moves you to the next plan.
+- **Email only**: You'd need other tools for texts, scoring and a sales pipeline.
+
+#### MailerLite pricing
+
+MailerLite [charges](https://www.mailerlite.com/pricing) by active subscribers, and yearly billing takes 10% off. With 5,000 subscribers you'd pay:
+
+- **Comfort**: $49/month, or $44.10 billed yearly. 50 automations, 10 forms and 3 users.
+- **Power**: $69/month, or $62.10 billed yearly. Unlimited emails, automations and users.
+
+There's also a free plan for up to 250 subscribers, with three automations of up to five steps each.
 
 ### 3. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** businesses that teach something and sell it
+- **Best for:** businesses that sell classes, webinars or courses
+- **Pricing:** Starter $54/month at 5,000 contacts; Marketer $95; Creator $109; 14-day free trial
+- **What stands out:** webinars and online courses are part of the email tool
 
-[GetResponse](https://www.getresponse.com/) is an email platform with webinars and online courses built in. Say our gym started a winter training course, online, for people who want to climb better by spring. The sign-up page, the reminders, the live class and the recordings could all come from here.
+[GetResponse](https://www.getresponse.com/) is an email platform with automations, landing pages, sales funnels, webinars and courses. If you teach something, that means the sign-up page, the reminder emails, the live class and the course afterward can all come from one place.
 
-You'd need the Creator plan for that. Marketer gives you unlimited automations without the classroom. Starter has a welcome series and one automation of your own, which won't get far with anyone leaving ActiveCampaign.
+The plan you need depends on how you use automations. Starter includes a welcome series and one automation of your own, which won't be enough for most people coming from ActiveCampaign. Marketer makes automations unlimited and adds abandoned cart emails and funnels. Creator adds the webinars, a website builder and courses for up to 500 students.
 
-There's one offer on their page you should ask about. GetResponse says it covers what's left of your current contract if your business qualifies. If you paid ActiveCampaign for a year in October, that's real money.
+It also has an offer that's worth asking about. For businesses that qualify, GetResponse says it will cover what's left of the contract with your old provider. ActiveCampaign's prices are for a yearly commitment, so if you renewed recently, this could save you several months of paying twice.
 
-**Pros:**
-- Unlimited emails on every plan
-- May pay out the rest of your old contract
-- Webinars and courses in the same account
+#### GetResponse pros and cons
 
-**Cons:**
-- One automation of your own on Starter
-- Texts are only listed on the custom plan
-- The page doesn't say how many people can log in
+GetResponse makes sense when teaching is part of how you earn money. At 5,000 contacts, Creator is $109 a month, and you'd otherwise pay for a webinar tool and a course platform on top of your email.
 
-**[Pricing](https://www.getresponse.com/pricing) (5,000 contacts):**
-- Starter: $54/month
-- Marketer: $95/month
-- Creator: $109/month
+If you only need email and automations, Moosend and MailerLite do that for about half of what Marketer costs.
 
-**The gym pays:** $95 a month, or $109 with the winter course
+**Where GetResponse shines:**
+- **Email sends are unlimited**: No plan counts them, so a busy month of launches won't cost extra. ActiveCampaign Starter and Plus stop at 10 emails per contact.
+- **It may pay off your old contract**: If you're partway through a year with ActiveCampaign, ask about this before you sign up.
+- **Webinars and courses share your contact list**: Someone who attends a class is already in the same tool that sends the follow-up.
+
+**What could be improved:**
+- **Starter is thin on automation**: One custom automation is too few to replace an ActiveCampaign account, so budget for Marketer.
+- **Texts are only for Enterprise**: They're listed on the custom plan and nowhere else.
+- **User limits aren't shown**: The pricing page doesn't say how many people can log in. Since logins may be why you're moving, get that answer in writing.
+
+#### GetResponse pricing
+
+[Prices](https://www.getresponse.com/pricing) go up with your list size, and yearly billing is 18% cheaper. For 5,000 contacts:
+
+- **Starter**: $54/month, with a welcome series and one automation.
+- **Marketer**: $95/month, with unlimited automations, funnels and abandoned cart emails.
+- **Creator**: $109/month, with webinars, courses and a website builder as well.
+- **Enterprise**: custom pricing, with texts and single sign-on.
 
 ### 4. Moosend
 
 [![Moosend's homepage](/assets/blog/tools/moosend.webp)](https://moosend.com/)
 
-**Best for:** anyone tired of finding out that a feature is on the next plan
+- **Best for:** teams that are tired of features sitting one plan up
+- **Pricing:** Pro $48/month at 5,000 contacts, and from $9 for a small list; 30-day free trial
+- **What stands out:** one standard plan holds all the main features
 
-[Moosend](https://moosend.com/) is an email marketing tool with one normal plan. Automations, landing pages, forms, A/B tests and the AI writer are all in it. When your list grows, the price goes up. Nothing else changes.
+[Moosend](https://moosend.com/) is an email marketing tool with automations, landing pages, sign-up forms, A/B tests and an AI writer. All of those are on the Pro plan, whether you have 500 contacts or 50,000. Your price goes up as your list grows, and the features stay the same.
 
-Five people can log in at every size. There are ready-made automation recipes too, so you can start from something that works and swap in your own words.
+That's a relief after ActiveCampaign, where landing pages are on one plan and conditional content is on another. Moosend also has ready-made automation recipes, so you can begin with a working welcome or reminder series and replace the text with your own.
 
-It connects to about 80 other apps, which is few for this kind of tool. Look for yours before you get attached to the price. The company also belongs to Constant Contact now, in case that matters to you.
+Five team members are included, two more than ActiveCampaign Pro gives you at more than four times the price. The weaker spot is integrations. Moosend lists 80-odd connections, compared with 150 or more for GetResponse, so check that your booking system or shop is on the list before you decide.
 
-**Pros:**
-- Every main feature on one plan
-- Five team members included
-- Unlimited emails
+Moosend is now owned by Constant Contact. That doesn't change what you get today, but it's useful to know if you're choosing a tool for the next five years.
 
-**Cons:**
-- A short list of integrations
-- Receipts and other app emails aren't part of Pro
-- No lasting free plan that we could see
+#### Moosend pros and cons
 
-**[Pricing](https://moosend.com/pricing/):**
-- 1,000 contacts: $16/month
-- 5,000 contacts: $48/month, or $38 billed yearly
+For a small team that mainly needs newsletters and automations, Moosend is the lowest bill on this list at 5,000 contacts, by a dollar. It's an easy recommendation if the apps you use are supported.
 
-**The gym pays:** $48 a month
+It suits you less if you also send receipts or password emails, since transactional email isn't part of Pro. Brevo includes it in the same plan as marketing email.
+
+**Where Moosend shines:**
+- **You know what you're getting**: With one main plan, there's no feature table to study and no surprise when you need an A/B test.
+- **Five logins included**: You can add the whole team without moving to a higher plan.
+- **The trial is long enough to rebuild something**: You get 30 days without a card, although only one automation can be live during that time.
+
+**What could be improved:**
+- **Few integrations**: About 80 is on the low side for a tool that runs automations, because those often depend on data from other apps.
+- **No lasting free plan**: We couldn't find one on the page, so after 30 days you pay or stop.
+- **Extras need a custom quote**: Transactional email, a dedicated IP and single sign-on all mean talking to sales.
+
+#### Moosend pricing
+
+You [pay](https://moosend.com/pricing/) by the number of contacts, with unlimited emails at every size:
+
+- **Pro, 1,000 contacts**: $16/month, or $13 billed yearly.
+- **Pro, 5,000 contacts**: $48/month, or $38 billed yearly.
+- **Moosend+ and Enterprise**: custom pricing, for extras such as transactional email or more than five users.
 
 ### 5. Zoho Campaigns
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Best for:** teams where a lot of people need to get in
+- **Best for:** teams where a lot of people need access
+- **Pricing:** Free plan up to 500 contacts; Standard from $4/month; Professional from $6/month; 14-day free trial
+- **What stands out:** 20 users on a plan that costs $52 a month at 5,000 contacts
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email, text and WhatsApp tool from Zoho, the company with an app for every department. If logins are why you're here, look at the number: 20 users on Professional. The coaches could have one each, and so could whoever opens up on Sunday.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email, text and WhatsApp tool from Zoho, which also makes a CRM and dozens of other business apps. If logins are the reason you're leaving ActiveCampaign, this one deserves a close look, because even the free plan includes five users.
 
-Take Professional and skip Standard. The advanced workflows, contact scoring and send-time optimization are all on the higher plan, and at this size it's $21 a month more.
+There are two paid plans, and people coming from ActiveCampaign should go straight to Professional. That's where the advanced workflows, contact scoring, dynamic content and send-time optimization are. Standard is mostly for newsletters, and at 5,000 contacts the difference is $21 a month.
 
-What you pay with is patience. Zoho makes dozens of products that link to each other, and in the first week you'll open the wrong one at least once.
+With Professional you keep more of ActiveCampaign's advanced features than with any other tool here at this price. The cost is some extra effort at the beginning. Zoho's products link to one another in many places, and it takes a while to learn which one you're supposed to be in.
 
-**Pros:**
-- 20 users for about the price of a tool with three
-- Contact scoring and send-time optimization included
-- Texts and WhatsApp, with credits you buy separately
+#### Zoho Campaigns pros and cons
 
-**Cons:**
-- It takes a while to learn where things are
-- Standard is thin on automation
-- Makes most sense when your customer records are in Zoho too
+Zoho Campaigns is good value for a larger team on a small budget, and even better if your customer records are already in Zoho CRM.
 
-**[Pricing](https://www.zoho.com/campaigns/pricing.html) (5,000 contacts):**
-- Standard: $31/month, 10 users
-- Professional: $52/month, or $39 billed yearly, 20 users
+If you don't use anything else from Zoho and want a tool that everyone can pick up in an afternoon, MailerLite is easier to live with. You'd have three logins there instead of 20.
 
-**The gym pays:** $52 a month
+**Where Zoho Campaigns shines:**
+- **Plenty of logins**: Twenty users means every department can have their own, and nobody needs to share a password.
+- **Scoring and send-time optimization are included**: ActiveCampaign starts predictive sending on Pro, which is $205 a month at this size.
+- **Texts and WhatsApp are in the same tool**: You can plan them next to your emails, though you buy the message credits separately.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your whole team in the account, and see who ends up writing the best emails.
+**What could be improved:**
+- **It takes time to learn**: Set aside a week or two before you switch off your old account.
+- **Standard is limited**: Without advanced workflows, it doesn't really replace ActiveCampaign, so ignore the lower price.
+
+#### Zoho Campaigns pricing
+
+Zoho's [plans](https://www.zoho.com/campaigns/pricing.html) are 25% cheaper when billed yearly. At 5,000 contacts:
+
+- **Standard**: $31/month, or $23.25 billed yearly. Unlimited emails, A/B tests and 10 users.
+- **Professional**: $52/month, or $39 billed yearly. Advanced workflows, scoring and 20 users.
+
+The free plan covers 500 contacts and 2,000 emails a month.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe one of your current automations to see how the draft compares.
 
 ### 6. HubSpot Starter
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-**Best for:** small sales teams that send some email
+- **Best for:** small sales teams that also send some email
+- **Pricing:** Free tools for 2 users; Starter $20/month per person; Professional $890/month plus $3,000 onboarding
+- **What stands out:** every call, deal and email is on the same customer record
 
-[HubSpot](https://www.hubspot.com/) is a CRM with marketing tools attached. Some people bought ActiveCampaign because they wanted the phone calls and the emails on one customer record. If that's you, Starter does that part well for $20 a person.
+[HubSpot](https://www.hubspot.com/) is a CRM with marketing tools built on top. Some businesses chose ActiveCampaign because they wanted sales and email in one system, and for them HubSpot is a closer match than a newsletter tool.
 
-It charges for the contacts you market to, and stores the others for free. You'd mark the 5,000 people who get your newsletter, and the suppliers and old leads can sit there at no cost.
+It handles contacts in a sensible way. You only pay for the ones you market to, and everyone else is stored for free. Your 5,000 newsletter readers would count, while suppliers, old leads and former customers wouldn't.
 
-Automation is where it hurts. Starter stops at ten actions, and the plan above it is $890 a month plus $3,000 to get going. Most people leave ActiveCampaign because it's too much. This could be too little. We have a longer list of [HubSpot alternatives](/blog/best-hubspot-alternatives) if you get as far as that $890 page.
+Automation is the weak part. Starter allows up to 10 automated actions, where ActiveCampaign gives you multi-step automation on its $15 plan. The next step up is Professional at $890 a month, with a required $3,000 onboarding fee. If you get that far, compare it with a few [HubSpot alternatives](/blog/best-hubspot-alternatives) first.
 
-**Pros:**
-- Sales and marketing look at the same record
-- Contacts you don't email are free
-- No HubSpot logo on Starter
+#### HubSpot Starter pros and cons
 
-**Cons:**
-- Ten automated actions
-- Each login is another $20
-- The next plan is a different kind of purchase
+Starter works for a team of two or three that lives in the CRM and sends a newsletter plus a couple of simple follow-ups. For that, $20 a person is a fair price.
 
-**[Pricing](https://www.hubspot.com/pricing/marketing):**
-- Starter: $20/month per person, with 1,000 marketing contacts
-- Professional: $890/month, plus $3,000 once
+If automations are the main thing you use ActiveCampaign for, you'll run into the limit in the first week. Zoho Campaigns Professional gives you far more to work with for less money, and Zoho sells its own CRM too.
 
-**The gym pays:** $60 a month for three people, plus 4,000 extra contacts at a price the page doesn't show
+**Where HubSpot Starter shines:**
+- **Sales and marketing see the same history**: A salesperson can check which emails someone opened before calling them, without asking anyone for a report.
+- **Contacts you don't email are free**: That keeps the bill down if your database is much bigger than your mailing list.
+- **There's no HubSpot logo on Starter**: The free tools add one, and the first paid plan takes it off.
+
+**What could be improved:**
+- **Ten automated actions**: It's the tightest automation limit among the tools here, and there's no small upgrade that lifts it.
+- **You pay for each login**: Three people cost $60 a month before you add any contacts beyond the first 1,000.
+- **Extra contacts aren't priced on the page**: You'd need to ask what the other 4,000 cost to know your real total.
+
+#### HubSpot Starter pricing
+
+HubSpot's [marketing plans](https://www.hubspot.com/pricing/marketing) combine a price per person with a number of marketing contacts:
+
+- **Starter**: $20/month per person, with 1,000 marketing contacts and five emails per contact each month. New customers were offered $7 on a sale.
+- **Professional**: $890/month, or $800 with yearly billing, plus $3,000 once for onboarding. 2,000 contacts and full automation.
 
 ### 7. Omnisend
 
-**Best for:** online stores, and only online stores
+- **Best for:** online stores
+- **Pricing:** Free plan up to 250 contacts; Standard from $16/month; Pro from $59/month
+- **What stands out:** their team moves your automations across for free
 
-[Omnisend](https://www.omnisend.com/) is an email and text tool built for shops. The welcome, the cart reminder and the thank-you are ready when you arrive, so you're editing on the first day and building later, if you ever need to.
+[Omnisend](https://www.omnisend.com/) is an email, text and web push tool made for online shops. It connects to Shopify, WooCommerce, BigCommerce and Wix, and it comes with the emails a store needs: the welcome, the abandoned cart reminder and the follow-up after an order.
 
-They'll also move you. Omnisend's team brings over your lists, segments, templates and automations for free, in up to five days. It's the only offer on this list that covers the automations, as far as we could find, and that's the part of moving everyone dreads.
+Since those workflows are already set up, your first day is spent editing them. You can also build your own on either paid plan, and segments can use what people have bought or looked at.
 
-Our gym would get very little from it. It sells day passes at a desk, and nobody leaves a desk in a cart. If it sold shoes and chalk online, that would be another story.
+The migration offer is the other reason to consider it. Omnisend says its team will move your lists, segments, templates and automations at no charge, in up to five days. As far as we could find, nobody else here offers to move the automations, which is the slowest part of leaving ActiveCampaign.
 
-**Pros:**
-- Someone else moves your automations
-- Store emails that are ready to use
-- Texts and unlimited emails for $9 more at this size
+#### Omnisend pros and cons
 
-**Cons:**
-- Not much use for services or B2B
-- No texts on Standard
+If you run a store, Omnisend will do more for you on day one than a general email tool. At 5,000 contacts, Standard is $81 a month, about the same as ActiveCampaign Starter.
 
-**[Pricing](https://www.omnisend.com/pricing/) (5,000 contacts):**
-- Free: up to 250 contacts
-- Standard: $81/month
-- Pro: $90/month, plus the texts you send
+If you sell services, memberships or anything to other businesses, most of what you'd pay for would go unused. Moosend does the rest for $33 less.
 
-**The gym pays:** $81 a month, for a tool made for someone else
+**Where Omnisend shines:**
+- **Somebody else does the move**: Rebuilding automations by hand can take days, so free help here is worth real money.
+- **Store emails are ready to edit**: You'll have an abandoned cart reminder running much sooner than if you began with a blank page.
+- **Pro is a small step up at this size**: For $9 more than Standard, you get texts and unlimited emails. The texts themselves are charged separately.
+
+**What could be improved:**
+- **It's only for stores**: The templates, triggers and reports assume you have products and orders.
+- **Standard has no texts**: You need Pro before you can send any.
+
+#### Omnisend pricing
+
+[Prices](https://www.omnisend.com/pricing/) follow your number of contacts. With 5,000 you'd pay:
+
+- **Standard**: $81/month, with 12 emails per contact and unlimited web push.
+- **Pro**: $90/month, with unlimited emails, plus texts that you pay for as you send them.
+
+The free plan stops at 250 contacts and 500 emails a month. If you pay for the first three months at once, those months are 30% cheaper.
 
 ### 8. Brevo
 
 [![Brevo's homepage](/assets/blog/tools/brevo.webp)](https://www.brevo.com/)
 
-**Best for:** businesses with a long list and not much to say every week
+- **Best for:** businesses with a long list that they email occasionally
+- **Pricing:** Free plan; $9/month and up without automations (Starter), $18 and up with them (Standard); Professional from $499
+- **What stands out:** you pay for emails, however many contacts you keep
 
-[Brevo](https://www.brevo.com/) is an email and text platform that charges by the emails you send. With ActiveCampaign you pay for everyone you know. With Brevo you pay for the letters.
+[Brevo](https://www.brevo.com/) is an email and text platform with automations, a sales CRM and transactional email. ActiveCampaign charges you for every contact, and Brevo charges you for what you send them. If you have 5,000 contacts and write once a month, that can be a big saving.
 
-Standard starts at $18 for 5,000 emails and has unlimited automations. If our gym sent one newsletter a month, that would be the whole allowance, with nothing left for the welcome email. It sends four, so it needs a larger volume, and the page we read shows only the starting price. Move the slider to your own number.
+You'll want the Standard plan, because Starter has no automations or A/B tests. Standard has unlimited automations and starts at $18 for 5,000 emails. That's exactly one newsletter to 5,000 people, so any welcome emails or reminders need a larger volume. The page we read showed only the starting price, so move the slider to your own number before you compare.
 
-Logins are limited here as well. Brevo's [help center](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) lists one seat on Standard, and up to two more for $12 a month each.
+Logins are limited too. Brevo's [help center](https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons) lists one seat on Standard, and up to two more at $12 a month each. For three people, the smallest Standard plan comes to $42.
 
-**Pros:**
-- Cheap if you write rarely
-- Unlimited automations on Standard
-- A small sales tool, free, with one seat
+#### Brevo pros and cons
 
-**Cons:**
-- Three logins at most until the $499 plan
-- The starting price covers one email to 5,000 people
-- It's hard to tell how Starter treats lists above 500 contacts
+Brevo is a good match if you send seldom, or if you want receipts and newsletters to come from one account.
 
-**[Pricing](https://www.brevo.com/pricing/):**
-- Starter: from $9/month
-- Standard: from $18/month
-- Professional: from $499/month
+If you email everyone each week, or more than three people need access, it loses its advantage. Zoho Campaigns includes 20 users and unlimited emails for $52.
 
-**The gym pays:** more than $42 a month, which is the smallest Standard plan with three logins
+**Where Brevo shines:**
+- **A big list doesn't cost more by itself**: You can keep years of past customers and only pay when you write to them.
+- **Unlimited automations on Standard**: The plan limits how many emails you send, not how many workflows you build.
+- **A simple CRM is included**: The sales tools are free with one seat, which may be enough if your pipeline is small.
 
-## ActiveCampaign Alternatives Comparison
+**What could be improved:**
+- **Three logins at most below $499**: Professional comes with 10 seats, but it's a big jump in price.
+- **Low starting volumes**: The advertised prices cover 5,000 emails, so work out your real monthly total first.
+- **The Starter plan's contact rule is unclear**: The page lists 500 contacts as included and doesn't explain what happens above that.
 
-The same gym in every row: 5,000 contacts, four emails a month to each, three people. Prices are month to month, except ActiveCampaign's, which are only shown for a year.
+#### Brevo pricing
 
-| Tool | Monthly bill | Who can log in |
-|---|---|---|
-| ActiveCampaign Starter | $79 | 1 person |
-| ActiveCampaign Pro | $205 | 3 people |
-| [Claritia](/) | $74 | Everyone |
-| MailerLite | $49 | 3 people |
-| GetResponse | $95 | Not on the page |
-| Moosend | $48 | 5 people |
-| Zoho Campaigns | $52 | 20 people |
-| HubSpot Starter | $60, plus extra contacts | Everyone you pay for |
-| Omnisend | $81 | Not on the page |
-| Brevo | More than $42 | Up to 3 people |
+Yearly billing takes 10% off these [monthly prices](https://www.brevo.com/pricing/):
 
-Moosend, MailerLite and Zoho are within $4 of each other. Don't let $4 decide this. You'll be looking at the thing every week. Claritia costs $22 to $26 more than those three, so pick it for the drafts and the logins, and not for the price.
+- **Starter**: from $9/month for 5,000 emails. You get forms and segments, and no automations.
+- **Standard**: from $18/month for 5,000 emails, with automations, A/B tests and one landing page.
+- **Professional**: from $499/month. You get 150,000 emails and 10 seats, along with WhatsApp and contact scoring.
 
-## Which Automations Should You Move?
+## Which ActiveCampaign alternative should you choose?
 
-Contacts are easy. You export a file and import a file. Automations don't travel, so unless Omnisend is doing it for you, each one gets rebuilt by hand. The good news is that you have fewer than you think.
+- You want the whole team in and the emails drafted for you: **Claritia**
+- You like building automations and want a smaller tool: **MailerLite**
+- You sell classes or courses: **GetResponse**
+- You want one plan with everything on it: **Moosend**
+- You need lots of logins and some advanced features: **Zoho Campaigns**
+- Your sales team needs the same customer records: **HubSpot Starter**
+- You run an online store: **Omnisend**
+- You have a long list and don't write often: **Brevo**
 
-Open ActiveCampaign and look at when each one last sent something. For the gym, it might look like this:
+Moosend, MailerLite and Zoho Campaigns are within $4 of each other at 5,000 contacts, so choose between those by trying them. Claritia costs $22 to $26 more than those three. It's worth that if you want the drafts and the social posts, and it isn't if you only want a lower bill.
+
+## Which automations should you move?
+
+Contacts are easy to move, since you export a file and import it. Automations can't be exported from one tool and opened in another. Unless Omnisend is doing it for you, you'll rebuild each one by hand, so it pays to move as few as possible.
+
+Open ActiveCampaign and check when each automation last sent something. For a small gym, the result might look like this:
 
 | Automation | Last sent | What to do |
 |---|---|---|
@@ -315,47 +394,43 @@ Open ActiveCampaign and look at when each one last sent something. For the gym, 
 | Welcome, old version | Last month | Switch it off now |
 | Kids' class sign-up | This week | Rebuild it second |
 | "We haven't seen you in a while" | Last week | Rebuild it third |
-| Summer camp series | May | Save the text, build it next spring |
-| Grand opening | Three years ago | Let it go |
+| Summer camp series | May | Save the text and build it next spring |
+| Grand opening | Three years ago | Delete it |
 
-Six became three. Before you close the account, take a screenshot of the ones you're keeping, since nobody remembers whether the wait was five days or seven. Export your contacts with their tags, and make sure the people who unsubscribed come over as unsubscribed.
+In this case, six automations become three. Before you close the old account:
 
-Then send yourself through each new automation, and switch the old one off the same day. If both run for a week, every new visitor gets two welcomes, and one of them may still say seven.
+1. Take a screenshot of each automation you're keeping, including the length of every wait.
+2. Export your contacts with their tags, and check that people who unsubscribed are still marked that way in the new tool.
+3. Send yourself through each new automation, then switch off the old one on the same day. If both run together, new customers get two welcomes.
 
-If you're coming to us, we can [send new sign-ups to ActiveCampaign](/integrations/activecampaign) while both are running.
+If you're moving to Claritia, its forms can [send new sign-ups to ActiveCampaign](/integrations/activecampaign) while both accounts are open.
 
-## When to Stay With ActiveCampaign
+## When to stay with ActiveCampaign
 
-If you work alone, one login is all you need, and $15 for 1,000 contacts with proper automation is hard to beat.
+If you work alone, one login is all you need, and $15 a month for 1,000 contacts with multi-step automation is very hard to beat.
 
-You should also stay if you use conditional content or predictive sending every week, because you'd be paying someone else to have less. The same goes if you handle health records. ActiveCampaign lists HIPAA support on its Enterprise plan, and we don't offer it.
+It's also worth staying if you use predictive sending or conditional content every week, because most of the cheaper tools don't have them. And if you handle health records, ActiveCampaign lists HIPAA support on its Enterprise plan. Claritia doesn't offer it, so don't switch to it for that kind of data.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and rebuild your welcome email first.
 
-If you want the team in and the first draft written, try Claritia. If you want the builder you know with less furniture, MailerLite. If you need a lot of logins on a small budget, Zoho Campaigns. Stores should let Omnisend do the moving.
-
-Whatever you choose, ask someone else on your team to change the opening hours in an email during the trial. If they can do it without calling you, that's your tool.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and start with the welcome email.
-
-## FAQ
+## ActiveCampaign alternatives FAQs
 
 ### What is the best ActiveCampaign alternative for a small team?
 
-If several people share the work, we'd say Claritia, and we make it. MailerLite is the closest to ActiveCampaign's way of building things, and Zoho Campaigns gives you 20 logins for about $50 a month.
+Claritia is a good choice if several people share the work and you want help writing the emails. MailerLite is closest to ActiveCampaign's way of building automations, and Zoho Campaigns gives you 20 logins for $52 a month at 5,000 contacts.
 
 ### Is there anything cheaper than ActiveCampaign with real automation?
 
-Yes. At 5,000 contacts, Moosend, MailerLite and Zoho Campaigns Professional are all about $50 a month, and ActiveCampaign Starter is $79. At 1,000 contacts it's much closer, because Starter is only $15 there.
+Yes. At 5,000 contacts, Moosend, MailerLite and Zoho Campaigns Professional cost between $48 and $52 a month, compared with $79 for ActiveCampaign Starter. At 1,000 contacts the gap mostly disappears, because Starter is only $15.
 
 ### Is there a free ActiveCampaign alternative?
 
-[Sender](https://www.sender.net/pricing/) has a free plan for up to 2,500 subscribers and 15,000 emails a month, with automation, and its logo on your emails. MailerLite's free plan is good for trying things out with up to 250 people.
+[Sender](https://www.sender.net/pricing/) has a free plan with automation for up to 2,500 subscribers and 15,000 emails a month, with its logo on your emails. MailerLite's free plan is smaller, at 250 subscribers and three automations.
 
 ### Can I export my automations from ActiveCampaign?
 
-You can't download one and open it in another tool. Take screenshots, copy the text, and rebuild the busiest one first.
+Not in a form that another tool can open. Take screenshots, copy the text, and rebuild the busiest one first.
 
 ### Is Mailchimp a good alternative to ActiveCampaign?
 
-For simple campaigns, yes. Get the Standard plan if you go that way, because on Essentials an automation can only have four steps.
+For simple campaigns, yes. Choose its Standard plan if you do, because automations on Essentials can only have four steps.

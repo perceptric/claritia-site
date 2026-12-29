@@ -6,269 +6,355 @@ kind: logic
 date: 2027-07-02
 ---
 
-Somebody asks for a price on a new kitchen in March. You send a careful quote and you never hear back. In October you drive past the house and there's another company's van outside.
+When someone asks for a price and then goes quiet, it doesn't always mean no. With bigger purchases, such as a new kitchen, a wedding or solar panels, people can take months to decide. They're saving up, comparing options, or waiting for a better time. By the time they're ready, your quote is buried in their inbox, and they often go with whoever contacted them last.
 
-They weren't ignoring you. They were saving up, or having a baby, or arguing about an island. By the time they'd sorted it out, your quote was seven months down in the inbox, and the other company had written last week.
+Lead nurturing software helps you stay in touch during those months. It sends useful emails or texts to people who've shown interest, and it helps you notice when one of them is ready to talk. You can set it up once and it keeps running while you look after current customers.
 
-Lead nurturing software does the staying in touch for you. It sends a few useful emails or texts over the months when people are making up their mind, and it helps you notice when they've made it. The hard part is choosing, because these tools look alike from the outside and work in quite different ways underneath.
+These tools can look alike on their websites, but they work in different ways. Some send emails based on what a person tells you, some follow a fixed series of steps, and some give people points for what they do. This guide compares seven of them on how they work and what they'd cost a small business that gets about 40 inquiries a month.
 
-We've compared 7 of them. Prices are from each company's own page, read on December 22, 2026, and ours on December 29. Claritia is ours, and it's first for teams that can sort their leads with one good question. If yours can't be sorted that way, there are six others.
+## What is lead nurturing software?
 
-## What Is Lead Nurturing Software?
+Lead nurturing software keeps in touch with people who are interested in what you sell but aren't ready to buy. It remembers what each person asked about, sends them something useful from time to time, and tells you when they respond.
 
-Lead nurturing software keeps in touch with people who've shown interest and aren't ready to buy. It does three things:
+It's easy to confuse with a few related tools. Lead capture is the form where someone leaves their details. Lead scoring estimates who's closest to buying. Sales follow-up is when you call or write to them yourself. Nurturing covers the time in between.
 
-- Remembers what each person asked for
-- Sends them something useful every so often
-- Tells you when somebody bites
+### Do you need it?
 
-It gets mixed up with its neighbors, so here's the quick version. Lead capture is the form. Lead scoring is guessing who's hottest. Sales follow-up is picking up the phone. Nurturing is everything that happens in between, when there's nothing to sell yet and it'd be a shame to go quiet.
+If people usually buy on the day they find you, you can skip it and spend the money elsewhere. It's worth having if:
 
-## Do You Need It?
+- **Customers take weeks or months to decide.** This is common when there's a big budget or more than one person involved.
+- **Older inquiries get forgotten.** It's normal to remember this week's callers and lose track of the ones from March.
+- **Your only follow-up is "have you decided yet?"** A good series gives people useful information instead of pressure.
 
-If people buy from you the same day they find you, no. Spend the money on something else.
+Give it time to work. If your customers normally take eight months to decide, two quiet months don't tell you much.
 
-You probably do if this sounds familiar:
+## How to choose lead nurturing software
 
-- **Your customers take months.** Kitchens, pools, weddings, solar panels, anything with a budget and a second opinion at home.
-- **You remember this week's callers and nobody else.** That's normal. The woman from March is in a notebook, and the notebook doesn't ring.
-- **Your only follow-up is "have you decided yet?"** It's an awkward email to send and an awkward one to get.
+Think about the last few people who bought from you, and ask how you found out they were ready. The answer points to the kind of tool you need:
 
-Be patient with it, though. If people usually take eight months to choose a kitchen, two quiet months tell you nothing.
+- **They told you.** If one question can sort your leads, such as "when would you like to start?", choose a tool that reacts to form answers.
+- **They went through the same steps as everyone else.** If customers always ask the same questions in the same order, a tool with step-by-step automations will do.
+- **They kept coming back to look.** If interest shows in what people click and visit, look for lead scoring.
+- **They replied to a message.** If most of your sales start with a conversation, you want texts, calls and email in one place.
 
-## First, How Do You Find Out Someone's Ready?
+## The 7 best lead nurturing tools in 2027
 
-This is the question that picks your tool. Think about the last few people who bought from you. How did you know they were ready?
+The costs below are for one person handling 480 leads a year, or about 40 a month. For tools that charge by contact, the table shows the price for 1,000, which leaves space for past customers:
 
-| How you found out | Start with |
-|---|---|
-| You asked, and they told you | [Claritia](#1-claritia) |
-| They always go through the same steps | [ActiveCampaign](#2-activecampaign) |
-| Same steps, and you'd like to pay nothing | [Sender](#3-sender) |
-| They kept coming back to look, and there are hundreds of them | [HubSpot](#4-hubspot) |
-| They kept coming back to look, and there are forty | [Zoho Campaigns](#5-zoho-campaigns) |
-| They texted you back | [HighLevel](#6-highlevel) |
-| They wanted to see a house | [Follow Up Boss](#7-follow-up-boss) |
+| Tool | Best for | What decides the next message | First year | Per lead |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) Growth | Sorting leads with one question | Their form answer | $708 | $1.48 |
+| [ActiveCampaign](#2-activecampaign) Starter | Detailed step-by-step automations | Your steps | $180 | $0.38 |
+| [Sender](#3-sender) Free | Trying nurturing at no cost | Your steps | $0 | $0 |
+| [HubSpot](#4-hubspot) Professional | Sales teams with too many leads | A score | $13,680 | $28.50 |
+| [Zoho Campaigns](#5-zoho-campaigns) Professional | Low-cost lead scoring | A score, or your steps | $144 | $0.30 |
+| [HighLevel](#6-highlevel) Starter | Trades that sell by text | A conversation | $1,164 and usage | $2.43 and usage |
+| [Follow Up Boss](#7-follow-up-boss) Grow | Real estate agents | Your steps | $828 | $1.73 |
 
-For the prices, imagine a kitchen fitter who works on her own. About 40 people a month ask her for a quote, so 480 in a year. Where a tool charges by contact, we used its price for 1,000, which leaves room for old customers too.
+Prices come from the companies' own pages. Claritia's was read on December 29, 2026, and the rest on December 22.
 
-## The 7 Best Lead Nurturing Tools in 2027
+Apart from HubSpot, none of them costs more than about $2.50 a lead before usage fees. If one extra sale is worth hundreds or thousands to you, pick the tool that matches how your customers behave and don't worry too much about the last column.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams that can sort their leads with one good question
+- **Best for:** small teams that can sort their leads with one good question
+- **Pricing:** Free for up to 100 form answers a month; Growth $59/month
+- **What stands out:** each answer on a form can start its own series of emails
 
-[Claritia](/solutions/lead-follow-up) is an AI marketing platform where the answer on a form decides which emails somebody gets. It's our own product. The idea is a bit old-fashioned: if you want to know when people plan to buy, ask them.
+[Claritia](/solutions/lead-follow-up) is an AI marketing platform for email, forms and social posts. For lead nurturing, the useful part is that a form and the emails that follow it are created together, and the answers decide who gets what.
 
-So the kitchen fitter puts "When would you like to be cooking in it?" on her quote form. People who say "before Christmas" get her free dates. People who say "next year" get a few calm emails about prices and planning. She describes this in a sentence or two, Claritia drafts the form and every email, and she reads them all before anything goes out.
+Take a kitchen company as an example. Its quote form could ask, "When would you like to be cooking in it?" Someone who answers "before Christmas" gets an email with free dates for a visit. Someone who answers "next year" gets a few emails about budgets and planning, spread over several months. You describe this in a sentence or two, and Claritia drafts the form and both sets of emails. You read them, change what you like, and approve them before anything is sent.
 
-It doesn't watch people. There's no scoring, no record of which pages they looked at and no pipeline. If somebody's plans change in June and they don't tell you, Claritia won't know either. And check the sending address: emails that follow a form come from your own domain on Pro, while on Growth you can change the words and the timing only.
+It relies on people telling you what they want. It doesn't score leads, track which pages they visit, or show a sales pipeline. If someone's plans change and they don't mention it, Claritia won't notice, while a tool like Zoho Campaigns might.
 
-**Pros:**
-- Every answer can start its own emails
-- Writes the form and the emails together
-- No limit on contacts, or on teammates on a paid plan
+There's one detail to check before you choose a plan. On Growth you can change the words and timing of the follow-up emails, but they only come from your own domain on Pro.
 
-**Cons:**
-- No lead scoring and no CRM
-- Your own domain for follow-ups needs Pro
-- On the free plan you can't change the words or the timing of follow-ups
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: 500 emails and 100 form answers a month, 1 person
-- Growth: $59/month, 10,000 emails, 2,500 form answers
-- Pro: $199/month, 50,000 emails, 10,000 form answers
+It suits businesses whose customers can answer a simple question about timing, budget or type of job, and where nobody has time to write three separate series of emails.
 
-**The kitchen fitter pays:** $708 for the year on Growth, or $1.48 a lead
+If you want to know who keeps coming back to your price list, you'll need scoring, so Zoho Campaigns or HubSpot would be a better choice.
+
+**Where Claritia shines:**
+- **People sort themselves**: You don't have to guess from clicks, since the lead has told you when they plan to buy.
+- **The writing is done for you**: You get a first draft of the form and all the emails, where most tools here start you with an empty automation.
+- **You don't pay for old leads**: There's no limit on contacts, so someone who inquired two years ago can stay on your list.
+
+**What could be improved:**
+- **It can't score leads**: Every "next year" answer looks the same, even if one of them opens each email within a minute.
+- **There's no CRM**: You'd keep quotes, calls and deals in another system.
+- **The Free plan limits follow-ups**: You can't change their words or timing until you're on a paid plan.
+
+#### Claritia pricing
+
+For lead nurturing, look at the form submissions as well as the emails in each [plan](/pricing):
+
+- **Free**: 500 emails and 100 form submissions a month, for one person.
+- **Growth**: $59/month, or $47 with yearly billing. 10,000 emails and 2,500 submissions.
+- **Pro**: $199/month, or $159 with yearly billing. 50,000 emails, 10,000 submissions, and follow-ups from your domain.
+- **Scale**: $499/month, or $399 with yearly billing. 200,000 emails and unlimited submissions.
 
 ### 2. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** people who know exactly what customers ask, and in what order
+- **Best for:** businesses that know which questions customers ask, and in what order
+- **Pricing:** Starter $15/month for 1,000 contacts, billed yearly
+- **What stands out:** multi-step automations on the cheapest plan
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email automation tool where you draw the path yourself. Send this, wait a week, see if they opened it, then send one of two things. You get the builder on the cheapest plan, so $15 a month is enough to find out if you like it.
+[ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation tool where you build the path each lead follows. You might send a price guide, wait a week, check whether the person opened it, and then send one of two different emails.
 
-It's at its best after you've done the same job a hundred times. Everybody asks about price, then about how long they'll be without a sink, then they go quiet for a month. If you know that, you can have the right answer waiting at each stop. If you're still guessing, you'll build a very elaborate guess.
+It works best when you already know your customers well. Suppose most people ask about price first, then about how long the work takes, and then go quiet for a month while they think. You can have the right email ready for each stage. If you don't know the pattern yet, it's easy to spend days building a complicated automation around a guess, so begin with three or four emails.
 
-Pro adds the fancy parts, like one email that shows different paragraphs to different people. It costs five times as much. Start small.
+The automation builder is included on Starter, which makes $15 a month a low price for what you can do with it. Plus adds generative AI and landing pages. Pro can show different paragraphs of the same email to different people, but it costs $79 a month.
 
-**Pros:**
-- Long automations on every plan
-- Low starting price
-- They'll move your contacts for free
+Compared with Sender, you get a more advanced builder and a CRM you can add on later. You do pay from the first month, though, and there's no free plan.
 
-**Cons:**
-- One login on Starter and Plus
-- Content that changes per reader needs Pro
-- Only yearly prices shown
+#### ActiveCampaign pros and cons
 
-**[Pricing](https://www.activecampaign.com/pricing) (1,000 contacts, billed yearly):**
-- Starter: $15/month
-- Plus: $49/month
-- Pro: $79/month, 3 users
+If you enjoy planning a customer's journey in detail and want room to make it more advanced over time, this is the strongest automation tool here at a small-business price.
 
-**The kitchen fitter pays:** $180 for the year, or 38 cents a lead
+If you've never sent a nurturing email before, it may be more than you need. Set up a simple series in Sender first and see whether people reply.
+
+**Where ActiveCampaign shines:**
+- **Good automation is affordable**: You can branch, wait and check for opens without paying for a higher plan.
+- **They help you move in**: Contact migration is free, so you can bring over an old list without doing it by hand.
+- **You have a way out**: There's a 14-day trial without a card and a 30-day money-back guarantee.
+
+**What could be improved:**
+- **One user on Starter and Plus**: A second person needs the Pro plan, which includes three.
+- **It gets more expensive with your list**: Starter goes from $15 at 1,000 contacts to $79 at 5,000.
+- **Monthly prices aren't shown**: The page only gives the price with yearly billing.
+
+#### ActiveCampaign pricing
+
+These [prices](https://www.activecampaign.com/pricing) are for 1,000 contacts, billed yearly:
+
+- **Starter**: $15/month. Automations, templates and an AI campaign builder.
+- **Plus**: $49/month. Landing pages, texts, WhatsApp and generative AI.
+- **Pro**: $79/month. Three users, conditional content and predictive sending.
+- **Enterprise**: $145/month. Five users, single sign-on and a Salesforce connection.
 
 ### 3. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** finding out whether any of this works before you pay for it
+- **Best for:** finding out whether nurturing works for you before you pay
+- **Pricing:** Free for 2,500 subscribers; Standard from $9/month
+- **What stands out:** automations with unlimited steps on the free plan
 
-[Sender](https://www.sender.net/) is an email tool with a free plan that's hard to argue with: 2,500 people, 15,000 emails a month, forms, and automations of any length. At 40 new leads a month it'd take the kitchen fitter five years to fill it up.
+[Sender](https://www.sender.net/) is an email and text marketing tool with one of the more generous free plans around. You get 2,500 subscribers, 15,000 emails a month, forms, popups and automations. At 40 new leads a month, it would take about five years to fill it.
 
-So if you're not sure nurturing is worth the bother, don't debate it. Set up one series, leave it running for three months and count the replies. There's live chat at any hour if you get stuck, even when you pay nothing.
+That makes it a low-risk way to test the idea. Write one series of four or five emails, connect it to the form on your website, and leave it running for three months. Then count how many people replied. You'll have a real answer about whether nurturing works for your business, and it won't have cost you anything but the writing time.
 
-The free emails carry Sender's logo at the bottom. Nobody minds that on a newsletter. Under a quote for a $30,000 kitchen it looks a little thrifty, and $9 a month takes it off.
+The automations follow the steps you set, much like ActiveCampaign's. There's less to configure, which is fine for a first series.
 
-**Pros:**
-- Free for 2,500 people, automation included
-- 24/7 chat on every plan
-- Forms and pop-ups
+One thing you may want to change fairly soon is the logo. Free emails include Sender's branding at the bottom. That's fine for a newsletter, but it can look out of place under a quote for a $30,000 kitchen. The Standard plan removes it.
 
-**Cons:**
-- One login and Sender's logo on Free
-- Automated texts need Professional
-- No prices for bigger lists on the page
+#### Sender pros and cons
 
-**[Pricing](https://www.sender.net/pricing/) (500 subscribers, full price):**
-- Free: up to 2,500 subscribers
-- Standard: $9/month
-- Professional: $15/month
+It's the natural starting point for anyone who isn't sure yet, and many small businesses won't need to move on from it.
 
-**The kitchen fitter pays:** nothing
+If several people handle your leads, the single login on Free will get in the way. HighLevel lets the whole team in, although it's a much larger tool.
+
+**Where Sender shines:**
+- **You can build a full series for free**: There's no limit on steps, so you don't have to cut your plan short.
+- **Help is always available**: Live chat and email support run around the clock, on the free plan too.
+- **Forms and popups are part of it**: You can collect leads and follow up with them in the same place.
+
+**What could be improved:**
+- **No lead scoring is mentioned**: You'll have to spot the most interested people from their replies.
+- **Texts cost more**: Automated text messages need the Professional plan.
+- **The free plan has a firm edge**: Past 2,500 subscribers, the next size up is $39 a month.
+
+#### Sender pricing
+
+The [regular monthly prices](https://www.sender.net/pricing/) for up to 500 subscribers are below, and there's often a sale on:
+
+- **Free**: up to 2,500 subscribers and one login.
+- **Standard**: $9/month. Three logins, A/B tests and no Sender logo.
+- **Professional**: $15/month. Ten logins and texts inside automations.
 
 ### 4. HubSpot
 
 [![HubSpot's homepage](/assets/blog/tools/hubspot.webp)](https://www.hubspot.com/)
 
-**Best for:** companies with more leads than their salespeople can call
+- **Best for:** companies with more leads than their salespeople can call
+- **Pricing:** Starter $20/month per seat; Professional $890/month plus $3,000 onboarding
+- **What stands out:** lead scores, emails and sales history on one record
 
-[HubSpot](https://www.hubspot.com/) is a CRM and marketing platform, and on its Professional plan it scores leads. People collect points for who they are and what they do. When somebody passes your number, a salesperson hears about it and can read the whole history before dialing.
+[HubSpot](https://www.hubspot.com/) is a CRM and marketing platform. On its Professional plan it can score leads, so people earn points for who they are and what they do. Once someone reaches the number you've set, a salesperson can be told, and they'll see every email and visit before they pick up the phone.
 
-Picture 400 inquiries a month and time for 60 calls. Somebody has to decide which 60, and points are fairer than whoever shouts loudest. Now picture 12 inquiries a month. You could read those over a coffee, and you'd learn more.
+This is useful when there's more demand than time. A company with 400 inquiries a month and enough salespeople to call 60 has to choose somehow, and a score is a fairer way to choose than going by whoever emailed last. With 12 inquiries a month, you could read each one yourself and probably learn more.
 
-That's the test for this one, because scoring starts at $890 a month plus $3,000 to begin, on a one-year commitment.
+Because scoring starts at Professional, it's by far the most expensive option on this list. You'd pay $890 a month and a required $3,000 for onboarding, with a commitment of one year. For our example of 480 leads, the first year comes to $13,680, or $28.50 for each lead.
 
-**Pros:**
-- Scores, emails and sales history in one place
-- No limit on automation steps from Professional
-- Free tools to try first
+There are cheaper ways in. The free tools give two users a basic CRM and 2,000 emails a month, and Starter includes short automations of up to ten steps.
 
-**Cons:**
-- No scoring on the $20 plan
-- The $3,000 onboarding isn't optional
-- No leaving halfway through the year
+#### HubSpot pros and cons
 
-**[Pricing](https://www.hubspot.com/pricing/marketing):**
-- Starter: $20/month per seat, automations up to ten steps
-- Professional: $890/month, 3 seats, 2,000 marketing contacts
+For a company with a sales team, a marketing person, and hundreds of leads a month, HubSpot can pay for itself by getting the right people called first.
 
-**The kitchen fitter pays:** $13,680 in the first year, or $28.50 a lead. She shouldn't.
+If you're a small business that wants to try scoring, it's hard to justify. Zoho Campaigns offers a basic version for $12 a month.
+
+**Where HubSpot shines:**
+- **The sales team can see what marketing sent**: Nobody calls a lead without knowing what they've already been sent.
+- **Automation can be as long as you need**: From Professional, there's no limit on the number of actions.
+- **You can start with the free CRM**: It lets you see how the system works before any sales call.
+
+**What could be improved:**
+- **Scoring isn't on Starter**: The step from $20 a seat to $890 is enormous.
+- **You pay for onboarding whether you want it or not**: The $3,000 is a one-time fee, but it's required.
+- **You're tied in for a year**: Professional can't be canceled partway through.
+
+#### HubSpot pricing
+
+Marketing Hub [pricing](https://www.hubspot.com/pricing/marketing) depends on seats and marketing contacts:
+
+- **Free tools**: two users and 2,000 emails a month, with HubSpot branding.
+- **Starter**: $20/month per seat, with 1,000 marketing contacts.
+- **Professional**: $890/month, or $800 billed yearly. Three seats and 2,000 marketing contacts.
+- **Enterprise**: $3,600/month plus $7,000 for onboarding.
 
 ### 5. Zoho Campaigns
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Best for:** small teams that are curious about scoring
+- **Best for:** small teams that want to try lead scoring cheaply
+- **Pricing:** Professional $12/month for 1,000 contacts
+- **What stands out:** contact scoring for a fraction of HubSpot's price
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email marketing tool with contact scoring for $12 a month. That's less than a decent lunch, for something HubSpot starts at $890.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email marketing tool, and its Professional plan includes contact scoring, advanced workflows and content that changes by reader. For 1,000 contacts that costs $12 a month.
 
-You have to make up the rules yourself, and your first ones will be wrong. Everyone's are. There's always a man who opens every single email and has no intention of buying anything, and if each open earns a point he'll be top of your list by summer. Give the points to things that cost effort, like asking for a price, and check the scores against the people who really bought.
+With scoring, you decide which actions earn points and how many. Someone who clicks through to your price page might get ten, and someone who opens an email might get one. When a contact's score passes a certain level, you know it's a good time to call.
 
-We have a longer guide to [lead scoring](/blog/what-is-lead-scoring), and a list of [scoring tools](/blog/best-lead-scoring-software) if you want to go further.
+Getting the rules right takes a few attempts. Some people open every email and never buy, so if opens are worth too much, they'll end up at the top of your list. Give more points to actions that take some effort, such as asking for a price, and compare the scores with the people who really became customers. Our guide to [lead scoring](/blog/what-is-lead-scoring) goes through this in more detail, and there's a list of [scoring tools](/blog/best-lead-scoring-software) if you want something more advanced.
 
-**Pros:**
-- The cheapest scoring on this list
-- Still only $52 a month at 5,000 contacts
-- 14-day trial without a card
+Make sure you choose Professional and not Standard. The $7 plan is good for newsletters, but it leaves out both scoring and the better workflows.
 
-**Cons:**
-- Standard leaves out scoring and branching
-- Expect to rewrite your rules
-- Texts are paid for separately
+#### Zoho Campaigns pros and cons
 
-**[Pricing](https://www.zoho.com/campaigns/pricing.html) (1,000 contacts):**
-- Standard: $7/month
-- Professional: $12/month, with scoring
+It's a sensible choice if people show interest through what they click, and you have enough leads for a pattern to appear.
 
-**The kitchen fitter pays:** $144 for the year, or 30 cents a lead
+If you only get ten inquiries a month, a score won't tell you anything you couldn't see by reading them. Ask a question on your form instead, and use Claritia or Sender to follow up.
+
+**Where Zoho Campaigns shines:**
+- **Scoring is cheap to test**: A year costs $144, less than a week of HubSpot Professional.
+- **It stays affordable**: Professional is $52 a month at 5,000 contacts.
+- **There's plenty of room for a team**: You get 20 users, compared with three on ActiveCampaign Pro.
+
+**What could be improved:**
+- **You write the rules yourself**: Plan to change them several times in the first few months.
+- **The cheaper plan is misleading for this job**: Standard can't score or run advanced workflows.
+- **Texts need separate credits**: They aren't included in the monthly price.
+
+#### Zoho Campaigns pricing
+
+The [prices](https://www.zoho.com/campaigns/pricing.html) for 1,000 contacts, billed monthly, are:
+
+- **Standard**: $7/month. Unlimited emails, A/B tests and ten users.
+- **Professional**: $12/month. Adds scoring, advanced segments and workflows, and 20 users.
+
+There's a free plan for 500 contacts, and a 14-day trial of the paid ones without a card.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and build a quote form with one sorting question, along with the emails for each answer.
 
 ### 6. HighLevel
 
-**Best for:** roofers, movers and other trades where a text beats an email
+- **Best for:** roofers, movers and other trades where customers answer texts
+- **Pricing:** Starter $97/month plus usage
+- **What stands out:** texts, calls, emails and a sales pipeline in one place
 
-[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform with texts, calls, emails and a pipeline together. A lead comes in, a workflow texts them, they text back, and the whole team can read it.
+[HighLevel](https://www.gohighlevel.com/) is a CRM and marketing platform. When a lead comes in, a workflow can text them within moments. If they reply, the conversation is saved on their record with any calls and emails, and the whole team can read it.
 
-Sometimes that's the best nurturing there is. You ask a homeowner if you should check in again in February. "Yes please," they say. No score will ever tell you as much as that did. All that's left is to write in February, and HighLevel won't forget.
+For a lot of local businesses, that's more effective than a series of emails. You might ask a homeowner whether you should check in again in February, and they text back "yes please." That tells you more than a score could. You then set the reminder or the message for February, and HighLevel takes care of the rest.
 
-You can't work out the bill in advance. Texts, calls and emails cost extra, the rates aren't on the pricing page, and they may start during the trial. Ask, then multiply by a normal month.
+The pipeline shows where each lead is, from first contact to signed quote. That's something Claritia, Sender and Zoho Campaigns don't offer by themselves.
 
-**Pros:**
-- Texts, calls and emails in one thread
-- Unlimited contacts and users
-- Your pipeline is right there
+It's difficult to know the full cost in advance. Texts, calls and emails are charged by use, the pricing page doesn't list the rates, and the fees can apply during the trial. Ask for them, and multiply by the number of messages you send in a normal month.
 
-**Cons:**
-- You won't know the full price until you ask
-- It takes some setting up
-- The trial starts billing by itself after 14 days
+#### HighLevel pros and cons
 
-**[Pricing](https://www.gohighlevel.com/pricing):**
-- Starter: $97/month, plus usage
-- Unlimited: $297/month, plus usage
+It's a strong option for a busy trade business with several people answering leads, especially if you're also paying for a separate CRM.
 
-**The kitchen fitter pays:** $1,164 for the year plus her texts, so $2.43 a lead and up
+If you work alone and mainly send emails, you'd be paying $97 a month for a system you'd barely use. ActiveCampaign does the email part for $15.
+
+**Where HighLevel shines:**
+- **You reach people where they reply**: Many customers will answer a text in minutes and leave an email for days.
+- **Everything about a lead is together**: Calls, texts, emails and the stage of the deal are all on one record.
+- **It doesn't charge by person**: Contacts and users are unlimited, so the office and the crew can both have access.
+
+**What could be improved:**
+- **You don't know the real price at first**: The $97 is only the base, and messages are extra.
+- **Setup takes effort**: You'll need to build your pipeline and workflows before it's useful.
+- **The trial turns into a subscription**: Billing starts automatically after 14 days, so set a reminder.
+
+#### HighLevel pricing
+
+Most small businesses only need the first of these [plans](https://www.gohighlevel.com/pricing):
+
+- **Starter**: $97/month plus usage. In our example that's $1,164 a year, or $2.43 a lead, before any messages.
+- **Unlimited**: $297/month plus usage, for running many separate accounts.
 
 ### 7. Follow Up Boss
 
 [![Follow Up Boss's homepage](/assets/blog/tools/follow-up-boss.webp)](https://www.followupboss.com/)
 
-**Best for:** real estate agents
+- **Best for:** real estate agents and teams
+- **Pricing:** Grow $69/month per person, or $58 billed yearly
+- **What stands out:** it collects leads from more than 200 sources
 
-[Follow Up Boss](https://www.followupboss.com/) is a CRM for people who sell houses. A buyer can look for a year and ask about homes on six different websites along the way, so the same person turns up again and again from different directions. Follow Up Boss gathers them from more than 200 sources, gives each one an agent, and keeps the emails going until the two of them meet.
+[Follow Up Boss](https://www.followupboss.com/) is a CRM made for real estate. Home buyers often look for a year and ask about properties on several websites along the way, so the same person can turn up in your inbox many times. Follow Up Boss brings those inquiries together and gives each person to one agent.
 
-You could bend it to fit another business. You'd spend a weekend renaming things and end up with something the other tools here already do.
+From there, automatic follow-ups by email and text keep the conversation going until the buyer is ready to view something. Lists show each agent who to contact next, and AI summaries help them catch up on a lead they haven't spoken to for a while.
 
-**Pros:**
-- Built around how homes are sold
-- 200+ lead sources
-- No contract
+You could use it in another industry, but you'd have to rename and rework quite a lot, and you'd end up with something HighLevel already offers.
 
-**Cons:**
-- Calling is $33 more per user on Grow
-- You pay per person
-- Little use outside real estate
+For one agent paying monthly, the first year costs $828. With 480 leads, that's $1.73 each.
 
-**[Pricing](https://www.followupboss.com/pricing):**
-- Grow: from $69/month, or $58 per user billed yearly
-- Pro: $416/month for 10 users, billed yearly
+#### Follow Up Boss pros and cons
 
-**The kitchen fitter pays:** nothing, because she doesn't sell houses. An agent on their own would pay $828 for the year.
+If you sell homes, it's the most suitable tool on this list, because the lead sources and routing are already set up for the way agents work.
 
-We also looked at [Freshsales](https://www.freshworks.com/crm/pricing/), a sales CRM that has scoring and email sequences on its Pro plan for $47 a user (read December 26, 2026). We couldn't read the prices for Encharge, Drip or Pipedrive.
+If you don't, there's no reason to choose it over the more general tools. Agents who mainly need a newsletter for past clients can also manage with something cheaper, such as Sender.
 
-## Lead Nurturing Software Comparison
+**Where Follow Up Boss shines:**
+- **It knows where property leads come from**: You don't have to build a connection for each listing site.
+- **Leads are shared out automatically**: They can go by turn, by price or by ZIP code, so none are left waiting.
+- **You can leave when you want**: There's no contract, and you get 14 days to try it.
 
-One person, 480 leads a year:
+**What could be improved:**
+- **Calling costs extra on Grow**: The add-on is $33 a month for each user.
+- **The price goes up with your team**: Five agents on Grow cost $290 a month with yearly billing.
+- **It's only for real estate**: The features that make it good don't help other businesses.
 
-| Tool | What decides the next email | First year | Per lead |
-|---|---|---|---|
-| Sender Free | Your steps | $0 | $0 |
-| Zoho Campaigns Professional | A score, or your steps | $144 | $0.30 |
-| ActiveCampaign Starter | Your steps | $180 | $0.38 |
-| Claritia Growth | Their answer | $708 | $1.48 |
-| HighLevel Starter | A conversation | $1,164 and usage | $2.43 and usage |
-| HubSpot Professional | A score | $13,680 | $28.50 |
+#### Follow Up Boss pricing
 
-Leave HubSpot out for a moment, and even the most expensive tool comes to $2.43 a lead before its texts. One extra kitchen pays for any of them for years. So don't choose on the third column. Choose on the second, because a cheap tool that's waiting for a signal your customers never give is just a quiet tool.
+The [plans](https://www.followupboss.com/pricing) are based on the number of users:
 
-## A Plan You Can Copy
+- **Grow**: $58/month per user billed yearly, or from $69 billed monthly.
+- **Pro**: $416/month for ten users, billed yearly, with unlimited calling and texting.
+- **Platform**: $833/month for 30 users, billed yearly.
 
-You can build this in anything above that joins a form to an automation. It takes one extra question.
+## Which lead nurturing tool should you choose?
+
+- You want leads to sort themselves with a form answer: **Claritia**
+- You want to design detailed automations for customers you know well: **ActiveCampaign**
+- You want to test the idea without spending anything: **Sender**
+- You want a sales team to call the most promising leads first: **HubSpot**
+- You want to try scoring on a small budget: **Zoho Campaigns**
+- You want to follow up by text and phone as well as email: **HighLevel**
+- You want to keep in touch with home buyers: **Follow Up Boss**
+
+If you're unsure, look at your last five customers. Write down the day each one first contacted you, the day they said yes, and one thing you wish you'd known at the start. The time between the two dates tells you how long your series should last. The third point tells you what your tool needs to find out.
+
+We also looked at [Freshsales](https://www.freshworks.com/crm/pricing/), a sales CRM with scoring and email sequences on its $47 Pro plan (per user, read December 26, 2026). We couldn't read the prices for Encharge, Drip or Pipedrive.
+
+## A lead nurturing plan you can copy
+
+You can build this plan in any tool above that connects a form to an automation. It uses the kitchen example, and it depends on one extra question:
 
 :::form
 title: Tell us about your kitchen
@@ -278,7 +364,7 @@ When would you like to be cooking in it? | Before Christmas / *Next year* / Just
 button: Ask for a price
 :::
 
-Then write a different set of emails for each answer:
+Each answer then gets its own emails:
 
 | | Before Christmas | Next year | Just collecting ideas |
 |---|---|---|---|
@@ -288,11 +374,11 @@ Then write a different set of emails for each answer:
 | After that | You call | One a month, three times | One every other month, twice |
 | Stop when | They book a visit | They ask for a visit | They pick a date, or unsubscribe |
 
-Don't skip the last row. Few things look sillier than an email saying "book your visit!" to someone whose kitchen you measured yesterday. And if you only have two free dates, say so. If you have nine, don't say two.
+The last row is important. Without it, someone whose kitchen you measured yesterday could get an email asking them to book a visit. Keep the dates honest as well. If you mention two free dates, there should really be two.
 
-It adds up quickly. Say one month's 40 people split into 8, 14 and 18. That's 24 emails for the first group, 84 for the second and 90 for the third, so 198 in all, spread over about seven months. Nobody keeps that up by hand next to a full-time job.
+It's more email than you might think. If one month's 40 leads split into 8, 14 and 18, that's 24 emails for the first group, 84 for the second and 90 for the third. The total is 198 emails over about seven months, which is hard to keep up by hand.
 
-Here's the one that does the most work. It goes to the "next year" people two weeks after they ask, when they're wondering about money and don't want to say so:
+The second email to the "next year" group probably does the most work. It arrives when people are thinking about money and may not want to ask:
 
 :::copy What makes one kitchen cost more than another
 **Subject:** Why two kitchens the same size can cost very different money
@@ -312,40 +398,28 @@ If you send me two photos, one of the sink and one of the wall you'd like to cha
 [Your name]
 :::
 
-It's worth reading even if they go with somebody else. And look at what it asks for. A person who gets up and photographs their sink is planning a kitchen, and you didn't need points to find that out.
+The email is helpful even if the reader chooses another company. It also asks for something small, and anyone who takes the trouble to send photos is seriously planning a kitchen.
 
-If you build it in Claritia, you describe the question and the three answers, and it drafts the form and all three sets of emails together. Check every date and price before you switch it on.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have the form and all three sets of emails drafted from your own question. Check every date and price before you switch it on.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with one sorting question, and see the emails it writes for each answer.
-
-## How to Choose Lead Nurturing Software
-
-Take your last five customers. For each one, write down the day they first got in touch, the day they said yes, and the one thing you wish you'd known on day one.
-
-The gap between the two dates tells you how long your emails need to last. The third thing tells you what to buy.
-
-If it's something they could have told you, like a start date, put it on the form and look at Claritia or Sender. If it's something they did, like coming back to your prices four times, you want scoring, and Zoho Campaigns is a cheap place to learn. If it's something they said on the phone, emails will only ever be a small part of it, and you want HighLevel.
-
-Whatever you pick, start with the "next year" people. They've told you when to write to them. You just have to do it.
-
-## FAQ
+## FAQs
 
 ### What is the best lead nurturing software for a small business?
 
-Sender if you want to start for free. Claritia if one question on a form can sort your leads, and HighLevel if you mostly sell by text. HubSpot when you have a sales team and more leads than it can call.
+Sender is the best place to start for free. Choose Claritia if one form question can sort your leads, or HighLevel if you mostly sell by text. HubSpot makes sense once you have a sales team with more leads than it can call.
 
 ### What's the difference between lead nurturing and lead scoring?
 
-Nurturing is keeping in touch. Scoring is a guess about who's closest to buying. If you can read all your inquiries yourself, you can do the first without the second.
+Nurturing means staying in touch with people until they're ready. Scoring is a way of estimating who's closest to buying. If you have time to read all your inquiries yourself, you can nurture leads without scoring them.
 
 ### Is a CRM the same as lead nurturing software?
 
-No. A CRM remembers people and deals, and nurturing software writes to them. HubSpot and HighLevel do both. If you need both, we've compared [CRMs with email marketing](/blog/best-crm-with-email-marketing).
+No. A CRM keeps track of people and deals, while nurturing software writes to them. HubSpot and HighLevel do both, and we compare more of these in our list of [CRMs with email marketing](/blog/best-crm-with-email-marketing).
 
 ### How long should you keep nurturing a lead?
 
-About as long as your slowest customers take, and then a bit. After that, send one email asking if they'd still like to hear from you, and take the silent ones off the list.
+Go a little longer than your slowest customers usually take to decide. After that, send one email asking if they'd still like to hear from you, and remove the people who don't respond.
 
 ### How often should you email a lead?
 
-Every few days if they want to start now. About once a month if it's next year. If you've got nothing useful to say this month, say nothing.
+Every few days if they want to start now, and about once a month if they're planning for next year. If you don't have anything useful to say one month, it's fine to skip it.

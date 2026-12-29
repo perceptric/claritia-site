@@ -6,15 +6,15 @@ kind: email
 date: 2027-05-03
 ---
 
-OptinMonster cost you $444 last year, which seemed fair. Then the renewal came, and it was $870. Same account, same three popups, and if you're honest, two of those are switched off.
+OptinMonster is often bought at one price and renewed at another. Pro, for example, costs $444 for the first year and $870 for each year after that. Both numbers are on the pricing page, but it's usually the renewal that makes people look around.
 
-Nobody hid it. The first-year price sits right next to the normal one on the page. But that's the moment a lot of people look at what they've got and realize it's a box that says "Join our newsletter", and that the newsletter itself is sent by some other tool with its own bill.
+There's a second cost as well. OptinMonster shows the popup and collects the address, and then a separate email tool has to send the welcome message and the newsletter. If your popups are fairly simple, you may be paying twice for something one tool can do.
 
-There are tools that do both. They show the box, collect the address and send the emails, and one of the 7 below does it for free. What they mostly can't do is decide exactly who sees which popup and when, because OptinMonster is really very good at that. So this comes down to whether you use it. We read every price on December 22, 2026, and ours on December 29. Claritia is our own tool, and it's first for teams where the popup is one job in a pile of five.
+This guide compares seven OptinMonster alternatives that handle both the popup and the emails. None of them matches OptinMonster for deciding exactly who sees which popup and when, so the first thing to work out is whether you use that. The prices are for a small business with 2,500 people on its list and one email a week.
 
-## What OptinMonster Costs After the First Year
+## What OptinMonster costs after the first year
 
-[OptinMonster](https://optinmonster.com/pricing/) is paid by the year. The plan you need depends on how many websites you have and how many impressions, which is how many times a popup gets shown in a month.
+[OptinMonster](https://optinmonster.com/pricing/) bills by the year. Your plan depends on how many websites you have and how many impressions you need, meaning how often your popups are shown in a month.
 
 | Plan | First year | After that | Impressions a month | Sites |
 |---|---|---|---|---|
@@ -23,228 +23,323 @@ There are tools that do both. They show the box, collect the address and send th
 | Pro | $444 | $870 | 25,000 | 3 |
 | Growth | $804 | $1,470 | 100,000 | 5 |
 
-Look at the third column when you're deciding, because that's the one you'll be living with.
+Compare alternatives with the "after that" column, since that's what you'll pay from the second year on.
 
-And know which plan your favorite feature is on. Exit intent, the popup that appears when someone's about to leave, is on Pro. So is getting rid of the OptinMonster badge. A lot of people buy it for exactly those two things, and for them the price is $870 and never was $108.
+It also helps to know which plan your features need. Exit intent, the popup that appears when someone is about to leave, starts on Pro. Removing the OptinMonster badge does too. If those are the reasons you bought it, your real price is $870 a year.
 
 [![OptinMonster's homepage](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
-## Is It Worth Keeping?
+## Is OptinMonster worth keeping?
 
-You can work this out before your coffee's cold. Take what you pay for a year and divide it by how many people the popups brought in.
+Divide what you pay in a year by the number of people your popups brought in. Your email tool can tell you how many joined.
 
-At $870 and 80 new people a month, that's about 91 cents each. If somebody on your list is likely to spend more than a dollar with you, ever, keep it and stop reading.
+- **80 new people a month:** $870 works out at about 91 cents each. If a subscriber is likely to spend more than that with you, keep it.
+- **10 new people a month:** it's $7.25 each. Some businesses can afford that, but a site with ten sign-ups a month rarely has enough visitors for detailed targeting to help. A simple popup from your email tool would probably do about as well.
 
-At $870 and 10 people a month, it's $7.25 each. For some businesses that's still fine. But a site that gets ten sign-ups a month doesn't have enough visitors for clever targeting to matter, so a plain box in your email tool would do roughly as well.
+Check this a month before your renewal date, so you have time to move if you decide to.
 
-Your email tool can tell you how many people joined. It's worth looking before the renewal and not the day after.
+## What to look for in an alternative
 
-## The 7 Best OptinMonster Alternatives in 2027
+- **Do you need exit intent?** Sender and Privy have it. The pricing pages for MailerLite, Omnisend, GetResponse and Flodesk don't mention it, and Claritia doesn't list it.
+- **Does it send the emails?** All seven can, which lets you drop a separate tool. Privy also sells popups alone if you'd rather keep the email tool you have.
+- **What does the price follow?** Most of these charge by the size of your list. Privy's popup plan counts page views, and Flodesk charges the same for everyone.
+- **Will it hide popups from subscribers?** Asking your regular customers to sign up again gets annoying quickly, so look for this before you switch.
 
-### Quick match
+## The 7 best OptinMonster alternatives in 2027
 
-| If this sounds like you | Start with |
-|---|---|
-| "The popup is the easy part. I have no time for the rest" | [Claritia](#1-claritia) |
-| "I want exit intent and I don't want to pay" | [Sender](#2-sender) |
-| "I have a shop and I like my email tool" | [Privy](#3-privy) |
-| "I just send a newsletter" | [MailerLite](#4-mailerlite) |
-| "I have a shop and I'd like one tool" | [Omnisend](#5-omnisend) |
-| "I email people a lot" | [GetResponse](#6-getresponse) |
-| "If it's ugly I'm not using it" | [Flodesk](#7-flodesk) |
+This table uses 2,500 contacts, billed yearly where the company offers it. OptinMonster Pro with MailerLite next to it would be $1,226 a year.
 
-To compare them, picture a tea shop. It has a website, 2,500 people on its list, and one email a week that goes out on Sundays. Today it pays for OptinMonster Pro and for MailerLite, which together is $1,226 a year.
+| Tool | Best for | Exit intent | A year for 2,500 people |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Popups, emails and social posts together | Not listed | [$564](/pricing) |
+| [Sender](#2-sender) | Exit intent for free | Yes, on Free | $0 up to 2,500 |
+| [Privy](#3-privy) | Better popups for an online shop | Yes | From $288, popups only |
+| [MailerLite](#4-mailerlite) | A simple newsletter | Not mentioned | $356 |
+| [Omnisend](#5-omnisend) | Shops that want one tool | Not mentioned | $600 |
+| [GetResponse](#6-getresponse) | Sending lots of emails | Not mentioned | $285 |
+| [Flodesk](#7-flodesk) | Design | Not mentioned | $456 |
+
+We read these prices on December 22, 2026, and Claritia's on December 29.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams who need the popup, the emails after it and the posts that bring people to it
+- **Best for:** small teams that need the popup, the emails after it and posts to bring people in
+- **Pricing:** Free plan; paid from $59/month, or $47 billed yearly
+- **What stands out:** the popup and the email it promises are written at the same time
 
-[Claritia](/) is a marketing platform for small teams that puts forms, email and social posts in one place, and it's our own product. A popup makes a promise. "Get 10% off your first order." Somebody still has to write the email with the 10% in it, and the one after that, and something on Instagram so there's anybody on the website to begin with.
+[Claritia](/) is an AI marketing platform for campaigns, email, social posts and forms. You give it a goal, such as "grow our list before the holidays," and it drafts a sign-up form, a welcome email and a few social posts that all mention the same offer.
 
-You type what you want, like "grow our list before the holidays", and it drafts all of that together. You read it, change it, and approve it. The form can open as a popup, slide in from the side, or wait behind a button in the corner. You pick one and paste a small piece of code into your site.
+Any form can open as a popup, slide in from the side of the page, or sit behind a button in the corner. You choose one and paste a line of code into your website. From there, a workflow sends the [emails](/platform/email) you've approved, with delays and branches if you want different messages for different people.
 
-Now what's missing. We don't list exit intent, prize wheels or A/B tests for forms. If you've got four audiences and a different offer for each, OptinMonster is miles ahead of us and you should pay them.
+This helps most when the popup itself was never the problem. If you offer 10% off, someone still has to write the email with the code and the reminder a few days later, and getting those drafted along with the form saves a good part of the work.
 
-**Pros:**
-- The popup and its [emails](/platform/email) are drafted together
-- Social posts on the same calendar
-- No contact limit
+Claritia's popups are simple compared with OptinMonster's. It doesn't list exit intent or prize wheels, and you can't run A/B tests on forms.
 
-**Cons:**
-- No exit intent
-- No A/B tests on forms
-- The Free plan stops at 500 emails a month
+#### Claritia pros and cons
 
-**Pricing:**
-- Free: $0, 500 emails a month
-- Growth: $59/month, or $47 billed yearly, 10,000 emails a month
+Pick Claritia if sign-ups are one of several marketing jobs you're trying to keep up with and you'd like them handled in one tool. It costs less than half of OptinMonster Pro and MailerLite combined.
 
-**The tea shop pays:** $564 a year
+If you show four audiences four different offers, OptinMonster's targeting is far better and probably worth its price. If you only want a popup and a newsletter, Sender and MailerLite are both cheaper.
+
+**Where Claritia shines:**
+- **The follow-up gets written**: The welcome email is drafted when the form is, so new subscribers aren't left waiting for a message nobody had time to write.
+- **It brings visitors as well**: Posts for LinkedIn, Instagram, X and Facebook sit on the same calendar. A popup can't collect anyone if the site is quiet.
+- **Your list size doesn't affect the price**: Contacts are unlimited, so a longer list doesn't cost more by itself the way it does with MailerLite. You pay for the emails you send.
+
+**What could be improved:**
+- **No exit intent**: If most of your sign-ups come from people about to leave, that's a real loss.
+- **No tests for forms**: You'd have to change the wording and compare months yourself.
+- **The Free plan is for trying things out**: It has 500 emails a month, 100 form submissions and one user, and shows a badge on your forms.
+
+#### Claritia pricing
+
+A weekly email to 2,500 people is about 10,000 a month, which is what Growth includes:
+
+- **Free**: $0, with 500 emails and 100 AI credits a month.
+- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails and 2,500 form submissions.
+- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails and 10,000 form submissions.
+- **Scale**: $499/month, or $399 billed yearly, for 200,000 emails and unlimited form submissions.
 
 ### 2. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** getting exit intent without paying for it
+- **Best for:** getting exit intent without paying for it
+- **Pricing:** Free plan for up to 2,500 subscribers; Standard from $9/month; Professional from $15/month
+- **What stands out:** popup features on the free plan that OptinMonster keeps for its higher plans
 
-[Sender](https://www.sender.net/) is an email and text message tool with popups built in. Exit intent, prize wheels, popups that wait until someone has scrolled: they're all on the free plan. OptinMonster keeps the first of those for Pro and the second for Growth. We checked the page twice.
+[Sender](https://www.sender.net/) is an email and text message tool with popups included. Its free plan has exit-intent popups, prize wheels and popups that wait until someone has scrolled. At OptinMonster, exit intent starts on Pro and prize wheels on Growth.
 
-It'll also hide the popup from people who've already joined. That sounds small until you think about how your regulars feel, being asked to subscribe to the thing they came from.
+You can also hide a popup from people who are already on your list. It's a small setting that makes a real difference to regular visitors.
 
-The free plan allows 2,500 people and 15,000 emails a month. The tea shop has exactly 2,500, so it fits today and won't by the weekend. And the page we read didn't show prices for bigger lists. Look that up before you move in.
+Automation is free as well, with no limit on the number of steps, so you can set up a full welcome series before paying anything. The free plan allows 15,000 emails a month, which covers a weekly email to 2,500 people with some to spare.
 
-**Pros:**
-- Exit intent and prize wheels for free
-- Knows who's already on your list
-- 15,000 free emails a month
+What we couldn't find is the price beyond that size. The page we read only showed plans for 500 subscribers, so use its calculator to see what you'd pay at 3,000 or 5,000 before you move your list.
 
-**Cons:**
-- Sender's branding until you pay
-- A/B tests need a paid plan
-- We couldn't see what a bigger list costs
+#### Sender pros and cons
 
-**[Pricing](https://www.sender.net/pricing/):**
-- Free: 2,500 subscribers, 15,000 emails a month
-- Standard: from $9/month for 500 subscribers
+For a small business on a tight budget, Sender is the best place to begin on this list. You get the popup, the welcome emails and the newsletter for nothing.
 
-**The tea shop pays:** nothing, until subscriber number 2,501
+If your list is already over 2,500 or growing quickly, compare the paid price with MailerLite and GetResponse first. Shops that need cart reminders tied to their products should look at Omnisend.
+
+**Where Sender shines:**
+- **A generous free plan**: 2,500 subscribers is ten times what MailerLite or Omnisend gives you for free.
+- **Advanced popups from the start**: You don't have to upgrade to find out whether exit intent works on your site.
+- **Support at any hour**: Email and live chat help are available on every plan, including the free one.
+
+**What could be improved:**
+- **Sender's branding on Free**: It comes off when you pay for Standard.
+- **No free A/B tests**: Those start on Standard, too.
+- **Bigger lists are hard to price**: Without published numbers to compare, you'll need to check the calculator yourself.
+
+#### Sender pricing
+
+The [plans page](https://www.sender.net/pricing/) shows prices for 500 subscribers. A sale to December 31 takes 30% off yearly billing:
+
+- **Free**: $0. 2,500 subscribers, 15,000 emails a month, popups and automation.
+- **Standard**: $9/month. 6,000 emails a month and 3 seats, with A/B tests and Sender's branding removed.
+- **Professional**: $15/month. 12,000 emails, 10 seats and texts in automations.
 
 ### 3. Privy
 
-**Best for:** online shops that want better popups and nothing else changed
+- **Best for:** online shops that want better popups and like their email tool
+- **Pricing:** popups only from $24/month; email with popups from $30/month; 15-day free trial
+- **What stands out:** you can buy the popups on their own
 
-[Privy](https://www.privy.com/) is a popup, email and text tool for online stores. It's the nearest thing to OptinMonster here. It has exit intent, spin-to-win, quizzes, and popups that step in when somebody's about to walk away from a full cart.
+[Privy](https://www.privy.com/) makes popups, email and text messages for online stores. In terms of popup features, it's the closest to OptinMonster here. You get exit intent, spin-to-win wheels, quizzes, A/B tests and cart savers, which are popups shown to people who are about to leave with something in their cart.
 
-You can buy just the popups, which nobody else on this list offers. If you love your email tool, keep it. Privy hands new people over to Shopify, BigCommerce, Wix or Klaviyo.
+It's also the only tool on this list that sells popups without the email part. New contacts sync to Shopify, BigCommerce or Wix, and to other tools including Klaviyo, so you can replace OptinMonster and leave everything else alone.
 
-Watch how it counts. The popup plan goes by page views, and one person looks at a lot of pages. If 2,000 people each open six, you're at 12,000, and the first price stops at 10,000.
+Read how it counts before you compare prices. The popup plan is based on page views, and one shopper looks at a lot of pages. If 2,000 people each open six, that's 12,000 views, and the $24 price stops at 10,000.
 
-**Pros:**
-- Popups on their own, if that's all you want
-- A/B tests and exit intent on that plan
-- No yearly contract
+The email plan counts contacts instead, starting at $30 for up to 1,500. The page doesn't give prices for larger lists or more page views.
 
-**Cons:**
-- Priced by page views, which add up fast
-- Not much use without a store
-- No prices for bigger shops on the page
+#### Privy pros and cons
 
-**[Pricing](https://www.privy.com/pricing):**
-- Popups only: from $24/month, up to 10,000 page views
-- Email: $30/month for up to 1,500 contacts, popups included
+Privy is the most natural switch for a Shopify store that uses OptinMonster's better features and doesn't want to pay for Pro or Growth. You keep the features and pay by the month.
 
-**The tea shop pays:** from $288 a year for the popups, and keeps MailerLite
+Without a store, it isn't much use, since most of its extras are about carts and coupons. Sender gives you exit intent for a normal website.
+
+**Where Privy shines:**
+- **You don't have to change your email tool**: That saves you moving a list and rebuilding your automations.
+- **Shop-specific popups**: Cart savers and quizzes are designed for people choosing products, so there's less to set up yourself.
+- **No yearly contract**: You can try it through a busy season and stop afterward.
+
+**What could be improved:**
+- **Page views add up**: A shop with loyal, browsing customers can pass 10,000 sooner than expected.
+- **Larger prices aren't published on the page**: Ask what 25,000 views would cost before you install it.
+- **No free plan**: Once the 15 days are over, you need to pay.
+
+#### Privy pricing
+
+There are two ways to [pay](https://www.privy.com/pricing), and texts are an add-on:
+
+- **Popups and displays only**: from $24/month for up to 10,000 page views, with A/B tests and landing pages.
+- **Email**: $30/month for up to 1,500 contacts, with unlimited emails, automations and popups.
+- **Text messages**: 250 credits a month are included, and unused ones roll over.
 
 ### 4. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** people who are already paying for it
+- **Best for:** people who already send their newsletter with it
+- **Pricing:** Free plan; Comfort $33/month for 2,500 subscribers; Power $49/month
+- **What stands out:** if it's your email tool today, there's no list to move
 
-[MailerLite](https://www.mailerlite.com/) is a newsletter tool, and popups are one of the kinds of form it makes. If you've got it running next to OptinMonster, like the tea shop does, there's nothing to move. Your people are already in there. Make the popup, put it on the site, take the old one off. That's a quiet Tuesday morning and it's worth $870 a year.
+[MailerLite](https://www.mailerlite.com/) is a newsletter tool, and popups are one of the types of form it can make. Plenty of people run it next to OptinMonster without realizing the two overlap.
 
-The page doesn't mention exit intent. If you'd miss it, ask them.
+If that's your setup, switching takes very little. Create the popup in MailerLite, add it to your site, and turn off the old one. New sign-ups go straight to the list you already use, and an automation can welcome them. You'd save $870 a year.
 
-**Pros:**
-- Nothing to move if it's already your email tool
-- Simple enough for anyone
-- Unsubscribed people don't count
+What you lose is control. MailerLite's targeting is basic next to OptinMonster's, and its pricing page doesn't mention exit intent. For a single "get our newsletter" popup, that's unlikely to matter.
 
-**Cons:**
-- No word on exit intent
-- Three forms for free, ten on Comfort
-- Basic next to OptinMonster when it comes to targeting
+The Comfort plan has room for ten forms and 50 automations, so a small site shouldn't hit a limit. The free plan has three forms but stops at 250 subscribers.
 
-**[Pricing](https://www.mailerlite.com/pricing) (2,500 people):**
-- Free: up to 250 people
-- Comfort: $33/month, or $29.70 billed yearly
+#### MailerLite pros and cons
 
-**The tea shop pays:** $356 a year. If you're thinking of leaving MailerLite as well, here are some [alternatives to that](/blog/best-mailerlite-alternatives).
+MailerLite is a good fit for a simple website with one or two popups and a regular newsletter. It's easy to use, and you can probably set it up in a morning.
+
+If your popups are tied to products or carts, Omnisend and Privy know much more about shopping. If you're thinking of leaving MailerLite too, here are some [MailerLite alternatives](/blog/best-mailerlite-alternatives).
+
+**Where MailerLite shines:**
+- **Nothing to migrate**: For existing customers, this is the quickest and cheapest option on the list.
+- **Easy to learn**: Forms, emails and automations are laid out simply, so occasional users won't get lost.
+- **You only pay for active subscribers**: Anyone who unsubscribes stops counting toward your bill.
+
+**What could be improved:**
+- **Few targeting options**: You can't build the kind of detailed rules OptinMonster is known for.
+- **Exit intent is unclear**: It isn't on the page we read, so ask support if you depend on it.
+- **The free plan is small**: Most people switching from OptinMonster will already have more than 250 subscribers.
+
+#### MailerLite pricing
+
+For [2,500 subscribers](https://www.mailerlite.com/pricing), you'd pay:
+
+- **Comfort**: $33/month, or $29.70 billed yearly, with 10 forms and 3 seats.
+- **Power**: $49/month, or $44.10 billed yearly, with unlimited forms, emails and seats.
 
 ### 5. Omnisend
 
-**Best for:** shops that want the whole thing in one place
+- **Best for:** online shops that want popups and email in one place
+- **Pricing:** Free plan; Standard $30/month for 2,000 contacts or $50 for 3,000; Pro $59/month
+- **What stands out:** it connects the sign-up to what the shopper does next
 
-[Omnisend](https://www.omnisend.com/) is an email and text marketing tool for online stores. A shopper gives you her email for 10% off. She gets the code. She puts a tin of Darjeeling in the cart and disappears, and an hour or a day later there's a reminder. Because one tool did all of that, it knows it's the same woman all the way through.
+[Omnisend](https://www.omnisend.com/) is an email, text and web push tool for online stores. A visitor gives you her email in a popup and gets a discount code. If she then adds something to her cart and leaves, Omnisend can send a reminder later, because it already knows who she is and what she looked at.
 
-If you don't sell products, most of it would sit there unused.
+That's hard to do well with OptinMonster and a separate email tool, where the popup and the purchase live in different places. Omnisend comes with ready-made workflows for abandoned carts, welcome emails and messages after a purchase, so you can start from those.
 
-**Pros:**
-- Popups, welcome emails and cart reminders in one tool
-- Works with Shopify, WooCommerce, BigCommerce and Wix
-- They'll move you over for free
+It connects to Shopify, WooCommerce, BigCommerce and Wix, and their team will move your account over for free in up to five days.
 
-**Cons:**
-- Built for stores and only for stores
-- The free plan has 250 contacts
-- Texts need Pro
+The price depends on your list and rises in steps. With 2,500 contacts, you're past the 2,000 step on Standard, so you'd pay $50 a month for 3,000. Pro costs $59 and covers 2,500 with unlimited emails, which may be the better deal if you send more than once a week.
 
-**[Pricing](https://www.omnisend.com/pricing/):**
-- Free: 250 contacts, 500 emails a month
-- Standard: $30/month for 2,000 contacts, $50 for 3,000
-- Pro: $59/month for up to 2,500 contacts
+#### Omnisend pros and cons
 
-**The tea shop pays:** $600 a year on Standard, at the 3,000 step
+Omnisend is a strong choice for a shop that's ready to run everything from one tool. Recovering a few abandoned carts a month could cover the bill.
+
+If you sell services or run a blog, most of its features won't apply to you. MailerLite does the same basic job for less.
+
+**Where Omnisend shines:**
+- **Popups that know your shop**: Sign-ups, carts and orders are all in one account, so follow-up emails can be specific.
+- **Free migration**: You don't have to move contacts and workflows on your own.
+- **24/7 support**: Help is there on evenings and weekends, which is when many small shops do their marketing.
+
+**What could be improved:**
+- **Only for stores**: Without products and orders, there's little reason to choose it.
+- **A small free plan**: 250 contacts and 500 emails a month is enough for a look around.
+- **Text messages need Pro**: On Standard, you're limited to email and web push.
+
+#### Omnisend pricing
+
+Standard sends 12 times your list size each month. [Paying for three months at once](https://www.omnisend.com/pricing/) takes 30% off those months:
+
+- **Free**: $0. 250 contacts and 500 emails a month.
+- **Standard**: $30/month for 2,000 contacts, or $50 for 3,000.
+- **Pro**: $59/month for up to 2,500 contacts. Unlimited emails, texts and advanced reports.
 
 ### 6. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** people with a lot to say
+- **Best for:** people who email their list often
+- **Pricing:** Starter $29/month for 2,500 contacts, or $23.78 billed yearly; Marketer $69/month
+- **What stands out:** unlimited emails on the cheapest plan, with popups included
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform with popups, banners and bars on every plan. The bar is the thin strip across the top of a page. If you can't stand popups yourself, use that. It does a similar job and doesn't get in anyone's way.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform that includes popups, banners and bars on every plan. A bar is the thin strip across the top of a page. If you find popups too pushy, it's a good alternative, since people can read it or ignore it without closing anything.
 
-There's no limit on sending, on any plan. The tea shop could write every day in December and pay the same. (It shouldn't.)
+You can send as many emails as you like. A shop that writes weekly for most of the year and daily in December pays the same each month, while MailerLite's Comfort plan and Omnisend's Standard plan both limit sending by list size.
 
-Starter lets you build one automation of your own. One popup with one series behind it works fine. The moment you'd like two, the price goes from $29 to $69.
+Starter also includes landing pages, AI writing, a welcome series and one automation of your own. That's enough for one popup with one set of emails behind it.
 
-**Pros:**
-- Unlimited emails
-- Bars and banners as well as popups
-- Landing pages included
+The trouble starts when you want a second automation. Marketer is the next plan up, and at 2,500 contacts it costs $69 instead of $29.
 
-**Cons:**
-- One automation of your own on Starter
-- A big step up to the second
-- More tool than most small lists need
+#### GetResponse pros and cons
 
-**[Pricing](https://www.getresponse.com/pricing) (2,500 contacts):**
-- Starter: $29/month, or $23.78 billed yearly
-- Marketer: $69/month
+Paid yearly, Starter is the cheapest paid option here for 2,500 people, at $285. It suits a business with one main offer and a lot to say about it.
 
-**The tea shop pays:** $285 a year
+If you run different popups for different pages, you'll outgrow Starter fast. Sender doesn't limit automation steps even on its free plan, and MailerLite's Comfort includes 50 automations.
+
+**Where GetResponse shines:**
+- **No sending limit**: You never have to count emails before a busy season.
+- **More than one way to ask**: Bars, banners and popups let you try something gentler on some pages.
+- **Landing pages from Starter**: You can send people from social media to a proper sign-up page as well.
+
+**What could be improved:**
+- **Only one automation of your own on Starter**: A second one adds $40 a month.
+- **No word on exit intent**: The plans page doesn't mention it either way.
+- **It's a big tool**: Webinars, funnels and courses are aimed at people who sell online, and you may never open them.
+
+#### GetResponse pricing
+
+[Yearly billing](https://www.getresponse.com/pricing) saves 18%. For a list of 2,500:
+
+- **Starter**: $29/month, or $23.78 billed yearly. Popups, landing pages and unlimited emails.
+- **Marketer**: $69/month, or $56.58 billed yearly. Unlimited automations and abandoned cart emails.
+- **Creator**: $79/month, or $64.78 billed yearly. Webinars, courses and a website builder.
 
 ### 7. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** brands where the packaging matters
+- **Best for:** brands that care a lot about design
+- **Pricing:** Free plan for forms; Email $46/month, or $38 billed yearly; Everything $99/month
+- **What stands out:** popups and emails that match, at a price that never rises with your list
 
-[Flodesk](https://flodesk.com/) is an email tool for people with strong opinions about type. The popup and the first email come from the same family of templates, so it all looks like one shop. A tea company that spends three months choosing its tins would be happy here.
+[Flodesk](https://flodesk.com/) is an email tool known for its design. The popup and the first email come from the same set of templates, so a visitor sees one consistent look from your website to their inbox. If you've spent money on packaging or photography, you'll appreciate that.
 
-The price is flat. It's a bit high at 2,500 people and it'll look like a bargain at 25,000. You can make the popups for free, but you can't send anything until you pay.
+You pay a flat price for any number of subscribers. At 2,500, Flodesk is more expensive than MailerLite, $456 against $356 for a year. By 10,000 it's far cheaper, because MailerLite charges $80.10 a month at that size and Flodesk still charges $38.
 
-**Pros:**
-- Beautiful without trying
-- Same price at any list size
-- Unlimited emails
+Forms are available on the free plan, although you can't send any emails until you upgrade. That makes the free plan useful only for collecting addresses or trying out the editor.
 
-**Cons:**
-- The free plan doesn't send
-- One seat on the Email plan
-- No mention of exit intent
+As with MailerLite, we didn't see exit intent mentioned, and the popups are there to look good and collect an address. Detailed targeting isn't part of the pitch.
 
-**[Pricing](https://flodesk.com/pricing):**
-- Free: forms and landing pages
-- Email: $46/month, or $38 billed yearly
+#### Flodesk pros and cons
 
-**The tea shop pays:** $456 a year
+Flodesk makes most sense for a one-person brand with a list that's getting bigger. It stays simple, and so does the bill.
 
-## OptinMonster Alternatives Comparison
+If two people need to log in, the price jumps to $99 for Everything. A team would be better off with Sender or MailerLite, which both include three seats on their first paid plan.
 
-The same tea shop all the way down: 2,500 people, an email every Sunday, a popup on the website. Yearly billing where there is any, normal prices, rounded.
+**Where Flodesk shines:**
+- **Good design without effort**: The templates do most of the work, so you can match your brand quickly.
+- **Predictable cost**: A popup that doubles your list doesn't change what you pay.
+- **Unlimited emails**: As with GetResponse, there's nothing to count.
+
+**What could be improved:**
+- **You can't send for free**: Expect to pay from the day you want to write to anyone.
+- **One seat on the Email plan**: A colleague can't help without an upgrade.
+- **Limited popup controls**: Shops used to OptinMonster's triggers will notice the difference.
+
+#### Flodesk pricing
+
+[Flodesk](https://flodesk.com/pricing) has a 14-day trial and three plans:
+
+- **Free**: $0, for forms, landing pages and a link-in-bio page.
+- **Email**: $46/month, or $38 billed yearly, with unlimited subscribers and emails.
+- **Everything**: $99/month, or $79 billed yearly. This is the plan for selling through checkouts or adding a second and third person.
+
+## What a year costs, side by side
+
+Here's the same business in every row, with 2,500 people, a weekly email and a popup on its website. Prices are the normal ones, billed yearly where possible, and rounded:
 
 :::chart
 title: A year of popups and a weekly email for 2,500 people
@@ -259,33 +354,38 @@ GetResponse Starter: 285
 Sender Free: 0
 :::
 
-| Tool | Exit intent | Sends the emails too |
-|---|---|---|
-| OptinMonster | From Pro | No |
-| Sender | Yes, free | Yes |
-| Privy | Yes | Yes, or popups alone |
-| [Claritia](/pricing) | We don't list it | Yes |
-| MailerLite, Omnisend, GetResponse, Flodesk | Not on the pages we read | Yes |
+Privy isn't in the chart because its page doesn't show an email price for 2,500 contacts. Its popups alone, with MailerLite for the emails, would come to about $644 a year.
 
-We know where we are in that chart. If popups and a newsletter are all you need, MailerLite and Sender do it for less, and you should let them.
+If a popup and a newsletter are all you need, Sender, GetResponse and MailerLite are the cheaper choices. Claritia only makes sense at $564 if you'd also use it for social posts and campaigns.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have the popup and the email it promises drafted together, in your own colors.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get a popup and its welcome email drafted in your own colors.
 
-## Three Popups You Can Copy
+## Which OptinMonster alternative should you choose?
 
-You only ever see your own popups one at a time. A visitor who opens four pages and has to close four of them goes away with one clear memory of your business, and it isn't the tea.
+- You also need to write the emails and posts around the popup: **Claritia**
+- You want exit intent and have no budget: **Sender**
+- You run a shop and only want better popups: **Privy**
+- You already send your newsletter with it: **MailerLite**
+- You run a shop and want a single tool: **Omnisend**
+- You send a lot of emails: **GetResponse**
+- You want everything to look beautiful: **Flodesk**
+- You use detailed targeting every week: stay with **OptinMonster**
 
-Three is plenty. One when they've had a look around, one when they've just read something useful, and one on the way out.
+## Three popups you can copy
+
+Most sites need three popups at the most. Any more, and visitors spend their time closing boxes. These examples are for a tea shop, and you can swap in your own offer.
+
+The first is for someone who has been looking around for a little while:
 
 :::copy After about 20 seconds
 **One tea every Sunday**
 
-We write to you once a week about one tea and how not to ruin it. The first one comes with 10% off.
+We write to you once a week about one tea and how to brew it. The first one comes with 10% off.
 
 **[Send me Sunday's]**
 :::
 
-It says what they'll get and how often. "Join our newsletter" says neither, which is why nobody does.
+It tells people what they'll get and how often. "Join our newsletter" doesn't say either.
 
 :::copy At the end of an article
 **Want the brewing times on one page?**
@@ -295,7 +395,7 @@ Tell us where to send it. It fits on the inside of a cupboard door.
 **[Email it to me]**
 :::
 
-Somebody who's just read 900 words about water temperature would like that. A discount on mugs at the same moment would be like being interrupted.
+This one works because it's related to what the visitor just read. A discount on mugs in the same spot would feel like an interruption.
 
 :::copy When they're leaving the cart
 **Not today?**
@@ -305,11 +405,9 @@ We'll tell you when this one's on offer, and that's all we'll write about.
 **[Let me know]**
 :::
 
-That last promise has to be true. If they said yes to one offer, don't put them on the Sunday list and hope.
+If you make that promise, keep it. Someone who asked about one offer shouldn't be added to the weekly list. This popup also needs exit intent, so you'd use Sender, Privy or OptinMonster for it. The first two work in any tool here.
 
-The third one needs exit intent, so that's Sender, Privy or OptinMonster. The first two work anywhere.
-
-Before you switch any of them on:
+Check these before you switch anything on:
 
 :::checklist Before it goes live
 - It shows once, then leaves that person alone for a couple of weeks
@@ -318,36 +416,32 @@ Before you switch any of them on:
 - The first email has the code right at the top
 :::
 
-The last one matters more than the rest put together. They gave you their address for 10% off and they've opened the email to get it. Our [welcome email guide](/blog/welcome-email) has some wording if you're stuck.
+The last point matters most, because the code is why they signed up. If you need help with the wording, our [welcome email guide](/blog/welcome-email) has examples.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and see what it writes for your next sign-up offer.
 
-If you use the targeting, and you know what a sign-up is worth, pay the $870 and don't feel bad about it. If you use one box, look at what your email tool already does before you look at anything else.
-
-For exit intent on no budget, Sender. For a shop, Privy or Omnisend. For a team that also has to write everything the popup leads to, try Claritia. Put your renewal date in the calendar now, a month early, with the real number next to it.
-
-## FAQ
+## OptinMonster alternatives FAQs
 
 ### Is there a free version of OptinMonster?
 
-You can try it with 500 impressions. When you've used them up, it moves you to the paid Plus plan by itself, so keep an eye on it.
+You can try it for free with 500 impressions. When you pass that number, your account moves to the paid Plus plan automatically, so keep an eye on the count.
 
 ### What's the best free OptinMonster alternative?
 
-Sender, because exit intent and 2,500 subscribers are both on the free plan.
+Sender. Its free plan includes exit intent, automation and up to 2,500 subscribers.
 
 ### Do popups still work?
 
-When the offer fits the page, they can. You'll only find out on your own site. Run one for a month and compare the sign-ups with the month before.
+They can, if the offer fits the page. The only way to know for your site is to run one for a month and compare sign-ups with the month before.
 
 ### Can I use OptinMonster with my email tool?
 
-Yes, that's the idea of it. The cheapest plan only has basic connections, and Zapier and webhooks start on Pro, so check that yours is covered.
+Yes, it's designed to work with one. Basic only has basic connections, while Zapier and webhooks start on Pro, so make sure your tool is covered by the plan you choose.
 
 ### Does Claritia have popups?
 
-Yes, any [Claritia form](/platform/forms) can open as one, on every plan and in the trial.
+Yes. Any [Claritia form](/platform/forms) can open as a popup on every plan, including Free. It doesn't list exit intent.
 
 ### What happens to my subscribers if I cancel?
 
-If they've been going to your email tool, they're already there. Export anything that only lives in OptinMonster before the plan ends.
+If OptinMonster passes them to your email tool, they're already safe there. Export anything that's only stored in OptinMonster before your plan ends.

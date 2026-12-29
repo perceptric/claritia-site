@@ -6,307 +6,366 @@ kind: social
 date: 2027-06-17
 ---
 
-You sign a new client. They'd like Instagram, Facebook and, since they've already got one, X. Your plan has plenty of room. Then the Vista Social bill comes and it's $29 higher, because X is charged separately, per profile, on every plan.
+Vista Social does a lot, and its plans leave plenty of room for social profiles. The part that surprises people is X. It isn't included in any plan, and connecting it costs $29 a month for each profile. A single business may not mind that, but an agency pays it again for every client. Four clients on X add $116 to a $199 plan.
 
-One business would shrug at that. An agency pays it for each client, every month, for as long as they stay. Four clients on X is $116 on top of a $199 plan. At some point you find yourself working out how many of the dentist's posts got a reply this year.
+This guide compares seven alternatives for small agencies, with the cost of X included in every total. It also covers what you'd give up by leaving, because Vista Social has a few features that cheaper tools don't.
 
-This list is for that moment. It has seven other tools, each one priced for a small agency with X included. But we'll begin with a cheaper idea, which is to ask your clients whether they still want X in the first place. Some of you will be able to stop there.
+Before any of that, it's worth checking whether your clients still need X. If some of them don't, you could cut the bill without moving anything.
 
-Everything was priced on December 22, 2026, paying by the month. Claritia is our own tool, priced on December 29. It's first for agencies who do their clients' emails as well, and it needs a separate plan for each client, so for posts alone it isn't the bargain here.
+## What does the X fee really cost?
 
-## What the X Fee Really Costs
+[Vista Social](https://vistasocial.com/pricing/) charges the same $29 whether an account posts four times a day or once a month. The best way to judge it is to divide the fee by the number of posts:
 
-[Vista Social](https://vistasocial.com/pricing/) charges the same $29 for an account that posts four times a day and for one that says happy new year. So divide it by the posts.
-
-| X posts a month, for one client | What each one costs you |
+| X posts a month, for one client | Cost per post |
 |---|---|
 | 4 | $7.25 |
 | 10 | $2.90 |
 | 30 | $0.97 |
 | 60 | $0.48 |
 
-At 48 cents, forget about it. At $7.25, before anyone's written a word, you'd want to know that somebody's reading.
+At 48 cents a post, the fee hardly matters. At $7.25, you'd want to know that someone is reading.
 
-Look at the last three months of each client's X account and count two things: clicks and replies. Then send the client those numbers next to their Instagram numbers and ask one question. "Would you rather we spent this time on one more Instagram post a week?" Most people have never been asked. A few will tell you their best customer is on X, and then you know that $29 is money well spent.
+Look at the last three months of each client's X account and count the clicks and replies. Send the client those numbers beside their Instagram numbers, and ask whether they'd rather you spent the time on an extra Instagram post each week. Some will say their best customers are on X, and then the fee is worth paying. If two of your four clients decide to drop it, you save $696 a year.
 
-If two of your four say they'd rather have Instagram, you've saved $696 a year without moving anything. If they all want to keep it, read on.
+## What to look for in a Vista Social alternative
 
-## The 7 Best Vista Social Alternatives in 2027
+- **How is X charged?** Most of the tools here don't list a fee for it, but Metricool does. Add it to the plan price before you compare.
+- **How many people are included?** Vista Social's $199 plan stops at three. If you're hiring, a tool with unlimited users will save you more than the X fee.
+- **Can clients approve posts, and from which plan?** On Vista Social you need Advanced for approvals.
+- **Do you use reviews or listening?** If clients pay you for either one, your list of options gets much shorter.
 
-### Quick match
+## The 7 best Vista Social alternatives in 2027
 
-| Your kind of agency | Start with |
-|---|---|
-| You send your clients' emails too | [Claritia](#1-claritia) |
-| You want the same job done for less | [SocialPilot](#2-socialpilot) |
-| Lots of little clients | [Pallyy](#3-pallyy) |
-| Clients who ask "so what did we get?" | [Metricool](#4-metricool) |
-| You make everything yourselves | [ContentStudio](#5-contentstudio) |
-| Few accounts, many freelancers | [Social Champ](#6-social-champ) |
-| You're hiring | [Sendible](#7-sendible) |
+The totals below are for an agency of three people with four clients. Each client has three social accounts, one of them on X, and approves posts in advance. All prices are billed monthly:
 
-The agency we've priced for is three people with four clients: a dentist, a brewery, a campsite and a piano school. We invented them. Each has three accounts, and one of the three is on X, so that's twelve accounts, four of them on X. All four like to see their posts before they go out.
+| Tool | Best for | Plan | X fees | Total a month |
+|---|---|---|---|---|
+| Vista Social Advanced | Reviews and listening | $199 | $116 | $315 |
+| [Claritia](#1-claritia) | Clients who also want email | $236 | Included | $236 |
+| [SocialPilot](#2-socialpilot) | The best all-round replacement | $80 | None listed | $80 |
+| [Pallyy](#3-pallyy) | Many small clients | $99 | None listed | $99 |
+| [Metricool](#4-metricool) | Client reports | $67 | $40 | $107 |
+| [ContentStudio](#5-contentstudio) | Creating images and video | $139 | None listed | $139 |
+| [Social Champ](#6-social-champ) | Few accounts and many freelancers | $108 | None listed | $108 |
+| [Sendible](#7-sendible) | Agencies that are hiring | $199 | None listed | $199 |
 
-On Vista Social they'd need Advanced, because that's where approvals start. With X it comes to $315 a month.
+"None listed" means we didn't see a fee for X on the pricing page, so confirm it with the company before you move. Prices were read between December 22 and 29, 2026.
+
+Notice that Vista Social costs $199 even before X. Compared with SocialPilot, the X fee is a little less than half of the difference.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** agencies who get asked "could you do our newsletter as well?"
+- **Best for:** agencies whose clients want newsletters as well as posts
+- **Pricing:** one plan per client, from $59/month or $47/month billed yearly
+- **What stands out:** X is included, along with email and forms
 
-[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts a whole [campaign](/platform/campaigns), and it's our own product. The campsite wants to fill its September weekends. You type that in, and you get posts for each network, an email to people who've stayed before, and a booking request form. They're drafts, in the campsite's own tone, and they wait until somebody approves them.
+[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts [whole campaigns](/platform/campaigns). For an agency, that means one client's posts, emails and forms are all made in the same workspace. A campsite that wants to fill its September weekends could get posts for each network, an email to past guests and a booking request form from a single brief.
 
-If you do that work today with a scheduler, an email tool and a form tool, this replaces three logins for each client. X is one of our four networks and doesn't cost extra.
+Drafts follow the client's own colors and tone, which Claritia learns from their website. Clients can log in to look at the calendar, and nothing is published or sent before it's approved. X is one of its four networks, with no extra fee.
 
-It works out badly if posts are all you do. Every client needs a workspace and a plan of their own, so four clients is $236 a month. SocialPilot does the posting for $80. We'd also leave the brewery with Vista Social if it lives by its reviews, because we don't collect those, or private messages.
+Each client needs a separate plan, so four clients come to $236 a month. If you currently pay for a scheduler, an email tool and a form tool for every client, that may still save you money. If you only publish posts, it's one of the more expensive choices in the table.
 
-**Pros:**
-- Posts, email and forms for each client in one place
-- X at no extra cost
-- Everyone on your team, and the client, can log in
+#### Claritia pros and cons
 
-**Cons:**
-- One plan per client
-- No reviews, listening or private messages
-- No TikTok, YouTube, Pinterest or Google profiles
+Claritia is worth considering if clients regularly ask you to take over their email as well. You could start with the one or two who've asked, and keep the rest on a cheaper scheduler.
 
-**[Pricing](/pricing) (per client):**
-- Growth: $59/month, with 5 accounts and 10,000 emails for that client
-- Pro: $199/month, with 15 accounts
-- Billed yearly: $47 and $159
+It's not a replacement for Vista Social's reputation features, because it doesn't collect reviews or track mentions. A restaurant or hotel client is better off staying where they are.
 
-**The agency pays:** $236 a month, with four newsletters thrown in
+**Where Claritia shines:**
+- **You don't pay extra for X**: It counts as one of the five social accounts on Growth.
+- **Each client's work is kept separate**: Brand notes, contacts and campaigns belong to a workspace, so one client's details can't end up in another's email.
+- **There's no seat limit**: Paid plans let your whole team in, and the client too. Vista Social's Advanced plan stops at three users.
+
+**What could be improved:**
+- **It isn't priced for agencies**: Four clients cost $236, while SocialPilot would handle their posting for $80.
+- **No reviews, listening or private messages**: The inbox is limited to comments.
+- **A short list of networks**: LinkedIn, Instagram, X and Facebook are supported. Vista Social lists twelve.
+
+#### Claritia pricing
+
+You'd choose [a plan for each client](/pricing), depending on how much email they send:
+
+- **Growth**: $59/month, with 5 social accounts and up to 10,000 emails. Yearly billing makes it $47.
+- **Pro**: $199/month, with 15 social accounts and up to 50,000 emails. Yearly billing makes it $159.
+
+There's a Free plan for one person and one social account, if you want to look around first.
 
 ### 2. SocialPilot
 
 [![SocialPilot home page, with its calendar](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-**Best for:** agencies who'd like Monday to feel the same, only cheaper
+- **Best for:** agencies that want the same everyday features for less money
+- **Pricing:** Agency $80/month with 20 accounts and 5 people; Agency Plus $200/month
+- **What stands out:** client approvals and branded reports at about a quarter of the cost
 
-[SocialPilot](https://www.socialpilot.co/) is a scheduler for agencies with client approvals, an inbox and reports with your own logo. It covers most of what you do in Vista Social on a normal day. We couldn't find a fee for X anywhere on its pricing page.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler for agencies and small teams. It has client approvals, white-label reports and an inbox for comments, messages and story replies, which covers most of what you'd do in Vista Social on a normal day. We didn't find a fee for X on its pricing page.
 
-The Agency plan is $80. Our agency would use 12 of its 20 accounts and three of its five seats, so two more clients could move in before anyone had to think about money. After that it's $4 an account.
+The $80 plan has space for growth. Our example agency would use 12 of the 20 accounts and three of the five seats, so it could take on two more clients before paying anything extra. After that, each account is $4 a month.
 
-You'd lose the listening. And reports go back 12 months on this plan, so if the dentist likes to compare this June with the June before last, save the old ones first.
+You'd be giving up listening and review management, which SocialPilot doesn't list. Reports go back 12 months on this plan, so if a client likes to compare longer periods, export their older numbers before you leave.
 
-**Pros:**
-- About a quarter of the Vista Social bill
-- Client approvals and your logo on the reports
-- Comments, messages and story replies in the inbox
+#### SocialPilot pros and cons
 
-**Cons:**
-- No listening on its plan page
-- 12 months of history on Agency
-- No free plan
+If you mainly use Vista Social to schedule posts, get approvals and send reports, SocialPilot is the best replacement. The example agency would save $235 a month.
 
-**[Pricing](https://www.socialpilot.co/pricing):**
-- Business: $40/month, 10 accounts, no client approval
-- Agency: $80/month, 20 accounts, 5 people
-- Agency Plus: $200/month, 50 accounts, unlimited people
+If clients pay you to look after their reviews, moving here would leave a gap. Pallyy fills a part of it with Google and Facebook reviews.
 
-**The agency pays:** $80 a month
+**Where SocialPilot shines:**
+- **A much smaller bill**: At $80, the total is less than half of what Vista Social's Advanced plan costs even without X.
+- **Free client seats**: On the Agency plan you can invite as many clients as you like to approve their posts.
+- **Small steps as you grow**: A new client with three accounts adds $12 a month once you've used the first 20.
+
+**What could be improved:**
+- **No listening or reviews**: You'd need a separate tool if a client depends on them.
+- **History stops at 12 months**: Only the $200 plan keeps two years.
+- **The cheaper plan won't do**: Business costs $40 but has no client approvals or white-label reports.
+
+#### SocialPilot pricing
+
+Prices are monthly [with no contract](https://www.socialpilot.co/pricing):
+
+- **Business**: $40/month, for 10 accounts and 2 people.
+- **Agency**: $80/month, for 20 accounts and 5 people, plus free seats for clients.
+- **Agency Plus**: $200/month, for 50 accounts and unlimited people.
 
 ### 3. Pallyy
 
 [![Pallyy home page, made for people with clients](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-**Best for:** agencies with many clients who each pay a little
+- **Best for:** agencies with many clients on small budgets
+- **Pricing:** Agency $99/month for 10 clients; Scale $199/month for 30 clients
+- **What stands out:** a client can add new networks without changing your price
 
-[Pallyy](https://pallyy.com/) is a scheduler and inbox that charges by client. A client can have up to 11 accounts and it makes no difference to you. When the piano school rings to say it's joined Threads, you can just say "lovely".
+[Pallyy](https://pallyy.com/) is a scheduler and inbox that charges by client. Each client can connect up to 11 accounts, X included, and it makes no difference to the bill. That's the opposite of Vista Social, where a client who wants X costs you more straight away.
 
-Ten clients are included in the $99 plan, so our agency could more than double before the price changed. It shows you how the next nine Instagram photos will look side by side, which the brewery will care about more than you'd expect. It also brings in reviews from Google and Facebook. Not many of the cheaper tools do.
+The Agency plan includes ten clients, so our example agency could more than double in size at the same $99. You can preview a client's Instagram grid before publishing, and share a calendar with them so they can see what's coming.
 
-The reports are thinner. They cover Instagram, Facebook and LinkedIn, so for X numbers you'd be going to X.
+It also brings in Google and Facebook reviews, which few of the cheaper tools do. Reporting is where it falls short. Reports cover Instagram, Facebook and LinkedIn, so you'd have to look up X results on X itself.
 
-**Pros:**
-- Ten clients for $99
-- Google and Facebook reviews
-- Instagram grid preview
+#### Pallyy pros and cons
 
-**Cons:**
-- No X in the reports
-- A fourth person is $10 a month
-- X replies aren't on its inbox list
+Pallyy is a good choice for agencies with a lot of local businesses, particularly if they care about Instagram and get most of their reviews on Google.
 
-**[Pricing](https://pallyy.com/pricing):**
-- Pro: $25/month, 1 client, 1 person
-- Agency: $99/month, 10 clients, 3 people
-- Scale: $199/month, 30 clients, 10 people
+If your clients expect detailed monthly reports, or you spend a lot of time replying to people on X, it's not ideal. Metricool has much stronger reports.
 
-**The agency pays:** $99 a month
+**Where Pallyy shines:**
+- **Easy to quote for**: Ten clients cost the same as one, and each one after that adds $10.
+- **Basic review management**: You can handle Google and Facebook reviews next to your messages.
+- **Visual planning**: The grid preview helps restaurants, breweries and shops see how their page will look.
+
+**What could be improved:**
+- **Reports leave out X**: If X is important enough to have started this search, that may be a problem.
+- **X replies aren't on the inbox list**: You'd probably be answering those in the X app.
+- **Three seats**: It's the same limit as Vista Social's Advanced plan, though an extra person here is only $10.
+
+#### Pallyy pricing
+
+Yearly billing saves up to 20% [on each plan](https://pallyy.com/pricing):
+
+- **Free**: $0 for 1 client and 15 image posts a month.
+- **Pro**: $25/month for 1 client and 1 person.
+- **Agency**: $99/month for 10 clients and 3 people.
+- **Scale**: $199/month for 30 clients and 10 people.
 
 ### 4. Metricool
 
 [![Metricool home page, with planning and analytics](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-**Best for:** agencies whose clients want to see something for their money
+- **Best for:** agencies whose clients want to see clear results
+- **Pricing:** Advanced $67/month for 15 brands, plus $10/month for each X account
+- **What stands out:** report templates that include ads
 
-[Metricool](https://metricool.com/) is an analytics and scheduling tool, and it's the other one here that charges for X. It's $10 an account, though, and the plan underneath is $67. With all four clients on X, you'd still pay about a third of what you pay now.
+[Metricool](https://metricool.com/) is an analytics and scheduling tool. It's the only other one in this guide that charges for X, but the fee is $10 instead of $29, and the plan underneath is cheaper too. With four clients on X the total is $107, about a third of what Vista Social costs.
 
-You're really choosing it for the last day of the month. You can set up a report template for each client, and their ads sit next to their ordinary posts. The dentist who spends $300 on Facebook ads can see on one page what the ads did and what the photo of the new receptionist did. Be ready for the receptionist to win.
+Reports are the main reason to choose it. You can save a template for each client and show their ads next to their ordinary posts. A dentist who spends $300 a month on Facebook ads can see what that money did compared with a free photo of the new receptionist.
 
-X results are only kept for 30 days, even if you pay. If X numbers matter to a client, somebody has to save them every month.
+Keep in mind that Metricool stores X results for 30 days only. If a client cares about those numbers, someone on your team will have to save them every month.
 
-**Pros:**
-- Report templates for each client
-- Ads and posts together
-- Room for 15 brands
+#### Metricool pros and cons
 
-**Cons:**
-- X costs extra here too
-- X history stops at 30 days
-- No listening on its plan page
+Metricool is a strong option if reports take up a lot of your month, or if your clients spend money on ads. There's also plenty of room, since four clients use only four of the 15 brands.
 
-**[Pricing](https://metricool.com/pricing/):**
-- Starter: $25/month, 5 brands, no approvals
-- Advanced: $67/month, 15 brands, with approvals
-- X: $10/month per account
+It won't replace Vista Social's listening. And if every new client is going to want X, the fees will build up here as well, just more slowly.
 
-**The agency pays:** $107 a month
+**Where Metricool shines:**
+- **Reports you can reuse**: Once a template is set up, next month's report takes far less work.
+- **Paid and unpaid results side by side**: Clients can see whether their ad budget is doing anything their posts aren't.
+- **Fifteen brands for $67**: You could add 11 clients without changing plans.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client, and do their posts and their newsletter in the same afternoon.
+**What could be improved:**
+- **X still costs extra**: It's a third of Vista Social's fee, but you haven't escaped it.
+- **Very short history for X**: After 30 days the numbers are gone unless you've exported them.
+- **Several locations need several brands**: Each Google Business location counts separately.
+
+#### Metricool pricing
+
+You pay for brands, and [the X add-on](https://metricool.com/pricing/) is charged on top:
+
+- **Free**: $0 for 1 brand, without X or LinkedIn.
+- **Starter**: $25/month for 5 brands, without approvals.
+- **Advanced**: $67/month for 15 brands, with approvals and client roles.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with one client, and draft their next posts and newsletter together.
 
 ### 5. ContentStudio
 
 [![ContentStudio home page, with content tools](/assets/blog/tools/contentstudio.webp)](https://contentstudio.io/)
 
-**Best for:** agencies whose clients send nothing
+- **Best for:** agencies whose clients don't send photos or ideas
+- **Pricing:** Agency Unlimited $139/month for 25 accounts
+- **What stands out:** AI writing, images and video next to the calendar
 
-[ContentStudio](https://contentstudio.io/) is a planning and publishing tool with AI for writing, images and video. There are clients who send you forty good photos on the first of the month. Then there are the others, who say "just do your thing". If you mostly have the others, your week is spent making posts, and this one has the most to help you with that.
+[ContentStudio](https://contentstudio.io/) is a planning and publishing tool that also helps you make the content. If your clients rarely send you anything to work with, most of your week probably goes into creating posts. Here you can write a caption, generate an image or cut a clip and then schedule it, all in one app.
 
-The agency plan has unlimited people and unlimited client workspaces, with 25 accounts. Listening and white label cost extra. The trial's only seven days, so don't start it in the week you're at the campsite taking pictures.
+For client approvals you need the $139 Agency Unlimited plan. It has no limit on people or client workspaces, and it includes 25 social accounts. X isn't listed as an extra. Our example agency would use 12 accounts, about half of what's included.
 
-**Pros:**
-- AI writing, images and video clips
-- No limit on people or client workspaces
-- Client approvals on the agency plan
+Listening is available as an add-on, as is white labeling. The page doesn't show a price for either, so ask if you're hoping to replace Vista Social's version.
 
-**Cons:**
-- Listening and white label are add-ons
-- 7-day trial
-- Client approvals only on the top plan
+#### ContentStudio pros and cons
 
-**[Pricing](https://contentstudio.io/pricing) (regular prices):**
-- Standard: $29/month, 5 accounts
-- Advanced: $69/month, 10 accounts, 2 workspaces
-- Agency Unlimited: $139/month, 25 accounts
+It's a sensible choice if you'd use the image and video tools every week, or if you often bring in freelancers.
 
-**The agency pays:** $139 a month
+If you already have a design tool you like, there's less reason to pay $139. SocialPilot has client approvals and more accounts per dollar.
+
+**Where ContentStudio shines:**
+- **Fewer tools to pay for**: It can cover some of the work you'd do in a separate image or video app.
+- **Unlimited people and workspaces**: Each client gets their own space, and nobody on your team has to share a login.
+- **Listening is at least possible**: You can add it, while SocialPilot and Metricool don't list it.
+
+**What could be improved:**
+- **Client approvals need the top plan**: The $69 Advanced plan only covers approvals inside your team.
+- **Hidden add-on prices**: You can't work out the full cost of listening from the page.
+- **A one-week trial**: Pick a week when you have time to use it properly.
+
+#### ContentStudio pricing
+
+The page was showing sale prices when we read it. [These are the regular ones](https://contentstudio.io/pricing):
+
+- **Standard**: $29/month, with 5 accounts for 1 person.
+- **Advanced**: $69/month, with 10 accounts and 2 workspaces for 2 people.
+- **Agency Unlimited**: $139/month, with 25 accounts and client approvals.
 
 ### 6. Social Champ
 
 [![Social Champ home page, with approval steps](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Best for:** agencies with a handful of accounts and a lot of freelancers
+- **Best for:** agencies with a small number of accounts and a lot of freelancers
+- **Pricing:** Growth $9/month per account; Professional $59/month; Agency $149/month
+- **What stands out:** each account costs the same, X included
 
-[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox, and it sells itself two ways. On Growth you pay $9 for each account, X or not, and invite whoever you want. So if the piano school agrees to let X go, your bill drops by $9 that month. We like a price that listens.
+[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox and approvals, and it posts to 12 networks. On the Growth plan every account costs $9 a month, and X is no different from the others. If a client drops X, your bill goes down by $9 that month.
 
-For our agency that's $108. There's also the Professional bundle at $59, with 12 accounts and five people. It would be the cheapest thing on this page, except that it has three workspaces and there are four clients. If the dentist and the piano school don't mind sharing a workspace, that's your bargain. If the idea makes you nervous, trust that feeling.
+Twelve accounts on Growth come to $108, with unlimited people. There's a cheaper way, though it has a catch. The Professional bundle is $59 for 12 accounts and five people, but it has only three workspaces. An agency with four clients would have to put two of them in the same workspace, which makes it easier to post something to the wrong account.
 
-**Pros:**
-- You only pay for accounts you use
-- Unlimited people on Growth
-- WhatsApp in the inbox from Professional
+If you want listening, it's included in the $149 Agency plan or $29 a month extra on Professional. That makes Social Champ one of the more realistic replacements for that part of Vista Social.
 
-**Cons:**
-- Three workspaces on Professional
-- White-label reports need the $149 plan
-- Growth gets expensive as you add accounts
+#### Social Champ pros and cons
 
-**[Pricing](https://www.socialchamp.com/pricing/):**
-- Growth: $9/month per account
-- Professional: $59/month, 12 accounts, 5 people, 3 workspaces
-- Agency: $149/month, 30 accounts, unlimited people and workspaces
+Social Champ is at its best with three clients or fewer, where the $59 bundle gives you everything you need. It's also good for agencies that work with many freelancers.
 
-**The agency pays:** $108 a month, or $59 if two clients share
+As you add accounts, Growth becomes expensive. From nine accounts it costs more than SocialPilot's $80 plan, which holds 20.
+
+**Where Social Champ shines:**
+- **You pay for what you use**: The bill goes up and down with your accounts, so a quiet client doesn't cost you a whole block of space.
+- **Listening for much less**: The Agency plan is $149 with listening, unlimited people and 30 accounts.
+- **WhatsApp in the inbox**: It's available from Professional, which helps with clients who take bookings that way.
+
+**What could be improved:**
+- **Three workspaces on Professional**: The fourth client pushes you to a more expensive option.
+- **White-label reports only on Agency**: If your reports carry your logo now, plan for $149.
+- **Growth isn't built for a long client list**: Twenty accounts would cost $180, so you'd want to move to the Agency bundle well before then.
+
+#### Social Champ pricing
+
+Compare [both price lists](https://www.socialchamp.com/pricing/) with the number of accounts you have:
+
+- **Growth**: $9/month per account, with unlimited people and client management.
+- **Professional**: $59/month, with 12 accounts, 5 people and 3 workspaces.
+- **Agency**: $149/month, with 30 accounts, unlimited people and unlimited workspaces.
 
 ### 7. Sendible
 
 [![Sendible home page, with a team at work](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-**Best for:** agencies who'll be six people by Christmas
+- **Best for:** agencies that plan to hire
+- **Pricing:** Plus $99/month for 3 clients; Premium $199/month for 7 clients
+- **What stands out:** no limit on users, whatever plan you're on
 
-[Sendible](https://www.sendible.com/) is a social media tool for agencies, and it doesn't charge for people on any plan. If the X fee was only half of your problem and the other half is that Vista Social's Advanced plan stops at three seats, look here. Clients can connect their own accounts too, so you never have to ask the brewery for its password again.
+[Sendible](https://www.sendible.com/) is a social media tool for agencies that charges by client and never by person. If Vista Social's seat limit bothers you as much as the X fee, it solves both. X is in the normal list of networks, and we didn't see a charge for it.
 
-Four is an unlucky number of clients to bring, though. The $99 plan holds three. Your fourth moves you to $199, which holds seven. You'd be paying for three clients you haven't met. With three clients, or with seven, it's a much better deal, and we've gone through all of its steps in our [Sendible alternatives](/blog/best-sendible-alternatives).
+Clients can connect their own accounts, so you don't have to ask for passwords. Bulk scheduling, AI writing and replies come with every plan, and approvals start on Plus.
 
-**Pros:**
-- Unlimited people everywhere
-- X isn't charged separately, as far as we could see
-- Clients can connect their own accounts
+Four clients is an awkward number for Sendible's plans. Plus holds three, so the fourth moves you to Premium at $199, which holds seven. You'd be paying for three empty places. With exactly three clients it would be $99, and with seven it would work out to about $28 each.
 
-**Cons:**
-- Expensive for exactly four clients
-- No Pinterest
-- Custom reports start at $199
+#### Sendible pros and cons
 
-**[Pricing](https://www.sendible.com/pricing):**
-- Core: $35/month, 1 client
-- Plus: $99/month, 3 clients
-- Premium: $199/month, 7 clients
+Consider Sendible if your team is growing faster than your client list, or if your number of clients is close to three, seven or 15. We go through each step in our guide to [Sendible alternatives](/blog/best-sendible-alternatives).
 
-**The agency pays:** $199 a month
+At four or five clients, most of the tools above cost less. SocialPilot would be $80 for the same agency.
 
-## Vista Social Alternatives Comparison
+**Where Sendible shines:**
+- **Hiring doesn't cost more**: Ten people pay the same as one. On Vista Social, even the $449 plan stops at four.
+- **Clients keep control of their accounts**: They do the connecting themselves, so their passwords stay with them.
+- **Custom branded reports on Premium**: Your fourth client moves you to the plan that includes them.
 
-Three people, four clients, twelve accounts, four of them on X.
+**What could be improved:**
+- **Poor value at four clients**: Almost half of the Premium plan would go unused.
+- **No Pinterest**: Vista Social supports it, so check whether any client would lose it.
+- **No listening on the plan page**: Monitoring and replies are listed, but that isn't the same as finding people who mention a client without a tag.
 
-| Tool | Plan | X | Total a month |
-|---|---|---|---|
-| Vista Social Advanced | $199 | $116 | $315 |
-| SocialPilot | $80 | No fee listed | $80 |
-| Pallyy | $99 | No fee listed | $99 |
-| Metricool | $67 | $40 | $107 |
-| Social Champ | $108 | No fee listed | $108 |
-| ContentStudio | $139 | No fee listed | $139 |
-| Sendible | $199 | No fee listed | $199 |
-| Claritia | $236 | Included | $236 |
+#### Sendible pricing
 
-"No fee listed" means we looked and didn't see one. Ask anyway. It's one line in an email.
+All plans allow [six profiles per client](https://www.sendible.com/pricing), and there's a 14-day trial:
 
-You'll notice that Vista Social is $199 before X even comes into it. So the X fee may be what sent you here, but it's less than half of the difference with SocialPilot.
+- **Core**: $35/month for 1 client, without approvals.
+- **Plus**: $99/month for 3 clients.
+- **Premium**: $199/month for 7 clients.
+- **Elite**: $299/month for 15 clients.
 
-## What You'd Miss
+## Which Vista Social alternative should you choose?
 
-Vista Social isn't expensive for nothing. Three things in it are hard to find for less, and it's better to think about them now than in week two.
+- You want the same everyday work done for less: **SocialPilot**
+- You have a long list of small clients: **Pallyy**
+- Your clients ask for proof of results: **Metricool**
+- You create most of the content yourself: **ContentStudio**
+- You have few accounts, or want listening for less: **Social Champ**
+- Your team is getting bigger: **Sendible**
+- Clients keep asking about email: **Claritia**
 
-**Reviews.** It brings in more than Google and Facebook, with TripAdvisor, OpenTable and Trustpilot in there too. Pallyy does Google and Facebook. Most of the others don't say.
+Whichever you pick, move one client first, ideally one who doesn't use X. Give it two weeks before you move the others.
 
-**Listening.** This finds people who talk about a client without tagging them. Go and look at when somebody last opened that screen. If the answer is "when we set it up", you won't miss it.
+## What would you miss about Vista Social?
 
-**Reddit and Snapchat.** We didn't see either in most of the tools here.
+Three things in Vista Social are hard to replace at a lower price:
 
-If a client reads their reviews every morning with their coffee, keep Vista Social and put the X fee on their invoice as its own line. "X software, $29" is easy to explain. Seeing it there every month also helps people decide.
+- **Reviews from many sites.** It covers TripAdvisor, OpenTable and Trustpilot as well as Google and Facebook. Pallyy handles only the last two, and most of the others don't mention reviews.
+- **Listening on every plan.** This finds people who talk about a client without tagging them. Check when your team last used it. If nobody has opened it since you signed up, you can leave it out of your decision.
+- **Reddit and Snapchat.** Most tools in this guide don't list them.
 
-## Conclusion
+If one client depends on these, you could keep Vista Social for them and show the X fee as a separate line on their invoice. When they see "X software, $29" every month, they can decide for themselves whether it's worth it.
 
-Start with the question, not the software. Two clients who'd rather do without X is $696 a year.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with a client who's asked about email. You won't be asked for a card.
 
-If you're moving, SocialPilot is the one to try first. It's the nearest to what you have, for about a quarter of the money. Pallyy is the better home for lots of small clients, and Metricool for the ones who want numbers. Move one client first, one who isn't on X, and give it two weeks before you touch the rest.
-
-If your clients keep asking about email, that's where we come in.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your most patient client. There's no card to enter.
-
-## FAQ
+## Vista Social alternatives FAQs
 
 ### What is the best Vista Social alternative for an agency?
 
-SocialPilot, for most small ones. It's $80 a month for 20 accounts and five people, with client approvals and reports in your own name.
+For most small agencies it's SocialPilot. It costs $80 a month for 20 accounts and five people, and includes client approvals and white-label reports.
 
 ### Why does Vista Social charge extra for X?
 
-Its page doesn't say. Software companies pay X for access, and some pass that on. Vista Social's fee is $29 a month for each profile and Metricool's is $10.
+The pricing page doesn't give a reason. Software companies have to pay X for access, and some pass that cost on. Vista Social charges $29 a month per profile, and Metricool charges $10.
 
 ### Is there a free Vista Social alternative?
 
-Pallyy has a free plan with one client and 15 posts a month, photos only. Metricool is free for one brand without X or LinkedIn. Neither will run an agency, but they'll show you around.
+Pallyy's free plan covers one client and 15 image posts a month. Metricool's covers one brand, without X or LinkedIn. Both are fine for trying the tool, but neither is enough to run an agency.
 
 ### Does Vista Social have a free plan?
 
-We didn't see one. There's a 14-day trial, and you don't need a card for it.
+We didn't find one. You can use the 14-day trial without entering a card.
 
 ### What if I only have one business to look after?
 
-Then you don't need an agency plan at all. Look at our list of [cheap social media tools](/blog/cheap-social-media-management-tools), which starts at nothing.
+You probably don't need an agency plan. Our list of [cheap social media tools](/blog/cheap-social-media-management-tools) starts with free options.

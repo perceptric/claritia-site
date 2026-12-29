@@ -6,302 +6,409 @@ kind: social
 date: 2027-03-15
 ---
 
-Loomly costs $65 a month for three people. For four people, it costs $332.
+Loomly is a good social media calendar with a pricing problem. The Starter plan costs $65 a month and includes three people. If you want to add a fourth, you have to move to the Beyond plan, which costs $332.
 
-So the fourth person gets screenshots. Somebody pastes next week's calendar into an email, she writes back "looks good!!", and on Thursday a post goes out with last year's price on it. It was the one below the edge of the picture.
+Many teams get around this by leaving someone out. The fourth person receives screenshots of the calendar by email, replies "looks good," and then a post goes out with last year's price on it because nobody could see the whole thing.
 
-If you're looking for a way out of that, the 8 tools below can all take a fourth person without a bill like that. Most people like Loomly for the calendar and the approvals, so approvals are what we looked at most closely. For each tool you'll see how a post actually gets its yes: who gives it, where, and whether they need an account to do it.
+There are several tools that let four or more people plan and approve posts together for much less. We compared eight of them. Since approvals are the reason many teams chose Loomly to begin with, each review explains who can approve a post, where they do it, and whether they need an account.
 
-We read the plans and prices on December 22, 2026, and ours on December 29. Claritia is ours, and it's first because it's the only one here where an email or a form waits for the same yes as the post. If you only do social posts, Planable is probably the one you want, and that's number 2.
+## What is a Loomly alternative?
 
-## What Is a Loomly Alternative?
+A Loomly alternative is a social media calendar where a team can write, check and schedule posts before they're published. A good one should cover what you already use in Loomly: a shared calendar, comments on drafts, approval from the right person, and publishing to your networks without copying and pasting.
 
-A Loomly alternative is a social media calendar where several people can write, check and schedule posts before they're published. It should cover what you use in Loomly today:
+## Why do teams leave Loomly?
 
-- A calendar everyone can see
-- A way to comment on a post before it's live
-- Approval from the person whose name is on the door
-- Publishing to your networks without copying and pasting
+[Loomly Starter](https://www.loomly.com/pricing) is a solid plan. It has unlimited calendars, approvals, analytics and room for 12 social accounts. Teams usually outgrow it for one of these reasons:
 
-## Why Do Teams Leave Loomly?
+- **They need a fourth person.** Starter stops at three users. Beyond has unlimited users and 60 accounts, which is far more than a small team needs.
+- **They add a 13th account.** That also means moving to Beyond.
+- **They want to post to X.** It isn't on Loomly's integrations page, and neither is Bluesky.
 
-There's rarely anything wrong with it. [Starter](https://www.loomly.com/pricing) has unlimited calendars, approvals and analytics, and room for 12 accounts. It's good. Teams leave for one of three reasons:
+Check how you're billed before you start looking. Yearly Loomly plans can't be ended early, so your renewal date tells you how much time you have to choose.
 
-- **A fourth person.** Starter stops at three. The next plan, Beyond, has unlimited people and 60 accounts, and is priced like it.
-- **A 13th account.** Same jump, different reason.
-- **X.** It isn't on Loomly's integrations page.
+## What to look for in an approval tool
 
-One warning before you start. If you pay Loomly by the year, you can't end the plan early. Look up your renewal date first. You may have five months to choose, and that takes the pressure off.
+- **Who has to say yes?** One owner is simple, and every tool here can handle it. If a manager and then a client need to approve in that order, you'll need a tool with several steps.
+- **Will your approver log in?** Some people never will. A few tools let them approve from an email or a shared link.
+- **Can a post go out without approval?** Optional approval is only a reminder. If mistakes are expensive for you, look for a plan where approval is required.
+- **What else has to be approved?** If emails and landing pages go through the same person, it helps to have them in the same place.
 
-## The 8 Best Loomly Alternatives in 2027
+## The 8 best Loomly alternatives in 2027
 
-### Quick match
+We priced each tool for four people who run one brand with ten social accounts, paying monthly. Loomly Beyond would cost that team $332.
 
-| Who's holding up your posts | Start with |
-|---|---|
-| The owner, who has to check the email and the form too | [Claritia](#1-claritia) |
-| Someone who wants to change three words in every caption | [Planable](#2-planable) |
-| People who only need to look at the calendar | [HeyOrca](#3-heyorca) |
-| A boss who answers email and nothing else | [Social Champ](#4-social-champ) |
-| Clients | [SocialPilot](#5-socialpilot) |
-| Clients, with several rounds | [Kontentino](#6-kontentino) |
-| Three managers at three locations | [Sendible](#7-sendible) |
-| Nobody, really. You just need a fourth login | [Buffer](#8-buffer) |
+| Tool | Best for | How a post gets approved | Four people, a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Approving emails and forms along with posts | An owner approves the draft | $199, emails included |
+| [Planable](#2-planable) | Discussing wording on the post itself | Optional on Basic, required on Pro | $59 |
+| [HeyOrca](#3-heyorca) | People who only need to see the calendar | In the calendar or from a shared link | $59 |
+| [Social Champ](#4-social-champ) | Approvers who only use email | From a link in an email | $59 |
+| [SocialPilot](#5-socialpilot) | Small agencies with clients | By a manager, then by the client | $80 |
+| [Kontentino](#6-kontentino) | Several rounds of approval | In one or more steps, on the web or a phone | From €49, plus a fourth person |
+| [Sendible](#7-sendible) | One team with several locations | Assigned to someone, from the Plus plan | $99 |
+| [Buffer](#8-buffer) | A simpler tool with permissions | By anyone with permission, on Team | $120 |
+
+These figures are from each company's pricing page. We looked at Claritia's on December 29, 2026, and all the others on December 22.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** teams that approve emails and forms as well as posts
+- **Best for:** teams where the same person approves the posts, the emails and the forms
+- **Pricing:** Free plan; Growth is $59, Pro $199 and Scale $499 a month
+- **What stands out:** a single approval list for a whole campaign
 
-[Claritia](/platform/campaigns) is an AI marketing platform for social posts, emails and forms, and it's our own product. You describe what you're doing in one line, and it drafts the pieces. Then they all sit in one list until an owner approves them.
+[Claritia](/platform/campaigns) is an AI marketing platform for social posts, emails, forms and landing pages. You describe what you're planning in a sentence or two, and the AI agent drafts the pieces and puts them on a calendar. Each one stays a draft until an owner of the workspace approves it.
 
-Think about the last thing you launched. The posts probably went through Loomly. The email was in Mailchimp, and somebody sent the boss a test version with "ok??" as the subject. The sign-up page had no approval at all, and that's where the typo was. With everything in one list, there's one place to look.
+It approaches the approval problem from a different side than Loomly. When you launch something, the posts may go through Loomly while the email is checked as a test message and the sign-up page isn't checked by anyone. Claritia keeps them in one list, so the approver can see that the date in the email matches the date in the post.
 
-It's a simple yes from an owner. If you need the lawyer first and the brand manager second, in that order, Planable or Kontentino will suit you better.
+It also shortens the step before approval. The first drafts are written for you in your brand's tone, based on what it learned from your website, and your team edits them from there.
 
-**Pros:**
-- One approval list for posts, emails, forms and pages
-- Writes the first drafts for you
-- As many teammates as you like on a paid plan
+The approval itself is basic, though. An owner says yes, and that's the only step. You can't set up a chain where a lawyer approves first and a brand manager second. Kontentino is made for that kind of process.
 
-**Cons:**
-- LinkedIn, Instagram, X and Facebook only
-- One approval step
-- Ten accounts need the $199 plan
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Growth: $59/month, 5 accounts, 10,000 emails
-- Pro: $199/month, 15 accounts, 50,000 emails
+If you pay for Loomly and an email tool today, and one person has to check everything, Claritia can replace both and make that person's job easier.
 
-**How a post gets approved:** it waits as a draft until an owner of the workspace says yes
+It's the most expensive option in this guide for ten accounts, because Growth only includes five and the next plan is $199. If you only publish social posts, Planable does the job for $59.
+
+**Where Claritia shines:**
+- **The approver sees the whole campaign**: Mistakes that sit between two tools, such as a different price in the email and the post, are easier to notice.
+- **First drafts are done for you**: The team starts by editing, which is usually faster than starting from an empty calendar.
+- **No limit on teammates**: All paid plans include unlimited people, so the fourth person doesn't cause a jump in price.
+
+**What could be improved:**
+- **Only one approval step**: That's fine for a small company, and too simple for a regulated one.
+- **Four networks**: Loomly supports nine, including TikTok, YouTube and Pinterest. Claritia covers LinkedIn, Instagram, X and Facebook.
+- **Ten accounts need Pro**: With five accounts or fewer, you'd pay $59, and the comparison looks much better.
+
+#### Claritia pricing
+
+You'll find four self-serve plans on the [pricing page](/pricing). Yearly billing is 20% cheaper:
+
+- **Free**: $0, for one person who wants to try it with 1 social account.
+- **Growth**: $59/month. It includes 5 social accounts and 10,000 emails.
+- **Pro**: $199/month. It includes 15 social accounts and 50,000 emails.
+- **Scale**: $499/month. It includes 50 social accounts and 200,000 emails.
+
+A new account starts with 14 days of Pro, and you don't need to enter a card.
 
 ### 2. Planable
 
 [![Planable's homepage with a shared content calendar](/assets/blog/tools/planable.webp)](https://planable.io/)
 
-**Best for:** teams that argue about wording, and would like to do it in one place
+- **Best for:** teams that go back and forth on the wording of each post
+- **Pricing:** first 50 posts free; Basic $39/month; Pro $59/month, for each brand
+- **What stands out:** comments and suggested edits directly on the post
 
-[Planable](https://planable.io/) is a tool where teams plan, comment on and approve social posts. You see the post the way it'll look on the network, with everyone's comments next to it. People can suggest a change right on the sentence, too. That ends the kind of email where someone asks you to change "the second line" and they're looking at a version from Tuesday.
+[Planable](https://planable.io/) is the closest replacement for Loomly if approvals are what you care about. It shows each post the way it'll appear on the network, and your team comments next to it. People can also suggest a change in the text, and the writer can accept it.
 
-You pay per workspace, which means per brand, and people are free. So if the fourth person is your whole problem, Planable fixes it for $59 and you even save $6.
+That solves a common problem with feedback by email. When someone writes "change the second line," it's often unclear which version they were looking at. In Planable, everyone sees the current one.
 
-The limits are on posts. Pro has 150 a month and ten pages, so with ten accounts you'd have 15 posts for each. That's a post every second day. Reports and the inbox are extra.
+You pay for each brand, and people are free. Our example team could leave Loomly Starter at $65, take Planable Pro at $59, and give the fourth person a login while spending $6 less.
 
-**Pros:**
-- Unlimited people
-- Comments and suggested edits on the post itself
-- 50 free posts to try it, with no deadline
+There are some limits to plan around. Pro allows 150 posts a month and ten social pages. If you use all ten, that's 15 posts for each page, or one every second day. Analytics and the inbox are sold as add-ons, while Loomly includes analytics on Starter.
 
-**Cons:**
-- 150 posts a month on Pro
-- Analytics is $14/month more, and the inbox $9
-- A second brand is a second bill
+#### Planable pros and cons
 
-**[Pricing](https://planable.io/pricing/) (per workspace):**
-- Basic: $39/month, or $33 billed yearly, 60 posts, 4 pages
-- Pro: $59/month, or $49 billed yearly, 150 posts, 10 pages
+For most teams of four with one brand, we'd look at Planable first. It fixes the user limit, costs less than Loomly Starter, and has stricter approvals if you want them.
 
-**How a post gets approved:** optional approval on Basic, and required approval on Pro. Outsiders can comment from a one-time link, but they need a free account to approve.
+It becomes less attractive if you have several brands, since each one is another $59, or if you post a lot. HeyOrca has unlimited posts on its paid plans.
+
+**Where Planable shines:**
+- **Clear feedback**: Comments sit beside the exact post they're about, and older versions stop causing confusion.
+- **Approval can be required**: On Pro, a post can't be published until someone has approved it.
+- **A long free trial in practice**: You can use the 50 free posts at your own pace. The same post on two networks counts as two, though.
+
+**What could be improved:**
+- **Reports aren't included**: Analytics is another $14 a month per brand, and the inbox is $9.
+- **Monthly post limits**: Basic stops at 60 posts and four pages, which is tight for a busy brand.
+- **Outside approvers need an account**: Someone with a one-time link can comment on a post, but has to create a free account to approve it.
+
+#### Planable pricing
+
+All [prices](https://planable.io/pricing/) are for one workspace, which usually means one brand:
+
+- **Basic**: $39/month, or $33 if you pay for the year. 60 posts, 4 pages and optional approval.
+- **Pro**: $59/month, or $49 if you pay for the year. 150 posts, 10 pages and required approval.
+- **Enterprise**: custom pricing, with unlimited posts and several levels of approval.
 
 ### 3. HeyOrca
 
 [![HeyOrca's homepage](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-**Best for:** teams with people who look but don't touch
+- **Best for:** teams that share their calendar with partners, shops or volunteers
+- **Pricing:** Free plan for one person; Basic is $59/month and Pro is $149/month, charged per brand
+- **What stands out:** unlimited people, posts and approvals on every paid plan
 
-[HeyOrca](https://www.heyorca.com/) is a social media calendar for teams and agencies. Every paid plan has unlimited people, posts and approvals, and you can share the calendar with a link. Plenty of people don't want a login. The shop that sells your products wants to know when the Easter posts go out, and that's the end of their interest in your social media.
+[HeyOrca](https://www.heyorca.com/) is a social media calendar made for teams and agencies. You plan posts, get them approved and publish them, and you can invite as many people as you want. It counts brands, so adding a fourth or a fourteenth person doesn't change what you pay.
 
-Their support team answers in about five minutes on paid plans, which you won't care about until 8:55 on a launch morning.
+It's particularly good with people outside your team. You can share a link to the calendar, and they can approve from that link without creating an account. If a shop that sells your products wants to know when the holiday posts are going out, you can just send them the link.
 
-Do the sum before you pick a plan. Basic is $59. Reports and listening are $79 more, and the inbox is $39. If you want both, that's $177, and the Pro plan has them for $149.
+The Basic plan covers planning and publishing for ten profiles. Reports with listening are a $79 add-on and the inbox is $39. If you want both, the total is $177, so take the Pro plan at $149, which includes them.
 
-**Pros:**
-- Unlimited people, posts and approvals
-- Shareable calendar links
-- Fast support
+Networks are the main limitation. HeyOrca posts to Facebook, Instagram, LinkedIn, TikTok, Threads, YouTube, Google Business and Pinterest. X and Bluesky aren't listed, so if you're leaving Loomly to get X, this isn't the answer.
 
-**Cons:**
-- No X or Bluesky on its list
-- Basic has no reports or inbox
-- One workspace for each brand
+#### HeyOrca pros and cons
 
-**[Pricing](https://www.heyorca.com/pricing) (per workspace):**
-- Free: 1 user, 2 profiles, 15 posts/month
-- Basic: $59/month, 10 profiles
-- Pro: $149/month, with reports, listening and the inbox
+HeyOrca is a great match for a single brand with a lot of people who need to look at the plan or approve a post now and then. It's also comfortable for those people, because they don't have to learn a new tool.
 
-**How a post gets approved:** unlimited approvals on every paid plan, and people outside your team can use a shared link
+If you want analytics as well, compare the full cost with SocialPilot. Its $80 Agency plan includes reports and an inbox.
+
+**Where HeyOrca shines:**
+- **Approving without an account**: This removes the most common excuse for a late approval.
+- **No limits on people or posts**: You won't need to choose who gets a login, or count posts at the end of the month.
+- **Fast help**: The company says support answers in about five minutes on paid plans, which matters when a launch is an hour away.
+
+**What could be improved:**
+- **No X or Bluesky**: The list of networks is almost the same as Loomly's.
+- **Reports are expensive on Basic**: The add-on costs more than the plan itself.
+- **Each brand is a separate bill**: Two brands on Basic are $118 a month.
+
+#### HeyOrca pricing
+
+Yearly billing takes 15% off [these prices](https://www.heyorca.com/pricing), which are per brand:
+
+- **Free**: $0, for 1 person with 2 profiles who posts up to 15 times a month.
+- **Basic**: $59/month, with unlimited people and 10 profiles.
+- **Pro**: $149/month, with reports, listening and the inbox added.
+- **Agency**: custom pricing, with onboarding and training.
 
 ### 4. Social Champ
 
 [![Social Champ's homepage with its approval stages](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Best for:** an approver who won't log in to anything
+- **Best for:** teams whose approver won't log in to another tool
+- **Pricing:** Free plan; Standard $29/month; Professional $59/month; Agency $149/month
+- **What stands out:** approvals arrive by email, with one link to click
 
-[Social Champ](https://www.socialchamp.com/) is a social media scheduler with approvals and an inbox. You know the boss who says "just send it to me"? Social Champ does. The approval arrives as an email with a link, and one yes covers every network the post is going to.
+[Social Champ](https://www.socialchamp.com/) is a social media scheduler with approvals, an inbox and a design editor. If your manager prefers to do everything by email, this is the tool that fits in with that. The approval request arrives as an email with a link, and one approval covers every network the post is going to.
 
-There are two ways to pay. By the account, it's $9 each with unlimited people. As a package, it's $59 for 12 accounts and five people. With ten accounts that's $90 or $59, so for a team of four, take the package. It's the same 12 accounts you have in Loomly, two more people, and it costs less.
+On the Professional plan, you can set up several layers, so a team lead can approve first and a director second. Standard has a basic version with a single step.
 
-**Pros:**
-- Approval from an email
-- 12 accounts and five people for $59
-- Posts to X, and 11 more networks
+The numbers are very close to what you have in Loomly. Professional has 12 accounts, the same as Loomly Starter, but includes five people and costs $59. It posts to 12 networks too, with X, Bluesky and Telegram among them.
 
-**Cons:**
-- Only basic approvals on Standard
-- Listening is $29/month extra on Professional
-- White-label reports only on Agency
+You can also pay by the account at $9 a month with unlimited people. For ten accounts that comes to $90, so the package is cheaper for our example team. The per-account option makes more sense if you have a few accounts and a lot of people.
 
-**[Pricing](https://www.socialchamp.com/pricing/):**
-- Growth: $9/month per account, unlimited people
-- Standard: $29/month, 6 accounts, 2 people
-- Professional: $59/month, or $47.20 billed yearly, 12 accounts, 5 people
+#### Social Champ pros and cons
 
-**How a post gets approved:** from a link in an email, with several layers on Professional
+If you want something that works like Loomly with more seats and more networks, Social Champ is the easiest swap here. A team of four pays $6 less than it does now and still has room for one more.
+
+If your team likes to discuss each post in detail, Planable is better at it. Social Champ is stronger once the text is ready and only needs a yes.
+
+**Where Social Champ shines:**
+- **Approval fits into the inbox your boss already uses**: They don't need to remember a password or find the right screen.
+- **Generous limits for $59**: You get 12 accounts and five people, where Loomly gives you 12 accounts and three people for $65.
+- **Many more networks**: X, Bluesky and Mastodon are supported, and none of them is on Loomly's list.
+
+**What could be improved:**
+- **Simple approvals on Standard**: The $29 plan has one step and two people, so it won't suit a team of four.
+- **Listening costs $29 more on Professional**: Loomly Starter includes two social listening uses a month.
+- **Branded reports need Agency**: Reports with your own logo only come with the $149 plan.
+
+#### Social Champ pricing
+
+Paying yearly saves about 20% on [the packages](https://www.socialchamp.com/pricing/), and you can also pay per account:
+
+- **Free**: 3 accounts, 1 person and 15 scheduled posts.
+- **Growth**: $9/month for each account you connect, and nobody on the team is charged for. Approvals are included.
+- **Standard**: $29/month, with 6 accounts and 2 people.
+- **Professional**: $59/month, or $47.20 billed yearly, with 12 accounts and 5 people.
+- **Agency**: $149/month, with 30 accounts and unlimited people.
 
 ### 5. SocialPilot
 
 [![SocialPilot's homepage](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-**Best for:** small agencies
+- **Best for:** agencies that need a manager and a client to approve each post
+- **Pricing:** Business $40/month for two people; Agency $80/month for five; Agency Plus $200/month
+- **What stands out:** separate approval steps for your team and your clients
 
-[SocialPilot](https://www.socialpilot.co/) is a scheduler with an inbox and client approvals. Its approvals come in two parts. Your own manager checks the post, and after that it goes to the client. If you've ever had a client find a spelling mistake in your draft, you'll see why the order matters.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler with an inbox, reports and approvals, and the way it handles approvals suits small agencies well. A post can be checked by your own manager before it goes to the client. That order matters, because it's embarrassing when a client is the one who finds the spelling mistake.
 
-Clients get their own seats on the Agency plan and those are free, however many you have. For your own people, Agency has five logins, and a sixth is $5. After Loomly, "a sixth is $5" is quite a sentence.
+Client seats are free and unlimited on the Agency plan, so you can invite three people from each client without thinking about it. Your own team gets five logins, and a sixth is $5 a month. Compared with Loomly's step from $65 to $332, that's a very gentle increase.
 
-**Pros:**
-- Separate steps for your manager and your client
-- Free, unlimited client seats on Agency
-- Comments and private messages included
+You also get an inbox for comments and private messages, and reports you can brand with your own logo. It supports X, Threads and Bluesky along with the bigger networks.
 
-**Cons:**
-- Client approval isn't on Business
-- Two people on the cheap plan
-- No listening
+Watch out for the cheapest plan. Business has manager approval, but client approval only begins with Agency. It also includes just two people, one fewer than Loomly Starter.
 
-**[Pricing](https://www.socialpilot.co/pricing) (billed monthly):**
-- Business: $40/month, 10 accounts, 2 people
-- Agency: $80/month, 20 accounts, 5 people
-- Agency Plus: $200/month, 50 accounts, unlimited people
+#### SocialPilot pros and cons
 
-**How a post gets approved:** by a manager on every plan, then by the client from Agency up
+SocialPilot is our suggestion for an agency with four or five people and a handful of clients. For $80 a month, you get 20 accounts and proper client approvals, and Loomly can't do that for four people below $332.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and approve your next launch from one list, email and form included.
+If you're a single company without outside clients, you'd be paying for steps you won't use. Planable or Social Champ would cost you $59.
+
+**Where SocialPilot shines:**
+- **The right order for agencies**: Your manager catches mistakes before the client sees anything.
+- **Clients don't cost extra**: Unlimited client seats on Agency keep the price stable as you win new work.
+- **Messages are included**: You can answer comments and private messages for a client in the same tool.
+
+**What could be improved:**
+- **Nothing for a team of three between plans**: Two people pay $40, and three pay $80.
+- **No listening on the plan page**: You won't see posts that mention a client without tagging them.
+- **Limited data on Business**: The plan goes back three months, so yearly comparisons need Agency Plus, which keeps 24 months.
+
+#### SocialPilot pricing
+
+These are the [monthly prices](https://www.socialpilot.co/pricing), and you can cancel at any time:
+
+- **Business**: $40/month. You get 10 accounts, 2 people and manager approval.
+- **Agency**: $80/month. You get 20 accounts, 5 people, client approval and branded reports.
+- **Agency Plus**: $200/month. You get 50 accounts and unlimited people.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and approve your next launch from one list, with the email and the form included.
 
 ### 6. Kontentino
 
 [![Kontentino's homepage](/assets/blog/tools/kontentino.webp)](https://www.kontentino.com/)
 
-**Best for:** brands and agencies where sign-off is the hard part
+- **Best for:** brands and agencies with a formal, multi-step sign-off
+- **Pricing:** Starter €49/month; Standard €109/month; Pro €199/month, all billed yearly
+- **What stands out:** several rounds of approval, plus an app to approve from your phone
 
-[Kontentino](https://www.kontentino.com/) is a planning and approval tool, and approvals are what it's proudest of. It has several levels, it works for your team and for outside clients, and there's a phone app you can approve from while you wait for a coffee.
+[Kontentino](https://www.kontentino.com/) is a planning, approval and publishing tool for agencies and brand teams. Approvals are its main focus. You can have more than one round, and they work for your own colleagues and for outside clients from the first plan.
 
-It's priced in euros, and the first plan is shown with three people. Yes, three again. The page doesn't say what a fourth one costs, so ask before you get attached. Analytics is an add-on from €54 a month on the smaller plans. That's more than the first plan itself.
+There's an app for iPhone and Android, so a client can approve a post between meetings. Kontentino's homepage says clients don't need a login. Its help center says that clients you invite as users do take up a seat, so send them a link if you want to keep your seats for your team.
 
-**Pros:**
-- Several levels of approval
-- Works for teams and clients from the first plan
-- iPhone and Android app
+The calendar and list views are on every plan. Standard adds a Kanban board, an Instagram grid view and bulk actions, all of which are useful when you handle many posts at once.
 
-**Cons:**
-- Shown with three people on Starter
-- Analytics costs extra below Pro
-- Board and grid views start on Standard
+Pricing is in euros, and it has one awkward similarity with Loomly. The Starter plan is shown with three people, and the page doesn't say what a fourth would cost. Ask about that before anything else, because it's probably the reason you're leaving Loomly.
 
-**[Pricing](https://www.kontentino.com/pricing/) (billed yearly):**
-- Starter: €49/month, 3 people, 10 profiles
-- Standard: €109/month, 10 people, 40 profiles
-- Pro: €199/month, unlimited profiles, analytics included
+#### Kontentino pros and cons
 
-**How a post gets approved:** in one or more rounds, and the homepage says clients don't need a login
+If posts have to pass through several people in a fixed order, Kontentino is one of the best choices here. It's also a good fit for companies that adapt one global post for several countries.
+
+For a team that just wants a quick yes and a monthly report, it's expensive. Analytics costs from €54 a month on the first two plans, which is more than the Starter plan. SocialPilot includes reports for $80 in total.
+
+**Where Kontentino shines:**
+- **Built for longer approval chains**: You don't need to track in a spreadsheet who has already said yes.
+- **Approving from a phone**: Busy clients can answer while they're traveling, so posts don't get stuck for days.
+- **Room to grow on Standard**: That plan is shown with ten people and 40 profiles.
+
+**What could be improved:**
+- **The price of a fourth person isn't shown**: Without it, you can't tell if Starter will work for you.
+- **Analytics is an extra below Pro**: Loomly includes it on its first plan.
+- **The networks aren't fully listed**: The page says there are more than ten without naming them, so ask about X.
+
+#### Kontentino pricing
+
+The [listed prices](https://www.kontentino.com/pricing/) are before tax and assume you pay for a year:
+
+- **Starter**: €49/month, shown with 3 people, 10 profiles and approvals.
+- **Standard**: €109/month, shown with 10 people, 40 profiles and extra calendar views.
+- **Pro**: €199/month, with unlimited profiles, analytics and an account manager.
+- **Enterprise**: custom pricing.
 
 ### 7. Sendible
 
 [![Sendible's homepage](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-**Best for:** a business in two or three places
+- **Best for:** a small team that runs two or three separate brands or locations
+- **Pricing:** from $35/month, but approvals start on the $99 Plus plan; 14-day free trial
+- **What stands out:** three separate workspaces and unlimited people on Plus
 
-[Sendible](https://www.sendible.com/) is a social media tool that sells workspaces instead of seats. Plus has three of them, with 18 profiles between them and unlimited people. So the shop, the café and the wholesale side can each have their own calendar, and the same four of you can look after all of it.
+[Sendible](https://www.sendible.com/) is a social media tool for agencies and businesses with more than one location. It sells workspaces and doesn't charge for people. Plus has three workspaces with 18 profiles in total, so a shop, a café and a wholesale business could each have their own calendar with the same four people looking after them.
 
-The separation is the good part. With ten accounts in one long list, sooner or later the café's soup of the day goes out on the wholesale LinkedIn. If you only have one brand, you don't need any of this, and you'd be paying $99 for empty rooms.
+Keeping brands apart like this prevents a common mistake. When ten accounts are in one long list, it's easy to publish the café's lunch menu on the wholesale company's LinkedIn page.
 
-**Pros:**
-- Unlimited people
-- Three separate workspaces on Plus
-- Posts to X and WordPress
+For approvals, you assign a post to someone, and they review it before it's scheduled. This starts on Plus, and Core doesn't have it. Core does include unlimited people, so if you use it with a larger team, anyone could publish without a check.
 
-**Cons:**
-- No Pinterest
-- Approvals start at $99
-- More structure than one brand needs
+Sendible posts to X, Threads, Bluesky, Google Business and WordPress as well as the main networks. Pinterest isn't on the list, although Loomly has it.
 
-**[Pricing](https://www.sendible.com/pricing):**
-- Core: $35/month, 6 profiles, no approvals
-- Plus: $99/month, 18 profiles, 3 workspaces
+#### Sendible pros and cons
 
-**How a post gets approved:** you assign it to someone, on Plus and up
+Choose Sendible if you manage a few brands and want a clean separation between them. Three brands on Planable Pro would be $177 a month, and here they're $99.
+
+With one brand, you'd be paying for two empty workspaces. Planable, HeyOrca and Social Champ all cost $59 for the same team.
+
+**Where Sendible shines:**
+- **Brands don't get mixed up**: Each workspace has its own profiles and calendar.
+- **People are never counted**: You can add a freelancer for one campaign without changing your plan.
+- **Posts to X and WordPress**: Your blog and your social posts can go out from the same calendar.
+
+**What could be improved:**
+- **No approvals under $99**: Loomly has them on its first plan, so Core would be a step back.
+- **No Pinterest**: If it brings you traffic today, you'd lose it from your calendar.
+- **Six profiles per workspace**: A single brand with eight or ten profiles won't fit neatly into one.
+
+#### Sendible pricing
+
+[Sendible's plans](https://www.sendible.com/pricing) all include unlimited people and scheduling:
+
+- **Core**: $35/month for 1 workspace and 6 profiles.
+- **Plus**: $99/month for 3 workspaces and 18 profiles. This is the first plan where you can assign and approve posts.
+- **Premium**: $199/month for 7 workspaces and 42 profiles, with custom reports.
+- **Elite**: $299/month for 15 workspaces and 90 profiles.
 
 ### 8. Buffer
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** teams that found Loomly a bit much
+- **Best for:** teams with a few accounts that find Loomly too complicated
+- **Pricing:** Free plan; Essentials $6/month and Team $12/month, for each account
+- **What stands out:** permissions for each account, with unlimited people on Team
 
-[Buffer](https://buffer.com/) is a simple scheduler that charges by the channel. The Team plan has unlimited people. You can decide who may write, who may approve and which channels each person can touch, so a freelance photographer can draft for Instagram and can't get anywhere near your LinkedIn.
+[Buffer](https://buffer.com/) is a simpler scheduler than Loomly. You add posts to a queue, and they go out at the times you've set. It's easy to teach to someone new, and the free plan lets one person try it with three accounts.
 
-At four channels, Team is $48 and you should probably stop reading and get it. At ten, it's $120, and most of this list is cheaper.
+The Team plan is the one to compare with Loomly. It has unlimited people and approvals, and you can choose who may write and who may publish on each account. You could let a freelance photographer prepare drafts for Instagram, for example, without giving them access to LinkedIn.
 
-**Pros:**
-- Quick to learn
-- Unlimited people on Team
-- Permissions for each channel
+Buffer supports 12 networks, X and Bluesky included. It also has an AI assistant on every plan and an inbox for comments, although its pricing page doesn't mention private messages.
 
-**Cons:**
-- Ten channels cost $120
-- Approvals only on Team
-- The pricing page mentions comments, but no private messages
+What you pay depends on the number of accounts. Four accounts on Team are $48 a month, which is less than Loomly Starter. Ten accounts are $120, and by then most tools in this guide are cheaper.
 
-**[Pricing](https://buffer.com/pricing) (per channel):**
-- Essentials: $6/month, or $5 billed yearly, 1 person
-- Team: $12/month, or $10 billed yearly, unlimited people
+#### Buffer pros and cons
 
-**How a post gets approved:** drafts wait for someone with permission, on Team
+Buffer is the right move if you have five accounts or fewer and want fewer steps between an idea and a published post. The approval process is light, and that's enough for many small teams.
 
-## Loomly Alternatives Comparison
+If you have ten accounts or need several approvers, Social Champ costs half as much and does more with approvals.
 
-Four people, one brand, ten accounts, paid by the month.
+**Where Buffer shines:**
+- **Control over each account**: You can decide exactly who touches which account, which is safer than one shared login.
+- **Everyone fits**: The fourth person is free, and so is the tenth.
+- **A good price for small setups**: Up to five accounts on Team cost less than Loomly Starter.
 
-| Tool and plan | A month | Room for more people? | Posts to X? |
-|---|---|---|---|
-| Loomly Beyond | $332 | Unlimited | Not on its list |
-| [Claritia](/) Pro | $199, with email | Unlimited | Yes |
-| Planable Pro | $59 | Unlimited | Yes |
-| HeyOrca Basic | $59 | Unlimited | Not on its list |
-| Social Champ Professional | $59 | One more | Yes |
-| SocialPilot Agency | $80 | One more, then $5 each | Yes |
-| Kontentino Starter | €49, plus a fourth person | Ask | Not listed |
-| Sendible Plus | $99 | Unlimited | Yes |
-| Buffer Team | $120 | Unlimited | Yes |
+**What could be improved:**
+- **The bill grows with your accounts**: At six accounts, you'd pay $72, and you've already passed what Loomly charges.
+- **No approvals on Essentials**: Even two people need the Team plan.
+- **Comments only**: The page says nothing about answering private messages.
 
-We're the most expensive of the eight, and for posts alone you shouldn't buy it. It only adds up when you'd be paying for an email tool as well.
+#### Buffer pricing
 
-## Why Your Posts Are Really Late
+[Buffer](https://buffer.com/pricing) charges for every account you connect, including the first three:
 
-A new tool will show you very clearly that a post is waiting for approval. It was waiting before, too.
+- **Free**: 3 accounts for 1 person, with 10 scheduled posts on each.
+- **Essentials**: $6/month per account, or $5 billed yearly, for 1 person.
+- **Team**: $12/month per account, or $10 billed yearly, for unlimited people.
 
-What usually fixes it is a day of the week. Work one week ahead, and give everyone a turn:
+## Which Loomly alternative should you choose?
+
+Think about who's holding up your posts at the moment:
+
+- You need the same person to approve emails and forms: **Claritia**
+- You spend a lot of time discussing the wording: **Planable**
+- You want outsiders to see and approve the calendar easily: **HeyOrca**
+- You have an approver who only reads email: **Social Champ**
+- You need clients to approve after your manager: **SocialPilot**
+- You need several rounds in a fixed order: **Kontentino**
+- You run two or three separate brands: **Sendible**
+- You only have a few accounts and need another login: **Buffer**
+
+For most teams of four, the choice is between Planable and Social Champ, both at $59. Test them with next week's real posts, and watch how the approver gets on, since that person decides whether the new process will work.
+
+## How to get posts approved on time
+
+A new tool will show you which posts are waiting for approval. Getting the approval on time usually takes a fixed schedule as well. It helps to work one week ahead and give each person a day:
 
 | Day | Who | What they do |
 |---|---|---|
 | Monday | The writer | Drafts next week's posts |
 | Tuesday | Whoever knows the facts | Checks prices, dates and names |
 | Wednesday, by noon | The approver | Says yes, or asks for changes once |
-| Thursday | The writer | Fixes and schedules |
+| Thursday | The writer | Makes the changes and schedules |
 
-Facts come before the approver on purpose. The owner's yes should be about whether it's a good post, and she shouldn't have to notice that the workshop is on the 14th and not the 15th.
+The fact check comes before the approval so that the owner only has to decide if the post is a good one. They shouldn't be the person who has to notice a wrong date.
 
-Then tell the approver what you need. Something like this works:
+Then tell the approver what you're expecting from them. You can adapt this message:
 
 :::copy A note for the person who approves
 Hi [name], from Monday you'll find next week's posts in [tool]. Could you look at them by noon on Wednesday?
@@ -311,44 +418,40 @@ Two questions are enough: is anything wrong, and is there anything we shouldn't 
 When you're away, [name] says yes for you.
 :::
 
-The last line is the one everybody forgets, right up to the owner's two weeks in Greece.
+Don't leave out the last line. Without a stand-in, everything stops as soon as the approver goes on vacation.
 
-If the harder question is what to post at all, we wrote about that in [social media marketing for small businesses](/blog/social-media-marketing-for-small-business).
+If you're still working out what to post, our guide to [social media marketing for small businesses](/blog/social-media-marketing-for-small-business) covers that part.
 
-## When to Stay With Loomly
+## When to stay with Loomly
 
-Stay if you're three people with 12 accounts or fewer, and X doesn't matter to you. It's a good plan at a good price. Stay if you're a nonprofit, too, because Loomly gives you half off for life.
+Loomly is still a good choice for some teams:
 
-It can even make sense at the top. With 50 accounts, Beyond works out at under $7 each, with everyone included.
+- **You have three people and up to 12 accounts.** As long as you don't need X, Starter gives you a lot for $65.
+- **You're a nonprofit.** Loomly takes 50% off for life once you've shown proof.
+- **You have a very large number of accounts.** With 50 accounts, Beyond works out at less than $7 for each, with unlimited people.
 
-And before you move anything, count who really needs a login. The photographer who sends you a folder on Fridays doesn't. If that gets you back to three, you've just saved yourself a move.
+It's also worth counting who really needs a login. A photographer who sends you a folder of pictures every Friday doesn't need one. If that brings you back to three people, you can stay where you are.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you approve more than social posts, and bring your approver along.
 
-For most teams of four, it's Planable or Social Champ, both at $59. Choose Planable if people talk a lot about each post, and Social Champ if the approver lives in their email. Agencies should look at SocialPilot. Buffer is right if you have a handful of channels.
-
-Whichever one you try, put next week's real posts through it, and watch the person who has to approve them. Everyone else will get used to anything.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if your approvals cover more than posts. Bring all four of you.
-
-## FAQ
+## Loomly alternatives FAQs
 
 ### What is the best Loomly alternative?
 
-Planable, for a team that likes Loomly's approvals and has outgrown three seats. It's $59 a month for one brand with unlimited people. If your emails and forms need approving too, try Claritia, which is our own.
+Planable is the best one for a team that likes Loomly's approvals but has outgrown three users. It costs $59 a month for one brand with unlimited people. If your emails and forms need approval too, Claritia handles them together with the posts.
 
 ### Is there a free Loomly alternative?
 
-Planable gives you 50 posts with no deadline, which is a few weeks of work for a small team. HeyOrca has a free plan for one person with two profiles and 15 posts a month.
+Planable gives you 50 posts for free with no deadline, which could last a small team a few weeks. HeyOrca's free plan is for one person, with two profiles and 15 posts a month.
 
 ### How many users does Loomly allow?
 
-Three on Starter. Beyond and Enterprise have no limit.
+Loomly Starter allows three users. Beyond and Enterprise have no limit.
 
 ### Does Loomly post to X?
 
-It isn't among the nine networks on its integrations page. Ask their support in case that's changed.
+X isn't among the nine networks on Loomly's integrations page. If it's important to you, ask their support team whether that has changed.
 
 ### Which Loomly alternative is best for agencies?
 
-SocialPilot, for the separate client step and the free client seats. If you send emails for your clients as well, here's how [Claritia works for agencies](/solutions/agencies). Each client needs a workspace and a plan of its own.
+SocialPilot is a good choice, because it has a separate approval step for clients and doesn't charge for their seats. If you also send emails for your clients, read how [Claritia works for agencies](/solutions/agencies). Each client needs its own workspace and plan.

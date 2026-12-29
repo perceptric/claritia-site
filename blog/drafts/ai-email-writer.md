@@ -6,294 +6,399 @@ kind: email
 date: 2027-06-04
 ---
 
-The AI wrote your email in forty seconds. That was on Monday. It went out on Thursday.
+Almost any AI tool can write a decent marketing email in under a minute now. What takes the time is everything after that. Someone pastes the draft into an email tool and fixes the layout, someone else has to read it and say yes, and then a date changes and there are two versions going around.
 
-In between, somebody pasted it into the email tool, and the logo was the wrong size. Somebody else was meant to read it, but they were with clients all day. Then a date changed, so there were two versions, and for a while nobody was sure which one was the real one.
+That's why the best AI email writer depends on where your emails tend to get stuck. If you struggle to find the words, a chat assistant like Claude or ChatGPT will do the job, and it might cost you nothing. If the words are fine and the rest takes three days, you'll want a tool that also designs, checks and sends.
 
-So when people ask us which AI writes the best email, we'd like to ask something back. What happens to it afterwards? Some of the eight tools below stop at the words, and that may be all you need. Others design the email, get it approved and send it. This guide sorts them by that, and adds up what each would cost a team of three once you include the part that sends.
+This guide compares eight tools on what they write, what they leave for you to do, and what they'd cost a team of three once you add the price of sending. We haven't scored the writing itself, because the result depends so much on what you ask for. There's a prompt further down that you can paste into any two of them and judge for yourself.
 
-We haven't scored the writing. What comes out depends mostly on what you put in, so there's a prompt further down you can try in any of them. Claritia is ours. It does the whole trip from idea to inbox, which also means it's more than you need if you only want help with a paragraph. We read each company's site on December 22, 2026, and our own prices again on December 29, and we couldn't open ChatGPT's.
+## What is an AI email writer?
 
-## What Is an AI Email Writer?
+An AI email writer turns a short request into an email you can edit. You tell it who the email is for and what the news is, and it gives you a subject line and a draft.
 
-An AI email writer turns a short request into an email you can edit. You say who it's for and what the news is, and it gives you a subject line and a draft.
+For a marketing email, that's the first of four steps:
 
-A marketing email still has some way to go after that:
+- **Write it**: the subject line, the preview text and the message.
+- **Design it**: your logo, your colors and a button that's easy to tap on a phone.
+- **Approve it**: someone responsible reads it before customers do.
+- **Send it**: to the right people, at a sensible time, with a way to unsubscribe.
 
-- **Write it.** Subject, preview text, the message itself
-- **Design it.** Your logo, your colors, a button that works with a thumb
-- **Approve it.** Someone whose name is on the door reads it
-- **Send it.** To the right people, at a sensible hour, with a way to unsubscribe
+Some tools only do the first step, and that's plenty for a note to one supplier about a late delivery. An email to 900 customers needs all four, so somebody or something has to handle the other three.
 
-For a note to one supplier about a late delivery, only the first line matters, and any chat assistant will do. When the same email goes to 900 people with your name at the top, you need all four.
+## What to look for in an AI email writer
 
-## Why Do Teams Use One?
+- **Does it send?** If it doesn't, you'll need an email marketing tool as well, and you should count both prices.
+- **Can it learn how you sound?** Some tools read your website, others learn from emails you've already sent, and a few need you to explain your tone every time.
+- **How many people can use it?** Several plans here are for one person. That matters as soon as a colleague wants to edit the draft.
+- **Who has to say yes?** If more than one person can press send, look for an approval step, or agree on your own rule.
 
-- **Starting is the worst part.** You know the news. You've known it for a week. A draft you don't like is much easier to deal with than an empty page.
-- **It doesn't sigh.** You can ask for a fourth version, shorter, a bit warmer, and nobody goes quiet in the kitchen.
-- **The newsletter belongs to somebody with another job.** They know the customers better than any writer would. They just don't have an hour.
+## The 8 best AI email writers in 2027
 
-What it can't bring is the thing only you know. It has no idea that parking is free after six, or that half your customers are scared of the waiting room. Leave that out, and you'll get a friendly email that any company in your line of work could have sent.
+Claritia and Brew take an email all the way to the inbox. The other six help with the writing, and you'd use another tool to send the result to a list.
 
-## The 8 Best AI Email Writers in 2027
+| Tool | Best for | Sends to a list? | Price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Teams that want writing, design, approval and sending together | Yes | $59, or a free plan |
+| [Brew](#2-brew) | Brands that send a lot of well-designed email | Yes | $99 |
+| [ChatGPT](#3-chatgpt) | Learning how to work with an AI writer | No | $8, or a free plan |
+| [Copy.ai](#4-copy-ai) | Small teams that want one shared AI bill | Not mentioned | $29 for 5 people |
+| [Claude](#5-claude) | Emails that sound like your old ones | Not mentioned | $20, or a free plan |
+| [Gemini](#6-gemini) | Everyday replies in Gmail | Not mentioned | $4.99, or a free plan |
+| [Jasper](#7-jasper) | Turning one announcement into several formats | Not mentioned | $69 |
+| [Grammarly](#8-grammarly) | Polishing emails you write yourself | Not mentioned | Free plan; Pro price unclear |
 
-### Quick match
-
-| If you're thinking | Start with |
-|---|---|
-| "I want it written, designed, checked and sent, and I want to go home" | [Claritia](#1-claritia) |
-| "Our emails should look beautiful, and we send a lot" | [Brew](#2-brew) |
-| "I've never tried this" | [ChatGPT](#3-chatgpt) |
-| "Everyone here pays for their own AI, and it's getting silly" | [Copy.ai](#4-copy-ai) |
-| "It should sound like our old newsletters" | [Claude](#5-claude) |
-| "I answer emails all day, one at a time" | [Gemini](#6-gemini) |
-| "One announcement, six channels, just me" | [Jasper](#7-jasper) |
-| "I'd rather write it myself" | [Grammarly](#8-grammarly) |
-
-The first two carry the email all the way. The other six help with the words, and you'd use something else to send them.
+Prices are the cheapest paid plan, billed monthly. We read them on each company's site between December 22 and 29, 2026. ChatGPT is the exception: we couldn't open its pricing page, so those figures come from search results that quote it.
 
 ### 1. Claritia
 
 [![The homepage of Claritia](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** teams where the draft is quick and everything after it is slow
+- **Best for:** teams where the draft is quick and everything after it is slow
+- **Pricing:** Free for one person; paid plans at $59, $199 and $499/month; 14-day trial
+- **What stands out:** the same tool writes, designs, collects the approval and sends
 
-[Claritia](/) is an AI marketing platform, and it's our own product. You say what the email's about, and it comes back [designed](/platform/email): subject line, preview, your logo, your colors, all picked up from your website. If something's off, you click on it or say so in plain words.
+[Claritia](/) is an AI marketing platform, and email is one of the main things it does. You describe the email you need, and it comes back [fully designed](/platform/email) with a subject line, preview text, your logo and your colors. It gets all of that from your website, along with the tone you write in. To change something, you either click on it or ask for the change in plain words.
 
-Then comes the bit we care about. The email sits in one place, comments and all, so there's never a "final_v3". An owner has to say yes before it can go anywhere. And when they do, it goes, to the list you picked, at the time you picked. If you'd like to stay in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) and write from there.
+The email then stays in one place while your team works on it. People can leave comments on it, so you don't end up with three copies called "final". An owner has to approve it before it can be sent, and it goes out to the group you picked at the time you picked. You can describe that group in a sentence too, such as "customers who haven't ordered since March".
 
-If you send one email a month and you're fond of the tool you have, keep it. Use a free assistant for the words and save yourself $59.
+If your team already works in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) to either one and ask for emails from there. That gives you the chat you're used to, and the finished email lands where it can be checked and sent.
 
-**After the draft:** you read it and approve it.
+The main reason to skip it is price. You're paying for a whole marketing platform, and if you only want help with a paragraph now and then, most of it will go unused.
 
-**Pros:**
-- Goes from idea to inbox in one tool
-- Unlimited contacts, and unlimited teammates on paid plans
-- Writes the social posts that go with the email
+#### Claritia pros and cons
 
-**Cons:**
-- Costs more than a chat assistant
-- The Free plan is for one person, with 500 emails a month
-- 100 AI credits in the trial, or a month on Free, which go quickly if you're fussy
+Claritia suits a small team that sends marketing email most weeks and loses days between the first draft and the send. It also writes social posts to go with the email, which helps if the same person looks after both.
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails, 100 AI credits
-- Growth: $59/month, 10,000 emails, 2,000 AI credits
-- Pro: $199/month, 50,000 emails, 7,500 AI credits
+If you send one email a month and like the tool you send it with, keep that tool. Use Claude's or Gemini's free plan for the words and save the $59.
+
+**Where Claritia shines:**
+- **No copying between tools**: The draft is already designed and sitting next to your contact list. You don't have to rebuild it in another editor, which is where a lot of small mistakes creep in.
+- **There's a proper approval step**: Emails wait for an owner's yes. Of the two tools here that send to a list, this is the only one that says so on its site.
+- **Teammates and contacts don't add to the bill**: Both are unlimited on paid plans, so three people cost the same as one.
+
+**What could be improved:**
+- **It costs more than a writing assistant**: Growth is $59 a month, while Copy.ai gives five people a writing tool for $29. The gap gets smaller once you add a sending tool, but it doesn't disappear.
+- **AI credits are limited**: You get 100 in the trial, or each month on Free. If you like to ask for lots of versions, they'll go quickly.
+- **Free is too small for most teams**: It gives one person 500 emails a month, so a list of 900 people is already too big for it.
+
+#### Claritia pricing
+
+[The plans](/pricing) differ mainly in how many emails and AI credits you get each month:
+
+- **Free**: $0 for 500 emails and 100 AI credits.
+- **Growth**: $59, or $47 if you pay yearly. 10,000 emails and 2,000 AI credits.
+- **Pro**: $199, or $159 if you pay yearly. 50,000 emails and 7,500 AI credits.
+- **Scale**: $499, or $399 if you pay yearly. 200,000 emails and 20,000 AI credits.
+
+You can try Pro for 14 days without a card, with up to 1,000 emails.
 
 ### 2. Brew
 
 [![Brew's homepage](/assets/blog/tools/brew.webp)](https://brew.new/)
 
-**Best for:** brands that care how an email looks and send plenty of them
+- **Best for:** brands that care how an email looks and send plenty of them
+- **Pricing:** Growth $99/month; Pro $249/month; 7-day free trial with a card
+- **What stands out:** you can compare several designs next to each other
 
-[Brew](https://brew.new/) is an AI email tool with an eye for design. You give it your website, it takes the colors, fonts and tone, and then it lays out a few versions next to each other for your team to argue about.
+[Brew](https://brew.new/) is an AI email tool that puts design first. You give it your website, and it picks up the colors, fonts and voice. It then makes campaign emails, automated series and transactional emails such as receipts, all in the same style.
 
-It also gets along with others. You can send from Brew, or export the email to Klaviyo and a dozen other tools. So if you're happy with your platform and embarrassed by your emails, you can fix the second without touching the first.
+Its best idea is the canvas. You see several versions of an email side by side, and your team can comment on them there. It's much easier to say "this header with that opening" when you can look at both than to describe a design to an AI from memory.
 
-The site mentions comments. It doesn't mention anyone having to approve an email before it goes. For two people at one desk, that's fine. In a business where a wrong sentence can get you a letter from a regulator, ask.
+You can send from Brew using your own domain, or export the finished email to Klaviyo and a dozen or more other email tools. The export is useful if you're happy with your current platform and only want better-looking emails. Claritia doesn't work that way, since it expects you to send from Claritia itself.
 
-**After the draft:** somebody has to remember to have it checked.
+What we couldn't find is any mention of an approval step. The site talks about comments, but not about who has to agree before an email goes out.
 
-**Pros:**
-- Very design-minded
-- Sends by itself, or exports to what you have
-- Unlimited seats and contacts
+#### Brew pros and cons
 
-**Cons:**
-- $99 is a lot for two emails a month
-- The seven-day trial needs a card and adds a watermark
-- No social posts on its page
+Brew is a good choice for an online brand that sends often and wants every email to look like it came from a designer. With 50,000 emails on the first plan, you have a lot of room to send.
 
-**[Pricing](https://brew.new/pricing):**
-- Growth: $99/month, 50,000 emails. New customers were paying $49.50 for the first six months when we looked
-- Pro: $249/month, 200,000 emails
+It's harder to justify for a small list. If you email 900 people twice a month, you'd use 1,800 of those 50,000 emails, and a free assistant with a cheap sending tool would cost far less.
+
+**Where Brew shines:**
+- **Several versions at once**: Seeing the options together makes choosing faster, especially when more than one person has an opinion.
+- **It works with what you have**: Exporting to your existing email tool means you can improve the design without moving your contacts or automations.
+- **No charge for seats or contacts**: Both are unlimited, so you only watch your emails and AI credits.
+
+**What could be improved:**
+- **The starting price is high**: $99 a month is the most expensive entry plan in this guide, and there's no free plan.
+- **The trial is short and marked**: You get seven days, you need to enter a card, and trial emails carry a Brew watermark.
+- **No approval step is mentioned**: In a business where the wrong sentence could cause legal trouble, ask about this before you sign up.
+
+#### Brew pricing
+
+Contacts and team members are free on [both plans](https://brew.new/pricing), and no yearly price is shown:
+
+- **Growth**: $99/month for 50,000 emails and 10,000 AI credits. New customers were being offered $49.50 for the first six months when we looked.
+- **Pro**: $249/month for 200,000 emails and 25,000 AI credits.
+- **Enterprise**: custom limits and an account manager, with the price on request.
 
 ### 3. ChatGPT
 
-**Best for:** finding out whether you like working this way
+- **Best for:** finding out whether you like writing this way
+- **Pricing:** Free plan; Go $8/month; Plus $20/month
+- **What stands out:** you may already have it
 
-[ChatGPT](https://chatgpt.com/) is an AI chat assistant, and there's a good chance it's already open in another tab. That makes it the right place to learn.
+[ChatGPT](https://chatgpt.com/) is a general AI chat assistant that writes text and makes images. You describe the email you want, it writes one, and you keep asking for changes until you're happy. There's nothing to set up, which makes it a good place to learn.
 
-Take three real emails you owe people this month and do them in one afternoon. Your first request will be too short, and the draft will be bland. Add what was missing. By the third one you'll know which details make the difference, and that's useful in every other tool on this page.
+A useful way to start is to take three real emails you owe people this month and draft them all in one afternoon. The first request will probably be too short, and the draft will sound bland. By the third, you'll have worked out which details make a difference, and that knowledge carries over to every other tool in this guide.
 
-As a long-term home for your newsletter it leaves a lot on your desk. You'll be copying, pasting, fixing the formatting and chasing someone for a yes. Our list of [AI marketing tools](/blog/ai-marketing-tools) has options for the rest of it.
+It gets tiring as a permanent home for your newsletter. You'd be copying the text into another tool, fixing the formatting and chasing a colleague for approval every time. It can connect to some other tools, but it isn't an email platform by itself. Our list of [AI marketing tools](/blog/ai-marketing-tools) covers options for the rest of the job.
 
-**After the draft:** design, approval, pasting and sending.
+#### ChatGPT pros and cons
 
-**Pros:**
-- Nothing to set up
-- The best place to practice
-- You may have it already
+It's a sensible first step for anyone who hasn't used AI for writing yet. You can also use it for many other things, so a paid plan is easier to justify than a tool that only writes emails.
 
-**Cons:**
-- A lot of copy and paste
-- We couldn't check what the plans include
+Teams that send every week will outgrow it fairly soon. Copy.ai makes more sense if several people need access, and Claritia or Brew if you want the email designed and sent as well.
 
-**Pricing:**
-- See their site
+**Where ChatGPT shines:**
+- **Nothing to learn first**: You type what you want in normal language, so you can have a first draft within a few minutes of opening it.
+- **Good for ideas as well as drafts**: Ask for ten subject lines or three different openings, and use the results as a starting point.
+- **You can start for free**: The free plan has limits, but it's enough to write a handful of emails and see what you think.
+
+**What could be improved:**
+- **You do the rest by hand**: The design, the approval and the sending all happen somewhere else.
+- **Every person needs a plan**: Three people on Plus would cost $60 a month, twice as much as Copy.ai's plan for five.
+- **Limits aren't spelled out**: We didn't find exact numbers for how much each plan lets you write.
+
+#### ChatGPT pricing
+
+Each plan is for one person. Check [the current prices](https://chatgpt.com/pricing/) before you buy, since we couldn't read the page directly:
+
+- **Free**: $0, with limited messages and images.
+- **Go**: $8/month, with more of both.
+- **Plus**: $20/month, with higher limits again.
 
 ### 4. Copy.ai
 
 [![Copy.ai's homepage](/assets/blog/tools/copy-ai.webp)](https://www.copy.ai/)
 
-**Best for:** small teams that want one AI bill between them
+- **Best for:** small teams that want one AI bill between them
+- **Pricing:** Chat $29/month for five people; custom Enterprise plans
+- **What stands out:** five seats and unlimited words for one price
 
-[Copy.ai](https://www.copy.ai/) is an AI chat tool for sales and marketing teams. One plan gives you five seats for $29, which is under $6 a head, and there's no limit on words. Everyone can pick the model they like, from OpenAI, Anthropic or Google.
+[Copy.ai](https://www.copy.ai/) is an AI chat and workflow tool for sales and marketing teams. The Chat plan works much like ChatGPT, except that five people share it for $29 a month, which is less than $6 each. There's no limit on words, so nobody has to ration their drafts.
 
-If three people in your office are each quietly expensing a different assistant, this tidies it up.
+You also get to choose the AI model behind each chat, with options from OpenAI, Anthropic and Google. If one of them writes in a style you like better, you can stay with it without paying for a separate subscription. A brand voice feature is listed as well, to keep the writing consistent between people.
 
-It has workflows too, where one step leads into the next. Those run on credits, and the page doesn't say whether the $29 plan comes with any. If that's what caught your eye, ask first.
+The second half of the product is workflows, which join several steps together, such as researching a company and then drafting an email to it. Those run on credits. The pricing page doesn't say whether the $29 plan includes any, so ask before you buy it for that reason.
 
-**After the draft:** design, approval, pasting and sending.
+#### Copy.ai pros and cons
 
-**Pros:**
-- Five people for $29
-- Unlimited words in chat
-- A choice of models
+If three people in your office each pay for their own AI assistant, moving to Copy.ai is an easy way to spend less. It's the cheapest option here for a team of three to five that wants paid accounts for everyone.
 
-**Cons:**
-- No price shown for workflow credits
-- No free plan or trial that we could find
-- Stops at the text
+It won't help much if the writing was never your problem. The drafts still have to be designed, checked and sent elsewhere, and Claritia or Brew would take more off your hands.
 
-**[Pricing](https://www.copy.ai/prices):**
-- Chat: $29/month, 5 seats
-- Enterprise: book a demo
+**Where Copy.ai shines:**
+- **The price per person is low**: Three people on Claude Pro would pay $60. Here they pay $29, and two more can join for nothing.
+- **Unlimited words in Chat**: You can ask for as many versions as you like without watching a counter.
+- **A choice of AI models**: Your team can compare how different models handle the same request, all in one account.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it the email you've been putting off since last week.
+**What could be improved:**
+- **Workflow costs are unclear**: The page explains that longer jobs use more credits, but not what a credit costs.
+- **There's no free way in that we could find**: No free plan or trial is shown, so you'd pay for a month to test it.
+- **The jump after Chat is large**: The next plan is Enterprise, and you have to book a demo to hear the price.
+
+#### Copy.ai pricing
+
+There are two [plans](https://www.copy.ai/prices). Paying yearly is listed as a 20% saving, though the yearly price itself isn't shown:
+
+- **Chat**: $29/month for five seats, with unlimited words and projects in Chat.
+- **Enterprise**: custom pricing, with guided setup and connections to sales and marketing systems.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and use the next email on your list to see how far one request gets you.
 
 ### 5. Claude
 
-**Best for:** emails that should sound like you
+- **Best for:** emails that should sound like the ones you've already sent
+- **Pricing:** Free plan; Pro $20/month; Max $100/month; Ultra $200/month
+- **What stands out:** it can work from a folder of your old newsletters
 
-[Claude](https://claude.com/) is an AI assistant that's good with files. Give it six newsletters you were proud of and ask for the seventh. It'll pick up how long your sentences run, how you say hello and whether you're the kind of company that makes jokes.
+[Claude](https://claude.com/) is an AI assistant from Anthropic for writing, research and working with files. That last part is what makes it useful for email. You can give it six newsletters you were proud of and ask it to write the seventh in the same voice.
 
-You could describe your tone instead, but "friendly and professional" describes nearly everyone. Six newsletters describe you.
+This works better than describing your tone. Nearly every company would say it's "friendly and professional", so those words don't tell an AI much. Six real emails show it how long your sentences are, how you greet people and whether you make jokes. You can keep those files in a project, so you only upload them once.
 
-The free plan can do it, within limits. Pro is a personal plan, so three people means three subscriptions, and they can't share a project. Each of you would be uploading the same six newsletters.
+Claude also has connectors to other apps on every plan, including the free one. If your email tool offers one, you can skip some of the copying. Its pricing page doesn't mention sending email by itself, though, so expect to use a second tool for that.
 
-**After the draft:** design, approval, pasting and sending, though a connector to your email tool could save you some of that.
+The awkward part is sharing. Personal plans don't have shared projects, so three colleagues would each need their own subscription and their own copy of those six newsletters.
 
-**Pros:**
-- Learns from things you've already written
-- A free plan with connectors
-- Also makes documents and slides
+#### Claude pros and cons
 
-**Cons:**
-- No shared projects on personal plans
-- Usage limits, and long chats eat into them
-- Doesn't mention sending email
+Claude is a strong choice if one person writes your emails and you have a voice that readers already recognize. The free plan is enough to find out how well it copies your style.
 
-**[Pricing](https://claude.com/pricing) (per person):**
-- Free: $0
-- Pro: $20/month, or $17 billed yearly
+A larger team will find it less convenient. Copy.ai costs about half as much for three people, and Claritia lets everyone work on the same email.
+
+**Where Claude shines:**
+- **It learns from examples**: You don't need to write a style guide, because your old emails already are one.
+- **The free plan is useful**: It includes files, connectors and up to five projects, within usage limits.
+- **It goes beyond email**: It also makes documents, slides and spreadsheets, so the subscription can earn its keep in other ways.
+
+**What could be improved:**
+- **Personal plans can't share projects**: Everyone sets up their own, and the versions tend to drift apart.
+- **Usage limits can interrupt you**: They reset every five hours and every week, and long chats or big files use them up faster.
+- **Sending isn't mentioned**: You'll still need an email marketing tool with your contacts in it.
+
+#### Claude pricing
+
+These are the [personal plans](https://claude.com/pricing), each for one person:
+
+- **Free**: $0, with limited use and up to five projects.
+- **Pro**: $20/month, or $17 billed yearly, with more use and scheduled tasks.
+- **Max**: $100/month, with five times as much use as Pro.
+- **Ultra**: $200/month, with ten times Pro's weekly use.
 
 ### 6. Gemini
 
-**Best for:** the forty small emails that make up your day
+- **Best for:** the many small emails you answer one at a time
+- **Pricing:** Free plan; Google AI Plus $4.99/month; Google AI Pro $19.99/month
+- **What stands out:** it works inside Gmail
 
-[Gemini](https://gemini.google/subscriptions/) is Google's AI assistant, and from $4.99 a month it works inside Gmail. That puts it in a different spot from everything else here. "Can I bring my cat on Saturday?" "Do you take card?" "Which entrance is it?" None of those is hard to answer. There are just so many of them.
+[Gemini](https://gemini.google/subscriptions/) is Google's AI assistant. From the $4.99 Plus plan, it's built into Gmail, so you can get help with a reply in the same window where you're reading the message.
 
-It isn't for campaigns. Gmail wasn't made to send one email to 900 people with a nice layout and an unsubscribe link, so you'd want a proper email tool for that. Plenty of teams could happily use both.
+That makes it useful for a different kind of email from the rest of this list. "Do you take cards?", "Can I bring my cat on Saturday?" and "Which entrance is it?" are all easy to answer, but forty of them will take up most of a morning. Having the first version of each reply ready saves more time than a better newsletter would.
 
-**After the draft:** nothing, for a reply to one person. For a campaign, everything.
+It isn't made for campaigns. Gmail is for conversations, and you'd want an email marketing tool to send one designed message to 900 people with an unsubscribe link. Plenty of teams would get good use out of both.
 
-**Pros:**
-- Right there in Gmail
-- The lowest paid price we could confirm
-- A free version
+#### Gemini pros and cons
 
-**Cons:**
-- Not for sending to a list
-- No brand voice on its page
-- Docs and Sheets need the $19.99 plan
+If your company already uses Gmail and a lot of your day goes on replies, Gemini is the cheapest upgrade in this guide. At $4.99 a person, you don't have to save much time for it to be worth it.
 
-**Pricing (per person):**
-- Free: $0
-- Google AI Plus: $4.99/month
-- Google AI Pro: $19.99/month
+For newsletters and promotions, look elsewhere. Claude is better suited to matching your voice from past emails, and Claritia and Brew handle the design and the sending.
+
+**Where Gemini shines:**
+- **It's where your email already is**: There's no copying from a chat window back into your inbox.
+- **The price is low**: Three people on Plus pay $14.97 a month in total, less than one ChatGPT Plus plan.
+- **There's a free version**: You can use the assistant itself with a Google account, although Gemini in Gmail starts on Plus.
+
+**What could be improved:**
+- **No campaign features**: There's no contact list, no email designer and no report on who opened what.
+- **Brand voice isn't mentioned**: You'd have to explain how you want to sound, or paste in examples.
+- **Docs and Sheets cost more**: Gemini in those apps needs the $19.99 plan.
+
+#### Gemini pricing
+
+Prices are per person, and no yearly discount is shown:
+
+- **Free**: $0, for the assistant and 15 GB of storage.
+- **Google AI Plus**: $4.99/month, which adds Gemini in Gmail and 400 GB.
+- **Google AI Pro**: $19.99/month, which adds Docs, Sheets, Drive and Slides, and 5 TB.
+
+There are also two Ultra plans, at $99.99 and $199.99 a month, for much heavier use.
 
 ### 7. Jasper
 
 [![Jasper's homepage](/assets/blog/tools/jasper.webp)](https://www.jasper.ai/)
 
-**Best for:** one marketer with one announcement and too many channels
+- **Best for:** one marketer with one announcement and several channels to fill
+- **Pricing:** Pro $69/month; custom Business plans; 7-day free trial
+- **What stands out:** it remembers your voice, your products and your audiences
 
-[Jasper](https://www.jasper.ai/) is an AI writing and image tool for marketing. It remembers your voice, your products and who you're talking to, so you don't start every session by explaining what your company does.
+[Jasper](https://www.jasper.ai/) is an AI writing and image tool made for marketing. On the Pro plan you can save two brand voices, five pieces of background knowledge and three audiences. Once that's done, you don't have to explain your company at the start of every session, as you often would with a chat assistant.
 
-Where it's really handy is turning one thing into six. The announcement becomes an email, two posts and an ad, each the right length, all with the same facts. If you do that every week, it adds up to real hours. If you only write emails, you're paying for a big kitchen to make toast.
+It's especially handy for reusing one piece of news. You write the announcement once, and Jasper reworks it as an email, a couple of social posts and an ad, each at the right length and with the same facts. It can also create and edit images, and it writes in more than 30 languages.
 
-The Pro plan is for one person. For a second, you need Business, and for the price of that, you need a call.
+Like Copy.ai and Claude, it leaves the sending to you. The page lists connections to Webflow, Google Docs and Slack, but we didn't see an email marketing tool among them.
 
-**After the draft:** design, approval, pasting and sending.
+#### Jasper pros and cons
 
-**Pros:**
-- Remembers your voice and products
-- 30+ languages
-- Makes and edits images
+Jasper is worth its price for a marketer who turns the same news into several formats every week and wants it to sound consistent. The saved voices and audiences do a lot of that work.
 
-**Cons:**
-- One user on Pro
-- No public price for teams
-- Doesn't mention sending email
+If email is all you write, you'd be paying for features you won't touch. Claude does the text for $20, and you can teach it your voice with a few old newsletters.
 
-**[Pricing](https://www.jasper.ai/pricing) (one person):**
-- Pro: $69/month, or $59 billed yearly
-- Business: ask for a quote
+**Where Jasper shines:**
+- **You explain your business once**: Your voice, products and audiences are saved, and each draft starts from them.
+- **Good at reworking content**: One announcement can become five versions without anyone retyping the dates and prices.
+- **Images are included**: You can create one, remove a background or enlarge it without opening a design tool.
+
+**What could be improved:**
+- **Pro is for a single user**: A second person means the Business plan, and that has no public price.
+- **It's expensive for one person**: $69 a month is more than three Claude Pro subscriptions.
+- **Sending email isn't mentioned**: Your drafts still have to be designed, approved and sent from another tool.
+
+#### Jasper pricing
+
+There's no free plan, but you can test [either plan](https://www.jasper.ai/pricing) with a 7-day trial or a demo:
+
+- **Pro**: $69/month, or $59 billed yearly, for one user with two brand voices.
+- **Business**: custom pricing, with unlimited voices, admin controls and document collaboration.
 
 ### 8. Grammarly
 
 [![Grammarly's homepage](/assets/blog/tools/grammarly.webp)](https://www.grammarly.com/)
 
-**Best for:** people whose customers would notice if someone else wrote it
+- **Best for:** people who'd rather write the email themselves
+- **Pricing:** Free plan; Pro (check the site); custom Enterprise plans
+- **What stands out:** it improves your own words and works nearly everywhere you type
 
-[Grammarly](https://www.grammarly.com/) is a writing assistant that tidies up what you've written. It's on this list because some of you shouldn't use the other seven. If people open your emails because it's you, keep writing them. Let Grammarly catch the typo in line two.
+[Grammarly](https://www.grammarly.com/) is a writing assistant that corrects spelling, grammar and tone as you type. It can write from a prompt too, but its main strength is improving a draft you've already written. That makes it different from the other seven, which mostly start from a blank page.
 
-It works in your browser, on your phone, in Office and in Google Docs, so nothing about your day has to change. The free plan has 100 AI prompts a month, for when you're stuck on a sentence.
+It belongs in this guide because some emails shouldn't be written by AI. If customers open your newsletter because it comes from you, keep writing it, and let Grammarly catch the typo in the second line. It runs in your browser, in Microsoft Office and Google Docs, and on phones, so you don't have to change how you work.
 
-It can fix the comma in "we're open until 8 on Friday". It can't know you meant Saturday.
+The free plan includes 100 AI prompts a month, which helps when you're stuck on a sentence. Pro adds full-sentence rewrites and tone changes. Like any tool here, it won't know when a detail about your own business is wrong, so if you typed Friday and meant Saturday, that one is up to you.
 
-**After the draft:** design, approval, pasting and sending. Then again, you wrote it, so you know it's good.
+#### Grammarly pros and cons
 
-**Pros:**
-- It still sounds like you
-- 100 free AI prompts a month
-- Works nearly everywhere you type
+Grammarly suits business owners and professionals who write well enough and want a second pair of eyes. It's also the least disruptive tool here, because nothing about your routine has to change.
 
-**Cons:**
-- Full-sentence rewrites need Pro
-- We couldn't tell if the Pro price was monthly or yearly
-- Not much help with a blank page
+If a blank page is what stops you, it's the wrong pick. Start with ChatGPT or Claude for a first draft, and use Grammarly's free plan afterwards to tidy it up.
 
-**[Pricing](https://www.grammarly.com/plans):**
-- Free: $0
-- Pro: check their page
+**Where Grammarly shines:**
+- **The email still sounds like you**: You wrote it, and the corrections are small.
+- **It works in the apps you use**: That includes Chrome, Safari, Word, Google Docs, iPhone and Android.
+- **The free plan covers the basics**: Spelling, grammar and 100 prompts a month are enough for a weekly newsletter.
 
-## AI Email Writer Comparison
+**What could be improved:**
+- **Rewrites need Pro**: Changing the tone or rewriting a whole sentence isn't part of the free plan.
+- **The Pro price confused us**: We couldn't tell whether the figure on the page was for monthly or yearly billing, so we haven't quoted it.
+- **Nothing after the writing**: Design, approval and sending aren't part of it.
 
-Here's the part price lists leave out. If your writer doesn't send, you're also paying for something that does.
+#### Grammarly pricing
 
-We used a small vet clinic. Three people work on the emails, and there are 900 pet owners on the list. For the tools that don't send, we added [MailerLite Comfort](https://www.mailerlite.com/pricing) at $19 a month, which covers 1,000 people and has three logins.
+[Plans](https://www.grammarly.com/plans) are priced per member, and Pro has a free trial:
+
+- **Free**: $0, with corrections, tone detection and 100 AI prompts a month.
+- **Pro**: check the site for the price. Rewrites, tone changes, plagiarism checks and 2,000 AI prompts per member a month.
+- **Enterprise**: custom pricing, with unlimited AI prompts.
+
+## What does an AI email writer cost for three people?
+
+Price lists leave out one thing: if your writing tool doesn't send, you also pay for a tool that does.
+
+To compare them fairly, take a small vet clinic with three people working on its emails and 900 pet owners on its list. For tools that don't send, we've added [MailerLite Comfort](https://www.mailerlite.com/pricing) at $19 a month, which covers up to 1,000 subscribers and has three logins.
 
 | AI email writer | For three people | With sending | Still done by hand |
 |---|---|---|---|
-| Gemini | $14.97 | $33.97 | Design, approval, pasting |
+| Gemini (Plus) | $14.97 | $33.97 | Design, approval, pasting |
 | Copy.ai | $29 | $48 | Design, approval, pasting |
-| [Claritia](/pricing) | $59 | $59 | Saying yes |
-| Claude Pro | $60 | $79 | Design, approval, pasting |
-| Jasper Pro | $69, one person only | $88 | Design, approval, pasting |
-| Brew | $99 | $99 | Remembering to have it checked |
+| [Claritia](/pricing) (Growth) | $59 | $59 | Reading and approving |
+| Claude (Pro) | $60 | $79 | Design, approval, pasting |
+| ChatGPT (Plus) | $60 | $79 | Design, approval, pasting |
+| Jasper (Pro) | $69, one person only | $88 | Design, approval, pasting |
+| Brew (Growth) | $99 | $99 | Making sure someone checks it |
 
-ChatGPT and Grammarly are missing because we couldn't confirm what they'd cost.
+Grammarly isn't in the table because we couldn't confirm the Pro price.
 
-Look at rows two and three. Before sending, Copy.ai is $30 cheaper than Claritia. With it, it's still $11 cheaper, and it comes down to whether you mind the pasting.
+Copy.ai stays cheaper than Claritia even with sending included, by $11 a month. Whether that's worth it depends on how often you send. For one or two emails a month, an extra hour of pasting is no great hardship. For two a week, it adds up quickly.
 
-And if you write one email a month? Spend nothing. Use a free assistant for the words and [EmailOctopus](https://emailoctopus.com/pricing), which is free up to 2,500 subscribers, to send them. It takes a bit of fiddling. Once a month, you can live with that.
+If you only write one email a month, you don't need to spend anything. Draft it in a free assistant and send it with [EmailOctopus](https://emailoctopus.com/pricing), which is free for up to 2,500 subscribers.
 
-## Try This Prompt in Any of Them
+## Which AI email writer should you choose?
 
-The clinic has news. Starting in June, Saturday mornings are for cats only. Here's how it would ask for the email:
+Think about the last marketing email your team sent, and how long it took from the first draft to the send. If most of that time went on finding the words, a writing assistant is enough. If the words were done by ten and the email went out two days later, you need something that handles the later steps.
+
+- You want the email written, designed, approved and sent in one place: **Claritia**
+- You send often and the design matters most: **Brew**
+- You've never written with AI before: **ChatGPT**
+- Several people need an account and the budget is small: **Copy.ai**
+- You want new emails to match your old ones: **Claude**
+- You spend your day answering messages in Gmail: **Gemini**
+- You turn one announcement into many formats: **Jasper**
+- You like writing and want someone to check it: **Grammarly**
+
+Pick two, give both the prompt below with your own news in it, and read the results out loud. You'll soon hear which one needs less fixing.
+
+## A prompt you can use in any of them
+
+Say the vet clinic is starting cats-only Saturday mornings. This is how it could ask for the email:
 
 :::copy A prompt for a marketing email
 You're writing for a small vet clinic.
@@ -311,11 +416,11 @@ You're writing for a small vet clinic.
 Keep it under 110 words. If something's missing, leave a gap in brackets and tell me.
 :::
 
-Two lines in there do most of the work. The first is why people have stayed away. Without the dogs, this is an email about new opening hours. With them, it's about the reader's cat.
+Two parts of this prompt matter more than the rest. The first is the reason people have stayed away. Without it, you'd get a general email about new opening hours. With it, the email is about the reader's own cat.
 
-The second is the last one. An AI that isn't allowed to leave a gap will fill it, and you'll find out what with when a customer quotes it back to you.
+The second is the instruction to leave a gap. If you don't allow gaps, an AI will often fill them with something that sounds right, and you may not notice until a customer asks about it.
 
-We wrote this one ourselves, so you've got something to hold your drafts up against:
+Here's an example of the kind of email you're hoping for, so you have something to compare your drafts with:
 
 :::email
 from: Your vet clinic
@@ -327,42 +432,30 @@ If you leave the carrier open the night before, she might even walk in by hersel
 button: Choose a Saturday
 :::
 
-When you read your own drafts, look for anything you didn't tell it. "Most cats need a check-up every six months" sounds helpful. Did you say that? Then it shouldn't be in there. There are [12 more things to check](/blog/ai-email-marketing) before an AI email goes out.
+When you check your own drafts, look for anything you didn't provide. A line like "most cats need a check-up every six months" sounds helpful, but if it didn't come from you, take it out. We have a list of [12 more things to check](/blog/ai-email-marketing) before an AI email goes out.
 
-If a draft is correct and still dull, ask: "Which sentence could be in anybody's email? Take it out or fix it." It nearly always finds one.
+If a draft is accurate but dull, ask the tool which sentence could appear in any company's email, and have it replace that one with a detail from your notes.
 
-## How to Choose
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the prompt above, and get a designed email you can edit.
 
-Think about the last marketing email you sent. When did someone start it, and when did it go out? What was it doing in between?
-
-If most of that time was spent looking for words, use any assistant here, and start with a free one. If the words were done by ten and the email went out two days later, a better writer won't help you. You want something that takes care of the trip.
-
-Then pick two, give them both the prompt above with your own news in it, and read the results out loud. You'll hear which one you'd have to fix less.
-
-## Conclusion
-
-For the words alone, use the assistant you already have and get better at asking. For your own voice, Claude with a few old newsletters. For your inbox, Gemini. For an email that's written on Monday and out on Monday, Claritia or Brew.
-
-The best line in your next email won't come from any of them, though. It'll be the thing about the dogs.
-
-## FAQ
+## AI email writer FAQs
 
 ### What's the best AI email writer?
 
-For marketing emails a team has to design, check and send, Claritia or Brew. For text alone, the one you're already used to. Your prompt matters more than the logo on the tool.
+For marketing emails that a team designs, checks and sends, look at Claritia or Brew. For text alone, use the assistant you already know, since a clear prompt matters more than which one you choose.
 
 ### Is there a free AI email writer?
 
-Yes. Claude and Gemini have free plans, and Grammarly gives you 100 AI prompts a month. All three have limits. Two or three emails a week probably won't reach them. Claritia has a Free plan too, with 100 AI credits and 500 emails a month for one person.
+Yes. ChatGPT, Claude and Gemini all have free plans, and Grammarly's includes 100 AI prompts a month. Claritia's Free plan has 100 AI credits and 500 emails a month for one person. All of them have limits, but a couple of emails a week should be fine.
 
 ### Can people tell an email was written by AI?
 
-Often. "We're excited to announce" is usually where they stop reading. Put in something only you would know and take out "valued customer", and most of that feeling goes away.
+Often, yes, and it's usually because the email is vague. Phrases like "we're excited to announce" and "valued customer" give it away. Adding one detail that only your business would know helps more than any setting in the tool.
 
 ### Can an AI email writer send the email too?
 
-Claritia and Brew can. The others help with the text, going by the pages we could read, so you'd pair them with an email tool. Whoever sends it, have a person read it first.
+Claritia and Brew can. The others only mention helping with the text, going by the pages we read, so you'd pair them with an email marketing tool.
 
 ### Should I give it my customer list?
 
-You don't need to. "Cat owners who haven't been in for a year" is all it needs to know. Leave the names in your email tool.
+You don't need to. A description such as "cat owners who haven't visited for a year" is enough for it to write to. Keep the names and addresses in the tool that sends your email.

@@ -6,311 +6,417 @@ kind: email
 date: 2027-09-03
 ---
 
-Type "email marketing" into the Shopify App Store and everything has 4.8 stars.
+Search the Shopify App Store for email marketing and almost everything has a very good rating. On December 28, 2026, Shopify's own app had 4.8 stars, and so did Omnisend and Mailchimp. Klaviyo had 4.7, Privy had 4.5, and Seguno was ahead of them all with 4.9. The stars won't help you much.
 
-It's true, more or less. On December 28, 2026, Shopify's own app had 4.8. So did Omnisend. So did Mailchimp. Klaviyo had 4.7, Privy 4.5, and Seguno beat them all with 4.9. If you were hoping the stars would decide it for you, they've left the room.
+What matters more is how each app fits the way you run your store. Some have the cart and welcome emails ready on the first evening, while others give you an empty page to build on. Some charge through your Shopify bill, and others send their own invoice and count people you've never written to.
 
-What tells you more is the first evening. You press Install at half past eight, after the orders are packed. By ten, what's running? With some of these, somebody who leaves a full cart at midnight will hear from you by morning. With others you'll have imported your customers, chosen a font, and gone to bed.
+If your store is new or small, start with Shopify Messaging, which is free for 10,000 emails a month. This guide explains when that stops being enough, and how eight apps compare on setup, features and price for a store with 2,000 subscribers.
 
-So for each of these eight we'll tell you what's there on day one, what it does when an order comes in, and what a small store would pay. Prices come from the App Store and the companies' own pages, read between December 22 and 28, 2026. Claritia is our product. It's for shop owners who do their own Instagram as well, and it's the wrong pick if cart emails are all you want, because Shopify does that for free.
+## What does an email app do in a Shopify store?
 
-## What Does an Email App Do in a Shopify Store?
+An email marketing app connects to your store, so it knows who your customers are and what they've bought, and it uses that to send them email. There are three kinds:
 
-An email marketing app connects to your Shopify store, so it knows who your customers are and what they bought, and it can write to them because of it.
+- **Newsletters.** You write one and send it to everybody, or to a group you choose.
+- **Automatic emails,** also called flows or automations. Something happens, such as a first order or an abandoned cart, and an email goes out without you doing anything.
+- **Emails about an order,** like the receipt. Shopify already sends these, so you don't need an app for them.
 
-There are three kinds of email, and most apps do all three:
+Most people install an app for the second kind, because you set it up once and it keeps working. If you're wondering which ones to have, our guide to [email marketing for online stores](/blog/email-marketing-for-ecommerce) has them written out.
 
-- **Newsletters.** You write one, everybody gets it.
-- **Automatic emails,** also called flows or automations. Something happens (a first order, a full cart, sixty quiet days) and an email goes out by itself.
-- **Emails about the order itself,** like the receipt. Shopify already sends those. You don't need an app for them.
+## What to check before you install one
 
-The middle one is why people install these. You set it up once and it works while you're asleep. If you'd like to know which of those emails are worth having, we've [written them all out](/blog/email-marketing-for-ecommerce), and this article won't repeat it.
+- **Who sends the bill?** Some apps are charged through Shopify. Others, including [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing), [Mailchimp](https://apps.shopify.com/mailchimp) and [Privy](https://apps.shopify.com/privy), say on their listing that they may bill you separately. That's worth knowing if you ever cancel, because removing the app in Shopify may not be the end of it.
+- **Who counts as a contact?** Several apps charge for shoppers who bought once and never asked for a newsletter. Look under Customers in Shopify and write down how many customers you have and how many are subscribed. You'll need both numbers to compare prices.
+- **What's left behind if you remove it?** Shopify warns that [some apps leave code in your theme](https://help.shopify.com/en/manual/apps/uninstalling-apps) after you uninstall them. Make a copy of your theme before you try a new app (Online Store, then Themes, then Duplicate in the menu).
 
-## Three Things to Check Before You Press Install
+## The 8 best email marketing apps for Shopify in 2027
 
-**Who sends the bill?** Some apps are charged through Shopify, on the same invoice as everything else. Others, like [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing), [Mailchimp](https://apps.shopify.com/mailchimp) and [Privy](https://apps.shopify.com/privy), say on their listing that they may bill you separately. Neither is wrong. But if you cancel the app in Shopify and the bill comes from somewhere else, you'll want to know that before next month.
+The prices here are for a store with 2,000 subscribers that sends one newsletter a week, so about 8,000 emails a month and a few hundred automatic ones. Texts aren't included.
 
-**Who counts as a contact?** It's often more people than you'd think. Several of these count shoppers who bought something once and never asked for a newsletter. Before you compare any prices, look in Shopify under Customers and write down two numbers: how many customers you have, and how many of them are subscribed.
+| App | Best for | What it counts | Price at 2,000 subscribers |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Owners who also do their own social media | Emails | $59 |
+| [Shopify Messaging](#2-shopify-messaging) | New and small stores | Emails | $0 |
+| [Klaviyo](#3-klaviyo) | Busy stores with many repeat customers | Everyone you can email | $60 |
+| [Omnisend](#4-omnisend) | Ready-made automations | Everyone, subscribed or not | $30 |
+| [Seguno](#5-seguno) | Working entirely inside Shopify | Subscribers | $35 |
+| [Privy](#6-privy) | Growing a small list with popups | People you can email | About $45 |
+| [Mailchimp](#7-mailchimp) | Stores with years of contacts in it already | Everyone stored | $45 to $60 |
+| [Drip](#8-drip) | Building detailed automations yourself | Active people | $39 |
 
-**What happens when you remove it?** Shopify warns that [some apps leave their code in your theme](https://help.shopify.com/en/manual/apps/uninstalling-apps) after you uninstall them. It's usually a popup that no longer works and still slows the page down. So before you try an app, make a copy of your theme (Online Store, then Themes, then Duplicate in the menu). It takes a minute, and you'll be glad of it one day.
-
-## The 8 Best Email Marketing Apps for Shopify in 2027
-
-### Quick match
-
-| Your store | Start with |
-|---|---|
-| You also post on Instagram and Facebook, and it's all you | [Claritia](#1-claritia) |
-| New, or under a hundred orders a month | [Shopify Messaging](#2-shopify-messaging) |
-| Busy, with lots of products and repeat customers | [Klaviyo](#3-klaviyo) |
-| You want the flows ready-made | [Omnisend](#4-omnisend) |
-| You like doing everything inside Shopify | [Seguno](#5-seguno) |
-| Plenty of visitors, very few subscribers | [Privy](#6-privy) |
-| You already have years of contacts in it | [Mailchimp](#7-mailchimp) |
-| You like building your own flows | [Drip](#8-drip) |
-
-The store in the prices sells kites. It isn't real, though it should be. It has 2,000 subscribers and writes to them every Thursday, so that's about 8,000 emails a month, plus a few hundred automatic ones.
+Prices and ratings come from the App Store and each company's own pages, read between December 22 and 28, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** owners who run the shop, the newsletter and the Instagram
+- **Best for:** owners who write the newsletter and run the store's Instagram too
+- **Pricing:** Free for 500 emails a month; Growth $59/month for 10,000 emails; 14-day trial of Pro
+- **What stands out:** a new product becomes an email, social posts and a form in one go
 
-[Claritia](/integrations/shopify) is an AI marketing platform that connects to your Shopify store, and we make it. You won't find yourself inside the Shopify admin with this one. It's its own website, with your store plugged in.
+[Claritia](/integrations/shopify) is an AI marketing platform that connects to your Shopify store. It has its own website and login, so you won't be working inside the Shopify admin.
 
-A new kite comes in. You type "our new two-line kite is here, beginners can fly it, $48" and it drafts the Thursday email, an Instagram post, a Facebook post and a sign-up form for the free lesson on the beach. You read them, change a word or two, and say yes. Nothing goes out before that.
+Say you run a kite shop and a new kite has just arrived. You type "our new two-line kite is here, beginners can fly it, $48," and Claritia drafts the newsletter, an Instagram post, a Facebook post and a sign-up form for a free lesson. You edit the drafts and approve them, and they go out on the dates in your calendar.
 
-When an order comes in it can start a series, like a note about looking after the kite five days later. When a checkout has been left alone for an hour it can send a reminder, and then a second one. It can't notice that somebody has looked at the same kite three times. Klaviyo and Omnisend can, and if that's the thing you're after, choose between those.
+Your store can also start automatic emails. A new customer can get a welcome, an order can be followed by care tips five days later, and a checkout left unfinished for an hour can bring a reminder and then a second one.
 
-**The first evening:** connect the store, tell it about your shop, and have the cart emails and next week's posts written before bed.
+It can't tell that someone has looked at the same kite three times without buying. Klaviyo and Omnisend both can, so if those browsing emails are what you're after, choose between those two.
 
-**Pros:**
-- Emails and posts about a new product from one line
-- Doesn't charge by number of customers
-- Cart, first-order and new-customer emails
+#### Claritia pros and cons
 
-**Cons:**
-- A separate login, not a screen in Shopify
-- No emails about products people only looked at
-- Costs more than you need to spend on a small list
+If you're the one doing the email, the posts and everything else, Claritia saves you from running two or three separate apps. The welcome, order and cart emails are covered as well.
 
-**The kite shop pays:** $59 a month, for up to 10,000 emails
+If you're happy with your social media and only want store emails, you'd be paying for things you won't use. Shopify Messaging does the basics for free, and Omnisend does more with shopping behavior for $30.
+
+**Where Claritia shines:**
+- **Email and social come from one idea**: You describe the product once, and the posts and the newsletter say the same thing.
+- **Customer numbers don't affect the price**: Having 2,000 or 20,000 customers in the file costs the same. You're charged for the emails that go out.
+- **You see everything before it's sent**: Drafts wait for your approval, which matters when an AI is writing about your prices and stock.
+
+**What could be improved:**
+- **No emails about browsing**: Automations start from a customer, an order or a checkout, and product views aren't on that list.
+- **It lives outside Shopify**: You'll have one more tab open. Seguno and Shopify Messaging keep you in the admin.
+- **It's expensive for a short list**: A store with a few hundred subscribers can do its newsletter for nothing elsewhere.
+
+#### Claritia pricing
+
+The Shopify connection works on every [plan](/pricing), including Free:
+
+- **Free**: $0, with 500 emails a month and 1 social account.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 5 social accounts.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 50 social accounts.
 
 ### 2. Shopify Messaging
 
 [![Shopify's page about email marketing for stores](/assets/blog/tools/shopify-email.webp)](https://apps.shopify.com/shopify-messaging)
 
-**Best for:** your first year
+- **Best for:** new stores, and most stores with a small list
+- **Pricing:** 10,000 emails free each month, then $1 for every 1,000
+- **What stands out:** it already has your products, your logo and your customers
 
-[Shopify Messaging](https://apps.shopify.com/shopify-messaging) is Shopify's own email app. It used to be called Shopify Email. It already has your logo, your products and your customers, because it's the same company, and the first 10,000 emails every month are free. After that it's $1 for a thousand.
+[Shopify Messaging](https://apps.shopify.com/shopify-messaging) is Shopify's own email app, and you may remember it as Shopify Email. Because it's made by the same company, there's nothing to connect and no customer list to import.
 
-There are templates for abandoned checkouts, abandoned carts, people who looked at something and left, new subscribers and old customers. You pick one, read it, and turn it on.
+It has templates for abandoned checkouts, abandoned carts, people who looked at something and left, new subscribers and old customers. You pick one, read through the wording, and turn it on. A welcome email and a checkout reminder can both be running within an hour or so.
 
-Do look at two settings. The checkout reminder waits ten hours unless you change it, and that's a long time when somebody has just been called to dinner. And it goes [only to people who agreed to marketing](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create) unless you change the "To" line to all customers. Check what your own country's rules say before you do that.
+Two settings are worth a look. The checkout reminder waits ten hours unless you change it, which is a long time if someone was only interrupted. It also goes [only to people who agreed to marketing](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create) unless you change the "To" line to all customers, so check your country's rules before you do that.
 
-For most small shops this is enough, and we'd say so even though we sell something else.
+Where it falls behind Klaviyo and Omnisend is detail. Once you want narrow groups of customers and different emails for each, it starts to feel clumsy.
 
-**The first evening:** a checkout reminder and a welcome email, both running. An hour, with tea.
+#### Shopify Messaging pros and cons
 
-**Pros:**
-- Free for a list this size
-- Nothing to connect
-- Checkout reminders don't use up your free emails
+This is where most small stores should start. At 2,000 subscribers it costs nothing, and it covers the emails that bring in the most money for the least work.
 
-**Cons:**
-- Gets clumsy when you want detailed groups of customers
-- You can't take it with you if you leave Shopify
+Bigger stores that want to treat repeat customers, bargain hunters and lapsed buyers differently will want more control. Omnisend is the natural next step, and Klaviyo comes after that.
 
-**The kite shop pays:** $0
+**Where Shopify Messaging shines:**
+- **Free at this size**: Around 8,500 emails a month fits inside the allowance, so our example store pays $0.
+- **Checkout reminders never cost anything**: They don't count toward the 10,000, however many you send.
+- **It's quick to learn**: You already know your way around the Shopify admin, and the emails pick up your branding by themselves.
+
+**What could be improved:**
+- **Detailed segments are awkward**: It's fine for "all subscribers" and less comfortable once you combine several conditions.
+- **It stays with Shopify**: If you move your store to another platform, your emails and automations won't follow.
+
+#### Shopify Messaging pricing
+
+You pay by the email, on top of your normal Shopify plan:
+
+- **Up to 10,000 emails a month**: $0.
+- **Beyond that**: $1 per 1,000, so 20,000 emails would cost $10.
 
 ### 3. Klaviyo
 
 [![Klaviyo's homepage](/assets/blog/tools/klaviyo.webp)](https://www.klaviyo.com/)
 
-**Best for:** stores that have outgrown the free tools and can prove it
+- **Best for:** established stores with many products and lots of repeat orders
+- **Pricing:** $60/month for 2,000 subscribers on the Email plan; free below 250 profiles
+- **What stands out:** how much it knows about each customer
 
-[Klaviyo](https://www.klaviyo.com/) is the email app that most big Shopify stores end up with. It sees each order, each cart and each page a known customer looks at, and it lets you do almost anything with that. "People who bought a beginner's kite last summer, haven't bought since, and live somewhere windy" is a group you could really make.
+[Klaviyo](https://www.klaviyo.com/) is an email, text and WhatsApp tool built around customer data. It sees each order, each cart and each page a known customer looks at, and you can use any of that to decide who gets an email.
 
-It's wonderful in the hands of somebody who has a day a week for it. In the hands of somebody who also answers the phone and drives to the post office, it's often a very expensive newsletter. If you read its reviews in the App Store, the unhappy ones are mostly about the bill going up by itself when the list grows. Our [guide to Klaviyo's prices](/blog/klaviyo-pricing) shows where that happens and how to stop it.
+For example, you could write to people who bought a beginner's kite last summer and haven't ordered since. You could also use its estimate of what each customer is likely to spend in the future. No other app in this guide goes that deep.
 
-**The first evening:** your customers and past orders are in, and a couple of ready-made flows are on. It'll take a few weekends to use it properly.
+All of this needs somebody's attention, though. A store with a person who can spend a day a week on email will get a lot from Klaviyo. An owner who also packs the orders and answers the phone may end up paying $60 a month for what is really a newsletter.
 
-**Pros:**
-- Knows more about each customer than anything else here
-- Ready-made flows for most situations
-- Free up to 250 profiles
+The unhappy reviews in the App Store are mostly about the bill rising when the list grows. Klaviyo moves you to a bigger plan by itself, and our [guide to Klaviyo's prices](/blog/klaviyo-pricing) explains how to keep that under control.
 
-**Cons:**
-- Pay for everyone you could email, including one-time buyers
-- Needs somebody's time every week
-- Billed separately from Shopify
+#### Klaviyo pros and cons
 
-**The kite shop pays:** $60 a month, on the 2,500 step
+Klaviyo is worth its price when you have enough orders for the data to mean something, and somebody to act on it. At that point it's the strongest app of the eight.
+
+If you mainly want the standard automations switched on and working, Omnisend does that for half the price at this list size.
+
+**Where Klaviyo shines:**
+- **Very precise groups**: You can combine purchases, browsing, dates and location to write to exactly the people you mean.
+- **Ready-made flows for most situations**: You don't have to start from nothing, even though you'll probably adjust them later.
+- **Room to grow**: It has more than 400 integrations, plus texts, WhatsApp and reviews if you need them.
+
+**What could be improved:**
+- **You pay for one-time buyers**: Anyone you're able to email counts as an active profile, whether they subscribed or not.
+- **It takes time every week**: Without that time, you're paying for features you never open.
+- **Two bills**: Klaviyo charges you directly and not through Shopify.
+
+#### Klaviyo pricing
+
+Our 2,000 subscribers need the 2,500 step. These are the [prices](https://www.klaviyo.com/pricing) at that size:
+
+- **Free**: $0 for 250 active profiles and 500 emails a month.
+- **Email**: $60/month, with 25,000 emails.
+- **Marketing**: $80/month. Adds reviews without an order limit, and social marketing for your whole list.
 
 ### 4. Omnisend
 
-**Best for:** having the important flows on by Friday
+- **Best for:** stores that want the important automations running this week
+- **Pricing:** $30/month for 2,000 contacts on Standard; free below 250 contacts
+- **What stands out:** a full set of store automations, already built
 
-[Omnisend](https://apps.shopify.com/omnisend) is an email and text app made for online stores and for nobody else. It opens with a list of the flows a shop needs, already built: welcome, cart, checkout, after the order, "we haven't seen you for a while." You go down the list, put your own words in, and switch them on.
+[Omnisend](https://apps.shopify.com/omnisend) is an email and text app made only for online stores. When you open it, you'll find the automations a store needs already there: welcome, cart, checkout, after an order, and one for customers who haven't been back in a while.
 
-Even the free plan has those ready-made flows and popups. It stops at 250 contacts, though, so it's more of a long test drive. If you're coming from another app, they'll move your things over for free in up to five days.
+Setting up is mostly a matter of going down that list, putting in your own words and pictures, and switching each one on. That's why it gets you further on the first evening than any other app here except perhaps Shopify's own.
 
-One thing to keep in mind when you count your people: customers who bought without subscribing are contacts here as well.
+The free plan includes the ready-made automations and popups too, but it stops at 250 contacts and 500 emails a month. It's useful for trying things out, and a growing store will need Standard fairly soon.
 
-**The first evening:** more switched on than with any other app in this list, if you don't get lost choosing pictures.
+Watch how it counts people. Customers who bought without subscribing are contacts here as well, so a store with 2,000 subscribers and 3,000 other customers should look at the price for 5,000, which is $81.
 
-**Pros:**
-- The flows are there when you arrive
-- Popups included, on every plan
-- Support at any hour
+#### Omnisend pros and cons
 
-**Cons:**
-- Making your own flows needs a paid plan
-- Texts need Pro, at $59
-- Every buyer counts, subscribed or not
+For a store that has outgrown Shopify Messaging, Omnisend is the easiest step up. You get browsing and cart emails that work in an evening, for $30 a month at 2,000 contacts.
 
-**The kite shop pays:** $30 a month on Standard
+If most of your customers never subscribed, the bill will climb faster than you'd expect. Seguno counts subscribers only, so compare the two using the numbers from your own store.
+
+**Where Omnisend shines:**
+- **You start with finished automations**: Editing a cart email that exists is much easier than designing one from scratch.
+- **Popups are on every plan**: You can collect addresses without adding Privy on top.
+- **Free help with moving**: If you're coming from another app, they'll transfer your things in up to five days.
+
+**What could be improved:**
+- **Custom automations cost money**: The free plan only lets you use the ones that are already made.
+- **Texts are on Pro**: That's $59 a month before you pay for the messages themselves.
+- **Buyers count as contacts**: You pay for people who may never have wanted your newsletter.
+
+#### Omnisend pricing
+
+The [paid plans](https://www.omnisend.com/pricing/) are priced here for 2,000 contacts:
+
+- **Free**: $0, with 250 contacts and 500 emails.
+- **Standard**: $30/month, with 24,000 emails and custom automations.
+- **Pro**: $59/month, with unlimited emails and the option to send texts.
 
 ### 5. Seguno
 
-**Best for:** people who'd rather not learn another program
+- **Best for:** people who'd like to do all of this without leaving Shopify
+- **Pricing:** Free up to 250 subscribers; Standard from $35/month; Pro $215/month; 10-day trial
+- **What stands out:** it runs inside the Shopify admin, with Canva built in
 
-[Seguno](https://apps.shopify.com/seguno) is an email app that lives inside your Shopify admin. No new login, no new website. It looks like the rest of Shopify, it uses your products and discount codes directly, and you can design your emails in Canva without leaving. It's been around for years, and it had the best rating of the eight when we looked.
+[Seguno](https://apps.shopify.com/seguno) is an email app that you use from within your Shopify admin. There's no other website to log in to, and the screens look like the rest of Shopify. It had the best rating of the eight when we looked.
 
-It's free up to 250 subscribers. After that it's [$35 a month up to 2,500](https://support.seguno.com/email-marketing/en/articles/8032139-how-seguno-email-marketings-s-billing-and-pricing-works), on your normal Shopify bill.
+You write a newsletter by pulling in products and discount codes straight from your store. If you like designing in Canva, you can do that in the same place and use the result in your email.
 
-It has one odd corner. The emails about abandoned carts and products people looked at [start from Shopify Flow](https://support.seguno.com/email-marketing/en/articles/8584071-create-an-abandoned-cart-automation), which is another app of Shopify's, where you build a little diagram first. It isn't hard. It's just one more thing than you were expecting at nine in the evening.
+Billing is straightforward as well. You pay for subscribers, and the charge appears [on your usual Shopify bill](https://support.seguno.com/email-marketing/en/articles/8032139-how-seguno-email-marketings-s-billing-and-pricing-works).
 
-**The first evening:** a good-looking newsletter, ready for Thursday. Leave the cart email for the weekend.
+Automatic cart emails take more effort here than in most of the other apps. Reminders about carts and viewed products [start from Shopify Flow](https://support.seguno.com/email-marketing/en/articles/8584071-create-an-abandoned-cart-automation), a separate Shopify app where you build a small workflow first. It isn't difficult, but leave yourself an hour for it.
 
-**Pros:**
-- Everything happens inside Shopify
-- Canva is built in
-- One bill, from Shopify
+#### Seguno pros and cons
 
-**Cons:**
-- Cart emails take a detour
-- Needs a paid plan for those, too
-- No use to you outside Shopify
+Seguno is a comfortable choice if your newsletter is the main thing and you don't want to learn another program. Going from Shopify Messaging to Seguno will feel familiar.
 
-**The kite shop pays:** $35 a month
+If automations matter more to you than newsletters, Omnisend has them ready without the extra app, and at 2,000 contacts it's $5 a month cheaper.
+
+**Where Seguno shines:**
+- **Everything's in the admin**: Your products, discounts, customers and emails are all in one place.
+- **Better-looking emails without a designer**: Having Canva inside the app saves downloading and uploading every image.
+- **Only subscribers count**: Customers who never signed up for your newsletter don't push the price up.
+
+**What could be improved:**
+- **Cart emails need Shopify Flow**: It's an extra step that most of the other apps don't ask for.
+- **Those reminders are paid**: The free plan doesn't include cart and browsing emails.
+- **It's for Shopify only**: Like Shopify Messaging, it won't come with you to another platform.
+
+#### Seguno pricing
+
+The price goes up in steps of 2,500 subscribers:
+
+- **Starter**: $0 for up to 250 subscribers.
+- **Standard**: $35/month for up to 2,500 subscribers, or $55 for up to 5,000.
+- **Pro**: $215/month for up to 25,000 subscribers.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with your store connected, and get your next new product written up as an email and a week of posts.
 
 ### 6. Privy
 
-**Best for:** stores with visitors who leave without a trace
+- **Best for:** stores with lots of visitors and very few subscribers
+- **Pricing:** Email from $30/month; popups only from $24/month; 15-day trial
+- **What stands out:** the choice of popups and what can set them off
 
-[Privy](https://apps.shopify.com/privy) is a popup app that learned to send email. Its popups are the reason to have it: spin a wheel, "you're $12 from free shipping," a box that shows up when somebody's about to go. If 3,000 people a month look at your kites and eleven of them join your list, then a better newsletter won't help yet. You need more people to send it to.
+[Privy](https://apps.shopify.com/privy) began as a popup app and added email later, and the popups are still the reason to install it. You can offer a prize wheel, show a message like "you're $12 from free shipping," or display an offer when someone is about to leave.
 
-The email side does the basics, without a limit on how many you send. It counts [only the people you're allowed to email](https://help.privy.com/docs/learn/account-settings-and-billing/account-settings/billing-payments-and-refunds), which is kinder than most.
+Suppose 3,000 people look at your store in a month and 11 of them join your list. A better newsletter won't change much for you yet, because so few people would get it. Privy is made for that problem, and it can send the new subscriber a welcome email afterwards.
 
-It used to be free for longer, and a good number of its one-star reviews are from people who remember that. Go in expecting to pay after the 15-day trial. If you want only the popups, we've compared [popup builders](/blog/popup-builders) in another article.
+The email side covers newsletters and basic automations, with no limit on how many you send. It's fine for a small store, but it's the weaker half of the app.
 
-**The first evening:** a popup that collects addresses while you sleep, with a welcome email behind it.
+A number of its one-star reviews come from people who remember a longer free period. There's no free plan now, so expect to pay once the 15-day trial is over. If you only want popups, see how it compares with other [popup builders](/blog/popup-builders).
 
-**Pros:**
-- The best popups of the eight
-- Unlimited emails
-- You don't pay for people who unsubscribed
+#### Privy pros and cons
 
-**Cons:**
-- Emails are the weaker half
-- The price goes up every thousand people
-- Bills can come separately from Shopify's
+Choose Privy if your visitor numbers are healthy and your sign-ups aren't. You can also use it for popups alone and keep your emails in Shopify Messaging, which costs $24 a month in total.
 
-**The kite shop pays:** about $45 a month ($30 for the first 1,500 people, then $15 for the next step)
+If your list is already growing at a decent rate, there's less reason to pay for it. Omnisend includes popups and does much more with email.
+
+**Where Privy shines:**
+- **Popups for different moments**: Exit offers, cart messages, quizzes and spin-to-win are all there, and you can test one against another.
+- **Unlimited emails**: You can add an extra newsletter before a holiday without checking your allowance.
+- **It only counts reachable people**: Privy charges for [the contacts you're allowed to email](https://help.privy.com/docs/learn/account-settings-and-billing/account-settings/billing-payments-and-refunds), so those who unsubscribed drop off.
+
+**What could be improved:**
+- **Email is fairly basic**: Detailed automations are better in Klaviyo, Omnisend or Drip.
+- **The price rises in small steps**: It goes up every thousand people, so a successful popup makes the app more expensive.
+- **Separate invoices**: Bills may not come through Shopify.
+
+#### Privy pricing
+
+There's no annual contract on either [plan](https://www.privy.com/pricing):
+
+- **Pop-Ups & Displays Only**: from $24/month, for up to 10,000 page views.
+- **Email**: $30/month for the first 1,500 contacts. With $15 for the next step, 2,000 subscribers come to about $45.
 
 ### 7. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** shops that had a mailing list before they had a shop
+- **Best for:** businesses that had a Mailchimp list before they had a store
+- **Pricing:** $45 to $60/month for 2,000 subscribers, depending on the plan; free below 250 contacts
+- **What stands out:** old contacts and new shoppers end up side by side
 
-[Mailchimp](https://apps.shopify.com/mailchimp) is an email marketing tool for everyone, with a Shopify app. If you spent six years selling kites at fairs and writing to people from Mailchimp, then you opened the online store, there's no need to start over. Connect the two, and orders show up next to the names you already have.
+[Mailchimp](https://apps.shopify.com/mailchimp) is a general email marketing tool with a Shopify app. It isn't made for stores in particular, and that's a plus if the store is only one part of what you do.
 
-If you're starting fresh, we can't find a reason to choose it for a shop. It costs what Klaviyo costs and knows less about your orders, and it keeps charging for people who unsubscribed until you archive them.
+Imagine you sold at craft fairs for six years and wrote to your customers from Mailchimp, and then you opened an online store. You can connect the two, and orders will appear next to the names you already have. Nobody has to be imported, and your old newsletters stay where they are.
 
-**The first evening:** store connected, customers copied across. You'll build the flows yourself.
+The editor is easy, and plenty of people have used it before, which helps if you hire someone to take over the newsletter. You'll build most of the automations yourself, though, and on the Essentials plan each one stops at four steps.
 
-**Pros:**
-- Keeps your old contacts and your new customers together
-- Easy editor that lots of people have used before
-- Good for the business that isn't only a shop
+For a store starting from scratch, it's hard to see a reason to choose it. Standard costs the same as Klaviyo at 2,500 contacts and does less with your orders.
 
-**Cons:**
-- Unsubscribed people stay on the bill
-- Flows stop at four steps on Essentials
-- No better for a store than cheaper apps
+#### Mailchimp pros and cons
 
-**The kite shop pays:** $45 a month on Essentials, or $60 on Standard, both for 2,500 contacts
+Mailchimp makes sense if you're already using it and your business does more than sell online, such as events, wholesale or workshops.
+
+If you don't have an account yet, Omnisend gives a store more for less money. Even if you do have one, archive the people who've unsubscribed before you compare prices, because Mailchimp keeps charging for them until you do.
+
+**Where Mailchimp shines:**
+- **Nothing to start over**: Years of contacts and campaigns stay in place when you add the store.
+- **A familiar editor**: You're likely to find help, or a helper, without much trouble.
+- **It works beyond the store**: With more than 300 integrations, it can cover the parts of your business that don't happen in Shopify.
+
+**What could be improved:**
+- **Unsubscribed people stay on the bill**: You have to archive them yourself, and it's easy to forget.
+- **Short automations on Essentials**: Four steps is enough for a cart reminder and not much more.
+- **No price advantage**: Several apps made for stores cost less at this size.
+
+#### Mailchimp pricing
+
+With 2,000 subscribers you'd pay for the 2,500 step. These are the monthly [prices](https://mailchimp.com/pricing/marketing/):
+
+- **Free**: $0, but the 250-contact limit is far below our example store.
+- **Essentials**: $45/month, with 25,000 emails and 3 users.
+- **Standard**: $60/month, with 30,000 emails, 5 users and longer automations.
+- **Premium**: $350/month, with phone support and unlimited users.
 
 ### 8. Drip
 
-**Best for:** tinkerers
+- **Best for:** people who enjoy building their own automations
+- **Pricing:** $39/month for up to 2,500 people; 14-day trial without a card
+- **What stands out:** one plan with every feature in it
 
-[Drip](https://apps.shopify.com/drip) is an email automation app for online stores that likes a complicated flow. You draw what should happen: if they bought a kite, wait eight days, and if they haven't bought string by then, send this, but if they did, send that. It's a pleasure if you have that kind of brain.
+[Drip](https://apps.shopify.com/drip) is an email automation app for online stores, and it's at its best when an automation has several branches. You lay out what should happen: if someone buys a kite, wait eight days, then check whether they've bought string, and send a different email depending on the answer.
 
-There's one plan. It's [$39 a month for up to 2,500 people](https://www.drip.com/pricing), with every feature and unlimited emails, so you never have to find out that the one thing you wanted is on the next plan up. There's a 14-day trial, and they don't ask for a card.
+You can have up to 50 of these workflows, and the app includes popups for collecting sign-ups. Emails are unlimited.
 
-It has far fewer reviews than the others, about 56, when Klaviyo has more than 3,500. That's not a judgment on the app. It does mean that when you search for help with something odd, you'll find fewer people who've had the same problem.
+There's [a single plan](https://www.drip.com/pricing), and only the number of people changes the price. You'll never find out halfway through a project that the feature you need is one plan up, which does happen with Mailchimp and Omnisend.
 
-**The first evening:** one flow, exactly the way you wanted it.
+Drip has a smaller following on Shopify than the others. Its listing had about 56 reviews when we looked, and Klaviyo had more than 3,500. That doesn't make it a worse app, but you'll find fewer people online who've had the same problem as you.
 
-**Pros:**
-- Every feature at one price
-- Lovely for detailed flows
-- Popups included
+#### Drip pros and cons
 
-**Cons:**
-- No free plan
-- Small crowd of Shopify users
-- You need to enjoy this sort of thing
+If you know which automations you want and like the idea of drawing them yourself, Drip gives you a lot of freedom for $39 a month, and it's $21 cheaper than Klaviyo here.
 
-**The kite shop pays:** $39 a month
+If you'd rather have the work done already, you won't enjoy it as much. Omnisend's ready-made set gets you to the same place faster.
 
-Two names you'll also see in the App Store: Brevo, which has moved its Shopify side into an app called Brevo PushOwl (from $19 a month), and Flodesk, which connects to Shopify and makes very pretty emails. Both do the job. Neither beat the eight above for a store whose main business is the store.
+**Where Drip shines:**
+- **Nothing is held back**: Every feature comes with the one plan, so comparing prices is easy.
+- **Good at branching automations**: You can treat customers differently depending on what they bought or ignored.
+- **Popups are part of it**: You don't need a second app to grow your list.
 
-## Shopify Email Apps Comparison
+**What could be improved:**
+- **There's no free plan**: After 14 days you'll pay $39, even with a very short list.
+- **Fewer Shopify users**: Expect to rely on Drip's own help and less on forums.
+- **It gets expensive later**: Drip's own comparisons give $369 a month at 25,000 people.
 
-| App | Free up to | Kite shop, a month | What it counts | Notices people who only looked |
-|---|---|---|---|---|
-| [Shopify Messaging](https://apps.shopify.com/shopify-messaging) | 10,000 emails a month | $0 | Emails | Yes |
-| [Omnisend](https://www.omnisend.com/pricing/) | 250 people | $30 | Everyone, subscribed or not | Yes |
-| [Seguno](https://apps.shopify.com/seguno) | 250 people | $35 | Subscribers | Yes, through Shopify Flow |
-| [Drip](https://www.drip.com/pricing) | 14-day trial | $39 | Active people | Yes |
-| [Privy](https://www.privy.com/pricing) | 15-day trial | About $45 | People you can email | Ask them |
-| [Claritia](/pricing) | 500 emails a month | $59 | Emails | No |
-| [Klaviyo](https://www.klaviyo.com/pricing) | 250 people | $60 | Everyone you can email | Yes |
-| [Mailchimp](https://mailchimp.com/pricing/marketing/) Standard | 250 people | $60 | Everyone stored | Ask them |
+#### Drip pricing
 
-These are for 2,000 subscribers and don't include texts. If your store is much bigger, the order changes, and our [comparison of ecommerce email platforms](/blog/best-email-marketing-platform-for-ecommerce) has the prices for 5,000 and 20,000 people.
+Drip's plan includes unlimited emails and up to 50 workflows:
 
-## Don't Let Two Apps Send the Same Email
+- **Up to 2,500 people**: $39/month.
+- **25,000 people**: $369/month.
+- **50,000 people**: $699/month.
 
-This is the mistake nearly everyone makes on that first evening, and you don't find out until a customer tells you.
+We couldn't find a published price for the sizes in between, so ask Drip if your list is close to 5,000.
 
-Shopify may already be sending a checkout reminder. Your new app sends one as well. Now somebody who forgot their kite gets two emails within the hour, in two different designs, and one has a discount in it and the other hasn't.
+### Two more you'll see in the App Store
 
-So before you switch on anything new:
+Brevo has moved its Shopify side into an app called Brevo PushOwl, which starts at $19 a month. Flodesk connects to Shopify too, and it's known for good-looking emails. Both can do the job, but the eight above are a better fit when the store is your main business.
 
-1. In Shopify, open [Apps, then Messaging, then Automations](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations) and look at what's already on. In older stores the checkout email can also be under Settings, then Checkout.
-2. Click each one your new app is going to send, and choose Turn off automation.
-3. Do the same in the old app, if you had one, before you remove it.
-4. Open your store in a private window, put something in the cart, get as far as typing an email address you don't use for the shop, and leave.
-5. Wait a day, and count what arrives.
+## Which Shopify email app should you choose?
 
-One email means you're done. If you'd like a better one than the template, there are [eight of them to copy here](/blog/abandoned-cart-email).
+Think about what your current setup can't do, and pick the app that fixes it:
 
-## So, Which One?
+- You want the newsletter and the social posts done together: **Claritia**
+- You're new, or your needs are simple: **Shopify Messaging**
+- You have lots of orders and someone to work with the data: **Klaviyo**
+- You want cart, welcome and browsing emails ready to switch on: **Omnisend**
+- You'd like to stay inside the Shopify admin: **Seguno**
+- You need more people on your list first: **Privy**
+- Your contacts are already there and you do more than sell online: **Mailchimp**
+- You want to design detailed automations yourself: **Drip**
 
-If you've just opened, use Shopify's own app and spend the money on better photos. That's the honest answer for most people reading this, and it costs nothing.
+If your store is a lot bigger than the one in our example, the order of prices changes. The comparison of [ecommerce email platforms](/blog/best-email-marketing-platform-for-ecommerce) covers 5,000 and 20,000 people.
 
-When you find yourself wanting something it can't do, you'll know which something it is. If it's "more emails that react to people," it's Omnisend, and later Klaviyo. If it's "more people on the list," it's Privy. If it's "I haven't posted anything since March because the newsletter takes my whole Wednesday," then come and see us.
+## Make sure two apps don't send the same email
 
-## FAQ
+This is the most common mistake when you add a new app. Shopify may already be sending a checkout reminder, and then your new app sends one as well. The customer gets two emails about the same cart, and perhaps only one of them has a discount.
+
+Before you switch on anything new:
+
+1. In Shopify, open [Apps, then Messaging, then Automations](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations) and see what's already running. In older stores, the checkout email can also be under Settings, then Checkout.
+2. Open each automation your new app will replace, and choose Turn off automation.
+3. If you're leaving an old app, turn off its automations before you remove it.
+4. Open your store in a private window, add something to the cart, start the checkout with a spare email address, and leave.
+5. Wait a day and count the emails you get.
+
+If one email arrives, you're done. If you'd like better wording than the template, here are [abandoned cart emails you can copy](/blog/abandoned-cart-email).
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with your Shopify store connected. You don't need a card.
+
+## Shopify email app FAQs
 
 ### What is the best email marketing app for Shopify?
 
-Shopify Messaging for a new or small store, because the first 10,000 emails each month are free. Omnisend for ready-made flows at a fair price. Klaviyo for a store with lots of orders and somebody to look after it.
+Shopify Messaging is the best one for a new or small store, because the first 10,000 emails each month are free. Omnisend is the best value once you want ready-made automations, and Klaviyo suits stores with many orders and somebody to manage it.
 
 ### Is Shopify Email still free?
 
-Yes, for 10,000 emails a month on every Shopify plan. The app is called Shopify Messaging now. After that you pay $1 for each thousand.
+Yes, for 10,000 emails a month on every Shopify plan. The app is now called Shopify Messaging, and it charges $1 for each thousand emails after that.
 
 ### Do I need a separate app for abandoned carts?
 
-No. Shopify can send a reminder for an unfinished checkout, and those don't count toward your 10,000. You only need another app if you want several reminders, or different ones for different customers.
+No. Shopify can send a reminder for an unfinished checkout, and those emails don't use up your free allowance. Another app helps if you want several reminders, or different ones for different customers.
 
 ### Can I use two email apps at once?
 
-You can, and some people keep Shopify for newsletters and another app for popups. Just make sure that only one of them sends each kind of email.
+You can. Some stores send newsletters from Shopify and use another app for popups. Just check that only one of them is sending each automatic email.
 
 ### How do I connect Claritia to Shopify?
 
-You do it from inside Claritia, on the integrations page, and it takes a few minutes. It works on every plan and during the 14-day trial. To put a Claritia form on your store, you paste a bit of code into a Custom Liquid section of your theme.
+You connect it from the integrations page inside Claritia, and it takes a few minutes. It works on every plan and during the trial. To show a Claritia form in your store, paste its code into a Custom Liquid section of your theme.
 
 ### What happens to my subscribers if I change apps?
 
-They stay in Shopify, because that's where your customers live. Anything the old app knew on its own, like who opened which email, usually stays behind. Export it before you uninstall.
+They stay in Shopify, because that's where your customer list is kept. Details that only the old app knew, such as who opened which email, usually don't move, so export them before you uninstall it.

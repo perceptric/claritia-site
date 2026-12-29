@@ -7,408 +7,490 @@ kind: social
 date: 2027-08-01
 ---
 
-When one person looks after your social media, a scheduler is a kind of timer. You write a post on Monday, pick Thursday at nine, and get on with your work.
+Scheduling posts by yourself is simple. You write something on Monday, choose Thursday at nine, and get on with your day. Once two or three people are involved, it gets harder. Someone has to know that Thursday is already taken, someone has to check the price in the post, and everyone needs to find next week's plan when a colleague is on vacation.
 
-With three of you, it has to do more than that. Somebody needs to see that Thursday is already taken. Somebody needs to check the price before it goes out. And when one of you is on vacation, the other two should be able to find next week's posts without calling her at the beach.
+A lot of schedulers are priced for the person working alone, though. The number at the top of the pricing page is for one login, and the cost of a second or a fifth person takes some digging to find.
 
-Most pricing pages are written for the person working alone, though. The number at the top is for one login, and you only find out what the second one costs after you've started to like the tool.
+So for each of the ten tools in this guide, we worked out what a team of two and a team of five would pay. For most small teams, Buffer is the easiest to start with. Social Champ costs less, Planable is better if you discuss every post, and Claritia makes sense if the same people also write your emails.
 
-So for each of the 10 schedulers below, we worked out two bills: one for two people and one for five. The team is made up. It runs a plant nursery with two locations, and it has a Facebook page and an Instagram account for each, plus one LinkedIn page. That's five accounts. Prices come from each company's own pages, read on December 22, 2026 (Social Champ's again on December 26, ours on December 29). Claritia is our product. It's first for teams whose posts go out next to a newsletter, and if yours don't, you can go straight to number 2.
+## What is a social media scheduler?
 
-## What Is a Social Media Scheduler?
+A social media scheduler publishes your posts at a time you choose. You connect your accounts once, write a post, pick the networks it should go to, and set a day and time. Nearly all of them include a calendar, a queue with regular posting times, and some results for each post.
 
-A social media scheduler is a tool that publishes your posts at a time you choose. You connect your accounts once, write a post, tick the networks it should go to, and pick a day and an hour. The tool does the rest, whether you're at your desk or not.
+For a team, a scheduler also works as a shared plan. Everybody can see what's coming, who wrote it and whether it's been checked.
 
-Nearly all of them give you:
+## What should a small team look for?
 
-- A calendar with every planned post on it
-- One place to write for several networks, with a small change for each if you want
-- A queue, which is a set of regular times that new posts drop into
-- Some numbers afterwards, so you can see how a post did
+- **What does the next person cost?** Some tools charge by person, some by account and some by brand. If you expect to hire, a tool that includes unlimited people will save you from a surprise.
+- **Can someone approve posts?** With an approval step, a post waits until a person with permission has looked at it. You'll want this if the people writing posts aren't the ones who know the prices and dates.
+- **Can everyone see the calendar?** Staff who never write a post may still need to know that you've promised free delivery this Saturday.
+- **Do posts publish by themselves?** Some post types and personal Instagram accounts only send a reminder to a phone. If that phone belongs to someone who's off that day, nothing goes out.
 
-Some also bring in the comments people leave, or write captions for you. Those are nice to have. This list is about getting posts out on time when more than one person is involved.
+## The 10 best social media schedulers for small teams in 2027
 
-## What Should a Small Team Look For?
+To keep the comparison fair, every price is for the same business: two locations with a Facebook page and an Instagram account each, plus one LinkedIn page. That's five accounts. Prices are for monthly billing unless the table says otherwise.
 
-The calendars all look alike on a pricing page. These four things are where they differ, and you'll notice each of them within a month.
+| Tool | Best for | Two people | Five people | Approvals at that price? |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Teams that also send emails | $59 | $59 | Yes |
+| [Buffer](#2-buffer) | A tool everyone understands quickly | $60 | $60 | Yes |
+| [Social Champ](#3-social-champ) | Growing teams on a small budget | $29 | $45 | Yes |
+| [Planable](#4-planable) | Discussing posts before they go out | $59 | $59 | Yes |
+| [SocialPilot](#5-socialpilot) | Two people who also answer messages | $40 | $80 | Yes |
+| [Later](#6-later) | Businesses that post mostly photos and video | $37.50, billed yearly | $48.75, billed yearly | Yes |
+| [Metricool](#7-metricool) | Teams that need reports | $67 | $67 | Yes |
+| [HeyOrca](#8-heyorca) | Sharing the calendar with outsiders | $59 | $59 | Yes |
+| [Sendible](#9-sendible) | Many helpers who don't need checking | $35 | $35 | No |
+| [Loomly](#10-loomly) | A settled team of up to three | $65 | $332 | Yes |
 
-- **What the next person costs.** Some tools count people, some count accounts, and some count brands. If you count the wrong thing, you can double your bill by hiring a Saturday helper.
-- **Who can say yes.** An approval step means a post waits until somebody with permission has looked at it. If the person who writes the posts isn't the person who sets the prices, you'll want this.
-- **Whether everyone can see the calendar.** The weekend staff may never write a post. They'd still like to know that you promised free soil on Saturday.
-- **Whether posts go out by themselves.** Some kinds of posts, and personal Instagram accounts, only get a reminder on somebody's phone. If that phone is in a locker, nothing is published.
+Six of the ten cost the same for two people as for five. If you're likely to grow, those are the safer choices.
 
-## The 10 Best Social Media Schedulers for Small Teams in 2027
-
-### Quick match
-
-| If this is your team | Start with |
-|---|---|
-| The same people write the posts and the newsletter | [Claritia](#1-claritia) |
-| You want something everyone understands on day one | [Buffer](#2-buffer) |
-| Five people and a small budget | [Social Champ](#3-social-champ) |
-| You talk about every post before it goes out | [Planable](#4-planable) |
-| Two people who also answer messages | [SocialPilot](#5-socialpilot) |
-| Your business is mostly pictures | [Later](#6-later) |
-| Somebody wants a report each month | [Metricool](#7-metricool) |
-| Outsiders need to see the calendar | [HeyOrca](#8-heyorca) |
-| Lots of helpers, and you trust them | [Sendible](#9-sendible) |
-| Exactly three of you, and it'll stay that way | [Loomly](#10-loomly) |
+Prices are from each company's website, read on December 22, 2026. We read Social Champ's again on December 26 and Claritia's on December 29.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams that send emails about the same things they post about
+- **Best for:** small teams that write social posts and emails about the same news
+- **Pricing:** Free plan for one person; Growth $59/month; Pro $199/month; Scale $499/month
+- **What stands out:** teammates are free on paid plans, and emails share the calendar with your posts
 
-[Claritia](/platform/social) is an AI marketing platform with a social calendar, email and forms in it, and it's our own product. Say the nursery's bare-root roses arrive in the second week of February. That's a post for each location, and it's also an email to the people who asked about roses last year. In most teams those are written on different days in different tools, and one of them ends up with the wrong date.
+[Claritia](/platform/social) is an AI marketing platform with a social calendar, email campaigns and forms. For a team, the useful part is that everything about one piece of news lives together. A plant nursery whose roses arrive in February, for example, needs a post for each location and an email to last year's customers. If two people write those in separate tools, it's easy for one of them to have the wrong date.
 
-In Claritia you describe the news once and it drafts all of it onto one calendar. You can edit any of it, and nothing goes out until an owner of the workspace approves it. You can also set regular posting times, so a new post drops into the next open slot. Everyone on the team gets a login, because we don't charge for people on a paid plan.
+Here, someone describes the news once, and Claritia drafts the posts and the email onto the same calendar. Anyone on the team can edit them. Nothing goes out until an owner of the workspace approves it. You can also set regular posting times, so a new post takes the next free slot.
 
-There are two reasons to pass. It posts to LinkedIn, Instagram, X and Facebook and nowhere else, so a team that lives on TikTok or Pinterest needs another tool. And if you never send email, you'd be paying for something you don't use.
+It covers LinkedIn, Instagram, X and Facebook. That's fewer networks than any other tool here, so a team that relies on TikTok or Pinterest should look at Buffer or Later. There's also just one approval step, where Planable and Social Champ offer more on their higher plans.
 
-**Pros:**
-- Posts and emails on the same calendar
-- Unlimited teammates on every paid plan
-- Every post waits for an owner's approval
+#### Claritia pros and cons
 
-**Cons:**
-- Four networks
-- A sixth account means the $199 plan
-- One approval step, with no second round
+A team of three that looks after social media and a newsletter gets the most out of Claritia. At $59 with five accounts, it costs about the same as Buffer's Team plan, and the email tool and forms are included.
 
-**[Pricing](/pricing):**
-- Growth: $59/month with 5 accounts and 10,000 emails, or $47 billed yearly
-- Pro: $199/month, 15 accounts
-- 14-day trial, no card
+If you never send marketing emails, that extra value disappears. Social Champ or Sendible would cost you less, and they cover more networks.
 
-**The nursery pays:** $59 a month for two people, $59 for five
+**Where Claritia shines:**
+- **You can invite everyone**: Paid plans have unlimited teammates, so occasional helpers can have their own login.
+- **Fewer mix-ups between channels**: The post and the email start from the same details, including the date and the price.
+- **Every post is checked**: Approval is part of how it works, so you don't need a higher plan for it.
+
+**What could be improved:**
+- **The sixth account is expensive**: Growth stops at five, and the next plan is $199 a month.
+- **One round of approval**: If a post has to pass a manager and then a legal team, it isn't set up for that.
+- **No phone app**: Team members who work away from a desk will have to use the browser.
+
+#### Claritia pricing
+
+You can [compare the plans](/pricing) by emails, social accounts and AI credits:
+
+- **Free**: $0 for one person and one social account, so it's for trying things out alone.
+- **Growth**: $59/month, or $47 with yearly billing. Unlimited people, 5 social accounts and 10,000 emails.
+- **Pro**: $199/month, or $159 with yearly billing. Unlimited people, 15 social accounts and 50,000 emails.
+- **Scale**: $499/month, or $399 with yearly billing. Unlimited people, 50 social accounts and 200,000 emails.
 
 ### 2. Buffer
 
 [![Buffer's homepage, with a post being scheduled](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-**Best for:** teams that don't want to spend an afternoon learning a tool
+- **Best for:** teams that don't want to spend time learning a tool
+- **Pricing:** Free for one person; Team is $12 a month for each account
+- **What stands out:** it's simple enough to explain to a new colleague in a few minutes
 
-[Buffer](https://buffer.com/) is a social media scheduler that charges for each account you connect. You set your regular times, write a post, and add it to the queue. That's about all there is to explain to a new colleague, and it's the best reason to choose it.
+[Buffer](https://buffer.com/) is a scheduler built around a queue. You set the times you'd like to post each week, write something, and it goes into the next slot. That's most of what a new team member has to learn, which is the main reason to choose it.
 
-For a team you need the Team plan. It has unlimited people, and you can decide account by account who may only write drafts and who may publish. At the nursery, the staff at the second location could write for their own page and leave the first one alone.
+Teams need the Team plan, which includes unlimited people and approvals. You can set permissions for each account, so staff at your second location could write for their own page and leave the other one alone. It covers 12 networks, including Google Business Profile and Substack.
 
-You pay by the account, so the bill grows when your accounts do. Five of them cost $60 a month. If you're planning a TikTok and a Pinterest next year, add $24. We looked at where other tools become cheaper in our list of [Buffer alternatives](/blog/best-buffer-alternatives).
+Because you pay per account, the bill follows the number of accounts and ignores the number of people. Five accounts cost $60 a month. Adding TikTok and Pinterest would add $24. Our list of [Buffer alternatives](/blog/best-buffer-alternatives) shows where other tools become cheaper.
 
-**Pros:**
-- Very easy to learn
-- As many people as you like on Team
-- Posts to 12 networks, including Google profiles and Substack
+#### Buffer pros and cons
 
-**Cons:**
-- Every account adds $12 a month on Team
-- Approvals aren't on the cheaper plan
-- Its pricing page mentions comments but no private messages
+Buffer fits teams with a few accounts and several people. If you've tried a bigger tool and nobody used it, this is a good one to try next.
 
-**[Pricing](https://buffer.com/pricing) (per account):**
-- Free: 3 accounts, 1 person
-- Essentials: $6/month, or $5 billed yearly, for one person only
-- Team: $12/month, or $10 billed yearly, unlimited people
+If you have eight or more accounts, compare it with SocialPilot or Loomly, which include ten and twelve. And if customers send you private messages, you'll need something else for those, since the pricing page only mentions comments.
 
-**The nursery pays:** $60 a month for two people, $60 for five
+**Where Buffer shines:**
+- **Little training needed**: The least technical person on your team can probably schedule a post without help.
+- **Permissions for each account**: You choose who can write drafts and who can publish.
+- **Unlimited people**: Ten colleagues cost the same as two.
+
+**What could be improved:**
+- **Costs rise with accounts**: A business with ten accounts would pay $120 a month on Team.
+- **Approvals aren't on Essentials**: That plan is half the price, but it's for one person only.
+
+#### Buffer pricing
+
+The [pricing page](https://buffer.com/pricing) has a calculator for up to ten accounts:
+
+- **Free**: $0 for 1 person and 3 accounts.
+- **Essentials**: $6/month per account, or $5 with yearly billing. 1 person.
+- **Team**: $12/month per account, or $10 with yearly billing. Unlimited people, approvals and permissions.
 
 ### 3. Social Champ
 
 [![Social Champ's homepage](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Best for:** teams that are growing and would like the bill to stay small
+- **Best for:** teams that expect to grow and want to keep the bill small
+- **Pricing:** Standard $29/month; Growth $9 a month for each account; a free plan for one person
+- **What stands out:** the lowest price on this list for five people with approvals
 
-[Social Champ](https://www.socialchamp.com/) is a social media scheduler with an inbox and a design editor. It sells the same product in two ways, and it's worth knowing both, because the right one changes when you hire somebody.
+[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox, analytics and a design editor. It covers 12 networks and it's sold in two ways, so the best option for you can change as the team grows.
 
-The first way is a package. Standard is $29 a month with six accounts and two people, which is just right for two of you at the nursery. The second way is by the account. The Growth plan costs $9 for each one, with unlimited people and approvals. Five accounts come to $45, however many of you there are. So with two people you'd take the package, and when the third joins you'd move over.
+The first way is a bundle. Standard costs $29 a month for six accounts and two people, with basic approvals. The second is to pay by account. The Growth option is $9 for each one, with unlimited people and approvals, so five accounts cost $45. With two people you'd take the bundle, and when a third joins you'd probably move to Growth.
 
-Check the page before you decide. At the end of December it had an offer for new customers on top of these prices, and we couldn't see when it ends.
+There's also a Professional bundle at $59 with 12 accounts and five people. It's the better buy once you have seven or more accounts, and it adds approvals with several steps.
 
-**Pros:**
-- The lowest bill here for five people with approvals
-- 12 networks
-- An inbox on every package
+#### Social Champ pros and cons
 
-**Cons:**
-- Two ways to pay take a minute to work out
-- Only basic approvals on Standard
-- Reports with your own logo need the $149 plan
+If price is what decides it and you need approvals, start here. A team of five saves $15 a month compared with Buffer, and gets an inbox as well.
 
-**[Pricing](https://www.socialchamp.com/pricing/):**
-- Growth: $9/month per account, unlimited people
-- Standard: $29/month for 6 accounts and 2 people, or $23.20 billed yearly
-- Professional: $59/month, or $47.20 billed yearly, 12 accounts, 5 people
+It takes a little more effort to work out what you should buy, and it's a less familiar name. If your team would rather have the simplest possible tool, Buffer is worth the extra money.
 
-**The nursery pays:** $29 a month for two people, $45 for five
+**Where Social Champ shines:**
+- **Cheap for teams**: Only Sendible costs less for five people, and it has no approvals at that price.
+- **An inbox on every plan**: The person who scheduled a post can answer the replies to it.
+- **You can switch as you grow**: The two price lists mean you don't have to buy a big plan early.
+
+**What could be improved:**
+- **Confusing prices**: You need to know your number of accounts and people before the page makes sense.
+- **Basic approvals on Standard**: For more than one step you need Professional.
+- **Discounts that end**: New customers were offered money off in late December, and the page didn't say until when.
+
+#### Social Champ pricing
+
+[Both ways of paying](https://www.socialchamp.com/pricing/) are month to month, and the bundles cost less by the year:
+
+- **Growth**: $9/month per account, with unlimited people and approvals.
+- **Standard**: $29/month, or $23.20 with yearly billing. 6 accounts and 2 people.
+- **Professional**: $59/month, or $47.20 with yearly billing. 12 accounts and 5 people.
+- **Agency**: $149/month, or $119.20 with yearly billing. 30 accounts and unlimited people.
 
 ### 4. Planable
 
 [![Planable's homepage](/assets/blog/tools/planable.webp)](https://planable.io/)
 
-**Best for:** teams where a post gets discussed before it's published
+- **Best for:** teams that talk about every post before it's published
+- **Pricing:** Basic $39/month; Pro $59/month, for each workspace; 50 free posts to start
+- **What stands out:** comments and suggested edits sit right next to the post
 
-[Planable](https://planable.io/) is a tool for planning, discussing and approving posts together. You see each one the way it'll look on the network, and the comments sit beside it. When someone writes "that's a hydrangea, not a peony," the correction is right there on the post, and nobody has to search a group chat for it.
+[Planable](https://planable.io/) is a tool for planning and approving posts together. You see each post the way it'll appear on the network, with your team's comments beside it. If someone spots a wrong name or an old photo, they can say so on the post itself, and nobody has to search through a group chat for the correction.
 
-It charges for each workspace, which is the space for one brand, and people are free. It publishes to [nine networks](https://help.planable.io/hc/en-us/articles/21715422567708-Social-media-platforms-supported), Google profiles and Pinterest among them.
+You pay for each workspace, which is the space for one brand, and people are unlimited. It publishes to [nine networks](https://help.planable.io/hc/en-us/articles/21715422567708-Social-media-platforms-supported), with Pinterest and Google Business Profile among them.
 
-The thing to watch is the number of posts. Pro allows 150 a month. With five accounts, that's 30 for each, which is plenty for most small businesses. Basic is cheaper, but it stops at four pages and our nursery has five.
+The limit to watch is the number of posts. Pro allows 150 a month, which is 30 each for five accounts. That's enough for most small businesses. Basic is cheaper but stops at 60 posts and four pages, so a business with five accounts needs Pro.
 
-**Pros:**
-- Comments and suggested edits on the post itself
-- Unlimited people, for one price
-- 50 free posts to try it with, and no deadline
+#### Planable pros and cons
 
-**Cons:**
-- A monthly limit on posts
-- Reports are $14 more and the inbox $9
-- Posts can only be made to require approval on Pro
+Planable works well when several people have an opinion about each post, or when a mistake would be costly. It's also a good way to include an owner who only wants to look and comment.
 
-**[Pricing](https://planable.io/pricing/) (per workspace):**
-- Basic: $39/month for 60 posts and 4 pages, or $33 billed yearly
-- Pro: $59/month, or $49 billed yearly, 150 posts, 10 pages
+If your team rarely changes a post once it's written, you won't use its best feature. Buffer costs about the same, has no monthly post cap you'd notice, and covers more networks.
 
-**The nursery pays:** $59 a month for two people, $59 for five
+**Where Planable shines:**
+- **Clear feedback**: Suggested edits show exactly what should change.
+- **No limit on people**: You can invite the whole team, whatever the plan.
+- **A generous free start**: You get 50 posts with no deadline, although the same post on two networks counts as two.
+
+**What could be improved:**
+- **Reports and the inbox cost extra**: They're $14 and $9 more a month for each workspace.
+- **Required approval needs Pro**: Basic lets you ask for approval, but it can't stop a post that hasn't been approved.
+- **X is limited on Basic**: You can publish one post there every 24 hours.
+
+#### Planable pricing
+
+[These prices](https://planable.io/pricing/) are per workspace:
+
+- **Basic**: $39/month, or $33 with yearly billing. 60 posts and 4 pages.
+- **Pro**: $59/month, or $49 with yearly billing. 150 posts and 10 pages, with required approvals.
+- **Enterprise**: custom pricing. Unlimited posts, with analytics and the inbox included.
 
 ### 5. SocialPilot
 
 [![SocialPilot's homepage](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-**Best for:** two people who schedule the posts and answer what comes back
+- **Best for:** two people who schedule posts and answer the replies
+- **Pricing:** $40/month for two people; $80/month for five; $200/month for unlimited people
+- **What stands out:** ten accounts, an inbox and approvals for $40
 
-[SocialPilot](https://www.socialpilot.co/) is a social media scheduler with an inbox, made for small teams and agencies. The Business plan has ten accounts, two people and approval by a manager for $40 a month. Private messages and comments arrive in the same inbox, so whoever scheduled the post about tomato plants can also answer the eleven people who ask when they'll be in.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler with an inbox, made for small teams and agencies. The Business plan includes ten accounts, two people and approval by a manager. Comments and private messages come into the same inbox, so the person who announced a new product can also answer the questions about it.
 
-It's good at planning in bulk, too. If you know your whole spring in January, you can load it all in one sitting.
+It's good for planning in bulk as well. If you know your spring offers in January, you can load all of them in one go. It posts to 11 networks and has the usual calendar and analytics.
 
-The price is about two people, however. With a third you go up to Agency, which is $80. That plan has five logins, so if you're heading for four or five, you're paying for room you'll use.
+The $40 price is for two people, though. A third means moving to Agency at $80, which includes five people and twenty accounts. If you're heading for four or five colleagues that's still reasonable, but for exactly three it feels like a lot.
 
-**Pros:**
-- Room for ten accounts at $40
-- Comments and private messages in one inbox
-- Manager approval on the cheapest plan
+#### SocialPilot pros and cons
 
-**Cons:**
-- The third person doubles the bill
-- Results go back three months on Business
-- No free plan
+SocialPilot is a strong option for a pair with many accounts and a steady flow of messages. Social Champ's Standard plan is $11 cheaper, but it has six accounts where SocialPilot has ten.
 
-**[Pricing](https://www.socialpilot.co/pricing) (billed monthly):**
-- Business: $40/month, 10 accounts, 2 people
-- Agency: $80/month, 20 accounts, 5 people
+For three to five people, compare it with Buffer or Social Champ's Growth plan first. With five accounts, both cost less than $80 and have no limit on people.
 
-**The nursery pays:** $40 a month for two people, $80 for five
+**Where SocialPilot shines:**
+- **Plenty of accounts**: Ten on the first plan leaves space for new networks or a third location.
+- **Messages and comments together**: Buffer only covers comments, for example.
+- **Manager approval from the start**: You don't pay more to have posts checked.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your whole team, and plan next week's posts and email together.
+**What could be improved:**
+- **The third person doubles the bill**: It goes from $40 to $80.
+- **Short history**: Business keeps three months of data, so you can't compare with last year.
+- **No free plan**: There's a 14-day trial, and it doesn't need a card.
+
+#### SocialPilot pricing
+
+You can cancel at any time on these [monthly plans](https://www.socialpilot.co/pricing):
+
+- **Business**: $40/month. 10 accounts, 2 people, the inbox and manager approval.
+- **Agency**: $80/month. 20 accounts, 5 people and client approval. Extra people cost $5 each.
+- **Agency Plus**: $200/month. 50 accounts and unlimited people.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your team, and plan next week's posts and email on one calendar.
 
 ### 6. Later
 
 [![Later's homepage](/assets/blog/tools/later.webp)](https://later.com/)
 
-**Best for:** teams that start with the photo and write the words afterwards
+- **Best for:** shops, restaurants and other teams that start with a photo or video
+- **Pricing:** Starter $18.75/month; Growth $37.50/month; Scale $82.50/month, all billed yearly, with a 14-day trial
+- **What stands out:** people can approve posts without having a login
 
-[Later](https://later.com/) is a social media scheduler with a page you can link to from your Instagram profile. It charges by the "social set." One set holds one account on each of its eight networks, which usually means one brand. Since our nursery has two Instagram accounts, it needs two sets, and the Growth plan happens to have two.
+[Later](https://later.com/) is a scheduler with analytics and a link in bio page for your Instagram profile. It charges by "social set." One set holds one account on each of eight networks, which normally means one brand or location. A business with two Instagram accounts needs two sets, and the Growth plan includes exactly two.
 
-Approvals are on that plan as well, and the person approving doesn't need a login. That's helpful if the owner wants to see the posts and has no interest in another password.
+Approvals start on Growth too, and the person approving doesn't need an account. That's handy when an owner wants to look over the posts but doesn't want another password to remember.
 
-It doesn't post to X, Bluesky or Google profiles. If people find your nursery on Google Maps and you like to put updates there, you'd have to do that by hand.
+Check the network list before you decide. Later doesn't post to X, Bluesky or Google Business Profile. If customers find you on Google Maps and you like to share updates there, you'd have to do it separately.
 
-**Pros:**
-- People can approve without an account
-- A link page for your Instagram profile
-- Extra people are $3.75 a month
+#### Later pros and cons
 
-**Cons:**
-- No X and no Google profiles
-- 180 posts per account a month on Growth
-- The cheapest plan is for one person and can't be extended
+Later is a good fit for a team that lives on Instagram, TikTok and Pinterest. It helps with timing as well, and the yearly price is among the lowest here for five people.
 
-**[Pricing](https://later.com/pricing/) (billed yearly):**
-- Starter: $18.75/month, 1 set, 1 person
-- Growth: $37.50/month, 2 sets, 2 people
-- Scale: $82.50/month, 6 sets, 4 people
+If you post mostly text, or X matters to you, choose Buffer. You should also know that the page we read only showed yearly prices, so you'd be committing for longer than with most tools on this list.
 
-**The nursery pays:** $37.50 a month for two people, $48.75 for five, both paid for the year
+**Where Later shines:**
+- **Easy approvals**: Reviewers just open the post, so busy managers are more likely to do it.
+- **Cheap extra people**: Each one adds $3.75 a month on Growth.
+- **Help with timing**: It suggests when to post on Instagram, Facebook and TikTok.
+
+**What could be improved:**
+- **Missing networks**: X and Google Business Profile are both absent.
+- **A cap on posts**: Growth allows 180 posts a month for each account. Most teams won't reach it, but it's there.
+- **Starter doesn't work for teams**: It's for one person, and you can't add another.
+
+#### Later pricing
+
+Prices are [per month with yearly billing](https://later.com/pricing/):
+
+- **Starter**: $18.75/month. 1 social set and 1 person.
+- **Growth**: $37.50/month. 2 social sets, 2 people, the inbox and approvals.
+- **Scale**: $82.50/month. 6 social sets, 4 people and unlimited posts.
 
 ### 7. Metricool
 
 [![Metricool's homepage](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-**Best for:** teams with somebody who asks how the posts did
+- **Best for:** teams that have to show how their posts did
+- **Pricing:** Free plan; Starter $25/month; Advanced from $67/month, which is the plan for teams
+- **What stands out:** each location can have its own reports
 
-[Metricool](https://metricool.com/) is a scheduling and analytics tool that charges by the brand. A brand holds one account on each network, so the nursery is two brands here, one for each location. That's handy at the end of the month, because you can compare them. If the same rose post did well at one location and badly at the other, you'll want to know why.
+[Metricool](https://metricool.com/) is a scheduling and analytics tool that charges by brand. A brand holds one account on each network, so a business with two locations would set up two. At the end of the month you can compare them, and find out why the same offer did well in one place and badly in the other.
 
-You need the Advanced plan to give people their own roles and to approve posts. It's $67 a month and it has room for 15 brands, which is 13 more than the nursery has.
+For a team, you need the Advanced plan, because that's where roles and approvals start. It costs $67 a month and has room for 15 brands, which is far more than most small teams will use.
 
-If you work alone, or you're happy to share one login, Starter is $25 and does the scheduling and the reports just as well.
+The $25 Starter plan does the scheduling and reports just as well, but it has no team roles. If one person posts and the others only want to see a monthly PDF, Starter is enough and saves you $42 a month.
 
-**Pros:**
-- Reports you can download as a PDF or slides
-- Every network counts as part of the same brand
-- Works with Claude and ChatGPT on every plan
+#### Metricool pros and cons
 
-**Cons:**
-- Roles and approvals only on Advanced
-- X costs $10 a month more for each account
-- More brands than a small team needs
+Choose Metricool if results are discussed every month, or if you manage several locations or small brands. The price per brand is low once you have more than a few.
 
-**[Pricing](https://metricool.com/pricing/):**
-- Free: 1 brand, 20 posts a month, no LinkedIn or X
-- Starter: $25/month, or $20 billed yearly, for 5 brands and one login
-- Advanced: $67/month, or $53 billed yearly, 15 brands
+If you have one brand and need approvals, you'd be paying for a lot of space you don't use. Social Champ covers the scheduling and approvals for less than half the price.
 
-**The nursery pays:** $67 a month for two people, $67 for five
+**Where Metricool shines:**
+- **Reports people can read**: You can export them as a PDF or slides and send them to the owner.
+- **Comparing locations**: Keeping each one as a separate brand makes differences easy to see.
+- **It connects to Claude and ChatGPT**: This works on every plan, so you can ask questions about your numbers.
+
+**What could be improved:**
+- **Team features cost $67**: Roles and approvals aren't on Starter.
+- **X is extra**: Add $10 a month for each X account you connect.
+- **Teams can't stay on Free**: It has no roles, stops at 20 posts a month and leaves out LinkedIn.
+
+#### Metricool pricing
+
+Bigger versions of [Starter and Advanced](https://metricool.com/pricing/) are available if you have more brands:
+
+- **Free**: $0. 1 brand and 20 posts a month.
+- **Starter**: $25/month, or $20 with yearly billing. 5 brands and exported reports.
+- **Advanced**: $67/month, or $53 with yearly billing. 15 brands, roles and approvals.
 
 ### 8. HeyOrca
 
 [![HeyOrca's homepage](/assets/blog/tools/heyorca.webp)](https://www.heyorca.com/)
 
-**Best for:** teams with partners who want to see what's coming
+- **Best for:** teams that need partners or clients to see the calendar
+- **Pricing:** Free plan for one person; Basic $59/month; Pro $149/month for each brand
+- **What stands out:** you can share the whole calendar as a link
 
-[HeyOrca](https://www.heyorca.com/) is a social media calendar with approvals on every paid plan. People, posts and approvals are unlimited, and you can share the calendar as a link. The nursery might buy its roses from one grower, who'd like to know when you're going to write about them. You send the link, they look, and they don't need an account.
+[HeyOrca](https://www.heyorca.com/) is a social media calendar with unlimited people, posts and approvals on every paid plan. You can send the calendar to someone outside the team as a link, and they can look at it and approve posts without creating an account.
 
-Basic does the planning and the publishing. If you'd like reports or an inbox as well, each is an add-on, and together they cost more than the plan. At that point it's cheaper to take Pro, which has both.
+That's useful more often than you'd think. A supplier might want to know when you'll mention their product, or a franchise owner may need to check posts about their branch. With most other tools, you'd be sending screenshots.
 
-**Pros:**
-- Unlimited people, posts and approvals
-- A calendar you can share with a link
-- Support that answers in about five minutes, by its own account
+Basic covers planning and publishing for ten accounts. Reports and the inbox are add-ons, at $79 and $39 a month. If you want both, take Pro at $149, since Basic with the two add-ons comes to $177.
 
-**Cons:**
-- No X or Bluesky on its list
-- Reports are $79 a month extra on Basic
-- $59 is a lot if you only need the calendar
+#### HeyOrca pros and cons
 
-**[Pricing](https://www.heyorca.com/pricing) (per brand):**
-- Free: 1 person, 2 accounts, 15 posts a month
-- Basic: $59/month, 10 accounts
-- Pro: $149/month, with reports and the inbox
+If people outside your company regularly look at your posts, HeyOrca makes that easier than any other tool here except perhaps Planable. A flat price for unlimited people is also good for larger teams.
 
-**The nursery pays:** $59 a month for two people, $59 for five
+If you only need a calendar for yourselves, $59 is a fair amount to pay for it without reports. Social Champ includes an inbox and analytics at a lower price.
+
+**Where HeyOrca shines:**
+- **Easy for outsiders**: They need a link and nothing else.
+- **Ten accounts included**: That's twice as many as Claritia's Growth plan for the same price.
+- **Quick help**: The company says it replies in about five minutes on paid plans.
+
+**What could be improved:**
+- **Basic has no reports**: You'd have to add them for $79 a month, which is more than the plan itself.
+- **X and Bluesky aren't listed**: Teams on either one will need a second tool.
+- **One brand per plan**: A second brand means paying again.
+
+#### HeyOrca pricing
+
+A 14-day trial of Pro comes with every [new account](https://www.heyorca.com/pricing):
+
+- **Free**: $0 for 1 person, with 2 accounts and 15 posts a month.
+- **Basic**: $59/month for each brand. 10 accounts and unlimited people.
+- **Pro**: $149/month for each brand. Reports, listening and the inbox are included.
 
 ### 9. Sendible
 
 [![Sendible's homepage](/assets/blog/tools/sendible.webp)](https://www.sendible.com/)
 
-**Best for:** teams where everybody posts and nobody needs to check
+- **Best for:** teams where everyone posts and no one needs to check
+- **Pricing:** Core $35/month; Plus $99/month with approvals; 14-day free trial
+- **What stands out:** unlimited people on the $35 plan
 
-[Sendible](https://www.sendible.com/) is a social media tool for agencies and businesses with several locations. The $35 plan has six accounts and unlimited people, so it's the cheapest way on this list to give all five of you a login.
+[Sendible](https://www.sendible.com/) is a social media tool for agencies and for businesses with several locations. The Core plan has six accounts and unlimited people. For five colleagues who each want their own login, it's the cheapest way in on this list.
 
-There's no approval step at that price. Whatever anybody schedules will go out. In a team of careful people who know the prices, that works well and saves time. If you've ever had to delete a post, look at the Plus plan, which has approvals and costs $99.
+It's a full tool, too. You get unlimited scheduling, AI help, replies to comments and standard reports on Core, and it can post to WordPress as well as nine social networks.
 
-**Pros:**
-- $35 for the whole team
-- Replies to comments on every plan
-- Posts to WordPress as well
+What you don't get at $35 is an approval step, so whatever a team member schedules will go out. That works for a small group that knows the business well. If new or part-time staff write posts, you'd want the Plus plan, and that costs $99.
 
-**Cons:**
-- No approvals until $99
-- Pinterest isn't on its network list
-- Six accounts, then the price nearly triples
+#### Sendible pros and cons
 
-**[Pricing](https://www.sendible.com/pricing):**
-- Core: $35/month, or $30 billed yearly, 6 accounts
-- Plus: $99/month, 18 accounts, with approvals
+Sendible is ideal if you trust your team and just need everyone to be able to post. A family business or a group of experienced shop managers would fit that well.
 
-**The nursery pays:** $35 a month for two people, $35 for five, or $99 with approvals
+If you've had to delete a post with a wrong price in it, spend a little more on Social Champ's Growth plan. It has approvals and costs $45 for five accounts.
+
+**Where Sendible shines:**
+- **The lowest price for five people**: You'd pay $35 whether you have two logins or ten.
+- **Replies on every plan**: The team can answer comments without upgrading.
+- **Bulk scheduling included**: You can plan a season without paying for a bigger plan.
+
+**What could be improved:**
+- **Approvals nearly triple the price**: Core is $35 and Plus is $99.
+- **No Pinterest**: It isn't on the list of networks.
+- **Six accounts on Core**: Going past that also means moving to Plus.
+
+#### Sendible pricing
+
+Every [plan](https://www.sendible.com/pricing) has unlimited people:
+
+- **Core**: $35/month, or $30 with yearly billing. 6 accounts.
+- **Plus**: $99/month. 18 accounts, approvals and assigned tasks.
+- **Premium**: $199/month, or $169 with yearly billing. 42 accounts and branded reports.
 
 ### 10. Loomly
 
 [![Loomly's homepage](/assets/blog/tools/loomly.webp)](https://www.loomly.com/)
 
-**Best for:** a settled team of three with a lot of accounts
+- **Best for:** a team of up to three people with a lot of accounts
+- **Pricing:** Starter $65/month; Beyond $332/month; custom Enterprise plans
+- **What stands out:** approvals and analytics are on the first plan
 
-[Loomly](https://www.loomly.com/) is a social media calendar with approvals and analytics on its first plan. You get 12 accounts for $65 a month, and it doesn't matter how many of them you use. For three people who check each other's work, it's a comfortable tool.
+[Loomly](https://www.loomly.com/) is a social media calendar with approvals, roles and analytics from its cheapest plan. Starter costs $65 a month for 12 accounts and three people. You can keep as many separate calendars as you like, which helps if you have more than one location.
 
-Three is the limit, though. The next plan has unlimited people and costs $332. We don't know of a gentler step in between, and it's why Loomly is last on a list for teams of two to five. If you like the look of it and there might be a fourth person, read our [Loomly alternatives](/blog/best-loomly-alternatives) first.
+It's a comfortable setup for three people who check each other's work. The calendars are unlimited, there's AI help with writing, and it connects to Slack and Microsoft Teams so people hear about posts that need attention.
 
-**Pros:**
-- 12 accounts included
-- Approvals and analytics from the start
-- Half price for nonprofits
+The difficulty is what comes next. A fourth person means the Beyond plan, which is $332 a month, or about five times the price. We didn't find a step in between, and that's why it's last on a list for teams of two to five.
 
-**Cons:**
-- $332 a month from the fourth person
-- X isn't on its integrations page
-- A yearly plan can't be ended early
+#### Loomly pros and cons
 
-**[Pricing](https://www.loomly.com/pricing):**
-- Starter: $65/month, or $49 billed yearly, 3 people
-- Beyond: $332/month, or $249 billed yearly, unlimited people
+If you're a team of three and don't expect that to change, Loomly gives you twelve accounts with approvals for a fair price. Nonprofits should look at it too, since they pay half.
 
-**The nursery pays:** $65 a month for two people, $332 for five
+If you might hire someone, choose a tool with unlimited people so you don't have to move later. Our guide to [Loomly alternatives](/blog/best-loomly-alternatives) covers the closest ones.
 
-## Social Media Schedulers Comparison
+**Where Loomly shines:**
+- **Twelve accounts on Starter**: On Buffer's Team plan, ten would already cost $120 a month.
+- **Nothing essential held back**: Approval workflows and analytics are included from the start.
+- **Half price for nonprofits**: The discount is for life, if you can show proof.
 
-It's the same nursery in every row: two locations, five accounts, paid by the month unless it says otherwise.
+**What could be improved:**
+- **The jump to $332**: One extra person makes this the most expensive tool here.
+- **X isn't on its integrations page**: Ask before you sign up if you need it.
+- **Strict yearly plans**: You save 25%, but you pay up front and can't end the plan early.
 
-| Tool | Two people | Five people | Approvals at that price? |
-|---|---|---|---|
-| [Claritia](/) Growth | $59, with email | $59, with email | Yes |
-| Buffer Team | $60 | $60 | Yes |
-| Social Champ | $29 (Standard) | $45 (Growth) | Yes |
-| Planable Pro | $59 | $59 | Yes |
-| SocialPilot | $40 (Business) | $80 (Agency) | Yes |
-| Later Growth, billed yearly | $37.50 | $48.75 | Yes |
-| Metricool Advanced | $67 | $67 | Yes |
-| HeyOrca Basic | $59 | $59 | Yes |
-| Sendible Core | $35 | $35 | No |
-| Loomly | $65 (Starter) | $332 (Beyond) | Yes |
+#### Loomly pricing
 
-If you read across, six of the ten don't move at all when the team grows. If you expect to hire, those are the calm ones. If you know it'll be two of you for years, you can save a little with a tool that charges by the person.
+There's a free trial that doesn't need a card, and then [two main plans](https://www.loomly.com/pricing):
 
-## Why Scheduled Posts Don't Go Out
+- **Starter**: $65/month, or $49 with yearly billing. 12 accounts and 3 people.
+- **Beyond**: $332/month, or $249 with yearly billing. 60 accounts, unlimited people and custom workflows.
+- **Enterprise**: custom pricing for more than 60 accounts.
 
-A scheduler will nearly always do what you told it. When a post goes missing, it's usually one of three things, and with a team it's easy for each person to think somebody else has seen it.
+## Which scheduler should your team choose?
 
-**The account got disconnected.** Your scheduler has permission to post for you, and that permission runs out. [Buffer explains](https://support.buffer.com/article/573-refreshing-a-channel-in-buffer) that it can happen when somebody changes a password, or simply after a certain time. Until it's reconnected, every post to that account fails, and Buffer doesn't try the failed ones again by itself. So if you change the Instagram password, open the scheduler straight after and check the connection.
+- The same people write your posts and your emails: **Claritia**
+- You want a tool that needs no training: **Buffer**
+- You have up to five people and a tight budget: **Social Champ**
+- You discuss each post before it's published: **Planable**
+- There are two of you and customers send messages: **SocialPilot**
+- Your posts are mostly photos and video: **Later**
+- Someone asks for a report every month: **Metricool**
+- Partners or clients need to see the calendar: **HeyOrca**
+- Everyone posts and you trust them all: **Sendible**
+- You're a team of three and will stay that way: **Loomly**
 
-**It was only a reminder.** Schedulers can't publish everything. A personal Instagram account is the common example, and the tool sends a notification to a phone instead. According to [Buffer's help page](https://support.buffer.com/en-us/articles/scheduling-instagram-posts-reels-stories-and-notifications-3XA98S9Q5p), if nobody has the app set up to receive it, the post fails. Switch your Instagram to a business or creator account and most of this goes away.
+Use the trial with the people who'll really use the tool. Ask the person who's least interested in software to schedule one post without help. If they can do it, the rest of the team will be fine.
 
-**It's waiting for a yes.** The post is finished and the person who approves is at a trade show. Agree on a stand-in now, while nobody's in a hurry.
+## Why scheduled posts don't go out
 
-It helps to give one person a two-minute job each morning: open the calendar, look at yesterday, and see that everything has a tick next to it.
+A scheduler nearly always does what it was told. When a post goes missing, the cause is usually one of these three, and in a team it's easy for everyone to assume that somebody else has noticed.
 
-## A Weekly Routine for a Team of Three
+- **The account was disconnected.** A scheduler has permission to post for you, and that permission can end. [Buffer explains](https://support.buffer.com/article/573-refreshing-a-channel-in-buffer) that this can happen when someone changes a password, or simply after a certain time. Posts to that account then fail until it's reconnected, and Buffer doesn't retry them by itself. After any password change, check the connection.
+- **It was only a reminder.** Personal Instagram accounts are the most common example. According to [Buffer's help page](https://support.buffer.com/en-us/articles/scheduling-instagram-posts-reels-stories-and-notifications-3XA98S9Q5p), the post fails if nobody has the app set up to receive the notification. Switching to a business or creator account avoids most of this.
+- **It's waiting for approval.** The post is ready, but the person who approves is away. Choose a stand-in before that happens.
 
-The tool matters less than having the same small routine every week. Here's one that fits around other work.
+It helps to give one person a short daily job: open the calendar, look at yesterday, and make sure everything was published.
+
+## A weekly routine for a team of three
+
+The tool will only help if you use it in a regular way. This routine takes each person a little time on one or two days:
 
 :::steps
 title: One week of posts, shared by three people
 chat | Monday: everyone sends one photo | And one line about what it shows
-pen | Tuesday: one person writes | Next week's posts, all in one go
-check | Wednesday: someone else checks | Prices, dates, and the names of the roses
-cal | Thursday: everything's scheduled | And next week is off your mind
+pen | Tuesday: one person writes | All of next week's posts in one go
+check | Wednesday: someone else checks | Prices, dates, names and links
+cal | Thursday: everything's scheduled | And the calendar is ready for next week
 :::
 
-The Monday step is the one people skip. It's also the reason the posts are any good. The person who writes them sits in the office, and the interesting things happen in the greenhouse.
+Don't skip the Monday step. The person writing the posts often sits in an office, while the interesting things happen in the shop or out with customers.
 
-If you'd like a sheet to fill in, we have a [social media content calendar](/blog/social-media-content-calendar) you can copy. For the hours themselves, start with our numbers on the [best time to post on Instagram](/blog/best-time-to-post-on-instagram) and [on Facebook](/blog/best-time-to-post-on-facebook).
+If you'd like something to fill in, use our [social media content calendar](/blog/social-media-content-calendar). For the times themselves, see the best time to post [on Instagram](/blog/best-time-to-post-on-instagram) and [on Facebook](/blog/best-time-to-post-on-facebook).
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Invite the whole team, since extra people don't change the price of a paid plan.
 
-For most small teams that only post, we'd try Buffer first if you have five accounts or fewer, and Social Champ if the budget is tight. Choose Planable if you like to talk posts over, and SocialPilot if there are two of you and customers send a lot of messages. If the newsletter is part of the same job, try ours.
-
-Whichever you pick, use the trial with real people. Have the person who's least interested in software schedule one post without help. If she manages it, you've found your tool.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Teammates don't cost extra, so bring everyone.
-
-## FAQ
+## Social media scheduler FAQs
 
 ### What is the best social media scheduler for a small team?
 
-Buffer, for a team with a handful of accounts that wants something simple. Social Champ costs less with five people, at $45 a month for five accounts. If your team also sends emails, Claritia does both, and we make it.
+Buffer is a good default if you have five accounts or fewer and want something simple. Social Champ costs less for five people, at $45 a month for five accounts. If your team sends marketing emails as well, Claritia covers both for $59.
 
 ### Can several people share one login?
 
-They can, and many small teams do. The trouble comes later. You can't see who changed a post, and when somebody leaves you have to change the password, which can disconnect the accounts. Separate logins are free on Claritia's paid plans, Planable, HeyOrca, Sendible and Buffer's Team plan.
+It works, but it causes problems later. You can't see who changed a post, and when someone leaves you have to change the password. Extra logins are free on Claritia's paid plans, Buffer's Team plan, Planable, HeyOrca's paid plans and Sendible.
 
 ### Is there a free scheduler for teams?
 
-Hardly. The free plans we've read are for one person. Meta Business Suite is free and covers Facebook and Instagram, so it's worth trying if those are your only two networks.
+Not really. The free plans we've read are for one person. Meta Business Suite is free and covers Facebook and Instagram, so try that if you only use those two.
 
 ### Do scheduled posts reach fewer people?
 
-We didn't come across any network saying that they do. What does matter is whether somebody's there to answer the first comments, so schedule for an hour when one of you is around.
+We didn't find a network that says so. It does help to have someone around to answer the first comments, so schedule posts for a time when one of you is working.
 
 ### How far ahead should we schedule?
 
-One week is enough for most teams, plus the big dates you already know about. If you fill two months in advance, half of it will be out of date by the time it's published.
+One or two weeks is enough for most teams, plus any big dates you already know. If you fill two months in advance, you'll spend a lot of time changing posts that have gone out of date.

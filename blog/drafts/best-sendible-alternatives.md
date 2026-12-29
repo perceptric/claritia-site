@@ -6,21 +6,38 @@ kind: social
 date: 2027-05-26
 ---
 
-You've just won your fourth client. There's cake. Then somebody opens Sendible to add them, and the plan you're on holds three.
+Sendible doesn't charge for people, which makes it popular with agencies. It charges for workspaces, usually one per client, and it sells them in fixed steps of 1, 3, 7, 15 and 50. The trouble starts when you pass one of those steps. Signing a fourth client moves you from the $99 plan to the $199 plan, even though you only added one business.
 
-The next one holds seven, and it costs $199 where you were paying $99. Nothing else has changed. You have one more optician to post for, and a good part of her first invoice goes on software.
+If your number of clients sits near the top of a step, Sendible is good value. If you've just moved up, you're paying for several clients you don't have yet, and it makes sense to see what else is out there.
 
-That's the thing about Sendible. It's a solid tool for agencies, and it's generous with logins, but it sells room for clients in blocks of 1, 3, 7, 15 and 50. If you're sitting in the middle of a block, it's good value. If you've just stepped over the edge of one, it feels like a fine.
+This guide compares seven alternatives for agencies. We've worked out what each one costs with 3, 5, 8 and 12 clients, looked at how clients approve posts and what the reports look like, and estimated when a move pays for itself.
 
-We priced seven alternatives at four sizes of agency, so you can see what the next client will cost you too. The numbers are from December 22, 2026, ours from December 29, and they're for paying monthly. We also worked out when it isn't worth moving at all, which is more often than you'd think. One of the seven is ours. Claritia comes first for agencies who write their clients' emails, and if you only do social, it's one of the worst deals on the page. We'll show you why.
+## Before you switch, ask for one extra workspace
 
-## Before Anything Else, Ask for One More
+Sendible's homepage says you can add workspaces one at a time, but the pricing page doesn't give a price for it. If your only problem is one client too many, write to their team and ask. A reasonable answer could save you the whole move.
 
-Sendible's homepage says you can add workspaces one at a time. Its pricing page doesn't say what one costs. So if your whole problem is client number four, write to them and ask for the price of a single extra workspace. If it's reasonable, you can go back to the cake.
+## What to look for in a Sendible alternative
 
-## What the Next Client Costs You
+- **How does the price grow?** Compare what you'd pay now with what you'd pay after three more clients. A tool that's cheap today can have a large step just ahead.
+- **Do clients need a login?** Some tools give clients free seats, and others let them approve from an email. Either one is easier than sending screenshots around.
+- **Whose logo is on the report?** Reports with your own branding often start on a higher plan.
+- **Is every network there?** Sendible doesn't list Pinterest, for example, which matters if you have clients in weddings, food or interiors.
 
-Our agency has four people. Its clients are an optician, a wine bar, a dog trainer and others about that size, all of them invented. Each has four social accounts and wants to see posts before they go out.
+## The 7 best Sendible alternatives in 2027
+
+| Tool | Best for | Client approvals from | Starting price for an agency |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Clients who also want email | $59 per client | $59 per client |
+| [SocialPilot](#2-socialpilot) | Most small agencies | $80 | $80, 20 accounts |
+| [Metricool](#3-metricool) | Many small clients | $67 | $67, 15 brands |
+| [Pallyy](#4-pallyy) | Visual brands on Instagram | $25, for one person | $99, 10 clients |
+| [Social Champ](#5-social-champ) | Clients who won't log in | $59 | $59, 12 accounts |
+| [ContentStudio](#6-contentstudio) | Making images and video too | $139 | $139, 25 accounts |
+| [Vista Social](#7-vista-social) | Reviews and listening | $199 | $199, 30 accounts |
+
+### What each one costs as you add clients
+
+These totals are for an agency with four people, billed monthly. Every client has four social accounts and approves posts before they go out:
 
 | Tool | 3 clients | 5 clients | 8 clients | 12 clients |
 |---|---|---|---|---|
@@ -33,298 +50,342 @@ Our agency has four people. Its clients are an optician, a wine bar, a dog train
 | Vista Social | $449 | $449 | $449 | $449 |
 | Claritia | $177 | $295 | $472 | $708 |
 
-X isn't in there, because only two of them charge for it separately. Metricool adds $10 a month for each client on X and Vista Social adds $29.
-
-Read it along the row and not down the column. At three clients, Sendible is fine. At five it's more than double SocialPilot, because you're paying for two clients who don't exist yet.
-
-## The 7 Best Sendible Alternatives in 2027
-
-### Quick match
-
-| What your clients are like | Start with |
-|---|---|
-| They want a newsletter as well | [Claritia](#1-claritia) |
-| Four to twelve of them, a few accounts each | [SocialPilot](#2-socialpilot) |
-| Small, and there are a lot of them | [Metricool](#3-metricool) |
-| Pretty. Everything has to look good in a grid | [Pallyy](#4-pallyy) |
-| Too busy to log in to anything | [Social Champ](#5-social-champ) |
-| They never send you photos | [ContentStudio](#6-contentstudio) |
-| They live and die by their reviews | [Vista Social](#7-vista-social) |
+Two tools charge separately for X, and that isn't in the totals. Metricool adds $10 a month for each X account, and Vista Social adds $29. We read all prices between December 22 and December 29, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** agencies whose invoices say "social media and email"
+- **Best for:** agencies that run email as well as social media for their clients
+- **Pricing:** Growth $59/month per client, or $47 billed yearly
+- **What stands out:** a client's posts, emails and forms are made in one place
 
-[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts posts, emails and forms together. It's our own product.
+[Claritia](/solutions/agencies) is an AI marketing platform for running full campaigns, where social posts are only one part. You give it a goal for a client, such as filling 30 seats at a wine tasting in May, and it drafts the posts, the emails and the booking form. It learns each client's colors, fonts and tone from their website.
 
-The wine bar has a tasting in May. If you do that in Sendible, you'll plan the posts, then log in to whatever the wine bar uses for email, then hunt for the form from last year. In Claritia you type "fill 30 seats at our May tasting" and get drafts of all of it in the wine bar's own voice. The owner approves it and it goes out. When someone fills in the form, the follow-up goes out by itself too, and a table of twelve can get a different reply from a table for two.
+That's useful if you sell more than social media. With Sendible you'd plan the posts there, then log in to the client's email tool, and then find or rebuild the form. In Claritia, the client can approve all three together. When someone fills in the form, an automated email can go out, and a group of twelve can get a different message from a couple.
 
-Now look at our row in that table. It's the only one that climbs with every single client, because each one needs a workspace and a plan of their own. If $59 replaces the client's email tool, that can be a fair trade. If all you do for the dog trainer is three posts a week, it's silly, and you should be reading about Metricool.
+The price works differently from everything else here. Each client needs a separate workspace with a plan of its own, so your bill goes up by $59 every time. That can be fair if it replaces the email tool the client already pays for. For a client who only wants three posts a week, it's far too much.
 
-We've written more about selling the two together in our guide to [email marketing for agencies](/blog/email-marketing-for-agencies).
+#### Claritia pros and cons
 
-**Pros:**
-- Posts, email and forms for a client on one plan
-- 10,000 emails a month for each client
-- Unlimited people
+Consider Claritia for the clients who keep asking whether you could do their newsletter too. Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) covers how to package and price that service.
 
-**Cons:**
-- $59 more for every client you win
-- No reports with your logo
-- No TikTok, Google profiles or private messages
+For clients who only need social media, use something else. Metricool looks after 15 of them for only $8 more than Claritia charges for one.
 
-**[Pricing](/pricing) (per client):**
-- Growth: $59/month, or $47 billed yearly, 5 accounts
-- There's no agency discount listed. Ask us at hello@tryclaritia.com
+**Where Claritia shines:**
+- **You can sell more to the same client**: Each client gets 10,000 emails a month, forms and automated follow-ups, so you can add email to a contract without adding another tool.
+- **Your team is included**: Paid plans have no limit on teammates, so a designer or a copywriter can join any client.
+- **Clients see everything before it goes out**: Posts and emails wait for approval, which protects you when a client changes the offer at the last minute.
 
-**At five clients:** $295 a month
+**What could be improved:**
+- **The most expensive option with many clients**: At 12 clients you'd pay $708 a month, more than double Sendible's $299.
+- **No reports with your logo**: If a branded monthly report is part of your service, you'd have to build it yourself.
+- **Missing networks**: It doesn't post to TikTok, YouTube, Pinterest or Google profiles, and there's no inbox for private messages.
+
+#### Claritia pricing
+
+There's no agency discount on [the pricing page](/pricing), though you can ask at hello@tryclaritia.com. For each client you'd choose one of these:
+
+- **Growth**: $59/month ($47 billed yearly). This covers 5 social accounts and 10,000 emails, which is enough for most small clients.
+- **Pro**: $199/month ($159 billed yearly). This covers 15 social accounts and 50,000 emails, for a client with a large list.
+
+A Free plan with one social account and 500 emails is available for trying it on your own agency first.
 
 ### 2. SocialPilot
 
 [![SocialPilot, a social media tool for agencies](/assets/blog/tools/socialpilot.webp)](https://www.socialpilot.co/)
 
-**Best for:** most small agencies reading this
+- **Best for:** agencies with roughly 3 to 12 clients
+- **Pricing:** Agency $80/month; Agency Plus $200/month
+- **What stands out:** extra accounts cost $4 each, so the bill rises in small steps
 
-[SocialPilot](https://www.socialpilot.co/) is a scheduler for agencies with an inbox, client approvals and reports with your own logo. On Sendible, custom branded reports start at $199. Here they're on the $80 plan. So are free seats for your clients, as many as you need.
+[SocialPilot](https://www.socialpilot.co/) is a scheduler with an inbox, client approvals and white-label reports, and a lot of it is designed for agencies. It covers nearly everything a Sendible user would be used to, including bulk scheduling and posting to WordPress. It also adds Pinterest.
 
-What we like most is how it grows. You get 20 accounts, and after that each one is $4. Your sixth client, with her four accounts, adds $16 to the bill. You can win somebody on a Wednesday and not think about software at all.
+The way it grows is the main reason to switch. The Agency plan includes 20 accounts, which is five clients with four accounts each. After that, you pay $4 for each new account, so a sixth client adds $16 a month. With Sendible, you'd have gone from $99 to $199 two clients earlier.
 
-It does count people. Five are included and then it's $5 each, so if you're a big team with a few clients, do the sum both ways.
+It does count people, which Sendible never does. Five are included and each extra person is $5 a month. Clients don't count towards that, since client seats are free and unlimited on this plan.
 
-**Pros:**
-- $80 up to 20 accounts
-- Client approvals and branded reports included
-- Goes up in small steps
+#### SocialPilot pros and cons
 
-**Cons:**
-- $5 a month for each person after the fifth
-- Results go back 12 months on this plan
-- No listening listed
+For most small agencies, SocialPilot is the best replacement. It does the same work as Sendible for less money at every size in our table.
 
-**[Pricing](https://www.socialpilot.co/pricing):**
-- Agency: $80/month, 20 accounts, 5 people
-- Agency Plus: $200/month, 50 accounts, unlimited people
+An agency with a big team and a handful of clients might not save anything, because of the charge per person. If your clients are small and you have a lot of them, Metricool costs less.
 
-**At five clients:** $80 a month
+**Where SocialPilot shines:**
+- **Growth doesn't come with a shock**: You can sign a client and know what they'll add to the bill, to the dollar.
+- **Branded reports cost less**: White-label reports are on the $80 plan. On Sendible, custom branded reports begin at $199.
+- **Clients can approve for free**: You don't have to decide which clients deserve a seat.
+
+**What could be improved:**
+- **People cost extra after five**: Ten people would make it $105 a month before you add any accounts.
+- **Limited history**: The Agency plan keeps 12 months of data, so save older reports if a client likes to compare years.
+- **No listening**: The plan page doesn't list a way to follow mentions of a brand. Social Champ and Vista Social both have one.
+
+#### SocialPilot pricing
+
+There's also a $40 Business plan, but it has no client approvals. Agencies would look at [these two](https://www.socialpilot.co/pricing):
+
+- **Agency**: $80/month. 20 accounts, 5 people, client approvals and white-label reports.
+- **Agency Plus**: $200/month. 50 accounts, unlimited people and an account manager.
 
 ### 3. Metricool
 
 [![Metricool, with its planning and analytics tools](/assets/blog/tools/metricool.webp)](https://metricool.com/)
 
-**Best for:** agencies with a lot of small clients who like a chart
+- **Best for:** agencies with many small clients who want good reports
+- **Pricing:** Advanced from $67/month for 15 brands
+- **What stands out:** the price doesn't change between your first client and your fifteenth
 
-[Metricool](https://metricool.com/) is an analytics and scheduling tool that charges for brands, and $67 gets you 15 of them. Look at the row again. $67, $67, $67, $67. You could go from three clients to fifteen and never have the conversation.
+[Metricool](https://metricool.com/) is an analytics and scheduling tool that charges by brand. The Advanced plan holds 15 brands for $67, so an agency with 3 clients pays exactly the same as one with 12. It's the cheapest tool in our cost table from five clients upwards.
 
-One brand can have a profile on every network. When the dog trainer decides that she's a YouTuber now, that's her business and not your bill.
+Each brand can have one profile on every network. If a client decides to start a YouTube channel, you just connect it, and nothing happens to your bill.
 
-The reports are the best on this list for the money. You can build a template for each kind of client, with their ads next to their posts, and give a client a login that shows only their own brand.
+Reports are the other strong point. You can save a template for each type of client and show their Meta, Google and TikTok ads next to their posts. Clients can have a login of their own that only shows their brand.
 
-It has two traps. X is $10 a month per account. And a brand holds one Google Business location, so if the optician has three branches on Google, she's three brands.
+There are two costs to watch. X is a paid add-on at $10 a month per account. And since a brand holds a single Google Business location, a client with three branches on Google takes up three of your 15 brands.
 
-**Pros:**
-- The same price from 1 to 15 brands
-- Report templates, with ads included
-- Separate access for each client
+#### Metricool pros and cons
 
-**Cons:**
-- X costs extra
-- Clients with several locations use up brands
-- Approvals only from the $67 plan
+Metricool is ideal if you have a lot of local businesses paying modest fees, because the software cost for each one becomes very small. With 12 clients it's under $6 each.
 
-**[Pricing](https://metricool.com/pricing/):**
-- Advanced: $67/month, 15 brands
-- 25 brands: $107/month
-- 50 brands: $210/month
+If you have clients with several locations, or most of them use X, work out the real number first. SocialPilot might end up cheaper.
 
-**At five clients:** $67 a month, or $117 if they're all on X
+**Where Metricool shines:**
+- **Room to grow**: You can go from 3 to 15 clients without changing plans once.
+- **Ad results in the same report**: Clients who pay for ads can see everything in one document.
+- **Clients only see their own brand**: You can give access without worrying that one client will open another's calendar.
+
+**What could be improved:**
+- **X is charged separately**: Five clients on X would bring the total to $117 a month.
+- **Locations use up brands**: This makes it a poor fit for chains and franchises.
+- **Nothing cheaper has approvals**: The $25 and $45 Starter plans don't include roles or sign-offs, so an agency can't really use them.
+
+#### Metricool pricing
+
+These are [the Advanced prices](https://metricool.com/pricing/), which include team and client roles:
+
+- **15 brands**: $67/month, or $53 billed yearly.
+- **25 brands**: $107/month, or $85 billed yearly.
+- **50 brands**: $210/month, or $159 billed yearly.
 
 ### 4. Pallyy
 
 [![Pallyy, priced for each client](/assets/blog/tools/pallyy.webp)](https://pallyy.com/)
 
-**Best for:** studios who move one photo three times before they're happy
+- **Best for:** studios whose clients care most about how Instagram looks
+- **Pricing:** Agency $99/month for 10 clients; Scale $199/month for 30
+- **What stands out:** each client after the tenth is a flat $10
 
-[Pallyy](https://pallyy.com/) is a visual scheduler with an inbox, priced by client. Ten are included, and it's $10 for each one after. If a prospect asks what your tools add to the quote, you can answer without opening a spreadsheet.
+[Pallyy](https://pallyy.com/) is a visual scheduler with an inbox and analytics, and it's priced by client. One "social set" is one client with up to 11 accounts, so you never have to count profiles. Ten sets come with the Agency plan, and more are $10 a month each. That makes it easy to include software in a quote.
 
-You can see how the wine bar's grid will look before anything goes live, with tags, collaborators and first comments planned along with it. Clients can look at a shared calendar on your own web address, so it looks like it came from your studio.
+It's designed around how posts look. You can preview a client's Instagram grid before anything is published and plan tags, collaborators and first comments along with the images. Clients can view a shared calendar on your own web address, so it looks like part of your studio.
 
-The reports only cover Instagram, Facebook and LinkedIn. If a client lives on TikTok, you'd be getting those numbers from TikTok.
+Reporting is narrower than Metricool's. It covers Instagram, Facebook and LinkedIn, so you'd need to collect TikTok or YouTube numbers from those apps.
 
-**Pros:**
-- $10 a client after the first ten
-- Grid preview and first comments
-- Shared calendars under your own name
+#### Pallyy pros and cons
 
-**Cons:**
-- Three people included, then $10 each
-- Reports for three networks
-- Its page shows custom reports from $99, so ask about your logo
+Pallyy is a good fit for a small creative studio with up to about 20 clients, mainly on Instagram. With 12 clients and four people it costs $129, which is $170 less than Sendible.
 
-**[Pricing](https://pallyy.com/pricing):**
-- Agency: $99/month, 10 clients, 3 people
-- Scale: $199/month, 30 clients, 10 people
+It's less suitable if reports are a big part of what clients pay you for. Look at SocialPilot or Metricool for that.
 
-**At five clients:** $109 a month, for four people
+**Where Pallyy shines:**
+- **Simple to budget for**: You know that client number eleven costs $10, however many networks they use.
+- **Grid planning**: Seeing the whole feed in advance helps when a client judges your work by its overall look.
+- **A shared calendar with your name on it**: Clients can check what's coming up without joining another platform.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with the client who keeps asking about a newsletter.
+**What could be improved:**
+- **Only three people are included**: A fourth is $10 a month, whereas Sendible would let in the whole office.
+- **Reports for three networks**: Anything beyond Instagram, Facebook and LinkedIn has to be done by hand.
+- **Branding on reports isn't clear**: The page lists custom reports from the Agency plan and doesn't say whether your logo can go on them, so ask.
+
+#### Pallyy pricing
+
+A smaller Pro plan costs $25 for one client and one person. [The agency options](https://pallyy.com/pricing) are:
+
+- **Agency**: $99/month, with 10 clients, 3 people, custom reports and roles.
+- **Scale**: $199/month, with 30 clients and 10 people.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with a client who wants a newsletter as well as posts.
 
 ### 5. Social Champ
 
 [![Social Champ, with its content calendar](/assets/blog/tools/social-champ.webp)](https://www.socialchamp.com/)
 
-**Best for:** clients who'll only ever answer an email
+- **Best for:** agencies with up to three clients, or with clients who avoid logging in
+- **Pricing:** Professional $59/month; Agency $149/month
+- **What stands out:** clients can approve a post from an email
 
-[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox, and a client can approve a post from a link in an email without logging in. If you've ever reset an optician's password for the fourth time, you'll know what that's worth.
+[Social Champ](https://www.socialchamp.com/) is a scheduler with an inbox and a design editor, and it posts to 12 networks. Its approval step is especially easy for clients. They get an email with a link, look at the post and approve it without creating an account. If you spend part of every week chasing clients who've forgotten a password, that alone could be worth the move.
 
-It's cheap at three clients. The Professional plan is $59 with three workspaces and 12 accounts, and our agency fills it exactly. Client four needs the Agency plan at $149, so you'd be having the same party again, with the same cake. After that it's calm. People and workspaces are unlimited, and more accounts are $3 each.
+At three clients it's the cheapest option in the table. The $59 Professional plan has three workspaces, 12 accounts and five people, which fits our example agency exactly.
 
-Agency also includes listening and reports with your logo. Pay for the year and it's $119.20 a month.
+A fourth client means moving to the Agency plan at $149, so Social Champ has a big step in the same place Sendible does. It levels off after that, though. Workspaces and people are unlimited, and accounts past the first 30 are $3 each.
 
-**Pros:**
-- Clients approve without a login
-- Unlimited people and workspaces on Agency
-- Listening included on Agency
+#### Social Champ pros and cons
 
-**Cons:**
-- Its own big step at the fourth client
-- White-label reports only on Agency
-- Vague about which messages the inbox collects
+This is a strong choice for a new agency with two or three clients, or for one that has already grown past seven and wants listening included.
 
-**[Pricing](https://www.socialchamp.com/pricing/):**
-- Professional: $59/month, with room for 3 clients and 12 accounts
-- Agency: $149/month, 30 accounts, unlimited people and workspaces
+In between, with four or five clients, SocialPilot does a similar job for $80. The extra $69 only makes sense if you'd use the listening or the email approvals.
 
-**At five clients:** $149 a month
+**Where Social Champ shines:**
+- **Approvals without an account**: A client can say yes from their phone in a minute, so posts don't sit waiting.
+- **Unlimited people and workspaces on Agency**: You can keep adding colleagues at no cost, as you can with Sendible.
+- **Listening comes with Agency**: You can follow what's said about a client without paying for an add-on.
+
+**What could be improved:**
+- **The jump at client four**: Going from $59 to $149 is a bigger increase, in percentage terms, than the one you may be trying to escape.
+- **White-label reports need Agency**: On Professional, reports won't carry your brand.
+- **The inbox isn't explained well**: The page doesn't spell out which kinds of message it collects from each network, so check the ones your clients use.
+
+#### Social Champ pricing
+
+Yearly billing saves about 20% on [both plans](https://www.socialchamp.com/pricing/):
+
+- **Professional**: $59/month, or $47.20 billed yearly. 12 accounts, 5 people and 3 workspaces.
+- **Agency**: $149/month, or $119.20 billed yearly. 30 accounts, with unlimited people and workspaces.
 
 ### 6. ContentStudio
 
 [![ContentStudio, a planning and publishing tool](/assets/blog/tools/contentstudio.webp)](https://contentstudio.io/)
 
-**Best for:** agencies who also pay for an image tool and a video tool
+- **Best for:** agencies that create most of their clients' images and videos themselves
+- **Pricing:** Agency Unlimited $139/month; Advanced $69/month
+- **What stands out:** AI images, videos and clips are part of the plan
 
-[ContentStudio](https://contentstudio.io/) is a planning and publishing tool with AI for images, video and clips. When you compare its $139, take off whatever you'd cancel. For a team that makes everything from nothing, that might be quite a lot.
+[ContentStudio](https://contentstudio.io/) is a planning and publishing tool with AI features for writing, images and video. It suits agencies whose clients rarely send any material, because you can make a visual and schedule it in the same place. If you pay for separate image and video tools now, subtract those from the price when you compare.
 
-People and workspaces are unlimited. Accounts stop at 25, which is six clients of our size with one account left over. The page doesn't say what happens at 26. Find out before you move anybody, and get it in writing.
+The plan for agencies is called Agency Unlimited. People and workspaces really are unlimited, and clients can approve posts. Social accounts aren't: the plan includes 25. That's six clients with four accounts each, with one account to spare.
 
-**Pros:**
-- AI images, video and clips in the plan
-- Unlimited people and workspaces
-- Client approvals included
+The pricing page doesn't say what a 26th account costs or whether you can buy one. If you expect to go past six clients, get an answer in writing before you move anyone.
 
-**Cons:**
-- No price shown past 25 accounts
-- Listening and full white label cost extra
-- 7-day trial
+#### ContentStudio pros and cons
 
-**[Pricing](https://contentstudio.io/pricing) (regular prices):**
-- Advanced: $69/month, 10 accounts, 2 people
-- Agency Unlimited: $139/month, 25 accounts
+It works best for a team that makes a lot of content for up to six clients. For that kind of agency, $139 for everything can be less than a scheduler plus two design subscriptions.
 
-**At five clients:** $139 a month
+If your clients supply their own photos, you'd be paying for tools you don't need. SocialPilot covers five clients for $59 less.
+
+**Where ContentStudio shines:**
+- **Content and scheduling together**: You don't have to download files from one app and upload them to another.
+- **No charge for extra people**: Freelancers can come and go without changing the price.
+- **Competitor and ad reports**: Both are included from the $69 Advanced plan.
+
+**What could be improved:**
+- **No price past 25 accounts**: This makes it difficult to plan for growth.
+- **Extras for agencies**: Social listening and white label are add-ons, and the page doesn't give their prices.
+- **A short trial**: You get seven days, which isn't long to test an approval process with a real client.
+
+#### ContentStudio pricing
+
+These are [the regular prices](https://contentstudio.io/pricing). A Christmas sale was running when we read the page, and it has since ended:
+
+- **Standard**: $29/month for 5 accounts and 1 person, without approvals.
+- **Advanced**: $69/month for 10 accounts, 2 workspaces and 2 people, with team approvals.
+- **Agency Unlimited**: $139/month for 25 accounts, with client approvals.
 
 ### 7. Vista Social
 
 [![Vista Social, with tools for reviews and messages](/assets/blog/tools/vista-social.webp)](https://vistasocial.com/)
 
-**Best for:** agencies who look after restaurants and hotels
+- **Best for:** agencies that look after restaurants, hotels and other businesses with a lot of reviews
+- **Pricing:** Professional $99/month; Advanced $199/month; Scale $449/month
+- **What stands out:** reviews, messages and listening on every plan
 
-[Vista Social](https://vistasocial.com/) is a social media tool that also collects reviews from places like TripAdvisor, OpenTable and Google, and includes listening on every plan. It's the most expensive row in the table until you reach twelve clients, and even then it's only us above it.
+[Vista Social](https://vistasocial.com/) is a social media tool that also handles reputation. Along with scheduling and an inbox, it collects reviews from sites such as Google, TripAdvisor and OpenTable, and it tracks mentions of a brand. If clients pay you to answer each review within a day, you can do that from the same screen as their comments.
 
-So it has to earn that. If the wine bar pays you to answer every review within a day, it does. If you only schedule posts, you'd be buying a very nice kitchen to make toast.
+It also covers networks that others here leave out, including Reddit and Snapchat.
 
-Four people is an awkward size here. Three fit on Advanced for $199, and Scale is $449. Ask what one more seat on Advanced costs before you accept the bigger number.
+The price depends on the size of your team as well as the number of accounts. Approvals begin on Advanced, which costs $199 and includes three people. A fourth person puts you on Scale at $449, unless you can buy an extra seat. The pricing page doesn't show a price for one, so ask.
 
-**Pros:**
-- Reviews from many sites in one inbox
-- Listening on every plan
-- 70 accounts on Scale
+#### Vista Social pros and cons
 
-**Cons:**
-- X is $29 a month for each profile
-- A fourth person can mean $449
-- Approvals from $199
+Vista Social earns its price when reputation work is a service you charge for. It can replace a separate review tool and a listening tool.
 
-**[Pricing](https://vistasocial.com/pricing/):**
-- Advanced: $199/month, 30 accounts, 3 people
-- Scale: $449/month, 70 accounts, 4 people
+If you mainly schedule posts, it's expensive for what you'd use. Most of the tools above do that for less than half the price.
 
-**At five clients:** $449 a month, before X
+**Where Vista Social shines:**
+- **Reviews from many sites in one inbox**: This is rare in a scheduler, and it saves checking each site every morning.
+- **Listening from the first plan**: Social Champ only includes it on its $149 plan.
+- **Plenty of accounts**: Scale has 70, which is enough for 17 clients with four each.
 
-## What Your Clients Will Notice
+**What could be improved:**
+- **X costs $29 a month for each profile**: With five clients on X, that adds $145.
+- **Few seats for the price**: Even Scale includes just four people, and Sendible includes everyone on its $35 plan.
+- **Approvals start at $199**: The Professional plan doesn't have them, so most agencies can't start there.
 
-They'll never see the software bill. They'll see how they approve a post, and whose name is on the report.
+#### Vista Social pricing
 
-| Tool | Client approvals from | Your logo on reports from | Pinterest? |
-|---|---|---|---|
-| Sendible | $99 | $199 | No |
-| SocialPilot | $80 | $80 | Yes |
-| Metricool | $67 | $67 | Yes |
-| Pallyy | $25, 1 person | Ask | Yes |
-| Social Champ | $59 | $149 | Yes |
-| ContentStudio | $139 | $69 | Yes |
-| Vista Social | $199 | Ask | Yes |
-| Claritia | $59 a client | Not offered | No |
+[Yearly billing](https://vistasocial.com/pricing/) saves about 20%, and the trial lasts 14 days:
 
-Pinterest is the quiet one in that table. Sendible doesn't list it. If you've got a client in weddings or interiors, that might decide it for you before the price does.
+- **Professional**: $99/month. 15 profiles and 2 people.
+- **Advanced**: $199/month. 30 profiles, 3 people and approvals.
+- **Scale**: $449/month. 70 profiles, 4 people and a white-label dashboard.
 
-## Is It Worth Moving?
+## Which Sendible alternative should you choose?
 
-Moving a client takes maybe 45 minutes. They have to log in and give permission again, and they'll have to find out who set up the Facebook page. Say your hour costs $60.
+- You have a small or medium number of clients and want steady costs: **SocialPilot**
+- You have lots of small clients: **Metricool**
+- Your clients care about their Instagram grid: **Pallyy**
+- You have two or three clients, or clients who hate logging in: **Social Champ**
+- You make the images and videos yourself: **ContentStudio**
+- You answer reviews for restaurants and hotels: **Vista Social**
+- You run email for your clients too: **Claritia**
 
-With eight clients, that's six hours, or $360. SocialPilot would save you $171 a month, so you're ahead early in month three. Do it.
+You can also split them. An agency might keep ten social-only clients on Metricool and use Claritia for the two who want newsletters. For the rest of your software, from proposals to invoicing, see our guide to [marketing software for agencies](/blog/marketing-software-for-agencies).
 
-With three clients it's $135 of your time to save $19 a month. You'd be ahead in about seven months, and you'll have spent a week being annoying to three people who pay you. We'd stay, unless it's Pinterest you're missing.
+## Is it worth moving your clients?
 
-If you do go, don't move everyone in one week. Do your own accounts first, then your two nicest clients, then the rest a few at a time. Save last year's reports from Sendible before you cancel. This gets clients to do their part:
+Moving takes time as well as money. Allow about 45 minutes for each client, since they have to sign in and give permission again. If your time is worth $60 an hour, here's how the move from Sendible to SocialPilot works out:
 
-:::copy The ten-minute email
+| | 8 clients | 3 clients |
+|---|---|---|
+| Time to move | 6 hours, or $360 | 2 hours 15 minutes, or $135 |
+| Saving each month | $171 | $19 |
+| Paid back after | Just over 2 months | About 7 months |
+
+With eight clients, it's clearly worth it. With three, you'd be disturbing every client for a small saving, so we'd stay unless you need something Sendible doesn't have, like Pinterest.
+
+If you go ahead, move your own accounts first, then two easygoing clients, then the others a few at a time. Download last year's reports before you cancel. You can send your clients something like this:
+
+:::copy An email to clients about the move
 **Subject:** Ten minutes from you by Thursday?
 
 Hi [name],
 
-We're moving your social media to a new tool next week. Your posts won't look any different, and neither will our invoice.
+We're moving your social media to a new tool next week. Your posts won't look any different, and our invoice stays the same.
 
-You'll need to sign in to [Instagram and Facebook] once so it can post for you. Shall we do it together on a quick call, Tuesday at 10 or Wednesday at 3?
+You'll need to sign in to [Instagram and Facebook] once so the tool can post for you. Shall we do it together on a short call, Tuesday at 10 or Wednesday at 3?
 
-Please don't send me your passwords. You type, I'll talk.
+Please don't send me your passwords. You can type them in yourself while we talk.
 
 [your name]
 :::
 
-## When to Stay With Sendible
+## When to stay with Sendible
 
-- **You've got 6 or 7 clients, or 13 to 15.** Your block is nearly full. At 15, you're paying about $20 a client.
-- **You've got more people than clients.** Sendible never charges for a login, and several of these do.
-- **You post for a chain.** On Elite, one post can fill in each branch's own details.
+- **Your plan is nearly full.** With 7 clients on Premium or 15 on Elite, you're getting full value. Fifteen clients on Elite is about $20 each.
+- **You have more people than clients.** Sendible never charges for a user, and several of the tools here do.
+- **You post for chains.** Elite can publish one post to many locations and fill in each branch's own details.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and build one client's campaign from start to finish. There's no card to enter.
 
-SocialPilot is the first one to try. It does the same job and it doesn't punish you for doing well. If your clients are small and there are many of them, go to Metricool and stop counting.
-
-If three clients this year have asked whether you could "do the emails too", talk to us about those three. Leave the others where they're cheap. And if you're choosing tools for the whole office, we've put the rest in our guide to [marketing software for agencies](/blog/marketing-software-for-agencies).
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with one client's campaign. It doesn't ask for a card.
-
-## FAQ
+## Sendible alternatives FAQs
 
 ### What is the best Sendible alternative?
 
-For a small agency, SocialPilot. It's $80 a month for 20 accounts, with client approvals and branded reports. For lots of small clients, Metricool holds 15 brands for $67.
+For most small agencies, it's SocialPilot. You get 20 accounts, client approvals and white-label reports for $80 a month. If you have many small clients, Metricool is cheaper, with 15 brands for $67.
 
 ### Is there a free alternative to Sendible?
 
-Not one you could run an agency on. Most free plans hold one brand and one person. Use the trials: SocialPilot, Social Champ and Vista Social all give you 14 days without a card.
+There isn't a free plan that would work for an agency, because most of them allow one brand and one person. You can test SocialPilot, Social Champ and Vista Social for 14 days each without giving a card.
 
 ### Which Sendible alternatives have unlimited users?
 
-Social Champ Agency, ContentStudio Agency Unlimited, Metricool Advanced and Claritia. Planable does too, at a price per client, and it's in our [Planable alternatives](/blog/best-planable-alternatives).
+Social Champ's Agency plan, ContentStudio's Agency Unlimited plan and Claritia's paid plans all do. So does Planable, which charges per client and appears in our list of [Planable alternatives](/blog/best-planable-alternatives).
 
 ### Does Sendible support Pinterest?
 
-It isn't on Sendible's list of networks. Everything here has it apart from Claritia.
+It isn't on Sendible's list of networks. Six of the seven tools in this guide support it, and Claritia is the exception.
 
 ### Can clients approve posts without paying for a seat?
 
-On SocialPilot's Agency plan, yes, client seats are unlimited. With Social Champ they can approve from an email and skip the login.
+Yes, with several of these. SocialPilot's Agency plan has unlimited client seats at no charge, and Social Champ lets clients approve from an email without an account.

@@ -292,7 +292,7 @@ You remember the sentence. In [Claritia](/platform/email), our own tool, you mor
 
 It can start from a form, a new name on a list, a click, a [Shopify](/integrations/shopify) order, a [Stripe](/integrations/stripe) payment or something that happens in your own app. For number 9, you describe the group and people join it when they fit.
 
-Two things it can't do. It doesn't see replies that arrive in your own inbox, so the sticky note still applies. And forms can't take a payment during the 14-day trial, only on a paid plan. As for the volume, Tansy Lane's 8,878 emails a month fit in the $59 plan, newsletter included.
+Two things it can't do. It doesn't see replies that arrive in your own inbox, so the sticky note still applies. And the Free plan's forms can't take a payment, so once the trial ends you'd need Growth for that. As for the volume, Tansy Lane's 8,878 emails a month fit in the $59 plan, newsletter included.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and finish the sentence for the email you're most tired of writing.
 

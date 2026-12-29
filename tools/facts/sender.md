@@ -13,6 +13,8 @@ Raw: sender.txt
 | Professional | $15, on sale $10.50 | 12,000 emails, 10 seats, SMS in automations, $10 of SMS a month, countdown timers, priority support |
 | Enterprise | Custom | Unlimited emails and seats, SSO, phone support |
 
+**Bigger lists, read December 29 (full monthly price, before the sale), Standard / Professional:** 1,000 = $15 / $20 · 2,500 = $27 / $44 · 5,000 = $39 / $79 · 10,000 = $69 / $127 · 25,000 = $149 / $280
+
 **Billing rules:** The sale takes 30% off yearly plans ($75.60 or $126 paid once a year), or 40% off Professional for 24 months for first-time upgraders. It ends December 31. Standard sends 12x your subscribers, Professional 24x. Pay as you go: 5,000 emails for $29. US texts cost $0.015 each.
 **Good at:**
 - Automation on the free plan, with unlimited steps
@@ -21,4 +23,4 @@ Raw: sender.txt
 - 24/7 email and live chat support on every plan
 
 **Limits to know:** Free has no A/B tests, no SMS and no custom domain for landing pages. SMS automation needs Professional.
-**Not on the page:** prices for bigger lists, what happens past the limit, and the dedicated IP price.
+**Not on the page:** what happens past the limit, and the dedicated IP price.

@@ -6,206 +6,253 @@ kind: integration
 date: 2027-04-19
 ---
 
-"So, what are you looking for?" the rep asks.
+A lead fills in your form and explains exactly what they need. A few days later, a sales rep calls and asks them to explain it again, because the answers are sitting in the marketing tool and the rep works in Salesforce.
 
-The lead told you that on Tuesday. She filled in the form on your website and wrote three paragraphs. They're sitting in the marketing tool, and the rep has never seen them, because the rep lives in Salesforce.
+It also goes wrong the other way. Marketing emails a list that was exported last month, so it misses new contacts and still includes people who've asked not to hear from you. Connecting your email tool to Salesforce can fix both problems, but the connections vary a lot. One tool syncs every few minutes and logs emails on the lead's record. Another relies on an app from a separate company, with its own bill and its own support team.
 
-It goes wrong in the other direction too. Marketing is emailing a list somebody exported last month. It's missing everyone new, it still has the people who left their jobs, and at least one person on it has asked you to stop.
+This guide compares five email marketing tools that work with Salesforce. For each one, you'll find out what the connection is, what your sales reps can see, and what it would cost a team of eight with 9,000 contacts. There's also a short test you can run before you sign anything.
 
-Connecting your email tool to Salesforce fixes most of this. The trouble is that "connects to Salesforce" can mean anything from a live sync every few minutes to an app made by a third company with its own invoice. Below are 5 tools, what the connection really is in each, and what your reps would see. After that there's a test you can run with five made-up leads and one free evening.
+## What is email marketing for Salesforce?
 
-We read the prices on December 22, 2026. Salesforce's own pages wouldn't open for us, so Marketing Cloud has no prices here. Claritia is our product, and it's only worth a look for Salesforce if you can live with a $499 plan.
+It means sending newsletters, campaigns and follow-ups to the people in your Salesforce CRM, and having their activity show up on their record. You can use Salesforce's own Marketing Cloud, or a separate email tool that connects to it.
 
-## What Is Email Marketing for Salesforce?
+There are three kinds of connection, and vendors may call any of them an integration:
 
-Email marketing for Salesforce means sending newsletters, campaigns and follow-ups to the people in your Salesforce CRM, and having what they do show up on their record. The second half is the part you're paying extra for.
+- **A file:** Someone exports contacts from Salesforce and uploads them to the email tool. It's free, but the list starts going out of date straight away.
+- **An app from another company:** A third party has built the link between the two. It has its own price and its own support desk.
+- **A built-in connection:** The email tool connects to Salesforce directly. This is the simplest to live with, and both tools here that offer it keep it for their highest published plan.
 
-You can do it with Salesforce's own Marketing Cloud, or with a separate email tool that connects. There are three kinds of connection, and vendors call all three an integration:
+### Do you need the connection?
 
-- **A file.** Somebody exports contacts and uploads them. Free, and out of date by lunch.
-- **An app in the middle.** Another company built the bridge. It comes with its own price and its own support desk.
-- **Built in.** The email tool talks to Salesforce itself. It's the simplest to live with, and in both tools here that have it, it's on the most expensive plan they publish.
+If your sales team never looks at what marketing sends, a monthly export might be enough. It's a dull job, but it only takes about an hour.
 
-## Do You Need the Connection?
+A proper connection starts to pay off when reps ask leads for information they've already given, when sales and marketing email the same person without knowing it, or when deals take months and a rep would call someone who had just downloaded a spec sheet.
 
-If your reps never look at what marketing sends, and nobody's asked for it, a monthly export might be enough. It's dull work, but it's one hour.
+Whichever tool you choose, clean up Salesforce first. A connection can bring across every old lead you have, and some of these tools charge for each contact.
 
-It starts to matter when:
+## What to look for
 
-- **Reps ask people things they've already told you.** Those people notice.
-- **Two teams email the same person.** She left your newsletter on Monday. On Tuesday she's in a sales sequence.
-- **You're selling something slow and expensive.** When a deal takes four months, knowing she downloaded the spec sheet last night is worth a phone call.
+- **Which way does the data go?** Contacts should reach the email tool, and activity should come back to Salesforce. Ask about unsubscribes in both directions.
+- **How often does it sync?** Every few minutes matters if reps call new leads the same day. For a monthly newsletter, once a night is fine.
+- **Which plan includes it?** The price on the homepage rarely covers the Salesforce connection.
+- **Who supports it?** With a separate app, find out who you'd contact when something stops syncing.
+- **Who needs a login?** If your reps want to see campaigns for themselves, check the user limit.
 
-Clean up Salesforce first, whatever you choose. If there are 3,000 dead leads in it, the connection can bring them all across, and some of these tools charge you for each one.
+## The 5 best email marketing tools for Salesforce
 
-## The 5 Best Email Marketing Tools for Salesforce
+The monthly cost is for a company with two marketers, six sales reps and 9,000 contacts:
 
-### Quick match
+| Tool | Best for | The connection | Monthly cost | Room for eight people? |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) Scale | Form answers and emails on the lead | Built in, every 5 minutes | $499, or $399 billed yearly | Yes |
+| [ActiveCampaign](#2-activecampaign) Enterprise | Detailed follow-ups | Built in | $589, billed yearly | No, 5 users |
+| [Mailchimp](#3-mailchimp) Standard | Teams already using it | App by Beaufort 12 | $135, plus the app | No, 5 seats |
+| [Campaign Monitor](#4-campaign-monitor) Essentials | Reps who want to look for themselves | App by Beaufort 12 | $207 with the app | Yes |
+| [Marketing Cloud](#5-salesforce-marketing-cloud) | Large marketing teams | Salesforce's own | Ask | Ask |
 
-| Your team | Start with |
-|---|---|
-| Small, and wants forms, emails and Salesforce to agree | [Claritia](#1-claritia) |
-| Up to about 5,000 contacts, or very detailed follow-ups | [ActiveCampaign](#2-activecampaign) |
-| Already on Mailchimp and happy there | [Mailchimp](#3-mailchimp) |
-| Every rep wants a login | [Campaign Monitor](#4-campaign-monitor) |
-| Large, with a Salesforce admin down the hall | [Marketing Cloud](#5-salesforce-marketing-cloud) |
-
-We'll use one company to compare prices. It sells bread ovens to bakeries, which isn't something a baker buys on impulse. There are two marketers, six reps and 9,000 contacts in Salesforce.
+We read the prices on December 22, 2026, and the price of Campaign Monitor's app on December 26. Salesforce's own pages wouldn't open for us, so there's no price for Marketing Cloud.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams that want form answers and emails on the Salesforce record
+- **Best for:** small teams that want form answers and emails on the Salesforce record
+- **Pricing:** Scale plan, $499/month or $399 billed yearly
+- **What stands out:** a two-way sync every five minutes, with no limit on contacts or logins
 
-[Claritia](/integrations/salesforce) is an AI marketing platform for email, social posts and forms, and it's our own product. You describe a campaign, it drafts the pieces, and you approve each one before it goes out.
+[Claritia](/integrations/salesforce) is an AI marketing platform for email, social posts and forms. You describe a campaign, it drafts the emails, posts and form, and you approve each one before it goes out.
 
-Leads, contacts and accounts come in from Salesforce every five minutes, so marketing writes to the people who are in there today. When somebody fills in a form, Claritia creates the lead with every answer in its field. If that email address is already in Salesforce, the answers go to the record you have, and nobody ends up in there twice. It leaves lead owners and statuses alone, so a form can't take a lead away from the rep who's working on it.
+With Salesforce connected, leads, contacts and accounts come in every five minutes, so you're always writing to a current list. When someone fills in a form, Claritia creates a lead and puts each answer in its own field. If the email address is already in Salesforce, the answers are added to the existing record, which helps you avoid duplicates. It doesn't change lead owners or statuses, so a form can't take a lead away from the rep who's working on it. Each form can also add people to a Salesforce campaign, so a webinar or a trade show appears in your usual reports.
 
-The catch is the plan. Salesforce is on Scale, at $499 a month, and it isn't part of the free trial. For 900 contacts and a newsletter, that's silly money. There's also something our integration page doesn't list among the things it logs, which is clicks. If your reps need to know who clicked the price list, add a step that posts it to Slack.
+A rep who opens the lead sees the form answers and the emails that were sent, logged as finished tasks. Clicks aren't on the list of things the integration page says it logs. If your reps want to know who clicked the price list, you could add a workflow step that posts it to Slack.
 
-**What the rep sees:** the form answers and the emails that were sent, as finished tasks on the lead
+The main drawback is the plan. The Salesforce connection is only on Scale, and it isn't included in the free trial, so you'd need to see it in a demo.
 
-**Pros:**
-- Two-way, every five minutes
-- Matches people by email address, so fewer duplicates
-- Forms can add people to a Salesforce campaign
-- No limit on contacts or logins
+#### Claritia pros and cons
 
-**Cons:**
-- Only on the $499 plan
-- No lead scoring
-- You can't try the Salesforce part in the free trial
+It makes the most sense if you collect leads through forms, have around 10,000 contacts or more, and want the sales team to see what each person asked for.
 
-**[Pricing](/pricing):**
-- Scale: $499/month, or $399 billed yearly, 200,000 emails
+For a simple newsletter it's hard to justify. Emailing 9,000 people once a week would cost $104 a month on the Growth plan with extra emails, so you'd be paying $395 more for Scale mostly to get the sync. Campaign Monitor would do that job for less.
+
+**Where Claritia shines:**
+- **Form answers reach the rep**: Every reply lands in a Salesforce field, so nobody has to ask the lead the same questions again.
+- **The price doesn't follow your list**: You can sync 5,000 or 50,000 contacts for the same amount, while ActiveCampaign's price rises at each step.
+- **The whole team can log in**: Eight people cost the same as two, and reps can look at a campaign without asking marketing.
+
+**What could be improved:**
+- **It needs the $499 plan**: A company with 900 contacts would be overpaying by a long way.
+- **There's no lead scoring**: Claritia won't rank leads for your reps.
+- **You can't test the sync in the trial**: Ask for a demo with your own fields, including how unsubscribes are handled, since the page doesn't explain that.
+
+#### Claritia pricing
+
+Only the last of these [plans](/pricing) connects to Salesforce:
+
+- **Free, Growth and Pro**: $0, $59 and $199 a month. You can build forms and emails on them, but without Salesforce.
+- **Scale**: $499 a month, or $399 when billed yearly. 200,000 emails, 20,000 AI credits, 50 social accounts and the Salesforce sync.
 
 ### 2. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** follow-ups with a lot of ifs in them
+- **Best for:** teams with a short list and detailed follow-ups
+- **Pricing:** Enterprise from $145/month for 1,000 contacts, billed yearly
+- **What stands out:** the most detailed automation of the five
 
-[ActiveCampaign](https://www.activecampaign.com/pricing) is an email marketing and automation tool. A sequence can wait four days, look at whether the baker clicked the oven or the mixer, and send something different in each case. It goes deeper than Claritia here, and if your follow-up really has that many branches, that settles it.
+[ActiveCampaign](https://www.activecampaign.com/pricing) is an email marketing and automation tool. You can build a series that waits four days, checks which product someone clicked, and sends a different email in each case. If you sell something complicated and your follow-ups depend on what people do, it goes further than Claritia or Campaign Monitor.
 
-Salesforce is on the Enterprise plan, as one of its "premium CRM integrations". Enterprise sounds expensive and isn't, as long as your list is short: $145 a month for 1,000 contacts. It climbs with every new name, though. At 10,000 you're paying $589.
+Salesforce is listed on the Enterprise plan as one of its "premium CRM integrations." The name makes it sound out of reach for a small company, but it isn't if your list is short. With 1,000 contacts you'd pay $145 a month, the lowest price here for a built-in connection.
 
-**What the rep sees:** the page doesn't say what's synced or how often. You get 14 days to find out, so use them.
+That changes as you add people. At 5,000 contacts it's $375, and at 10,000 it's $589. Since leads tend to pile up in Salesforce, think about how many you'd really need to bring across.
 
-**Pros:**
-- The deepest automation on this list
-- Cheapest built-in connection for a short list
-- Single sign-on included
+The pricing page doesn't say what's synced or how often, so we can't tell you exactly what a rep would see. You get a 14-day trial, and that's the first thing to check.
 
-**Cons:**
-- Only on the top plan
-- Five users, with no price for a sixth
-- The price follows your list
+#### ActiveCampaign pros and cons
 
-**Pricing (Enterprise, billed yearly):**
-- 1,000 contacts: $145/month
-- 5,000 contacts: $375/month
-- 10,000 contacts: $589/month
+With up to about 5,000 contacts, it's cheaper than Claritia, and its automations are better. A small sales team with a careful follow-up process should try it first.
+
+With a longer list or more than five people, the numbers turn against it. Campaign Monitor lets everyone in and costs about a third as much at 10,000 contacts.
+
+**Where ActiveCampaign shines:**
+- **Follow-ups can be very specific**: A lead who clicked one product can get a different series from someone who looked at another.
+- **It's affordable for a small list**: A company with 1,000 contacts gets a built-in Salesforce connection for $1,740 a year.
+- **Security features are included**: Enterprise comes with single sign-on, which your IT team may ask for.
+
+**What could be improved:**
+- **Only five users**: The page doesn't give a price for a sixth.
+- **The sync isn't described**: You'll have to find out for yourself which fields and activities it covers.
+- **Growth is expensive**: Going from 1,000 to 10,000 contacts makes the bill four times higher.
+
+#### ActiveCampaign pricing
+
+You need Enterprise for Salesforce. Billed yearly, it costs:
+
+- **1,000 contacts**: $145/month.
+- **5,000 contacts**: $375/month.
+- **10,000 contacts**: $589/month.
+- **25,000 contacts**: $879/month.
 
 ### 3. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** teams that don't want to learn another tool
+- **Best for:** companies that already send with Mailchimp and want to stay
+- **Pricing:** Standard $135/month for 10,000 contacts, plus the Salesforce app
+- **What stands out:** you keep your current templates, lists and habits
 
-[Mailchimp](https://mailchimp.com/) is the email tool you may well have already. If the list, the templates and the habits are in there, joining it to Salesforce is a lot less upheaval than moving out.
+[Mailchimp](https://mailchimp.com/) is a widely used email marketing tool with templates, automated flows, forms and more than 300 integrations. If your team already uses it every week, connecting it to Salesforce will cause much less disruption than moving to something new.
 
-New connections go through an app from a company called Beaufort 12. When it breaks, you write to them and not to Mailchimp. It has its own price as well, and Mailchimp's help page doesn't mention what that is.
+New connections go through an app made by a company called Beaufort 12. In practice that means a second supplier. When the sync has a problem, you contact them and not Mailchimp, and they charge separately. Mailchimp's help page doesn't mention the price, so get a quote before you compare totals.
 
-Be careful on day one. Mailchimp charges for everyone it stores, people who've unsubscribed included. An old Salesforce account can have thousands of names in it that you'd never write to, and if you bring them all in, you'll pay for them all. Filter first.
+What your reps see also depends on the app. Ask Beaufort 12 to show you a lead record with real activity on it.
 
-**What the rep sees:** that depends on the app, so ask Beaufort 12 to show you a record
+Think carefully about which contacts you bring over. Mailchimp charges for everyone it stores, including people who've unsubscribed, until you archive them. An old Salesforce account may hold thousands of names you'd never email, so set up a filter before the first sync. Our guide to the [Mailchimp and Salesforce integration](/blog/mailchimp-salesforce-integration) covers the settings to agree on with your sales team.
 
-**Pros:**
-- Nothing new to learn if you're already there
-- 300+ integrations
-- $135 a month for 10,000 contacts
+#### Mailchimp pros and cons
 
-**Cons:**
-- The Salesforce app is someone else's, at someone else's price
-- Unsubscribed people count
-- Five seats on Standard
+Staying with Mailchimp is reasonable if you're happy with it and your reps only need basic information about campaigns.
 
-**[Pricing](https://mailchimp.com/pricing/marketing/) (10,000 contacts, before the app):**
-- Essentials: $110/month
-- Standard: $135/month
-- Premium: $350/month
+If you're choosing from scratch, look at Campaign Monitor as well. It uses an app from the same company, but the price of that app is public and every rep can have a login.
 
-There are a few settings to agree on with sales before you switch it on. We wrote them down in our guide to the [Mailchimp and Salesforce integration](/blog/mailchimp-salesforce-integration).
+**Where Mailchimp shines:**
+- **There's little to relearn**: Your marketers keep working as they do now, and only the connection is new.
+- **It costs less than the built-in options at this size**: 10,000 contacts are $135 a month on Standard before the app.
+- **It works with a lot of other software**: Your webinar, survey or shop tool probably connects too.
+
+**What could be improved:**
+- **You depend on two companies**: That can slow things down when a problem falls between them.
+- **Old contacts cost money**: You need to filter what comes from Salesforce and archive people who leave.
+- **Five seats on Standard**: Six reps and two marketers wouldn't fit without moving to Premium.
+
+#### Mailchimp pricing
+
+For [10,000 contacts](https://mailchimp.com/pricing/marketing/), without the Salesforce app:
+
+- **Essentials**: $110/month, with three seats and flows of up to four steps.
+- **Standard**: $135/month, with five seats and up to 200 flows.
+- **Premium**: $350/month, with unlimited seats and phone support.
 
 ### 4. Campaign Monitor
 
 [![Campaign Monitor's homepage](/assets/blog/tools/campaign-monitor.webp)](https://www.campaignmonitor.com/)
 
-**Best for:** companies where the reps want to look for themselves
+- **Best for:** companies that send a newsletter and want reps to see who's interested
+- **Pricing:** Essentials $182/month for 10,000 contacts, plus an app from $25/month
+- **What stands out:** unlimited users, and opens and clicks shown in Salesforce
 
-[Campaign Monitor](https://www.campaignmonitor.com/pricing/) is an email tool with a drag-and-drop editor and unlimited users on every plan. With most tools, marketing has the logins and six reps have to ask. Here everybody can have one.
+[Campaign Monitor](https://www.campaignmonitor.com/pricing/) is an email marketing tool with a drag-and-drop editor and automated emails. It has unlimited users on every plan, so all your reps can log in and see a campaign for themselves.
 
-Its Salesforce connection is a separate app too, and it's Beaufort 12 again. This time the price is public: [from $25 a month](https://www.beaufort12.com/campaignmonitor/pricing) for up to 10,000 subscribers, read on December 26, 2026. Campaign Monitor's own pricing page doesn't bring it up, so put it in the budget yourself.
+Its Salesforce connection is a separate app by Beaufort 12, the same company that makes Mailchimp's. Here the price is public: [from $25 a month](https://www.beaufort12.com/campaignmonitor/pricing) for up to 10,000 active subscribers. Campaign Monitor's own pricing page doesn't mention it, so remember to add it to your budget.
 
-Ask both companies who you call when it stops working. You want to hear one name.
+A rep sees opens and clicks on the lead or contact in Salesforce. For many sales teams that's the information they want most, because it tells them who's reading and which link caught their attention.
 
-**What the rep sees:** opens and clicks, on the lead or contact
+As with Mailchimp, there are two companies involved. Before you buy, ask each of them who's responsible if activity stops appearing in Salesforce.
 
-**Pros:**
-- Unlimited users
-- Unlimited emails from Essentials
-- 30-day trial with 500 contacts
+#### Campaign Monitor pros and cons
 
-**Cons:**
-- The app is extra and comes from another company
-- Lite stops at five emails per contact each month
-- Phone support only on Premier
+For a regular newsletter with visible results for sales, this is the best value here. The whole team is covered for $207 a month at 10,000 contacts.
 
-**Pricing (10,000 contacts):**
-- Lite: $117/month
-- Essentials: $182/month
-- Premier: $300/month
-- Salesforce app: from $25/month
+It's not the tool for complicated follow-ups that branch many times, where ActiveCampaign is stronger. And if you mostly need form answers in Salesforce, Claritia handles that directly.
+
+**Where Campaign Monitor shines:**
+- **Reps can help themselves**: They don't need to ask marketing what was sent or who opened it.
+- **You can send freely from Essentials**: Emails are unlimited, so an extra product announcement doesn't cost more.
+- **You get a month to try it**: The trial runs for 30 days with 500 contacts and 500 emails.
+
+**What could be improved:**
+- **The app is an extra purchase**: You'd manage a second bill and a second support contact.
+- **Lite has a sending limit**: It allows five emails per contact each month.
+- **Phone support is only on Premier**: That's $300 a month at this list size.
+
+#### Campaign Monitor pricing
+
+These are the monthly prices for 10,000 contacts. Yearly billing takes off 10%:
+
+- **Lite**: $117. Up to 50,000 emails a month.
+- **Essentials**: $182. Unlimited emails and priority support.
+- **Premier**: $300. Phone support and send time optimization.
+- **Salesforce app**: from $25, paid to Beaufort 12.
 
 ### 5. Salesforce Marketing Cloud
 
-**Best for:** big marketing teams with their own Salesforce admin
+- **Best for:** large marketing teams with a Salesforce admin
+- **Pricing:** contact sales
+- **What stands out:** it comes from the same company as your CRM
 
-[Marketing Cloud](https://www.salesforce.com/) is Salesforce's own family of marketing products. One company, one contract, and when the connection fails there's no arguing about whose fault it is.
+[Marketing Cloud](https://www.salesforce.com/) is Salesforce's own family of marketing products. The appeal is easy to understand: you have one supplier, one contract and one support team, and nobody can blame the other company when a connection fails.
 
-That's about as much as we can tell you first-hand, since the pages didn't load. Ask for a written quote, and make sure it covers the setup, the training and the person who'll look after it on a normal Wednesday. The license is the easy number to get. The person is the one people forget, and a team of two can lose whole weeks to a system that was built for a team of twenty.
+We couldn't open its pages, so we can't confirm which features are in which product or what they cost. If you're interested, ask for a demo that uses some of your own records, and have them show you exactly what a rep would see on a lead.
 
-**What the rep sees:** ask for a demo with your own records
+Ask for a written quote that includes setup and training as well as the license. You should also plan for the person who'll run it. A two-person marketing team can lose weeks to a system that's designed for a much bigger department.
 
-**Pros:**
-- Made by the people who make your CRM
-- One support desk
+#### Marketing Cloud pros and cons
 
-**Cons:**
-- We couldn't confirm a price or a feature list
-- Needs somebody to run it
+It's worth a conversation if you have a large team, a Salesforce admin, and a company policy that favors keeping everything with one supplier.
 
-**Pricing:**
-- Contact sales
+A small team that mainly wants to send emails and see the results in Salesforce will get there faster with any of the other four.
 
-## Email Marketing Tools for Salesforce Compared
+**Where Marketing Cloud shines:**
+- **There's one company to call**: You won't be passed between a CRM vendor, an email vendor and an app maker.
+- **It's part of the same product family**: Your Salesforce contact can arrange a demo alongside the CRM you already use.
+- **It may be easier to approve**: If your company already has a contract with Salesforce, there's no new supplier to check.
 
-The oven company, in every row: 9,000 contacts and eight people.
+**What could be improved:**
+- **You need a sales call to get a price**: That makes it hard to compare with the others early on.
+- **It needs someone to look after it**: Include that person's time in the cost.
 
-| Tool | The connection | Monthly bill | Room for all eight? |
-|---|---|---|---|
-| Mailchimp Standard | App by Beaufort 12 | $135, plus the app | No, 5 seats |
-| Campaign Monitor Essentials | App by Beaufort 12 | $207 with the app | Yes |
-| Claritia Scale | Built in, every 5 minutes | $499, or $399 billed yearly | Yes |
-| ActiveCampaign Enterprise | Built in | $589, billed yearly | No, 5 users |
-| Marketing Cloud | Salesforce's own | Ask | Ask |
+#### Marketing Cloud pricing
 
-If the marketers send a newsletter and the reps like to see who opened it, Campaign Monitor does that for $207, and we'd have a hard time talking you out of it.
+We don't have a confirmed price. Ask Salesforce for a quote that covers:
 
-We cost more than twice as much. Very little of that is for the emails. Writing to 9,000 people four times a month is 36,000 emails, and on our Growth plan with three extra packs that would be $104. So the Salesforce sync costs you another $395 a month. If one more oven a year gets sold because a rep rang at the right moment, fine. If you sell flour by the bag, no.
+- **The license**, for your number of contacts and users.
+- **Setup and training**, including moving your current templates and lists.
+- **Ongoing support**, and what happens to the price when your list grows.
 
-Between the two built-in ones, it comes down to the length of your list. ActiveCampaign goes up as you grow, and Claritia doesn't:
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a spec sheet form and the email that delivers it, then [book a demo](/#demo) to see it working with Salesforce.
+
+## How the price changes with your list
+
+The two tools with a built-in connection charge in opposite ways. ActiveCampaign costs more as your list grows, and Claritia stays the same as long as you send fewer than 200,000 emails a month:
 
 :::chart
 title: Monthly cost with Salesforce connected, billed yearly
@@ -218,71 +265,71 @@ series: ActiveCampaign Enterprise | Claritia Scale
 25,000 contacts: 879 | 399
 :::
 
-## Ask Sales What They Want to See
+At 5,000 contacts ActiveCampaign is $24 a month cheaper. By 10,000, Claritia costs $190 less.
 
-Do this before any demo. Marketers tend to assume reps want everything. Most reps have forty calls to make and would like to be told about three people.
+## Which Salesforce email tool should you choose?
 
-Sit down with one of them and go through it line by line. The oven company's answers looked like this:
+- You want form answers and emails on every lead, with a long contact list: **Claritia**
+- You want detailed follow-ups for up to about 5,000 contacts: **ActiveCampaign**
+- You want to keep using the email tool your team already knows: **Mailchimp**
+- You want a newsletter, with opens and clicks visible to every rep: **Campaign Monitor**
+- You want everything from Salesforce and have an admin to run it: **Marketing Cloud**
 
-| What happened | Does sales want it? | By when? |
+## Ask your sales team what they want to see
+
+It's worth doing this before any demo. Marketers often assume that reps want every detail, while most reps would rather hear about the three people worth calling today.
+
+Sit down with one of them and go through a list like this. The answers here are an example:
+
+| What happened | Does sales want it? | How soon? |
 |---|---|---|
 | Asked for a quote | Yes | Right away |
 | Downloaded the spec sheet | Yes | Same day |
 | Clicked the price list | Yes | Same day |
-| Opened the newsletter | "Not really" | Never |
+| Opened the newsletter | Not really | Never |
 | Unsubscribed | Yes, always | Before anyone writes again |
 | Rep marked the lead as a customer | Marketing wants it | Before the next campaign |
 
-The right-hand column is your shopping list. If it's full of "right away", you need a sync that runs all day. If it mostly says "whenever", take the cheaper app.
+If the last column mostly says "right away," you need a sync that runs all day. If the team is happy to wait, a cheaper app will do. Pay attention to the bottom row too, because nobody wants a sales email for something they bought last week.
 
-Don't miss the bottom row, because it runs the other way. A baker who bought the oven last week shouldn't get an email about why he should buy the oven.
+## Test the connection with five leads
 
-## Test It With Five Leads
+A product page can tell you that two systems connect, but not how they handle a duplicate or a changed owner. Set aside an hour during the trial, use five spare email addresses, and check these:
 
-A product page will tell you that two systems are connected. It won't tell you what happens when a lead's in there twice. We haven't run these tests on all five tools, so do it yourself during the trial. You need five spare email addresses, about an hour, and one night of waiting.
+1. **A new lead.** Create one in Salesforce and time how long it takes to reach the email tool.
+2. **An existing lead.** Fill in your website form with an address that Salesforce already has. There should still be one record.
+3. **An unsubscribe.** Opt out in the email tool and check Salesforce. Then try it the other way round with a different address.
+4. **A new owner.** Give the lead to another rep in Salesforce, then change the company name in the email tool. The new rep should still own the lead.
+5. **A click.** Send an email, click the link, and see when it appears on the record.
 
-1. **A new lead.** Create it in Salesforce and time how long it takes to arrive.
-2. **An old lead.** Fill in your website form with an address Salesforce already has. There should still be one record.
-3. **An unsubscribe.** Opt out in the email tool and look in Salesforce. Then do it the other way around with a different address.
-4. **A new owner.** Give the lead to another rep in Salesforce, then change the company name in the email tool. The new rep should still own it.
-5. **A click.** Send an email, click the link, and see when it turns up.
+The fourth test is the one people don't think of. Some tools send back the whole record when only one field has changed, and that can return a lead to its previous owner without anybody noticing.
 
-Number four catches people out. Some tools write back the whole record when you only touched one field. Marketing fixes a typo, and the lead quietly goes back to the rep who had it before.
+A click that shows up the next morning may be fine, so ask sales. An unsubscribe that never arrives isn't fine. If that happens, choose a different tool, because part of your company will keep writing to someone who asked you to stop.
 
-If the click takes until the next morning, ask sales whether they mind. They might not. If the unsubscribe doesn't arrive, stop there and pick a different tool, however good the rest was. Somebody asked you to leave them alone, and half your company doesn't know.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see how it drafts emails and forms. The trial lasts 14 days and doesn't need a card, but the Salesforce sync isn't part of it.
 
-That goes for us too. Our integration page doesn't explain how unsubscribes travel, so make us show you in a demo.
-
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a spec sheet form and the email that delivers it, then [book a demo](/#demo) to see it with Salesforce.
-
-## Conclusion
-
-A short list and complicated follow-ups: ActiveCampaign. A newsletter and curious reps: Campaign Monitor. Happy on Mailchimp: stay, and get a price for the app. At 5,000 contacts ActiveCampaign is still $24 a month cheaper. By 10,000, with forms and emails you want on the record, Claritia works out cheaper than ActiveCampaign if you pay yearly.
-
-And have that conversation with sales first. It's half an hour, and it might save you $499 a month.
-
-## FAQ
+## FAQs
 
 ### Which email marketing platform works best with Salesforce?
 
-For a small team with around 10,000 contacts or more, we'd say Claritia, and we make it. ActiveCampaign is cheaper up to about 5,000. For a simple newsletter, Campaign Monitor with its app is hard to beat.
+It depends on your list and what your reps need. Campaign Monitor with its app is the best value for a newsletter, ActiveCampaign is cheaper for up to about 5,000 contacts, and Claritia works out better around 10,000 if you want form answers on the record.
 
 ### Do I need Marketing Cloud to send marketing emails from Salesforce?
 
-No. The other four tools here send the emails themselves and connect to your CRM. Your Salesforce plan may also have some basic sending in it, so ask your admin.
+No. The other four tools send the emails themselves and connect to your CRM. Your Salesforce plan may also include some basic sending, so ask your admin.
 
 ### Do I need Marketing Cloud for receipts and password resets?
 
-Usually not. If the message starts in your website or app, an email API does it. [Claritia has one](/platform/email), and Campaign Monitor lists transactional email from Lite.
+Usually not. If the message is triggered by your website or app, an email API can send it. [Claritia has one](/platform/email), and Campaign Monitor lists transactional email from its Lite plan.
 
 ### Can I connect an email tool to Salesforce with Zapier?
 
-Possibly. Check that both of your tools are supported first. [Zapier's](https://zapier.com/pricing) Professional plan starts at $19.99 a month, billed yearly, for 750 tasks. Every new or changed contact can use one up, so a big import will eat through them.
+Possibly, if Zapier supports both tools. [Zapier's](https://zapier.com/pricing) Professional plan starts at $19.99 a month, billed yearly, for 750 tasks. Each new or updated contact can use a task, so a large import would run through them quickly.
 
 ### Does Klaviyo work with Salesforce?
 
-Its site lists Salesforce Commerce Cloud, which is the online store product. The CRM is something else. Ask Klaviyo before you count on it.
+Klaviyo's site lists Salesforce Commerce Cloud, which is the online store product and not the CRM. Ask Klaviyo directly before you rely on it.
 
 ### Will this slow Salesforce down?
 
-Connected apps share a daily limit on requests. A small team rarely gets near it. Claritia pauses when you're close, and you should ask the others what they do.
+It's unlikely for a small team. Connected apps share a daily limit on requests, and Claritia pauses when you're close to it. Ask the other vendors how theirs behaves.

@@ -6,17 +6,17 @@ kind: form
 date: 2027-05-07
 ---
 
-Your website got a makeover last year. New photos, new font, a color somebody argued about for three weeks. Then you scroll down to the contact form, and it's still wearing what it had on in 2012.
+Plenty of organizations made their first online form with Wufoo, and many of those forms are still working. They collect the names and send the email. The trouble is that the website around them has been redesigned since, and now the form looks like it belongs to somebody else.
 
-A lot of organizations made their first online form with Wufoo, and most of those forms still do their job. They collect names. They send an email. It's hard to be angry at them. They've just started to look like they belong to a different company.
+If that's why you're here, it's worth asking whether the tool is really to blame. Quite often the form looks old because it asks too many questions, and you can fix that in Wufoo this afternoon.
 
-Before you go shopping, though, it's worth asking what's making the form look old, because very often it isn't Wufoo. It's the fourteen boxes. So we'll start with that, and it might save you the whole trip. After that there are 7 alternatives, compared by how they look and by what a full year costs, from each company's own page on December 22, 2026, and ours on December 29. Claritia is the first one and it's ours. Its party trick is that it copies the look of your website by itself.
+This guide starts with that quick fix. Then it compares seven alternatives by how their forms look, how many people can use them and what they cost for a full year. At the end there's a list of reasons to stay with Wufoo, because for some teams it's still good value.
 
-## Why Your Form Looks Old
+## Why does your form look old?
 
-Forms grow. Someone needed the home phone number once, in the spring of some year, and it's been on there ever since. Nobody ever takes a question out.
+Forms tend to grow. Somebody needed a home phone number once, and the question has been there ever since. Few people ever take one out.
 
-Say you run a beekeeping association. Here's the membership form as it is, and as it could be:
+Here's an example from a beekeeping club. On the left is a typical membership form, and on the right is a shorter version:
 
 | Now, all on one page | Four small steps |
 |---|---|
@@ -26,7 +26,7 @@ Say you run a beekeeping association. Here's the membership form as it is, and a
 | Home phone, mobile, email | **4.** Which Saturday would you like to visit? |
 | Beekeeping experience, comments | Address and date of birth, when they join |
 
-Fourteen boxes became six. The association does need an address from its members, but this person isn't a member yet. They're somebody who watched a documentary last night and wants to stand near a hive.
+Fourteen boxes have become six. The club will need an address when someone joins, but it doesn't need one from a person who only wants to come and look.
 
 :::form
 title: Come and meet the bees
@@ -35,294 +35,380 @@ Do you have bees already? | *Not yet* / Yes, a few hives / Yes, and they're winn
 button: Next
 :::
 
-It also starts with something fun to answer, where the old one starts with "Title". By the time it asks for a phone number, they've already tapped twice and they're in.
+The shorter form also opens with an easy question, so people have already started by the time you ask for a phone number.
 
-And change the last screen. "Your form has been submitted" is what a machine says to another machine. "See you on Saturday. Wear light colors, no perfume" takes a minute to write, and it's one less email to answer.
+Change the last screen while you're there. "Your form has been submitted" doesn't help anyone. "See you on Saturday. Please wear light colors and no perfume" tells people what they need to know and saves you an email.
 
-## Can You Fix It in Wufoo?
-
-Quite possibly. [Wufoo](https://www.wufoo.com/pricing/) has a theme designer and more than 400 templates, you can use your own branding from the Starter plan, and if somebody on your team knows CSS, you can change nearly everything.
+## Can you fix it in Wufoo?
 
 [![Wufoo's homepage](/assets/blog/tools/wufoo.webp)](https://www.wufoo.com/)
 
-So take out half the questions, pick a new theme, rewrite the last screen, and look at it on your phone. If you like it, close this tab. You've saved yourself a couple of hundred dollars and a weekend.
+Probably. [Wufoo](https://www.wufoo.com/pricing/) has a theme designer and more than 400 templates, and you can use your own branding from the Starter plan. If someone on your team knows CSS, they can change most of the design.
 
-Come back if one of these is also true:
+Remove half the questions, choose a new theme and look at the form on your phone. If you're happy with it, you've saved yourself the cost and effort of moving.
 
-- **You've got ten forms.** That's all Starter allows, and the next plan costs twice as much.
-- **Three people share one password.** Free and Starter are for one user, and everybody knows who changed the password last time.
-- **You reply to everyone by hand.** The form catches them, and then it's on you.
+A new tool makes more sense if you also have one of these problems:
 
-## What a Year Costs
+- **You've reached ten forms.** That's the limit on Starter, and the next plan costs about twice as much.
+- **Several people share one password.** Free and Starter are for one user.
+- **You answer everyone by hand.** Wufoo can send a confirmation email from Starter, but the rest of the conversation is up to you.
 
-Wufoo shows its prices by the year, so we did the same for everyone. The two in bold are what you might be paying now.
+## What to look for in a Wufoo alternative
 
-| Plan | A year | Forms | Answers | Users |
-|---|---|---|---|---|
-| Fillout Starter | $180 | Unlimited | 2,000 a month | Unlimited |
-| **Wufoo Starter** | **$195** | **10** | **1,000** | **1** |
-| Cognito Forms Pro | $228 | Unlimited | 2,000 a month | 1 |
-| Tally Pro | $288 | Unlimited | Fair use | Unlimited |
-| Typeform Basic | $336 | Unlimited | 100 a month | 1 |
-| **Wufoo Professional** | **$399** | **Unlimited** | **5,000** | **5** |
-| Jotform Bronze | $408 | 25 | 1,000 a month | 1 |
-| Fillout Pro | $480 | Unlimited | 5,000 a month | Unlimited |
-| Claritia Growth | $564 | Unlimited | 2,500 a month | Unlimited |
-| Paperform Pro | $588 | Unlimited | Fair use | Unlimited |
+- **How much design work does it need?** Some tools copy your website's style, some only do one plain look, and others expect you to choose a template and adjust it.
+- **How many answers are included?** Wufoo Starter has 1,000 entries. One alternative here has only 100 a month on its first paid plan.
+- **Whose name is on the form?** Several plans that cost less than Wufoo still show the maker's badge.
+- **How do your customers pay?** Wufoo works with some less common payment services, so make sure the new tool supports yours.
 
-Wufoo comes out of this better than we expected. Only one paid plan here is cheaper than Starter.
+## The 7 best Wufoo alternatives in 2027
 
-There's one thing we couldn't work out. The page says 1,000 entries and 5,000 entries, and it doesn't say if that's every month. Look in your own account. It changes how good a deal you have.
+Wufoo lists its prices by the year, so all of these are yearly costs. The Wufoo plans are in bold:
 
-## The 7 Best Wufoo Alternatives in 2027
+| Plan | Best for | A year | Forms | Answers | Users |
+|---|---|---|---|---|---|
+| [Fillout Starter](#4-fillout) | Shared logins | $180 | Unlimited | 2,000 a month | Unlimited |
+| **Wufoo Starter** | **Comparison** | **$195** | **10** | **1,000** | **1** |
+| [Cognito Forms Pro](#7-cognito-forms) | Payments and process | $228 | Unlimited | 2,000 a month | 1 |
+| [Tally Pro](#5-tally) | Free or cheap forms | $288 | Unlimited | Fair use | Unlimited |
+| [Typeform Basic](#2-typeform) | Striking design | $336 | Unlimited | 100 a month | 1 |
+| **Wufoo Professional** | **Comparison** | **$399** | **Unlimited** | **5,000** | **5** |
+| [Jotform Bronze](#6-jotform) | Templates | $408 | 25 | 1,000 a month | 1 |
+| Fillout Pro | No Fillout badge | $480 | Unlimited | 5,000 a month | Unlimited |
+| [Claritia Growth](#1-claritia) | Matching your website | $564 | Unlimited | 2,500 a month | Unlimited |
+| [Paperform Pro](#3-paperform) | Photos and text | $588 | Unlimited | Fair use | Unlimited |
 
-### Quick match
+Wufoo holds up well, since only one paid plan here is cheaper than Starter. The one thing its page doesn't make clear is whether the 1,000 and 5,000 entries are per month, so check your own account.
 
-| What bothers you about the old one | Start with |
-|---|---|
-| It doesn't match our website | [Claritia](#1-claritia) |
-| It's boring | [Typeform](#2-typeform) |
-| We need photos and a story around it | [Paperform](#3-paperform) |
-| We all share one login | [Fillout](#4-fillout) |
-| We pay for it | [Tally](#5-tally) |
-| Nothing, we just want more of the same | [Jotform](#6-jotform) |
-| Somebody has to approve things first | [Cognito Forms](#7-cognito-forms) |
+Prices are from each company's pricing page, read on December 22, 2026, and on December 29 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** getting the form to look like it belongs on your site, without finding the color codes
+- **Best for:** getting a form to match your website without design work
+- **Pricing:** Free plan with a badge; Growth $564 a year
+- **What stands out:** it copies the look of your site when you give it the web address
 
-[Claritia](/platform/forms) is a marketing platform for small teams with forms and email built in, and it's our own product. You give it your web address, and it looks at your site the way a designer would. It picks up the colors, the font, the shape of the buttons, even how round the corners of the boxes are. Then it makes the form out of those. If you'd like something else, there are 108 styles, and one of the options is one question at a time.
+[Claritia](/platform/forms) is an AI marketing platform that covers forms, landing pages, email and social posts. When you add your website, it picks up the colors, font and tone, along with details like the shape of your buttons, and uses them in the form it builds.
 
-The other half is what happens after. When somebody asks to visit the beekeepers, they get a welcome straight away, directions a few days before, and a note from the person who'll be meeting them. The association reads those emails once and says yes, and that's the last time anybody types out how to find the gate.
+If you'd like a different look, there are 108 styles to choose from, and one of the layouts shows one question at a time. You can also move and edit every question by hand.
 
-There's no button to bring your Wufoo forms over. You'd tell Claritia what the old form asks, and it drafts a new one. After the last section, you may not want an exact copy anyway.
+It handles more of the conversation than Wufoo does. When someone asks to visit, they can get a welcome email immediately, directions a few days before, and a reminder the day before that. You read and approve those emails once, and then each new visitor gets them automatically.
 
-**Pros:**
-- Picks up your website's look by itself
-- Welcome emails and reminders come with it
-- Stripe, PayPal and Square payments from Growth
+There's no import from Wufoo. You describe what the old form asks and Claritia drafts a new one, which is a good moment to leave some questions out.
 
-**Cons:**
-- No Wufoo import
-- More than you need for one contact form
-- The Free plan is small: 100 answers a month, for one person
+#### Claritia pros and cons
 
-**Pricing:**
-- Free: $0, with our badge on the form
-- Growth: $59/month, or $47 billed yearly
+Claritia is a strong choice if your form looks out of place and you're also slow to answer people. Both problems are solved in one account, and the whole team can use it on a paid plan.
 
-**A year costs:** $564
+For a single contact form, though, $564 a year is too much. Tally would do that for free, and Fillout's paid plan costs less than a third as much.
+
+**Where Claritia shines:**
+- **A matching form in a few minutes**: You don't need to find color codes or ask whoever built the website.
+- **Emails that carry on after the first reply**: Wufoo's confirmation is a single message, and here you can plan everything up to the visit itself.
+- **Payments from Growth**: Customers can pay through Stripe, PayPal or Square.
+
+**What could be improved:**
+- **No way to import Wufoo forms**: If you have dozens of long ones, rebuilding them will take a while.
+- **The first paid plan costs more than most**: It's nearly three times the price of Wufoo Starter.
+- **Little room on the Free plan**: You get 100 submissions a month for one person, with a badge on the form.
+
+#### Claritia pricing
+
+The [yearly cost of each plan](/pricing) looks like this:
+
+- **Free**: $0, with a badge on the form, 100 submissions and 500 emails a month.
+- **Growth**: $564 a year ($47/month), or $59 paid monthly. 2,500 submissions a month.
+- **Pro**: $1,908 a year ($159/month), or $199 paid monthly. 10,000 submissions a month.
+- **Scale**: $4,788 a year ($399/month), or $499 paid monthly. Unlimited submissions.
 
 ### 2. Typeform
 
 [![Typeform, home page](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-**Best for:** forms you want people to remember
+- **Best for:** forms that should make a good impression
+- **Pricing:** Basic $336 a year; Plus $672 a year without Typeform's name
+- **What stands out:** large type, full-screen images and one question at a time
 
-[Typeform](https://www.typeform.com/) is the online form builder that asks one thing at a time. You've filled one in, even if you didn't know what it was called. Big letters, big pictures, press Enter. If you put it next to a Wufoo form you'd struggle to believe they're for the same job.
+[Typeform](https://www.typeform.com/) is about as far from a classic Wufoo form as you can get. Each question fills the screen, you press Enter, and the next one appears. You've probably filled one in without knowing what it was called.
 
-You pay for that in answers. Wufoo Starter comes with 1,000 entries and Typeform's first paid plan has 100 a month. For an association with a few visitors a week, that's plenty. Put the link on a poster at the county fair and it's gone by lunch, and then your forms go private until next month unless you upgrade.
+It includes unlimited forms and conditional logic on every plan, so a long form can skip whatever doesn't apply. That helps with length as well as looks.
 
-**Pros:**
-- The best-looking forms here
-- Logic on every plan, even free
-- Unlimited forms
+What you give up is volume. Wufoo Starter has 1,000 entries, while Typeform Basic includes 100 responses a month. That's fine for a club that hears from a few people a week. If you put the link on a poster at a busy event, you could use it up in a day, and then your forms go private until next month or until you upgrade.
 
-**Cons:**
-- 100 answers a month on Basic
-- Typeform's name stays until Plus
-- One user on Basic
+#### Typeform pros and cons
 
-**[Pricing](https://www.typeform.com/pricing) (billed yearly):**
-- Free: 10 responses a month
-- Basic: $28/month, 100 responses
-- Plus: $56/month, 1,000 responses, 3 users
+If the look of the form is your main complaint and you don't get many answers, Typeform is the most noticeable improvement here.
 
-**A year costs:** $336, or $672 without Typeform's name on it
+For a high-volume form it gets expensive quickly. Fillout Starter gives you 20 times as many responses for about half the price of Basic.
+
+**Where Typeform shines:**
+- **Design that needs no work from you**: Even a basic form looks polished on a phone.
+- **Good for long forms**: Showing one question at a time hides how many there are.
+- **No limit on forms**: Wufoo Starter users who've run out of room won't have that problem again.
+
+**What could be improved:**
+- **Few answers for the money**: Going from 100 to 1,000 responses a month doubles the price.
+- **Its name stays on Basic**: To remove it, you need Plus.
+- **One user on the first plan**: Plus has three, so sharing the work costs extra too.
+
+#### Typeform pricing
+
+Per month on [yearly billing](https://www.typeform.com/pricing), you'd pay:
+
+- **Free**: nothing, for 10 responses a month.
+- **Basic**: $28, for 100 responses and one user.
+- **Plus**: $56, for 1,000 responses, three users and no branding.
+- **Business**: $91, for 10,000 responses and five users.
 
 ### 3. Paperform
 
 [![Paperform, home page](/assets/blog/tools/paperform.webp)](https://paperform.com/)
 
-**Best for:** when the form has some explaining to do
+- **Best for:** forms that need pictures and an introduction
+- **Pricing:** 30 submissions a month for free; Pro $588 a year
+- **What stands out:** you can use the form as the whole web page
 
-[Paperform](https://paperform.com/) is a form builder that lets you write and add photos between the questions. Most forms assume you already know what you're signing up for. This one can open with a picture of the apiary and a paragraph about what a first visit is like, and get around to your email address when you're ready.
+[Paperform](https://paperform.com/) is a form builder where you write and add photos between the questions. An event form can open with a picture of the place and a few sentences about the day, then ask for a name once people know what they're signing up for.
 
-That means the form can be the whole page, which is handy if you don't have a good one to put it on. It also comes in a one-question-at-a-time style, on any plan.
+That's useful if you don't have a good page to put the form on, because the form becomes the page. If you prefer the one-question style, Paperform has that as well, on any plan.
 
-**Pros:**
-- Looks like a page somebody designed
-- Unlimited users on every plan
-- Payments even on the free plan
+All plans include unlimited users and payments through Stripe, PayPal, Braintree and Square. The free plan is only big enough for a trial, and features such as your own logo and saved themes come with Pro.
 
-**Cons:**
-- The most expensive year in our table
-- 30 answers a month for free
-- Your logo and saved themes need Pro
+#### Paperform pros and cons
 
-**[Pricing](https://paperform.com/pricing/) (billed yearly):**
-- Free: 30 submissions a month
-- Pro: $49/month
+Paperform suits small shops, venues and clubs that want something designed without hiring a designer. The free users make it easy to share.
 
-**A year costs:** $588
+At $588 a year, it's the most expensive plan in the table above. If you just need a tidy form on an existing page, Tally gives you a clean result for free.
+
+**Where Paperform shines:**
+- **It explains before it asks**: People who understand what they're signing up for have fewer questions later.
+- **You control the layout**: You decide where the text, photos and questions go, which is much freer than a stack of boxes.
+- **No extra charge for helpers**: Volunteers and colleagues can all have an account.
+
+**What could be improved:**
+- **Costly for simple forms**: Three times the price of Wufoo Starter is hard to justify for a contact form.
+- **Your branding is a paid feature**: The free version always shows a Paperform badge.
+- **There's only one step up**: You go from free straight to $49 a month.
+
+#### Paperform pricing
+
+These are the [monthly prices](https://paperform.com/pricing/) if you pay by the year:
+
+- **Free**: $0, for 30 submissions.
+- **Pro**: $49, for unlimited submissions within fair use, with calculations and products.
+- **Business**: $124, for single sign-on, user roles and your own domain.
+- **Enterprise**: price on request.
 
 ### 4. Fillout
 
 [![Fillout, home page](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-**Best for:** committees
+- **Best for:** committees and teams that share one Wufoo password
+- **Pricing:** free for 1,000 responses a month; Starter $180 a year
+- **What stands out:** everyone gets a login, whichever plan you're on
 
-[Fillout](https://www.fillout.com/) is an online form builder with unlimited users on every plan. The treasurer can have a login. The person who runs the summer show can have one too. When a question mysteriously disappears, you can stop suspecting everyone equally.
+[Fillout](https://www.fillout.com/) is an online form builder with a modern look and no charge for users. The treasurer, the event organizer and the person who runs the website can each have an account.
 
-For most people on Wufoo Starter, this is the first one to open. It costs $15 a year less, there's no limit of ten forms, and it looks neat without you doing much. A small Fillout mark stays at the bottom until Pro.
+For most people on Wufoo Starter, this is the first alternative to try. Fillout Starter costs $15 less a year, has no limit of ten forms, and includes 2,000 responses a month. The free plan may even be enough, since it comes with logic, calculations and payments.
 
-**Pros:**
-- Cheaper than Wufoo Starter
-- Free logins for everybody
-- 1,000 answers a month on the free plan
+You'll see a Fillout badge until you reach Pro at $480 a year. On Starter it's lighter, so look at one of your own forms and decide whether it bothers you.
 
-**Cons:**
-- Its mark stays until the $40 plan
-- Your own fonts need Pro
-- We couldn't tell which payment processors it takes
+#### Fillout pros and cons
 
-**[Pricing](https://www.fillout.com/pricing) (billed yearly):**
-- Free: 1,000 responses a month
-- Starter: $15/month, 2,000 responses
-- Pro: $40/month, 5,000 responses
+Fillout is a good general replacement if you like how Wufoo works and want something newer with room for more people.
 
-**A year costs:** $180
+If your own fonts and a badge-free form are essential, Tally Pro costs $192 a year less than Fillout Pro. Claritia is $84 a year more than Fillout Pro and includes email.
+
+**Where Fillout shines:**
+- **It's the cheapest paid plan here**: And it includes more than Wufoo's entry plan does.
+- **You can see who's who**: With separate accounts, there's no shared password to change when someone leaves.
+- **The free plan can handle real use**: A thousand answers a month covers most clubs and small companies.
+
+**What could be improved:**
+- **Your own fonts need Pro**: Exact brand matching costs $40 a month.
+- **It's unclear who processes payments**: The pricing page says you can take them, but not through which service.
+- **Fillout's name is on the cheaper plans**: Free has a full badge and Starter a lighter one.
+
+#### Fillout pricing
+
+On [yearly billing](https://www.fillout.com/pricing), the plans add up to:
+
+- **Free**: $0, with 1,000 responses a month.
+- **Starter**: $180 a year, with 2,000 a month and signatures.
+- **Pro**: $480 a year, with 5,000 a month, custom fonts and no badge.
+- **Business**: $900 a year, with unlimited responses.
 
 ### 5. Tally
 
 [![Tally, home page](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-**Best for:** anyone on Wufoo's free plan
+- **Best for:** anyone who has outgrown Wufoo's free plan
+- **Pricing:** Free plan; Pro $288 a year
+- **What stands out:** no set limit on forms, fields or answers, at no cost
 
-[Tally](https://tally.so/) is a free form builder that works like a blank document. You type a question, press Enter and type the next one. People who say they're no good with computers tend to get on with it fine, because there's hardly anything to press.
+[Tally](https://tally.so/) is a free form builder that works like an empty document. You type a question, press Enter and type the next. People who don't like learning software usually manage it without trouble, because there aren't many buttons.
 
-Wufoo's free plan stops at five forms, 100 entries and ten fields. Tally doesn't put a number on any of those, as long as you're within fair use. Even the old fourteen-box monster would fit, though please don't.
+Wufoo's free plan ends at five forms, 100 entries and ten fields per form. Tally doesn't put a number on any of those, as long as you stay within its fair use guidelines. Logic, signatures and Stripe payments are free too.
 
-The look is plain and white, like a nice piece of paper. It'll go with most websites, and nobody will ever comment on it.
+The design is plain and mostly white. It goes with almost any website, but it won't make your form stand out, and you'll need Pro for custom CSS or to remove Tally's name.
 
-**Pros:**
-- Free, with no set limit on forms or answers
-- Almost nothing to learn
-- Logic and signatures for free
+#### Tally pros and cons
 
-**Cons:**
-- Stripe is the only payment processor it names
-- Tally's name on free forms
-- Teammates need Pro
+If you're paying Wufoo for a simple form or two, Tally could take that cost away completely. It's the easiest one on this list to recommend for a small budget.
 
-**[Pricing](https://tally.so/pricing):**
-- Free: $0
-- Pro: $29/month, or $24 billed yearly
+You may need something else if customers pay in different ways, since Tally only names Stripe. We have a separate list of [forms that take payments](/blog/online-form-with-payment).
 
-**A year costs:** nothing, or $288 for Pro. If you need another way to be paid, we have a list of [forms that take payments](/blog/online-form-with-payment).
+**Where Tally shines:**
+- **Free without the usual catch**: You don't lose access to your answers or run out of forms partway through the year.
+- **Quick to rebuild in**: You can type out a short Wufoo form in a few minutes.
+- **It looks current**: The simple style is a clear improvement on an old theme.
+
+**What could be improved:**
+- **It has one basic look**: You'll want Typeform or Paperform if design is the whole point.
+- **One user for free**: Adding a colleague means paying for Pro.
+- **Only one payment service is named**: PayPal and Square aren't mentioned on its pages.
+
+#### Tally pricing
+
+You can use the free version for as long as you want. The [paid plans](https://tally.so/pricing) are:
+
+- **Pro**: $288 a year, or $29 month to month. No Tally name, unlimited teammates and your own domain.
+- **Business**: $888 a year, or $89 month to month. Email verification and automatic deletion of old submissions.
 
 ### 6. Jotform
 
 [![Jotform, home page](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-**Best for:** people who like Wufoo and wish there was more of it
+- **Best for:** people who like how Wufoo works and want more of it
+- **Pricing:** Free plan; Bronze $408 a year, or half that for nonprofits and schools
+- **What stands out:** over 20,000 templates, compared with Wufoo's 400 or so
 
-[Jotform](https://www.jotform.com/) is a drag-and-drop form builder with over 20,000 templates. If you're comfortable in Wufoo, you'll know where you are within five minutes. You pull boxes onto a page, the same as now.
+[Jotform](https://www.jotform.com/) is a drag-and-drop form builder, and it'll feel familiar after Wufoo. You pull fields onto a page, change the settings beside them and publish.
 
-Be a bit careful with those templates, since you're here about looks. With that many, some are lovely and some are older than your current form. Open five or six next to your website before you pick.
+There's a lot more to work with, including signed documents, payments and more than 150 connections to other apps. The template library is the biggest here. Since you're moving for the sake of appearance, compare a few templates with your website before you choose one, because their styles vary.
 
-**Pros:**
-- Feels familiar coming from Wufoo
-- A template for anything
-- Half price for nonprofits and schools
+It isn't much more generous than Wufoo on limits. Bronze has 25 forms and 1,000 submissions a month for one user, and it costs $9 a year more than Wufoo Professional, which has unlimited forms and five users.
 
-**Cons:**
-- One user on every plan below Enterprise
-- 25 forms on Bronze
-- How it looks depends on the template
+#### Jotform pros and cons
 
-**[Pricing](https://www.jotform.com/pricing/) (billed yearly):**
-- Starter: free, 5 forms
-- Bronze: $34/month, 25 forms
-- Silver: $39/month, 50 forms
+Jotform is a comfortable move for one person who makes many kinds of forms, especially at a school or nonprofit. With the 50% discount, Bronze comes to $204 a year.
 
-**A year costs:** $408, or half that for a registered nonprofit, which a beekeeping association might well be
+A team would be better off with Fillout. For design alone, Typeform and Paperform offer more.
+
+**Where Jotform shines:**
+- **Little to relearn**: The way you build a form is close to what you do now.
+- **A starting point for any form**: Registrations, orders, waivers and applications all have templates.
+- **A meaningful discount**: Many clubs and associations are registered nonprofits, so ask before you pay full price.
+
+**What could be improved:**
+- **Still one login**: If a shared password is your problem, Jotform doesn't fix it until Enterprise.
+- **Limits on forms**: You'd go from Wufoo Professional's unlimited forms to 25.
+- **The look depends on your choices**: It's easy to end up with something as dated as the form you're replacing.
+
+#### Jotform pricing
+
+Its [pricing page](https://www.jotform.com/pricing/) gives a monthly figure for yearly plans. Over a year that comes to:
+
+- **Starter**: $0, for 5 forms.
+- **Bronze**: $408, for 25 forms and 1,000 submissions a month.
+- **Silver**: $468, for 50 forms and 2,500 submissions a month.
+- **Gold**: $1,188, for 100 forms and 10,000 submissions a month.
+- **Enterprise**: custom pricing.
 
 ### 7. Cognito Forms
 
 [![Cognito Forms, home page](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-**Best for:** people who care more about what it does
+- **Best for:** people who care more about what a form does than how it looks
+- **Pricing:** Free plan; Pro $228 a year; Team $588 a year
+- **What stands out:** payments on every plan, and approvals for teams
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that's strong on process. It takes payments on every plan, and from the Team plan a request can wait until somebody approves it. The beekeepers could use that for lending out the honey extractor, which there's only one of, and which everyone wants in August.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder that's strongest on process. Every plan, including the free one, takes payments. On Team, a request can wait until someone approves it, which is useful for lending out equipment or booking a shared room.
 
-Its pricing page hardly mentions design, and neither will we. Make one on the free plan and see if you like it.
+Pro is a close match for Wufoo Starter. For $33 more a year, you get unlimited forms, 2,000 entries a month, e-signatures and a way for people to save a form and come back to it.
 
-**Pros:**
-- Payments on the free plan
-- Approvals from Team
-- Unlimited forms
+Its pricing page says very little about design. If looks are your main reason for moving, build one form on the free plan and judge for yourself before you go any further.
 
-**Cons:**
-- A second user means the $49 plan
-- Little said about design
-- Its name on free forms
+#### Cognito Forms pros and cons
 
-**[Pricing](https://www.cognitoforms.com/pricing) (billed yearly):**
-- Individual: free, 100 entries a month
-- Pro: $19/month, 1 user
-- Team: $49/month, 5 users
+Cognito Forms fits organizations with practical forms, such as orders, bookings and requests, that need to work reliably and don't have to impress anyone.
 
-**A year costs:** $228, or $588 with approvals
+If you want the form to be the best-looking thing on the page, choose Typeform. If you need a second login, Fillout is much cheaper than the $588 Team plan.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see your oldest form redrawn in your website's colors.
+**Where Cognito Forms shines:**
+- **You can charge people from the start**: Wufoo keeps payments for its Professional plan.
+- **Requests can be approved**: Team moves an entry from one person to another, which most form builders here don't mention.
+- **No limit of ten forms**: You can keep separate forms for each event or season.
 
-## When Wufoo Is Still the Right One
+**What could be improved:**
+- **Adding one person is expensive**: The price goes from $228 to $588 a year.
+- **Not much information about design**: You'll need to try it to know what's possible.
+- **Branding on the free plan**: Cognito's name disappears on Pro.
 
-You read a list like this and start to feel you have to pick something. You don't. We'd leave it alone if:
+#### Cognito Forms pricing
 
-- **You're paid through Authorize.Net or USAePay.** Wufoo names both. We didn't see either on the pages of the seven above.
-- **Twenty people need a login.** Wufoo Advanced has room for 20 at $999 a year, and Ultimate has 60.
-- **You live in the reports.** They're unlimited, even on the free plan.
-- **It works and nobody's complained.** You might be the only person who's ever noticed the font.
+Here's a full year on each [plan](https://www.cognitoforms.com/pricing):
 
-## How to Move
+- **Individual**: $0, for 100 entries a month.
+- **Pro**: $228, for 2,000 entries a month and one user.
+- **Team**: $588, for 10,000 entries a month, five users and approvals.
+- **Business**: $1,188, for 25,000 entries a month and ten users.
+- **Enterprise**: $1,788, for unlimited entries and 20 users.
 
-Making the new form takes an hour. Finding everywhere you put the old one takes longer.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see one of your old forms in your website's colors.
 
-1. **Search your website for "wufoo".** Then check email signatures, QR codes on printed things, and the websites of anybody who links to you.
-2. **Download your entries,** with the files people uploaded.
-3. **Build the short version.** If nobody used an answer last year, don't ask for it this year.
-4. **Swap the one on your website first.** You can't change a poster, so for those, edit the old Wufoo form to say "We've moved" with a link at the top.
-5. **Wait a month before you cancel.** If somebody still turns up in the old form, ask them where they found it. It'll be a bulletin board.
+## When should you stay with Wufoo?
 
-## Conclusion
+Reading a list of alternatives can make you feel you have to choose one. You don't, and Wufoo is still a sensible option if:
 
-Cut the questions first. It's free, it works in any tool, and quite often the old form looks fine afterwards.
+- **You're paid through Authorize.Net or USAePay.** Wufoo names both. We didn't see either for the seven tools above.
+- **You have a large team.** Wufoo Advanced has 20 users for $999 a year, and Ultimate has 60.
+- **You depend on its reports.** They're unlimited on every plan, the free one included.
+- **It works and nobody has complained.** A shorter form and a new theme may be all you need.
 
-If it doesn't, go by what bothers you. Fillout if it's the shared password, Tally if it's the money, Typeform if you want people to enjoy it. And if you'd like a form that matches your site and writes back to people while you're out with the bees, try Claritia.
+## How to move from Wufoo
 
-## FAQ
+Building the new form is the quick part. Finding every place that links to the old one usually takes longer:
+
+1. **Search your website for "wufoo".** Then check email signatures, printed QR codes and other websites that link to you.
+2. **Download your entries.** Include any files people uploaded.
+3. **Build the shorter version.** If nobody used an answer last year, leave the question out.
+4. **Change your own website first.** For printed links you can't edit, add a "We've moved" message and a new link at the top of the Wufoo form.
+5. **Wait a month before you cancel.** If someone still uses the old form, ask where they found it.
+
+## Which Wufoo alternative should you choose?
+
+- The form should match your website and send the follow-up: **Claritia**
+- You want people to notice the design: **Typeform**
+- You need photos and text around the questions: **Paperform**
+- Several people need to log in: **Fillout**
+- You'd like to stop paying: **Tally**
+- You want familiar drag and drop with more templates: **Jotform**
+- You take payments or need approvals: **Cognito Forms**
+
+Whichever you pick, shorten the form first. It's free, it works in any tool, and it makes the comparison fairer.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** by pasting in your web address and describing the form you have now.
+
+## Wufoo alternatives FAQs
 
 ### Is Wufoo still supported?
 
-It's still for sale. When we read the pricing page in December 2026 it had four paid plans, and SurveyMonkey owns it.
+It's still being sold. When we read the pricing page in December 2026, it listed a free plan and four paid ones. Wufoo is owned by SurveyMonkey.
 
 ### What's the best free Wufoo alternative?
 
-Tally, because there's no set limit on forms or answers. If several of you need to log in, Fillout.
+Tally, if one person manages the forms, because there's no set limit on forms or answers. If several of you need a login, choose Fillout.
 
 ### Can I import my Wufoo forms?
 
-None of the pages we read mention it, so plan on rebuilding. Claritia can draft one if you describe the old form.
+None of the pages we read mention an import, so plan on rebuilding them. Claritia can draft a new form if you describe the old one.
 
 ### Do shorter forms get more answers?
 
-Often, since there's less to put people off. The only way to know is to compare a month of each. Do keep the one question that tells you who's serious, because very short forms also collect people who were just passing.
+Often they do, because there's less to put people off. To know for sure, compare a month of each. Keep the one question that tells you who's serious, since very short forms can also attract people who are only browsing.
 
 ### Is SurveyMonkey a replacement for Wufoo?
 
-Not really, even though it's the same company. SurveyMonkey is for finding out what people think. If you need sign-ups, orders and requests, use one of the tools above.
+Not really, although the same company owns both. SurveyMonkey is made for surveys and analysis. For sign-ups, orders and requests, one of the form builders above is a better choice.

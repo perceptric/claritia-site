@@ -6,310 +6,422 @@ kind: email
 date: 2027-03-16
 ---
 
-Flodesk makes it very hard to send an ugly email, and it costs $46 a month. That's the price with 300 people on your list, and it's still the price with 300,000.
+Flodesk makes good-looking emails easy, and it charges the same $46 a month for 300 subscribers as it does for 300,000. That's a bargain for a large list. For a small one, you're paying quite a lot to send a newsletter to a few hundred people.
 
-If you have 300,000, congratulations, close this page. If you have 300, you're helping to pay for them.
+There's often a second reason people start looking around. The Email plan has a single login, so when a business partner or an assistant wants to help with the newsletter, the next step up is $99 a month for three seats.
 
-There's usually a second thing, too. You've been doing the newsletter alone, and now somebody else would like to help: a business partner, an assistant, a very organized sister. Flodesk's Email plan has one login. For the next one you go to $99.
-
-Those are the two good reasons to leave, a short list or a second person. So for each of the 8 tools below we've worked out how big your list can get before Flodesk would have been cheaper after all. Prices are from December 22, 2026, and ours from December 29. The first tool, Claritia, is ours, and for a big list it loses to Flodesk.
+If either of those sounds like you, one of the eight tools below will probably save you money. We've compared what each one does, what you'd miss from Flodesk, and how large your list can get before Flodesk would have been the cheaper choice after all.
 
 ## Should You Leave Flodesk at All?
 
-Not everybody should. We'd stay if:
+Flodesk is still a sensible choice in some situations. Think twice about moving if:
 
-- **You're past 5,000 people and you write often.** Unlimited emails for $46 is hard to beat at that size.
-- **It's only you.** One login is all you need.
-- **You sell through its checkout pages.** You'd have to rebuild those while people are trying to buy from you.
-- **Clients tell you your emails are beautiful.** In some jobs the email is a sample of the work, and then $46 is cheap.
+- **You have more than 5,000 subscribers and write often.** Few tools can match unlimited emails for $46 at that size.
+- **You're the only one who logs in.** The single seat isn't a problem until somebody else needs one.
+- **You sell through its checkout pages.** You'd have to rebuild them while customers are still trying to buy.
+- **Design is part of what you sell.** If clients hire you for your taste, a beautiful email is a sample of your work.
 
-You also don't have to leave to get automations, in case somebody told you that. They're on both paid plans.
-
-Still reading? Then you probably have a small list, or company.
+You also don't need to leave to get automations, since both paid plans include them.
 
 ## When Does Flodesk Become the Cheaper One?
 
-Nearly every other tool charges by the size of your list. So they start below Flodesk's $46, climb, and at some point go past it. Here's where that happens:
+Most other tools charge by the size of your list. They start below $46, go up as you grow, and pass Flodesk at some point. This table shows roughly where, using monthly prices:
 
 | Tool | With 1,000 people | Flodesk is cheaper from |
 |---|---|---|
-| [Sender](https://www.sender.net/pricing/) | $0 | Somewhere after 2,500. It doesn't show us more than that |
+| [Sender](https://www.sender.net/pricing/) | $0 | Between 5,000, when it's $39, and 10,000, when it's $69 |
 | [Systeme.io](https://systeme.io/pricing) | $0 | Just past 5,000, when it goes to $47 |
 | [EmailOctopus](https://emailoctopus.com/pricing) | $0, or $13.50 on Pro | Just past 10,000 |
 | [MailerLite](https://www.mailerlite.com/pricing) | $19 | A bit before 5,000 |
 | [AWeber Lite](https://www.aweber.com/pricing.htm) | $25 | Between 2,500 and 5,000 |
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $45 | Just past 1,500 |
-| [Claritia](/pricing) | $59 | Day one, if you work alone |
+| [Claritia](/pricing) | $59 | The start, if you work alone |
 
-That's against Flodesk's monthly price. If you pay it yearly it's $38 a month, and everything in the last column comes a little earlier.
+If you pay Flodesk yearly it's $38 a month, so each of those points comes a little sooner.
 
-Don't look up today's number. Look up the one you expect a year from now. With 1,000 people and 50 new ones a month you'll be at 1,600, and most of these still win. With 500 new ones a month you'll be at 7,000, and by then only EmailOctopus is sure to be cheaper.
+Use the list size you expect a year from now, because that's the one you'll be paying for. With 1,000 subscribers and 50 new ones a month, you'll be at 1,600, and most of these tools are still cheaper. With 500 new ones a month you'll be at 7,000, where EmailOctopus is the only one we can say is cheaper for certain.
 
-Now put a second person in the picture. Picture two friends with a stationery studio, wedding invitations mostly, and 1,000 names on their list. Dee has always written the newsletter, and Marta would like to do the photos. On Flodesk that costs $99 a month. On MailerLite they'd pay $19 and have a login to spare. That's $960 a year, and nothing about their emails had to change except who's allowed to touch them.
-
-If that's your situation, compare everything below with $99.
+The sums change again if two people need to log in, because then you should compare everything with $99. A two-person business with 1,000 subscribers would pay $19 a month on MailerLite, which has three seats at that price. That's a saving of $960 over a year.
 
 ## The 8 Best Flodesk Alternatives in 2027
 
 ### Quick match
 
-| What you're missing | Start with |
-|---|---|
-| Time, for the posts and the form as well as the email | [Claritia](#1-claritia) |
-| A smaller bill for the same sort of tool | [MailerLite](#2-mailerlite) |
-| A free plan that can send | [Sender](#3-sender) |
-| Room for five people to help | [EmailOctopus](#4-emailoctopus) |
-| A shop for your course or your downloads | [Systeme.io](#5-systeme-io) |
-| Someone to phone | [AWeber](#6-aweber) |
-| Emails that match your Squarespace site | [Squarespace](#7-squarespace-email-campaigns) |
-| Connections to your booking and payment tools | [Mailchimp](#8-mailchimp) |
+| Tool | Best for | Logins on the entry paid plan | Starting price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Small teams that also need posts and forms | Unlimited | $59, or a free plan |
+| [MailerLite](#2-mailerlite) | A similar tool at a lower price | 3 | $12, or a free plan |
+| [Sender](#3-sender) | Sending for free | 3 | $9, or a free plan |
+| [EmailOctopus](#4-emailoctopus) | Groups with many helpers | Unlimited | $10, or a free plan |
+| [Systeme.io](#5-systeme-io) | Selling a course or a download | Unlimited assistants | $17, or a free plan |
+| [AWeber](#6-aweber) | Getting help from a real person | 3 | $15 |
+| [Squarespace](#7-squarespace-email-campaigns) | Matching a Squarespace website | Not mentioned | $8 |
+| [Mailchimp](#8-mailchimp) | Connecting bookings and payments | 3 | $13, or a free plan |
+
+We read these prices on each company's website on December 22, 2026, and Claritia's on December 29. They're for the smallest list or sending volume on each paid plan, billed monthly and before any sale.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** two or three people who do all the marketing between them
+- **Best for:** two or three people who share all of a company's marketing
+- **Pricing:** Free plan; Growth from $59/month with unlimited teammates; free two-week trial
+- **What stands out:** it takes your fonts and colors from your website, then drafts emails, posts and forms in that style
 
-[Claritia](/) is an AI marketing platform that plans and drafts emails, social posts and forms together. It's our own product. It reads your website first, so the drafts come back in your fonts and colors.
+[Claritia](/) is an AI marketing platform that covers email, social media and forms. You give it your website address, and its AI agent, Tia, picks up your colors, fonts and tone of voice. When you ask for an email, the first draft already looks like your brand, and you edit it from there.
 
-Say the stationery studio is opening its books for autumn weddings. There's an email to write. There's also an Instagram post, a page where couples can get on the list, and a reminder two days before. On Flodesk, Dee can make the email and the page. In Claritia she types "open our books for autumn weddings", and all four show up with dates on them. Marta changes the photo, Dee rewrites the sentence about love, and nothing goes out until they approve it.
+It goes further than Flodesk once there's an occasion to promote. Suppose a stationery studio is opening its books for autumn weddings. Claritia can turn that into an announcement email, an Instagram post, a sign-up page for couples and a reminder two days before the date. They all appear on one calendar, two people can work on them at the same time, and nothing goes out before someone approves it.
 
 ![Claritia drafting a holiday email with a photo, a heading and a button in a coffee brand's style](/assets/blog/ui/ui-email-write.webp)
 
-For the two of them it's $59, against $99 on Flodesk. For one person who only wants a pretty newsletter, it's $13 more than Flodesk from the first day and it gets worse from there, because you pay for what you send. A weekly email to 10,000 people is $104.
+What you pay depends on how many people use it and how much you send. For a team of two, Growth at $59 a month is less than Flodesk's $99 plan. For one person who only sends a newsletter, it's $13 more than Flodesk from the first day, and the gap widens as the list grows. A weekly email to 10,000 people costs $104.
 
-**Pros:**
-- [Social posts](/platform/social) and forms along with the email
-- No charge for more people on the team, on any paid plan
-- Drafts in your own look
+#### Claritia pros and cons
 
-**Cons:**
-- Flodesk is cheaper for a big list you email weekly
-- No upsells, funnels or course pages
-- The Free plan stops at 500 emails a month and one person
+If you and a colleague split the newsletter, the Instagram account and the website forms, Claritia covers all of it for one price, with no charge for extra logins.
 
-**Pricing:**
-- Free: $0, 500 emails
-- Growth: $59/month, or $47 billed yearly, 10,000 emails
+If you work alone and only want attractive emails, stay with Flodesk or try MailerLite. Claritia isn't a replacement for Flodesk's Everything plan either, because it has no upsells or course pages.
+
+**Where Claritia shines:**
+- **It learns your look once**: The colors and fonts from your site carry over to emails, forms and posts, so they match without extra work.
+- **[Social posts](/platform/social) are included**: You can schedule to LinkedIn, Instagram, X and Facebook next to the email about the same offer.
+- **Teammates are free**: Every paid plan has unlimited users, so a third or fourth helper doesn't change the bill.
+
+**What could be improved:**
+- **Large lists cost more**: You pay per email sent, and Flodesk's flat rate wins easily for a big list you write to every week.
+- **Free means one login**: The Free plan includes 500 emails a month, enough to try it on a small list and not much else.
+- **No Pinterest or TikTok**: That's a real gap if your customers find you through photos and short videos.
+
+#### Claritia pricing
+
+Every [plan](/pricing) allows unlimited contacts, and the number of emails decides which one you need:
+
+- **Free**: $0, with 500 emails and 1 social account.
+- **Growth**: $59/month, or $47 billed yearly, with 10,000 emails and 5 social accounts.
+- **Pro**: $199/month, or $159 billed yearly, with 50,000 emails and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly, with 200,000 emails and 50 social accounts.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** people who'd happily keep Flodesk at half the price
+- **Best for:** people who like Flodesk and would like it more at half the price
+- **Pricing:** Comfort from $12/month; Power from $25/month; a free plan for very small lists
+- **What stands out:** three people can log in for $19 a month at 1,000 subscribers
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, landing pages and automations. It's the closest thing here to what you have now, and most of it will feel familiar.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with forms, landing pages and automations. Out of everything here, it's the one that will feel most familiar if you're coming from Flodesk, because it covers nearly the same ground with a similar amount of effort.
 
-It fixes both complaints in one go. A list of 1,000 costs $19, and three people can log in on that plan. You also get up to ten small websites, and you can sell up to five digital products, in case the stationery studio ever turns its lettering into a download.
+It deals with both of the common complaints. A list of 1,000 costs $19 a month, less than half of Flodesk's price, and the Comfort plan has three seats. It also comes with up to ten small websites, and you can sell a few digital products, which is useful if you'd like to offer a template or a guide without paying for a separate shop.
 
-You'll have to get used to a bill that moves. The day you go over your tier, you're on the next one. Past roughly 5,000 people you'd be paying more than you do now, and you'd miss Flodesk a little.
+The adjustment is getting used to a bill that changes. MailerLite charges by active subscribers, and if you go over your tier, you move up to the next one straight away. By the time you reach 5,000 people you'd be paying $49, which is $3 more than Flodesk.
 
-**Pros:**
-- $19 at 1,000 people
-- Three logins
-- Websites and a few digital products included
+#### MailerLite pros and cons
 
-**Cons:**
-- The price goes up the moment your list does
-- More expensive than Flodesk from about 5,000
+MailerLite is the safest choice for a list below about 4,000 people, especially if two or three of you need access. Most people could rebuild what they had on Flodesk without learning a very different tool.
 
-**Pricing (Comfort):**
-- 500 subscribers: $12/month
-- 1,000 subscribers: $19/month
-- 2,500 subscribers: $33/month
+If your list is growing quickly, you might not save for long, and moving twice in a year isn't fun. EmailOctopus stays cheaper up to 10,000, and Flodesk itself is the better deal beyond that.
+
+**Where MailerLite shines:**
+- **Three seats at the lowest price**: Flodesk asks for $99 a month before a second person can log in.
+- **Pages and websites are included**: You can put up a simple site as well as a sign-up form, all under the same account.
+- **Only active people count**: Anyone who unsubscribes or bounces comes off your bill.
+
+**What could be improved:**
+- **The price follows your list**: A good month for sign-ups can move you to a higher tier right away.
+- **A small free plan**: It stops at 250 subscribers, so most people coming from Flodesk will need to pay from the start.
+
+#### MailerLite pricing
+
+Comfort is enough for most people who are switching:
+
+- **Free**: 250 subscribers, 2,500 emails a month and 2 seats.
+- **Comfort**: $12/month for 500 subscribers, $19 for 1,000, $33 for 2,500.
+- **Power**: $25/month for 500 subscribers, $39 for 1,000, $49 for 2,500, with unlimited emails and seats.
 
 ### 3. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** anyone who signed up for Flodesk's free plan and then looked for the send button
+- **Best for:** people who need a free plan that can send email
+- **Pricing:** free for 2,500 subscribers; Standard from $9/month; Professional from $15/month
+- **What stands out:** automations are free, with as many steps as you like
 
-[Sender](https://www.sender.net/) is an email and text marketing tool with a big free plan. Flodesk's free plan makes forms and pages. Sender's sends: 2,500 people, 15,000 emails a month. Even with a full list, that's six emails each.
+[Sender](https://www.sender.net/) is an email and text marketing tool with one of the larger free plans around. Flodesk has a free plan too, but it only covers forms and landing pages. Sender's lets you email up to 2,500 people, with 15,000 emails a month, so even a full list can hear from you six times.
 
-Automations come with it, as long as you like, and so do popups. If your website gets visitors who leave without a trace, a popup is an easy thing to try.
+You also get automations, forms, popups and ten landing pages without paying. That's enough to put a popup on your website, send new subscribers a welcome and follow up a few days later. For a small business on a tight budget, it could be all the email software you need for a while.
 
-It puts its logo under your emails until you pay. If you were on Flodesk for the looks, that'll bother you by the second issue. Standard takes it off, for $9 a month with 500 subscribers.
+The trade-off is appearance. Free emails carry Sender's logo, and if you chose Flodesk for its looks, that will probably bother you. The Standard plan removes it for $9 a month with 500 subscribers.
 
-**Pros:**
-- Sends to 2,500 people for free
-- Automations of any length, free as well
-- Popups
+#### Sender pros and cons
 
-**Cons:**
-- Their logo on free emails
-- No prices for bigger lists that we could see
-- A/B tests need a paid plan
+Pick Sender if $46 a month is hard to justify right now and you still want proper follow-ups. You can stay on the free plan until your list or your standards outgrow it.
 
-**Pricing:**
-- Free: 2,500 subscribers, 15,000 emails a month
-- Standard: $9/month for 500 subscribers, before any sale
+If your list is already past 2,500, check the price first. The page text we read only gives prices for 500 subscribers, so we can't tell you what a bigger list costs.
+
+**Where Sender shines:**
+- **Plenty of free emails**: 15,000 a month is 5,000 more than EmailOctopus gives you for nothing.
+- **Follow-ups at no cost**: Several free plans here limit automations or leave them out, while Sender doesn't cap the steps.
+- **Popups for collecting addresses**: They can appear when a visitor is about to leave your site, which is an easy way to grow a small list.
+
+**What could be improved:**
+- **Branding on free emails**: The logo in the footer stays until you upgrade.
+- **One login on Free**: A second person means paying for Standard, which has three.
+- **No A/B tests on Free**: Comparing two subject lines needs a paid plan.
+
+#### Sender pricing
+
+These are the full prices for 500 subscribers, before the sale that was running when we looked:
+
+- **Free**: 2,500 subscribers, 15,000 emails a month and 1 seat.
+- **Standard**: $9/month, with 6,000 emails, 3 seats and no Sender logo.
+- **Professional**: $15/month, with 12,000 emails, 10 seats and texts in automations.
 
 ### 4. EmailOctopus
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Best for:** committees
+- **Best for:** groups where several people look after the newsletter
+- **Pricing:** Starter is free; Pro from $10/month
+- **What stands out:** it's cheaper than Flodesk all the way up to 10,000 subscribers
 
-[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool, and on Pro you can have as many people in it as you want. If a choir, a parents' group or a village festival is behind your newsletter, that matters more than any template. The secretary changes every two years, and with separate logins nobody has to pass a password along.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool that doesn't try to do much else. You write the email, choose who gets it and send it, and there's very little to learn.
 
-At 2,500 people it's $20 a month. Three people on Flodesk would pay $99, and the fourth couldn't get in.
+On the Pro plan there's no limit on users. That makes it a good match for a choir, a parents' group or a village festival, where the person in charge of the newsletter changes every couple of years. Everyone gets their own login, and nobody has to pass on a password. With 2,500 subscribers you'd pay $20 a month for that, while Flodesk charges $99 and stops at three people.
 
-It also holds out against Flodesk's flat price longer than anything else here whose prices we could read. At 10,000 people it's $44.50, still a dollar and a half under.
+It also stays below Flodesk's flat rate for longer than any other tool here whose prices we could read. At 10,000 people it costs $44.50.
 
-Your emails will look plainer. There are about 100 templates and you can bring your own, but design isn't why people choose it.
+You will give up some style. There are more than 100 templates and you can bring your own HTML, but the results are plainer than what Flodesk gives you.
 
-**Pros:**
-- Unlimited logins on Pro
-- Free for 2,500 people and 10,000 emails a month
-- Cheaper than Flodesk up to 10,000 people
+#### EmailOctopus pros and cons
 
-**Cons:**
-- Simple looks
-- One login on the free plan
+EmailOctopus is a good pick when the content matters more than the design, and when more than three people need to get in. The free plan is generous enough that many small groups won't have to pay.
 
-**Pricing:**
-- Starter: free
-- Pro: $20/month for 2,500 subscribers
+If you sell something visual, such as flowers, prints or interiors, you'd likely miss Flodesk's templates. MailerLite or Claritia would get you closer to that look.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see an email, a few posts and a sign-up page in your own colors.
+**Where EmailOctopus shines:**
+- **Any number of helpers**: Pro has unlimited users at every list size, and the price doesn't depend on how many join.
+- **A free plan that sends**: You can email 2,500 people for nothing, up to 10,000 emails a month.
+- **Low prices for medium lists**: At 5,000 subscribers it's $31.50, the point where MailerLite has already passed Flodesk.
+
+**What could be improved:**
+- **Plain designs**: It takes more effort to make an email look special.
+- **The free plan has one user**: The unlimited logins only come with Pro.
+- **It only does newsletters**: There are no checkout pages, so sellers would need another tool.
+
+#### EmailOctopus pricing
+
+The Pro price goes up with your list and is 10% lower if you pay yearly:
+
+- **Starter**: free, with one form, one landing page and EmailOctopus branding.
+- **Pro**: $13.50/month for 1,000 subscribers, $20 for 2,500, $31.50 for 5,000, $44.50 for 10,000.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see an email, a few posts and a sign-up page drafted in your brand's colors.
 
 ### 5. Systeme.io
 
 [![Systeme.io's homepage](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** selling a course before you know if anybody wants it
+- **Best for:** selling a first course or download without paying for software
+- **Pricing:** free for 2,000 contacts; Startup $17/month; Webinar $47/month; Unlimited $97/month
+- **What stands out:** sales pages, checkout and a course are on the free plan
 
-[Systeme.io](https://systeme.io/) is a tool for sales pages, checkouts and courses, with email included. If you were about to pay for Flodesk's $99 plan because of the checkouts, look here first.
+[Systeme.io](https://systeme.io/) is a tool for selling online. It gives you sales pages, checkouts, courses and a blog, with email included. If you're considering Flodesk's $99 plan mainly for the checkout pages, look at this first.
 
-The free plan has 2,000 contacts, three sales funnels and one course. (A funnel is just the pages between "here's my offer" and "thank you for your payment".) Dee could put up a weekend course on brush lettering, sell it and write to everybody who bought it, and she wouldn't have paid for any software yet. Systeme.io doesn't take a cut of the sales either. Only your payment provider does.
+The free plan covers 2,000 contacts, three sales funnels and one course. A funnel is the set of pages that takes someone from your offer to the payment and the thank-you message. You could put a weekend course online, sell it and write to everyone who bought it before you'd paid for any software. Systeme.io doesn't charge a fee on sales, so the only cut goes to your payment provider.
 
-It cares more about selling than about how an email looks. You also get one automation on the free plan, and you'll want a second one the day after your first sale.
+It's a selling tool first, and email is there to support that. You can send as many emails as you like on every plan, but design isn't its strength, and the free plan includes a single automation rule and a single tag. You'd probably want more than that soon after your first launch.
 
-**Pros:**
-- Course, sales pages and checkout for free
-- No fee on what you sell
-- Unlimited emails
+#### Systeme.io pros and cons
 
-**Cons:**
-- Plainer emails than Flodesk's
-- One automation and one tag on the free plan
+Systeme.io suits people with something to sell and not much to spend. Even the $17 plan covers 5,000 contacts, ten funnels and five courses, which is far less than Flodesk's Everything plan costs.
 
-**Pricing:**
-- Free: 2,000 contacts
-- Startup: $17/month, 5,000 contacts
-- Webinar: $47/month, 10,000 contacts
+If you don't sell online, most of it will go unused. A florist or a photographer who only wants a lovely monthly newsletter would be better served by MailerLite.
+
+**Where Systeme.io shines:**
+- **You can sell before you pay**: The free plan has everything needed to take payment for one course.
+- **No fees on sales**: AWeber takes a small percentage of what you sell through it, and Systeme.io takes nothing.
+- **Emails are unlimited**: Even free accounts can write to their list as often as they want.
+
+**What could be improved:**
+- **Email design is basic**: Don't expect the polish you're used to from Flodesk.
+- **Very little automation for free**: One rule and one tag won't stretch far.
+- **The price jumps at 5,000 contacts**: You go from $17 to $47 a month, just past Flodesk's rate.
+
+#### Systeme.io pricing
+
+Each plan raises the limits on contacts, funnels and courses:
+
+- **Free**: 2,000 contacts, 3 funnels and 1 course.
+- **Startup**: $17/month for 5,000 contacts, with 10 funnels and 10 automation rules.
+- **Webinar**: $47/month for 10,000 contacts, 50 funnels and evergreen webinars.
+- **Unlimited**: $97/month with no limit on contacts, funnels or courses.
 
 ### 6. AWeber
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-**Best for:** people who work alone and would rather not be alone with it
+- **Best for:** people who run everything alone and want help when something breaks
+- **Pricing:** Lite from $15/month; Plus from $30/month; 14-day free trial
+- **What stands out:** support around the clock on both plans, with phone support on Plus
 
-[AWeber](https://www.aweber.com/) is an email marketing tool with landing pages, automations and people who answer. There's help around the clock on both plans, and phone support with priority on Plus. When you're one person and the form breaks on the morning of a launch, that's worth something.
+[AWeber](https://www.aweber.com/) is an email marketing tool with landing pages, sign-up forms and automations. On features it's close to MailerLite, and it costs more. What you get for the difference is people.
 
-They'll move your account for free. If you'd like to do nothing at all, their team can build your template, pages and welcome emails, for a setup fee that's normally $599 on top of the plan.
+Support is available 24/7 on both plans, and Plus adds priority help by phone, chat and email. AWeber will also move your account over for free. If you don't want to set up anything yourself, its team can build a template, landing pages, a form and a welcome series for you. That service normally costs $599 once, on top of the plan, and it was on sale for $79 when we checked.
 
-Remember the small fee if you sell things through it: 1% on Lite, 0.6% on Plus. On $1,000 of sales that's $10 or $6. It won't hurt, but the tool above takes nothing.
+You can sell products and subscriptions from its landing pages too. AWeber takes 1% of those sales on Lite and 0.6% on Plus, so $1,000 of sales would cost you $10 or $6.
 
-**Pros:**
-- Help at any hour
-- They move you, free
-- Three logins on Lite, unlimited on Plus
+#### AWeber pros and cons
 
-**Cons:**
-- A small cut of your sales
-- Lite stops at 3 automations and 3 landing pages
+AWeber is worth the extra few dollars if you've ever lost an evening to a broken form with nobody to ask. The free migration also takes away the most tedious part of leaving Flodesk.
 
-**Pricing (1,000 subscribers):**
-- Lite: $25/month
-- Plus: $45/month
+If you're comfortable sorting things out yourself, MailerLite gives you more for less: $19 a month at 1,000 subscribers against $25 here, with 50 automations where Lite has 3.
+
+**Where AWeber shines:**
+- **Help at any hour**: If a form stops working the night before a launch, someone is there to answer.
+- **They do the moving**: Migration is free, which is rare at this price.
+- **Three seats on Lite**: A colleague can join without an upgrade, and Plus has no limit on users.
+
+**What could be improved:**
+- **Lite is limited**: You get 3 automations, 3 landing pages and a single list.
+- **No free plan listed**: There's a 14-day trial, and then you pay.
+- **A cut of your sales**: The percentage is small, but Systeme.io doesn't charge one.
+
+#### AWeber pricing
+
+Paying yearly brings these prices down by about two months' worth on most sizes:
+
+- **Lite**: $15/month for 500 subscribers, $25 for 1,000, $35 for 2,500.
+- **Plus**: $30/month for 500 subscribers, $45 for 1,000, $55 for 2,500. Unlimited automations, pages and users.
 
 ### 7. Squarespace Email Campaigns
 
 [![Squarespace's homepage](/assets/blog/tools/squarespace.webp)](https://www.squarespace.com/)
 
-**Best for:** people who already spent a winter on their Squarespace site
+- **Best for:** businesses that already have a Squarespace website
+- **Pricing:** from $8/month for 500 emails; free to try without a card
+- **What stands out:** emails pick up your website's design, products and blog posts
 
-[Squarespace Email Campaigns](https://www.squarespace.com/email-marketing) is the email tool that belongs to Squarespace. It takes the look of your site and puts it in your emails, along with your products, blog posts and discount codes. You made all the design decisions already, and it's nice not to make them twice.
+[Squarespace Email Campaigns](https://www.squarespace.com/email-marketing) is the email tool that goes with Squarespace's website builder. It carries the style of your site over to your emails, and it can pull in your products, blog posts and discount codes. If you've already spent weeks getting your website right, you won't have to make those design decisions again.
 
-If your site is on anything else, move on. Most of the good parts need Squarespace.
+You pay for the number of emails you send, and contacts are unlimited. The starting price of $8 a month looks tiny next to Flodesk's $46, but it covers 500 emails. That's one message to 500 people. Someone writing to 1,000 people twice a month would need 2,000, and we couldn't read the prices for larger amounts, so check the slider on their page.
 
-You pay for emails, and contacts are unlimited. It starts at $8 a month for 500 emails, which sounds tiny next to $46 because it is tiny. That's one email to 500 people. The stationery studio writes to 1,000 people twice a month and would need 2,000. The bigger sizes are behind a slider on their page, so check yours there.
+It includes a few ready-made automations for welcoming people, sending a discount and reminding shoppers about an abandoned cart.
 
-**Pros:**
-- Looks like your website straight away
-- Unlimited contacts
-- Pulls in products and posts
+#### Squarespace Email Campaigns pros and cons
 
-**Cons:**
-- Costs more the more you write
-- Little point without a Squarespace site
+For a Squarespace site with a small list, this is the simplest way to send emails that match your brand. You keep one login and one design for everything.
 
-**Pricing:**
-- From $8/month for 500 emails
+Without a Squarespace site, there isn't much reason to choose it. The feature list for people without one leaves out segments, automatic branding, blog content and store products, and you'd do better with MailerLite.
+
+**Where Squarespace shines:**
+- **The design carries over**: Emails match your site from the first draft, which is the closest thing here to what Flodesk users are used to.
+- **Your shop is connected**: Products and discount codes can go straight into an email without copying images and prices.
+- **Unlimited contacts**: A large list you rarely write to won't cost you extra.
+
+**What could be improved:**
+- **Writing more costs more**: With Flodesk, a second email in the week is free.
+- **It depends on the website**: Most of the useful features only work with a Squarespace site.
+- **Prices are hard to compare**: Only the smallest plan's price is easy to find.
+
+#### Squarespace Email Campaigns pricing
+
+There are several sizes, all based on monthly emails:
+
+- **Smallest**: $8/month for 500 emails.
+- **Larger sizes**: up to 500,000 emails a month, priced on their page. Paying yearly saves up to 30%.
 
 ### 8. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** businesses whose customer list is in three places
+- **Best for:** businesses that keep customer details in several apps
+- **Pricing:** Standard from $20/month; Essentials from $13/month; small free plan
+- **What stands out:** more than 300 integrations
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to more than 300 other apps. You take bookings in one, payments in another, and there's probably a spreadsheet too. Mailchimp very likely talks to at least one of them, so new customers can turn up on your list without anybody typing.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to a very long list of other software. If you take bookings in one app and payments in another, there's a good chance it works with at least one of them. New customers can then land on your mailing list without anyone copying their address.
 
-As an escape from Flodesk's price, though, it's a short one. At 500 people you pay $20. At 1,500 you're at $45, which is where you started, and then it keeps going. It also charges for people who've unsubscribed until you archive them. After a few years of never thinking about your list size, that takes some getting used to.
+The Standard plan has 5 seats, up to 200 automated flows and AI that helps with writing and design. Essentials is cheaper but limits flows to four steps, so it's better for plain newsletters.
 
-**Pros:**
-- 300+ integrations
-- Five logins on Standard
+As a way to save money on Flodesk, it only works for very small lists. Standard costs $20 a month at 500 contacts and $45 at 1,500, which is about what you pay now, and it reaches $60 at 2,500. It also counts people who've unsubscribed until you archive them, something Flodesk users have never had to think about.
 
-**Cons:**
-- More expensive than Flodesk soon after 1,500 people
-- Unsubscribed people stay on the bill until you archive them
+#### Mailchimp pros and cons
 
-**Pricing (Standard):**
-- 500 contacts: $20/month
-- 1,500 contacts: $45/month
+Choose Mailchimp for its connections. If your booking system or shop is on its list, you'll save time every week, and that may be worth more than the difference in price.
+
+If nothing you use needs connecting, there's little reason to pay for it. You'd get similar emails and automations from MailerLite for less than half the price at 1,000 people.
+
+**Where Mailchimp shines:**
+- **It works with what you already use**: With 300+ integrations, your booking or payment tool is likely to be covered.
+- **Five seats on Standard**: That's two more than Flodesk's $99 plan, at a lower price for small lists.
+- **Lots of ready-made templates**: You won't have to start from a blank page, although it takes more work to get a distinctive look.
+
+**What could be improved:**
+- **The price passes Flodesk early**: From just over 1,500 contacts, Standard costs more than $46.
+- **Unsubscribed people stay on the bill**: You have to archive them yourself to stop paying for them.
+- **The free plan is tiny**: 250 contacts and 500 emails a month won't last long.
+
+#### Mailchimp pricing
+
+You pay for the number of contacts stored:
+
+- **Free**: 250 contacts and 500 emails a month.
+- **Essentials**: $13/month for 500 contacts, $26.50 for 1,500, $45 for 2,500.
+- **Standard**: $20/month for 500 contacts, $45 for 1,500, $60 for 2,500.
+- **Premium**: $350/month for up to 10,000 contacts, with unlimited seats.
+
+## Which Flodesk Alternative Is Right for You?
+
+Start with whatever is bothering you about Flodesk:
+
+- You also need social posts and forms, and there's more than one of you: **Claritia**
+- You want something similar with a smaller bill: **MailerLite**
+- You want to send emails without paying: **Sender**
+- You have a whole committee that needs access: **EmailOctopus**
+- You want to sell a course or a download: **Systeme.io**
+- You want someone to call when it goes wrong: **AWeber**
+- You already have a Squarespace website: **Squarespace Email Campaigns**
+- You need it to connect to your booking or payment app: **Mailchimp**
 
 ## How to Leave Flodesk Without Losing Your Look
 
-Your Flodesk designs won't open anywhere else, so you'll be making your emails again. It goes much faster if you pack first, while you can still get in:
+Your designs won't open in another tool, so you'll be rebuilding your emails. It goes faster if you collect everything while your account is still active:
 
-1. **Write down your colors and fonts.** The exact codes. "Sort of a sage green" won't help you in March.
+1. **Write down your colors and fonts.** Copy the exact color codes, since "sage green" could be a hundred different shades.
 2. **Save your logo and favorite photos** at full size.
-3. **Copy the text of your automated emails,** and how many days there are between them. Everybody forgets the days.
-4. **Take screenshots of your three best emails.** That's your brief for whoever rebuilds them, even if it's you.
-5. **Export your list,** and make sure you can tell who has unsubscribed.
+3. **Copy the text of your automated emails,** along with the number of days between them. The timing is easy to forget.
+4. **Take screenshots of your three best emails.** They're a good reference for whoever rebuilds them.
+5. **Export your list,** and check that you can tell who has unsubscribed.
 
-Do the export before you cancel anything. Flodesk lists it as a feature, but we couldn't tell from its page which plans have it.
+Do the export before you cancel anything. Flodesk lists it as a feature, but we couldn't tell from the pricing page which plans include it.
 
-Then rebuild one email. Only one, the one you send most. Send it to yourself, open it on your phone and put it next to the old one. If it feels like you, do the rest. If it doesn't, you've lost an hour and you still have Flodesk.
+After that, rebuild the one email you send most often. Send it to yourself, open it on your phone and compare it with the old one. If you're happy with it, move the rest. If you aren't, you've only spent an hour and your Flodesk account is still there.
 
 ## Conclusion
 
-Count two things: the people on your list, and the people who need to log in.
+Two numbers decide this: how many people are on your list, and how many people need to log in.
 
-If the second number is one and the first is over 5,000, stay where you are. If you've got 1,000 readers and a friend who wants to help, almost anything here will save you money, and MailerLite is the easy pick. If what you're short of is hours and not dollars, try Claritia, and let it do the first draft of everything.
+If you're on your own with more than 5,000 subscribers, Flodesk is hard to beat, so stay. If you have around 1,000 subscribers and someone who wants to help, nearly every tool here is cheaper, and MailerLite is the easiest place to start. If time is what you're short of, try Claritia and let it write the first draft of the emails, the posts and the form.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Give it your website and see how close the first draft gets to your style.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Enter your website address and see how close the first draft gets to your style.
 
 ## FAQ
 
 ### Is there a free alternative to Flodesk?
 
-Yes. Sender and EmailOctopus are both free for 2,500 subscribers, and Systeme.io for 2,000. All three can send emails on the free plan, and Flodesk's can't.
+Yes. Sender and EmailOctopus are free for up to 2,500 subscribers, and Systeme.io for up to 2,000. Unlike Flodesk's free plan, all three let you send emails.
 
 ### Does Flodesk have automations?
 
-On both paid plans, yes, and they can branch. They aren't on the free one.
+Yes, on both paid plans, and they can split into different paths. The free plan doesn't include them.
 
 ### Can two people use one Flodesk account?
 
-Only on Everything, which is $99 a month, or $79 billed yearly, and has three seats.
+Only on the Everything plan, which has three seats and costs $99 a month, or $79 billed yearly.
 
 ### Which Flodesk alternative has the best design?
 
-For a Squarespace site, Squarespace. Otherwise make the same email in Claritia and MailerLite and look at both. You chose Flodesk because you have an eye, so use it.
+If you have a Squarespace site, Squarespace will match it best. Otherwise, make the same email in Claritia and in MailerLite and compare them on your phone, since taste is something only you can judge.
 
 ### Is Flodesk or beehiiv better for a newsletter?
 
-Flodesk, if the newsletter is there to make your business look good. beehiiv, if you'd like it to earn money from readers or ads. If you're somewhere between the two, our [beehiiv alternatives](/blog/best-beehiiv-alternatives) may help.
+Flodesk is better when the newsletter supports your business and has to look good. beehiiv is better when you want the newsletter itself to earn money from readers or ads. If you're between the two, this comparison of [beehiiv alternatives](/blog/best-beehiiv-alternatives) goes into more detail.

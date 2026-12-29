@@ -7,17 +7,15 @@ kind: email
 date: 2027-08-22
 ---
 
-There are people in your Constant Contact account who signed up on a clipboard.
+Constant Contact is the tool a lot of clubs, charities and small businesses started with, and many have stayed because moving years of contacts sounds like a big job. Then the bill comes up at a budget meeting. At 5,000 contacts, the Standard plan is $110 a month, and somebody asks what else there is.
 
-It was a fair, or an open day, and it was windy. Somebody typed them in on the Monday after, squinting at the handwriting. A few of them still open everything you send. And that's usually why nobody has switched, even though the bill comes up at every budget meeting. Nobody loves the software that much. It's just that everyone's in there.
+There's quite a lot, and most of it costs less. The catch is that Constant Contact bundles several things together. As well as newsletters, you get social posts, events, surveys, texts and phone support, and few of the cheaper tools have all of those. Whether you'll save money depends on how many of them you use.
 
-They can come with you. We'll go through exactly how, at the end. First comes the part for the budget meeting, which is what 8 other tools would charge for the same list. Our example is a county historical society we've made up: 4,700 contacts, two emails a month, and a cemetery walk in October that sells out every year. On Constant Contact's Standard plan it pays $110 a month.
+This guide compares eight alternatives at 500, 5,000 and 10,000 contacts, with nonprofit prices where a company publishes them. For each tool we also say what you'd miss. At the end there's a step-by-step guide to moving your list, including the people who unsubscribed.
 
-Constant Contact's prices are from December 28, 2026, and the others from December 22. One of the 8 is ours, with prices from December 29. Claritia comes first because it covers the emails, posts and event sign-ups that Constant Contact does, but it isn't the cheapest, and if your newsletter is all you send, start with number 2 or 3.
+## What are you paying Constant Contact for?
 
-## What Are You Paying Constant Contact For?
-
-It charges by the number of contacts and by the plan. These are the [monthly prices](https://www.constantcontact.com/pricing):
+It charges by your number of contacts and by plan. These are the [monthly prices](https://www.constantcontact.com/pricing), read on December 28, 2026:
 
 | Contacts | Lite | Standard | Premium |
 |---|---|---|---|
@@ -25,160 +23,198 @@ It charges by the number of contacts and by the plan. These are the [monthly pri
 | 5,000 | $80 | $110 | $200 |
 | 10,000 | $120 | $160 | $275 |
 
-Then look at what comes with it. Lite has one user and one automation template, so one ready-made series such as a welcome. Standard has three of each. You need Premium to build as many of your own as you like, and at 5,000 contacts that's $200 a month. Two of the tools below give you dozens for less than $50.
+The plans also limit users and automations. Lite has one user and one automation template, so you could have a welcome series and nothing else. Standard has three of each. To build as many automations as you like, you need Premium, which is $200 a month at 5,000 contacts. Several tools below include dozens for less than $50.
 
-What you do get everywhere is a wide set of tools: social posts, events, surveys, and a phone number with a person at the end of it. If you've ever called it on a bad afternoon, you know what that's worth. Write down which of those you've used in the last year. That's your shopping list, and it's often shorter than people expect.
+Before you compare anything, write down which features you've used in the past year. If the list is "the newsletter," you're paying for a lot that you don't need.
 
-### Three Ways to Pay Less Without Leaving
+### Three ways to pay less without leaving
 
-- **Go down to Lite.** If one person sends the newsletter, that's $30 a month less at 5,000 contacts, or $360 a year. You'd have 50,000 emails a month, and the society sends 9,400.
-- **Remove the addresses that bounce.** Unsubscribed people [don't count toward your bill](https://community.constantcontact.com/ask-the-community/post/are-we-charged-for-the-unsubscribed-contacts-we-have-in-constant-contact-B7yV85ZQViShguh), but bounced ones do until you delete them. In a list with fourteen years of old work emails in it, there may be quite a few.
-- **Ask about the nonprofit price.** Constant Contact's pricing page offers registered nonprofits 20% off for paying six months ahead and 30% off for twelve. It doesn't apply if you pay monthly, and they have to approve you before you buy. So check it's still the same when you call.
+- **Move down to Lite.** If only one person sends the newsletter, this saves $30 a month at 5,000 contacts, or $360 a year. You can still send 10 emails a month to each contact.
+- **Delete the addresses that bounce.** Unsubscribed people [don't count toward your bill](https://community.constantcontact.com/ask-the-community/post/are-we-charged-for-the-unsubscribed-contacts-we-have-in-constant-contact-B7yV85ZQViShguh), but bounced ones do until you remove them. An older list can hold a lot of them.
+- **Ask about the nonprofit price.** Registered nonprofits are offered 20% off for paying six months ahead and 30% off for twelve. It doesn't apply to monthly payments, and you need to be approved before you buy.
 
-Businesses can pay ahead too, for up to 15% off. Just read step 1 of the moving section first, because that money doesn't come back.
+Businesses can pay ahead as well, for up to 15% off. Prepayments aren't refunded, so don't do this if you might leave within the year.
 
-With the nonprofit's 30% off, the society's $110 becomes $77. Keep that number in mind if you're a nonprofit. It's the one to beat.
+If you're a nonprofit, the 30% discount brings Standard at 5,000 contacts from $110 to $77 a month. That's the price to compare the others with.
 
-## The 8 Best Constant Contact Alternatives in 2027
+## What to look for in an alternative
 
-### Quick match
+- **Do you run events?** Constant Contact has event tools built in. Claritia's forms can take sign-ups and payments, and with most of the others you'd need a separate ticket service.
+- **Will you miss the phone?** AWeber offers phone support on its Plus plan, and Mailchimp on Premium. The rest rely on email and chat.
+- **How many people log in?** If three people use your Standard plan now, look for a tool that includes at least three.
+- **Is there a nonprofit discount?** Five of the eight tools publish one, from 15% to 50%.
 
-| What you use Constant Contact for | Start with |
-|---|---|
-| Emails, social posts and event sign-ups, all three | [Claritia](#1-claritia) |
-| A newsletter that several people work on | [MailerLite](#2-mailerlite) |
-| A newsletter, and that's honestly it | [EmailOctopus](#3-emailoctopus) |
-| Texts as well as emails | [Zoho Campaigns](#4-zoho-campaigns) |
-| Automations you keep having to upgrade for | [Moosend](#5-moosend) |
-| Calling support | [AWeber](#6-aweber) |
-| Feeding names in from your ticket or donation system | [Mailchimp](#7-mailchimp) |
-| Teaching people things | [GetResponse](#8-getresponse) |
+## The 8 best Constant Contact alternatives in 2027
+
+Each price is for a month, billed monthly, with two emails to everyone on the list. The last column is the 5,000-contact price for a nonprofit:
+
+| Tool | Best for | 500 | 5,000 | 10,000 | 5,000, nonprofit |
+|---|---|---|---|---|---|
+| [Claritia](#1-claritia) | Emails, posts and event sign-ups together | $59 | $59 | $74 | None published |
+| [MailerLite](#2-mailerlite) | A regular newsletter for less | $12 | $49 | $89 | $34.30 |
+| [EmailOctopus](#3-emailoctopus) | Only a newsletter | $10 | $31.50 | $44.50 | $25.20 |
+| [Zoho Campaigns](#4-zoho-campaigns) | Texts as well as emails | $4 | $31 | $49 | None we could find |
+| [Moosend](#5-moosend) | Unlimited automations | $9 | $48 | $88 | $36 |
+| [AWeber](#6-aweber) | Phone support and a free move | $15 | $60 | $100 | None listed |
+| [Mailchimp](#7-mailchimp) | Connecting to other systems | $20 | $100 | $135 | $85 |
+| [GetResponse](#8-getresponse) | Webinars and courses | $19 | $54 | $79 | $27 |
+| Constant Contact Standard | Staying where you are | $35 | $110 | $160 | $77, paid a year ahead |
+
+The prices are for MailerLite Comfort, EmailOctopus Pro, Zoho Campaigns Standard, Moosend Pro, AWeber Lite, Mailchimp Standard and GetResponse Starter, whose smallest size is 1,000 contacts. Those come from the companies' own pages on December 22, 2026, while Claritia's are from December 29.
+
+Claritia's is the only price that changes with how often you write. With one email a week, it would be $74 for 5,000 contacts and $104 for 10,000.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** small teams where the event is one job and telling everyone about it is five
+- **Best for:** small teams that promote events with emails, social posts and a sign-up form
+- **Pricing:** Free plan; Growth $59/month for 10,000 emails; Pro and Scale for more; 14-day free trial
+- **What stands out:** it drafts everything an event needs from one description
 
-The cemetery walk needs an invitation. It also needs a page where people can book, a reminder with "bring a flashlight" in it, a few posts for Facebook, and a thank-you with a photo afterward. In Constant Contact you can do all of those, one after another, each from an empty screen.
+[Claritia](/) is an AI marketing platform that covers most of what people use Constant Contact for: email, social posts and event sign-ups. The difference is how you make them. In Constant Contact you create the invitation, the booking page, the reminder and the Facebook posts one at a time. In Claritia you'd type something like "Fill our cemetery walk on October 16, 60 places, $15 each," and get drafts of all of them on one calendar.
 
-[Claritia](/) is an AI marketing platform that does them together, and it's our own product. You'd type "Fill our cemetery walk on October 16, 60 places, $15 each." It comes back with the emails, the posts and [the form](/platform/forms), written in the style of your website and laid out on a calendar. You correct the date of the 1849 fire, which it had no way of knowing, and approve each piece. Nothing is sent or posted until somebody does. The form can take the $15 as well.
+The [form](/platform/forms) can take the $15 too, on any paid plan. Follow-up emails can go out automatically after someone books. The design and tone come from your website, but you'll need to check the facts, since the software can't know which stories about the cemetery are true. Each piece waits for your approval before it's sent or posted.
 
-It charges for emails sent. At 9,400 a month, the society fits in the $59 plan, and a contact who hears from you once a year costs you once a year. Every volunteer can have their own login.
+You pay for emails sent. A list of 4,700 people with two emails a month comes to 9,400, which fits in the $59 plan. Contacts are free to store, and every volunteer can have a login.
 
-Two honest warnings. We don't publish a nonprofit discount, and five tools below do. And there's no phone line to call on the $59 plan. You'd write to us and hear back within one business day.
+There are some gaps for nonprofits in particular. Claritia doesn't publish a nonprofit discount, and there's no phone number to call. Support answers by email within one business day.
 
-**What you'd miss from Constant Contact:** phone support, and texts, unless you connect your own Twilio account for those.
+#### Claritia pros and cons
 
-**Pros:**
-- One sentence turns into the emails, posts and form
-- No charge for contacts or for logins
-- [Made with small nonprofits in mind](/solutions/nonprofits), with donation and volunteer forms
+If promoting an event means an evening of copying the same details into four places, Claritia will save you the most work of the tools here. It also has [forms and examples for nonprofits](/solutions/nonprofits), such as donation and volunteer sign-ups.
 
-**Cons:**
-- More than you need, and more than you'd have to pay, for a plain newsletter
-- No published discount for nonprofits
-- Posts to Facebook, Instagram, LinkedIn and X only
+If you mainly send a newsletter, it's more than you need. MailerLite and EmailOctopus do that job for less, and both have a discount for nonprofits.
 
-**[Pricing](/pricing):**
-- Free: $0 for 500 emails, for one person
-- Growth: $59/month for 10,000 emails, or $47 if you pay for the year
-- Every 10,000 emails after that: $15, up to three times
+**Where Claritia shines:**
+- **Sign-up and payment are in the same form**: You don't need a separate ticket service for a small paid event.
+- **The bill doesn't depend on your list**: Someone who only gets your yearly appeal costs you one email a year.
+- **Unlimited logins on paid plans**: Constant Contact Standard stops at three users.
 
-**The society pays:** $59 a month
+**What could be improved:**
+- **No nonprofit price**: Five other tools here publish one, and GetResponse's is 50%.
+- **Texts need a Twilio account**: You'd have to open one yourself and connect it, while Constant Contact sells texts from $10 a month.
+- **Only four social networks**: It posts to Facebook, Instagram, LinkedIn and X.
+
+#### Claritia pricing
+
+For an organization of this size, these are the [plans](/pricing) that matter:
+
+- **Free**: $0, with 500 emails and 100 form submissions a month for one person.
+- **Growth**: $59 a month, or $47 if you pay for a year. It includes 10,000 emails and form payments, and more emails cost $15 per 10,000, up to three times.
+- **Pro**: $199 a month, or $159 if you pay for a year, for 50,000 emails.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** most people who are reading this because of the invoice
+- **Best for:** organizations that want a similar newsletter tool for less than half the price
+- **Pricing:** Free plan up to 250 subscribers; Comfort from $12/month; Power from $25/month
+- **What stands out:** 30% off for nonprofits, including on monthly payments
 
-[MailerLite](https://www.mailerlite.com/) is an email marketing tool with automations, forms, landing pages and small websites. If somebody has been building your newsletter in Constant Contact by dragging in a photo, a heading and a button, they can do the same here on the first morning.
+[MailerLite](https://www.mailerlite.com/) is an email marketing tool with automations, forms, landing pages and small websites. If whoever makes your newsletter is used to dragging in a photo, a heading and a button, they'll find the same approach here and won't need long to settle in.
 
-For 5,000 contacts it's $49 a month. That's $61 less than Standard, or $732 a year, and you'd have room for 50 automations where you now have three. Three people can log in, so nothing changes for a team that's used to Standard.
+At 5,000 contacts, the Comfort plan is $49 a month. That's $61 less than Constant Contact Standard, or $732 over a year. You'd also go from three automations to 50, so you can finally add the reminder for lapsed members or the thank-you after a donation. Three people can log in, as they can now.
 
-There are no texts that we could find, and no event tool. For the walk you'd put up a landing page with a form and collect the money somewhere else. MailerLite also has its own [guide to moving from Constant Contact](https://www.mailerlite.com/help/migrate-from-constant-contact), and that takes some of the fear out of it.
+You'd lose events and texts. For a paid event, you'd make a landing page with a form and collect the money through another service. MailerLite has its own [guide to moving from Constant Contact](https://www.mailerlite.com/help/migrate-from-constant-contact), which takes some of the worry out of the switch.
 
-**What you'd miss from Constant Contact:** events, texts and the phone number. Live chat only starts on the more expensive plan.
+#### MailerLite pros and cons
 
-**Pros:**
-- Less than half of Standard's price
-- 30% off for nonprofits, even if you pay monthly
-- Easy for whoever takes over next
+For most people who came here because of the bill, MailerLite is the one to try first. It covers the newsletter properly, and it's easy to hand over to the next volunteer.
 
-**Cons:**
-- No event sign-ups with tickets
-- Help by email on the Comfort plan
-- The bill still grows with the list
+If you call Constant Contact's support line often, think about AWeber instead. MailerLite's Comfort plan only has help by email.
 
-**[Pricing](https://www.mailerlite.com/pricing) (Comfort):**
-- 500 contacts: $12/month
-- 5,000 contacts: $49/month
-- 10,000 contacts: $89/month
+**Where MailerLite shines:**
+- **A large saving without a big change**: You keep doing the same work and pay less than half.
+- **The nonprofit discount is easy to use**: You don't have to pay a year ahead, and 5,000 contacts come to $34.30 a month.
+- **Unsubscribed and bounced people don't count**: Constant Contact charges for bounced addresses until you delete them.
 
-**The society pays:** $49 a month, or $34.30 as a nonprofit
+**What could be improved:**
+- **No event tool**: Selling tickets or managing a guest list has to happen somewhere else.
+- **Live chat costs more**: It starts on the Power plan, at $69 for 5,000 contacts.
+
+#### MailerLite pricing
+
+These are the [Comfort](https://www.mailerlite.com/pricing) prices before any discount. Paying yearly takes 10% off, and nonprofits get the larger 30% in its place:
+
+- **500 contacts**: $12 a month.
+- **5,000 contacts**: $49 a month, or $69 for Power with unlimited users.
+- **10,000 contacts**: $89 a month, or $129 for Power.
 
 ### 3. EmailOctopus
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Best for:** one newsletter, sent by whoever's turn it is
+- **Best for:** groups that send one newsletter and share the job
+- **Pricing:** Free for up to 2,500 subscribers; Pro from $10/month
+- **What stands out:** one of the lowest prices here, with unlimited users
 
-[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. It suits the person who opens Constant Contact twice a month, copies the last issue, changes the text and closes it again. All those other menus were for somebody else.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. It suits someone who opens Constant Contact twice a month, copies the last issue, changes the text and sends it. If you've never touched the events or surveys menus, there's little here you'd miss.
 
-If that's you, the saving is large. At 5,000 contacts it's $31.50, so $942 a year stays with the society, and that's before the 20% it gives nonprofits for good. Everyone can have a login on Pro.
+The saving is large. At 5,000 contacts, Pro costs $31.50 a month, so you'd keep $942 a year compared with Constant Contact Standard. Nonprofits also get 20% off for as long as they're customers, which brings it to $25.20. Everyone in your group can have a login.
 
-Under 2,500 contacts you may not have to pay at all. The free plan lets one person send up to 10,000 emails a month, with EmailOctopus's logo at the bottom.
+If you have fewer than 2,500 contacts, you may not need to pay at all. The free plan allows 10,000 emails a month for one user, with EmailOctopus branding on your emails.
 
-**What you'd miss from Constant Contact:** nearly everything apart from the newsletter. No events, no surveys and no social posts on its plan list. If you never opened them, you'll miss nothing.
+#### EmailOctopus pros and cons
 
-**Pros:**
-- Cheap at every size
-- A free plan for 2,500 contacts
-- As many logins as you like on Pro
+EmailOctopus is ideal for a club, a school group or a small charity whose marketing is a single newsletter.
 
-**Cons:**
-- Light on automation
-- Nothing for events
-- Simple templates
+It's too basic if you need events, surveys or social posts, since none of those are on its plans. Claritia covers the forms and posts, and staying with Constant Contact covers all three.
 
-**[Pricing](https://emailoctopus.com/pricing) (Pro):**
-- 500 contacts: $10/month, or free with one login
-- 5,000 contacts: $31.50/month
-- 10,000 contacts: $44.50/month
+**Where EmailOctopus shines:**
+- **It's cheap at every size**: Even with 10,000 contacts, Pro is $44.50 a month, compared with $160 for Constant Contact Standard.
+- **Volunteers can share the work**: Unlimited users means nobody has to pass a password around when the editor changes.
+- **There's not much to learn**: You could show someone the whole process in one sitting.
 
-**The society pays:** $31.50 a month, or $25.20 as a nonprofit
+**What could be improved:**
+- **It only does newsletters**: You'd need other tools for everything else that Constant Contact includes.
+- **Automation isn't its strength**: For a detailed series after someone joins, MailerLite or Moosend will give you more control.
+
+#### EmailOctopus pricing
+
+[Pro](https://emailoctopus.com/pricing) is billed by subscribers, and yearly payment takes about 10% off:
+
+- **500 contacts**: $10 a month, or use the free plan with one login.
+- **5,000 contacts**: $31.50 a month, or $28 billed yearly.
+- **10,000 contacts**: $44.50 a month, or $40 billed yearly.
 
 ### 4. Zoho Campaigns
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Best for:** anyone who's had to cancel something because of rain
+- **Best for:** anyone who needs to text people as well as email them
+- **Pricing:** Free plan up to 500 contacts; Standard from $4/month; Professional from $6/month
+- **What stands out:** email, texts and WhatsApp for $31 a month at 5,000 contacts, plus message credits
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email tool that also sends texts and WhatsApp messages. When there's a thunderstorm over the cemetery at five o'clock, an email is no good to the people already putting their boots on. A text is.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email marketing tool that also sends texts and WhatsApp messages. Texts matter if you run outdoor events. When a storm comes in at five o'clock, an email won't reach the people who are already on their way.
 
-Constant Contact does texts too, from $10 a month on top of Lite or Standard. With Zoho, 5,000 contacts cost $31 with unlimited emails and ten logins, and you buy message credits separately. It's the lowest price here for a list of 5,000.
+Constant Contact can send texts too, from $10 a month on top of Lite or Standard. With Zoho you pay $31 for 5,000 contacts on Standard, which includes unlimited emails and 10 users, and you buy text credits separately. It's the lowest price in the table for a list that size.
 
-You'll pay for it in patience. Zoho makes dozens of business programs and this feels like one of them, with a lot of settings and not much hand-holding. If the person who does your newsletter has only just made peace with Constant Contact, show it to them before you sign anything.
+It's a bigger change than MailerLite, though. Zoho makes dozens of business products, and Campaigns has more settings and fewer explanations than Constant Contact. If the person who does your newsletter isn't comfortable with software, let them try it before you decide.
 
-**What you'd miss from Constant Contact:** how simple it is, and events.
+#### Zoho Campaigns pros and cons
 
-**Pros:**
-- $31 a month with ten logins
-- Texts and WhatsApp in the same place
-- Unlimited emails
+Zoho Campaigns offers the most for the money if you have someone reasonably technical to set it up. A sports league or an event organizer who depends on texts will get good use out of it.
 
-**Cons:**
-- Takes a while to find your way around
-- The better automations are on Professional, $52 at this size
-- We couldn't find a published nonprofit discount
+If your newsletter is made by a volunteer who's only just gotten used to Constant Contact, MailerLite is a much gentler move.
 
-**[Pricing](https://www.zoho.com/campaigns/pricing.html) (Standard):**
-- 500 contacts: $4/month
-- 5,000 contacts: $31/month
-- 10,000 contacts: $49/month
+**Where Zoho Campaigns shines:**
+- **Lots of users for little money**: Standard includes 10, and Constant Contact Standard includes three for more than three times the price.
+- **Three channels in one tool**: You can write the email and the text for an event in the same place.
+- **No sending limit on paid plans**: Extra reminders before an event are free.
 
-**The society pays:** $31 a month, plus any texts
+**What could be improved:**
+- **It's harder to learn**: Allow more time for this move than for any other on the list.
+- **Automations with branches need Professional**: That's $52 a month at 5,000 contacts, which is still under half of what you pay now.
+- **No nonprofit price that we could find**: Ask, since the question appears on its page without an answer we could read.
+
+#### Zoho Campaigns pricing
+
+The [Standard plan](https://www.zoho.com/campaigns/pricing.html) covers newsletters, A/B tests and the text and WhatsApp builder:
+
+- **500 contacts**: $4 a month.
+- **5,000 contacts**: $31 a month, or $23.25 billed yearly.
+- **10,000 contacts**: $49 a month, or $36.75 billed yearly.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next event. Type what it is and when, and see the invitation, the posts and the sign-up form.
 
@@ -186,198 +222,207 @@ You'll pay for it in patience. Zoho makes dozens of business programs and this f
 
 [![Moosend's homepage](/assets/blog/tools/moosend.webp)](https://moosend.com/)
 
-**Best for:** people who want proper automation and thought they'd need Premium
+- **Best for:** people who want proper automations without paying for Premium
+- **Pricing:** Pro from $9/month; custom plans for extras; 30-day free trial
+- **What stands out:** unlimited automations and emails from the first paid plan
 
-[Moosend](https://moosend.com/) is an email tool with unlimited emails and unlimited automations on its one paid plan. It's $48 a month for 5,000 contacts. To build your own automations without a limit at Constant Contact you'd be on Premium, for $200.
+[Moosend](https://moosend.com/) is an email tool with automations, landing pages, forms and A/B tests on one main plan. If you've been thinking about upgrading to Constant Contact Premium for its automations, compare it with this first. At 5,000 contacts, Premium is $200 a month and Moosend Pro is $48.
 
-Now for the odd part. Moosend belongs to Constant Contact. It says so on its own website. So you can leave the company, pay less than half, and still be a customer of the company.
+You can start from a ready-made recipe, such as a welcome series or a reminder for people who've gone quiet, and change it to suit you. Five people can log in, two more than on Constant Contact Standard.
 
-There's nothing wrong with that. The products are separate, and so are the prices. But if you're leaving because of how you were treated, you should know who you'd be paying. And if you're thinking about a whole year, read [what we know about Moosend's new owner](/blog/best-moosend-alternatives) first.
+There's one thing you should know before you sign up. Moosend is owned by Constant Contact, and says so on its website. The products and prices are separate, but if you're leaving because you were unhappy with the company, you'd still be its customer. Our article on [Moosend alternatives](/blog/best-moosend-alternatives) has more about what that could mean.
 
-**What you'd miss from Constant Contact:** events, texts and social posts. Moosend sends people back to Constant Contact for those.
+#### Moosend pros and cons
 
-**Pros:**
-- Unlimited emails and automations
-- 25% off for nonprofits
-- Five logins
+Moosend is a good choice if you want to do more with automations and only care about email. Nonprofits get 25% off, on top of the discount for paying yearly.
 
-**Cons:**
-- Same owner as the tool you're leaving
-- A big jump in price past 10,000 contacts
-- No events, posts or texts
+If you use events, texts or social posts, it isn't a replacement. Moosend's own site sends people to Constant Contact for those.
 
-**[Pricing](https://moosend.com/pricing/) (Pro):**
-- 500 contacts: $9/month
-- 5,000 contacts: $48/month
-- 10,000 contacts: $88/month
+**Where Moosend shines:**
+- **Much cheaper automations**: You'd save $152 a month compared with Premium at 5,000 contacts.
+- **A long trial**: Thirty days without a card is enough to send a couple of real newsletters to part of your list.
+- **Room for five people**: That covers most committees without paying extra.
 
-**The society pays:** $48 a month, or $36 as a nonprofit
+**What could be improved:**
+- **It has the same owner**: For some readers that won't matter, and for others it'll rule it out.
+- **Email only**: Events, texts and posts would each need another tool.
+
+#### Moosend pricing
+
+You get the same features at every size on [Pro](https://moosend.com/pricing/):
+
+- **500 contacts**: $9 a month, or $7 billed yearly.
+- **5,000 contacts**: $48 a month, or $36 for nonprofits.
+- **10,000 contacts**: $88 a month, or $70 billed yearly.
 
 ### 6. AWeber
 
 [![AWeber's homepage](/assets/blog/tools/aweber.webp)](https://www.aweber.com/)
 
-**Best for:** people who'd rather have someone else do the moving
+- **Best for:** people who want good support and help with the move
+- **Pricing:** at 5,000 contacts, Lite is $60/month and Plus is $90; 14-day free trial
+- **What stands out:** its team can move your account for you at no charge
 
-[AWeber](https://www.aweber.com/) is an email marketing tool from the same generation as Constant Contact, and it feels related. There's support at any hour of the day, with phone support on the Plus plan. If what you like about Constant Contact is that somebody picks up, this is the closest replacement.
+[AWeber](https://www.aweber.com/) is an email marketing tool with automations, landing pages, sign-up forms and simple online sales. It's the closest match to Constant Contact in how it looks after customers. Support is available around the clock, and the Plus plan includes help by phone.
 
-It'll also do the move for you, for free. Its team takes over [your lists, templates, forms and automations within five business days](https://www.aweber.com/migration.htm). One of its own pages ties that to the Plus plan, so ask before you choose Lite.
+It will also do the moving. AWeber says its team transfers [your lists, templates, forms and automations within five business days](https://www.aweber.com/migration.htm), free of charge. One of its pages connects that offer to the Plus plan, so confirm it before you choose Lite.
 
-At $60, Lite saves the society $600 a year. It stops at three automations, the same number as Standard, and at a single list, which could be a squeeze if members and visitors have always been kept apart. Plus takes those limits off and costs $90. That's $20 less than you pay today, so by then you're moving for the features and the savings are a bonus.
+At 5,000 contacts, Lite costs $60 a month and saves you $600 a year over Constant Contact Standard. It has three users and three automations, the same as you have now, but only one list, which is awkward if you keep members and visitors apart. Plus removes all of those limits and costs $90, so the saving shrinks to $20 a month.
 
-**What you'd miss from Constant Contact:** events and texts.
+#### AWeber pros and cons
 
-**Pros:**
-- People to talk to, day and night
-- They move your account for you
-- Three logins on Lite, unlimited on Plus
+Choose AWeber if support is what you value most in Constant Contact and the thought of moving everything yourself has kept you there.
 
-**Cons:**
-- Dearer than everything above it on this list
-- One list and three automations on Lite
-- No nonprofit discount on its pricing page
+If price is the reason you're leaving, MailerLite and Moosend both cost less and include more automations than Lite does.
 
-**[Pricing](https://www.aweber.com/pricing.htm) (Lite):**
-- 500 contacts: $15/month
-- 5,000 contacts: $60/month
-- 10,000 contacts: $100/month
+**Where AWeber shines:**
+- **You can get help from a person**: Lite has 24/7 support, and Plus adds priority help by phone, chat and email.
+- **The move is done for you**: Copying templates and rebuilding forms is the slowest part of switching.
+- **You can sell from your pages**: Products and subscriptions can go on a landing page, with a fee of 1% on Lite or 0.6% on Plus.
 
-**The society pays:** $60 a month, or $90 with phone support
+**What could be improved:**
+- **It isn't cheap**: Lite costs $11 more than MailerLite at 5,000 contacts and has far fewer automations.
+- **One list on Lite**: You'd have to combine your groups or pay for Plus.
+- **No nonprofit discount on its pricing page**: Ask before you budget for one.
+
+#### AWeber pricing
+
+[Lite](https://www.aweber.com/pricing.htm) allows 10 emails a month per contact, and Plus allows 12:
+
+- **500 contacts**: $15 a month on Lite, or $30 on Plus.
+- **5,000 contacts**: $60 a month on Lite, or $90 on Plus.
+- **10,000 contacts**: $100 a month on Lite, or $135 on Plus.
 
 ### 7. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** organizations with names coming in from three other systems
+- **Best for:** organizations whose contacts come from several other systems
+- **Pricing:** Free plan up to 250 contacts; Essentials from $13/month; Standard from $20/month; Premium from $350/month
+- **What stands out:** it connects to more than 300 other apps
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to more than 300 other apps. If your tickets are sold in one place, your donations arrive in another, and somebody carries the names across by hand every Friday, Mailchimp might end that. Look up your two systems in its list of integrations before you go any further.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool with automations, forms, landing pages and a large list of integrations. If you sell tickets in one system, take donations in another and copy the names across by hand, Mailchimp might be able to do that for you. Look up both systems in its integrations list before you go any further.
 
-It won't do much for the bill. Standard is $100 for 5,000 contacts, so you'd save $10 a month.
+Don't expect to save much. At 5,000 contacts, Standard is $100 a month, which is $10 less than Constant Contact Standard. You do get more for it, including up to 200 automations and five users.
 
-And there's a trap for old lists in particular. Mailchimp [counts people who've unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/), and Constant Contact doesn't. Say 900 people have left the society's list over the years. If you bring them along, which you should, you suddenly have 5,600 contacts, and the price goes to $135. That's more than you pay now. Archive those 900 as soon as they're in. They stay on file, they stay unsubscribed, and they stop counting.
+Older lists need some care. Mailchimp [counts people who've unsubscribed](https://mailchimp.com/help/about-mailchimp-pricing-plans/), and Constant Contact doesn't. If you have 4,700 active contacts and bring along 900 who've left, Mailchimp sees 5,600 and the price goes up to $135. Archive those 900 as soon as you've imported them. They'll stay unsubscribed, and they'll no longer count.
 
-**What you'd miss from Constant Contact:** events, and phone support unless you're on Premium.
+#### Mailchimp pros and cons
 
-**Pros:**
-- Connects to more or less everything
-- 200 automations on Standard
-- [Its own instructions](https://mailchimp.com/help/migrate-constant-contact-mailchimp/) for people coming from Constant Contact
+Mailchimp is worth it if a connection to your ticket or donation system would save you hours each month.
 
-**Cons:**
-- Hardly cheaper
-- Unsubscribed people count until you archive them
-- 15% off for nonprofits, the smallest discount here
+If you don't need that, you'd be going through a move for $10. EmailOctopus or MailerLite would make a real difference to your budget.
 
-**[Pricing](https://mailchimp.com/pricing/marketing/) (Standard):**
-- 500 contacts: $20/month
-- 5,000 contacts: $100/month
-- 10,000 contacts: $135/month
+**Where Mailchimp shines:**
+- **The best chance of connecting your other tools**: If both your systems are supported, new names can arrive by themselves and nobody has to retype them.
+- **Plenty of automations on Standard**: Up to 200, compared with three on your current plan.
+- **Good instructions**: Mailchimp has [a guide for people coming from Constant Contact](https://mailchimp.com/help/migrate-constant-contact-mailchimp/).
 
-**The society pays:** $100 a month, or $85 as a nonprofit
+**What could be improved:**
+- **It's hardly cheaper**: With unsubscribed people included, it can even cost more than you pay today.
+- **Phone support is only on Premium**: That starts at $350 a month.
+- **A small nonprofit discount**: At 15%, it's the lowest of the five published here.
+
+#### Mailchimp pricing
+
+[Standard](https://mailchimp.com/pricing/marketing/) is the plan closest to what you have:
+
+- **500 contacts**: $20 a month, or $13 for Essentials.
+- **5,000 contacts**: $100 a month, or $75 for Essentials with four-step automations.
+- **10,000 contacts**: $135 a month, or $110 for Essentials.
 
 ### 8. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** groups that teach, and anyone stuck in a prepaid year
+- **Best for:** groups that teach, and anyone who has prepaid another provider
+- **Pricing:** at 5,000 contacts, Starter is $54/month, Marketer $95 and Creator $109
+- **What stands out:** charities get 50% off, even when they pay monthly
 
-[GetResponse](https://www.getresponse.com/) is an email tool that can also run live webinars and online courses. A historical society has more to teach than most. An evening online about reading old census records could bring in people who'll never make it to the county, and the invitation, the evening and the follow-up would all come from one place. You need the Creator plan for that, at $109.
+[GetResponse](https://www.getresponse.com/) is an email platform that can also run live webinars and online courses. If your organization has knowledge to share, that can bring in people who live too far away to visit. A historical society could hold an evening online about reading old census records, with the invitation, the session and the follow-up in one tool. That needs the Creator plan, at $109 a month for 5,000 contacts.
 
-If you only want email, Starter is $54 with unlimited sends. It has a welcome series and one automation of your own.
+If you only want email, Starter is $54 at the same size, with unlimited sends. It includes a welcome series and one automation of your own.
 
-Two things on its [pricing page](https://www.getresponse.com/pricing) are worth a call. Charities get half off every monthly plan, which makes Starter $27. And for businesses that qualify, GetResponse covers what's left of the contract with your old provider. If you've paid Constant Contact a year ahead, ask if that means you.
+Two offers on its [pricing page](https://www.getresponse.com/pricing) deserve a call. Charities pay half price on all monthly plans, so Starter would be $27. And for businesses that qualify, GetResponse covers the time left on a contract with another provider. If you've already paid Constant Contact for a year, ask whether that applies to you.
 
-**What you'd miss from Constant Contact:** texts, and in-person events. Its events are the online kind.
+#### GetResponse pros and cons
 
-**Pros:**
-- 50% off for charities, on monthly plans too
-- Webinars and courses on Creator
-- Unlimited emails
+GetResponse is a strong option for a charity, or for any group that wants to teach online. At half price, Creator would be $54.50 a month at 5,000 contacts, webinars included.
 
-**Cons:**
-- One automation of your own on Starter
-- $95 or more once you need several
-- Texts only on the custom plan
+If your events are in person, it won't help with those. Claritia's forms can handle bookings and payments, or you could keep Constant Contact for its event tools.
 
-**Pricing (Starter):**
-- 1,000 contacts, its smallest size: $19/month
-- 5,000 contacts: $54/month
-- 10,000 contacts: $79/month
+**Where GetResponse shines:**
+- **The largest charity discount here**: It's half off, and you don't have to pay ahead.
+- **Teaching tools are built in**: Webinars and courses for up to 500 students come with Creator.
+- **Your prepaid year may not be lost**: If you qualify, you won't have to pay two providers at once.
 
-**The society pays:** $54 a month, or $27 as a charity
+**What could be improved:**
+- **Starter only has one custom automation**: Constant Contact Standard gives you three.
+- **It gets expensive for businesses**: Unlimited automations cost $95 a month at this size without the charity discount, when Moosend has them for $48.
+- **No texts below Enterprise**: They're only listed on the custom plan.
 
-## Constant Contact Alternatives Comparison
+#### GetResponse pricing
 
-Same list in every column, two emails a month to everybody, billed monthly and before any discount. The last column is the 5,000 price again, for nonprofits.
+Starter is enough for newsletters. Prices before discounts, with 18% off for paying yearly:
 
-| Tool | 500 | 5,000 | 10,000 | 5,000, nonprofit |
-|---|---|---|---|---|
-| Constant Contact Standard | $35 | $110 | $160 | $77, paid a year ahead |
-| Constant Contact Lite | $12 | $80 | $120 | $56, paid a year ahead |
-| [Claritia](/) | $59 | $59 | $74 | None published |
-| MailerLite Comfort | $12 | $49 | $89 | $34.30 |
-| EmailOctopus Pro | $10 | $31.50 | $44.50 | $25.20 |
-| Zoho Campaigns Standard | $4 | $31 | $49 | None we could find |
-| Moosend Pro | $9 | $48 | $88 | $36 |
-| AWeber Lite | $15 | $60 | $100 | None listed |
-| Mailchimp Standard | $20 | $100 | $135 | $85 |
-| GetResponse Starter | $19 | $54 | $79 | $27 |
+- **1,000 contacts**: $19 a month on Starter, $59 on Marketer.
+- **5,000 contacts**: $54 a month on Starter, $95 on Marketer, $109 on Creator.
+- **10,000 contacts**: $79 a month on Starter, $114 on Marketer, $134 on Creator.
 
-Ours is the only row that changes when you write more often. At one email a week, Claritia would be $74 for 5,000 contacts and $104 for 10,000. The rest would stay where they are.
+## Which Constant Contact alternative should you choose?
 
-Look at the first column too. If you have 500 contacts and you're on Lite for $12, there's nothing to fix. You could save $8 a month with Zoho, and you'd spend it on headache tablets.
+- You promote events with emails, posts and forms: **Claritia**
+- You want a similar newsletter tool for less: **MailerLite**
+- You send a simple newsletter and nothing else: **EmailOctopus**
+- You need texts on a small budget: **Zoho Campaigns**
+- You want lots of automations: **Moosend**
+- You want phone support and help with the move: **AWeber**
+- You need to connect ticket or donation systems: **Mailchimp**
+- You teach online, or you're a charity: **GetResponse**
 
-## How to Leave Constant Contact Without Losing Anyone
+## How to leave Constant Contact without losing anyone
 
-Give yourself a month with both tools running. This is the order that keeps everybody safe.
+Plan for about a month with both tools running, and go through these steps in order.
 
-1. **Find out when you've paid until.** If you're on a six- or twelve-month plan, [prepayments aren't refunded](https://community.constantcontact.com/faqs/post/billing-faq-dhC9WdWOtCTI0bc), and any credit left is gone when you cancel. So plan the move for the last month and turn off the renewal in time.
-2. **Export your lists, one at a time.** Open **Contacts**, choose a list, tick one person, and click **Select all contacts**. Then go to **Actions**, choose to export the selection, and pick the fields you want. Keep every field, because you can always ignore a column later. Name each file after its list, such as "Members" or "Walk 2026", since those names become your groups in the new tool.
-3. **Look for the file in the right place.** With more than 300 contacts it doesn't download straight away. It waits on the **Import and Export Activity** page, [for seven days](https://community.constantcontact.com/community-blog/post/how-do-i-export-my-contacts-from-constant-contact-6otjYj5OtO1GwoG).
-4. **Export the people who unsubscribed, separately.** Go back to the main Contacts page, filter by status, choose the unsubscribed ones and export those. Don't skip this. The normal file [doesn't tell you who gave permission](https://mailchimp.com/help/prepare-a-constant-contact-list-for-import/), so if the two get mixed, nobody will be able to sort them out again.
-5. **Save what doesn't export.** [Notes on contacts](https://www.mailerlite.com/help/migrate-from-constant-contact) stay behind, so copy any that matter. Do the same with the text of your automatic emails, the days between them, your photos, and the guest lists of past events.
-6. **Set up the new tool.** It'll give you a few lines to add to your website's domain settings, which prove to Gmail and the others that the emails are really from you. Import the lists. Then import the unsubscribed people *as unsubscribed*. In [EmailOctopus](https://help.emailoctopus.com/article/34-importing-contacts-into-a-list) and [Mailchimp](https://mailchimp.com/help/import-suppression-lists/) you choose that while you're importing. In MailerLite you put them in a group and move the group to Unsubscribed. In any other tool, ask support where the setting is before you upload anything.
-7. **Change every sign-up form.** There's the one on your website, the link on Facebook, the QR code on the leaflet by the door, and the one in somebody's email signature. The old ones stop working after you cancel.
-8. **Send one real newsletter from the new place.** Compare the opens and the bounces with last month's. If something looks badly off, you still have both accounts and nothing's lost.
-9. **Cancel.** You can do it [after logging in, or by phone](https://www.constantcontact.com/cancel/account). Some accounts don't have the online option, so don't leave it for the last evening. Do it before your next billing date. You'll have access until the end of the period you've paid for, and an account can be opened again for at least 30 days.
+1. **Check when you've paid until.** On a six- or twelve-month plan, [prepayments aren't refunded](https://community.constantcontact.com/faqs/post/billing-faq-dhC9WdWOtCTI0bc), and any credit left disappears when you cancel. Plan the move for your last month and turn off the renewal in time.
+2. **Export your lists one at a time.** Open **Contacts**, choose a list, tick one person and click **Select all contacts**. Then go to **Actions**, export the selection and include every field. Name each file after its list, such as "Members," so you can recreate your groups.
+3. **Look for the file in the right place.** With more than 300 contacts, it doesn't download immediately. You'll find it on the **Import and Export Activity** page [for seven days](https://community.constantcontact.com/community-blog/post/how-do-i-export-my-contacts-from-constant-contact-6otjYj5OtO1GwoG).
+4. **Export the unsubscribed people separately.** On the main Contacts page, filter by status and export that group by itself. The normal file [doesn't show who gave permission](https://mailchimp.com/help/prepare-a-constant-contact-list-for-import/), so once the two are mixed you can't separate them again.
+5. **Save what doesn't export.** [Notes on contacts](https://www.mailerlite.com/help/migrate-from-constant-contact) stay behind. Copy any you need, along with the text and timing of your automated emails, your photos and past guest lists.
+6. **Set up the new tool and import.** Add the records it gives you to your website's domain settings, so inboxes can see that the emails really come from you. Import your lists, then the unsubscribed people *as unsubscribed*. [EmailOctopus](https://help.emailoctopus.com/article/34-importing-contacts-into-a-list) and [Mailchimp](https://mailchimp.com/help/import-suppression-lists/) let you choose that during the import. In MailerLite, you put them in a group and move the group to Unsubscribed. For any other tool, ask support first.
+7. **Change every sign-up form.** Check your website, your Facebook page, printed QR codes and email signatures. The old forms stop working after you cancel.
+8. **Send one real newsletter from the new tool.** Compare the opens and bounces with last month's while you still have both accounts.
+9. **Cancel before your next billing date.** You can do it [after logging in, or by phone](https://www.constantcontact.com/cancel/account). Some accounts don't have the online option, so don't leave it until the last evening. You keep access until the end of the period you've paid for, and an account can be reopened for at least 30 days.
 
-Then have a look at the clipboard people. If someone from a windy fair in 2014 hasn't opened anything in two years, this is a kind moment to send one last [friendly email](/blog/re-engagement-email) and let them go.
+Afterward, it's a good time to clean up the list. If someone hasn't opened anything in two years, send them one last [friendly email](/blog/re-engagement-email) and remove them if they don't reply.
 
-## When to Stay With Constant Contact
+## When to stay with Constant Contact
 
-- **You use the events, the surveys, the texts and the phone.** Nothing on this list replaces all four. You'd be swapping one bill for two or three.
-- **You have 500 contacts and you're on Lite.** $12 is fine.
-- **You paid for a year in advance,** and there are more than a couple of months left. Put a date in the calendar for later.
-- **The only person who knows how to send the newsletter likes it.** Really. A volunteer who's happy to do the job is worth more than $61 a month.
-
-## Conclusion
-
-For most small organizations that send a newsletter and an occasional invitation, MailerLite does the same job for less than half the price. If you don't need even that much, EmailOctopus is cheaper. Choose AWeber for the phone, Zoho Campaigns for texts, and GetResponse if you teach or you're a charity with a small budget.
-
-If the newsletter isn't really the problem, and what wears you out is the event page, the posts and the reminder that go with it, that's where we'd like you to try Claritia.
-
-Before any of that, export your contacts tonight. It takes ten minutes, it doesn't commit you to anything, and then at least the clipboard people exist in two places.
+- **You use the events, surveys, texts and phone support.** Nothing here replaces all four, so you'd be paying for two or three tools in place of one.
+- **You have 500 contacts and you're on Lite.** At $12 a month, the most you could save is $8.
+- **You've paid a year ahead and have several months left.** Set a reminder and come back to it later.
+- **The person who sends the newsletter likes it.** A volunteer who's happy to do the job may be worth more to you than $61 a month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, and keep Constant Contact running until your first event has gone well.
 
-## FAQ
+## Constant Contact alternatives FAQs
 
 ### What is the cheapest alternative to Constant Contact?
 
-For 5,000 contacts it's Zoho Campaigns at $31 a month, with EmailOctopus 50 cents behind it. For a nonprofit it's EmailOctopus, at $25.20 after its discount.
+For 5,000 contacts, it's Zoho Campaigns at $31 a month, with EmailOctopus at $31.50. For a nonprofit it's EmailOctopus, which comes to $25.20 with its discount.
 
 ### Is there a free alternative to Constant Contact?
 
-EmailOctopus is free for up to 2,500 contacts and 10,000 emails a month, with one login. Zoho Campaigns is free for 500 contacts. Constant Contact has a 30-day trial and no free plan.
+EmailOctopus is free for up to 2,500 contacts and 10,000 emails a month, with one login. Zoho Campaigns is free for up to 500 contacts. Constant Contact has a 30-day trial but no free plan.
 
 ### Is Mailchimp cheaper than Constant Contact?
 
-A little. At 5,000 contacts Mailchimp Standard is $100 and Constant Contact Standard is $110. With a lot of unsubscribed people in your list it can even be dearer, unless you archive them.
+Slightly. At 5,000 contacts, Mailchimp Standard is $100 a month and Constant Contact Standard is $110. If you have a lot of unsubscribed people and don't archive them, Mailchimp can cost more.
 
 ### Can I get my money back if I leave in the middle of a year?
 
-According to its billing FAQ, no. Prepaid plans aren't refunded, so it's better to use up what you've paid for.
+No, according to its billing FAQ. Prepaid plans aren't refunded, so it's better to use the time you've paid for.
 
 ### What can I use for event sign-ups?
 
-Claritia's forms can take a sign-up and the payment for it. If you'd rather keep events separate, [Eventbrite](https://www.eventbrite.com/organizer/pricing/) charges nothing for free events, and a fee on each paid ticket.
+Claritia's forms can take the booking and the payment. If you'd rather use a dedicated ticket service, [Eventbrite](https://www.eventbrite.com/organizer/pricing/) is free for free events and charges a fee on each paid ticket.

@@ -6,17 +6,34 @@ kind: workflow
 date: 2027-04-22
 ---
 
-It's twenty to eleven on a Sunday night, and somebody just downloaded your guide. They're on the couch, they're interested, and right now they'd read nearly anything you sent them.
+The best time to email someone is right after they've signed up, downloaded a guide or asked a question. That's when they're interested, and it's often late in the evening when nobody at your company is working. If the next thing they get from you is a newsletter three weeks later, most of that interest will be gone.
 
-Your next newsletter is in three weeks. It's about something else.
+An email sequence solves this. You write a few emails once, and every new person gets them on their own schedule, beginning the moment they sign up. Nearly every email tool says it can do it, but some limit the number of sequences, some charge a lot more for branching, and some are really made for salespeople who email strangers.
 
-That's the gap an email sequence fills. You write a few emails once, and each new person gets them on their own schedule, starting the minute they show up. The software for it isn't hard to find. Choosing is harder, because half the results are for salespeople who email strangers, and that's a different job with different rules.
+This guide covers tools for writing to people who asked to hear from you. We've taken one short sequence as an example and worked out what each of the seven tools would charge to send it.
 
-This list is only about the first kind, emails to people who asked. We took one short sequence, ran the numbers for it through seven tools, and wrote down which one we'd choose for which business. We read the prices on December 22, 2026, on the companies' own sites, and ours on December 29. Claritia is ours. It's first for people who know exactly what they'd like to send and never find the time to write it.
+## What is email sequence software?
 
-## The Sequence We'll Use
+Email sequence software sends a series of emails to each person, starting when they do something you've chosen, such as filling in a form, buying something or beginning a trial. It keeps track of who has received which email, because on any given day some people are waiting for the second one while others are about to get the last.
 
-Let's have something real to compare with. A couple runs weekend courses for beginner beekeepers. They have 2,500 people on their list, and about 300 new ones a month download a checklist called "What you need for your first hive". Then this happens:
+A good tool lets you choose what starts the sequence, set the days between emails, send different emails to different people, and stop when somebody buys, books or unsubscribes.
+
+### What about cold email?
+
+If you want to email people who've never heard of you, none of these tools is suitable. You need a sales tool that sends from a person's own mailbox, and [lemlist](https://www.lemlist.com/) is one example. Uploading a bought list to a marketing tool can also get the emails to your real customers sent to spam.
+
+If you only need to follow up with somebody you've already met, you don't need software at all. A few [well-written follow-up emails](/blog/sales-follow-up-email) will do.
+
+### What to look for
+
+- **What can start a sequence?** Forms are common. If yours should begin with an order, a webinar or something people do in your app, check that the tool supports it.
+- **Does it stop at the right time?** Someone who has already booked shouldn't get an email asking if they need help deciding. This is the most important thing to test.
+- **How many sequences do you get?** Some cheaper plans include only one. That's enough to begin with, but you'll probably want a second one soon.
+- **What does the price depend on?** Some tools charge for contacts and others for emails, so you need both numbers to compare them.
+
+## The example we'll use
+
+Say a couple runs weekend courses for beginner beekeepers. They have 2,500 people on their list, and about 300 new people a month download a checklist called "What you need for your first hive." Each of them then gets this sequence:
 
 | Email | When | What it's for |
 |---|---|---|
@@ -26,275 +43,352 @@ Let's have something real to compare with. A couple runs weekend courses for beg
 | 4 | Day 9 | The next three dates |
 | 5 | Day 14, only if they haven't booked | "Want to talk it over first?" |
 
-Five emails, two weeks. Only one of them asks for anything. Number two does most of the work, and we'll come back to it.
+Three hundred people times five emails is 1,500 a month. They also send two newsletters to all 2,500 people, which adds 5,000. So they need a tool that can send 6,500 emails a month to a list of 2,500. Do the same sum with your own numbers before you compare prices.
 
-Before you look at a single pricing page, do the sum for your own version. For the bee course, it's 300 people times 5 emails, so 1,500. Add two newsletters a month to 2,500 people, another 5,000. They need a tool that can send 6,500 emails a month to a list of 2,500.
+## The 7 best email sequence tools in 2027
 
-## What Is Email Sequence Software?
+| Tool | Best for | Sequences on the entry plan | Cost for our example |
+|---|---|---|---|
+| [Claritia](#1-claritia) | People who never get around to writing the emails | No limit shown | $59 |
+| [Sender](#2-sender) | Starting for free | No limit on steps | $0 |
+| [GetResponse](#3-getresponse) | Webinars and courses | A welcome series, plus one | $29 or $69 |
+| [ActiveCampaign](#4-activecampaign) | Sequences with lots of branches | No limit shown | $39, billed yearly |
+| [Mailmodo](#5-mailmodo) | Questions people can answer inside the email | One on the free plan | More than $99 |
+| [Customer.io](#6-customer-io) | Apps with a developer | No limit shown | About $35 to $79 |
+| [Loops](#7-loops) | Small software companies | No limit shown | $49 |
 
-Email sequence software sends a series of emails to each person, starting when they do something you've chosen: fill in a form, buy something, start a trial. It keeps track of who's on which email, because on any given day some people are waiting for the second one and others are about to get the last.
-
-It should let you:
-
-- Choose what starts it
-- Set the days between emails
-- Send different emails to different people
-- Stop it when someone books, buys or leaves
-
-Pay attention to the last one. If somebody books the weekend on day six and still gets "Want to talk it over first?" on day fourteen, they'll wonder whether you know who your customers are.
-
-### A quick word about cold email
-
-If you want to write to people who've never heard of you, none of these seven is right for you. That's a sales tool's job. [lemlist](https://www.lemlist.com/) is one, and it sends from a person's own mailbox. Loading a bought list into a marketing tool is a good way to get your real customers' emails sent to spam as well.
-
-And if you just need to follow up with someone you've already met, you don't need software. You need [three or four decent emails](/blog/sales-follow-up-email).
-
-## The 7 Best Email Sequence Tools in 2027
-
-### Quick match
-
-Finish this sentence: "The first email goes out when somebody..."
-
-| ...does this | Start with |
-|---|---|
-| Downloads something, and you haven't written the emails yet | [Claritia](#1-claritia) |
-| Signs up, and you have no budget | [Sender](#2-sender) |
-| Registers for your webinar | [GetResponse](#3-getresponse) |
-| Clicks one thing and not the other | [ActiveCampaign](#4-activecampaign) |
-| Answers a question | [Mailmodo](#5-mailmodo) |
-| Does something in your app, and you have a developer | [Customer.io](#6-customer-io) |
-| Does something in your app, and you are the developer | [Loops](#7-loops) |
+Prices are per month and were read on December 22, 2026, on the companies' own sites. Claritia's were read on December 29.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** sequences that have been "nearly finished" since spring
+- **Best for:** people who know what they want to say and haven't had time to write it
+- **Pricing:** Free with 500 emails; Growth $59/month with 10,000; Pro $199/month with 50,000
+- **What stands out:** it writes a first draft of the whole sequence
 
-[Claritia](/platform/email) is an AI marketing platform that writes the sequence with you, and it's our own product. We think most sequences die at email three. You plan five, you write two on a good afternoon, and then something comes up. Nothing goes live, so every new person keeps getting silence.
+[Claritia](/platform/email) is an AI marketing platform that can write a sequence as well as send it. Many sequences are never finished. You plan five emails, write two on a quiet afternoon, and something else comes up, so nothing goes live and new people keep hearing nothing.
 
-You'd type something like "five emails for people who downloaded our first hive checklist, ending with an offer to call". Claritia drafts all five in your voice and sets the days between them. You fix what's off, which is a much nicer job than starting from nothing, and an owner approves it before anyone gets a thing. It can make the form that starts it too, and a few social posts to send people to the form.
+With Claritia, you type a request like "five emails for people who downloaded our first hive checklist, ending with an offer to call." It drafts all five using what it knows about your brand and sets the days between them. You edit the parts that aren't right, which usually takes less time than starting from scratch, and approve the sequence before anyone receives it.
 
-A sequence can start from a form or a Shopify order on any plan. From Growth up, a Stripe payment can start one, and you can set your own wording and waits. Every email counts towards your monthly total, so do the sum above with your own numbers first.
+It can also make the form that starts the sequence, and social posts that send people to the form. Sequences can begin with a form, a Shopify order or an unfinished checkout, and they can branch and wait.
 
-**Pros:**
-- Drafts the whole sequence, plus the form and the posts
-- Works on every plan, for any number of contacts
-- Unlimited teammates on every paid plan
+Some details depend on the plan. You need Growth to set your own wording and timing for follow-ups after a form, and Pro to send those follow-ups from your own domain. Every email in a sequence also counts towards your monthly total.
 
-**Cons:**
-- The Free plan is small: 500 emails a month, for one person
-- No contact scoring
-- More than you need if the emails are already written
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails
-- Growth: $59/month, 10,000 emails
-- Pro: $199/month, 50,000 emails
-- Extra emails: $15 for 10,000 on Growth, $10 on Pro
+Claritia is a good fit if the writing is what's holding you up, especially if you also need a form and some posts to bring people in.
 
-**The bee course pays:** $59 a month
+If your five emails are already written, you'd be paying for help you don't need. Sender will send them for free, and ActiveCampaign gives you more control over who gets what.
+
+**Where Claritia shines:**
+- **You begin with a draft of every email**: The sequence goes live sooner because you only have to correct it.
+- **The form is made at the same time**: You don't have to connect a separate form tool before the first email can go out.
+- **The list size doesn't matter**: 2,500 contacts or 25,000 cost the same, as long as you send the same number of emails.
+
+**What could be improved:**
+- **Your own domain for follow-ups starts on Pro**: At $199 a month, that's a big step up from Growth.
+- **No contact scoring listed**: If you want to rank people by how interested they are, you'll need another tool.
+- **A small free plan**: 500 emails a month covers about 100 people going through a five-email sequence.
+
+#### Claritia pricing
+
+If you try [Pro](/pricing) for 14 days first, you don't need a card. The plans are:
+
+- **Free**: $0/month. 500 emails, 100 form submissions and one login.
+- **Growth**: $59/month. 10,000 emails, 2,500 form submissions and unlimited teammates.
+- **Pro**: $199/month. 50,000 emails, 10,000 form submissions and follow-ups from your domain.
+- **Scale**: $499/month. 200,000 emails and unlimited form submissions.
 
 ### 2. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** finding out whether a sequence works for you before you spend anything
+- **Best for:** finding out whether a sequence works before you spend anything
+- **Pricing:** Free for 2,500 subscribers and 15,000 emails; paid from $9/month
+- **What stands out:** automation with unlimited steps, without paying
 
-[Sender](https://www.sender.net/) is an email and text marketing tool with automation on the free plan. That's rarer than it sounds. Free plans often let you build a sequence and then stop you at step three. Sender doesn't count steps, and it covers 2,500 people and 15,000 emails a month.
+[Sender](https://www.sender.net/) is an email and text marketing tool that includes automation on its free plan. That's less common than you'd expect. Many free plans leave automation out or limit the number of steps, and Sender does neither.
 
-So the bee course could run all of it for nothing. There'd be a Sender logo at the bottom, one person could log in, and they couldn't test two subject lines against each other. For a first try, who cares?
+Our example would fit completely. The free plan holds 2,500 subscribers and sends 15,000 emails a month, more than twice what the sequence and newsletters need. You also get forms, popups and ten landing pages, so you could build the download page in the same tool.
 
-Support is there day and night on every plan, including the free one. You'll appreciate that at the moment you can't work out why email four isn't sending.
+The limits are mostly about the team and the finish. One person can log in, your emails carry the Sender logo, and you can't run A/B tests to compare two subject lines. None of that stops you from finding out whether your sequence brings in bookings.
 
-**Pros:**
-- No limit on steps, even for free
-- 15,000 free emails a month
-- Round-the-clock chat and email support
+You're also quite close to the edge at 2,500 people. The pricing page we read only shows the cost for 500 subscribers, so look up the next size before your list gets there.
 
-**Cons:**
-- One login on the free plan
-- A/B tests cost extra
-- Bigger lists aren't priced on the page
+#### Sender pros and cons
 
-**[Pricing](https://www.sender.net/pricing/) (500 subscribers, full price):**
-- Free: up to 2,500 subscribers
-- Standard: $9/month, 3 logins
-- Professional: $15/month, 10 logins
+If you've never run a sequence, Sender is the most sensible place to start. You can prove that it works and then decide whether you need anything more.
 
-**The bee course pays:** nothing, until person number 2,501 signs up
+If you'd like help with writing or want sequences that react to what people do in an app, look at Claritia or Loops.
+
+**Where Sender shines:**
+- **You can build the whole sequence for free**: There's no point where you have to pay to add the next email.
+- **Plenty of emails**: 15,000 a month leaves room for regular newsletters next to the sequence.
+- **Help at any hour**: Email and chat support run around the clock on the free plan too.
+
+**What could be improved:**
+- **Only one login**: If two people work on your marketing, you'll need Standard.
+- **No testing on Free**: A/B tests start on the first paid plan.
+- **Unclear cost as you grow**: Prices for larger lists weren't on the page.
+
+#### Sender pricing
+
+The paid [prices](https://www.sender.net/pricing/) are for 500 subscribers, before any discount:
+
+- **Free**: up to 2,500 subscribers with one seat.
+- **Standard**: $9/month. Adds A/B tests, text campaigns and three seats, and removes the logo.
+- **Professional**: $15/month. Adds texts inside automations, countdown timers and ten seats.
 
 ### 3. GetResponse
 
 [![GetResponse's homepage](/assets/blog/tools/getresponse.webp)](https://www.getresponse.com/)
 
-**Best for:** businesses that teach first and sell afterwards
+- **Best for:** businesses that teach people first and sell afterwards
+- **Pricing:** Starter $29, Marketer $69 and Creator $79 a month for 2,500 contacts
+- **What stands out:** webinars, courses and email follow-up in one account
 
-[GetResponse](https://www.getresponse.com/) is an email marketing platform with webinars and online courses inside. Say the couple ran a free online evening called "A year with bees". People need an invitation and a reminder. Afterwards, those who came should get one email, and those who forgot should get another. Everything for that is in the same account, so nobody's copying a guest list at midnight.
+[GetResponse](https://www.getresponse.com/) is an email marketing platform that also does landing pages, webinars and online courses. If a free class or talk is how you find customers, it saves you from connecting several tools.
 
-You need the Creator plan for webinars. The cheaper plans still do sequences, but count yours. Starter has a welcome series and one automation of your own. That covers the bee course today. The day they'd like another one for people who've finished the weekend, they're on Marketer, at more than twice the price.
+Take an online evening about keeping bees. People need an invitation and a reminder, and afterwards the ones who came should get a different email from the ones who missed it. In GetResponse the sign-ups, the webinar and the follow-up are all together, so nobody has to export a guest list.
 
-**Pros:**
-- Webinars and follow-ups together
-- Unlimited emails on every plan
-- Landing pages and forms from the first plan
+Count your sequences before you choose a plan, though. Starter includes a welcome series and one automation of your own. That's enough for our example today. If you'd like a second sequence for people who've finished the course, you need Marketer at $69, more than twice the price. Webinars need Creator, at $79.
 
-**Cons:**
-- One automation on Starter
-- Webinars only from Creator
-- Texts are only listed on Enterprise
+#### GetResponse pros and cons
 
-**[Pricing](https://www.getresponse.com/pricing) (2,500 contacts):**
-- Starter: $29/month
-- Marketer: $69/month
-- Creator: $79/month
+It's a strong choice for coaches, trainers and anyone who sells after a live session. You'd otherwise pay for a webinar tool on top of your email tool.
 
-**The bee course pays:** $29 a month for this one sequence, $69 if it wants more
+If you don't run webinars, ActiveCampaign gives you more flexible automation for a lower price than Marketer, provided you can pay for a year.
+
+**Where GetResponse shines:**
+- **Webinars connect to your sequences**: Follow-ups can depend on who registered and who attended.
+- **Unlimited emails**: You pay by list size on every plan, so a longer sequence doesn't cost more.
+- **Landing pages from the start**: Starter has pages, forms and popups, which is what you need to offer a download.
+
+**What could be improved:**
+- **One automation on Starter**: It's easy to outgrow as soon as the first one works.
+- **Webinars are on the third plan**: You pay for Creator even if you only host one a month.
+- **Texts are for Enterprise**: They aren't listed on the three regular plans.
+
+#### GetResponse pricing
+
+These [prices](https://www.getresponse.com/pricing) are for 2,500 contacts, and yearly billing takes 18% off:
+
+- **Starter**: $29/month. Welcome series, one automation, landing pages and AI writing.
+- **Marketer**: $69/month. Unlimited automations, sales funnels and abandoned cart emails.
+- **Creator**: $79/month. Adds webinars, courses, paid newsletters and a website builder.
+- **Enterprise**: custom pricing, with texts and a dedicated IP.
 
 ### 4. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** sequences that go different ways for different people
+- **Best for:** sequences that take different people down different paths
+- **Pricing:** Starter $39, Plus $95 and Pro $149 a month for 2,500 contacts, billed yearly
+- **What stands out:** multi-step automation with branches on the cheapest plan
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email marketing tool that's all about automation. Somebody clicks the May date, so the next email is about May. Somebody doesn't open the first one, so it tries again with another subject line. Somebody books, and it stops. You can build that on the cheapest plan.
+[ActiveCampaign](https://www.activecampaign.com/) is an email marketing tool best known for its automation. It's the one to look at if your sequence isn't a straight line.
 
-It's easy to get carried away. Every yes-or-no splits your sequence in two. Three of them can give you eight different paths, and you have to write emails for all eight. Draw yours on a piece of paper first. If the drawing fits on the paper, you may not need this.
+For example, someone who clicks the May course date can get emails about May. Someone who doesn't open the first email can be sent it again with another subject line, and someone who books leaves the sequence. All of that is possible on Starter, along with more than 250 email templates.
 
-**Pros:**
-- Proper branching on every plan
-- More than 250 templates
-- 14-day trial without a card
+It can get complicated quickly. Every yes-or-no question splits your sequence in two, so three of them can leave you with eight different paths, and you'd have to write emails for each one. Draw your sequence on paper before you build it. If it's mostly one line, a simpler tool will do.
 
-**Cons:**
-- One user on Starter and Plus
-- AI writing starts on Plus
-- The page only shows yearly prices
+Also keep in mind that the prices on the page are for yearly billing. We couldn't find a monthly price, so you'd be committing to about $468 for a year of Starter.
 
-**[Pricing](https://www.activecampaign.com/pricing) (2,500 contacts, billed yearly):**
-- Starter: $39/month
-- Plus: $95/month
-- Pro: $149/month, 3 users
+#### ActiveCampaign pros and cons
 
-**The bee course pays:** $39 a month, for the year
+Choose ActiveCampaign if you sell several products or serve different kinds of customers, and each group should hear something different.
+
+If you're writing your first sequence, it's more than you need. Start with Sender and move when you've run into a limit.
+
+**Where ActiveCampaign shines:**
+- **Branching without a higher plan**: Other features cost more, but the multi-step automation is there from $39.
+- **Room for sending**: Starter allows ten times your contacts, or 25,000 emails a month for this list.
+- **Free help with moving**: It offers free contact migration if you're coming from another tool.
+
+**What could be improved:**
+- **One user on Starter and Plus**: A second person needs Pro, at $149 a month.
+- **AI writing isn't on Starter**: Generative AI starts on Plus, at more than twice the price.
+- **It gets expensive with size**: With 10,000 contacts, you'd pay $149 a month for Starter, nearly four times the price for this list.
+
+#### ActiveCampaign pricing
+
+There's a 14-day trial without a card. For 2,500 contacts, the [plans](https://www.activecampaign.com/pricing) cost:
+
+- **Starter**: $39/month. Automation, templates and one user.
+- **Plus**: $95/month. Generative AI, landing pages, texts and WhatsApp.
+- **Pro**: $149/month. Predictive sending, content that changes for each reader, and three users.
+- **Enterprise**: $255/month. Single sign-on, Salesforce and five users.
 
 ### 5. Mailmodo
 
 [![Mailmodo's homepage](/assets/blog/tools/mailmodo.webp)](https://www.mailmodo.com/)
 
-**Best for:** sequences where you need people to tell you something
+- **Best for:** sequences where you need an answer from people
+- **Pricing:** Lite is free for 500 contacts; Pro is $99/month for the same number
+- **What stands out:** people can fill in a form without leaving the email
 
-[Mailmodo](https://www.mailmodo.com/) is an email tool that puts forms inside the email. "Which weekend suits you?" with three dates underneath, and they tap one, right there. No page to load and no cookie message to swat away.
+[Mailmodo](https://www.mailmodo.com/) is an email marketing tool that makes interactive emails. You could ask "Which weekend suits you?" with three dates underneath, and people would choose one right there in their inbox. With fewer steps, you're likely to get more answers.
 
-Not every inbox can show that. The others get a plain version, and you won't know in advance who gets which, so make sure the plain one has a normal link in it.
+This uses a technology called AMP, which some inboxes don't support. People using those will see an ordinary version of the email, so you should always check that version and include a normal link.
 
-Mailmodo calls a sequence a journey, and each journey holds 500 people at once. That sounds too small for a list of 2,500. It's fine here, because people leave after two weeks, and with 300 new ones a month only about 140 are ever inside. The price is what gives us pause. It goes from free to $99, for the same 500 contacts.
+A sequence is called a journey here, and Lite and Pro journeys can hold 500 active people each. That's less restrictive than it sounds. People leave when they've finished, so with 300 new people a month and a two-week sequence, only around 140 would be in it at a time.
 
-**Pros:**
-- Answers without leaving the inbox
-- AI tools on every plan
-- Free plan with one active journey
+The price is harder to accept. It goes from free to $99 a month for the same 500 contacts, and the page doesn't show the cost for a list of 2,500.
 
-**Cons:**
-- From $0 to $99 with nothing in between
-- 500 active people per journey
-- You have to check every email twice
+#### Mailmodo pros and cons
 
-**[Pricing](https://www.mailmodo.com/pricing/) (500 contacts):**
-- Lite: free, 1 active journey
-- Pro: $99/month, 10 active journeys
+Mailmodo is worth considering if replies are the whole point of your sequence, for example to collect feedback or let people pick a time.
 
-**The bee course pays:** more than $99. The page doesn't show 2,500 contacts, so they'd have to ask.
+If your emails only need to inform people and link to a page, you'd be paying a lot for something you don't use. Sender or GetResponse would be much cheaper.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get past email three this week.
+**Where Mailmodo shines:**
+- **Answers inside the email**: Surveys, forms and date choices work without opening a web page, on every plan.
+- **AI tools on all plans**: You get help with templates, segments and automations even on Lite.
+- **A free plan to try it**: You can run one journey for up to 500 contacts at no cost.
+
+**What could be improved:**
+- **No plan between $0 and $99**: That's a big step for a small business.
+- **Two versions to check**: You need to test every interactive email in its plain form as well.
+- **Limits on sending**: Pro lists 3,000 email credits at 500 contacts, so frequent newsletters would use them up.
+
+#### Mailmodo pricing
+
+The [price](https://www.mailmodo.com/pricing/) increases with your contacts. For 500, it's:
+
+- **Lite**: free, with 2,000 email credits, one active journey and one user.
+- **Pro**: $99/month, with 3,000 email credits, ten active journeys and three users.
+- **Max**: custom pricing, with unlimited credits and journeys.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get a first draft of your whole sequence to edit.
 
 ### 6. Customer.io
 
 [![Customer.io's homepage](/assets/blog/tools/customer-io.webp)](https://customer.io/)
 
-**Best for:** apps with a developer who has an afternoon to spare
+- **Best for:** apps that have a developer available to set it up
+- **Pricing:** No monthly plan on Flex, where you pay for use; Premium from $1,000/month
+- **What stands out:** sequences can start when someone stops doing something
 
-[Customer.io](https://customer.io/) is a messaging platform that reacts to what people do in your product. If the couple had an app for keeping hive notes, it could spot someone who inspected the hive every week in April and hasn't opened the app in May. That's a good reason to write. "It's Tuesday" isn't.
+[Customer.io](https://customer.io/) is a messaging platform that reacts to how people use your product. For sequences, that means you can start one from almost any behavior your app can report.
 
-It can carry on by push message or text if the email doesn't get an answer. A developer has to send it the events first, and you'll want to sit down together and decide which ones matter.
+If the couple in our example had an app for hive notes, Customer.io could notice someone who made notes every week in April and hasn't opened the app in May. That person has a reason to hear from you, and a sequence triggered by it will feel much more relevant than a general reminder. If they don't open the email, the next step could be a push notification or a text.
 
-You load credit and use it up. For the bee course, storing 2,500 people costs $30 and the emails about $3.60. Then it depends how many people were active. In a quiet month that adds a dollar. In a month when everyone's active, it adds $45. When the credit's gone, your sequences stop, so keep an eye on it.
+A developer has to send those events from your app first. Decide together which ones matter before anybody starts building.
 
-**Pros:**
-- Knows what people did, and what they stopped doing
-- Email, push, texts and in-app in one sequence
-- Unlimited users
+You pay by use, from credit you add in advance. For our example, storing 2,500 people costs $30 and the emails about $3.60. The charge for active people adds between $1 and $45, depending on how many of them do something that month. If the credit runs out, your sequences pause.
 
-**Cons:**
-- Useless without a developer
-- A different bill every month
-- Pauses at zero credit
+#### Customer.io pros and cons
 
-**[Pricing](https://customer.io/pricing):**
-- Flex: free to start, then $0.55 per 1,000 emails, $0.02 per extra active person, and storage from $30/month
-- Premium: from $1,000/month, billed yearly
+Customer.io makes sense for a product with regular users, where the best moment to write depends on what they've just done.
 
-**The bee course pays:** somewhere between $35 and $79 a month
+If your sequence starts from a form on a website, you don't need any of this. GetResponse or Sender will be up and running much sooner.
+
+**Where Customer.io shines:**
+- **It can react to silence**: You can write to people because they haven't done something, which simpler tools find difficult.
+- **More than email**: Push, texts and in-app messages can be steps in the same sequence.
+- **No limit on users**: Everybody on your team can have access, on every plan.
+
+**What could be improved:**
+- **You need a developer**: Without events from your app, there's nothing for it to react to.
+- **The bill changes every month**: That makes it hard to budget for.
+- **An empty balance stops everything**: You have to keep an eye on the credit so that new people don't get left out.
+
+#### Customer.io pricing
+
+[Flex](https://customer.io/pricing) is free to start with 250 active and 250 stored people. After that, you pay:
+
+- **For emails**: $0.55 per 1,000.
+- **For active people**: $0.02 each.
+- **For stored people**: from $30/month, which covers 5,000.
+
+**Premium** costs $1,000/month or more, on a yearly contract.
 
 ### 7. Loops
 
 [![Loops's homepage](/assets/blog/tools/loops.webp)](https://loops.so/)
 
-**Best for:** two founders, one product and no marketing department
+- **Best for:** founders of a software product with no marketing team
+- **Pricing:** $0 for the first 1,000 contacts; from $49/month for up to 5,000
+- **What stands out:** all of its features are available on the free plan
 
-[Loops](https://loops.so/) is an email tool for software companies. It can start a sequence from something that happened in your app, wait a few days, look again and decide what comes next. It does less than Customer.io, and if there are two of you, that's a kindness.
+[Loops](https://loops.so/) is an email tool for software companies. It does a similar job to Customer.io with fewer options, and for a small team that's an advantage.
 
-Everything is on the free plan. You won't build something for an hour and then meet a lock icon. You start paying when you pass 1,000 contacts, or when you'd like the Loops footer gone.
+A sequence can start from a sign-up, an event in your app, or someone joining a list. It waits as long as you tell it to, checks what the person has done in the meantime, and picks the next email. You can send product news and receipts from the same account.
 
-It isn't really meant for weekend courses. It would work, but half of what makes it good would sit there unused.
+The free plan has every feature, so you won't build half a sequence and then discover that the next step costs money. You start paying when you go over 1,000 contacts or want to remove the Loops footer. From then on, emails are unlimited.
 
-**Pros:**
-- Every feature for free, up to 1,000 contacts
-- Unlimited emails on the paid plan
-- No charge for teammates
+It would work for a business like the one in our example, at $49 a month. Much of what makes it good is about software, though, and a course business would never use that part.
 
-**Cons:**
-- Made for software companies
-- Loops footer on free emails
-- No sign of landing pages, texts or social posts
+#### Loops pros and cons
 
-**[Pricing](https://loops.so/pricing):**
-- Free: 1,000 contacts, 4,000 emails in any 30 days
-- Growth: from $49/month, up to 5,000 contacts
+If you're building an app and want onboarding emails without a big project, Loops is easier to live with than Customer.io, and the price is the same every month.
 
-**The bee course pays:** $49 a month
+If you don't sell software, choose one of the others. GetResponse has landing pages and webinars, and neither is mentioned on Loops' site.
 
-We'd have liked to include Drip and Encharge, but we couldn't read their prices.
+**Where Loops shines:**
+- **Nothing is locked**: You can test the exact sequence you plan to run before you pay.
+- **Predictable cost**: The paid plan doesn't count emails or seats.
+- **Less to manage**: There's only email to think about, so a founder can look after it alone.
 
-## Email Sequence Software Comparison
+**What could be improved:**
+- **Made for one type of company**: Shops, schools and service businesses will find it a strange fit.
+- **Free emails show the Loops name**: The footer goes away on the paid plan.
+- **No help with getting sign-ups**: Landing pages, social posts and texts aren't mentioned.
 
-| Tool | The bee course pays | How many sequences? | Free to try? |
+#### Loops pricing
+
+You're charged for subscribed contacts, and the [first paid plan](https://loops.so/pricing) covers most small companies:
+
+- **Free**: up to 1,000 contacts, with 4,000 emails every 30 days.
+- **Growth**: from $49/month, with up to 5,000 contacts and unlimited sending.
+- **Enterprise**: by quote, for lists of 1.5 million and more.
+
+Drip and Encharge would have been good candidates for this list, but we couldn't read their prices.
+
+## What each tool would charge for the example
+
+This is the beekeeping example from the start: 2,500 contacts and 6,500 emails a month, with one five-email sequence.
+
+| Tool | Monthly bill | How many sequences? | Can you try it for free? |
 |---|---|---|---|
 | Sender | $0 | Not listed, but no limit on steps | Free plan |
-| GetResponse | $29 or $69 | One, or unlimited | 14 days |
+| GetResponse | $29 or $69 | One of your own, or unlimited | 14 days |
 | Customer.io | About $35 to $79 | No limit shown | Free to start |
 | ActiveCampaign | $39, billed yearly | No limit shown | 14 days |
-| Loops | $49 | On every plan | Free plan |
-| [Claritia](/pricing) | $59 | On every plan | Free plan, or 14 days |
+| Loops | $49 | No limit shown | Free plan |
+| [Claritia](/pricing) | $59 | No limit shown | Free plan, or 14 days of Pro |
 | Mailmodo | More than $99 | 10 on Pro | Free plan |
 
-Six of these seven are within $60 of each other if you leave out the expensive versions. One extra booking a month pays for any of them. So go with whichever one will get your emails written and sent this month, because at the moment you have none.
+Apart from Mailmodo, the lowest price for each tool is under $60. For most businesses, one extra sale a month would cover the difference. So the best choice is the tool that gets your sequence written and running soonest.
 
-## Test It in Half an Hour
+## Which email sequence software should you choose?
 
-A demo shows you a sequence going right. You want to see one going wrong. Build three emails, set the waiting time to a few minutes, sign up as yourself and try to confuse it.
+- You need help writing the emails: **Claritia**
+- You don't want to pay yet: **Sender**
+- You run webinars or sell courses: **GetResponse**
+- You want different paths for different people: **ActiveCampaign**
+- You want people to answer inside the email: **Mailmodo**
+- You have an app, a developer and more than one channel: **Customer.io**
+- You have an app and a very small team: **Loops**
 
-1. **Book straight away.** The rest of the emails should stop.
-2. **Unsubscribe halfway through.** Nothing more should come. Not one.
-3. **Sign up twice.** You should get one set, not two.
-4. **Leave the first name empty.** Look for "Hi there," and not "Hi ,".
-5. **Change the third email while you're waiting for it.** Does it tell you who gets the new version?
+You don't need all five emails to begin. Three good ones are enough to switch the sequence on, and you can add the rest next month.
 
-The first two decide it. If booking doesn't stop the emails, find out why before you give up on the tool. Often the booking happens in another system, and nobody has told the email tool about it. If there's no good way to connect them, keep looking.
+## How to test a sequence in half an hour
 
-## Back to Email Number Two
+A demo only shows you a sequence working as planned. To see what happens when it doesn't, build three emails, set the waiting time to a few minutes and sign up yourself. Then check these five things:
 
-Every business has a question people are too polite to ask. For the bee course, it's the stings. They could write that safety is their top priority, like everyone does, and it would answer nothing. Here's what we'd send:
+1. **Book or buy straight away.** The remaining emails should stop.
+2. **Unsubscribe halfway through.** You shouldn't get any more emails.
+3. **Sign up twice.** You should get one set of emails.
+4. **Leave the first name empty.** Look for a natural greeting such as "Hi there," with no gap where the name should be.
+5. **Edit the third email while you're waiting for it.** Find out whether people already in the sequence get the new version.
+
+The first two matter most. If a booking doesn't stop the emails, find out why before you rule out the tool. Often the booking is made in another system that isn't connected. If there's no good way to connect the two, choose a different tool.
+
+## How to write the email people are waiting for
+
+Look at the second email in the example, "Will I get stung?" It's the question every beginner has and few people like to ask. Most businesses have one like it, and answering it honestly does more to build trust than another list of benefits. Here's how the couple could write theirs:
 
 :::copy "Will I get stung?"
 **Subject:** Will I get stung?
@@ -312,34 +406,30 @@ Is there something else you're wondering about? Reply to this and I'll answer yo
 [Your name]
 :::
 
-It says maybe. That's why it works. Someone who's read that will believe the next three emails too.
+It works because it admits that the answer is "maybe." Someone who gets a straight answer here is more likely to believe the emails that follow.
 
-What's the question for your business? You've heard it a hundred times, probably in the last week. Write the answer down the way you'd say it, and you've finished the hardest of the five.
+To find your own version, think of the question you've heard most often in the past week. Write down the answer the way you'd say it to a customer, and you'll have most of the email.
 
-## Conclusion
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, give it that question, and let it draft the emails around it.
 
-No budget, use Sender. Webinars, GetResponse. Lots of forks in the road, ActiveCampaign. An app, Customer.io or Loops, depending on how many of you there are. And if the tool was never the problem and the writing was, let Claritia do the first draft.
-
-Then switch it on with three emails. You can add the other two next month. The person on the couch won't know they're missing.
-
-## FAQ
+## Email sequence FAQs
 
 ### Is there free email sequence software?
 
-Yes. Sender covers up to 2,500 people, Loops up to 1,000, and Mailmodo has a free plan with one active sequence for 500. Claritia's Free plan stops at 500 emails a month, for any number of people. We'd start with Sender.
+Yes. Sender is free for up to 2,500 people and Loops for up to 1,000. Mailmodo has a free plan with one active sequence for 500 contacts, and Claritia's Free plan includes 500 emails a month. Sender gives you the most room.
 
 ### How many emails should a sequence have?
 
-Three to five over two weeks is plenty for most small businesses. Add another one when you have something new to say.
+Three to five over two weeks is enough for most small businesses. Add another when you have something new to say.
 
 ### What's the difference between a sequence and a newsletter?
 
-A newsletter goes to everybody on the same day. A sequence starts on the day each person signs up, so nobody walks in halfway through the story.
+A newsletter goes to everybody on the same day. A sequence starts on the day each person signs up, so everyone gets the emails in the right order.
 
 ### Can I use these tools for cold email?
 
-Please don't. They're made for people who gave you permission. If you're emailing strangers in the US, read the [FTC's guide to CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) first, and use a separate domain.
+No, they're made for people who have given you permission. If you do email strangers in the US, read the [FTC's guide to CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) first and use a separate domain and a sales tool.
 
 ### What if someone is in two sequences at once?
 
-They'll get both, unless your tool can prevent it. Look for that setting during the trial. If you can't find one, run one sequence at a time.
+They'll get both, unless your tool can prevent it. Look for that setting during your trial. If you can't find one, run one sequence at a time.

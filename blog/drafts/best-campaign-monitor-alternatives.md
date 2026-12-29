@@ -6,177 +6,234 @@ kind: email
 date: 2027-04-01
 ---
 
-Five emails a month sounds like plenty. That's what Campaign Monitor's Lite plan gives you for each person on your list, and for most of the year you'll never think about it.
+Campaign Monitor's Lite plan lets you send five emails a month to each person on your list. For a weekly newsletter that's enough. In a busy month, with an event invitation and two reminders on top, you'll go over it.
 
-Then it's the busy month. There's the weekly newsletter, an invitation, a reminder, a second reminder because it's going to rain, and somewhere around the 20th you've used everything up. The plan without the limit is called Essentials. With 5,000 contacts it's $117 a month, and you've been paying $75.
+The next plan, Essentials, has unlimited emails and costs a good deal more. With 5,000 contacts, Lite is $75 a month and Essentials is $117. You'd be paying $42 extra every month, even though you may only need the higher limit in the autumn or before Christmas.
 
-So you either pay $42 more every month for the sake of October, or you skip the reminder about the rain.
+This guide compares eight alternatives for a small team in that position. We priced each one for the same busy month: 5,000 contacts, eight emails to each, and three people who need to log in. Seven of the eight cost less than Essentials for that, five of them by a wide margin, and one costs more.
 
-Or you look around, which is what we did. Below are eight tools and what each one charges for that kind of month, with three people logged in. The prices are from December 22, 2026 (ours from December 29), and we've left Campaign Monitor's holiday sale out of it. Claritia is ours and it's listed first, for teams that have a whole event to get ready and not only the emails about it. Six of the others are cheaper for this job, and we say which.
+## Is it worth leaving Campaign Monitor?
 
-## Is It Worth Leaving Over One Month?
+If you go over the limit once a year, it may not be. According to [Campaign Monitor's pricing page](https://www.campaignmonitor.com/pricing/), you'll be told when you've passed your limit, and you can then upgrade or pay for the extra emails. The page doesn't say what the extra emails cost, so ask support before you decide.
 
-Sometimes it isn't. [Campaign Monitor](https://www.campaignmonitor.com/pricing/) tells you when you've gone over, and you can upgrade or pay for the extra emails. The page doesn't say what those cost, so ask support. If you go over once a year, that small bill may be cheaper than anything on this page, and it's certainly less work.
+To see where you stand, take the busiest month of last year and divide the emails you sent by your number of contacts:
 
-Here's how to know. Take your busiest month last year, count the emails you sent, and divide by your contacts. Under five, and Lite is fine. Just over five, once a year, and you should ask about the extra price. Well over five for a whole season, and you should keep reading.
+- **Under five**: Lite still fits, and there's no reason to change.
+- **Slightly over five, once a year**: ask what the extra emails would have cost you.
+- **Well over five for a whole season**: compare Essentials with the tools below.
 
-Look at the size of the gap, too. Going from Lite to Essentials costs $27 a month with 2,500 contacts. With 25,000 it costs $188. If you've been on Essentials since you were small, you may be paying a lot for a limit you'd hardly ever hit.
+The gap between the two plans grows with your list. It's $27 a month at 2,500 contacts, $42 at 5,000 and $188 at 25,000. If you moved to Essentials years ago when your list was small, it's worth checking whether you still need it.
 
-## Who We Priced This For
+## What to look for in an alternative
 
-An orchard that makes cider, with 5,000 people on its list. For most of the year it writes once a week, so 20,000 emails a month. From September to November there's apple picking, a harvest supper and a lot of weather, and it writes twice a week. That's 40,000 emails, or eight for each person. Three people need to log in: one writes, one checks, one is the owner and wants to see it first.
+- **How are emails counted?** Some tools have no limit, some allow 10 or 12 per contact, and Claritia charges for the number you send. Compare them on your busiest month, because an average month won't show the difference.
+- **How many users do you need?** Campaign Monitor includes unlimited users on every plan, and most tools here don't. If eight people log in today, that will rule out more than half of this list.
+- **Can you recreate your design?** Many people choose Campaign Monitor for how its emails look. Rebuild one real newsletter during each trial before you compare anything else.
+- **Where do your contacts come from?** Campaign Monitor connects to more than 250 other apps. Make a list of the ones you use, such as your shop or ticket system, and check each of them.
 
-We made the orchard up. Yours will have other numbers, but the shape of the year is probably similar.
+## The 8 best Campaign Monitor alternatives in 2027
 
-## The 8 Best Campaign Monitor Alternatives in 2027
+Here's the bill for that busy month, with 40,000 emails and three users. Prices are billed monthly unless noted:
 
-### Quick match
+| Tool | Best for | Emails per contact | Users | Price that month |
+|---|---|---|---|---|
+| [Claritia](#1-claritia) | Preparing whole events and campaigns | You pay per email | Unlimited | $104 |
+| [Zoho Campaigns](#2-zoho-campaigns) | Unlimited emails at the lowest price | Unlimited | 10 | $31 |
+| [Moosend](#3-moosend) | The features of Essentials for less | Unlimited | 5 | $48 |
+| [MailerLite](#4-mailerlite) | Good-looking emails without a designer | About 10 | 3 | $49 |
+| [Benchmark Email](#5-benchmark-email) | Simple newsletters | 10 | 3, two of them extra | $79 |
+| [Flodesk](#6-flodesk) | Design, and very long lists | Unlimited | 3 | $99 |
+| [Mailchimp](#7-mailchimp) | Connecting to other systems | 10 | 3 | $75 |
+| [ActiveCampaign](#8-activecampaign) | Different emails for different people | 12 | 3 | $205, billed yearly |
 
-| If you're thinking... | Start with |
-|---|---|
-| "The emails aren't even the hard part" | [Claritia](#1-claritia) |
-| "Just give me no limit, cheaply" | [Zoho Campaigns](#2-zoho-campaigns) |
-| "I want Essentials for half the price" | [Moosend](#3-moosend) |
-| "They have to look good and I'm no designer" | [MailerLite](#4-mailerlite) |
-| "We only send newsletters" | [Benchmark Email](#5-benchmark-email) |
-| "They have to look really good" | [Flodesk](#6-flodesk) |
-| "It has to connect to our till" | [Mailchimp](#7-mailchimp) |
-| "Different people should get different emails" | [ActiveCampaign](#8-activecampaign) |
+Campaign Monitor Essentials would be $117, with unlimited emails and users. These prices are from December 22, 2026, and Claritia's from December 29. Campaign Monitor had a holiday sale on at the time, which we've left out.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** teams where somebody writes, somebody checks and somebody says yes
+- **Best for:** teams that have a whole event to prepare and not only the emails about it
+- **Pricing:** Free plan for one person; paid plans from $59/month for 10,000 emails; 14-day free trial
+- **What stands out:** the invitation, reminders, social posts and form are drafted together
 
-That's how a lot of Campaign Monitor teams work, and it's a good way to work. The slow bit is the first one. Someone has to sit down and write the harvest supper email, then write it again for Instagram, then again for Facebook, then make the form.
+[Claritia](/platform/email) is an AI marketing platform that covers email, social media and forms. In Campaign Monitor you'd write the email for a harvest supper, then go to other tools for the Instagram post, the Facebook post and the booking form. In Claritia you describe the supper once, with its date, and all of those come back as drafts on a calendar.
 
-[Claritia](/platform/email) is an AI marketing platform that does that first round, and it's our own product. You tell it about the supper and the date. It drafts the invitation, the reminder, the posts and the form. Your checker leaves comments and fixes the start time. The owner opens the card, sees what it says, who's getting it and when, and approves it. She does have to approve it, or it doesn't go.
+It suits teams where one person writes, another checks and a third approves. The checker can correct the start time directly in the email. The person approving sees the content, the audience and the send time before saying yes, and without that approval nothing goes out.
 
-There's no limit of five or ten or twelve per person. You pay for the emails you send, so October costs more than February. For the orchard, that's $74 in an ordinary month and $104 in the autumn.
+There's no limit per contact. You pay for the total number of emails, so the bill follows the season. With 5,000 contacts, a normal month of four emails each costs $74, and a busy month of eight costs $104.
 
-**Pros:**
-- Unlimited users on paid plans, as you have now
-- The posts and the form are part of the job
-- A quiet month costs less
+That's less than Essentials, but most of the other tools here cost less again. If you only want the emails, you wouldn't be getting much for the difference.
 
-**Cons:**
-- If email is all you need, six tools below cost less
-- No reselling to clients under your own logo
-- No phone support
+#### Claritia pros and cons
 
-**[Pricing](/pricing):**
-- Free: $0, 500 emails, 1 person
-- Growth: $59/month with 10,000 emails ($47 billed yearly)
-- Extra emails on Growth: $15/month per 10,000, up to three times
-- Pro: $199/month, 50,000 emails
+Claritia is a good choice if your busy month is hard because of everything around the emails: the posts, the sign-up page and the back-and-forth over what's been approved.
 
-**The orchard in October:** $104
+If your emails are already written and you just need to send more of them, Zoho Campaigns does that for $31 or Moosend for $48.
+
+**Where Claritia shines:**
+- **You keep unlimited users**: It's the only other tool in the table that doesn't cap them, so a larger team can move without choosing who loses access.
+- **Quiet months cost less**: Extra emails come in packs, so you can go back to the base price when the season ends.
+- **The details match everywhere**: Since the posts and emails start from the same brief, you're less likely to publish two different start times.
+
+**What could be improved:**
+- **No white label**: Agencies can't put their own name on it, which Campaign Monitor allows.
+- **Limited packs on Growth**: You can add three packs of 10,000 at most. Past 40,000 emails a month you need Pro, at $199.
+- **Support is by email**: There's no phone line. Campaign Monitor has one on its Premier plan.
+
+#### Claritia pricing
+
+Each [plan](/pricing) includes a set number of emails, and your list can be any size:
+
+- **Free**: $0, for one person and 500 emails.
+- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails. Packs of 10,000 more are $15 each.
+- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly, for 200,000 emails.
 
 ### 2. Zoho Campaigns
 
 [![Zoho Campaigns' homepage](/assets/blog/tools/zoho-campaigns.webp)](https://www.zoho.com/campaigns/)
 
-**Best for:** getting rid of the limit for the least money
+- **Best for:** removing the email limit for as little money as possible
+- **Pricing:** Free plan up to 500 contacts; Standard $31/month and Professional $52/month at 5,000; 14-day free trial
+- **What stands out:** unlimited emails for about a quarter of the price of Essentials
 
-[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email tool with unlimited sending on its paid plans. At 5,000 contacts, Standard is $31 a month. It's $31 when it rains, too. Ten people can log in, there are over 120 templates, and agencies get a plan of their own.
+[Zoho Campaigns](https://www.zoho.com/campaigns/) is an email, text and WhatsApp tool for small businesses. Both of its paid plans have unlimited sending, so your October costs the same as your February. At 5,000 contacts that's $31 a month on Standard.
 
-People choose Campaign Monitor because they care about how their emails look. So before you fall for the $31, rebuild one of your real newsletters in Zoho's editor and see how you feel. If you find yourself sighing at it, believe the sigh.
+For that price you get 10 users, A/B tests and more than 120 email templates. There's also a separate plan for agencies. If your emails depend on advanced automations or on content that changes by reader, you'd need Professional, which is $52 and still less than half of Essentials.
 
-**Pros:**
-- About a quarter of the price of Essentials
-- No counting emails
-- Seats for ten
+What you may not like is the editor. People often pick Campaign Monitor because they care about design, and Zoho puts more weight on features and price. Rebuild one of your real newsletters in the trial, and have a draft ready before you start because you only get 14 days.
 
-**Cons:**
-- Advanced automation is on Professional
-- The trial is only 14 days, so have your test email ready
-- Less polished to work in
+#### Zoho Campaigns pros and cons
 
-**[Pricing](https://www.zoho.com/campaigns/pricing.html) (5,000 contacts):**
-- Standard: $31/month
-- Professional: $52/month
+If the sending limit is your only complaint about Campaign Monitor, Zoho Campaigns solves it for the least money here.
 
-**The orchard in October:** $31, the same as every month
+If your newsletter is part of how people recognize your brand, start with Flodesk or MailerLite instead. You'd pay more, and you'd probably be happier with the result.
+
+**Where Zoho Campaigns shines:**
+- **You can stop counting**: Send as many reminders as the month needs, with no change to the bill.
+- **Ten users included**: That's more than any other tool here with a user limit.
+- **The savings are large**: Over a year at 5,000 contacts, Standard costs $1,032 less than Essentials.
+
+**What could be improved:**
+- **Design comes second**: You can make a tidy email, but it takes more work to make a beautiful one.
+- **Better automation is on Professional**: Standard is fine for newsletters and too basic for a detailed welcome series.
+
+#### Zoho Campaigns pricing
+
+Both paid [plans](https://www.zoho.com/campaigns/pricing.html) include unlimited emails. At 5,000 contacts:
+
+- **Standard**: $31/month, or $23.25 when you pay for a year. Ten users and A/B tests.
+- **Professional**: $52/month, or $39 when you pay for a year. Twenty users, dynamic content and contact scoring.
 
 ### 3. Moosend
 
 [![Moosend's homepage](/assets/blog/tools/moosend.webp)](https://moosend.com/)
 
-**Best for:** people who'd be happy with Essentials if it cost less
+- **Best for:** people who'd be happy with Essentials if it cost less
+- **Pricing:** Pro $48/month at 5,000 contacts; custom plans for extras; 30-day free trial
+- **What stands out:** unlimited emails and automations on a single plan
 
-[Moosend](https://moosend.com/) is an email tool with unlimited emails, automations, landing pages and A/B tests on one plan. Line it up next to Essentials and you'll find most of what you use, for $48.
+[Moosend](https://moosend.com/) is an email marketing tool with automations, landing pages, forms, A/B tests and an AI writer. Put its Pro plan next to Campaign Monitor Essentials and most of the everyday features are on both. Moosend costs $48 a month at 5,000 contacts, and Essentials costs $117.
 
-You won't find as many connections. Campaign Monitor has more than 250 integrations and Moosend has about 80. Write down the apps that feed your list now and check each one, because if the missing one is your ticket system, somebody will be copying names by hand in October, and it'll be you.
+Automations come with ready-made recipes, so you don't have to build a welcome series from nothing. Landing pages are included as well. Campaign Monitor charges $10 a month extra for its website builder unless you're on Premier.
 
-Constant Contact owns Moosend these days. We saw nothing to worry about, but I'd ask what's planned before paying for a year.
+The main thing you'd lose is integrations. Campaign Monitor has more than 250 and Moosend has around 80. If your ticket system or shop isn't supported, someone on your team will be copying names across by hand, and the savings won't feel worth it.
 
-**Pros:**
-- Unlimited emails for well under half of Essentials
-- Five users
-- Automations you can start from a ready-made one
+Moosend also belongs to Constant Contact now. If you plan to pay for a full year, it's reasonable to ask what they intend to change.
 
-**Cons:**
-- About 80 integrations
-- A new owner, so there are open questions
-- Its next size after 10,000 contacts is 25,000
+#### Moosend pros and cons
 
-**[Pricing](https://moosend.com/pricing/) (5,000 contacts):**
-- Pro: $48/month, or $38 billed yearly
+Moosend is the closest match to Essentials for a team of up to five. The 30-day trial is long enough to try it through a real newsletter cycle.
 
-**The orchard in October:** $48
+It isn't right for a bigger team, since a sixth user means a custom plan. Zoho Campaigns has space for 10 on Standard.
+
+**Where Moosend shines:**
+- **You save $69 a month**: That's the difference from Essentials at 5,000 contacts, with unlimited emails on both.
+- **There's one plan to understand**: You won't find out in your busiest month that a feature costs extra.
+- **Five users**: It covers a writer, a checker and an owner, with two to spare.
+
+**What could be improved:**
+- **A short integration list**: It has about a third as many as Campaign Monitor, so check yours first.
+- **No transactional email on Pro**: Campaign Monitor includes it even on Lite. If your website sends confirmations through it, plan for that.
+
+#### Moosend pricing
+
+There's one public [plan](https://moosend.com/pricing/), priced by contacts:
+
+- **Pro, 5,000 contacts**: $48 a month, with 20% off for a yearly payment, which makes it $38.
+- **Pro, 10,000 contacts**: $88 a month, or $70 with a yearly payment.
 
 ### 4. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** clean newsletters made by people who aren't designers
+- **Best for:** clean, attractive newsletters made by people who aren't designers
+- **Pricing:** Free plan up to 250 subscribers; Comfort $49/month and Power $69/month at 5,000
+- **What stands out:** landing pages and simple websites are part of the plan
 
-[MailerLite](https://www.mailerlite.com/) is an email tool with a website builder in it. On Campaign Monitor, that builder is another $10 a month unless you're on Premier. Here, a small site and landing pages are part of the $49 plan.
+[MailerLite](https://www.mailerlite.com/) is an email tool with automations, forms, landing pages and a website builder. Its editor is a good match for people coming from Campaign Monitor, because you can put together a tidy newsletter without knowing anything about design.
 
-There's still a limit, but it's twice as far away. Comfort sends about ten emails a month per person. The orchard needs eight at its busiest, so there's room for two more reminders about the rain.
+There's still a sending limit on the Comfort plan, but it's twice as high as Lite's. Comfort allows about 10 emails a month per subscriber. Someone who sends eight in the busiest month of the year fits comfortably, with space for another reminder or two.
 
-Watch the seats. Comfort has three, and the orchard has three. If someone joins, you go to Power, which costs $69 and takes away every limit. That's still $48 less than Essentials.
+Comfort has three users. A fourth person would mean moving to Power, at $69 a month for 5,000 subscribers, which takes away the limits on users and emails. Even then you'd pay $48 less than for Essentials.
 
-**Pros:**
-- Easy to make something that looks good
-- Website and landing pages included
-- Even the bigger plan is cheaper than Essentials
+#### MailerLite pros and cons
 
-**Cons:**
-- Three users on Comfort
-- A sending limit, though a higher one
+For most small teams with three people or fewer, MailerLite is the easiest replacement here. It costs $26 a month less than Lite and gives you twice as many emails.
 
-**[Pricing](https://www.mailerlite.com/pricing) (5,000 subscribers):**
-- Comfort: $49/month
-- Power: $69/month
+If you rely on the inbox preview in Essentials to check how your emails look in Outlook, find out how you'd do that in MailerLite before you move. The pricing page doesn't mention an equivalent.
 
-**The orchard in October:** $49
+**Where MailerLite shines:**
+- **Emails look good quickly**: You can get close to your current design without writing any code.
+- **You can cancel your website builder**: Campaign Monitor's $10 add-on isn't needed, since Comfort includes 10 sites and landing pages.
+- **The larger plan is affordable too**: Power has no limit on users or emails, and it's still cheaper than Campaign Monitor Lite.
+
+**What could be improved:**
+- **The limit is higher but still there**: If you email several times a week all year, choose Power or a tool with unlimited sending.
+- **Three users on Comfort**: You're used to unlimited, so count before you choose the plan.
+
+#### MailerLite pricing
+
+These [prices](https://www.mailerlite.com/pricing) are for 5,000 subscribers, with 10% off for a yearly payment:
+
+- **Comfort**: $49 a month ($44.10 yearly) for three users, 50 automations and email support.
+- **Power**: $69 a month ($62.10 yearly) for unlimited users and emails, plus live chat.
 
 ### 5. Benchmark Email
 
 [![Benchmark Email's homepage](/assets/blog/tools/benchmark-email.webp)](https://www.benchmarkemail.com/)
 
-**Best for:** a newsletter that three people take turns writing
+- **Best for:** a simple newsletter that several people write
+- **Pricing:** Free plan up to 500 contacts; Pro $49/month at 5,000, plus $15 for each extra user
+- **What stands out:** a brand kit that keeps every email looking the same
 
-[Benchmark Email](https://www.benchmarkemail.com/) is a simple newsletter tool. You save your logo, colors and fonts once, and everybody's emails come out looking like they're from the same place. It'll also check one of your lists for dead addresses, which is a nice thing to have done if yours goes back ten years.
+[Benchmark Email](https://www.benchmarkemail.com/) is a simple email marketing tool with sign-up forms and an AI writing assistant. You save your logo, colors and fonts once, and everyone who writes a newsletter works from the same set. You can save blocks too, such as a footer or an event layout, and reuse them.
 
-You pay for people, though. One user is included and the others are $15 each. And the only automatic email its page describes is a reply after someone fills in a form. If you built a longer welcome series in Campaign Monitor, ask about that before anything else.
+Pro allows 10 emails a month per contact, twice as many as Campaign Monitor Lite. It also includes a check of one list for bad addresses, which is helpful if yours goes back many years and you're about to move it.
 
-**Pros:**
-- Everything stays on brand
-- Ten emails a month per person, twice what Lite has
-- Free list check on Pro
+There are two things to know before you choose it. Only one user is included, and each additional one costs $15 a month, so three people bring the bill from $49 to $79. And its "automated responses" are emails sent after someone fills in a form. The page doesn't describe automations with several steps.
 
-**Cons:**
-- $15 for each extra user
-- Very little automation
+#### Benchmark Email pros and cons
 
-**[Pricing](https://www.benchmarkemail.com/pricing/):**
-- Free: 500 contacts, 1,000 emails
-- Pro: $49/month for 5,000 contacts, 1 user
+Benchmark Email works if your marketing is a regular newsletter and one or two people send it. For a single user, $49 is a fair price at this size.
 
-**The orchard in October:** $79, because two more people cost $30
+If you've built a longer welcome series in Campaign Monitor, you may not be able to recreate it. MailerLite costs $49 with three users and has proper automations.
+
+**Where Benchmark Email shines:**
+- **Everything stays on brand**: Three people can write in turn, and readers won't be able to tell from the design.
+- **A free list check**: Cleaning out bad addresses before you import them can also put you in a lower price band.
+- **It connects to Claude**: You can work on contacts and designs from there, though you still send from Benchmark.
+
+**What could be improved:**
+- **Each user costs extra**: You'd go from unlimited users to paying $15 a month for every colleague.
+- **Very basic automation**: A reply to a form is the only kind the page describes.
+
+#### Benchmark Email pricing
+
+[Pro](https://www.benchmarkemail.com/pricing/) is the only paid plan with a listed price:
+
+- **Free**: 500 contacts and 1,000 emails a month, with Benchmark's branding.
+- **Pro**: $49 a month for 5,000 contacts, or $42 billed yearly, for one user.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and have one person draft, one check and one approve, all in the same place.
 
@@ -184,145 +241,165 @@ You pay for people, though. One user is included and the others are $15 each. An
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** small teams who'd miss the design most of all
+- **Best for:** small teams that care most about design, or that have a very long list
+- **Pricing:** Free plan for forms and pages; Email $46/month; Everything $99/month; 14-day free trial
+- **What stands out:** one flat price for any number of contacts and emails
 
-[Flodesk](https://flodesk.com/) is an email tool that's known for its looks. If you're at Campaign Monitor because your newsletter is pretty and you'd like to keep it that way, open this one first.
+[Flodesk](https://flodesk.com/) is an email tool for small businesses and creators, and design is what it's known for. If you chose Campaign Monitor because your newsletter looks good and you want to keep it that way, try this one first.
 
-One person pays $46, for any number of contacts and emails. Three people pay $99, so the orchard would save all of $18 a month. The bigger your list, the more sense it makes. At 25,000 contacts, Essentials is $429 and Flodesk is still $99.
+It has templates made by designers, automations with several triggers and split paths, landing pages and an AI builder that works from a sentence. The price is flat, too. You pay the same for 500 contacts or 50,000, and there's no limit on emails.
 
-**Pros:**
-- The nicest templates here, if you ask us
-- No limit on contacts or emails
-- Saves a lot once your list is long
+How much you save depends on your users. The Email plan is $46 a month for one person. For three people you'd need Everything, at $99, which is only $18 below Essentials with 5,000 contacts. With 25,000 contacts, Essentials costs $429 and Flodesk is still $99.
 
-**Cons:**
-- Three seats is the most you can have
-- Barely cheaper than Essentials at this size
+#### Flodesk pros and cons
 
-**[Pricing](https://flodesk.com/pricing):**
-- Email: $46/month, 1 seat
-- Everything: $99/month, 3 seats
+If you work alone or have a list over 10,000, Flodesk is excellent value, and your emails will hold up next to what you send now.
 
-**The orchard in October:** $99
+If four or more people log in, you can't use it, since three users is the maximum. MailerLite's Power plan is the better choice for a larger team that wants good-looking emails.
+
+**Where Flodesk shines:**
+- **Polished templates**: You can start from something finished and only change the words and photos.
+- **Your bill never moves**: A successful campaign that doubles your list won't double the cost.
+- **Selling is built in on Everything**: Checkout and sales pages come with the $99 plan, which helps if you sell tickets or products.
+
+**What could be improved:**
+- **Three users at most**: You can only get there on the more expensive plan.
+- **Small savings at 5,000 contacts**: For a team of three, it's hardly cheaper than staying on Essentials.
+
+#### Flodesk pricing
+
+Flodesk's [prices](https://flodesk.com/pricing) don't depend on your list:
+
+- **Free**: forms and landing pages, without sending emails.
+- **Email**: $46 a month, or $38 billed yearly, for one user.
+- **Everything**: $99 a month, or $79 billed yearly, for three users and online selling.
 
 ### 7. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** businesses with five other systems that all need to talk to the email
+- **Best for:** businesses whose contacts come from several other systems
+- **Pricing:** Free plan up to 250 contacts; Essentials $75/month and Standard $100/month at 5,000; 14-day free trial
+- **What stands out:** more than 300 integrations
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool with more than 300 integrations. If names reach you from a till, a ticket shop and a booking calendar, your chances of connecting all three are best here.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool with automations, forms and landing pages. It connects to more apps than anything else on this list. If names reach you from a till, a ticket shop and a booking calendar, this is where you have the best chance of linking all three.
 
-You have two plans to choose from. Essentials would do the orchard's October for $75, the same as Lite costs now, with ten emails per person and three seats. It can't send templates that you've had coded, though, and it has no AI writing. Standard has both, for $100.
+The Essentials plan is easy to compare with what you have. It costs $75 a month at 5,000 contacts, the same as Campaign Monitor Lite, and allows 10 emails per contact where Lite allows five. You get three users.
 
-One warning. Mailchimp counts people who've unsubscribed, until you archive them. If your 5,000 turns into 5,600 on the way over, you'll pay for the next size.
+It leaves out some things you may be using, though. Mailchimp Essentials can't send templates you've had custom coded, has no AI writing, and limits automations to four steps. Standard lifts those limits for $100 a month and has five users.
 
-**Pros:**
-- Connects to nearly everything
-- Essentials doubles your limit for the same $75
-- Five seats on Standard
+Be careful with how it counts. Unsubscribed people are included in your total until you archive them, so an old list can push you into a higher price band on the day you import it.
 
-**Cons:**
-- Unsubscribed people cost money
-- A sixth person means Premium, from $350
-- Short automations on Essentials
+#### Mailchimp pros and cons
 
-**[Pricing](https://mailchimp.com/pricing/marketing/) (5,000 contacts):**
-- Essentials: $75/month
-- Standard: $100/month
+Mailchimp is a sensible choice if your other systems matter more than your templates, or if you want more emails for the price you pay now.
 
-**The orchard in October:** $75, or $100 with its own templates
+If you use your own coded template, you'd need Standard, and at $100 the saving on Campaign Monitor Essentials is only $17. Moosend offers unlimited emails for about half of that.
+
+**Where Mailchimp shines:**
+- **It connects to almost everything**: You're less likely to need a workaround to get contacts in.
+- **Double the emails for the same $75**: Eight a month fits, and you'd have two left for each contact.
+- **Sending doesn't stop at the limit**: Mailchimp keeps going and charges you for the extra, which is reassuring in the middle of a launch.
+
+**What could be improved:**
+- **You pay for people who've unsubscribed**: Archive them before you count your contacts.
+- **The step to a sixth user is steep**: Standard stops at five, and Premium starts at $350 a month.
+
+#### Mailchimp pricing
+
+At 5,000 contacts, before any sale, these are the paid [plans](https://mailchimp.com/pricing/marketing/):
+
+- **Essentials**: $75 a month for three users and 50,000 emails.
+- **Standard**: $100 a month for five users, 60,000 emails and longer automations.
+- **Premium**: $350 a month for unlimited users and phone support.
 
 ### 8. ActiveCampaign
 
 [![ActiveCampaign's homepage](/assets/blog/tools/activecampaign.webp)](https://www.activecampaign.com/)
 
-**Best for:** teams who've stopped sending everybody the same thing
+- **Best for:** teams that want to send different content to different readers
+- **Pricing:** Starter $79/month, Plus $145 and Pro $205 at 5,000 contacts, billed yearly; 14-day free trial
+- **What stands out:** emails and automations that adapt to each person
 
-[ActiveCampaign](https://www.activecampaign.com/) is an email and automation tool, and it's a step up from Campaign Monitor in what it can do and in what it costs. One email can show the picking times to families and the tasting menu to couples. On Pro, it works out when each person is likely to open.
+[ActiveCampaign](https://www.activecampaign.com/) is an email and automation tool with texts, WhatsApp and an optional CRM. It does more than Campaign Monitor and costs more as well.
 
-If good timing is all you want, look at Campaign Monitor's own Premier plan before you go. It has send time optimization, phone support and unlimited users for $203 a month. ActiveCampaign Pro is $205, for three users, paid by the year. You'd be moving house to get a dishwasher.
+On the Pro plan, one email can show pick-your-own times to families and the tasting menu to couples. Pro also predicts when each person is likely to open and sends the email at that time. The automations can be long and detailed, and they're included from the first plan.
 
-**Pros:**
-- Emails that change depending on who's reading
-- Strong automation on every plan
-- They'll help move your contacts
+If better send times are the main attraction, look at Campaign Monitor's own Premier plan before you switch. It has send time optimization, phone support and unlimited users for $203 a month. ActiveCampaign Pro is $205 a month with three users, and that's the price when you pay for a year.
 
-**Cons:**
-- The most expensive one here
-- One user until Pro
-- Only yearly prices on the page
+#### ActiveCampaign pros and cons
 
-**[Pricing](https://www.activecampaign.com/pricing) (5,000 contacts, billed yearly):**
-- Starter: $79/month
-- Plus: $145/month
-- Pro: $205/month
+ActiveCampaign makes sense once you've stopped sending the same email to everyone and Campaign Monitor's automations are holding you back.
 
-**The orchard in October:** $205
+If you only wanted to get rid of the five-email limit, it's the wrong tool and the most expensive one here. Any of the other seven will do that for less.
 
-## Campaign Monitor Alternatives Comparison
+**Where ActiveCampaign shines:**
+- **Content that changes by reader**: You can write one email where you'd otherwise send three separate versions.
+- **Strong automation from the start**: The Starter plan already has multi-step workflows.
+- **They'll help you move**: Migrating your contacts is free.
 
-5,000 contacts, eight emails each, three people. Cheapest first.
+**What could be improved:**
+- **One user until Pro**: Coming from unlimited users, that's a big adjustment, and Pro only gets you to three.
+- **No monthly prices on the page**: You'd have to ask what it costs without a yearly commitment.
 
-| Tool and plan | That month | Emails per person | Users |
-|---|---|---|---|
-| Zoho Campaigns Standard | $31 | Unlimited | 10 |
-| Moosend Pro | $48 | Unlimited | 5 |
-| MailerLite Comfort | $49 | About 10 | 3 |
-| Mailchimp Essentials | $75 | 10 | 3 |
-| Benchmark Email Pro | $79 | 10 | 3, two of them extra |
-| Flodesk Everything | $99 | Unlimited | 3 |
-| [Claritia Growth](/) and three packs | $104 | You pay by the email | Unlimited |
-| **Campaign Monitor Essentials** | **$117** | **Unlimited** | **Unlimited** |
-| ActiveCampaign Pro, billed yearly | $205 | 12 | 3 |
+#### ActiveCampaign pricing
 
-Count your people before you count your savings. If eight of you log in, most of this table is out, and Campaign Monitor starts to look rather generous.
+These are the monthly costs on a [yearly plan](https://www.activecampaign.com/pricing) with 5,000 contacts:
 
-## When to Stay With Campaign Monitor
+- **Starter**: $79 for one user, with 10 emails per contact.
+- **Plus**: $145 for one user, with AI writing and landing pages.
+- **Pro**: $205 for three users, with 12 emails per contact and predictive sending.
 
-If you run email for clients, think twice. Campaign Monitor can bill your clients for you and put your name on it. Not many tools do that, and a cheaper one gives you the invoicing back as homework. We've written more about [email marketing for agencies](/blog/email-marketing-for-agencies) if that's your situation.
+## Which Campaign Monitor alternative should you choose?
 
-If you have a small list and a big team, stay too. Lite is $13 a month at 500 contacts, with as many users as you want. And if your boss opens every newsletter in Outlook to check it hasn't fallen apart, the inbox preview on Essentials earns its keep.
+- You have the posts, forms and approvals to deal with as well as the emails: **Claritia**
+- You want unlimited emails at the lowest price: **Zoho Campaigns**
+- You want most of what Essentials does for less: **Moosend**
+- You want attractive emails and a simple website: **MailerLite**
+- You send a plain newsletter, mostly by yourself: **Benchmark Email**
+- Design comes first, or your list is very long: **Flodesk**
+- Your contacts come from lots of other systems: **Mailchimp**
+- You need advanced automation: **ActiveCampaign**
 
-You can save a little without going anywhere. Paying yearly takes 10% off, and nonprofits can ask for 15%.
+## When to stay with Campaign Monitor
 
-## How to Move Your Emails Without Anyone Noticing
+If you send email for clients, be careful about leaving. Campaign Monitor can bill your clients for you and show your brand in place of its own. Few tools do that, and we cover the ones to consider in our guide to [email marketing for agencies](/blog/email-marketing-for-agencies).
 
-1. **Save the look.** Take a screenshot of your best newsletter. You'll be copying it from the picture.
-2. **Save the words.** Copy out every automatic email, and how many days apart they are.
-3. **Export your contacts,** with the unsubscribed ones clearly marked, so they stay that way.
-4. **Send one real newsletter to ten people who know you.** Staff, friends, your mother. Ask what looks different. Someone will spot that the logo is smaller.
-5. **Move everyone else,** and change the form on your website the same day.
-6. **Cancel last,** after one full newsletter has gone out without trouble.
+Staying also makes sense if you have a small list and a large team. Lite is $13 a month at 500 contacts with unlimited users, and for a team of eight, Zoho Campaigns is the only tool here that would cost less.
 
-Don't skip the ten people. Readers know your newsletter by its face. If it turns up one day looking like somebody else, some of them will mark it as spam.
+You can also lower your current bill a little. Paying yearly takes 10% off, and nonprofits get 15%.
 
-## Conclusion
+## How to move your newsletter
 
-If the limit is your only complaint, Zoho Campaigns removes it for $31 and Moosend for $48. If it's the look you care about, Flodesk or MailerLite. If it's October itself that wears you out, with the posts and the forms and the approvals, that's where we'd come in.
+1. **Take a screenshot of your best email.** You'll use it as the model for the new template.
+2. **Copy the text of every automated email**, and note how many days apart they are.
+3. **Export your contacts** with the unsubscribed ones clearly marked, so nobody who left hears from you again.
+4. **Send one real newsletter to ten people who know you.** Ask them what looks different, since they'll notice things you've stopped seeing.
+5. **Move everyone else**, and change the form on your website on the same day.
+6. **Cancel last**, after one full newsletter has gone out without problems.
 
-And if you only go over once a year, just pay for the extra emails and enjoy the cider.
+Don't skip the fourth step. Readers recognize your newsletter by how it looks, and if it suddenly seems to come from someone else, a few of them will mark it as spam.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next event. The 14-day trial is enough to draft everything from the invitation to the thank-you.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your next event, and use the 14-day trial to draft everything from the invitation to the thank-you.
 
-## FAQ
+## Campaign Monitor alternatives FAQs
 
 ### Is there a free Campaign Monitor alternative?
 
-For up to 500 contacts, Zoho Campaigns and Benchmark Email are free. [Sender](https://www.sender.net/pricing/) and [EmailOctopus](https://emailoctopus.com/pricing) are free up to 2,500, with their logo on your emails.
+Zoho Campaigns and Benchmark Email are free for up to 500 contacts. [Sender](https://www.sender.net/pricing/) and [EmailOctopus](https://emailoctopus.com/pricing) are free for up to 2,500, with their branding on your emails.
 
 ### What's the cheapest one with unlimited emails?
 
-Zoho Campaigns Standard, at $31 a month for 5,000 contacts. If you work alone and have more than 10,000 contacts, check Flodesk, since it's $46 at any size.
+Zoho Campaigns Standard, at $31 a month for 5,000 contacts. If you work alone and have more than 10,000 contacts, compare it with Flodesk, which costs $46 at any list size.
 
 ### Which Campaign Monitor alternative is best for agencies?
 
-Look at Zoho Campaigns' agency plan. Claritia works if you plan whole campaigns for clients, but each client needs a workspace and a plan of its own, and it'll have our name on it, not yours.
+Look at Zoho Campaigns' agency plan first. Claritia can work if you plan full campaigns for clients, but each client needs a separate workspace and plan, and there's no option to use your own brand name.
 
 ### Does Campaign Monitor charge for people who unsubscribed?
 
-The pricing page doesn't say. Ask support, because it could put you in a different size.
+The pricing page doesn't say. Ask support, because it could put you in a different price band.
 
 ### Can I take my templates with me?
 
-If you have the HTML, some tools will take it. Benchmark Email lets you paste or upload code, and so does Mailchimp from Standard up. Otherwise you'll be rebuilding your design, and for one good newsletter that's a morning.
+Sometimes, if you have the HTML. Benchmark Email accepts pasted or uploaded code, and so does Mailchimp from Standard up. Otherwise you'd rebuild the design in the new editor.

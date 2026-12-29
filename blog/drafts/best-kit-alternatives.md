@@ -7,41 +7,37 @@ kind: email
 date: 2027-08-19
 ---
 
-Kit will let you write to nearly 10,000 people for free, as often as you like. The day you want it to write to one of them for you, it's $39 a month. With 5,000 people it's more like $89.
+Kit, which used to be called ConvertKit, has an unusually generous free plan. You can write to almost 10,000 people as often as you like without paying anything. What you can't do for free is set up a series of emails that goes out by itself. For that you need the Creator plan, which costs $39 a month with 1,000 subscribers and about $89 with 5,000.
 
-That's usually how somebody ends up looking for a Kit alternative. The free plan is so generous that you build something real on it. Then you'd like new readers to get a few emails on their own, a hello on Monday and your best piece on Thursday, and it turns out that's the part you pay for.
+That gap is why most people start comparing. By the time you want a proper welcome series for new readers, you often have a few thousand of them, and the first bill is a big one.
 
-(If you knew it as ConvertKit, it's the same company. It changed its name to Kit.)
-
-So before the list, we'll look at whether you need to leave at all, because quite a few of you don't. After that come 8 tools, sorted by what you're missing: hours, automations, looks, a place for your course, or readers. The prices were read on December 22 and 28, 2026 (ours on December 29). The first tool, Claritia, is our own. Its Free plan stops at 500 emails a month, so if free is what you love about Kit, start at number 2.
+This guide covers eight alternatives, grouped by what you might be missing in Kit: time, automations, design, a place for a course, or new readers. It also covers when to stay, because Kit's free plan can do more than many people realize. If you haven't started a newsletter yet, this comparison of [newsletter platforms](/blog/best-newsletter-platforms) is a better first stop.
 
 ## Should You Leave Kit?
 
-Say there's a woman called Nora who teaches people to recognize birds by ear. We've made her up, but there are a lot of Noras. She has 4,600 readers, a letter every Sunday, and a $24 audio guide to the birds you'll hear from your own kitchen window. All of it runs on Kit's [free plan](https://help.kit.com/en/articles/16627071-the-kit-free-plan), and it costs her nothing.
+A lot of creators can stay on the [free plan](https://help.kit.com/en/articles/16627071-the-kit-free-plan) and miss very little. It's probably still right for you if:
 
-If that's you, stay when:
+- **You write each email yourself and send it to everyone.** No other tool here lets you email thousands of people every week for nothing.
+- **You sell one or two downloads.** The free plan can take payments for [3.5% plus $0.30 a sale](https://help.kit.com/en/articles/4199324-sell-digital-products-with-kit-overview-and-faqs). On a $24 guide that's $1.14, and Kit says there are no other costs.
+- **Readers pay you monthly.** Paid subscriptions work on the free plan too, for the same fee.
+- **You want to send a freebie automatically.** Kit's [confirmation email](https://help.kit.com/en/articles/2502655-the-confirmation-email) can deliver a download as soon as somebody confirms their address.
 
-- **You write every email yourself and send it to everybody.** Unlimited emails to thousands of people for $0 is the best deal in this article, ours included.
-- **You sell a file or two.** Kit's free plan can do that, for [3.5% plus $0.30 a sale](https://help.kit.com/en/articles/4199324-sell-digital-products-with-kit-overview-and-faqs). On Nora's guide that's $1.14. Kit says it's the only cost, and a normal card fee would eat most of it anywhere else.
-- **Readers pay you every month.** The free plan does paid subscriptions too, for the same fee.
-- **You want a freebie to arrive by itself.** People often think they have to upgrade for this one. They don't. Kit's [confirmation email](https://help.kit.com/en/articles/2502655-the-confirmation-email) can hand over a download as soon as somebody confirms.
+If all you want is a warmer welcome, that confirmation email can also send new readers to any page you choose. Make a "start here" page with your three best pieces and link to it. It isn't a full welcome series, but it's free and it gives people something good to read straight away.
 
-There's also a small trick for people who only want a welcome. That same confirmation button can send new readers to any page you choose. So make a "start here" page with your three best pieces on it, and send them there. It isn't a welcome series, but it costs nothing, and a new reader has something good to read in the first minute.
-
-Leave when you've done all that and you're still missing something. It's usually one of these. (If you haven't started a newsletter yet and you're only comparing, our list of [newsletter platforms](/blog/best-newsletter-platforms) is a better place to begin.)
+If you've done that and you're still short of something, find it here:
 
 | What you're missing | Start with |
 |---|---|
-| Hours, because every launch is also ten posts and a sign-up page | [Claritia](#1-claritia) |
-| Automations, without paying $89 | [Sender](#2-sender), [MailerLite](#3-mailerlite) or [EmailOctopus](#4-emailoctopus) |
-| Emails that look as good as your work | [Flodesk](#5-flodesk) |
-| Somewhere to put a whole course | [Systeme.io](#6-systeme-io) |
+| Time, because each launch also needs posts and a sign-up page | [Claritia](#1-claritia) |
+| Automations that don't cost $89 a month | [Sender](#2-sender), [MailerLite](#3-mailerlite) or [EmailOctopus](#4-emailoctopus) |
+| Emails that look more designed | [Flodesk](#5-flodesk) |
+| Somewhere to host a course | [Systeme.io](#6-systeme-io) |
 | New readers and sponsors | [beehiiv](#7-beehiiv) |
-| People who'd pay to read you, and no interest in software | [Substack](#8-substack) |
+| A simple way to charge people to read you | [Substack](#8-substack) |
 
 ## What Each One Costs for the Same List
 
-This is what you'd pay a month to have automations switched on, billed monthly.
+These are the monthly prices, billed monthly, for a plan that includes automations:
 
 | Tool | 1,000 people | 5,000 people | 10,000 people |
 |---|---|---|---|
@@ -54,13 +50,11 @@ This is what you'd pay a month to have automations switched on, billed monthly.
 | [Systeme.io](https://systeme.io/pricing) | $0 | $17 | $47 |
 | [beehiiv Lite](https://www.beehiiv.com/pricing) | $59 | $109 | $139 |
 
-Two notes on Kit's row. The $39 is from Kit. The other two come from [reviews that list its prices by size](https://www.emailvendorselection.com/kit-pricing/), because Kit's page only shows them when you move the slider, so move it to your own number before you decide.
+The prices were read on December 22 and 28, 2026, and Claritia's on December 29. A few of them need explaining:
 
-Our row is for one email a week to everybody. We charge by what you send, and at two a week we'd be $104 for the 5,000 list.
-
-Substack isn't in the table because it doesn't care how many readers you have. It takes 10% of what they pay you.
-
-Look at beehiiv, too. It costs as much as Kit or more. People go there for a different reason, and we'll get to it.
+- **Kit's $39 comes from Kit.** The figures for 5,000 and 10,000 come from [reviews that list its prices by size](https://www.emailvendorselection.com/kit-pricing/), because Kit's page only shows them when you move a slider. Check your own number there before you decide.
+- **Claritia charges for emails sent.** Its row assumes one email a week to everybody. Twice a week to 5,000 people would be $104.
+- **Substack isn't in the table** because it has no price by list size. It takes 10% of what readers pay you.
 
 ## If You're Missing Hours
 
@@ -68,38 +62,48 @@ Look at beehiiv, too. It costs as much as Kit or more. People go there for a dif
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** creators whose launches have started to look like a second job
+- **Best for:** creators whose launches involve much more than an email
+- **Pricing:** Growth $59/month, or start on the Free plan; the 14-day trial needs no card
+- **What stands out:** one sentence about your launch becomes a set of emails, posts and a sign-up page
 
-Every spring Nora opens a course: six mornings, outdoors, twenty people. In Kit that's an email. In real life it's four emails, a page with a form, and two weeks of posts for Instagram and Facebook, and she makes all of it at the kitchen table after the kids are asleep.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. In Kit, launching a workshop means writing some emails. In practice you also need a page where people can sign up and two weeks of posts to tell them about it, and those are usually made somewhere else, late in the evening.
 
-[Claritia](/) is an AI marketing platform that drafts the whole pile together, and it's ours. She types "Fill 20 places on my spring dawn chorus course by April 10." It plans the emails, the posts and the sign-up page and writes a first version of each, in a voice it picked up from her website. She takes out the word "nestled", adds the thing about the wren, and approves the ones she likes. Nothing goes out before that. The form can take the payment as well, through Stripe.
+With Claritia you'd type something like "Fill 20 places on my spring course by April 10." It plans the emails, posts and page, puts them on a calendar and writes a first version of each in a tone it picked up from your website. You rewrite the parts that don't sound like you and approve the ones you want to use. On the Growth plan, the form can take the course fee through Stripe as well.
 
-A [welcome series](/blog/welcome-email) is part of it, with waits and branches. And if she gets stuck on what to say, there's a draft to argue with, which is easier than a blank page at 10 pm.
+It can run a [welcome series](/blog/welcome-email) too, with waits and different paths depending on what a reader does. That's the feature people usually leave Kit's free plan for.
 
-It isn't a creator platform, though. There's no shop for downloads, no paid newsletter and nobody recommending you to their readers. It posts to LinkedIn, Instagram, Facebook and X. If your audience lives on YouTube or TikTok, that part won't help you.
+You don't have to choose between the two. There's a [Kit connection](/integrations/kit) that adds everyone who fills in a Claritia form to your Kit list, so you could keep the weekly letter where it is and use Claritia for launches.
 
-You can also use the two together. Our [Kit connection](/integrations/kit) puts everyone who fills in a Claritia form straight into Kit.
+#### Claritia pros and cons
 
-**Pros:**
-- Emails, posts and the page from one sentence
-- You pay for emails sent, so old readers cost nothing
-- Brings your list over from Kit with tags and unsubscribes
+Claritia is a good match if you launch something a few times a year and promote it mostly by email, Instagram, LinkedIn, Facebook or X. The more pieces a launch has, the more time you save.
 
-**Cons:**
-- The Free plan is small, with 500 emails a month
-- No store for files or paid subscriptions
-- More than you need for one letter a week
+If you send one letter a week and little else, it's more than you need, and EmailOctopus or Kit's free plan would do the job. It's also not built for selling downloads or paid newsletters, so keep those in Kit or look at Substack.
 
-**Pricing:**
-- Free: $0, 500 emails
-- Growth: $59/month, or $47 billed yearly, 10,000 emails
-- Extra emails on Growth: 10,000 for $15, up to three times
+**Where Claritia shines:**
+- **It gets you past the blank page**: You start by editing a draft of every email and post, which is much quicker than writing them all from nothing.
+- **Quiet subscribers don't add to the bill**: You pay for emails sent, and there's no contact limit, so old readers you rarely write to cost nothing to keep.
+- **Your list comes over intact**: Tags and unsubscribes can be brought across from Kit.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type in your next launch. You'll see the emails, the posts and the page before you've paid for anything.
+**What could be improved:**
+- **No creator storefront**: There's no shop for files, no paid subscriptions and no network of creators recommending each other.
+- **YouTube and TikTok aren't supported**: If your audience is mostly there, the social side won't help you much.
+- **Much less for free than Kit**: The Free plan has 500 emails a month, where Kit's has no limit under 10,000 subscribers.
+
+#### Claritia pricing
+
+There are three paid [plans](/pricing), and most creators would fit in the first:
+
+- **Free**: $0 for one person and 500 emails a month.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, with 10,000 more for $15, up to three times.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 7,500 AI credits.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 20,000 AI credits.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type in your next launch to see the emails, posts and page it would need.
 
 ## If You're Missing Automations
 
-An automation is an email that goes out because somebody did something: they signed up, they clicked, they bought the guide. Kit calls a row of them a sequence. All three tools here give you some without paying, up to a certain size.
+An automation is an email that goes out because of something a person did, such as signing up, clicking a link or buying a guide. Kit calls a series of them a sequence. The three tools below all include some for free, up to a certain list size:
 
 | Free plan | People | What runs by itself |
 |---|---|---|
@@ -108,88 +112,120 @@ An automation is an email that goes out because somebody did something: they sig
 | EmailOctopus | 2,500 | [3 automations, 5 steps each](https://help.emailoctopus.com/article/155-do-you-offer-a-trial) |
 | MailerLite | 250 | 3 automations, 5 steps each |
 
-With 900 readers, that makes this easy. You can have your welcome series this week and still pay nothing. With 4,600 like Nora you'll pay somebody, and then it's about who and how much.
+So with fewer than 2,500 readers, you can have a welcome series without paying anyone. Above that you'll need a paid plan, and the question becomes which one gives you the most for it.
 
 ### 2. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** a welcome series for $0, if you have fewer than 2,500 readers
+- **Best for:** a free welcome series, if you have fewer than 2,500 readers
+- **Pricing:** Free plan; Standard $39/month for 5,000 subscribers
+- **What stands out:** the free automations have no step limit
 
-[Sender](https://www.sender.net/) is an email and text marketing tool with a very full free plan. You get 15,000 emails a month, popups, forms, and automations that can be as long as you want. It's nearly the opposite of Kit's free plan: Kit gives you lots of people and few tools, and Sender gives you lots of tools and fewer people.
+[Sender](https://www.sender.net/) is an email and text marketing tool with a free plan that's almost the reverse of Kit's. Kit gives you room for a lot of people and few tools. Sender gives you room for fewer people, along with automations, popups, forms, landing pages and 15,000 emails a month.
 
-So it depends which side of 2,500 you're on. Under it, you can build the five-email welcome that Kit wanted at least $39 a month for. Over it, Nora pays $39 for her 4,600, about $50 a month less than Kit Creator.
+If your list is under 2,500, that's a good trade. You could build a five-email welcome series this week, the same one Kit would charge you at least $39 a month for. If your list is bigger, Sender is still cheap. At 5,000 subscribers it's $39 a month, about $50 less than Kit Creator, and that includes 60,000 emails.
 
-It was made with small shops in mind, and you can feel that. There are countdown timers and spin-to-win wheels. There's no tip jar, and nothing for selling a PDF that we could find. You'd keep your products somewhere else and link to them.
+It was designed mostly for online shops, and you'll notice it. There are countdown timers and spin-to-win popups, and some of the menus won't mean much to a writer. We couldn't find a way to sell a PDF or take tips, so you'd keep your products somewhere else and link to them.
 
-**Pros:**
-- Long automations on the free plan
-- Support day and night, free plan included
-- 60,000 emails a month at 5,000 people
+#### Sender pros and cons
 
-**Cons:**
-- Sender's logo on free emails
-- A free plan with a quarter of Kit's room
-- Made for shops more than for writers
+Sender is the one to pick if the welcome series is the only thing you're missing and you'd rather not pay for it. Support is available day and night, including on the free plan, which helps if you've never set up an automation.
 
-**Pricing (Standard):**
-- Free: 2,500 subscribers, 15,000 emails a month
-- 5,000 subscribers: $39/month
-- 10,000 subscribers: $69/month
+If you sell your own guides or subscriptions, Kit handles that better even on its free plan. MailerLite is another option if you want products and emails in one place.
+
+**Where Sender shines:**
+- **Full automations for free**: You can wait, branch and follow up over several weeks without running into a limit.
+- **Room to write often**: Standard gives you twelve emails a month for every subscriber, enough for two or three a week.
+- **A lower price than Kit at each size we checked**: It's $69 at 10,000 subscribers, about half of Kit Creator.
+
+**What could be improved:**
+- **Branding on the free plan**: Sender's logo appears in your emails until you pay.
+- **A smaller free list**: The limit is 2,500 people, a quarter of what Kit allows.
+- **Not made with creators in mind**: Tips, downloads and paid newsletters aren't part of it, as far as we could see.
+
+#### Sender pricing
+
+The full monthly prices, before any sale:
+
+- **Free**: 2,500 subscribers and 15,000 emails a month.
+- **Standard**: $39/month for 5,000 subscribers, $69 for 10,000.
+- **Professional**: from $15/month for 500 subscribers, with twice as many emails as Standard and texts in automations.
 
 ### 3. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** people who'd pay for Kit Creator if it were half the price
+- **Best for:** creators who want most of what Kit Creator does for about half the price
+- **Pricing:** Comfort $19/month for 1,000 subscribers; $49 for 5,000; $89 for 10,000
+- **What stands out:** emails, digital products and a website in a single account
 
-[MailerLite](https://www.mailerlite.com/) is an email tool with automations, landing pages, small websites and digital products. Of everything here, it's the one that replaces the most of Kit in one go. Nora could move the letter, the welcome series and the audio guide, and have one login for all three.
+[MailerLite](https://www.mailerlite.com/) is an email tool with automations, landing pages, small websites and digital products. It covers more of Kit's features than anything else on this list, so you could move the newsletter, the welcome series and a paid guide at the same time.
 
-With her list it's $49 a month. Kit Creator is about $89, so she'd keep $480 a year. You get 50 automations on that plan, which is about 47 more than most people ever build.
+At 5,000 subscribers it's $49 a month, compared with about $89 for Kit Creator. Over a year that's a saving of around $480. The Comfort plan includes 50 automations, which is far more than most newsletters will ever need, and it has three seats where Kit Creator has two.
 
-There's one thing to know before you get excited about the free plan: it stops at 250 people. If you're on Kit for free with 3,000 readers, MailerLite isn't a way to stay free. You'd be going from $0 to $49.
+The free plan is the catch. It stops at 250 subscribers, so if you're on Kit's free plan with 3,000 readers, MailerLite would take you from paying nothing to paying $49 a month. It's a cheaper version of Kit's paid plan, and it can't replace the free one.
 
-**Pros:**
-- Newsletter, products and a website in one tool
-- Three people can log in, where Kit Creator has two
-- Unsubscribed readers don't count
+#### MailerLite pros and cons
 
-**Cons:**
-- A tiny free plan
-- Dearer than Kit's free plan from reader 251
-- Won't bring you new readers
+If you've already decided to pay for automations, MailerLite is the easiest replacement for Kit. You'd keep nearly everything and spend less.
 
-**Pricing (Comfort):**
-- 1,000 subscribers: $19/month
-- 5,000 subscribers: $49/month
-- 10,000 subscribers: $89/month
+If other creators send you a lot of new subscribers through Kit's recommendations, think carefully before you go. MailerLite has nothing like that, and those readers may be worth more than the $40 a month you'd save.
+
+**Where MailerLite shines:**
+- **Everything in one place**: You can sell a download, build the page for it and email the buyers without connecting another tool.
+- **A better deal at each size**: It costs less than Kit Creator at 1,000, 5,000 and 10,000 people.
+- **You only pay for active readers**: People who unsubscribe stop counting toward your plan.
+
+**What could be improved:**
+- **It costs money almost immediately**: From the 251st subscriber you need a paid plan, while Kit stays free for thousands more.
+- **No help finding readers**: Growing the list is entirely up to you.
+- **The price rises on its own**: Going over your tier moves you to the next one right away.
+
+#### MailerLite pricing
+
+Creators on a weekly schedule will be fine on Comfort, which covers about ten emails a month per person:
+
+- **Free**: up to 250 subscribers, with 3 automations.
+- **Comfort**: $19/month for 1,000 subscribers, $49 for 5,000, $89 for 10,000.
+- **Power**: $39/month for 1,000 subscribers, $69 for 5,000, $129 for 10,000. Removes the limits on emails, automations and seats.
 
 ### 4. EmailOctopus
 
 [![EmailOctopus' homepage](/assets/blog/tools/emailoctopus.webp)](https://emailoctopus.com/)
 
-**Best for:** a letter and a welcome, and nothing else to look after
+- **Best for:** writers who need a newsletter and a welcome series, and nothing else
+- **Pricing:** a free plan with room for 2,500 readers; Pro from $10/month, or $31.50 with 5,000
+- **What stands out:** the lowest monthly price on this list for 10,000 subscribers
 
-[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. Open it and there isn't much to find, which some people find calming.
+[EmailOctopus](https://emailoctopus.com/) is a simple newsletter tool. There are few features to learn, and if Kit has started to feel crowded, you may find that restful.
 
-Its free plan holds 2,500 readers and lets you run three automations of up to five steps. One of those is your welcome. The second could go to people who clicked on the guide and didn't buy it. By the time you want a fourth, you'll probably be past 2,500 anyway.
+Its free plan holds 2,500 readers and includes three automations with up to five steps each. One can be your welcome series. Another could go to people who clicked on your guide and didn't buy it. By the time you need a fourth, you'll probably have outgrown the free plan anyway.
 
-After that it stays cheap for longer than anything else that charges by the reader. Nora would pay $31.50, and at 10,000 people it's $44.50 where Kit is around $139. What you give up is the creator side. We didn't find products, paid subscriptions or a network of other newsletters. If your guide already sells through another shop, you won't notice.
+The paid plan stays cheap as you grow. It's $31.50 at 5,000 subscribers and $44.50 at 10,000, where Kit is around $139. What you give up is everything Kit has for creators. We didn't find digital products, paid subscriptions or a recommendation network.
 
-**Pros:**
-- Three automations for free
-- The smallest bill at 10,000 people, apart from Substack's
-- Unlimited logins on Pro
+#### EmailOctopus pros and cons
 
-**Cons:**
-- One login and one form on the free plan
-- No way to sell a product that we could see
-- Plain, in every sense
+EmailOctopus fits a writer who already sells through another shop, or doesn't sell anything, and wants the smallest possible bill.
 
-**Pricing:**
-- Starter: free for 2,500 subscribers and 10,000 emails a month
-- Pro, 5,000 subscribers: $31.50/month
-- Pro, 10,000 subscribers: $44.50/month
+It's a poor swap if your income depends on Kit's checkout or on readers who come from other creators. You'd save on the subscription and lose the things that were earning you money.
+
+**Where EmailOctopus shines:**
+- **It's inexpensive at every size**: You'd pay about a third of what Kit Creator costs at 10,000 subscribers.
+- **The free plan includes a welcome series**: That alone covers what many people want from Kit's paid plan.
+- **Unlimited logins on Pro**: An editor or an assistant can join at no extra cost.
+
+**What could be improved:**
+- **Nothing for selling**: You'd need a separate tool to charge for a guide or a subscription.
+- **Free has one form and one login**: You can't have a separate form for each freebie.
+- **Reports are only kept for 30 days on Free**: You'll need Pro to look back at last year's launch.
+
+#### EmailOctopus pricing
+
+There's one free plan and one paid plan:
+
+- **Starter**: free for 2,500 subscribers, with EmailOctopus branding on your emails.
+- **Pro**: $13.50/month for 1,000 subscribers, $31.50 for 5,000, $44.50 for 10,000. Paying yearly takes off 10%.
 
 ## If You're Missing Good Looks
 
@@ -197,31 +233,41 @@ After that it stays cheap for longer than anything else that charges by the read
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** illustrators, photographers, and anyone whose readers came for the pictures
+- **Best for:** illustrators, photographers and other creators with visual work
+- **Pricing:** Email $46/month at any list size; Everything $99/month
+- **What stands out:** designed templates and a price that never depends on your subscribers
 
-[Flodesk](https://flodesk.com/) is an email tool that people choose with their eyes. A Kit email tends to look like a letter from a friend, and for a lot of writers that's perfect. If you paint birds and don't write about them, you may want something that looks more like a page in a magazine.
+[Flodesk](https://flodesk.com/) is an email tool that people mainly choose for its design. A typical Kit email looks like a letter from a friend, and that suits a lot of writers. If you share illustrations or photographs, you might prefer something closer to a page in a magazine, and Flodesk's templates get you there without much work.
 
-Give Kit one more try first, though. Its [email designer and templates](https://kit.com/features) are on every plan now, the free one too. If you left them alone because they used to be plain, make one email in it before you go.
+Before you switch for that reason, look at Kit again. Its [email designer and templates](https://kit.com/features) are on every plan now, including the free one, so if you wrote it off a few years ago, it's worth making one email to see how it compares.
 
-Flodesk's other charm is the price. It's $46 with 1,000 readers and $46 with 40,000, with automations and unlimited emails. Against Kit Creator you'd pay $7 more at 1,000 and about $43 less at 5,000.
+The flat price is the other attraction. Flodesk costs $46 a month with 1,000 readers or 40,000, and automations and unlimited emails are included. Compared with Kit Creator, that's $7 more at 1,000 subscribers and about $43 less at 5,000.
 
-Watch out if you sell things. Checkout pages are on the $99 plan, and Kit lets you sell on the free one. For Nora, that would settle it.
+#### Flodesk pros and cons
 
-**Pros:**
-- Lovely templates
-- The bill stays put while your list grows
-- Automations included
+Flodesk is a strong option for a visual creator with several thousand readers who works alone. The larger your list gets, the better the price looks.
 
-**Cons:**
-- Selling needs the $99 plan
-- One login on the cheaper plan
-- Its free plan can't send emails
+If you sell downloads, the sums change. Checkout pages need the $99 plan here, while Kit lets you sell on its free plan for a fee per sale. MailerLite would also be cheaper for a small shop.
 
-**Pricing:**
-- Email: $46/month, or $38 billed yearly
-- Everything: $99/month, with checkouts and 3 logins
+**Where Flodesk shines:**
+- **It's easy to make something attractive**: You can start from a template or describe the email in a sentence.
+- **Growth doesn't cost more**: A guest appearance that doubles your list won't change what you pay.
+- **Automations on both paid plans**: Your welcome series can be as well designed as your newsletter.
 
-We've got a longer list of [tools that look like Flodesk](/blog/best-flodesk-alternatives), if this is the thing you care about.
+**What could be improved:**
+- **Selling costs extra**: Checkouts, sales pages and subscriptions are all on the more expensive plan.
+- **One login on the Email plan**: Three seats come with Everything.
+- **The free plan doesn't send**: It only gives you forms and landing pages.
+
+#### Flodesk pricing
+
+Paying yearly works out as two months free:
+
+- **Free**: $0, forms and landing pages only.
+- **Email**: $46/month, or $38 billed yearly, with unlimited subscribers.
+- **Everything**: $99/month, or $79 billed yearly. Checkouts, subscriptions and 3 seats.
+
+If design is your main concern, this list of [Flodesk alternatives](/blog/best-flodesk-alternatives) covers more tools with a similar look.
 
 ## If You're Missing a Place for Your Course
 
@@ -229,28 +275,40 @@ We've got a longer list of [tools that look like Flodesk](/blog/best-flodesk-alt
 
 [![Systeme.io's homepage](/assets/blog/tools/systeme-io.webp)](https://systeme.io/)
 
-**Best for:** turning your best ten letters into something with lessons
+- **Best for:** creators who want to host and sell a course
+- **Pricing:** free for one course; Startup $17/month; larger plans at $47 and $97
+- **What stands out:** courses, sales pages and email together from $17 a month
 
-[Systeme.io](https://systeme.io/) is a tool for courses and the pages that sell them, with email built in. Suppose Nora's readers can't all come out at dawn, and they ask for a version they can do at home. That's twelve recordings in order, with a login for each student. Systeme.io hosts that, takes the payment and sends the emails around it.
+[Systeme.io](https://systeme.io/) is a tool for building courses and the pages that sell them, with email included. If your readers keep asking for a longer version of what you write about, you can put the lessons here in order, give each student a login, take the payment and send the emails that go with it.
 
-The free plan has room for one course and 2,000 contacts. With 4,600 she'd need Startup, and that's $17 a month. It's the cheapest paid plan in our table, and she could have five courses on it. Systeme.io doesn't charge a fee on top of your sales, so only the card company takes its share.
+The free plan includes one course and 2,000 contacts, so a smaller creator could launch without paying. With up to 5,000 contacts you'd need Startup at $17 a month, the cheapest paid plan in the table above, and it has room for five courses. There's no fee on your sales, so only the payment provider takes a share.
 
-The letter itself is where you'd feel the difference. Kit was made for writing to people and Systeme.io was made for selling to them, and the emails look it. Also, the free plan has a single automation rule and a single tag. That's enough to sell one thing to one kind of person.
+Writing the newsletter is where you'd notice the difference. Kit was made for writing to people, and Systeme.io was made for selling to them, so the email side is plainer. The free plan also has one automation rule and one tag, which is enough for a single product and one type of customer.
 
-**Pros:**
-- Courses, sales pages and email for $17
-- No fee on what you sell
-- Unlimited emails, even for free
+#### Systeme.io pros and cons
 
-**Cons:**
-- Plainer to write in than Kit
-- One automation rule on the free plan
-- You need the $97 plan past 10,000 contacts
+If a course is your next step, Systeme.io saves you from paying for a course platform on top of your email tool. It's hard to find a cheaper way to sell several courses.
 
-**Pricing:**
-- Free: 2,000 contacts, 1 course
-- Startup: $17/month, 5,000 contacts, 5 courses
-- Webinar: $47/month, 10,000 contacts, 20 courses
+If you mostly write and only occasionally sell something, stay in Kit. The newsletter will be nicer to write there, and one or two downloads don't need a course platform.
+
+**Where Systeme.io shines:**
+- **Course hosting is included**: Lessons, payments and student emails all live in the same tool.
+- **It doesn't take a share**: Kit charges 3.5% plus $0.30 a sale, and Systeme.io charges nothing on top of card fees.
+- **You can email without counting**: There's no email limit on any plan, so a daily lesson series costs the same as a weekly letter.
+
+**What could be improved:**
+- **A plain writing experience**: It isn't the tool you'd choose for the newsletter alone.
+- **Few automations at the start**: Startup raises the limit from one rule to ten.
+- **An expensive step past 10,000 contacts**: Only the $97 plan goes higher.
+
+#### Systeme.io pricing
+
+Plans differ in contacts, courses and automation rules:
+
+- **Free**: 2,000 contacts, 1 course and 1 automation rule.
+- **Startup**: $17/month. 5,000 contacts, 5 courses and 10 automation rules.
+- **Webinar**: $47/month. 10,000 contacts, 20 courses and 100 automation rules.
+- **Unlimited**: $97/month. No limit on contacts, courses or rules.
 
 ## If You're Missing Readers or Sponsors
 
@@ -258,104 +316,131 @@ The letter itself is where you'd feel the difference. Kit was made for writing t
 
 [![beehiiv's homepage](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-**Best for:** newsletters that would like to be paid by advertisers
+- **Best for:** newsletters that could earn money from advertisers
+- **Pricing:** free up to 2,500 subscribers; Lite $109/month for 5,000
+- **What stands out:** an ad network that finds sponsors and handles the payment
 
-[beehiiv](https://www.beehiiv.com/) is a newsletter platform with a website, ads and paid subscriptions. In Kit, the email usually sells something of yours. beehiiv is for people whose letter is the thing being sold.
+[beehiiv](https://www.beehiiv.com/) is a newsletter platform with a website, ads and paid subscriptions. Kit works best when your emails sell something else you make, like a course or a book. beehiiv works best when the newsletter itself is the thing you're building.
 
-Its ad network finds companies that want your readers and takes care of the placement and the payment. You can also [pay other newsletters for each reader they send you](https://www.beehiiv.com/features/recommendations), or do it for free by recommending each other. Kit has the free kind of recommendations as well, on every plan, so don't move for those alone. It has [sponsorships](https://help.kit.com/en/articles/11645396-how-to-run-kit-newsletter-sponsorships) too, for people on a paid plan.
+Its ad network matches you with companies that want to reach your readers, and takes care of placing the ad and paying you. You can also [pay other newsletters for each reader they send you](https://www.beehiiv.com/features/recommendations), or trade recommendations for free. Kit has free recommendations on every plan too, and it offers [sponsorships](https://help.kit.com/en/articles/11645396-how-to-run-kit-newsletter-sponsorships) to people on a paid plan, so it's worth looking at both before you move for either of those.
 
-Would a brand of binoculars pay to be in Nora's Sunday letter? Very possibly. If they would, $109 a month is nothing to worry about. If she'd rather not have binoculars in there, it's $20 more than Kit for things she won't use.
+It isn't a way to save money. At 5,000 subscribers, beehiiv Lite costs $109, about $20 more than Kit Creator, and at 10,000 they cost roughly the same. If ads or paid subscriptions bring in more than that, the price won't matter. If you don't plan to use them, it's an expensive place to send a letter.
 
-Automations aren't on beehiiv's free plan either. It stops at 2,500 readers, so it's a smaller version of the plan you've got. If you're torn between beehiiv and the more businesslike tools, we've compared [beehiiv's alternatives](/blog/best-beehiiv-alternatives) too.
+#### beehiiv pros and cons
 
-**Pros:**
-- Sponsors found for you from the Lite plan
-- No cut of your subscriptions or products
-- Unlimited sends on every plan
+beehiiv suits a writer with a clear topic and a few thousand engaged readers that a company would pay to reach.
 
-**Cons:**
-- Dearer than Kit Creator at 1,000 and 5,000 people
-- No automations for free
-- beehiiv's branding stays until the Pro plan
+It won't solve the problem most people have with Kit's free plan, because automations aren't free here either and the limit is 2,500 subscribers. For a business newsletter, these [beehiiv alternatives](/blog/best-beehiiv-alternatives) are usually a better fit.
 
-**Pricing (Lite):**
-- 1,000 subscribers: $59/month
-- 5,000 subscribers: $109/month
-- 10,000 subscribers: $139/month
+**Where beehiiv shines:**
+- **Sponsors come to you**: From the Lite plan, you can fill ad space without pitching companies yourself.
+- **You keep your earnings**: beehiiv takes nothing from paid subscriptions or product sales, where Kit takes a fee on each sale.
+- **No limit on emails**: You can write every day on any plan.
+
+**What could be improved:**
+- **It costs more than Kit for smaller lists**: Lite is $59 at 1,000 subscribers, and Creator is $39.
+- **A smaller free plan**: You get 2,500 subscribers where Kit gives you nearly 10,000.
+- **beehiiv's branding stays on Lite**: Removing it takes the Pro plan.
+
+#### beehiiv pricing
+
+Subscriptions, ads and automations all start with Lite:
+
+- **Free**: up to 2,500 subscribers and 1 seat.
+- **Lite**: $59/month for 1,000 subscribers, $109 for 5,000, $139 for 10,000.
+- **Pro**: $109/month for 1,000 subscribers, $199 for 5,000, $239 for 10,000. Adds 10 seats and removes beehiiv's branding.
 
 ### 8. Substack
 
 [![Substack's homepage](/assets/blog/tools/substack.webp)](https://substack.com/)
 
-**Best for:** writers who'd like to close the settings page and never open it again
+- **Best for:** writers who want to charge for their work and skip the software
+- **Pricing:** free to use, with a 10% fee on paid subscriptions and card fees on top
+- **What stands out:** people already on Substack can discover your writing there
 
-[Substack](https://substack.com/going-paid) is a place to publish a newsletter and charge for it. There's no plan and no price by size. People who already read other Substacks can come across yours, and that's something Kit's landing page can't do for you.
+[Substack](https://substack.com/going-paid) is a place to publish a newsletter and charge for it. There are no plans to compare, and very few settings. Readers can comment, follow you in the app and come across your work while they're reading somebody else's.
 
-It's sold as free, so let's do the sum. Say 80 of Nora's readers pay her $6 a month. That's $480. Substack takes 10%, which is $48, and card fees come on top. On Kit's free plan the same 80 payments would cost her 3.5% plus $0.30 each, or $40.80 in total. So if you're already on Kit and only want to try charging, you can do it where you are, for a bit less.
+It's often described as free, so it's worth doing the math. Suppose 80 readers pay you $6 a month, which is $480. Substack's 10% comes to $48, and card fees are added to that. On Kit's free plan, the same 80 payments would cost 3.5% plus $0.30 each, or $40.80 altogether. If you already use Kit and just want to try charging people, you can do it there for a little less.
 
-What you'd be buying with the difference is company: comments, an app, and readers who are used to paying writers. You'd lose tags and any real automation. If those words bored you, that's a good sign for Substack.
+What Substack offers for the extra cost is company. Its readers are used to paying writers, and that audience is something Kit's landing pages can't give you. In return you'd lose tags and most of the control over how things look.
 
-**Pros:**
-- Nothing to pay until someone pays you
-- Readers can find you inside Substack
-- You keep your list and your writing
+#### Substack pros and cons
 
-**Cons:**
-- 10% for as long as you're there, plus card fees
-- Not made for selling a course or a guide
-- Little control over how it looks
+Substack is a good home for essays, reporting or fiction, where the writing is the whole product and you don't want to think about tools.
 
-**Pricing:**
-- Free to publish
-- 10% of paid subscriptions, plus card fees
+If you sell courses, downloads or coaching, stay with Kit or look at Systeme.io. Substack's page is about subscriptions, and it doesn't mention tools for selling other products or following up with buyers.
+
+**Where Substack shines:**
+- **No cost until you earn**: You can publish for years to free readers without paying.
+- **A built-in audience**: Some of your new subscribers may come from inside Substack.
+- **Your list stays yours**: You own the content and the subscribers, so you can leave later.
+
+**What could be improved:**
+- **The 10% is permanent**: It takes more from you as your income grows.
+- **Limited design options**: Your page will look much like everyone else's.
+- **Little for marketing**: The page we read doesn't mention automations or segments.
+
+#### Substack pricing
+
+You only pay when a reader does:
+
+- **Free posts**: $0, to as many people as you like.
+- **Paid subscriptions**: 10% of what readers pay, plus Stripe's card fees.
 
 ## How to Move Out of Kit
 
-You can do this in an afternoon. Do the first two steps before you touch anything else.
+Set aside an afternoon, and do the first two steps before you change anything:
 
-1. **Export your readers.** In Kit, open **Subscribers**. You'll see the confirmed ones. Tick the box at the top of the list, then click **Select all** when it appears, or you'll only get the first page. Click the three dots and choose **Export**. Kit emails you a link, and it [works for five days](https://help.kit.com/en/articles/2502489-how-to-export-subscribers-in-kit). The file has names, tags, custom fields and sign-up dates.
-2. **Export the people who left.** On the same page, click the status button, change it from Confirmed to [Unsubscribed](https://help.kit.com/en/articles/2502651-the-subscriber-profile-page-and-status), and do it all again. Keep this file separate and give it a name nobody could misunderstand.
-3. **Copy your sequences by hand.** They don't export. Paste each email into a document and write down how many days there are between them.
-4. **Save your product files and your sales.** You'll want the PDF, and the list of who bought it, so nobody has to buy it twice.
-5. **Import both files into the new tool.** The second one goes in as unsubscribed. A new tool can't leave someone alone if it doesn't know they asked.
-6. **Set up the welcome, then change your links.** Do it in that order, so the first new person gets a hello. Look at the form on your website, the link in your bio, the old podcast notes, and the landing page you made for a talk in 2024.
-7. **Send one normal letter from the new place.** Tell people the address looks different and ask them to reply with something small. "What did you hear this morning?" would do nicely for Nora. Replies are a good sign to inboxes, and to you.
-8. **Go back to Kit's free plan.** It's under **Settings**, then **Account & Billing**. You keep the paid features [until the end of the period you've paid for](https://help.kit.com/en/articles/2502679-billing-at-kit), and what you made stays there.
+1. **Export your readers.** In Kit, open **Subscribers**, which shows the confirmed ones. Tick the box at the top of the list, then click **Select all** when it appears, or you'll only export the first page. Click the three dots and choose **Export**. Kit emails you a link that [works for five days](https://help.kit.com/en/articles/2502489-how-to-export-subscribers-in-kit). The file includes names, tags, custom fields and sign-up dates.
+2. **Export the people who unsubscribed.** On the same page, change the status from Confirmed to [Unsubscribed](https://help.kit.com/en/articles/2502651-the-subscriber-profile-page-and-status) and repeat the export. Keep this file separate and name it clearly.
+3. **Copy your sequences by hand.** They can't be exported. Paste each email into a document and note how many days there are between them.
+4. **Save your products and sales records.** You'll need the files, and the list of who bought them.
+5. **Import both lists into the new tool.** Mark the second one as unsubscribed, so nobody who left hears from you again.
+6. **Set up the welcome email, then change your links.** Update the form on your website, the link in your social profiles, old podcast notes and any landing pages you've forgotten about.
+7. **Send a normal issue from the new tool.** Mention that the address looks different and ask readers a simple question. Replies help show inboxes that your emails are wanted.
+8. **Move back to Kit's free plan.** It's under **Settings**, then **Account & Billing**. Paid features stay on [until the end of the period you've paid for](https://help.kit.com/en/articles/2502679-billing-at-kit).
 
-With fewer than 10,000 people, there's no hurry to delete the account, since it costs nothing to keep. And if readers pay you a subscription through Kit, don't delete it at all until they've all moved. [Closing the account cancels their payments](https://help.kit.com/en/articles/6027690-subscription-product-faqs).
+With fewer than 10,000 subscribers, you can leave the old account open at no cost. If readers pay you a subscription through Kit, keep it open until every one of them has moved, because [closing the account cancels their payments](https://help.kit.com/en/articles/6027690-subscription-product-faqs).
 
-## Conclusion
+## Which Kit Alternative Should You Choose?
 
-If all you're missing is a hello to new readers, try the "start here" page tonight and see if that's enough.
+Before you pay for anything, try the "start here" page and see if it's enough. If it isn't:
 
-If you want real automations and you have fewer than 2,500 people, go to Sender or EmailOctopus and pay nothing. With more than that, MailerLite is the easiest swap and EmailOctopus the cheapest one. Take Systeme.io for a course and beehiiv for sponsors. If the writing is fine and it's everything around the launch that wears you out, that's what Claritia is for.
+- You want help producing whole launches, posts included: **Claritia**
+- You want free automations and have under 2,500 readers: **Sender**
+- You want to replace Kit Creator with something cheaper: **MailerLite**
+- You want the smallest bill for a simple newsletter: **EmailOctopus**
+- You want better-looking emails: **Flodesk**
+- You want to host a course: **Systeme.io**
+- You want sponsors and a newsletter that earns money: **beehiiv**
+- You want to charge readers with as little setup as possible: **Substack**
 
-And if you've read this far and Kit's free plan still sounds pretty good, it is. Nora should probably keep it until the welcome series would earn her more than it costs. At $24 a guide, that's three extra sales a month to cover MailerLite and four to cover Kit Creator.
+If none of those is pressing, Kit's free plan is still a very good deal, and you can wait until a welcome series would earn more than it costs. If you sell a $24 guide, three extra sales a month would cover MailerLite at 5,000 subscribers, and four would cover Kit Creator.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Your Kit account can stay exactly where it is while you look.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and leave your Kit account as it is while you compare.
 
 ## FAQ
 
 ### Is Kit really free?
 
-Yes, under 10,000 subscribers, with unlimited emails, forms and landing pages. Automations and sequences need a paid plan. When you reach 10,000 you have to upgrade to keep sending.
+Yes, for lists under 10,000 subscribers. Emails, forms and landing pages are unlimited, while visual automations and sequences need a paid plan. Once you reach 10,000 you have to upgrade to keep sending.
 
 ### What's the best free alternative to Kit?
 
-Sender, if you want automations and have up to 2,500 readers. For a free plan that holds more people than that, there's nothing on this list bigger than Kit's own.
+Sender is the best choice if you want automations and have up to 2,500 readers. If you have more readers than that, nothing on this list has a larger free plan than Kit.
 
 ### Which Kit alternative is the cheapest for 10,000 subscribers?
 
-EmailOctopus Pro at $44.50 a month, then Flodesk at $46 and Systeme.io at $47. Kit Creator is around $139 at that size.
+EmailOctopus Pro at $44.50 a month, followed by Flodesk at $46 and Systeme.io at $47. Kit Creator is around $139 for the same list.
 
 ### Is MailerLite better than Kit?
 
-It's cheaper once you want automations, and it comes with a website. Kit is better if you're staying on a free plan, or if other creators recommend you to their readers.
+It's better value once you want automations, and it includes a website builder. Kit is better if you want to stay on a free plan, or if you get new subscribers from other creators' recommendations.
 
 ### Will my readers have to sign up again?
 
-No. They gave you permission, and it moves with you. Bring the unsubscribed people too, so that nobody who left hears from you by mistake.
+No. You can import them into the new tool with the permission they already gave you. Import the unsubscribed people as well, so they aren't emailed by mistake.
 
 ### Can I use Kit and another tool together?
 
-Yes, and it's a sensible way to start. Some people keep Kit for the letter and use something else for launches. Just make sure an unsubscribe in one gets into the other.
+Yes. Some creators keep the weekly letter in Kit and use another tool for launches. Make sure that when someone unsubscribes in one, it's recorded in the other.

@@ -6,272 +6,372 @@ kind: form
 date: 2027-03-26
 ---
 
-Microsoft Forms is perfect for finding out who wants pizza on Friday. It's already in your Microsoft 365, everybody can open it, and nobody has ever needed the pizza form to look nice.
+Microsoft Forms works well inside a company. If you already use Microsoft 365, everyone can open it, the answers go to Excel, and nobody minds that the lunch poll looks a bit plain.
 
-Then somebody at work puts one on the website. Now a person who's never heard of you is asking for a quote, and the first thing your company shows them is the pizza form.
+It's less suited to people outside the company. When someone asks you for a quote, the form is often the first thing they get from you, and Microsoft Forms gives you limited control over how it looks. It also isn't built to follow up with the person who filled it in.
 
-We don't think you should replace Microsoft Forms. You're paying for it anyway and it's good at what it's for. You should move two or three forms out of it, the ones strangers fill in, and leave everything else exactly where it is. Below we'll help you pick which ones, and then go through 8 tools they could move to. The prices were on each company's own page on December 22, 2026, and ours are from December 29. Claritia is ours, and it's first because it writes back to the stranger.
+You don't have to replace it altogether. For most businesses it makes sense to move the two or three forms that customers see and leave the rest where they are. This guide helps you work out which ones to move, then compares eight tools on branding, team logins and what happens after someone presses send.
 
-## Which Forms to Keep and Which to Move
+## Which forms should you move?
 
-Open your list of forms and ask one thing about each. Does the person filling this in work here?
+Ask who fills in each form. Colleagues will finish it whatever it looks like. A stranger on your website can close the page at any point.
 
-If they do, they'll finish it whatever it looks like, because it's Tuesday and you asked. If they don't, they can close the tab at any moment, and some of them will.
-
-| Form | Who fills it in | What we'd do |
+| Form | Who fills it in | Keep or move? |
 |---|---|---|
-| Friday lunch | Your team | Keep |
+| Lunch poll | Your team | Keep |
 | Safety quiz | Your team | Keep |
-| "I need a new laptop" | Your team | Keep |
+| Equipment request | Your team | Keep |
 | Yearly staff survey | Your team | Keep |
-| How did we do? | Customers | Either is fine |
-| Get a quote | Strangers | Move |
-| Open day sign-up | Strangers | Move |
-| Job application | Strangers | Move |
+| Customer feedback | Customers | Either is fine |
+| Quote request | People who don't know you yet | Move |
+| Open day sign-up | People who don't know you yet | Move |
+| Job application | People who don't know you yet | Move |
 
-If all of yours say "Keep", you can go. Honestly. You've just saved yourself a subscription.
+If everything on your list says "keep", you don't need another tool.
 
-## What Microsoft Forms Can't Do
-
-It isn't short on room. [Microsoft's help page](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms) gives everyone up to 400 forms with 200 questions each. A business or school account can collect five million responses on a single one, which should cover lunch.
-
-A free personal account is tighter, with 200 responses on each form. That's for the life of the form and not per month, so waiting won't help. You'd export them to Excel, clear the form and carry on.
-
-The missing parts are different:
-
-- **Your brand.** For more of it, the same page points you to another Microsoft product.
-- **More kinds of questions, and more analysis.** Same answer.
-- **Payments, and connections to things like HubSpot.** The page doesn't mention them. It's a page about limits, though, so look in your own account before you take our word for it.
+## What can't Microsoft Forms do?
 
 [![Microsoft Forms' home page for surveys, polls and quizzes](/assets/blog/tools/microsoft-forms.webp)](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)
 
-## The 8 Best Microsoft Forms Alternatives in 2027
+Space isn't the problem. According to [Microsoft's help page](https://support.microsoft.com/en-us/forms/form-question-response-and-character-limits-in-microsoft-forms), you can have up to 400 forms with 200 questions each, and a business or school account can collect up to five million responses on one form.
 
-### Quick match
+Free personal accounts are more limited, with 200 responses per form. That's a total and not a monthly figure, so to collect more you'd export the answers to Excel and clear the form.
 
-| What you want | Start with |
-|---|---|
-| Something that answers people for you | [Claritia](#1-claritia) |
-| A clean form for free | [Tally](#2-tally) |
-| Free logins for the whole office | [Fillout](#3-fillout) |
-| Photos and an explanation around the questions | [Paperform](#4-paperform) |
-| A form people actually enjoy | [Typeform](#5-typeform) |
-| Two or three people to sign it off | [Cognito Forms](#6-cognito-forms) |
-| To stay with Microsoft | [Customer Voice](#7-dynamics-365-customer-voice) |
-| Proper research | [SurveyMonkey](#8-surveymonkey) |
+What sends people elsewhere is usually one of these:
 
-The first price on a pricing page is usually for one person, with the tool's own name still at the bottom of your form. If branding is why you're here, that price is no use to you. So we worked it out for a company that moves pianos. Four people in the office share the forms, and they'd like their own logo on top and nobody else's underneath.
+- **Branding.** The help page points you to a separate Microsoft product, Dynamics 365 Customer Voice, if you want more of it.
+- **Question types and analysis.** Microsoft suggests the same product for these.
+- **Payments and connections to tools like HubSpot.** The page doesn't mention either. It's a page about limits, though, so check your own account to be sure.
+
+## What to look for in an alternative
+
+- **What does it cost without the tool's name on it?** The lowest price on a pricing page often leaves the maker's branding on your form. If you're moving for the sake of your brand, compare the plan that removes it.
+- **How many people can log in?** You're used to everyone at work having access. Several of these tools charge per user or stop at a fixed number of seats.
+- **Will it reply to people?** Some tools save the answer and leave the rest to you, while others can send a confirmation or a series of emails.
+- **Do you still need Excel?** Look for a direct connection if your team works from a spreadsheet, or at least a CSV export.
+
+## The 8 best Microsoft Forms alternatives in 2027
+
+The price is for four people with no tool's name on the form, per month with yearly billing:
+
+| Tool | Best for | Users on that plan | Price for four people |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Replying to customers automatically | Unlimited | $47 |
+| [Tally](#2-tally) | A clean form at a low price | Unlimited | $24 |
+| [Fillout](#3-fillout) | Offices where everyone edits forms | Unlimited | $40 |
+| [Paperform](#4-paperform) | Forms with photos and explanations | Unlimited | $49 |
+| [Typeform](#5-typeform) | One question at a time | 5 | $91 |
+| [Cognito Forms](#6-cognito-forms) | Requests that need approval | 5 | $49 |
+| [Customer Voice](#7-dynamics-365-customer-voice) | Staying with Microsoft | Not read | Ask Microsoft |
+| [SurveyMonkey](#8-surveymonkey) | Detailed customer research | 4, at $92 each | $368 |
+
+We read Claritia's prices on December 29, 2026, and the rest on December 22.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** forms where being first to reply gets you the job
+- **Best for:** quote and enquiry forms where a quick reply wins the job
+- **Pricing:** Free plan; Growth from $47/month billed yearly, with every teammate included
+- **What stands out:** it answers the person who filled in the form and keeps following up
 
-[Claritia](/platform/forms) is a marketing platform for small teams, with forms, email and social posts in one place. It's our own product. Somebody inherits a grand piano and asks for a quote at nine in the evening. With an ordinary form, that sits in a spreadsheet until someone gets in, makes coffee and opens it. With ours, they hear back in a minute, from you, in words you've approved. If they go quiet, a second email follows a couple of days later.
+[Claritia](/platform/forms) is an AI marketing platform with forms, landing pages, email and social posts in one account. It reads your website to pick up your colors, fonts and tone, so a new form starts out looking like yours. You can describe what you want to ask, or build the form by hand.
 
-It gets on with the Microsoft things you already have. New answers can go into [Excel Online](/integrations/excel-online) as rows and into a [Teams channel](/integrations/microsoft-teams) as messages, so the office doesn't have to check one more place.
+The main difference from Microsoft Forms is what happens to an answer. Say someone asks for a quote at nine in the evening. They get a reply within minutes, using wording you've approved, and a second email a couple of days later if they haven't come back to you.
 
-It reads your website and uses your colors and fonts, so the branding part mostly happens by itself. There's no import from Microsoft Forms. You describe the old form and it builds a new one.
+It also fits in with Microsoft tools you may already use. New answers can be added as rows in [Excel Online](/integrations/excel-online), and your team can get a message in a [Teams channel](/integrations/microsoft-teams). You can't import a form from Microsoft Forms, though, so you'd describe the old one and let Claritia build it again.
 
-**Pros:**
-- Replies and follows up by itself
-- Works with Excel Online and Teams
-- Unlimited teammates on paid plans
+#### Claritia pros and cons
 
-**Cons:**
-- More than you need for staff surveys
-- No import from Microsoft Forms
-- The Free plan is for one person and puts our badge on your forms
+Claritia is worth it when the forms bring in business and nobody has time to answer each one quickly. Growth covers the whole office, since teammates are unlimited on paid plans.
 
-**Pricing:**
-- Free: $0, 100 answers a month
-- Growth: $59/month, or $47 billed yearly, 2,500 answers a month
+For staff surveys and quizzes, Microsoft Forms already does the job. If you only want a nicer-looking form and you're happy to reply yourself, Tally is about half the price.
 
-**The piano movers pay:** $47 a month
+**Where Claritia shines:**
+- **Customers hear back outside office hours**: A form that gets its answers in the evening or at weekends benefits most from this.
+- **Excel and Teams stay in use**: Your colleagues can keep working from the spreadsheet and chat they already open every day.
+- **The branding is mostly done for you**: Because it learns your colors and fonts from your site, you spend less time matching things up.
+
+**What could be improved:**
+- **No import from Microsoft Forms**: Each form has to be rebuilt, although a short one won't take long.
+- **The Free plan carries a badge**: It's also for one person, with 100 submissions a month.
+- **More than some teams need**: Email campaigns and social posting are part of the price even if you never use them.
+
+#### Claritia pricing
+
+All of the [paid plans](/pricing) remove the badge from your forms:
+
+- **Free**: $0 with the badge on. It's for one person and includes 100 submissions and 500 emails a month.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, and forms on your own domain.
 
 ### 2. Tally
 
 [![Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-**Best for:** getting something decent online this afternoon
+- **Best for:** getting a clean, simple form online today
+- **Pricing:** Free plan; $24/month billed yearly to remove Tally's name
+- **What stands out:** the lowest price here for a form without the tool's branding
 
-[Tally](https://tally.so/) is a form builder that works like a text document. You type questions on a white page and it comes out as a clean white form. If nobody at your company is a designer, that's a kindness, because there's very little to get wrong.
+[Tally](https://tally.so/) is an online form builder you use like a text document. You write your questions on a blank page and publish the result, which comes out as a plain, tidy form. That's helpful if nobody in the office thinks of themselves as a designer.
 
-The free plan has conditional questions and Stripe payments, and there's no set limit on answers within fair use. It does keep Tally's name on the form. The piano movers could put the free one up, see if anyone uses it, and pay when they're sure.
+The free plan includes conditional questions, file uploads and Stripe payments, with no set limit on submissions within fair use. So you can put a form on your website, see if people use it, and only start paying when you want Tally's name off.
 
-**Pros:**
-- Free, with no set limit on answers
-- Very hard to make ugly
-- Cheapest way to lose the tool's name
+Pro is also the plan that adds teammates and emails to the person who answered. If your office needs either, treat $24 as the real price.
 
-**Cons:**
-- Teammates need Pro
-- Emails to the person who answered need Pro
-- Stripe is the only payment processor it names
+#### Tally pros and cons
 
-**[Pricing](https://tally.so/pricing):**
-- Free: $0
-- Pro: $29/month, or $24 billed yearly
+Tally makes a good first replacement for a single customer form. It costs nothing to try and there's no response limit to plan around.
 
-**The piano movers pay:** $24 a month
+An office where four people edit forms should compare Fillout, which gives everyone a login for free. If you'd like photos and longer explanations around your questions, Paperform is a better match.
+
+**Where Tally shines:**
+- **A plain look that's hard to spoil**: There are few design choices to make, so forms look neat without much effort.
+- **You don't pay for popularity**: A form that gets shared widely costs the same as a quiet one.
+- **Removing the branding is affordable**: At $24 it costs $16 less than Fillout's equivalent plan.
+
+**What could be improved:**
+- **One person on the free plan**: Coming from Microsoft 365, this may feel like a step back.
+- **One payment service named**: The pages only mention Stripe.
+- **No direct Excel connection that we found**: Google Sheets is listed, and Zapier or Make can cover other apps.
+
+#### Tally pricing
+
+You can stay on the free plan as long as you like, or [pay for extras](https://tally.so/pricing):
+
+- **Free**: $0, with Tally branding and one user.
+- **Pro**: $29/month, or $24 billed yearly. Your own domain, teammates and emails to respondents.
+- **Business**: $89/month, or $74 billed yearly. Email verification and longer version history.
 
 ### 3. Fillout
 
 [![Fillout's homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-**Best for:** offices where everybody touches the forms
+- **Best for:** offices where most people create or edit forms
+- **Pricing:** free with a badge; $40/month billed yearly without it
+- **What stands out:** free logins for everybody, which is close to how Microsoft Forms works
 
-[Fillout](https://www.fillout.com/) is an online form builder with unlimited users on every plan. Coming from Microsoft, where everyone at work can already get in, that'll feel normal. On most of these tools it isn't.
+[Fillout](https://www.fillout.com/) is an online form builder with unlimited users on every plan. If you're used to everyone at work having access, this will be the easiest change to get used to.
 
-It's good at asking only what matters, too. If it's an upright going from one ground floor to another, you don't need to know about the stairs. If it's a grand on the third floor, you'd like to know everything about the stairs. Conditional questions, sums and payments are all free. You pay for the look: your logo from Starter, and no Fillout name from Pro.
+It's good at keeping forms short, too. With conditional logic, you can ask about stairs only when someone says they live on the third floor. Logic, calculations and payments are all part of the free plan, along with 1,000 responses a month.
 
-**Pros:**
-- Unlimited users for free
-- Logic, calculations and payments on the free plan
-- Exports to CSV, so Excel can open it
+What you pay for is mostly the look. Your own logo starts on Starter, and Fillout's name disappears on Pro. Answers can be exported as a CSV file, which opens in Excel.
 
-**Cons:**
-- Its name stays until Pro
-- Your own logo needs Starter
-- No payment processors on the pricing page
+#### Fillout pros and cons
 
-**[Pricing](https://www.fillout.com/pricing) (billed yearly):**
-- Free: 1,000 responses a month
-- Starter: $15/month, 2,000 responses
-- Pro: $40/month, 5,000 responses
+For a team that shares its forms, Fillout is the best free option in this guide. You can invite everyone, build the forms and decide about branding later.
 
-**The piano movers pay:** $40 a month
+If branding is the only reason you're moving, Tally removes its name for less. And if you want customers to receive a series of emails after the form, you'd need Claritia or a separate email tool.
+
+**Where Fillout shines:**
+- **Nobody has to share a password**: Each colleague gets an account, and it doesn't affect the bill.
+- **Forms ask fewer questions**: People only see what applies to them, which makes a long quote request easier to finish.
+- **It doesn't shut you off**: Past the monthly limit, your forms still collect answers.
+
+**What could be improved:**
+- **Branding takes two upgrades**: You pay once to add your logo and again to remove theirs.
+- **Payment processors aren't named**: Ask before you build an order form around it.
+- **Lower limits than Microsoft**: Pro has 5,000 responses a month, while a Microsoft business account measures its limit in millions.
+
+#### Fillout pricing
+
+Here's what each [plan](https://www.fillout.com/pricing) costs a month when you pay for the year:
+
+- **Free**: $0, with 1,000 responses.
+- **Starter**: $15, with 2,000 responses and a lighter badge.
+- **Pro**: $40, with 5,000 responses, custom CSS and no badge.
+- **Business**: $75, with unlimited responses and your own domain.
 
 ### 4. Paperform
 
 [![Paperform's homepage](/assets/blog/tools/paperform.webp)](https://paperform.com/)
 
-**Best for:** forms that need to say something first
+- **Best for:** event invitations and other forms that need some explaining
+- **Pricing:** Free plan; Pro $49/month billed yearly, with unlimited users
+- **What stands out:** the form and the page around it are the same thing
 
-[Paperform](https://paperform.com/) is a form builder where you can put photos, headings and text between the questions. An invitation to an open day needs a date, a place and some reason to get off the sofa, and here the invitation and the sign-up can be the same page.
+[Paperform](https://paperform.com/) lets you build a form as if it were a web page. Text, headings and photos go anywhere between the questions, so an open day invitation can show the building, explain the program and take the sign-up all in one place.
 
-If your website already explains everything and you only need six boxes underneath, you won't use the part you're paying for.
+This is about as far from Microsoft Forms as you can get on looks. If your website already does the explaining and you only need a few boxes at the bottom, you won't use much of what you're paying for.
 
-**Pros:**
-- The form can be the whole page
-- Unlimited users on every plan
-- Four payment processors, even for free
+It handles payments well. Stripe, PayPal, Square and Braintree work on every plan, and Paperform doesn't add a transaction fee. Calculations need Pro.
 
-**Cons:**
-- 30 answers a month for free
-- Your own web address is $20 a month extra on Pro
-- Calculations need Pro
+#### Paperform pros and cons
 
-**[Pricing](https://paperform.com/pricing/) (billed yearly):**
-- Free: 30 submissions a month
-- Pro: $49/month
+Choose Paperform if the form has to persuade people as well as collect their details. Events, workshops and small shops are typical examples.
 
-**The piano movers pay:** $49 a month
+For internal requests or a short contact form, it's more than you need. Tally costs half as much with its branding removed.
+
+**Where Paperform shines:**
+- **You may not need a separate landing page**: The invitation and the sign-up share one link, which is simple to put in an email or a post.
+- **The whole office can use it**: Users are unlimited, so four people cost the same as one.
+- **A choice of payment services**: Customers aren't limited to a single way to pay.
+
+**What could be improved:**
+- **You'll outgrow the free plan quickly**: It allows 30 submissions a month.
+- **Your own domain is an extra charge**: It adds $20 a month on Pro, and only Business includes one.
+- **It takes longer to design**: Having more control means there's more to decide before you publish.
+
+#### Paperform pricing
+
+Paperform gives these [prices](https://paperform.com/pricing/) for yearly billing:
+
+- **Free**: $0, with 30 submissions a month and a Paperform badge.
+- **Pro**: $49/month, with unlimited submissions within fair use and no badge.
+- **Business**: $124/month, with single sign-on, user roles and a custom domain.
+- **Enterprise**: a custom quote.
 
 ### 5. Typeform
 
 [![Typeform's homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-**Best for:** companies who want the form to be a bit of a moment
+- **Best for:** companies that care a lot about how a form feels to fill in
+- **Pricing:** Free plan; paid plans $28, $56 and $91/month billed yearly
+- **What stands out:** each question gets the whole screen
 
-[Typeform](https://www.typeform.com/) is the form builder that gives each question the whole screen. A long form feels shorter that way, because you never see how long it is.
+[Typeform](https://www.typeform.com/) shows one question at a time. People see a single thing to answer, then move on to the next, and a long form feels shorter than it is. It works especially well for feedback and for questions where you'd like a thoughtful reply.
 
-You've been living with a limit of five million, so this next part may sting. The first plan without Typeform's name has 1,000 responses a month. When you run out, your forms go private until next month or until you upgrade, and somebody with a piano finds a closed door. It also has three seats. The fourth person at the office means the next plan up.
+Conditional logic comes with every plan. From Business, you can also see where people give up, which tells you which question to fix.
 
-**Pros:**
-- Lovely to fill in
-- Logic on every plan
-- Drop-off numbers from Business
+You'll need to watch the limits, though, because they're very different from Microsoft's. The first plan without Typeform's name is Plus, with 1,000 responses a month and three seats. A fourth colleague means moving to Business. If you reach the response limit, your forms go private until next month or until you upgrade.
 
-**Cons:**
-- Forms go private at the limit
-- You pay for seats and for answers
-- Its name stays until Plus
+#### Typeform pros and cons
 
-**[Pricing](https://www.typeform.com/pricing) (billed yearly):**
-- Free: 10 responses a month
-- Plus: $56/month, 1,000 responses, 3 seats
-- Business: $91/month, 10,000 responses, 5 seats
+Typeform is a good choice for a brand where the form is part of the experience, such as a design studio or a survey sent to your best customers.
 
-**The piano movers pay:** $91 a month
+It's a riskier choice for a busy quote form. If it goes private during a good month, you lose requests, and both Fillout and Tally avoid that problem.
+
+**Where Typeform shines:**
+- **Pleasant to fill in**: One question on the screen looks far less like paperwork than a long page of boxes.
+- **Logic without upgrading**: You can skip questions that don't apply, even on the free plan.
+- **Clear numbers on where people stop**: Business shows drop-off rates and tracks conversions.
+
+**What could be improved:**
+- **A very small free plan**: Ten responses a month is only enough to see how it works.
+- **You pay for two things at once**: Both seats and responses can push you to a bigger plan.
+- **Closed forms**: Going private at the limit is a real risk if customers depend on the form.
+
+#### Typeform pricing
+
+The [monthly prices](https://www.typeform.com/pricing) are lower if you pay for a year:
+
+- **Free**: $0, with 10 responses a month.
+- **Basic**: $28 billed yearly, with 100 responses and 1 seat.
+- **Plus**: $56 billed yearly, with 1,000 responses, 3 seats and no Typeform branding.
+- **Business**: $91 billed yearly, with 10,000 responses, 5 seats and drop-off rates.
 
 ### 6. Cognito Forms
 
 [![Cognito Forms' homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-**Best for:** requests that need a yes from someone
+- **Best for:** customer requests that someone has to approve
+- **Pricing:** Free plan; Pro $19/month for one user, Team $49/month for five, billed yearly
+- **What stands out:** approvals and a customer portal on the same plan
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with approvals and a client portal on its Team plan. A customer asks to move the date, the driver checks the van, the office confirms it. Everybody's looking at the same request, and the customer can see where it's got to.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with a process attached. A customer asks to change a delivery date, the driver checks the schedule, and the office confirms it. Everyone looks at the same request, and the customer can log in to see where it stands.
 
-If approvals are why you want it, go straight to Team. Pro doesn't have them.
+If you handle requests like that now, you're probably forwarding emails or updating a shared spreadsheet. Cognito Forms keeps it all in one place.
 
-**Pros:**
-- Approvals, with five users included
-- Payments on every plan
-- No branding from Pro
+Go straight to the Team plan if this is why you're interested. Pro is cheaper and removes the branding, but it has one user and no approvals.
 
-**Cons:**
-- One user on Free and Pro
-- No processors named on the page
-- 100 entries a month for free
+#### Cognito Forms pros and cons
 
-**[Pricing](https://www.cognitoforms.com/pricing) (billed yearly):**
-- Individual: free, 100 entries a month
-- Pro: $19/month, 1 user
-- Team: $49/month, 5 users, 10,000 entries
+Cognito Forms makes sense for service companies, schools and offices where one person can't answer a request alone. Five users for $49 is a fair price for that.
 
-**The piano movers pay:** $49 a month
+If one person reads every form and replies to it, you'd pay for steps you never use. Tally or Fillout will be quicker to set up.
+
+**Where Cognito Forms shines:**
+- **Approvals are part of the form**: Nobody has to ask in a separate chat whether something was agreed.
+- **Customers can follow their request**: The portal answers "have you seen my message?" before they need to ask.
+- **Payments on every plan**: Even the free Individual plan can take them.
+
+**What could be improved:**
+- **The first two plans are for one person**: That's awkward if you're moving from a shared Microsoft account.
+- **Missing details on payments**: The pricing page doesn't name the processors it uses.
+- **A small free allowance**: You get 100 entries a month, compared with 1,000 on Fillout.
+
+#### Cognito Forms pricing
+
+[Plans](https://www.cognitoforms.com/pricing) grow with the number of entries and users. With yearly billing:
+
+- **Individual**: free, with 100 entries a month.
+- **Pro**: $19/month, with 2,000 entries, save and resume, and no branding.
+- **Team**: $49/month, with 10,000 entries, approvals and the client portal.
+- **Business**: $99/month, with 25,000 entries and 10 users.
+- **Enterprise**: $149/month, with unlimited entries and single sign-on.
 
 ### 7. Dynamics 365 Customer Voice
 
-**Best for:** companies where a new supplier takes four months to approve
+- **Best for:** companies where adding a new supplier is slow or difficult
+- **Pricing:** not covered here, so ask Microsoft or whoever sells you Microsoft 365
+- **What stands out:** it's the upgrade Microsoft itself recommends
 
-Dynamics 365 Customer Voice is where Microsoft sends you when Forms isn't enough. It used to be called Microsoft Forms Pro. It has more branding, more question types and more analysis, and it's for asking customers how things went.
+Dynamics 365 Customer Voice is where Microsoft sends you when Forms isn't enough. It used to be called Microsoft Forms Pro. The help page describes it as having more branding, more question types and more analysis, and its purpose is asking customers how things went.
 
-It's still Microsoft, so your IT people have already met it. At some companies that beats every feature on this page. We didn't read its pricing, so ask whoever sells you Microsoft 365.
+The strongest argument for it is that it comes from Microsoft. Your IT team already knows the company, and you may be able to skip months of supplier checks. At some companies that counts for more than any single feature.
 
-**Pros:**
-- A company your IT team already knows
-- Made for customer feedback
-- More question types than Forms
+Its limits aren't completely separate, because its forms share the 400-form limit with Microsoft Forms.
 
-**Cons:**
-- Shares the 400-form limit with Microsoft Forms
-- About feedback more than quotes and sign-ups
+#### Customer Voice pros and cons
 
-**Pricing:**
-- Ask Microsoft or your reseller
+Consider it if you want customer feedback surveys with your branding and your company prefers to buy from Microsoft.
+
+For quote requests, sign-ups or anything that needs a quick reply, one of the general form builders above is a closer match. You'll also find them easier to try, since most have a free plan.
+
+**Where Customer Voice shines:**
+- **A familiar supplier**: Security reviews and purchasing tend to be easier when the company is already approved.
+- **Built around feedback**: It's designed for customer surveys, where Microsoft Forms also covers quizzes and polls.
+
+**What could be improved:**
+- **The price takes some asking**: You'll need to request it before you can compare it with the other tools here.
+- **Narrower purpose**: Feedback is the focus, so it's not an obvious home for order forms or job applications.
+
+#### Customer Voice pricing
+
+We haven't read its pricing page, so there's no figure to give you. Ask for the cost of the number of responses you expect in a month, and whether your current Microsoft 365 plan changes it.
 
 ### 8. SurveyMonkey
 
 [![SurveyMonkey's homepage](/assets/blog/tools/surveymonkey.webp)](https://www.surveymonkey.com/)
 
-**Best for:** people who'll put the results in a report
+- **Best for:** customer research that ends up in a report
+- **Pricing:** team plans $30 or $92 per user a month billed yearly, for at least three users
+- **What stands out:** analysis tools, and a panel of people you can pay to survey
 
-[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool for people who take the answers seriously. You can hold this year's customer survey up against last year's, and you can pay to ask strangers from a research panel, if you'd like to know what people who don't buy from you think.
+[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool with much deeper analysis than an ordinary form builder. You can compare this year's customer survey with last year's, have AI summarize the answers, and buy responses from people outside your customer list.
 
-It charges by the person, with a minimum of three, and taking its name off completely needs the $92 plan. For a quote form about pianos, that's a lot of science.
+That's a big improvement on the charts in Microsoft Forms if research is part of your job. If it isn't, most of the cost goes on features you won't open.
 
-**Pros:**
-- Strong analysis, and comparing surveys over time
-- A panel of people to ask
-- 50,000 responses a year on the first team plan
+Branding is the expensive part. Team Advantage lets you share brand assets, but fully white-label surveys need Team Premier at $92 per user. For four people, that's $368 a month.
 
-**Cons:**
-- At least three users on team plans
-- Removing its name costs $92 a person
-- CRM connections are only on Enterprise
+#### SurveyMonkey pros and cons
 
-**[Pricing](https://www.surveymonkey.com/pricing/) (per user, billed yearly):**
-- Team Advantage: $30/month, from 3 users
-- Team Premier: $92/month, from 3 users
+SurveyMonkey fits marketing and research teams that have to explain results to other people. The team plans allow 50,000 or more responses a year, so a large survey isn't a problem.
 
-**The piano movers pay:** $368 a month, and we'd stop them at the door
+For a quote form or an event sign-up, it costs too much for what you'd use. Pick any of the first four tools and put the difference towards something else.
 
-## Microsoft Forms Alternatives Comparison
+**Where SurveyMonkey shines:**
+- **Results over time**: Comparing surveys shows you whether a change made any difference.
+- **You can ask people who aren't customers**: The research panel is sold separately, and it helps when you're testing a new idea.
+- **Plenty of responses**: The first team plan has 50,000 a year, with extra ones at $0.15 each.
 
-Four people, their own logo, and nobody else's name at the bottom.
+**What could be improved:**
+- **A minimum of three users**: Team plans start at $90 a month even if only two of you need it.
+- **White labeling is far more expensive**: The plan that includes it costs three times as much per person.
+- **CRM connections need Enterprise**: That means a custom quote.
+
+#### SurveyMonkey pricing
+
+[Team plans](https://www.surveymonkey.com/pricing/) are priced per user and billed yearly:
+
+- **Team Advantage**: $30/user a month, from 3 users, with 50,000 responses a year.
+- **Team Premier**: $92/user a month, from 3 users, with 100,000 responses a year and white labeling.
+- **Enterprise**: custom pricing from 5 users, with single sign-on and CRM connections.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your quote form in your own colors, with a reply ready to go out.
+
+## What four people pay for forms without the tool's name
 
 :::chart
 title: Price a month for four people and no tool branding, billed yearly
@@ -286,20 +386,18 @@ Typeform Business: 91
 SurveyMonkey Team Premier: 368
 :::
 
-The four in the middle are nine dollars apart, so don't choose between those on price. Think about what happens in the hour after somebody presses send. If a person should read it and think, any of them will do. If the customer should already have a reply by then, that's us. If it needs two signatures, that's Cognito.
+Fillout, Claritia, Paperform and Cognito Forms are within nine dollars of each other, so price won't settle it. Think about what should happen in the first hour after someone fills in the form. Fillout and Paperform suit forms that a person will read and answer. Claritia sends the reply for you, and Cognito Forms passes the request on for approval.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to rebuild your quote form in your own colors, with a reply that sends itself.
+## How to move a form from Microsoft Forms
 
-## How to Move One Form
+Start with one form, ideally the one most customers see:
 
-Only one. Pick the one most customers see.
+1. **Export the old answers to Excel.** They're safe there whatever you decide later.
+2. **List what you really need to know.** Leave out any question whose answer nobody has used in the past year.
+3. **Build the new form and fill it in on your phone.** Many customers will see it on a small screen first.
+4. **Link to the new form from the old one.** Leave that in place for at least a month, since old links live on in emails and bookmarks.
 
-1. **Export the old answers to Excel,** so they're safe whatever you do next.
-2. **Write down what you need to know.** You'll notice there are questions on there that nobody's looked at since 2022. Leave them behind.
-3. **Build it, then fill it in on your phone** as if you owned a piano.
-4. **Put a link to the new one at the top of the old one** and leave it for a month. Old links are in emails and bookmarks you'll never find.
-
-If your new tool can build a form from a description, and ours can, this is the sort of thing to paste in:
+Some tools can build a form from a description. This is the kind of thing you'd write for a company that moves pianos:
 
 :::copy Description of a quote form
 Build a quote request form for a company that moves pianos.
@@ -313,32 +411,41 @@ If they pick "not sure", ask for a photo of the piano.
 End by saying we'll reply with a price within one working day.
 :::
 
-Don't skip that last line. Someone who knows they'll hear by tomorrow will wait until tomorrow. Someone who doesn't will write to three other companies tonight.
+Keep the last line, or something like it. People who know when they'll hear from you are less likely to contact three other companies in the meantime.
 
-## Conclusion
+## Which Microsoft Forms alternative should you choose?
 
-Leave the pizza where it is. For the forms strangers see, start with Tally if you'd like to spend nothing, Fillout if everybody in the office needs a login, and Claritia if you'd like people to hear back before they've put their phone down.
+- You want customers to get a reply straight away: **Claritia**
+- You want a simple form for the lowest price: **Tally**
+- Everyone in the office needs access: **Fillout**
+- You want the form to look like a page: **Paperform**
+- You care most about how it feels to answer: **Typeform**
+- Requests need someone's approval: **Cognito Forms**
+- You can only buy from Microsoft: **Dynamics 365 Customer Voice**
+- You need to analyze and present the results: **SurveyMonkey**
 
-Give it a few weeks with one form. If you haven't thought about it once in that time, move the next one.
+Try one form for a few weeks before you move the next. Your internal polls and quizzes can stay in Microsoft Forms for good.
 
-## FAQ
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and paste in a description of the form you'd like to move first.
+
+## Microsoft Forms alternatives FAQs
 
 ### Is Microsoft Forms free?
 
-Yes, with a free personal Microsoft account, up to 200 responses on each form. Business and school accounts have room for a great deal more.
+Yes, with a free personal Microsoft account, for up to 200 responses on each form. Business and school accounts can collect far more.
 
 ### Can Microsoft Forms email the person who answered?
 
-The page we read doesn't say, so try it in your own account. If it matters to you, pick a tool that lists it. Claritia and Tally Pro both do.
+The help page we read doesn't cover it, so check your own account. If it's important, choose a tool that lists it, such as Claritia or Tally Pro.
 
-### What's the best free alternative?
+### What's the best free alternative to Microsoft Forms?
 
-Fillout if several of you will build forms, Tally if you expect a lot of answers.
+Fillout is the better free plan for a team, because users are unlimited. Tally is better for one person who expects a lot of answers, since it has no set limit on them.
 
 ### Can I still get my answers into Excel?
 
-Usually, through a CSV file. Fillout exports one for free and Claritia on every plan. Claritia can also add each answer to an Excel Online workbook as it comes in.
+Yes, with most of these. Fillout exports a CSV file for free, and so does Claritia on every plan. Claritia can also add each new answer to an Excel Online workbook as it arrives.
 
 ### Is Google Forms better than Microsoft Forms?
 
-They're more alike than different. If yours looks out of place on your website, the other one will too. We compared tools that go further in our [Google Forms alternatives](/blog/best-google-forms-alternatives).
+They're very similar, so if one looks out of place on your website, the other probably will too. Our list of [Google Forms alternatives](/blog/best-google-forms-alternatives) covers tools with more design options.

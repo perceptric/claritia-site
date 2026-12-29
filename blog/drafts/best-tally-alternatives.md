@@ -6,207 +6,335 @@ kind: form
 date: 2027-04-28
 ---
 
-Nobody really wants to leave Tally. You get unlimited forms, no set limit on answers, logic and Stripe payments, all for free, and it looks nice. People tell their friends about it.
+Tally is hard to beat on value. You get unlimited forms, logic, calculations and Stripe payments for free, with no set limit on how many people can answer. Most people who look for an alternative are happy with it, apart from one thing it doesn't do.
 
-Then one day there's a thing it won't do. A customer asks to pay with PayPal. Your colleague wants to fix a typo and can't get in. Or you notice that people fill in your form on Friday night and nobody writes back until Monday.
+That one thing varies. A customer wants to pay with PayPal, a colleague needs to edit a form, or people fill in your form on Friday evening and don't hear from anyone until Monday.
 
-So this isn't a list of tools that are better than Tally. It's a list of what's missing, and who has it. Each of the 7 does one thing Tally doesn't, and each will take something away from you in return, usually the unlimited answers. We'll tell you both. Prices are from the companies' own pages on December 22, 2026, and December 29 for Claritia, the first one, which is ours. It's for the Friday night problem.
+This guide matches seven tools to the feature you're missing. For each one, it covers what you'd gain, what you'd give up (usually the unlimited answers) and what it costs once a form gets busy.
 
-## First, Look at What Tally Pro Has
-
-It's possible you don't have to go anywhere. [Tally Pro](https://tally.so/pricing) is $29 a month, or $24 if you pay for the year, and a lot of what people go looking for is already in it:
-
-- No Tally logo on your forms
-- An email to the person who filled it in
-- Teammates
-- Answers from people who gave up halfway
-- Your own web address, and custom CSS if you like to fiddle
-
-If the thing you're missing is on that list, upgrade and go and enjoy your afternoon. Moving to another tool means rebuilding the form, finding every place you ever shared the link, and learning where the buttons are.
+## What does Tally Pro already include?
 
 [![Tally's homepage](/assets/blog/tools/tally.webp)](https://tally.so/)
 
-Still here? Then it's one of these.
+You may not need to move at all. [Tally Pro](https://tally.so/pricing) costs $29 a month, or $24 if you pay yearly, and it has several of the features people go looking for:
 
-## The 7 Best Tally Alternatives in 2027
+- Forms without the Tally logo
+- An email to the person who filled in the form
+- Unlimited teammates
+- Answers from people who stopped halfway
+- Your own web address and custom CSS
 
-### Quick match
+If your missing feature is on that list, upgrading is much less work than switching. A move means rebuilding the form and updating every place where you've shared the link.
 
-| "I'd stay with Tally if it could..." | Try | What you'd miss |
-|---|---|---|
-| "...write back to people for me" | [Claritia](#1-claritia) | Unlimited answers |
-| "...let my whole team in for free" | [Fillout](#2-fillout) | Unlimited answers |
-| "...take PayPal" | [Paperform](#3-paperform) | Most of your free answers |
-| "...get my boss to approve it" | [Cognito Forms](#4-cognito-forms) | Unlimited answers |
-| "...handle health information" | [Jotform](#5-jotform) | Not having to think about limits |
-| "...feel less like a form" | [Typeform](#6-typeform) | A free plan you can live on |
-| "...tell me what the answers mean" | [SurveyMonkey](#7-surveymonkey) | A small bill |
+## What to look for in a Tally alternative
 
-If you found yourself in two of those rows, go with the one that annoyed you this week.
+- **How many answers do you get each month?** You may never have counted, because on Tally it doesn't matter. Nearly every other tool charges by it, so look up the number first.
+- **Is the missing feature on a plan you'd pay for?** PayPal comes with a free plan on one tool here, while HIPAA needs a $99 plan on another.
+- **What happens at the limit?** Some tools keep collecting answers and ask you to upgrade. Others close your forms until next month.
+- **Which free features would you start paying for?** Calculations and redirects after submitting are free on Tally and sometimes cost extra elsewhere.
 
-We needed one busy form to compare prices with, so picture a swimming school with lessons at six pools. Parents ask about places all day long, and about 1,500 of them fill in the form every month. On Tally that costs nothing.
+## The 7 best Tally alternatives in 2027
+
+Here's what each tool adds, what you'd lose, and the lowest price for a form with 1,500 answers a month, billed yearly:
+
+| Tool | What it has that Tally doesn't | What you'd give up | Price for 1,500 answers |
+|---|---|---|---|
+| [Claritia](#1-claritia) | A series of emails after each answer | Unlimited answers | $47/month |
+| [Fillout](#2-fillout) | Free logins for the whole team, HubSpot | Unlimited answers | $15/month |
+| [Paperform](#3-paperform) | PayPal, Square and Braintree | Free calculations | $49/month |
+| [Cognito Forms](#4-cognito-forms) | Approvals and a client portal | Unlimited answers | $19/month, or $49 with approvals |
+| [Jotform](#5-jotform) | HIPAA features and 20,000 templates | Having few limits to track | $39/month |
+| [Typeform](#6-typeform) | One question at a time, AI follow-ups | A free plan you can rely on | $91/month |
+| [SurveyMonkey](#7-surveymonkey) | Survey analysis | Simplicity and a low price | $90/month |
+
+Prices come from the companies' own pages. We read Claritia's on December 29, 2026, and the others on December 22.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** people who get plenty of answers and are slow to reply to them
+- **Best for:** forms that get plenty of answers and slow replies
+- **Pricing:** Free plan with 100 submissions a month; Growth $59/month for 2,500
+- **What stands out:** it can add follow-up emails to the Tally form you already have
 
-[Claritia](/platform/forms) is a marketing platform for small teams with forms and email in the same place, and it's our own product. Tally is good at the part up to "submit". This is for what comes next. When a parent asks about lessons, they get a reply straight away, another one two days later, and maybe one after that, all written by you ahead of time and approved before anything is sent. The parent's details can go to your CRM too, if you have one. Paid plans connect to 12 of them, though Salesforce needs our biggest one.
+[Claritia](/platform/forms) is an AI marketing platform that brings forms, email, social posts and campaigns together. It has its own form builder, but the more interesting part for a Tally user is what it does after someone presses submit.
 
-You can also keep Tally. [Connect it](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact and starts the emails from there. The parents see the same form as before. They just hear from you sooner. That works on the Free plan, so you can find out if it's any use to you with the form you already have.
+You set up a series of emails once, and each new answer starts it. Someone who asks about swimming lessons might get a reply straight away, a useful email two days later and a reminder after that. You approve the emails before any of them go out. On paid plans, contact details can also be passed to your CRM.
 
-If you want forms and nothing but forms, we're an expensive way to get them.
+You can do this without leaving Tally. [Connect the two](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact. The form your visitors see stays the same. The connection works on the Free plan, so you can test it with a live form before you decide on anything.
 
-**What you'd get:** emails that go out by themselves after each answer, and leads in your CRM
+If you replaced Tally with Claritia's own forms, you'd gain landing pages, templates and logic in the same account as your email, and you'd lose the unlimited answers.
 
-**What you'd miss:** unlimited answers. Our Free plan stops at 100 a month, with 500 emails and one user. To see answers from people who stopped halfway, you need Pro at $199, where Tally has that for $29.
+#### Claritia pros and cons
 
-**Pricing:**
-- Free: $0, with 100 answers and 500 emails
-- Growth: $59/month, or $47 billed yearly, with 2,500 answers and 10,000 emails
-- Pro: $199/month, or $159 billed yearly, with 10,000 answers
+This is the right direction if your form works and the trouble starts afterwards. Keeping Tally in front and adding Claritia behind it gives you the free form as well as the follow-up.
 
-**The swimming school pays:** $47 a month, billed yearly
+If you only want forms, Claritia is an expensive way to get them. Fillout covers the same 1,500 answers for $15 a month.
+
+**Where Claritia shines:**
+- **You don't have to rebuild anything**: Your existing Tally form, its link and its design can all stay as they are.
+- **Follow-up over several days**: Tally Pro can send one email when the form comes in, while Claritia can wait, check the answers and send different emails to different people.
+- **Leads reach your CRM**: Paid plans connect to 12 CRMs, although Salesforce needs Scale.
+
+**What could be improved:**
+- **Answers are limited**: Free has 100 submissions a month and Growth has 2,500, so a very popular form is cheaper to keep in Tally.
+- **Unfinished answers cost much more**: Seeing where people stopped needs Pro at $199 a month, and Tally includes that for $29.
+- **One person on Free**: Teammates are unlimited, but only once you pay.
+
+#### Claritia pricing
+
+You can compare the [plans](/pricing) by how many answers and emails they include:
+
+- **Free**: $0, with 100 submissions and 500 emails.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails and CRM connections.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails, plus partial answers.
+- **Scale**: $499/month, or $399 billed yearly. No limit on submissions, and Salesforce.
 
 ### 2. Fillout
 
 [![The Fillout homepage](/assets/blog/tools/fillout.webp)](https://www.fillout.com/)
 
-**Best for:** teams where everybody has their own form
+- **Best for:** teams where everyone manages their own forms
+- **Pricing:** Free plan with 1,000 responses a month; Starter $15/month billed yearly
+- **What stands out:** unlimited users and a HubSpot connection without paying
 
-[Fillout](https://www.fillout.com/) is an online form builder that never charges for people. On Tally, a second person means Pro. Here you can invite all six pool managers on the free plan, and each of them can change their own form without asking you for the password.
+[Fillout](https://www.fillout.com/) is an online form builder that's similar to Tally in what it gives away. Logic, calculations, payments and file uploads are all free. The two differences that matter are the number of people who can log in and the number of answers you can collect.
 
-It also connects to HubSpot for free, which is something we couldn't find on Tally's pages at all.
+On Tally, adding a second person means paying for Pro. Fillout lets you invite as many people as you like on the free plan. If you have six locations, each manager can edit their own form without asking you for a password.
 
-The free plan stops counting at 1,000 responses a month, though "stops" is a bit harsh. Your forms keep collecting after that. You either upgrade or wait for the first of the month. We like that a lot. A form that closes because you had a good week is a strange kind of punishment.
+It also connects directly to HubSpot for free. We couldn't find a HubSpot connection on Tally's pages, so if your sales team works there, this alone might be reason enough.
 
-**What you'd get:** free logins for everyone, and HubSpot
+#### Fillout pros and cons
 
-**What you'd miss:** unlimited answers, and a few small things Tally gives away. Sending people to your own page after they submit costs money here.
+Fillout is the closest you'll get to a free plan like Tally's with a team attached. For most small companies, 1,000 answers a month is plenty.
 
-**[Pricing](https://www.fillout.com/pricing) (billed yearly):**
-- Free: 1,000 responses a month
-- Starter: $15/month, 2,000 responses
-- Pro: $40/month, 5,000 responses
+If a single form of yours gets thousands of answers and you manage it alone, stay on Tally, because you'd be moving from no set limit to a monthly count.
 
-**The swimming school pays:** $15 a month
+**Where Fillout shines:**
+- **Colleagues can help for free**: That saves $24 a month compared with moving to Tally Pro just for a second login.
+- **Going over isn't a disaster**: Your forms keep collecting past the limit, and the count starts again on the 1st.
+- **More direct connections**: HubSpot and Mailchimp are both available on the free plan.
+
+**What could be improved:**
+- **Some basics cost money**: Sending people to your own page after they submit needs Starter, and Tally does it for free.
+- **Removing the branding is dearer**: You'd pay $40 a month on Fillout Pro and $24 on Tally Pro, both billed yearly.
+- **Payment processors aren't listed**: Don't assume it takes PayPal until you've checked.
+
+#### Fillout pricing
+
+[Fillout's plans](https://www.fillout.com/pricing) cost this much with yearly billing:
+
+- **Free**: 1,000 responses a month, unlimited forms and users.
+- **Starter**: $15/month for 2,000 responses, redirects and signatures.
+- **Pro**: $40/month for 5,000 responses and no badge.
+- **Business**: $75/month for unlimited responses and partial submissions.
 
 ### 3. Paperform
 
 [![The Paperform homepage](/assets/blog/tools/paperform.webp)](https://paperform.com/)
 
-**Best for:** selling something to people who don't all have the same card
+- **Best for:** selling to customers who don't all want to pay by Stripe
+- **Pricing:** 30 submissions a month for free; Pro $49/month billed yearly
+- **What stands out:** Stripe, PayPal, Square and Braintree on every plan
 
-[Paperform](https://paperform.com/) is a form builder that takes Stripe, PayPal, Square and Braintree on every plan, with no fee of its own. Tally only mentions Stripe. Whether that matters depends entirely on your customers, and they won't tell you. They'll just not pay.
+[Paperform](https://paperform.com/) is probably the most familiar option if you enjoy using Tally. You write directly on the page, add a question wherever you want one, and put text or photos around it.
 
-If you like typing in Tally, you'll probably like it here as well. You write on the page, drop questions in where you want them, and add photos and text around them. It's the closest in feel of the seven.
+Its main advantage is payments. Tally only names Stripe, while Paperform works with four services and adds no fee of its own. That can matter more than it seems, because a customer who prefers PayPal often won't tell you. They'll just leave the page.
 
-The free plan is a taste, with 30 answers a month. And calculations, which Tally gives you for free, start on Pro.
+The free plan is far smaller than Tally's, with 30 submissions a month. Calculations also start on Pro, so an order form that adds up a total will cost you $49 a month from the beginning.
 
-**What you'd get:** three more ways to be paid
+We compare more options in our guide to [online forms with payment](/blog/online-form-with-payment).
 
-**What you'd miss:** a free plan that lasts longer than a weekend
+#### Paperform pros and cons
 
-**[Pricing](https://paperform.com/pricing/) (billed yearly):**
-- Free: 30 submissions a month
-- Pro: $49/month
+If you sell through your form and customers keep asking for other ways to pay, Paperform is the simplest answer here. Pro also has products, subscriptions and unlimited submissions within fair use.
 
-**The swimming school pays:** $49 a month. If payments are the whole reason you're here, we compared [seven forms that take them](/blog/online-form-with-payment).
+If Stripe works for your customers, there's little reason to pay. Tally does calculations and takes payments without charging you.
+
+**Where Paperform shines:**
+- **More ways to pay**: You can offer PayPal or Square without connecting a separate shop.
+- **An easy switch**: The writing style is close to Tally's, so you won't have to relearn much.
+- **Users are free**: The whole team can log in on any plan, which Tally only offers on Pro.
+
+**What could be improved:**
+- **You'll need to pay early on**: Thirty answers can be used up in a day if you share the form widely.
+- **Calculations aren't free**: That's the feature Tally users are most likely to miss.
+- **A big jump in price**: There's no smaller plan between $0 and $49.
+
+#### Paperform pricing
+
+Yearly billing brings the [cost](https://paperform.com/pricing/) to:
+
+- **Free**: $0, 30 submissions and a badge you can't turn off.
+- **Pro**: $49/month, unlimited submissions, calculations and products.
+- **Business**: $124/month, more storage, user roles and a custom domain.
+- **Enterprise**: custom pricing.
 
 ### 4. Cognito Forms
 
 [![The Cognito Forms homepage](/assets/blog/tools/cognito-forms.webp)](https://www.cognitoforms.com/)
 
-**Best for:** forms that somebody has to say yes to
+- **Best for:** applications and requests that more than one person has to review
+- **Pricing:** Pro $19/month billed yearly; approvals from Team at $49/month
+- **What stands out:** an answer can move from person to person until it's decided
 
-[Cognito Forms](https://www.cognitoforms.com/) is an online form builder where an answer can move from person to person. Say the swimming school offers free places to families who need them. A parent applies, a coordinator checks the papers, and the director decides. With Tally you'd get the application, and then the rest would happen in a chain of forwarded emails with "RE: RE: FW:" in front.
+[Cognito Forms](https://www.cognitoforms.com/) is an online form builder with workflow. Take a sports club that offers free places to families who need them. A parent applies, a coordinator checks the details and the director makes the decision.
 
-Here it stays in one place, with everything attached. The parent gets a page where they can see how it's going, so they don't have to call and ask.
+Tally would collect the application, and then you'd forward emails until somebody replied. In Cognito Forms, the application stays in one place while each person does their part. The parent can log in to a portal to see how it's going.
 
-It only makes sense if an answer really does go through several hands. If you read every form yourself and reply yourself, you'd be paying $49 to approve your own work.
+You need the Team plan for approvals and the portal. The cheaper Pro plan covers 2,000 entries a month and removes the branding, but it's for a single user.
 
-**What you'd get:** approvals and a client portal
+#### Cognito Forms pros and cons
 
-**What you'd miss:** unlimited answers. The free plan has 100 a month and one user.
+Choose it if your answers really do go through several hands, for example scholarships, permits or refunds. Team includes five users and 10,000 entries a month.
 
-**[Pricing](https://www.cognitoforms.com/pricing) (billed yearly):**
-- Individual: free, 100 entries a month
-- Pro: $19/month, 2,000 entries
-- Team: $49/month, 10,000 entries, 5 users, approvals
+If you read every answer and reply to it yourself, you won't benefit from any of that. Claritia or Tally Pro would do more to help you respond.
 
-**The swimming school pays:** $19 a month, or $49 with approvals
+**Where Cognito Forms shines:**
+- **A real process for decisions**: Requests go through set steps, so they don't get stuck in one person's inbox.
+- **People can check for themselves**: A client portal cuts down on messages asking for news.
+- **A low price for 2,000 entries**: Pro is one of the cheapest ways here to handle a busy form.
+
+**What could be improved:**
+- **The free plan is small after Tally**: It has 100 entries a month and one user.
+- **Payment processors aren't named**: Every plan takes payments, but the page doesn't say how.
+- **Team is a big step up**: You go from $19 to $49 for approvals, even if only two people need them.
+
+#### Cognito Forms pricing
+
+Its [pricing page](https://www.cognitoforms.com/pricing) lists five plans, shown here with yearly billing:
+
+- **Individual**: $0 for 100 entries a month.
+- **Pro**: $19/month for 2,000 entries, e-signatures and no branding.
+- **Team**: $49/month for 10,000 entries, 5 users and approvals.
+- **Business**: $99/month for 25,000 entries and 10 users.
+- **Enterprise**: $149/month for unlimited entries, 20 users and HIPAA.
 
 ### 5. Jotform
 
 [![The Jotform homepage](/assets/blog/tools/jotform.webp)](https://www.jotform.com/)
 
-**Best for:** clinics in the US, and people who never want to start from a blank page
+- **Best for:** US clinics, and people who'd like a template for everything
+- **Pricing:** Free plan; Bronze, Silver and Gold at $34, $39 and $99/month billed yearly
+- **What stands out:** HIPAA features, which Tally's pages don't mention
 
-[Jotform](https://www.jotform.com/) is the biggest form builder on this list, with more than 20,000 templates. Whatever form you need, somebody has made it, including several you wouldn't have thought of.
+[Jotform](https://www.jotform.com/) is one of the largest form builders, with more than 20,000 templates and over 150 connections to other apps. If you don't like starting with an empty page, it's the opposite of Tally in a good way.
 
-The serious reason to move is HIPAA, the American law about health information. Tally's pages don't mention it. Jotform has it from the Gold plan. If your form asks patients what's wrong with them, that settles it, and you can skip the rest of this article.
+The main reason to switch is health information. HIPAA is the American law that protects patient data, and Jotform lists features for it on Gold and Enterprise. If your form asks patients about their health and you're covered by that law, this matters far more than price.
 
-Coming from Tally, the limits will take getting used to. Jotform counts forms, submissions, payments and storage, and each plan has a ceiling for all four. You may never hit three of them.
+You'll have to get used to counting. Jotform limits forms, submissions, payments and storage separately, and each plan has its own number for all four. For 1,500 answers a month you'd need Silver, since Bronze stops at 1,000.
 
-**What you'd get:** HIPAA features, a huge template library, and a Salesforce connection
+#### Jotform pros and cons
 
-**What you'd miss:** not thinking about limits. Also, every plan below Enterprise is for one user.
+Jotform suits a clinic with one person in charge of forms, or anyone who makes many different forms and wants a head start on each. It also connects to Salesforce, which we didn't find on Tally's pages.
 
-**[Pricing](https://www.jotform.com/pricing/) (billed yearly):**
-- Starter: free, 5 forms, 100 submissions a month
-- Bronze: $34/month, 1,000 submissions
-- Silver: $39/month, 2,500 submissions
-- Gold: $99/month, 10,000 submissions, HIPAA
+Teams should look elsewhere, because every plan below Enterprise has one user. Fillout doesn't charge for users at all.
 
-**The swimming school pays:** $39 a month
+**Where Jotform shines:**
+- **Health forms have a clear option**: Gold costs $99 a month, and you can see that before you contact anyone.
+- **Less building from scratch**: With so many templates, you'll often only need to change the wording.
+- **Discounts for schools and nonprofits**: Both get 50% off the three main paid plans.
+
+**What could be improved:**
+- **Limits everywhere**: The free plan alone caps you at 5 forms, 100 submissions and 10 payments a month.
+- **Nobody else can log in**: Tally charges for teammates, but at least the option is there at $24.
+- **HIPAA costs $99 even for a small form**: A clinic with 20 forms a month pays the same as one with thousands.
+
+#### Jotform pricing
+
+Here are the [plans](https://www.jotform.com/pricing/), at the price per month for yearly billing:
+
+- **Starter**: $0 for 5 forms and 100 submissions.
+- **Bronze**: $34 for 25 forms and 1,000 submissions.
+- **Silver**: $39 for 50 forms and 2,500 submissions.
+- **Gold**: $99 for 100 forms, 10,000 submissions and HIPAA features.
+- **Enterprise**: custom pricing, with more users.
 
 ### 6. Typeform
 
 [![The Typeform homepage](/assets/blog/tools/typeform.webp)](https://www.typeform.com/)
 
-**Best for:** when how it feels is half the point
+- **Best for:** interviews, feedback and brands that care how a form feels
+- **Pricing:** 10 free responses a month; paid plans from $28/month billed yearly
+- **What stands out:** AI can ask a follow-up question based on the last answer
 
-[Typeform](https://www.typeform.com/) is the form builder that shows one question at a time. Tally looks like a tidy document. Typeform feels more like somebody asking you things, and its AI can ask a follow-up based on what you just wrote.
+[Typeform](https://www.typeform.com/) shows people one question at a time. Tally looks like a tidy document, whereas Typeform feels closer to a conversation, and its AI can ask for more detail when someone writes something interesting.
 
-That's lovely for a customer interview or a brand that cares about every page people see. "What made you stop coming?" gets a better answer when it's alone on the screen. For a parent on a phone who only wants to know about Tuesdays, it's a lot of tapping.
+That works very well for open questions. "Why did you stop coming?" is likely to get a more thoughtful answer when it's the only thing on the screen. For someone on a phone who just wants to know if there's a place on Tuesdays, it can feel slow.
 
-Go in with your eyes open about the numbers. The free plan is 10 responses a month, across all your forms together. And when a paid plan is full, your forms go private until next month or until you upgrade.
+Be careful with the numbers. The free plan allows 10 responses a month across all of your forms. When you reach the limit on a paid plan, your forms go private until the next month unless you upgrade.
 
-**What you'd get:** one question at a time, and AI follow-up questions
+#### Typeform pros and cons
 
-**What you'd miss:** the free plan, more than on any other tool here
+Typeform is worth paying for when the quality of the answers matters more than how many you get, such as customer interviews or a short survey for your best clients.
 
-**[Pricing](https://www.typeform.com/pricing) (billed yearly):**
-- Basic: $28/month, 100 responses
-- Plus: $56/month, 1,000 responses
-- Business: $91/month, 10,000 responses
+For a busy sign-up form, it's the most expensive choice here. Plus covers 1,000 responses, so 1,500 answers a month puts you on Business at $91.
 
-**The swimming school pays:** $91 a month. An add-on lets Plus go up to 2,500, but the page doesn't show what it costs.
+**Where Typeform shines:**
+- **Better conversations**: Follow-up questions can bring out details that a fixed form would miss.
+- **It suits polished brands**: The forms feel designed, with no need for custom CSS.
+- **Useful data on Business**: You can see which question makes people leave.
+
+**What could be improved:**
+- **You lose Tally's generous free plan**: Ten responses is enough for a demonstration and little else.
+- **Forms can close during a good month**: Keep an eye on the emails it sends at 90% and 100% of your limit.
+- **Branding stays on the first paid plan**: Basic costs $28 and still shows Typeform's name.
+
+#### Typeform pricing
+
+Typeform [charges by responses and seats](https://www.typeform.com/pricing). Billed yearly, you'd pay:
+
+- **Free**: $0 for 10 responses a month.
+- **Basic**: $28/month for 100 responses and 1 seat.
+- **Plus**: $56/month for 1,000 responses and 3 seats.
+- **Business**: $91/month for 10,000 responses and 5 seats.
+
+An add-on can take Plus up to 2,500 responses, but the page doesn't show what it costs.
 
 ### 7. SurveyMonkey
 
 [![The SurveyMonkey homepage](/assets/blog/tools/surveymonkey.webp)](https://www.surveymonkey.com/)
 
-**Best for:** surveys that somebody will argue about in a meeting
+- **Best for:** surveys whose results have to be explained to other people
+- **Pricing:** $39/month for one person, or $30 per user from three users, billed yearly
+- **What stands out:** it helps you work out what the answers mean
 
-[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool that helps you read the results. Tally tells you what each person said. If 62% of parents are happy at one pool and 58% at another, is that a real difference or just luck? SurveyMonkey's team plans can work that out, and they can sort a few hundred comments into themes so you don't have to.
+[SurveyMonkey](https://www.surveymonkey.com/) is a survey tool, and its strength is analysis. Tally shows you what each person said. If 62% of customers are happy at one branch and 58% at another, SurveyMonkey's team plans can help you judge whether that's a real difference or just chance.
 
-If you present numbers to a board or publish them, that's worth paying for. For a contact form it's like bringing a microscope to read a menu.
+AI analysis on the team plans can also sort through written comments, which saves a lot of reading when there are several hundred of them.
 
-**What you'd get:** proper analysis
+The plan you need depends on yearly volume. [Individual Advantage](https://www.surveymonkey.com/pricing/individual/) costs $39 a month and includes 15,000 responses a year (we read that page on December 26, 2026). A form with 1,500 answers a month gets 18,000 a year, so it needs Team Advantage. That's $30 per user with a minimum of three, or $90 a month.
 
-**What you'd miss:** simplicity, and about $90 a month
+#### SurveyMonkey pros and cons
 
-**[Pricing](https://www.surveymonkey.com/pricing/) (billed yearly):**
-- Team Advantage: $30 a user/month, from 3 users, 50,000 responses a year
-- [Individual Advantage](https://www.surveymonkey.com/pricing/individual/): $39/month, 15,000 responses a year (read December 26, 2026)
+If you present results to a board or publish them, the analysis is worth paying for. It gives you something firmer to stand on than a column of percentages.
 
-**The swimming school pays:** $90 a month. Its form brings in about 18,000 answers a year, which is just too many for the individual plan.
+For contact forms, sign-ups and orders, it's the wrong kind of tool. Tally handles those better and for free.
 
-## What 1,500 Answers a Month Costs
+**Where SurveyMonkey shines:**
+- **Answers you can defend**: You get help comparing groups and surveys, so you're less likely to act on a random difference.
+- **Good with long comments**: AI analysis gives you a starting point before you read the details.
+- **Lots of room on team plans**: Team Advantage includes 50,000 responses a year.
 
-If you've only ever used Tally, you may have no idea how many answers you get, because it's never mattered. Everywhere else it decides your bill. Look it up before you compare anything.
+**What could be improved:**
+- **You pay for three people**: Team plans have that minimum even if you work alone.
+- **Extra responses are charged**: Each one past your allowance costs $0.15.
+- **Unbranded surveys are pricey**: White labeling needs Team Premier at $92 per user.
+
+#### SurveyMonkey pricing
+
+The [team plans](https://www.surveymonkey.com/pricing/) and the main individual plan cost this much, billed yearly:
+
+- **Individual Advantage**: $39/month for one user and 15,000 responses a year.
+- **Team Advantage**: $30/user a month, at least 3 users, 50,000 responses a year.
+- **Team Premier**: $92/user a month, at least 3 users, 100,000 responses a year.
+- **Enterprise**: custom pricing.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to connect your Tally form and set up the first reply.
+
+## What 1,500 answers a month costs
+
+A form this busy costs nothing on Tally. Elsewhere, the number of answers is often what decides your plan:
 
 :::chart
 title: Lowest plan that covers 1,500 answers a month, billed yearly
@@ -222,15 +350,15 @@ SurveyMonkey Team Advantage: 90
 Typeform Business: 91
 :::
 
-Every one of these would collect the swimming school's answers without any trouble, and one of them does it for nothing. So the $15 or the $91 is really the price of that one missing thing. Say it out loud before you pay it. "PayPal is worth $49 a month to us" might be perfectly true.
+All of these can collect the answers, and so can Tally. That means the monthly price is really what you're paying for the one feature you're missing. It helps to put it that way: is PayPal worth $49 a month to your business? For a shop that loses orders over it, the answer could easily be yes.
 
-And think about next year. Our own first paid plan covers 2,500 answers, and the one after it is a big step. If your form is growing fast, keep Tally at the front and put something else behind it.
+Look ahead a year as well. If your form is growing quickly, keeping it in Tally and connecting another tool behind it will usually cost less than moving the form itself.
 
-## If the Missing Thing Is Writing Back
+## How to follow up after a Tally form
 
-This is the most common one, and you can start on it tonight, whichever tool you end up with. You only need to know what people are wondering after they press send.
+A slow reply is an easy problem to start fixing, whichever tool you use. Think about what people wonder after they press submit. At first it's whether you got the message, and later it's what happens next.
 
-For the swimming school's parents, it goes roughly like this. Did they get my message? Then, a day or two later, is there anything I should be doing? And then, quietly, is my kid going to cry?
+Here are two emails a swimming school could send to parents who ask about lessons:
 
 :::copy Right away
 **Subject:** We've got your message about lessons for [child's name]
@@ -256,34 +384,40 @@ You can watch from the benches the whole time. If you'd like to come and see a c
 [Your name]
 :::
 
-Tally Pro can send the first one, because it goes out the moment the form comes in. The second goes out days later, and for that you need an email tool next to it. That could be Claritia, or something you already pay for.
+Tally Pro can send the first one, because it goes out as soon as the form comes in. The second is sent days later, so you'd need an email tool connected to the form.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to connect your Tally form and write the first reply it sends.
+## Which Tally alternative should you choose?
 
-## Conclusion
+- You reply too slowly, or not at all: **Claritia**, connected to your Tally form
+- Several people need free access: **Fillout**
+- Customers want to pay with PayPal or Square: **Paperform**
+- Answers have to be approved: **Cognito Forms**
+- You collect patient information in the US: **Jotform**
+- You want thoughtful answers to open questions: **Typeform**
+- You need to analyze and present results: **SurveyMonkey**
 
-Build a copy of your busiest form in the tool from your row, and leave the Tally one running. Use both for a week. If you don't miss the unlimited answers by then, you probably won't.
+Build a copy of your busiest form in the new tool and run both for a week before you switch. If you find you miss the unlimited answers more than you value the new feature, staying with Tally is a good decision.
 
-And if it turns out you're missing nothing much, stay. A free tool you like is a rare thing, and we'd be a bit jealous of it if we didn't connect to it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see how quickly the next person who fills in your form hears back.
 
-## FAQ
+## Tally alternatives FAQs
 
 ### Is there anything as free as Tally?
 
-We haven't found one with no set limit on answers. Fillout is the closest, with 1,000 a month, and it's kinder than Tally about teammates.
+We haven't found another free plan here with no set limit on answers. Fillout comes closest with 1,000 a month, and it's more generous with teammates.
 
-### Can I import my Tally forms somewhere else?
+### Can I import my Tally forms into another tool?
 
-Depends on the tool. Claritia's connection brings in the answers, and if you want to move the form too, you'd build it again. With the others, look for an import button during the trial before you start copying questions.
+It depends on the tool. Claritia's connection brings in the answers, but to move the form itself you'd build it again. With the others, look for an import option during a trial before you start copying questions.
 
 ### Which alternative feels the most like Tally?
 
-Paperform. You type on the page and add questions as you go.
+Paperform. You type on the page and add questions as you go, and there's more room for photos and layout.
 
 ### Does Tally work with HubSpot?
 
-We didn't find a direct connection on its pages. Zapier or Make can link the two. Fillout has HubSpot on its free plan, and [Claritia connects to it](/integrations/hubspot) on every paid plan.
+We didn't find a direct connection on its pages, but Zapier or Make can link the two. Fillout connects to HubSpot on its free plan, and [Claritia does](/integrations/hubspot) on every paid plan.
 
 ### Is Tally good enough for a business?
 
-For plenty of them, yes. If people fill it in and somebody answers them in good time, there's nothing to fix.
+For many businesses it is. If people fill in your forms and somebody gets back to them in good time, you don't need to change anything.

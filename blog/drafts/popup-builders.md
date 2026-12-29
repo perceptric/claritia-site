@@ -6,271 +6,379 @@ kind: form
 date: 2027-08-31
 ---
 
-She's looking at a wallpaper with green ferns on it, and she's thinking about the hallway. She's just about to zoom in. A box jumps out and says **WAIT! DON'T GO!**
+Popup builders are surprisingly hard to compare on price. One charges by visitor, another by page view, another each time a popup appears, and one doesn't count anything. "10,000" on one pricing page can be a much bigger or smaller allowance than "10,000" on the next.
 
-She wasn't going anywhere.
+To get around that, we took one example website and worked out which plan it would need from each of the seven tools below. After that, this guide looks at what each builder does well, where it falls short, and who should pick it.
 
-We all hate that popup, and most of us have also typed our email address into a different one, because it offered three free samples at the exact moment we were wondering what the paper felt like. It's the same technology. One was put there by someone who thought about the woman in the hallway and the other one wasn't.
+There's also some advice at the end on making popups that people don't mind. Most of us close them without reading, and most of us have also signed up through one because it offered the right thing at the right moment.
 
-A good popup builder makes it easy to be the second kind of person. So we were going to compare these seven by their features. Then we opened the pricing pages, and got stuck for quite a while. One charges by visitor. One charges by page. One charges each time a popup appears, one doesn't charge at all, and "10,000" can mean four different things. You can't tell which is cheap until you've turned them all into the same website.
+## What is a popup builder?
 
-So that's what we did, with prices read on December 28, 2026 (OptinMonster's on the 22nd and ours on the 29th). Claritia is ours. It makes popups, but it isn't a popup specialist, and four of the others will beat it if you want lots of rules about who sees what.
+A popup builder lets you make a small box with a form or a message in it and decide when it appears on your website. You design it in an editor, then add one line of code or a plugin to your site. After that, you can change your popups without touching the website again.
 
-## What Is a Popup Builder?
+These terms come up on every pricing page:
 
-A popup builder is a tool that lets you make a small box with a form or a message in it, and decide when it appears on your website.
+- **Trigger:** what makes the popup appear, such as a click, a time delay or scrolling halfway down.
+- **Exit intent:** a trigger that notices when someone is about to leave, usually from the mouse moving toward the close button. Phones have no mouse, so tools rely on other signs, like scrolling up quickly.
+- **Targeting:** rules about who sees the popup, for example only new visitors, or only people on one page.
+- **Slide-in:** a smaller box that comes in from the side and leaves the page readable.
 
-You make the box in an editor. Then you copy one line of code into your website once, or install a plugin, and from then on you can change your popups without touching the site again.
+## What each popup builder charges for
 
-Here are the words you'll run into:
+Take a small online shop with **8,000 visitors** a month who look at **24,000 pages** between them. It has one popup, and each visitor sees it once, so the popup is **shown 8,000 times**. Here's what it would need from each company:
 
-- **Trigger:** what makes the popup appear. It could be a click, twenty seconds on the page, or scrolling halfway down.
-- **Exit intent:** a trigger that fires when the mouse moves toward the close button. On phones there's no mouse, so tools guess from other things, like scrolling up fast.
-- **Targeting:** rules about who sees it. Only new visitors, only people on the sample page, never someone who already signed up.
-- **Slide-in:** a smaller box that comes in from the corner and doesn't cover what you're reading.
-
-## Who Counts What?
-
-Here's our website. It belongs to a made-up wallpaper shop that sells online and sends free samples. In a month it has **8,000 visitors**, who look at **24,000 pages** between them. The shop has one popup, and everybody sees it once, so that's **8,000 popups shown**.
-
-It's one website in one ordinary month. Now look at what each company would write on the bill.
-
-| Tool | What it counts | The shop uses | The plan it needs |
+| Tool | What it counts | The shop uses | Plan needed |
 |---|---|---|---|
-| [Claritia](/pricing) | Answers people send in | A few hundred | Growth, $59 a month |
-| [Getsitecontrol](https://getsitecontrol.com/pricing/) | Popups shown | 8,000 | Free, or Pro at $19 |
+| [Claritia](/pricing) | Forms people send in | A few hundred | Growth, $59 a month |
+| [Getsitecontrol](https://getsitecontrol.com/pricing/) | Times a popup is shown | 8,000 | Free, or Pro at $19 a month |
 | [Poptin](https://www.poptin.com/pricing/) | Visitors | 8,000 | Basic, $25 a month |
-| [OptiMonk](https://www.optimonk.com/pricing) | Pages viewed on the whole site | 24,000 | Essential, from $29 a month |
-| [OptinMonster](https://optinmonster.com/pricing/) | Popups shown | 8,000 | Plus, $570 a year |
-| [Popupsmart](https://popupsmart.com/pricing) | Pages viewed | 24,000 | Basic, $39 a month |
-| [Popup Maker](https://wppopupmaker.com/pricing/) | Nothing | It doesn't matter | Free, or $99 a year |
+| [OptiMonk](https://www.optimonk.com/pricing) | Page views on the whole site | 24,000 | Essential, from $29 a month |
+| [OptinMonster](https://optinmonster.com/pricing/) | Times a popup is shown | 8,000 | Plus, $570 a year |
+| [Popupsmart](https://popupsmart.com/pricing) | Page views | 24,000 | Basic, $39 a month |
+| [Popup Maker](https://wppopupmaker.com/pricing/) | Nothing | Doesn't matter | Free, or $99 a year |
 
-Pages are the expensive way to be counted if your visitors like to browse. A wallpaper shop is a place where people look at fifteen patterns before they choose one. For a website where everybody reads one article and leaves, it makes no difference.
+Being charged by page view is expensive if your visitors browse a lot, as they do in most shops. On a blog where people read one article and leave, it makes little difference.
 
-Popups shown is the cheap way, as long as you don't show one on every page. If the shop's popup came back on the second visit too, 8,000 could easily turn into 12,000.
+Being charged each time a popup is shown is usually cheaper, as long as you don't show one on every page. If the shop's popup came back for returning visitors, 8,000 could easily become 12,000.
 
-## The 7 Best Popup Builders in 2027
+## What to look for in a popup builder
 
-### Quick match
+- **What does it count?** Look up last month's visitors and page views in your website statistics, then check them against the plan. You'll need both numbers.
+- **What happens at the limit?** Popups pause at Getsitecontrol, Poptin and OptiMonk. Popupsmart can add more views and charge you for them.
+- **Is exit intent included?** It's free at Poptin and Popupsmart. At Getsitecontrol, OptinMonster and Popup Maker, you pay for it.
+- **Who sends the email afterward?** If the answer is "another tool," include that tool in the price.
 
-| You want | Start with |
-|---|---|
-| A popup, and the emails that come after it | [Claritia](#1-claritia) |
-| The most for the least, on any website | [Getsitecontrol](#2-getsitecontrol) |
-| Exit popups for free, on a small site | [Poptin](#3-poptin) |
-| Popups for an online store | [OptiMonk](#4-optimonk) |
-| To decide exactly who sees what | [OptinMonster](#5-optinmonster) |
-| No bill, and you have WordPress | [Popup Maker](#6-popup-maker) |
-| A nice popup in ten minutes | [Popupsmart](#7-popupsmart) |
+## The 7 best popup builders in 2027
+
+| Tool | Best for | Exit intent | Paid plans from |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Popups with emails behind them | Not listed | $59 a month |
+| [Getsitecontrol](#2-getsitecontrol) | Good value on any website | From Pro | $19 a month |
+| [Poptin](#3-poptin) | Free exit popups on a small site | Free | $25 a month |
+| [OptiMonk](#4-optimonk) | Online stores | Check the plan | $29 a month |
+| [OptinMonster](#5-optinmonster) | Detailed targeting | From Pro | $210 a year |
+| [Popup Maker](#6-popup-maker) | WordPress sites | From Pro | $99 a year |
+| [Popupsmart](#7-popupsmart) | A quick, good-looking popup | Free | $39 a month |
+
+Prices are from December 28, 2026, apart from OptinMonster's, read on December 22, and Claritia's, read on December 29.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** people who want a new name to hear from them the same day
+- **Best for:** businesses that want new sign-ups to hear from them the same day
+- **Pricing:** Free plan with 100 submissions a month; Growth from $59/month
+- **What stands out:** views and visitors aren't counted, and the reply email is part of the tool
 
-[Claritia](/platform/forms) is an AI marketing platform with forms, emails and social posts, and it's our own product. A popup here is one of your forms, shown in a different way. You describe the form ("three free samples, ask for the address and which room it's for"), Claritia writes it, and then you choose how it appears: as a popup, sliding in, behind a corner button, or on a tab at the side. It's on every plan.
+[Claritia](/platform/forms) is an AI marketing platform for email, social posts, campaigns and forms. Popups are one way to show a form. You describe what you want, something like "offer three free samples, and ask for an address and which room it's for," and Claritia writes the form. Then you choose whether it opens as a popup, slides in, or waits behind a corner button or a side tab.
 
-What we'd point to is the next five minutes. Somebody asks for samples, and an email goes back saying they're on the way, and another one a week later asks how the fern looked on the wall. You approve those emails once, before the popup goes live. With a tool that only makes popups, you'd connect it to an email tool and look after two things.
+The popup is only the start of what it does. When someone asks for samples, a workflow can email them right away to say they're coming, and check in a week later. You approve those emails before the popup goes live. With the popup-only tools here, you'd connect a separate email service for that.
 
-We're not the place for clever popup rules, though. There are no prize wheels, you can't run two versions against each other, and we don't sort visitors by where they came from. For any of those, go down to OptiMonk or OptinMonster. And at $59, it's only sensible if you'll use the emails as well.
+Forms can also be longer than most popups allow, with logic, calculations and file uploads included on every plan. A question can change depending on the previous answer, which keeps the first screen short.
 
-**Pros:**
-- Popup, form and follow-up emails together
-- Doesn't count views or visitors
-- Can ask a second question that depends on the first answer
+As a popup tool, though, it's fairly basic. There are no prize wheels, no exit intent on its feature list, no way to test two popups against each other, and few rules about which visitors see what.
 
-**Cons:**
-- Few rules about who sees it
-- No testing one popup against another
-- The Free plan stops at 100 form answers a month
+#### Claritia pros and cons
 
-**Pricing:**
-- Free: $0, with 500 emails and 100 form answers a month
-- Growth: $59/month, 2,500 form answers and 10,000 emails
+Claritia suits a business that has been collecting addresses and never quite gets around to emailing them. The form, the welcome email and the newsletter all come from the same place.
+
+If you just need a popup, $59 a month is too much, and Getsitecontrol will do the job for $19 or nothing. For detailed rules, compare OptiMonk and OptinMonster.
+
+**Where Claritia shines:**
+- **Follow-up is ready before the first sign-up**: You write and approve the emails when you make the popup, so nobody waits days for a reply.
+- **A busy month doesn't use up your plan**: Since only sent forms count, a post that goes viral won't switch your popup off.
+- **It asks better questions**: Logic lets you show each person only the questions that apply to them.
+
+**What could be improved:**
+- **Limited display rules**: You can't build separate popups for visitors from Google, Pinterest and your newsletter.
+- **No popup testing**: OptinMonster includes A/B tests from Plus, and Popupsmart from Advanced.
+- **100 submissions on Free**: That's fine for a new site, but a good offer could pass it in a month. Free forms also show a badge.
+
+#### Claritia pricing
+
+Popups are included at every level, so choose by the number of emails and submissions:
+
+- **Free**: $0. 100 submissions and 500 emails a month for one person.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions and 200,000 emails.
 
 ### 2. Getsitecontrol
 
-**Best for:** small websites that want a proper tool for very little
+- **Best for:** small websites that want a capable tool at a low price
+- **Pricing:** Free plan; Pro $19/month; Pro Max $29/month
+- **What stands out:** 100,000 popup views for $19 a month
 
-[Getsitecontrol](https://getsitecontrol.com/) is a popup and form builder for any kind of website. It counts each time a popup is shown, and [the free plan covers 10,000 of those a month](https://getsitecontrol.com/faq). Our wallpaper shop would fit in it with room to spare, and wouldn't pay anything.
+[Getsitecontrol](https://getsitecontrol.com/) is a popup and form builder that works on any kind of website. You can make popups, bars across the top of the page, slide-ins and short surveys, and there's no limit on how many contacts you collect.
 
-The free version has the company's name on the popup, and no exit intent. For both of those, Pro is $19 a month for 100,000 views, and we think that's the best deal on this page. You can make popups, bars across the top, slide-ins and little surveys, and you can keep as many contacts as you like. When you hit your limit the popups take a break until next month, so there's no surprise on the bill.
+It counts each time a popup is shown, and [the free plan covers 10,000 views a month](https://getsitecontrol.com/faq). The example shop above would fit inside that with room to spare. If you're not sure yet whether popups will work for you, that's a good way to find out without paying.
 
-It can send emails to the people you collect. Those are charged separately, so check that price if you're planning to.
+The free version shows Getsitecontrol's branding and doesn't include exit intent or scroll triggers. Pro adds the triggers for $19 a month and raises the allowance to 100,000 views, which is more than most small websites will ever need.
 
-**Pros:**
-- A free plan you can really use
-- $19 gets you nearly everything
-- No surprise charges
+If you reach the limit, your popups pause until the next month. You won't get an unexpected bill, but you will stop collecting sign-ups, so keep an eye on it before a big promotion.
 
-**Cons:**
-- Exit popups aren't free
-- One website on the free plan
-- Emails cost extra
+#### Getsitecontrol pros and cons
 
-**Pricing:**
-- Free: 10,000 views a month
-- Pro: $19/month, 100,000 views
-- Pro Max: $29/month, unlimited views
+For most small websites, Getsitecontrol offers the best value on this list. The free plan is useful by itself, and the step up is small.
+
+Online shops may want more. OptiMonk can react to what's in someone's cart, which Getsitecontrol isn't built around. If you run WordPress and don't want any limits, look at Popup Maker.
+
+**Where Getsitecontrol shines:**
+- **A free plan with real room**: 10,000 views is twice what OptiMonk and Popupsmart allow, and theirs count every page view.
+- **Low price for the full features**: Pro costs $6 a month less than Poptin's Basic plan and $20 less than Popupsmart's.
+- **No surprise charges**: Going over the limit pauses your popups and never adds to your bill.
+
+**What could be improved:**
+- **Exit popups aren't free**: Poptin and Popupsmart both include them on their free plans.
+- **One site on Free**: A second website means paying.
+- **Emails are billed separately**: It can send them, but the cost is on top, so check that price if you plan to use it.
+
+#### Getsitecontrol pricing
+
+[Plans](https://getsitecontrol.com/pricing/) differ mainly by popup views, and yearly billing is cheaper:
+
+- **Free**: $0. 10,000 views on one site, with Getsitecontrol's branding.
+- **Pro**: $19/month, or $14 billed yearly. 100,000 views, exit intent and scroll triggers.
+- **Pro Max**: $29/month, or $21 billed yearly. Unlimited views.
 
 ### 3. Poptin
 
-**Best for:** a small site that wants the "before you go" popup
+- **Best for:** small sites that want an exit popup for free
+- **Pricing:** Free plan; Basic $25/month; Pro $59/month and Agency $119/month, both billed yearly
+- **What stands out:** each visitor is only counted once in 30 days
 
-[Poptin](https://www.poptin.com/) is a popup builder that counts people. One visitor is counted [once in 30 days](https://help.poptin.com/en/article/how-does-poptin-count-visitors-1tgdk5y), however many pages they look at and however many popups they see. If your visitors wander around a lot, that's the kindest way to be charged.
+[Poptin](https://www.poptin.com/) is a popup and form builder that charges by visitor. Each person is counted [once every 30 days](https://help.poptin.com/en/article/how-does-poptin-count-visitors-1tgdk5y), however many pages they open and however many popups they see. If your visitors browse a lot, that works in your favor.
 
-It's also the only free plan here where we saw exit intent included, apart from Popupsmart's. A thousand visitors a month is not very many, but for a new website it's fine. Then it's $25 a month for up to 10,000, and Poptin's name disappears from your popup.
+The free plan includes exit intent, which most of its competitors charge for. A thousand visitors a month isn't many, but it's enough for a new website or a side project to test the idea.
 
-Watch the ceiling. When the month's visitors are used up, the popups stop for everybody until the next month. If you're planning a big sale, look at the number the week before.
+After that, Basic allows 10,000 visitors for $25 a month and removes Poptin's branding. It also connects to more than 70 other tools, so your sign-ups can go to the email service you already use.
 
-**Pros:**
-- Counts each person once
-- Exit intent on the free plan
-- Connects to 70+ other tools
+The thing to watch is what happens at the limit. Popups stop for everyone until the month is over, so if you're planning a sale, check your visitor count the week before.
 
-**Cons:**
-- 1,000 visitors is quickly gone
-- Popups go dark at the limit
-- Second website needs the Pro plan
+#### Poptin pros and cons
 
-**Pricing:**
-- Free: 1,000 visitors a month
-- Basic: $25/month, 10,000 visitors
-- Pro: $59/month, 50,000 visitors
+Poptin is a sensible pick for a site where people look at many pages per visit. The example shop has 24,000 page views but only 8,000 visitors, so it fits on Basic.
+
+If you have several websites, it gets expensive, because more than one domain needs the $59 Pro plan. Popupsmart covers three sites for $39.
+
+**Where Poptin shines:**
+- **Friendly counting**: Loyal customers who visit every day still count as one person.
+- **Free exit intent**: You can test whether a "before you go" offer works on your site at no cost.
+- **Plenty of integrations**: With 70 or more connections, you probably won't need to copy addresses by hand.
+
+**What could be improved:**
+- **The free plan runs out quickly**: One popular post can bring in 1,000 visitors in a day.
+- **Popups go off at the limit**: You could lose sign-ups on your busiest days, which is the worst time for it.
+- **A big jump to Pro**: Going from one domain to more takes the price from $25 to $59 a month.
+
+#### Poptin pricing
+
+All [three paid plans](https://www.poptin.com/pricing/) work the same way and differ by visitors and domains:
+
+- **Free**: $0. 1,000 visitors, 1 domain and exit intent.
+- **Basic**: $25/month, or $240/year. 10,000 visitors and no Poptin branding.
+- **Pro**: $564/year. 50,000 visitors and 4 domains.
+- **Agency**: $1,140/year. More visitors and domains.
 
 ### 4. OptiMonk
 
-**Best for:** online stores with something in the cart
+- **Best for:** online stores with regular orders
+- **Pricing:** Free plan; Essential from $29/month; Growth from $99/month; Premium from $249/month
+- **What stands out:** popups that respond to what's in a shopper's cart
 
-[OptiMonk](https://www.optimonk.com/) is a popup builder that grew up around online shops. It can look at what's in somebody's basket and say "you're $8 away from free shipping," and it's hard to be annoyed by a popup like that, because it's useful. It can show products, hand out a discount code, or ask which room you're decorating and suggest three papers for it.
+[OptiMonk](https://www.optimonk.com/) builds popups and on-site messages, mostly for online shops. It can look at what's in someone's cart and tell them they're $8 away from free shipping. People rarely mind a popup like that, because it's useful to them.
 
-It counts every page that's viewed on your whole site, even the pages without a popup. So the shop's 24,000 pages need the Essential plan, which goes from 20,000 to 50,000 pages and starts at $29 a month. The price goes up as you move through that range, so slide it to your own number. They email you at 80%, and at 100% your popups wait until the first of the month.
+It can also recommend products, hand out discount codes, and ask a question first so it can suggest something that fits. For a shop with a large catalog, that's more helpful than another newsletter box.
 
-If you don't sell products online, most of what makes it good would be wasted on you.
+The billing needs care. OptiMonk counts every page viewed on your site, including pages without a popup. The shop in our example has 24,000 page views and would need Essential, which covers 20,000 to 50,000 and starts at $29. The price goes up within that range, so check the figure for your own traffic.
 
-**Pros:**
-- Knows what's in the cart
-- Product suggestions and discount codes
-- Tells you before you run out
+You get an email at 80% of your limit. If you pass it, your campaigns pause until the 1st of the next month, and you're not moved to a bigger plan automatically.
 
-**Cons:**
-- Every page counts, popup or not
-- Free plan stops at 5,000 pages
-- Quite a lot to learn
+#### OptiMonk pros and cons
 
-**Pricing:**
-- Free: 5,000 pages a month
-- Essential: from $29/month, or $19 billed yearly
-- Growth: from $99/month
+OptiMonk is the best fit here for a store that wants larger orders as well as more subscribers. If one good cart popup saves a few orders a month, it can pay for itself.
+
+If you don't sell products online, you'd be paying for things you can't use. Getsitecontrol gives you at least twice the allowance for less money.
+
+**Where OptiMonk shines:**
+- **Offers based on the cart**: You can encourage someone to add one more item instead of giving everyone the same discount.
+- **More than sign-up boxes**: Product suggestions and short questions help people choose, which matters if you have hundreds of items.
+- **Clear warnings**: The email at 80% gives you time to upgrade or switch off a campaign you don't need.
+
+**What could be improved:**
+- **All page views count**: You pay for traffic to your contact page and your privacy policy, too.
+- **5,000 free page views**: A shop with real customers will use those up in days.
+- **More to learn**: There are many campaign types, so expect to spend some time on setup.
+
+#### OptiMonk pricing
+
+These are [starting prices](https://www.optimonk.com/pricing), because each plan covers a range of page views:
+
+- **Free**: $0. 5,000 page views on one domain.
+- **Essential**: from $29/month, or $19 billed yearly. 20,000 to 50,000 page views.
+- **Growth**: from $99/month, or $69 billed yearly. 100,000 to 250,000 page views.
+- **Premium**: from $249/month, or $179 billed yearly, for larger stores.
 
 ### 5. OptinMonster
 
 [![OptinMonster's homepage](/assets/blog/tools/optinmonster.webp)](https://optinmonster.com/)
 
-**Best for:** busy websites where a small improvement is a lot of people
+- **Best for:** busy websites that want to show different popups to different people
+- **Pricing:** Basic $210/year; Plus $570/year; Pro $870/year; Growth $1,470/year
+- **What stands out:** the most detailed targeting on this list
 
-[OptinMonster](https://optinmonster.com/) is the popup builder most people have heard of, and it has more rules than anybody else. You can show one popup to a person who came from Pinterest, a second to someone who's read three articles, and nothing at all to someone who's already on your list. If you have 100,000 visitors, that's worth doing. If you have 800, you'd be making rules for eleven people.
+[OptinMonster](https://optinmonster.com/) makes popups, floating bars, slide-ins and forms that sit inside a page. It's best known for its rules. You can show one offer to people who came from Pinterest, another to someone who has read three articles, and nothing to people already on your list.
 
-Be careful which plan you compare. The wallpaper shop needs Plus for its 8,000 views, at $570 a year. But exit intent and removing the monster's name are both on Pro, at $870. The first year is a lot cheaper ($324 or $444), and the second year isn't. If you have the renewal in front of you right now, we've collected some [OptinMonster alternatives](/blog/best-optinmonster-alternatives) that send the emails too.
+Those rules are worth the trouble when you have a lot of traffic. With 100,000 visitors, a small improvement means hundreds of extra sign-ups. With 800, you'd be spending an afternoon on rules that affect about a dozen people.
 
-**Pros:**
-- The best targeting here
-- 700+ designs to start from
-- As many popups as you like on every plan
+You can choose from more than 700 templates and run as many campaigns as you want on any plan. The plans differ in impressions, websites and features.
 
-**Cons:**
-- Exit intent only from Pro
-- Price nearly doubles after the first year
-- No monthly plan that we could see
+Make sure you compare the right plan. The example shop needs Plus for its 8,000 views, at $570 a year. If it also wants exit intent, or wants to remove OptinMonster's badge, it needs Pro at $870.
 
-**Pricing (after the first year):**
-- Basic: $210/year, 2,500 views a month
-- Plus: $570/year, 10,000 views
-- Pro: $870/year, 25,000 views
+#### OptinMonster pros and cons
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and have a popup form written for you, with the email that answers it.
+OptinMonster is a good investment for a content site or shop with steady traffic and someone who enjoys improving things bit by bit. It only makes popups, so you'll also need an email tool.
+
+For a small website with one newsletter popup, it's more than you need, and Getsitecontrol costs $168 for a year of Pro. If you're a customer facing a renewal, these [OptinMonster alternatives](/blog/best-optinmonster-alternatives) also send the emails.
+
+**Where OptinMonster shines:**
+- **Precise targeting**: Page, time and scroll rules come with Basic, and higher plans add devices and locations.
+- **Lots of designs**: 700+ templates mean you can start from something close to what you want.
+- **No limit on campaigns**: You can run a different popup for each section of your site.
+
+**What could be improved:**
+- **Key features need Pro**: Exit intent is free at Poptin and Popupsmart, while here it's on an $870 plan.
+- **Renewals cost much more**: Pro is $444 in the first year and nearly double after that.
+- **Yearly payment**: We couldn't find a monthly option, so trying it properly means a bigger commitment.
+
+#### OptinMonster pricing
+
+These are the [normal yearly prices](https://optinmonster.com/pricing/). New customers pay around half in the first year:
+
+- **Basic**: $210/year ($108 the first year). 2,500 impressions a month on 1 site.
+- **Plus**: $570/year ($324). 10,000 impressions, 2 sites and A/B testing.
+- **Pro**: $870/year ($444). 25,000 impressions, 3 sites and exit intent.
+- **Growth**: $1,470/year ($804). 100,000 impressions, 5 sites and location targeting.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and have a popup form written for you, along with the email that answers it.
 
 ### 6. Popup Maker
 
-**Best for:** WordPress sites, and people who dislike subscriptions
+- **Best for:** WordPress sites, and anyone who doesn't want another subscription
+- **Pricing:** Free; Pro $99/year for one site, or $249/year for five
+- **What stands out:** no limits on views, visitors or popups
 
-[Popup Maker](https://wordpress.org/plugins/popup-maker/) is a free plugin for WordPress. There's no limit on popups, or views, or visitors, because it runs on your own website and nobody's counting. It opens a popup when someone clicks a link or after some seconds, and it'll happily put any form you already use inside it.
+[Popup Maker](https://wordpress.org/plugins/popup-maker/) is a plugin for WordPress. It runs on your own website, so nobody counts your views or visitors, and the free version has no cap on either.
 
-For exit intent, or a popup that waits until somebody has scrolled down, there's a paid version at [$99 a year for one site](https://wppopupmaker.com/pricing/). That's less than most of the others charge for six months.
+For free, a popup can open when someone clicks a link or after a number of seconds. You can put any form plugin you already use inside it, which means your sign-ups keep going wherever they go today.
 
-You'll have to do some of the work yourself. The designs are plain, and the settings look like WordPress settings, which is to say there are many of them. And if your site isn't on WordPress, you can't use it.
+Exit intent and scroll triggers are part of [Pro](https://wppopupmaker.com/pricing/), at $99 a year for one site. The first year is $59.40. That's roughly what Popupsmart's Basic plan costs for six weeks.
 
-**Pros:**
-- Free, with no counting
-- Works with the form plugin you've got
-- A small yearly price for the extras
+You'll need to do more of the work yourself, though. The designs start out plain, and there are a lot of settings. If your site isn't on WordPress, you can't use it at all.
 
-**Cons:**
-- WordPress only
-- Looks plain until you work on it
-- You're the support team
+#### Popup Maker pros and cons
 
-**Pricing:**
-- Free: unlimited
-- Pro: $99/year for 1 site, $249 for 5
+If you have a WordPress site and you're comfortable with its settings, this is the first one to try. It costs nothing and won't stop working when your traffic grows.
+
+People who'd rather pick a finished design and publish it will be happier with Popupsmart or Getsitecontrol, which work on WordPress as well.
+
+**Where Popup Maker shines:**
+- **Nothing is counted**: There's no monthly allowance, so a busy week can't switch your popup off or push you onto a bigger plan.
+- **It works with your forms**: You don't have to rebuild a form or connect a new service.
+- **Pro is cheap**: $99 a year works out at $8.25 a month, less than half of Getsitecontrol Pro at its monthly price.
+
+**What could be improved:**
+- **WordPress only**: Shopify, Wix and Squarespace sites need something else.
+- **Plain designs**: Making a popup look good takes some effort.
+- **You look after it**: As with any plugin, updates and conflicts with other plugins are yours to deal with.
+
+#### Popup Maker pricing
+
+You pay per website and per year, and only if you want the extra triggers:
+
+- **Free**: $0. Unlimited popups and views, with click and timed triggers.
+- **Pro, 1 site**: $99/year, or $59.40 for the first year. Adds exit intent and scroll triggers.
+- **Pro, 5 sites**: $249/year, with the same features on five websites.
 
 ### 7. Popupsmart
 
-**Best for:** getting one popup up, looking good, before lunch
+- **Best for:** getting one good-looking popup live quickly
+- **Pricing:** Free plan; Basic $39/month; Advanced $69/month; Pro $99/month; Expert $159/month
+- **What stands out:** quick setup, with exit intent on every plan
 
-[Popupsmart](https://popupsmart.com/) is a popup builder for people who don't want to learn a popup builder. You say what you're after (more subscribers, a sale, a phone call), pick a design, change the text and paste one line into your site. By its own comparison, exit intent is on every plan, the free one included.
+[Popupsmart](https://popupsmart.com/) is a popup builder for people who don't want to spend long on it. You choose a goal, such as more subscribers or more phone calls, pick a design, change the text and add one line of code to your site.
 
-The free plan is one popup on one site, up to 5,000 pages viewed. Our shop would need Basic at $39 a month, and it'd still have Popupsmart's name on it, because taking that off starts at $69. That's where it loses to Getsitecontrol for us.
+By its own comparison, exit intent is on all plans, including the free one. That gives you one live popup on one site for up to 5,000 page views a month.
 
-When you go past your limit it can add 10,000 pages for $10 by itself. Whether that's a relief or a worry depends on how your traffic behaves.
+Because it counts page views, the price climbs with browsing. The example shop's 24,000 views need Basic at $39 a month, and that still carries Popupsmart's branding. Removing it, along with A/B testing, takes the $69 Advanced plan.
 
-**Pros:**
-- Very quick to start
-- Exit intent on every plan
-- Your popup doesn't vanish on a busy day
+It handles busy months differently from the rest. When you pass your limit, it can extend automatically at $10 for each extra 10,000 page views, up to $99. Your popup stays up, but your bill can grow.
 
-**Cons:**
-- Their name stays on until $69 a month
-- Counts all pages
-- One popup at a time on the free plan
+#### Popupsmart pros and cons
 
-**Pricing:**
-- Free: 5,000 pages a month
-- Basic: $39/month, 50,000 pages
-- Advanced: $69/month, 100,000 pages
+Popupsmart is worth trying if you want something attractive online today and your traffic is modest. The setup is about as short as it gets.
 
-If your site has hundreds of thousands of visitors and a team to look after it, Wisepops belongs on your list as well. Its plans start at around $599 a month and you talk to somebody first, so we've left it out of a list for small websites.
+For more traffic, compare Getsitecontrol before you pay. Its $19 plan shows a popup 100,000 times, while Popupsmart's $39 plan covers 50,000 page views, whether or not a popup appeared.
 
-## How Many Sign-Ups Should You Expect?
+**Where Popupsmart shines:**
+- **Fast to set up**: Starting from a goal keeps the choices manageable for a first popup.
+- **Exit intent for everyone**: You don't need to upgrade to test it.
+- **It doesn't switch off**: With automatic extension, a sudden rush of visitors still sees your offer.
 
-You'll see wonderful numbers for this, and they disagree with each other.
+**What could be improved:**
+- **Branding stays until $69 a month**: Poptin removes its own at $25.
+- **Every page view counts**: As with OptiMonk, you pay for pages that don't show a popup.
+- **One popup on Free**: You can't run a welcome offer and an exit offer side by side without paying.
 
-Wisepops looked at [more than a billion popups shown](https://wisepops.com/blog/popup-stats) and says 4.82% of them worked. OptiMonk says [its average is 11.09%](https://www.optimonk.com/popup-statistics). Popupsmart looked at [3,034 popups that ask for an email address or phone number](https://popupsmart.com/blog/popup-use-cases), from January 2024 to September 2026, and found that the one in the middle got an answer 0.83% of the time.
+#### Popupsmart pricing
 
-They're all selling popups, so nobody has a reason to make the number small. The main difference is what they count as "worked." A click on a button is easy. An email address is harder.
+The [plans](https://popupsmart.com/pricing) mostly differ by page views:
 
-For the wallpaper shop, 0.83% of 8,000 is about 66 new people a month. At 4.82% it would be about 386. If you plan for the first and get something closer to the second, you'll have a nice month.
+- **Free**: $0. 5,000 page views, 1 site and 1 live popup.
+- **Basic**: $39/month, or $32.50 billed yearly. 50,000 page views and 3 sites.
+- **Advanced**: $69/month. 100,000 page views, A/B tests and no branding.
+- **Pro**: $99/month. 250,000 page views.
 
-The same Popupsmart numbers show where popups do well. On cart and checkout pages, 4.57% of them got an answer. On homepages it was 1.07%, and on blog pages 0.23%. So put yours where people are already deciding something.
+There's also Wisepops, which is made for large websites with a team behind them. Its plans start at around $599 a month, so it isn't part of this comparison.
 
-## How to Make a Popup People Don't Mind
+## Which popup builder should you choose?
 
-This matters more than the tool.
+- You want sign-ups to get an email from you straight away: **Claritia**
+- You want good value on any website: **Getsitecontrol**
+- You have a small site and want a free exit popup: **Poptin**
+- You run an online store: **OptiMonk**
+- You have lots of traffic and want detailed rules: **OptinMonster**
+- You use WordPress and don't want a subscription: **Popup Maker**
+- You want something attractive up today: **Popupsmart**
 
-**Wait a bit.** Nobody wants to join a list before they know what you sell. Give people half a minute, or let them reach the middle of the page.
+If you can't decide, start with a free plan. Popup Maker is the obvious one on WordPress, and Getsitecontrol's gives you the most room anywhere else.
 
-**Offer the thing they're already thinking about.** On the wallpaper page, that's samples. On the page about hanging wallpaper, it's the guide to measuring a wall. "Join our newsletter" isn't anything anyone was thinking about.
+## How many sign-ups should you expect?
 
-**Ask for one thing.** Usually an email address. Ask for the postal address on the next step, when they already want the samples. In the study above, popups with three questions did clearly worse than popups with one or two.
+Popup companies publish their own averages, and they're far apart:
 
-**Make the no button say no.** "No thanks" is enough. "No, I prefer ugly walls" was funny once, on one website, a long time ago.
+- Wisepops looked at [more than a billion popups shown](https://wisepops.com/blog/popup-stats) and reports that 4.82% of them worked.
+- OptiMonk says [its average is 11.09%](https://www.optimonk.com/popup-statistics).
+- Popupsmart studied [3,034 popups asking for an email address or phone number](https://popupsmart.com/blog/popup-use-cases), from January 2024 to September 2026. The one in the middle got an answer 0.83% of the time.
 
-**Show it once.** If somebody closed it on Monday, they haven't changed their mind by Tuesday.
+A lot of the gap comes from what counts as success. A click on a button is easier to get than an email address. These companies all sell popups as well, so it's safer to plan with the lowest figure.
 
-**Be extra careful on phones.** Google has said since 2017 that [pages where a popup covers the content right after someone arrives from search may not rank as highly](https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on). Boxes the law asks for, like cookie notices and age checks, are fine, and so are [banners that take up a small part of the screen](https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials). So on a phone, use a slim bar or a slide-in at the bottom, and save the big box for computers.
+For the shop with 8,000 visitors, 0.83% is about 66 new people a month, and 4.82% would be about 386.
 
-Here's the shop's popup with all of that in it:
+The Popupsmart study also shows where popups do best. On cart and checkout pages, 4.57% got an answer, compared with 1.07% on homepages and 0.23% on blog pages. Put yours where people are already making a decision.
+
+## How to make a popup people don't mind
+
+Whichever tool you choose, these habits make the biggest difference:
+
+1. **Wait a little.** Give people half a minute, or let them reach the middle of the page, so they know what you sell before you ask for anything.
+2. **Match the offer to the page.** On a wallpaper page, offer samples. On an article about hanging wallpaper, offer a guide to measuring a wall.
+3. **Ask for one thing.** An email address is usually enough. In the Popupsmart study, popups with three questions did clearly worse than those with one or two.
+4. **Keep the close button polite.** "No thanks" works. Avoid lines that make people feel silly for saying no.
+5. **Show it once.** Someone who closed it on Monday won't want it on Tuesday.
+6. **Be careful on phones.** Google says pages where a popup [covers the content right after someone arrives from search](https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on) may not rank as highly. [Small banners](https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials) are fine, and so are boxes the law requires, like cookie notices.
+
+Here's an example that follows those rules, for a shop that sends free wallpaper samples:
 
 :::form
 title: Would you like to feel it first?
@@ -280,34 +388,30 @@ Which room is it for? | *Hallway* / Bedroom / Somewhere else
 button: Send me samples
 :::
 
-## Which Popup Builder Should You Choose?
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with no card, and describe the popup you'd like on your busiest page.
 
-Look up two numbers before you decide: how many visitors you had last month, and how many pages they viewed. Your website's statistics have both.
-
-If you're on WordPress and you don't mind plain, install Popup Maker tonight. If you're not, start with Getsitecontrol's free plan, because it's the one you're least likely to outgrow. If you have a store with real orders, look at OptiMonk. And if you've had a popup for a year, and you've got 400 addresses that never received a single email, then you didn't have a popup problem. That's when we'd suggest ours.
-
-## FAQ
+## Popup builder FAQs
 
 ### What is the best free popup builder?
 
-Popup Maker if you use WordPress, because nothing is counted. On any other website, Getsitecontrol, with 10,000 views a month.
+Popup Maker if you use WordPress, since it has no limits on views. For any other website, Getsitecontrol's free plan shows your popups 10,000 times a month.
 
 ### Do popups hurt SEO?
 
-They can, on phones, if they cover the page as soon as someone arrives from Google. A small banner, a slide-in or a popup that waits is a much safer choice.
+They can on phones, if they cover the page as soon as someone arrives from Google. A small banner, a slide-in or a popup that waits is safer.
 
 ### What's the difference between a popup and a slide-in?
 
-A popup sits in the middle and you have to deal with it. A slide-in comes from the side and leaves the page readable. It gets fewer sign-ups, usually, and fewer sighs.
+A popup sits in the middle of the screen, and you have to respond to it. A slide-in appears at the side and lets you keep reading, so it's less annoying but also easier to ignore.
 
 ### Does Claritia have popups?
 
-Yes, on every plan, Free included. Any form can open as a popup, a slide-in, a corner button or a side tab. It doesn't have prize wheels or tests between two popups.
+Yes, on every plan, including Free. A form can open as a popup, a slide-in, a corner button or a side tab. It doesn't offer prize wheels or tests between two popups.
 
 ### Do I need permission to email someone who fills in a popup?
 
-The popup should say what they'll get. If it says "send me samples" and you'd like to send a newsletter too, add a line that says so, or a box they can tick. In the EU and the UK you'll usually need that yes before you send marketing.
+Tell people what they'll get before they sign up. If the popup offers samples and you'd like to send a newsletter too, say so or add a box they can tick. In the EU and the UK, you'll usually need that yes before you send marketing.
 
 ### Can I put a popup on Shopify, Wix or Squarespace?
 
-Yes. All of these except Popup Maker work by adding a line of code or an app, and those builders allow it, though on some you need a paid website plan to add code.
+Yes. All of these tools except Popup Maker work through a line of code or an app. Some website builders only let you add code on a paid plan, so check yours first.

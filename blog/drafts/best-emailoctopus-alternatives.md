@@ -6,19 +6,17 @@ kind: email
 date: 2027-06-02
 ---
 
-You took on the newsletter because nobody else put their hand up. You found EmailOctopus, it was free, it had about six buttons, and for two years it's been fine.
+EmailOctopus is easy to like. It's free for up to 2,500 subscribers, it has very few buttons, and it sends a newsletter without any trouble. Many clubs, charities and small shops use it for years without a second thought.
 
-The trouble is that people started reading it. Now someone wants it on Instagram too. Someone else thinks there should be a website. The treasurer asks how last spring's appeal did, and you go to look, and the report isn't there anymore.
+What usually changes is that people begin to ask for more. Someone wants the news on Instagram as well, someone else thinks there should be a website, and a new treasurer would like to see how last year's appeal did. EmailOctopus says on its own homepage that it does email marketing and "nothing else," so it isn't trying to answer all of those.
 
-EmailOctopus says on its own homepage that it does email marketing and "nothing else". That's a promise, and it keeps it. So this list is about the "else". Each of the seven tools here adds one thing to what you have, and we'll tell you what that costs and whether it's still something one person can run on a Tuesday evening. Prices were read on December 22, 2026 (ours on December 29). Claritia is our own product, and it's first for people whose newsletter has turned into five jobs.
-
-But look at this next bit before anything else, because you might only need to spend $20.
+This guide compares seven tools that each add something to a simple newsletter, with what that costs and whether one person can still run it in an evening. Before that, though, there's a quick check to see if you need to move at all. Several of the most common complaints go away with a $20 upgrade.
 
 ## Do You Need to Leave EmailOctopus?
 
-Find what people have been saying to you.
+Find the request that sounds familiar, and see what would solve it:
 
-| What someone said | What would fix it |
+| What someone asked for | What would fix it |
 |---|---|
 | "Can you send it while I'm away?" | EmailOctopus Pro |
 | "We need a second form for the summer fair." | EmailOctopus Pro |
@@ -26,31 +24,31 @@ Find what people have been saying to you.
 | "Could this go on Instagram too?" | [Claritia](#1-claritia) |
 | "We really should have a website." | [MailerLite](#2-mailerlite) or [Ghost](#6-ghost) |
 | "I wish it looked more like us." | [Flodesk](#3-flodesk) |
-| "Can new people get a welcome email? For free?" | [Sender](#4-sender) |
-| "I'd pay for this, you know." | [beehiiv](#5-beehiiv) |
+| "Can new people get longer welcome emails for free?" | [Sender](#4-sender) |
+| "I'd pay to read this." | [beehiiv](#5-beehiiv) |
 | "Can we only write to people who bought a ticket?" | [Mailchimp](#7-mailchimp) |
 
-The first three aren't really about EmailOctopus. They're about its free plan, which has one user, one form, one landing page, and forgets your reports after 30 days. [Pro](https://emailoctopus.com/pricing) removes all of that, and the logo too. It's $20 a month for 2,500 subscribers.
+The first three are limits of the free plan, which has one user, one form and one landing page, and only keeps reports for 30 days. [EmailOctopus Pro](https://emailoctopus.com/pricing) removes all of those and takes the logo off your emails. It costs $20 a month for 2,500 subscribers, which is less than any other paid plan in this guide at that size.
 
-If you're somewhere in those three rows, pay the $20 and go back to your letter. We mean it. Nearly everything below costs more.
+If that covers what you need, upgrade and stop here. The rest of this guide is for the other rows.
 
 ## What Is an EmailOctopus Alternative?
 
-It's any tool that can send your newsletter to the same people and do one more thing you need. The good ones for you have something in common: a person who isn't a marketer can use them without a course.
+It's any tool that can send your newsletter to the same people and also do something EmailOctopus can't. If you aren't a marketer, it should also be simple enough to use without training.
 
-What you'd be adding is usually one of these:
+Most people are looking for one of these:
 
-- Social posts and forms around the letter
+- Social posts and forms to go with the newsletter
 - A website that new readers can find
-- Nicer design
-- Emails that send themselves, like a welcome
-- A way to earn something from it
+- Better design
+- Longer automated series, such as a full welcome
+- A way to earn money from the newsletter
 
-One, not all five. The moment you go looking for a tool that does everything, you've stopped running a simple newsletter.
+Try to pick the one that matters most. The more of these you want from a single tool, the more you'll have to learn and the further you'll get from a simple newsletter.
 
 ## What Will It Cost You?
 
-More, in most cases. EmailOctopus Pro is cheap, and at every size here it beats the other paid plans we could price, with one tool almost catching it at 10,000.
+In most cases it'll cost more, because EmailOctopus Pro is unusually cheap. At each size below it beats the other paid plans, although Flodesk almost catches up at 10,000.
 
 | Tool, billed monthly | 2,500 people | 5,000 | 10,000 |
 |---|---|---|---|
@@ -58,251 +56,348 @@ More, in most cases. EmailOctopus Pro is cheap, and at every size here it beats 
 | [Claritia](/pricing), four letters a month | $59 | $74 | $104 |
 | [MailerLite Comfort](https://www.mailerlite.com/pricing) | $33 | $49 | $89 |
 | [Flodesk Email](https://flodesk.com/pricing) | $46 | $46 | $46 |
-| [Sender](https://www.sender.net/pricing/) | $0 | Not shown | Not shown |
+| [Sender](https://www.sender.net/pricing/) | $0 | $39 | $69 |
 | [beehiiv Lite](https://www.beehiiv.com/pricing) | $79, or free without the extras | $109 | $139 |
 | [Mailchimp Standard](https://mailchimp.com/pricing/marketing/) | $60 | $100 | $135 |
 
 Ghost isn't in the table because it only shows yearly prices, for 1,000 members.
 
-A nice way to read it: the difference between two rows is the price of the extra thing. MailerLite is $17.50 more than Pro at 5,000 people. Would you pay $17.50 a month for a website? If you haven't got one, that's cheap. If your nephew already made you one, it isn't.
+It helps to read the difference between two rows as the price of the extra feature. MailerLite costs $17.50 more than EmailOctopus Pro at 5,000 subscribers, and it comes with a website builder. If you don't have a website, that's good value. If you already have one you like, it probably isn't.
 
 ## The 7 Best EmailOctopus Alternatives in 2027
 
-We'll use a community garden as our example. It has 2,900 people on its list, one volunteer who does the newsletter, and a planting day coming up.
+| Tool | Best for | Still simple? | Starting price a month |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Newsletter, posts and forms together | Mostly, with more to it | $59, or a free plan |
+| [MailerLite](#2-mailerlite) | Adding a website | Yes | $12, or a free plan |
+| [Flodesk](#3-flodesk) | Better design | Yes | $46 |
+| [Sender](#4-sender) | More for free | Mostly | $9, or a free plan |
+| [beehiiv](#5-beehiiv) | Growing and earning from it | Writing is, the rest takes time | $59, or a free plan |
+| [Ghost](#6-ghost) | Keeping every issue online | Writing is, the website isn't | $15, billed yearly |
+| [Mailchimp](#7-mailchimp) | Connecting to other apps | Less than the others | $13, or a free plan |
+
+Prices were read on December 22, 2026, and Claritia's on December 29. They're the lowest paid price each company lists, for its smallest list or volume.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-**Best for:** the volunteer who also does the posts, the form and the reminder
+- **Best for:** the person who writes the newsletter and also gets asked to do the posts and the form
+- **Pricing:** Free plan; Growth $59/month with unlimited logins; Pro and Scale for bigger senders
+- **What stands out:** one sentence about your event is enough to start the letter, the posts and the sign-up form
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms, and it's our own product. The garden's newsletter goes out on Tuesday, and EmailOctopus does that perfectly well. Then somebody has to post about planting day, make a form for helpers and remind everyone on Friday. It's the same somebody.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. EmailOctopus sends a newsletter perfectly well, but an event needs more than that. If a community garden wants helpers for a planting day, someone has to write the email, post about it, make a form for volunteers and remind everybody two days before. It's usually the same person each time.
 
-She'd type "Get 30 helpers for planting day on April 24". Claritia writes the letter, the posts and the form [together](/platform/campaigns), so all of them agree on what time it starts. She reads them, fixes the bit about the wheelbarrows, and approves. Afterwards she can see which piece brought people in. If the second email got twenty and Facebook got two, that's worth knowing before next year.
+In Claritia you'd type "Get 30 helpers for planting day on April 24" and it [drafts all of it together](/platform/campaigns), so the date and the starting time match everywhere. You correct the details, approve the pieces you're happy with, and they go out on the days you've chosen. When someone fills in the form, they can get a confirmation automatically.
 
-If you send one letter a month and that's the lot, stay where you are. You'd be paying $59 for a drawer full of things you don't use.
+Afterwards you can see how many people signed up from each email and post. If the second email brought in most of your helpers and Facebook brought in two, you'll know where to spend your time next year.
 
-**Is it still simple?** There's more to it than EmailOctopus. Most of the time, though, you're asking for things in plain sentences and saying yes or no.
+There is more to learn than with EmailOctopus, though most of the time you're asking for things in plain sentences and approving the results.
 
-**Pros:**
-- Letter, posts and form from one sentence
-- Shows what each piece brought in
-- No limit on contacts, and everyone can have a login on a paid plan
+#### Claritia pros and cons
 
-**Cons:**
-- The Free plan stops at 500 emails a month, too few for a list this size
-- Posts to LinkedIn, Instagram, X and Facebook, and nowhere else
-- Too much for a single monthly letter
+Claritia is worth a look if your newsletter has turned into several jobs and you organize things people have to sign up for. Colleagues or volunteers can each have their own login on a paid plan.
 
-**Pricing:**
-- Free: $0, 500 emails
-- Growth: $59/month, 10,000 emails
-- Extra emails on Growth: $15 for 10,000, up to three times
+If you send one letter a month and that's all you need, don't switch. You'd go from $0 or $20 a month to $59 and use very little of it.
+
+**Where Claritia shines:**
+- **Events take less work**: You start with drafts of the invitation, the posts and the reminder, and only have to fix the details.
+- **You find out what worked**: Sign-ups are counted for each email and post, which EmailOctopus can't tell you about social media.
+- **Your list can be any size**: There's no limit on contacts, so past members and supporters can stay on file.
+
+**What could be improved:**
+- **It costs more**: At 2,500 people and four letters a month, it's $39 more than EmailOctopus Pro.
+- **The Free plan is much smaller**: It stops at 500 emails a month, and EmailOctopus gives you 10,000.
+- **Only four networks**: It posts to LinkedIn, Instagram, X and Facebook, so a youth club on TikTok would need something else.
+
+#### Claritia pricing
+
+The cost depends on how many emails leave your account each month:
+
+- **Free**: $0 for 500 emails, 1 person and 1 social account.
+- **Growth**: $59/month, or $47 if you pay yearly. 10,000 emails, and $15 for each extra 10,000, up to three times.
+- **Pro**: $199/month, or $159 if you pay yearly. 50,000 emails.
+- **Scale**: $499/month, or $399 if you pay yearly. 200,000 emails.
 
 ### 2. MailerLite
 
 [![MailerLite's homepage](/assets/blog/tools/mailerlite.webp)](https://www.mailerlite.com/)
 
-**Best for:** a newsletter that needs somewhere to live
+- **Best for:** newsletters that also need a small website
+- **Pricing:** Comfort from $12/month, or $33 at 2,500 subscribers; small free plan
+- **What stands out:** up to ten simple websites are included in Comfort
 
-[MailerLite](https://www.mailerlite.com/) is an email tool with a website builder inside. For a lot of people leaving EmailOctopus, this is the natural next step. It does the same job in much the same spirit and then hands you the things clubs and small shops ask for next.
+[MailerLite](https://www.mailerlite.com/) is an email tool with a website builder inside. For a lot of people it's the natural next step after EmailOctopus. It does the same job in a similar way, and then adds the things that clubs and small shops tend to ask for next.
 
-Usually that's a website. Someone hears about the garden from a neighbor and goes looking. With MailerLite you can put up a few pages in the same place as your list, so when they sign up they're on it, and nobody has to copy an address off a clipboard.
+The website is usually the first of those. When someone hears about your group from a neighbor, they'll go looking for you online. With MailerLite you can publish a few pages in the same place as your list, and when a visitor fills in the form, they're on it. Nobody has to type names from a clipboard.
 
-Count your helpers first. EmailOctopus Pro lets everyone in. MailerLite's Comfort plan has three logins, and committees are rarely three people.
+You also get more automation. The Comfort plan allows 50, which is enough for a welcome series, reminders and different follow-ups for different groups.
 
-**Is it still simple?** Yes, about as simple as it gets with a website attached.
+Check how many people need to log in before you decide. EmailOctopus Pro has unlimited users, while Comfort has three, and committees are often bigger than that.
 
-**Pros:**
-- Up to ten small websites on Comfort
-- People who unsubscribe don't count
-- 30% off for nonprofits
+#### MailerLite pros and cons
 
-**Cons:**
-- Three logins on Comfort
-- Twice the price of EmailOctopus Pro at 10,000 people
-- The free plan stops at 250
+Choose MailerLite if you want one tool for your newsletter and your website, and one to three people look after both. It's about as easy to use as EmailOctopus, even with the extra features.
 
-**Pricing (Comfort):**
-- 2,500 people: $33/month
-- 5,000 people: $49/month
-- 10,000 people: $89/month
+If you already have a website, there's less reason to pay the difference. At 10,000 subscribers MailerLite costs $89, twice as much as EmailOctopus Pro.
+
+**Where MailerLite shines:**
+- **A home for your newsletter**: You can show past issues, opening hours and a sign-up form on a page of your own.
+- **Clear rules on who counts**: Unsubscribed people aren't included, and EmailOctopus' pricing page doesn't say either way.
+- **30% off for nonprofits**: That brings 2,500 subscribers down to about $23 a month.
+
+**What could be improved:**
+- **Three logins on Comfort**: Larger groups would need Power, which is $49 at 2,500 subscribers.
+- **You'd lose a good free plan**: MailerLite's stops at 250 subscribers.
+- **The price climbs faster**: Each step up in list size costs more here than at EmailOctopus.
+
+#### MailerLite pricing
+
+Monthly prices for the sizes most small groups have:
+
+- **Free**: 250 subscribers, 1 website and 2 seats.
+- **Comfort**: $33/month for 2,500 subscribers, $49 for 5,000, $89 for 10,000.
+- **Power**: $49/month for 2,500 subscribers, $69 for 5,000, $129 for 10,000. Unlimited seats, emails and websites.
 
 ### 3. Flodesk
 
 [![Flodesk's homepage](/assets/blog/tools/flodesk.webp)](https://flodesk.com/)
 
-**Best for:** people who sell something beautiful
+- **Best for:** small businesses that sell something beautiful
+- **Pricing:** $46/month for email at any list size; $99 with checkout pages
+- **What stands out:** emails that look designed, without needing a designer
 
-[Flodesk](https://flodesk.com/) is an email tool for people who care how things look. A bowls club doesn't need it. A florist might. If you've spent three hours on an arrangement, it's a bit sad to announce it in an email that looks like a parking notice.
+[Flodesk](https://flodesk.com/) is an email tool for people who care about how their emails look. A bowls club probably doesn't need it. A florist might, because a plain email doesn't do much for a careful arrangement.
 
-The price is $46 a month whether you have 500 people or 50,000. That's a lot for a small list. At 10,000 it's within $2 of EmailOctopus, and after that it's cheaper, so a big list could get prettier and save money at once.
+It's also very simple, which makes it a good match for anyone who likes EmailOctopus. You choose a template or describe the email in a sentence, change the words and pictures, and send it. There are no limits on emails, and automations are included.
 
-**Is it still simple?** Very. You can describe the email in a sentence and start from what it makes.
+The price is $46 a month for any number of subscribers. That's a lot for a small list, more than twice EmailOctopus Pro at 2,500. At 10,000 the two are within $2 of each other, and beyond that Flodesk is cheaper, so a large list could look better and cost less.
 
-**Pros:**
-- Designer-made templates, with your own fonts
-- One price, however many people you have
-- Unlimited emails, with automations
+#### Flodesk pros and cons
 
-**Cons:**
-- One login on the Email plan
-- More than twice the price of Pro at 2,500 people
-- The free plan doesn't send email
+Flodesk makes sense for a one-person business with a good-looking product, or for anyone with more than 10,000 subscribers.
 
-**Pricing:**
-- Email: $46/month, or $38 billed yearly
-- Everything: $99/month, 3 logins and checkout pages
+If several people share the newsletter, it's a poor fit, because the Email plan has one login. MailerLite gives you three, and EmailOctopus Pro has no limit.
+
+**Where Flodesk shines:**
+- **Better design with the same effort**: You can use your own fonts and still finish an issue quickly.
+- **A bill that never changes**: Your list can grow for years without another upgrade.
+- **Easy to use**: There aren't many settings, so moving from EmailOctopus isn't a big adjustment.
+
+**What could be improved:**
+- **Expensive for small lists**: Under 2,500 people you'd go from paying nothing to paying $46.
+- **One login**: Sharing the job with a colleague takes the $99 plan.
+- **Its free plan can't send email**: You can only use it to collect subscribers.
+
+#### Flodesk pricing
+
+Both paid plans can be tried for 14 days without a card:
+
+- **Email**: $46/month, or $38 when billed yearly.
+- **Everything**: $99/month, or $79 when billed yearly. Three logins and tools for selling online.
 
 ### 4. Sender
 
 [![Sender's homepage](/assets/blog/tools/sender.webp)](https://www.sender.net/)
 
-**Best for:** staying free and getting a bit more
+- **Best for:** staying on a free plan and getting more from it
+- **Pricing:** Free plan for up to 2,500 people; paid plans from $9 and $15 a month
+- **What stands out:** 15,000 free emails a month and automations without a step limit
 
-[Sender](https://www.sender.net/) is an email and text marketing tool with a big free plan. It holds 2,500 people, the same as EmailOctopus. It sends 15,000 emails a month, where EmailOctopus sends 10,000. For a full list that's six letters a month and not four.
+[Sender](https://www.sender.net/) is an email and text marketing tool with a large free plan. It holds 2,500 people, the same as EmailOctopus, and sends 15,000 emails a month where EmailOctopus sends 10,000. For a full list that's six issues a month instead of four.
 
-The better part is the automation. A new supporter could get a welcome today, a story next week and an invitation the week after, and you'd have set it up once, on a rainy Sunday, for nothing.
+The automations are the better reason to move. You could welcome a new supporter today, tell them a story next week and invite them to something the week after. You set it up once and it costs nothing, however many steps it has.
 
-It won't fix everything. There's still a logo at the bottom and still only one login. If those are your complaints, you'd be moving house and taking the leak with you. And our garden, with its 2,900 people, is already too big for it.
+Some limits stay the same. Free emails still carry a logo, this time Sender's, and there's still only one login. If those are the things that bother you, moving won't help. The list limit is identical too, so once you pass 2,500 you'd need a paid plan at either company.
 
-**Is it still simple?** Mostly. It's made for online shops as well, so there are buttons you'll never press.
+#### Sender pros and cons
 
-**Pros:**
-- 15,000 free emails a month
-- Free automations with as many steps as you like
-- Ten landing pages and popups
+Sender is the best option here for a small group with no budget that wants to send more often or welcome people properly.
 
-**Cons:**
-- Sender's logo on free emails
-- One login for free
-- No prices on the page for bigger lists
+It's made with online shops in mind as well, so you'll see features you'd never use. If you like EmailOctopus because it's uncluttered, try it for an evening before you move everything.
 
-**Pricing (500 subscribers, full price):**
-- Free: up to 2,500 subscribers
-- Standard: $9/month
+**Where Sender shines:**
+- **50% more free emails**: That leaves room for a reminder or a thank-you as well as your regular letter.
+- **Ten landing pages and popups for free**: EmailOctopus gives you one page and one form.
+- **Support on the free plan**: You can get help by chat or email at any time.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with next month's letter, and see which posts it would put next to it.
+**What could be improved:**
+- **One free login**: Someone who covers for you would have to share your password.
+- **A logo on your emails**: It stays until you pay for Standard.
+- **No prices for larger lists on the page we read**: Ask before you move if you're close to 2,500.
+
+#### Sender pricing
+
+Paid prices are for 500 subscribers, before any discount:
+
+- **Free**: 2,500 subscribers, 15,000 emails a month and 10 landing pages.
+- **Standard**: $9/month. Removes the logo and adds A/B tests and 3 seats.
+- **Professional**: $15/month. More emails per subscriber and 10 seats.
+
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with next month's letter and see which posts it suggests to go with it.
 
 ### 5. beehiiv
 
 [![beehiiv's homepage](/assets/blog/tools/beehiiv.webp)](https://www.beehiiv.com/)
 
-**Best for:** letters that strangers have started forwarding
+- **Best for:** newsletters that people you've never met have started reading
+- **Pricing:** free up to 2,500 subscribers; Lite $79/month at that size
+- **What stands out:** tools for finding readers and earning from them
 
-[beehiiv](https://www.beehiiv.com/) is a newsletter platform made for growing one and earning from it. Sometimes the letter turns out to be better than the thing it was meant to promote. People you've never met sign up. Somebody quotes it back to you at a party.
+[beehiiv](https://www.beehiiv.com/) is a newsletter platform made for growing a newsletter and making money from it. Sometimes a letter becomes more popular than the thing it was supposed to promote. Strangers sign up, readers forward it, and somebody asks if they can support it.
 
-If that's happening, beehiiv is where to take it. Other newsletters can recommend yours. You can run ads or offer a paid version, and beehiiv doesn't take a cut of your subscriptions. You can start on the free plan with up to 2,500 people and send as often as you like.
+If that's happening to you, beehiiv has the right tools. Other newsletters can recommend yours, you can run ads, and you can offer a paid version without beehiiv taking a share. The free plan also lets you write to 2,500 people as often as you like, so you can move over without paying and see how it feels.
 
-If your letter is about a garden, a club or a shop, none of that will help you, and at 5,000 people you'd be paying $109 a month for it. We have a separate list of [beehiiv alternatives](/blog/best-beehiiv-alternatives) for that.
+The things that earn money begin on the Lite plan. At 5,000 subscribers that costs $109 a month, more than three times EmailOctopus Pro, so it needs to bring some of that back.
 
-**Is it still simple?** Writing and sending, yes. The growing and earning parts take some reading.
+Writing and sending an issue is simple enough. The growth features take some reading.
 
-**Pros:**
-- Readers who come from other newsletters
-- 0% taken from paid subscriptions
-- Unlimited sends, even for free
+#### beehiiv pros and cons
 
-**Cons:**
-- The most expensive row in our table
-- Paid subscriptions, ads and automations start on Lite
-- Not much here for a club or a shop
+beehiiv is a good move for a newsletter with its own audience, particularly if you'd like to charge for it or find sponsors.
 
-**Pricing (Lite):**
-- Free plan: up to 2,500 people
-- 5,000 people: $109/month
-- 10,000 people: $139/month
+If yours is about a garden, a club or a shop, those features won't help. This comparison of [beehiiv alternatives](/blog/best-beehiiv-alternatives) covers tools that suit a business newsletter better.
+
+**Where beehiiv shines:**
+- **New readers from other newsletters**: EmailOctopus leaves growing the list to you, and beehiiv gives you a network.
+- **No sending limit for free**: You aren't held to 10,000 emails a month.
+- **You keep the subscription money**: beehiiv takes 0%, although card fees still apply.
+
+**What could be improved:**
+- **The highest prices in this guide**: It costs more than Mailchimp at all three sizes in the table above.
+- **No automations on the free plan**: Even a welcome email needs an upgrade.
+- **Little use for a local group**: Ads and referrals don't do much for a list of members.
+
+#### beehiiv pricing
+
+You only need to pay if you want the extras or have more than 2,500 subscribers:
+
+- **Free**: unlimited sends, landing pages and 1 seat.
+- **Lite**: $79/month for 2,500 subscribers, $109 for 5,000, $139 for 10,000.
+- **Pro**: $149/month for 2,500 subscribers, $199 for 5,000, $239 for 10,000. Removes beehiiv's name from your emails.
 
 ### 6. Ghost
 
 [![Ghost's homepage](/assets/blog/tools/ghost.webp)](https://ghost.org/)
 
-**Best for:** writing you'd like people to find in three years
+- **Best for:** writing you want people to find long after you've sent it
+- **Pricing:** from $15/month for 1,000 members, billed yearly
+- **What stands out:** each issue becomes a permanent page on your own website
 
-[Ghost](https://ghost.org/) is open source software for a website, a newsletter and paid memberships. Emails have short lives. You spend a week on a piece about saving tomato seeds, it's read on Tuesday, and by Friday it's under forty other things.
+[Ghost](https://ghost.org/) is open source software for a website, a newsletter and paid memberships. An email is usually read on the day it arrives and then forgotten. If you've spent a week on a detailed guide to saving tomato seeds, that's a pity.
 
-With Ghost, every issue is also a page. People can find it, link to it and send it to their sister. If the writing is the point, that's a very good reason to switch. If the website is only there so people can sign up, MailerLite is less work.
+With Ghost, the same guide is also a page on your site. People can find it in a search, link to it and share it with a friend, and some of them will subscribe while they're there. Emails are unlimited on every plan, and Ghost doesn't take a share if you sell memberships.
 
-**Is it still simple?** The writing part is a pleasure. The website part needs somebody who enjoys setting up websites.
+The writing part is pleasant and uncomplicated. The website takes more work, because you'll need to choose a theme, organize the pages and look after it. Someone in your group should enjoy that kind of thing.
 
-**Pros:**
-- Every issue stays online
-- Unlimited emails on every plan
-- 0% taken from memberships
+#### Ghost pros and cons
 
-**Cons:**
-- More to set up than anything else here
-- Paid memberships start on Publisher
-- Not made for events or follow-ups
+If what you write is the reason people subscribe and you'd like to build up an archive, Ghost is the best choice on this list.
 
-**[Pricing](https://ghost.org/pricing/) (1,000 members, billed yearly):**
-- Starter: $15/month
-- Publisher: $29/month
+If you only want a website so that people can sign up, MailerLite is easier. Ghost isn't built for events or follow-up emails either, so Claritia would be a better match for those.
+
+**Where Ghost shines:**
+- **Your best issues keep working**: A useful article can bring in new readers for years.
+- **Unlimited emails**: You won't have an allowance to keep track of.
+- **You can offer memberships**: Supporters can pay you directly, with no platform fee from Publisher up.
+
+**What could be improved:**
+- **More setup than a newsletter tool**: Plan on a few evenings before you launch.
+- **Starter can't take payments**: Paid memberships need the $29 plan.
+- **One staff user on Starter**: A second person means upgrading to Publisher, which has three.
+
+#### Ghost pricing
+
+We only found [yearly billing](https://ghost.org/pricing/) on the page:
+
+- **Starter**: $15/month for 1,000 members and 1 newsletter.
+- **Publisher**: $29/month for 1,000 members and 3 newsletters.
+- **Business**: $199/month for 10,000 members and 10 newsletters.
 
 ### 7. Mailchimp
 
 [![Mailchimp's homepage](/assets/blog/tools/mailchimp.webp)](https://mailchimp.com/)
 
-**Best for:** writing to people because of something they did somewhere else
+- **Best for:** writing to people based on what they did in another app
+- **Pricing:** Standard $60/month for 2,500 contacts; Essentials $45
+- **What stands out:** connections to more than 300 other tools
 
-[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to more than 300 others. EmailOctopus knows who's on your list. It doesn't know who bought a ticket to the harvest supper. If your ticket system or shop is one of those 300, Mailchimp might, and then you can thank the people who came and nudge the ones who didn't.
+[Mailchimp](https://mailchimp.com/) is an email marketing tool that connects to a large number of other apps. EmailOctopus knows who's on your list, but it doesn't automatically know who bought a ticket to your harvest supper. If your ticket system or shop is one of the 300, Mailchimp can pick that up, and you can thank the people who came and invite the ones who didn't.
 
-So check that first. Open their list of integrations and look for the exact thing you use. If it isn't there, there's no reason to go.
+Check that before anything else. Look through its list of integrations for the exact app you use. If it isn't there, you'd lose the main reason to switch.
 
-It's three times the price of Pro, and people who unsubscribe stay on the bill until you archive them.
+Mailchimp is friendly, but there's a lot of it. You'll find reports, audiences, templates, automations and AI tools, and a small newsletter may only touch a few of them. It's also the tool here where you have to be most careful with your list, because people who unsubscribe still count toward your bill until you archive them.
 
-**Is it still simple?** It's friendly, and there's an awful lot of it.
+#### Mailchimp pros and cons
 
-**Pros:**
-- More than 300 integrations
-- Emails based on what people bought, if your shop connects
-- Five logins on Standard
+Mailchimp is worth its price if a connection to your shop or booking system would save you real work each month.
 
-**Cons:**
-- More menus than a small newsletter needs
-- Unsubscribed people count until you archive them
-- The free plan stops at 250 people
+If you don't need that connection, you'd pay three times as much as EmailOctopus Pro for a more complicated tool. MailerLite would be the better upgrade.
 
-**Pricing (Standard):**
-- 2,500 contacts: $60/month
-- 5,000 contacts: $100/month
+**Where Mailchimp shines:**
+- **It works with other software**: New customers can arrive on your list without anyone copying their details.
+- **More precise emails**: You can write to buyers and non-buyers separately once your shop is connected.
+- **Five seats on Standard**: That's enough for most small teams, although EmailOctopus Pro doesn't limit users at all.
+
+**What could be improved:**
+- **Harder to learn**: It has more menus than anything else on this list.
+- **You pay for people who left**: Archiving them is a job you'll have to remember.
+- **The free plan is very small**: It covers 250 contacts and 500 emails a month, a fraction of what you have now.
+
+#### Mailchimp pricing
+
+Mailchimp charges for contacts, and each plan allows a certain number of emails per contact:
+
+- **Essentials**: $45/month for 2,500 contacts, $75 for 5,000, $110 for 10,000.
+- **Standard**: $60/month for 2,500 contacts, $100 for 5,000, $135 for 10,000.
+- **Premium**: $350/month for up to 10,000 contacts.
+
+## Which EmailOctopus Alternative Should You Choose?
+
+If the limits of the free plan are your only problem, choose EmailOctopus Pro. Otherwise:
+
+- You also have to make the posts, the form and the reminder: **Claritia**
+- You need a website: **MailerLite**
+- You want your emails to look better: **Flodesk**
+- You want more without paying: **Sender**
+- You want to grow the newsletter and earn from it: **beehiiv**
+- You want your writing to stay online: **Ghost**
+- You want to use data from your shop or ticket system: **Mailchimp**
+
+And if people read your letter and nobody has asked for anything else, there's no need to change. Spend the time on the next issue, and if you're short of a subject, try one of these [newsletter ideas](/blog/newsletter-ideas).
 
 ## How to Move Your Newsletter
 
-It's an evening's work for a small list.
+A small list can be moved in an evening:
 
-1. **Download everyone,** and separately, everyone who unsubscribed. Put the second list into the new tool first. Those people asked you to stop, and they'll remember.
-2. **Save the reports you care about.** On the free plan they vanish after 30 days anyway.
-3. **Change the sign-up form** on your website, and the link in your email signature, and the QR code on the noticeboard. It's always the noticeboard.
+1. **Download everyone,** along with a separate file of the people who unsubscribed. Import that second file first, marked as unsubscribed, so they don't hear from you by mistake.
+2. **Save the reports you care about.** On the free plan they disappear after 30 days.
+3. **Change the sign-up form** on your website, the link in your email signature and any QR codes you've printed.
 4. **Send one issue to yourself and two friends.** Ask one of them to open it on an old phone.
-5. **Tell your readers.** One line is enough: "This looks a little different because we've moved."
+5. **Tell your readers.** One line is enough to explain that the letter looks a little different because you've changed tools.
 
-Then write down where everything is: the login, the photos, who checks the dates. Newsletters like yours usually live in one person's head, and one day that person will want a holiday.
+While you're at it, write down where everything is, including the login, the photos and who checks the dates. If only one person knows how the newsletter works, it stops when they go on holiday.
 
-## Conclusion
-
-If the free plan is what's pinching, get Pro. For a website, MailerLite. For looks, Flodesk. For free automations, Sender. For a letter that's becoming a thing of its own, beehiiv or Ghost. And if you're the one doing the letter and the posts and the form and the reminder, try Claritia on your next event and see if you get your Tuesday back.
-
-If people read your letter and nobody's asked for anything else, you don't need any of us. Go and write the next one. If you're stuck for a subject, here are some [newsletter ideas](/blog/newsletter-ideas).
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and use it to plan your next event.
 
 ## FAQ
 
 ### Is there a cheaper alternative to EmailOctopus?
 
-Not by much. Zoho Campaigns is $17 a month for 2,500 contacts, against $20. At 5,000 they're about the same, and there's more to learn, as we explain in [Zoho Campaigns alternatives](/blog/best-zoho-campaigns-alternatives). If you have fewer than 2,500 people, EmailOctopus and Sender are both free.
+Only by a little. Zoho Campaigns costs $17 a month for 2,500 contacts, compared with $20, and about the same at 5,000. It takes longer to learn, as this guide to [Zoho Campaigns alternatives](/blog/best-zoho-campaigns-alternatives) explains. With fewer than 2,500 people, EmailOctopus and Sender are both free.
 
 ### Does EmailOctopus have automations?
 
-It lists them. We couldn't tell from the page which plan they're on, so check before you count on it.
+Yes. Its [help pages](https://help.emailoctopus.com/article/155-do-you-offer-a-trial) list three on the free plan, with up to five steps each. If you need longer ones without paying, look at Sender.
 
 ### Is Substack a good EmailOctopus alternative?
 
-For personal writing, yes, and it's free. If you charge readers, [it keeps 10%](https://substack.com/going-paid), plus card fees. A club or a shop will be happier with something above.
+It's a good one for personal writing, and it's free to start. If you charge readers, [Substack keeps 10%](https://substack.com/going-paid), and card fees come on top. A club or a shop would be better off with one of the seven tools above.
 
 ### Which newsletter tool is best for a small charity?
 
-EmailOctopus or MailerLite. Both are easy, and both have a nonprofit discount: 20% for life at EmailOctopus and 30% at MailerLite. With EmailOctopus, 5,000 people would cost you about $25 a month.
+EmailOctopus or MailerLite. Both are easy to use and have a nonprofit discount, 20% for life at EmailOctopus and 30% at MailerLite. With EmailOctopus, 5,000 subscribers would cost about $25 a month.
 
 ### Will I lose subscribers if I switch?
 
-You bring them with you as a file, so no. A few may unsubscribe when they notice something's changed. They were probably on their way out.
+The move itself won't lose anyone, since you bring your list with you as a file. A few people may unsubscribe when they notice a change, and those were probably no longer reading.
