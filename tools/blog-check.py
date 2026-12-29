@@ -8,6 +8,8 @@ import pathlib
 import re
 import sys
 
+import blog
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIRS = [ROOT / "blog" / "posts", ROOT / "blog" / "drafts"]
 GONE = r"\b(TikTok|YouTube|Pinterest) post\w* (?:in|from|with) Claritia|Claritia(?:'s)? (?:Starter|Business)\b"
@@ -57,6 +59,7 @@ def check(slug):
     if meta.get("kind") in ("price", "versus", "switch") and not meta.get("logos"): say("this cover needs logos:")
     for l in filter(None, (x.strip() for x in meta.get("logos", "").split(","))):
         if not l.startswith("letter:") and not (ROOT / l.lstrip("/")).exists(): say("no logo at", l)
+    if not blog.cover_fresh(blog.read(path)): say(f"its cover is old, and the server can't draw: run python3 tools/blog.py --drafts {slug}, then commit blog/{slug}/")
     mine = sentences(body)
     for other, (_, _, b2) in ALL.items():
         if other == slug: continue

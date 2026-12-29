@@ -257,14 +257,25 @@ def read(path: pathlib.Path) -> dict:
 
 # Covers ----------------------------------------------------------------------------------------------------------
 
+def cover_lines(p: dict) -> tuple:
+    """What the cover says, and a short key that changes when any of it does."""
+    data = {k: p[k] for k in ("title", "category", "kind", "logo", "name", "logos") if p.get(k)}
+    return data, hashlib.sha1((json.dumps(data, sort_keys=True) + (ROOT / "tools" / "blog-cover.html").read_text()).encode()).hexdigest()[:10]
+
+
+def cover_fresh(p: dict) -> bool:
+    """The server that publishes has no browser to draw with, so a cover has to be drawn and committed before it gets there."""
+    stamp = ROOT / "blog" / p["slug"] / ".cover"
+    return stamp.exists() and stamp.with_name("cover.png").exists() and stamp.read_text() == cover_lines(p)[1]
+
+
 def cover(p: dict) -> str:
     """Draws the post's cover when its lines changed; answers its address."""
-    data = {k: p[k] for k in ("title", "category", "kind", "logo", "name", "logos") if p.get(k)}
-    key = hashlib.sha1((json.dumps(data, sort_keys=True) + (ROOT / "tools" / "blog-cover.html").read_text()).encode()).hexdigest()[:10]
+    data, key = cover_lines(p)
     folder = ROOT / "blog" / p["slug"]
     folder.mkdir(parents=True, exist_ok=True)
     png, stamp = folder / "cover.png", folder / ".cover"
-    if not png.exists() or not stamp.exists() or stamp.read_text() != key:
+    if not cover_fresh(p):
         subprocess.run(["node", str(ROOT / "tools" / "blog-cover.mjs"), json.dumps(data), str(png)], check=True)
         stamp.write_text(key)
     return f"/blog/{p['slug']}/cover.png?v={key}"
