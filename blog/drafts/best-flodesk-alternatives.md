@@ -70,7 +70,7 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 
 [Claritia](/) is an AI marketing platform that covers email, social media and forms. You give it your website address, and its AI agent, Tia, picks up your colors, fonts and tone of voice. When you ask for an email, the first draft already looks like your brand, and you edit it from there.
 
-It goes further than Flodesk once there's an occasion to promote. Suppose you make presentation software and the beta of a new template editor opens in September. Claritia can turn that into an announcement email, an Instagram post, a sign-up page for testers and a reminder two days before the date. They all appear on one calendar, two people can work on them at the same time, and nothing goes out before someone approves it.
+It goes further than Flodesk once there's an occasion to promote. Suppose you make presentation software and the beta of a new template editor opens in September. Claritia can turn that into an announcement email, an Instagram post, a sign-up page for testers and a reminder two days before the date. They all appear on one calendar, and two people can work on them at the same time.
 
 ![Claritia drafting a feature email with a screenshot, a heading and a button in a software company's style](/assets/blog/ui/ui-email-write.webp)
 

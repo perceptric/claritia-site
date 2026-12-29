@@ -227,7 +227,7 @@ CAMP_BODY = table(["Piece", "Channel", "Goes out", ""], [
     [f'{lg("linkedin")}3 findings that surprised us', "LinkedIn", "Jan 12", tag("Ready", "p")],
     [f'{XL}Where budgets are going', "X", "Jan 12", tag("Ready", "p")],
     [f'{IG}What top teams do', "Instagram", "Jan 13", tag("Ready", "p")],
-]) + f'<p class="sp-acts"><span class="sp-act sp-act--on">Approve all 5</span><span class="sp-act">Open the campaign</span></p>'
+]) + f'<p class="sp-acts"><span class="sp-act sp-act--on">Schedule all 5</span><span class="sp-act">Open the campaign</span></p>'
 
 def node(ic: str, kind: str, line: str, hue: str, cls: str = "") -> str:
     """A step in the workflow editor, as the app draws it: a round icon, what it does, then its detail."""
@@ -246,7 +246,7 @@ MAIL_BODY = f"""<div class="sp-flow">
 <div><em class="sp-fb__l">No</em>{node("mail", "Send email", "&ldquo;Your report is waiting&rdquo;", "sage")}</div>
 </div>
 </div>
-<p class="sp-acts"><span class="sp-act sp-act--on">Approve and start</span><span class="sp-act">Edit a step</span></p>"""
+<p class="sp-acts"><span class="sp-act sp-act--on">Publish</span><span class="sp-act">Edit a step</span></p>"""
 
 
 # The picture on each post in the tour's week, in the colors of the home page demo (sample-demo.css)
@@ -457,7 +457,7 @@ def about() -> str:
     in step with the "Google user data" table in tools/legal.py."""
     rows = [
         ("Who it's for", "Marketing teams and small businesses that send emails, post on social media and collect leads with forms."),
-        ("What you do in it", "Build forms, write and send emails, plan social posts, set up follow-up workflows and see the results. Tia, our AI assistant, writes the drafts and your team approves them."),
+        ("What you do in it", "Build forms, write and send emails, plan social posts, set up follow-up workflows and see the results. Tia, our AI assistant, writes the drafts and your team edits them."),
         ("How it uses Google", "You can sign in with Google. If you choose to, you can also send email from your Gmail address, save form answers to Google Sheets, Docs or Drive, import a Google Form, and see Google Ads results next to your leads. Claritia uses your Google data only for the features you turn on, and never to train AI."),
         ("What Tia makes", "Words and page layouts for your marketing. Claritia doesn't make AI photos or videos of people, and sexual or intimate images are not allowed on it."),
     ]

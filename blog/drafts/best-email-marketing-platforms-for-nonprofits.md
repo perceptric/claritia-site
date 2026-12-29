@@ -58,13 +58,13 @@ The table also shows why the discount alone doesn't tell you much. GetResponse t
 
 - **Best for:** groups that run events with a lot of volunteers
 - **Pricing:** Free plan for one person; $59/month for 10,000 emails and the whole team
-- **What stands out:** every volunteer can have a login, and an owner approves what goes out
+- **What stands out:** every volunteer can have a login at no extra cost
 
 [Claritia](/solutions/nonprofits) is an AI marketing platform for email, social posts and forms. It's most useful when you're organizing something, because an event usually needs all three at once.
 
 Say you type "river clean-up on Saturday, June 12, we need 40 people and somebody with a van." Claritia drafts a sign-up form, an invitation, a reminder, a few social posts and a thank-you email, and puts them on one calendar. You then edit the drafts and change the dates. Jobs that don't happen on a computer, such as borrowing gloves, can go on the same task list with a volunteer's name next to them.
 
-The way it handles teams is a good match for volunteer groups. Everyone gets their own login on any paid plan, and nothing is sent until an owner approves it. A new volunteer can write their first email without any risk that all 5,000 supporters receive a half-finished draft.
+The way it handles teams is a good match for volunteer groups. Everyone gets their own login on any paid plan. A new volunteer can write their first email without any risk that all 5,000 supporters receive a half-finished draft.
 
 Forms can also take donations through your own Stripe account from the Growth plan. Claritia doesn't store a giving history the way a donor database would, however, so you'd still keep those records somewhere else.
 
@@ -77,7 +77,6 @@ A group that sends one newsletter a month doesn't need all this. EmailOctopus do
 **Where Claritia shines:**
 - **Logins don't cost extra**: Paid plans include unlimited teammates, so adding a tenth volunteer doesn't change the bill. On Mailchimp, the sixth person already means moving to Premium.
 - **An event is planned as a whole**: The invitation, the reminder and the posts all point to the same sign-up form, and you can see on the calendar when each one goes out.
-- **New volunteers can help safely**: The approval step means people can write and edit without being able to email your whole list by accident.
 
 **What could be improved:**
 - **There's no published nonprofit discount**: You can write and ask, but don't put one in your budget until you have an answer.

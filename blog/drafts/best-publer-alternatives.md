@@ -62,7 +62,7 @@ The Planable and Metricool figures assume that all your accounts belong to one b
 
 [Claritia](/) is an AI marketing platform, so it covers more kinds of marketing than Publer and fewer social networks. You describe what you're promoting and what you'd like to happen, and it drafts [a campaign](/platform/campaigns) with social posts, emails and a form on its own landing page. Everything appears on one calendar for you to edit.
 
-Suppose you sell a password manager for teams and you're planning a live demo of its new admin settings. With Publer, you'd schedule the posts and then open an email tool to write to the people on your trial list, and a form tool to take sign-ups. In Claritia those three pieces are drafted from the same description, and none of them goes out until you approve it.
+Suppose you sell a password manager for teams and you're planning a live demo of its new admin settings. With Publer, you'd schedule the posts and then open an email tool to write to the people on your trial list, and a form tool to take sign-ups. In Claritia those three pieces are drafted from the same description.
 
 The differences on the social side are large, though. Claritia posts to LinkedIn, Instagram, X and Facebook, compared with Publer's 13 networks. There's no option to recycle old posts, and its inbox collects comments but not private messages.
 

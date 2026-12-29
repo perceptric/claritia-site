@@ -135,7 +135,7 @@ The last step leads back to the first. The people who clicked are the ones worth
 
 Both tools send the emails you give them. In a small team, the harder part comes before that. Someone has to think of the campaign, write the emails, make the Facebook post about the finished roof, and remember the dates. At the solar installer, all six people have other jobs, so this is the work that gets postponed.
 
-[Claritia](/) is our own product, and it's made for that part. The team could ask for "a June push for free roof checks", and it would draft the emails, the posts and the request form as one campaign. They'd change what they like and approve the rest, and nothing goes out before that. New form answers can go straight into [Zoho CRM](/integrations/zoho-crm) as leads, without creating duplicates.
+[Claritia](/) is our own product, and it's made for that part. The team could ask for "a June push for free roof checks", and it would draft the emails, the posts and the request form as one campaign. They'd change what they like. New form answers can go straight into [Zoho CRM](/integrations/zoho-crm) as leads, without creating duplicates.
 
 ![A month of social posts on a calendar in Claritia](/assets/blog/ui/ui-social-calendar.webp)
 

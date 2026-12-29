@@ -96,7 +96,7 @@ Moosend is $48 and $160. The table uses the first paid plan of each tool, or Sta
 
 [Claritia](/platform/campaigns) is an AI marketing platform that plans and drafts whole campaigns. Moosend does a good job of sending an email once you've written it. Claritia helps with the part before that. If a time tracking app has a new calendar integration coming out on the 14th, its marketer can type that in and get an announcement email, a few social posts and a form for early access, all on a calendar.
 
-They'd read through it, correct anything that's wrong, such as which plans include the integration, and approve it. Until then nothing is sent or posted. The AI agent, Tia, takes colors, fonts and tone from your website, so the drafts look like they belong to your company.
+They'd read through it and correct anything that's wrong, such as which plans include the integration. The AI agent, Tia, takes colors, fonts and tone from your website, so the drafts look like they belong to your company.
 
 There's one thing to check carefully before you move. Claritia doesn't track which pages or products people look at on your website, so automations that start from a product view won't come across. If you have a Shopify store, it can follow up on a new order or on a checkout that's been left for an hour.
 

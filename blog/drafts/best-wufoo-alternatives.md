@@ -93,7 +93,7 @@ Prices are from each company's pricing page, read on December 22, 2026, and on D
 
 If you'd like a different look, there are 108 styles to choose from, and one of the layouts shows one question at a time. You can also move and edit every question by hand.
 
-It handles more of the conversation than Wufoo does. When someone asks for a demo, they can get a welcome email immediately, a short guide to the product two days later, and a customer story after that. You read and approve those emails once, and then each new person gets them automatically.
+It handles more of the conversation than Wufoo does. When someone asks for a demo, they can get a welcome email immediately, a short guide to the product two days later, and a customer story after that. You read and edit those emails once, and then each new person gets them automatically.
 
 There's no import from Wufoo. You describe what the old form asks and Claritia drafts a new one, which is a good moment to leave some questions out.
 

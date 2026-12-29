@@ -260,7 +260,7 @@ Nine out of ten are invitations. The ones that decide how Saturday goes, for peo
 
 ## Planning the Emails in Claritia
 
-[Claritia](/solutions/webinar) can plan and write this whole series. You type a sentence, such as "API conference, September 18, 120 places at $55, tell past guests first," and it drafts the emails, the posts and the sign-up form, and puts a date on each. You read them, change them and approve them. Nothing goes out until an owner has said yes.
+[Claritia](/solutions/webinar) can plan and write this whole series. You type a sentence, such as "API conference, September 18, 120 places at $55, tell past guests first," and it drafts the emails, the posts and the sign-up form, and puts a date on each. You read them and change them.
 
 The plan below covers one week. An event with six weeks to fill looks the same, only longer:
 

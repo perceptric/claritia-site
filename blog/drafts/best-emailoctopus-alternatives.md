@@ -88,11 +88,11 @@ Prices were read on December 22, 2026, and Claritia's on December 29. They're th
 
 [Claritia](/) is an AI marketing platform for email, social posts and forms. EmailOctopus sends a newsletter perfectly well, but a launch needs more than that. If the makers of a note-taking app want testers for a new browser extension, someone has to write the email, post about it, make a form for applying and remind everybody two days before it closes. It's usually the same person each time.
 
-In Claritia you'd type "Get 30 testers for the extension beta that opens on April 24" and it [drafts all of it together](/platform/campaigns), so the date and the details match everywhere. You correct the details, approve the pieces you're happy with, and they go out on the days you've chosen. When someone fills in the form, they can get a confirmation automatically.
+In Claritia you'd type "Get 30 testers for the extension beta that opens on April 24" and it [drafts all of it together](/platform/campaigns), so the date and the details match everywhere. You correct the details, and they go out on the days you've chosen. When someone fills in the form, they can get a confirmation automatically.
 
 Afterwards you can see how many people signed up from each email and post. If the second email brought in most of your testers and Facebook brought in two, you'll know where to spend your time on the next launch.
 
-There is more to learn than with EmailOctopus, though most of the time you're asking for things in plain sentences and approving the results.
+There is more to learn than with EmailOctopus, though most of the time you're asking for things in plain sentences.
 
 #### Claritia pros and cons
 

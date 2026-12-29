@@ -197,7 +197,7 @@ A week after the launch, you might want to run a live session that shows users h
 
 > In Claritia, make a sign-up form for our live session on removing backgrounds. Ask for name, email and what kind of photos they edit. Then draft an email to our users with a link to it.
 
-The chat already knows about the launch. The form gets a link you can share, so read the questions before you do. The email waits until an owner of the workspace approves it.
+The chat already knows about the launch. The form gets a link you can share, so read the questions before you do.
 
 Two honest limits. You can't reach Claritia's own posts and campaigns from a chat yet, so Metricool does the posting here. And after the 14-day trial, Claritia is free only up to 500 emails and 100 form answers a month. The next plan is $59. If you never send email, you don't need it. Metricool on its own is plenty.
 

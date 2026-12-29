@@ -65,7 +65,7 @@ We read the prices between December 22 and 29, 2026.
 
 [Claritia](/platform/forms) is an AI marketing platform for campaigns, email, social posts, and forms with landing pages. For a page, you describe the offer in a sentence, something like "a page for our two-hour API workshop, 14 places, $55, bring a laptop." Claritia writes the page with the form already on it, and you edit the parts you'd say differently.
 
-Where it differs from the other builders here is the work around the page. The same goal can produce an email to past customers, a few social posts and a reminder, all placed on one calendar. When someone signs up, a workflow can send them a reply straight away and another message a few days later. All of it waits as drafts until you approve it.
+Where it differs from the other builders here is the work around the page. The same goal can produce an email to past customers, a few social posts and a reminder, all placed on one calendar. When someone signs up, a workflow can send them a reply straight away and another message a few days later.
 
 Forms are a strong point too. You get logic, calculations and file uploads on every plan, along with 1,000 templates to start from, so a form can ask a different second question depending on the first answer. Payments and CRM sync start on the Growth plan.
 

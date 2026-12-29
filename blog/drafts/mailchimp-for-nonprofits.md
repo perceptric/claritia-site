@@ -199,7 +199,7 @@ We've compared more of them in our [Mailchimp alternatives](/blog/best-mailchimp
 
 If you just send a newsletter, [Claritia](/solutions/nonprofits) isn't the one to get. Five rows in that table do it for less, Mailchimp Essentials included.
 
-It makes more sense when one or two people are doing everything. A winter appeal is an email to past donors, a different one to volunteers, some posts and a page with a form. Usually that's three tools and a lot of copying, and one of them ends up with last year's target in it. In Claritia you'd write "Our winter laptop appeal starts November 20, we need $8,000," and it drafts all of those pieces with dates. You change what you don't like, and nothing is sent or posted until you approve it.
+It makes more sense when one or two people are doing everything. A winter appeal is an email to past donors, a different one to volunteers, some posts and a page with a form. Usually that's three tools and a lot of copying, and one of them ends up with last year's target in it. In Claritia you'd write "Our winter laptop appeal starts November 20, we need $8,000," and it drafts all of those pieces with dates. You change what you don't like.
 
 ![A campaign in Claritia with emails, posts and a form across five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 

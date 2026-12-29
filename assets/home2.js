@@ -278,7 +278,7 @@
   var Q=[
     {q:"Who booked a meeting this week?",tools:[["list_bookings","This week · 14 found"]],a:"14 people booked this week. Maya Ortiz has 6, Lena Koch has 5 and Sam Brooks has 3. Most came from <b>Book a demo</b>, and 4 are teams of 51 or more."},
     {q:"Make a roof quote form that books a site visit with the closest crew lead.",tools:[["create_form","Roof quote · 6 questions"],["add_routing","ZIP code → closest crew lead"],["link_meeting","Site visit · 45 min"]],a:'Done. Your form is live at <span class="u">ridgeline.com/quote</span>. Each lead goes to the closest crew lead and books a visit before they leave.'},
-    {q:"Draft follow-ups for leads who haven't booked yet.",tools:[["list_leads","No booking · 9 leads"],["draft_emails","9 drafts in your voice"]],a:"I wrote 9 follow-ups from each lead's answers. They're waiting for your approval in <b>Emails → Drafts</b>. Want me to start with the 3 biggest teams?"}
+    {q:"Draft follow-ups for leads who haven't booked yet.",tools:[["list_leads","No booking · 9 leads"],["draft_emails","9 drafts in your voice"]],a:"I wrote 9 follow-ups from each lead's answers. They're in <b>Emails → Drafts</b>. Want me to start with the 3 biggest teams?"}
   ];
   var TABS=[].slice.call(document.querySelectorAll(".ctabs [role=tab]"));
   var ICON={"Claude":'<span class="lg-claude"></span>',"ChatGPT":'<span class="lg-gpt"></span>',"Claude Code":'<span class="lg-claude sq"></span>',"Cursor":'<span class="lg-cursor"></span>',"Any MCP client":'<svg class="i s14"><use href="#nh-plug"/></svg>',"Try it":'<svg class="i s14 sp"><use href="#nh-spark"/></svg>'};

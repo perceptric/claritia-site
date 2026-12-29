@@ -74,7 +74,7 @@ Card fees come on top, except with Humanitix, which includes them, and Eventbrit
 - **Pricing:** free for up to 100 sign-ups a month; card payments from $59/month
 - **What stands out:** the invitation, reminders and posts are created along with the form
 
-[Claritia](/platform/forms) is an AI marketing platform. You type something like "API workshop, Thursday October 14, 80 places, $45 with lunch, beginners welcome," and it drafts a registration form with a page around it, an invitation email, a reminder for the week before, and posts for LinkedIn and X. You edit the drafts and approve the ones you want to use.
+[Claritia](/platform/forms) is an AI marketing platform. You type something like "API workshop, Thursday October 14, 80 places, $45 with lunch, beginners welcome," and it drafts a registration form with a page around it, an invitation email, a reminder for the week before, and posts for LinkedIn and X. You edit the drafts in the same place.
 
 The form can change with the answers. It might ask about lunch, then ask for details only if someone mentions an allergy. People can pay in the same form through Stripe, PayPal or Square, and Claritia doesn't take a percentage of the ticket price.
 

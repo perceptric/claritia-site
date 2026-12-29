@@ -170,7 +170,7 @@ An inbox helps you when people are already writing to you. By late August, the c
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is our own product, and it's made for that part of the work. You ask for a "last warm weekends" campaign. It drafts the posts, the email and the page, and places them on a calendar for the owner to approve. As comments come in under the posts, they're collected in one list, and you can answer from there:
+[Claritia](/) is our own product, and it's made for that part of the work. You ask for a "last warm weekends" campaign. It drafts the posts, the email and the page, and places them on a calendar. As comments come in under the posts, they're collected in one list, and you can answer from there:
 
 ![Four people's comments listed in Claritia, with a friendly reply to the first one](/assets/blog/ui/ui-social-inbox.webp)
 

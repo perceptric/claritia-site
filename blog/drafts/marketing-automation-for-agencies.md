@@ -195,7 +195,7 @@ You can also have the client pay for the software and charge them $160. You earn
 
 ## Which Tool to Build It In
 
-First decide what you're selling. Some agencies want to give clients a login to "our platform," with their own logo on it. Others do the work and only need the client to say yes to it. [HighLevel](https://www.gohighlevel.com/pricing) is made for the first kind. [Claritia](/solutions/agencies) is for the second.
+First decide what you're selling. Some agencies want to give clients a login to "our platform," with their own logo on it. Others do the work for the client. [HighLevel](https://www.gohighlevel.com/pricing) is made for the first kind. [Claritia](/solutions/agencies) is for the second.
 
 HighLevel's prices were read on December 22, 2026, and Claritia's on December 29. Both are billed monthly.
 
@@ -217,11 +217,11 @@ Go with HighLevel if your clients need a pipeline and appointments, or if sellin
 
 ## Setting Up a Client in Claritia
 
-Each client gets a [Claritia](/) workspace, with its own brand, voice and lists. It reads their website first, for the colors and the tone, so the first drafts already sound a bit like them. Then you paste in a workflow from your master copy with the brackets filled in, and it builds the steps and writes the emails. Invite the client (teammates are free on paid plans), agree on who owns the workspace, and nothing goes out until that person approves it.
+Each client gets a [Claritia](/) workspace, with its own brand, voice and lists. It reads their website first, for the colors and the tone, so the first drafts already sound a bit like them. Then you paste in a workflow from your master copy with the brackets filled in, and it builds the steps and writes the emails. Invite the client (teammates are free on paid plans) and agree on who owns the workspace.
 
-This one waits two days, then goes one of two ways depending on whether the first email was opened. The label shows it's still waiting for a yes:
+This one waits two days, then goes one of two ways depending on whether the first email was opened.
 
-![A follow-up workflow in Claritia with a 2-day wait, a branch based on whether the first email was opened, and a label that shows it's waiting for approval](/assets/blog/ui/ui-app-email.webp)
+![A follow-up workflow in Claritia with a 2-day wait and a branch based on whether the first email was opened](/assets/blog/ui/ui-app-email.webp)
 
 A few things to know before you promise it to anyone. Claritia doesn't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on the pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $199 a month. Campaigns do on every plan.
 

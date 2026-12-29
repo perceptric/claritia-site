@@ -153,11 +153,11 @@ For the plans in full, see our guides to [Klaviyo's pricing](/blog/klaviyo-prici
 
 Both tools assume that someone has time to run them. In many small shops nobody does. The same person packs the orders, answers the messages and tries to post on Instagram before lunch, and the emails wait until there's a quiet day.
 
-[Claritia](/solutions/ecommerce), our own product, is made for that situation. It writes the first version, and you review it. You could connect Shopify and ask for a warm welcome for first-time customers. Claritia then prepares a short series of emails in your shop's style, and you change what you don't like and approve the rest. After that, the series starts by itself when a new customer orders:
+[Claritia](/solutions/ecommerce), our own product, is made for that situation. It writes the first version, and you review it. You could connect Shopify and ask for a warm welcome for first-time customers. Claritia then prepares a short series of emails in your shop's style, and you change what you don't like. After that, the series starts by itself when a new customer orders:
 
 ![A welcome series in Claritia that starts with a new customer](/assets/blog/ui/ui-email-workflow.webp)
 
-The Instagram and Facebook posts are made in the same place, and they wait for your approval in the same way. You can connect your store during the free trial, so you can see an email start from a real Shopify order before you pay.
+The Instagram and Facebook posts are made in the same place. You can connect your store during the free trial, so you can see an email start from a real Shopify order before you pay.
 
 Claritia charges for the emails you send. If you write to everyone four times a month, 2,500 people cost $59 and 5,000 cost $74, billed monthly, and your helpers can have their own logins. That is $13 and $28 more than Flodesk for the same lists. You'd pay the difference for the social posts, the forms and the help with writing, so if you only need newsletters, Flodesk costs less.
 

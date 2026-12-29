@@ -135,7 +135,7 @@ In Claritia, the booking confirmation, the welcome email and the spring offer sh
 
 ![Three emails and a two-day wait, set up as a welcome series in Claritia](/assets/blog/ui/ui-email-workflow.webp)
 
-It also covers the work around the emails: the sign-up form on your website, the social posts that lead people to it, and the plan that connects them. An owner approves each campaign and newsletter before it leaves.
+It also covers the work around the emails: the sign-up form on your website, the social posts that lead people to it, and the plan that connects them.
 
 Paid plans start at $59 a month with no limit on contacts, so a growing list doesn't cost more until you write to it. You can see a [side-by-side with Mailchimp](/compare/mailchimp) for the details.
 

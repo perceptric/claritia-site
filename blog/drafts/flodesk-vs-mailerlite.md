@@ -144,7 +144,7 @@ If you'd also like to see how Flodesk compares with the best-known tool in this 
 
 A template gives you a good design, but someone still has to supply the words and the photos every time. For the wedding photographer, this is the difficult part. She spends her Saturdays at weddings and the rest of the week editing, so the newsletter gets postponed even though the template is ready.
 
-[Claritia](/platform/email) is our agentic marketing platform, and it helps with that step. She could type "Autumn mini sessions, ten spots, warm and short" and get two finished versions of the email in her colors. She can edit either one on the page, and nothing is sent until she approves it. It can also write matching posts for Instagram and Facebook, and a form for booking requests.
+[Claritia](/platform/email) is our agentic marketing platform, and it helps with that step. She could type "Autumn mini sessions, ten spots, warm and short" and get two finished versions of the email in her colors. She can edit either one on the page. It can also write matching posts for Instagram and Facebook, and a form for booking requests.
 
 ![Two versions of an email drafted in a brand's own colors in Claritia](/assets/blog/ui/ui-email-write.webp)
 

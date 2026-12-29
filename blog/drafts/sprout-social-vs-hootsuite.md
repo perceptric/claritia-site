@@ -237,7 +237,7 @@ Both plans cover what the office needs, so the extra $600 a month would pay for 
 
 Sprout and Hootsuite help most when the work is answering people. For many small teams, the harder part comes earlier: the posts and emails don't get written in the first place, or the posts are in one tool and the newsletter is in another. A larger social tool won't solve that.
 
-In Claritia, you describe the goal in one line, such as "remind regulars about our summer timetable." It drafts the posts, an email and a sign-up form, then holds them until an owner approves. The email could look like this:
+In Claritia, you describe the goal in one line, such as "remind regulars about our summer timetable." It drafts the posts, an email and a sign-up form. The email could look like this:
 
 :::email
 from: The ferry company
@@ -245,7 +245,7 @@ subject: Later boats all summer, starting June 1
 Hi Joel, from June 1 the last boat home leaves at 9:30 in the evening.
 That gives you time for dinner on the island. The full summer timetable is ready.
 button: See the summer times
-pop: check | Waiting for approval | Nothing is sent until an owner says yes
+pop: check | All in one place | Posts, the email and the form
 :::
 
 Comments on the posts arrive in one shared inbox, where anyone on the team can answer:

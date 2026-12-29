@@ -124,7 +124,7 @@ And if you wake up on day three and regret it, contact MailerLite that morning. 
 
 Depends why you're going. If it's the price, check first, because MailerLite isn't expensive. Its Comfort plan is $19 a month for 1,000 subscribers and $49 for 5,000, [billed monthly](https://www.mailerlite.com/pricing), as of December 22, 2026. [Claritia](/pricing), an AI marketing platform, is $59 for up to 2,500 people and $74 for 5,000, if you write to everyone four times a month. MailerLite is still cheaper at 10,000, at $89 to Claritia's $104. With 900 subscribers, Claritia would cost you $40 a month more.
 
-What you'd be paying for is having the whole announcement in one place. When you open a beta, you write an email, then a LinkedIn post, then a post for X, then a sign-up form, and somewhere along the way the start date changes. In Claritia you'd describe the beta once and get all four as drafts on one calendar. You edit the drafts, and each one waits for your approval.
+What you'd be paying for is having the whole announcement in one place. When you open a beta, you write an email, then a LinkedIn post, then a post for X, then a sign-up form, and somewhere along the way the start date changes. In Claritia you'd describe the beta once and get all four as drafts on one calendar. You edit the drafts in the same place.
 
 ![A week of emails, posts and a form on one calendar in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
 

@@ -139,7 +139,7 @@ There's one question to settle before you sell through it. ClickFunnels' pricing
 
 Leadpages can take part in a sale as well. It connects to Stripe and Shopify, so a page can lead to a payment. That works well for one product on one page. It becomes harder when you want to make a second offer after the checkout, or when buyers need immediate access to a course, because both of those happen outside the page.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write the emails that follow a sign-up, and approve them before anyone gets one.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write the emails that follow a sign-up.
 
 ## Email follow-up
 
@@ -175,7 +175,7 @@ Go back to the path you drew at the beginning, since most of the decision is alr
 
 Many small teams compare these two tools when they need something simpler than either. They already have a website, and they have something coming up, such as a class, a new service or a free guide. They want people to sign up and hear back. For a team like that, building the page isn't the slow part. Writing it is, along with the thank-you email and the reminders.
 
-[Claritia](/) is our agentic marketing platform, and it starts with the writing. You type a line such as "Get sign-ups for our free puppy checklist," and it writes the page with the form already in it, and the emails that go out afterward. You put the page on your own site, and an owner approves the emails before they're switched on. A follow-up can also change depending on what the reader does:
+[Claritia](/) is our agentic marketing platform, and it starts with the writing. You type a line such as "Get sign-ups for our free puppy checklist," and it writes the page with the form already in it, and the emails that go out afterward. You put the page on your own site. A follow-up can also change depending on what the reader does:
 
 ![A follow-up in Claritia that sends a report, waits two days, then sends a different email to people who didn't open it](/assets/blog/ui/ui-app-email.webp)
 

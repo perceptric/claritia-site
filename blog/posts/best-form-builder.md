@@ -85,7 +85,7 @@ The prices were checked on December 22, 2026, on each company's website, and on 
 
 ![Claritia reading acme.com to pick up its colors, font, button style and field style for a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-The reason to choose it is what comes next. When someone submits a form, an email workflow can start by itself. It can reply straight away, wait a few days, and take a different path depending on what the person answered. Claritia drafts those emails in your brand's voice, and you approve them once before they're used. If the owner of a small agency asks for a price on a Sunday evening, he could have this a minute later:
+The reason to choose it is what comes next. When someone submits a form, an email workflow can start by itself. It can reply straight away, wait a few days, and take a different path depending on what the person answered. Claritia drafts those emails in your brand's voice. If the owner of a small agency asks for a price on a Sunday evening, he could have this a minute later:
 
 :::email
 from: Your invoicing software company
@@ -93,7 +93,7 @@ subject: Your quote, and three things we'll need
 Hi Marcus, thanks for telling us about your agency. You'll have your price by the end of Monday.
 To get started faster, have these ready: a recent invoice, a list of your customers, and the name of the accounting software you use.
 button: See how we work
-pop: check | You approved this once | Every new request now gets it
+pop: check | Reply sent | Every new request gets one
 :::
 
 On paid plans, the same person can be added to HubSpot, Pipedrive, Attio or another CRM. If the AI is the part you're most curious about, our guide to [AI form builders](/blog/best-ai-form-builder) goes into more detail.

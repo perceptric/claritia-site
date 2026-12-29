@@ -15,7 +15,7 @@ For most small teams, the decision is between Lite and Essentials, and it comes 
 
 This guide lists the price of each plan at seven list sizes and then works through the Lite limit with an example, so you can tell whether it would affect you. After that, it covers what Essentials and Premier add, what agencies and Salesforce users should ask about, how to lower the bill, and how the price compares with our own product.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a whole month of emails and posts, and approve them before they go.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a whole month of emails and posts.
 
 ## Key takeaways
 
@@ -185,7 +185,7 @@ This table shows the monthly price when each contact receives four emails a mont
 
 Campaign Monitor is clearly cheaper for 500 contacts, and Lite is still $12 cheaper at 2,500. Lite and Claritia cost about the same at 5,000. At 10,000, Claritia is cheaper than both plans, and at 25,000, Lite is $8 cheaper again. Essentials costs more than Claritia from 2,500 contacts on. If you write more often than four times a month, Claritia's price goes up and Essentials stays the same, so redo the sum with your own number. For the museum, the busiest month was 15,120 emails, which would cost $74 in Claritia.
 
-The other difference is the work that surrounds the email. An exhibit opening needs more than one message. In Claritia, the museum would describe the opening in one line and get drafts of the emails, the posts for Facebook, Instagram, LinkedIn and X, and a sign-up form for the first evening. Nothing goes out until someone approves it. Afterward, the results show how many sign-ups came from each piece:
+The other difference is the work that surrounds the email. An exhibit opening needs more than one message. In Claritia, the museum would describe the opening in one line and get drafts of the emails, the posts for Facebook, Instagram, LinkedIn and X, and a sign-up form for the first evening. Afterward, the results show how many sign-ups came from each piece:
 
 ![Results in Claritia showing 214 sign-ups and how many came from each email and post](/assets/blog/ui/ui-campaigns-results.webp)
 

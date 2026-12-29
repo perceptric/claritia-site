@@ -174,7 +174,7 @@ title: From your Webflow form to a reply
 form | Someone submits | On your own Webflow form
 link | Webflow sends a webhook | The answers reach Claritia
 save | The answers are saved | And sent to your CRM, from Growth
-mail | A follow-up goes out | From the workflow you approved
+mail | A follow-up goes out | From your workflow
 :::
 
 This route suits a short form that already looks the way you want. It adds nothing to the form itself, so the analytics company's 12 questions would still sit on one long page.
@@ -278,7 +278,7 @@ All four of these tools work on a Webflow site. They differ in how they get onto
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Describe the form in a sentence, or start from a template. Claritia then drafts follow-up emails in your brand's voice, and they wait for your approval before anything goes out.
+Describe the form in a sentence, or start from a template. Claritia then drafts follow-up emails in your brand's voice.
 
 - **On every plan:** pages, logic, the progress bar, submissions from your own Webflow form and a follow-up email workflow. The trial takes 250 submissions, and the Free plan takes 100 a month.
 - **On Growth, at $59 a month or $47 billed yearly:** HubSpot, no Claritia badge, and your own wording and timing in the follow-up emails. It includes 2,500 submissions and 10,000 emails a month.

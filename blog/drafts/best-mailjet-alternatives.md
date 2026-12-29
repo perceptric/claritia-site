@@ -68,7 +68,7 @@ These prices were read on December 22, 2026, on each company's own site, and Cla
 - **Pricing:** Free for 500 emails a month; paid plans at $59, $199 and $499
 - **What stands out:** the newsletter, the social posts and the sign-up form are made together
 
-[Claritia](/platform/email) is an AI marketing platform for email, social posts and forms. You describe what you're announcing in a sentence, and it drafts the emails, the posts and a sign-up form, then puts them on a shared calendar. You edit whatever doesn't sound like you and approve each piece before it goes out.
+[Claritia](/platform/email) is an AI marketing platform for email, social posts and forms. You describe what you're announcing in a sentence, and it drafts the emails, the posts and a sign-up form, then puts them on a shared calendar. You edit whatever doesn't sound like you.
 
 It can also take over the second half of what Mailjet does. Your website sends confirmations and receipts through Claritia's API, using a design from the same library as your newsletter, and you can see who received and opened each one.
 

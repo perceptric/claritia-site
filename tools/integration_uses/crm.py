@@ -129,7 +129,7 @@ USES["dynamics-365"] = dict(
          scene(win("dynamics.png", "Leads: Build Expo", big(.2, "Added at the stand", "94", "in two days"), rows([(face("man-beard"), "Owen Clarke", "Wants a site visit", tag("9:42")), (face("woman-braids"), "Tara Singh", "Asked for the brochure", tag("9:47")), (face("man-gray"), "Felix Baum", "Comparing suppliers", tag("9:51"))], d=.7), right="Today"),
                said(1.8, IC["mail"], "“Good to meet you at Build Expo”", "On its way to all 94"))),
     ],
-    band=("Give every inquiry a proper answer on the first day", "Claritia builds the form, routes the details to your tools and writes the reply for you to approve.", ["A contact form with a question for each department", "A form for our trade show stand", "A thank-you email after an event"]))
+    band=("Give every inquiry a proper answer on the first day", "Claritia builds the form, routes the details to your tools and writes the reply.", ["A contact form with a question for each department", "A form for our trade show stand", "A thank-you email after an event"]))
 
 USES["gohighlevel"] = dict(
     color="#ff9f1c",

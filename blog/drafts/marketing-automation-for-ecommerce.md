@@ -225,7 +225,7 @@ Here's what 16,650 emails to 5,000 people costs, billed monthly. Our prices are 
 
 ## Setting Up a Flow in Claritia
 
-[Claritia](/solutions/ecommerce) is for small teams where the person writing the emails also packs the boxes. You connect [Shopify](/integrations/shopify), which you can do on any plan, and describe what you want: "When someone orders for the first time, thank them after two hours. The day after delivery, tell them how to build the printer." It lays out the steps and writes the emails, and an owner approves them before the first one leaves.
+[Claritia](/solutions/ecommerce) is for small teams where the person writing the emails also packs the boxes. You connect [Shopify](/integrations/shopify), which you can do on any plan, and describe what you want: "When someone orders for the first time, thank them after two hours. The day after delivery, tell them how to build the printer." It lays out the steps and writes the emails.
 
 ![A Claritia workflow that begins with a new customer and sends three emails](/assets/blog/ui/ui-email-workflow.webp)
 

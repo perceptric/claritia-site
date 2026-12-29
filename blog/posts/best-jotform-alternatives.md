@@ -87,7 +87,7 @@ Zoho Forms Standard has room for ten people at that price. Formstack's Suite cos
 
 [Claritia](/) is an AI marketing platform that puts forms, email, social posts and campaigns together. You'd choose it over Jotform for what happens once the form has been sent. A new submission can start an email workflow that replies, waits a few days, and then sends something different depending on what the person answered.
 
-Suppose somebody asks for a demo of your field service app on a Sunday evening. Claritia can send them the product guide a minute later, and your sales team can call on Monday with the answers in front of them. The AI drafts those emails and you approve them once, before anything is sent.
+Suppose somebody asks for a demo of your field service app on a Sunday evening. Claritia can send them the product guide a minute later, and your sales team can call on Monday with the answers in front of them. The AI drafts those emails, and you edit them once.
 
 Rebuilding a Jotform is fairly quick. You describe the form in a sentence, or pick from 1,000 templates, and then check the questions. A Jotform import isn't listed, so expect to do this for each form. Forms can calculate a price and take a deposit through Stripe as well, starting on Growth, as this quote form does:
 

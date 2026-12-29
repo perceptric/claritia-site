@@ -68,8 +68,6 @@ All the pricing pages were read on December 22, 2026, except Claritia's, which w
 
 You can start with a line such as "launch receipt scanning on May 14." Claritia then drafts emails, posts, a sign-up form and a few tasks for the team, and gives each one a date. You move things around until the plan makes sense, using a calendar, table, board or timeline.
 
-Dragging things around on a calendar that can email 1,800 people might sound risky. An owner has to approve each piece first, so an unapproved draft won't go out just because someone dropped it on the wrong day.
-
 Its tasks are simple. If you need timesheets, or long chains of tasks that depend on each other, ClickUp and Asana are much stronger there.
 
 #### Claritia pros and cons

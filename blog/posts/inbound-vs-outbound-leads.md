@@ -269,7 +269,7 @@ A shared spreadsheet and your normal inbox are enough until leads arrive faster 
 [Claritia](/) is an agentic marketing platform that keeps your forms, email, social posts and campaigns together. It only covers the inbound side. It suits teams that want every inquiry to get an answer, even when nobody is at a desk:
 
 - **Forms:** build one from a sentence, from your website, or from one of 1,000 templates.
-- **Follow-up:** it drafts each email in your brand's voice and waits for your approval before sending.
+- **Follow-up:** it drafts each email in your brand's voice.
 - **CRM:** on every paid plan, from $59 a month or $47 billed yearly, leads go to HubSpot, Pipedrive, Attio and others.
 
 With HubSpot connected, the same person has matching details in both tools:
@@ -362,7 +362,7 @@ Yes, and many do. Use outbound to start conversations and inbound to keep a stea
 
 Outbound runs on your schedule, and inbound runs on the buyer's. That makes inbound the more urgent one to fix: give each lead an owner, and reply while they still care.
 
-A short form and one approved follow-up email cover the hours when everyone is busy. Once they're running, plan your outbound list for the month.
+A short form and one good follow-up email cover the hours when everyone is busy. Once they're running, plan your outbound list for the month.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build that form and have its first follow-up email ready today.
 

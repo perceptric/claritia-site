@@ -421,7 +421,7 @@ A welcome email has to go out at eleven at night while you're asleep, so your em
 
 ## Do It in Claritia
 
-In Claritia, you describe the series the way you'd explain it to a colleague: "When someone joins the list, welcome them and ask who's on their team. Two days later, send the tip about planning a week. On day five, recommend a template and offer to move their tasks." It writes the emails in your colors and your tone and puts the waits in between. You read it, change what you like, and approve it. Until you do, nobody gets anything.
+In Claritia, you describe the series the way you'd explain it to a colleague: "When someone joins the list, welcome them and ask who's on their team. Two days later, send the tip about planning a week. On day five, recommend a template and offer to move their tasks." It writes the emails in your colors and your tone and puts the waits in between. You read it and change what you like. Until you do, nobody gets anything.
 
 ![A welcome workflow in Claritia, with a new customer at the top, a delay and three emails](/assets/blog/ui/ui-email-workflow.webp)
 

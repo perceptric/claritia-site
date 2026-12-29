@@ -182,15 +182,11 @@ It covers the six hours at the start and none of the nine that come back every m
 
 1. **Say what's happening (40 minutes).** "Four emails in April. One on what to prepare for a new hire's first day, one on our new time-off calendar, one customer question, and one about the webinar on the 20th." Then the facts: prices, dates, which plans it's on.
 2. **Fix the drafts (90 minutes).** Correct the details, and get the other founder to read the part about the new calendar.
-3. **Approve, and answer people (50 minutes).** Each email waits for a yes before its date. Then you reply to whoever writes back.
+3. **Check, and answer people (50 minutes).** Read each email once more before its date. Then you reply to whoever writes back.
 
 Half of that is editing, and it's the half you'll want to skip, because the drafts read well. Don't. Suppose the founder forgets to mention that the time-off calendar is only on the bigger plan. The draft might say "available to everyone," in the same confident voice as everything else, and customers on the small plan go looking for it and write to support. An AI doesn't know what it hasn't been told, so somebody who works there has to read every line.
 
-That's also why nothing leaves until an owner approves it. This is the card you'd see:
-
-![Claritia asking for approval, with the subject, the audience and the send time on one card](/assets/blog/ui/ui-ai-approval.webp)
-
-Growth is $59 a month with 10,000 emails. Four emails to 1,900 people uses 7,600. Teammates are free, so you can also mix the two: invite a freelancer in to improve the drafts, and keep the last yes for yourself.
+Growth is $59 a month with 10,000 emails. Four emails to 1,900 people uses 7,600. Teammates are free, so you can also mix the two: invite a freelancer in to improve the drafts, and do the final read yourself.
 
 It won't suit you if nobody will ever sit down and approve things, because the drafts just pile up. And on Growth, the automatic email that follows a form doesn't come from your own domain. That starts on Pro, at $199. If you're wondering what else an agent could take off you, we compared eight [AI agents for small businesses](/blog/best-ai-agents-for-small-business).
 

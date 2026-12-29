@@ -174,22 +174,20 @@ You'll hear about software that skips all this and runs the whole show from a go
 
 Most email tools have some AI in their workflows by now. What matters is where they stop to ask you. The prices were read on December 22, 2026, and Claritia's on December 29.
 
-| Tool | What its AI does | Does it wait for a yes? | From |
-|---|---|---|---|
-| [Mailchimp](https://mailchimp.com/pricing/marketing/) | Builds [ready-made workflows](https://mailchimp.com/help/create-pre-built-journey-emails-intuit-ai/) with the emails written, picks send times for campaigns | You can edit the workflow or turn it on right away | $20 a month, Standard, 500 contacts |
-| [Klaviyo](https://www.klaviyo.com/pricing) | Drafts campaigns and workflows from store data, and predicts what customers will spend | [Yes](https://help.klaviyo.com/hc/en-us/articles/52230280693403), for what customers will see | $20 a month, 500 people |
-| [ActiveCampaign](https://www.activecampaign.com/pricing) | Builds campaigns and automations, picks an hour for each person | You turn on each automation. The hour is picked for you | $15 a month for 1,000 contacts, billed yearly. The hours need Pro, $79 |
-| [Claritia](/pricing) | Writes the emails, posts and forms, builds the workflow from a sentence | Yes, always | $59 a month, with 10,000 emails |
+| Tool | What its AI does | From |
+|---|---|---|
+| [Mailchimp](https://mailchimp.com/pricing/marketing/) | Builds [ready-made workflows](https://mailchimp.com/help/create-pre-built-journey-emails-intuit-ai/) with the emails written, picks send times for campaigns | $20 a month, Standard, 500 contacts |
+| [Klaviyo](https://www.klaviyo.com/pricing) | Drafts campaigns and workflows from store data, and predicts what customers will spend | $20 a month, 500 people |
+| [ActiveCampaign](https://www.activecampaign.com/pricing) | Builds campaigns and automations, picks an hour for each person | $15 a month for 1,000 contacts, billed yearly. The hours need Pro, $79 |
+| [Claritia](/pricing) | Writes the emails, posts and forms, builds the workflow from a sentence | $59 a month, with 10,000 emails |
 
 For a store with thousands of orders, Klaviyo makes the best use of its data. The expense app wants something else, though. It'd like its Sunday messages read and sorted, and that isn't mainly what these four are for. A general automation tool such as [Zapier](https://zapier.com/pricing) can put an AI step between your form and your inbox. Multi-step workflows there start at $19.99 a month, billed yearly.
 
 ### What Claritia does, and doesn't
 
-The AI in [Claritia](/platform/ai) does its work before the workflow starts. You say "When someone asks for a quote, thank them, post it in Slack, and if they haven't replied after three days, send a reminder," and it builds that and writes the emails in your tone. You read them once and turn it on. From then on the workflow does exactly what you approved, in the same words, every time.
+The AI in [Claritia](/platform/ai) does its work before the workflow starts. You say "When someone asks for a quote, thank them, post it in Slack, and if they haven't replied after three days, send a reminder," and it builds that and writes the emails in your tone. You read them once and turn it on. From then on the workflow sends exactly those words, every time.
 
-![A question in Claritia asking whether to send an email, with the subject, who it goes to and when, and a button to approve it](/assets/blog/ui/ui-ai-approval.webp)
-
-Campaigns and social posts wait for the owner's yes each time. What it won't do is read each message as it comes in and write back on its own, score your leads or predict who's going to buy. If you need that, it's the wrong tool.
+What it won't do is read each message as it comes in and write back on its own, score your leads or predict who's going to buy. If you need that, it's the wrong tool.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe a workflow in a sentence. You'll see every step and every email before any of it runs.
 

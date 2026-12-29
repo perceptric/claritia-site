@@ -116,7 +116,7 @@ button: Pick a day for the demo
 pop: flow | Sent for "new to the app" | Existing customers get another email
 :::
 
-Claritia writes the first version of these emails, and they stay off until you approve them. Forms can also carry hidden fields, which record details like the campaign someone came from or the page they were on.
+Claritia writes the first version of these emails. Forms can also carry hidden fields, which record details like the campaign someone came from or the page they were on.
 
 ### Claritia pros and cons
 

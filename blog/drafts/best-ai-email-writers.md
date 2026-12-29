@@ -38,7 +38,7 @@ Claritia and Brew take an email all the way to the inbox. The other six help wit
 
 | Tool | Best for | Sends to a list? | Price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Teams that want writing, design, approval and sending together | Yes | $59, or a free plan |
+| [Claritia](#1-claritia) | Teams that want writing, design and sending together | Yes | $59, or a free plan |
 | [Brew](#2-brew) | Brands that send a lot of well-designed email | Yes | $99 |
 | [ChatGPT](#3-chatgpt) | Learning how to work with an AI writer | No | $8, or a free plan |
 | [Copy.ai](#4-copy-ai) | Small teams that want one shared AI bill | Not mentioned | $29 for 5 people |
@@ -55,11 +55,11 @@ Prices are the cheapest paid plan, billed monthly. We read them on each company'
 
 - **Best for:** teams where the draft is quick and everything after it is slow
 - **Pricing:** Free for one person; paid plans at $59, $199 and $499/month; 14-day trial
-- **What stands out:** the same tool writes, designs, collects the approval and sends
+- **What stands out:** the same tool writes, designs and sends
 
 [Claritia](/) is an AI marketing platform, and email is one of the main things it does. You describe the email you need, and it comes back [fully designed](/platform/email) with a subject line, preview text, your logo and your colors. It gets all of that from your website, along with the tone you write in. To change something, you either click on it or ask for the change in plain words.
 
-The email then stays in one place while your team works on it. People can leave comments on it, so you don't end up with three copies called "final". An owner has to approve it before it can be sent, and it goes out to the group you picked at the time you picked. You can describe that group in a sentence too, such as "customers who haven't opened an email since March".
+The email then stays in one place while your team works on it. People can leave comments on it, so you don't end up with three copies called "final". It goes out to the group you picked at the time you picked. You can describe that group in a sentence too, such as "customers who haven't opened an email since March".
 
 If your team already works in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) to either one and ask for emails from there. That gives you the chat you're used to, and the finished email lands where it can be checked and sent.
 
@@ -73,7 +73,6 @@ If you send one email a month and like the tool you send it with, keep that tool
 
 **Where Claritia shines:**
 - **No copying between tools**: The draft is already designed and sitting next to your contact list. You don't have to rebuild it in another editor, which is where a lot of small mistakes creep in.
-- **There's a proper approval step**: Emails wait for an owner's yes. Of the two tools here that send to a list, this is the only one that says so on its site.
 - **Teammates and contacts don't add to the bill**: Both are unlimited on paid plans, so three people cost the same as one.
 
 **What could be improved:**
@@ -369,7 +368,7 @@ To compare them fairly, take a small company that makes a password manager for t
 |---|---|---|---|
 | Gemini (Plus) | $14.97 | $33.97 | Design, approval, pasting |
 | Copy.ai | $29 | $48 | Design, approval, pasting |
-| [Claritia](/pricing) (Growth) | $59 | $59 | Reading and approving |
+| [Claritia](/pricing) (Growth) | $59 | $59 | Reading and small edits |
 | Claude (Pro) | $60 | $79 | Design, approval, pasting |
 | ChatGPT (Plus) | $60 | $79 | Design, approval, pasting |
 | Jasper (Pro) | $69, one person only | $88 | Design, approval, pasting |
@@ -385,7 +384,7 @@ If you only write one email a month, you don't need to spend anything. Draft it 
 
 Think about the last marketing email your team sent, and how long it took from the first draft to the send. If most of that time went on finding the words, a writing assistant is enough. If the words were done by ten and the email went out two days later, you need something that handles the later steps.
 
-- You want the email written, designed, approved and sent in one place: **Claritia**
+- You want the email written, designed and sent in one place: **Claritia**
 - You send often and the design matters most: **Brew**
 - You've never written with AI before: **ChatGPT**
 - Several people need an account and the budget is small: **Copy.ai**

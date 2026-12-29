@@ -110,7 +110,7 @@ You can describe the form you want in a sentence, start from one of 1,000 templa
 
 ![Claritia building a workshop sign-up form from one sentence, with a phone field added on request](/assets/blog/ui/ui-forms-build.webp)
 
-Multi-page forms, conditional logic, calculations and file uploads are on every plan, the free one included, and there's no cap on how many forms you make. When the form is done, Claritia drafts an email to go with it and waits for you to approve it. After that, each new sign-up gets something like this without you having to remember:
+Multi-page forms, conditional logic, calculations and file uploads are on every plan, the free one included, and there's no cap on how many forms you make. When the form is done, Claritia drafts an email to go with it. After that, each new sign-up gets something like this without you having to remember:
 
 :::email
 from: Your analytics app team
@@ -118,7 +118,7 @@ subject: You're booked for Thursday morning
 Hi Leo, thanks for signing up. We've saved you a seat in the morning session.
 We start at 10:00, and the call opens at 9:45. Have your login ready, and pick one report you'd like to rebuild as a dashboard.
 button: See how to join
-pop: bolt | Sent after each sign-up | You approve the wording once
+pop: bolt | Sent after each sign-up | In your own wording
 :::
 
 As a purely free form builder, it's one of the smaller offers here. After the trial you get 100 submissions a month, compared with 1,000 at Fillout and no set limit at Tally.

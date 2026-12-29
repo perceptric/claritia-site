@@ -236,7 +236,7 @@ Before you share it, show it to one person who doesn't know what it's about. Giv
 
 ## Making a Landing Page in Claritia
 
-In Claritia, you describe the page in a sentence, for example "a page for our dashboard course on October 7 and 8, 8 places, $240," and it writes the page [with the form built in](/platform/forms), in the colors and tone it has learned from your website. It can draft the confirmation email, the newsletter and the posts that lead to the page at the same time, so they all say the same thing. You read everything, change what you like, and nothing is sent or posted until you approve it.
+In Claritia, you describe the page in a sentence, for example "a page for our dashboard course on October 7 and 8, 8 places, $240," and it writes the page [with the form built in](/platform/forms), in the colors and tone it has learned from your website. It can draft the confirmation email, the newsletter and the posts that lead to the page at the same time, so they all say the same thing. You read everything and change what you like.
 
 ![A landing page for a planning workshop in Claritia, made from one line of text, with an email box and a button](/assets/blog/ui/ui-forms-landing-page.webp)
 

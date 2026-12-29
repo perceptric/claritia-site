@@ -103,21 +103,21 @@ Emails, texts, phone numbers and AI are charged separately on all of them.
 
 [Claritia](/solutions/agencies) is an AI marketing platform for email, social posts and forms. It isn't a white label product, because the app shows Claritia's name and no plan changes that. It's on this list for agencies whose clients only ever see the finished work.
 
-You begin by giving it the client's website. Claritia learns their colors, fonts and way of writing from it, and keeps notes that you can correct. Then you describe what you need, such as "get people to try the new reporting dashboard before their trial ends," and it drafts an email, some posts and a form that look like they belong to that company. You edit them, the client approves, and the campaign goes out from the client's own domain.
+You begin by giving it the client's website. Claritia learns their colors, fonts and way of writing from it, and keeps notes that you can correct. Then you describe what you need, such as "get people to try the new reporting dashboard before their trial ends," and it drafts an email, some posts and a form that look like they belong to that company. You edit them, and the campaign goes out from the client's own domain.
 
-So the client's customers see only the client's brand. If you invite the client in to approve something, however, they'll see Claritia in the app. If you want clients to believe the software is yours, choose HighLevel instead.
+So the client's customers see only the client's brand. If you invite the client in, however, they'll see Claritia in the app. If you want clients to believe the software is yours, choose HighLevel instead.
 
 Some of the branding depends on the plan. Automatic emails after a form is filled in come from the client's domain on Pro, and putting forms on the client's own web address needs Scale.
 
 #### Claritia pros and cons
 
-It's a good match if you sell clients a monthly package that includes email and social media, since the same tool drafts all of it and collects the approvals.
+It's a good match if you sell clients a monthly package that includes email and social media, since the same tool drafts all of it.
 
 If you only send newsletters for them, it's too expensive. Six clients cost $354 a month here, compared with $108 on Brevo.
 
 **Where Claritia shines:**
 - **It gets close to the client's style early**: You spend less time setting up brand colors and rewriting drafts for each new account.
-- **Approvals happen inside the tool**: Clients can join a paid plan for free, and nothing goes out until somebody says yes.
+- **Clients can log in for free**: They can join any paid plan at no extra cost.
 - **It covers more of a retainer**: You can plan the email, posts and form for a campaign together, where an email tool would leave the social posts to you.
 
 **What could be improved:**
@@ -341,7 +341,7 @@ For marketing emails, it's the wrong kind of tool. Mailjet sends both kinds from
 ## Which white label tool should you choose?
 
 - You want clients to log in to a platform with your name on it: **HighLevel**
-- You want to produce email, social posts and forms that clients only approve: **Claritia**
+- You want to produce email, social posts and forms for clients: **Claritia**
 - You want clients to pay for their email through the tool: **Campaign Monitor**
 - You want a cheap base for clients who sell courses: **Systeme.io**
 - You want many small clients on one bill: **Mailjet**

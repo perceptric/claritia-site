@@ -429,7 +429,7 @@ This is what comes back from one sentence about an event sign-up. You ask for ch
 
 ![Claritia building a workshop sign-up form from one sentence, then adding a phone number on request](/assets/blog/ui/ui-forms-build.webp)
 
-It also drafts the follow-up emails in your brand's voice, and you approve them before anything goes out. What you get depends on the plan:
+It also drafts the follow-up emails in your brand's voice. What you get depends on the plan:
 
 - **Every plan:** logic, calculations, hidden fields, spam protection, follow-up emails, connections to Slack and email tools, and a thank-you screen that can link to your booking page.
 - **From Growth:** connections to CRMs, Stripe deposits, automatic redirects and your own wording in follow-ups.

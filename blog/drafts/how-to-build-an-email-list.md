@@ -257,7 +257,7 @@ Claritia is free for a list of 100 too, because a weekly email to 100 people is 
 
 ## Where Claritia Fits
 
-[Claritia](/solutions/grow-your-list) starts to make sense when the list is one of several things you're behind on. You'd write "a sign-up for my Thursday accessibility tips, with a page, a welcome email and four posts," and it drafts all of them together, in your colors, saying the same thing. You can share the form as a page, on your site, as a pop-up or as a QR code for a conference stand. There are also [1,000 form templates](/templates) if you'd rather start from something. The emails and posts wait on a calendar for your yes.
+[Claritia](/solutions/grow-your-list) starts to make sense when the list is one of several things you're behind on. You'd write "a sign-up for my Thursday accessibility tips, with a page, a welcome email and four posts," and it drafts all of them together, in your colors, saying the same thing. You can share the form as a page, on your site, as a pop-up or as a QR code for a conference stand. There are also [1,000 form templates](/templates) if you'd rather start from something. The emails and posts sit together on one calendar.
 
 ![A sign-up form being built in Claritia from one sentence, with the finished form beside the chat](/assets/blog/ui/ui-forms-build.webp)
 

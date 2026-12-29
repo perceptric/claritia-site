@@ -434,7 +434,7 @@ If you're working on being found by more people, a good caption is only part of 
 
 ## Write Captions Like These in Claritia
 
-[Claritia](/platform/social) is an AI marketing platform that covers social posts as well as email and forms. It reads your website to learn how you talk, and then you tell it what happened in a sentence: "Customer found a wrong price in her launch video at 9 at night, fixed by 9:40." It writes the Instagram caption, and if you like, a version for Facebook, LinkedIn and X. You edit it, and it goes out only after you approve it.
+[Claritia](/platform/social) is an AI marketing platform that covers social posts as well as email and forms. It reads your website to learn how you talk, and then you tell it what happened in a sentence: "Customer found a wrong price in her launch video at 9 at night, fixed by 9:40." It writes the Instagram caption, and if you like, a version for Facebook, LinkedIn and X. You edit it and pick a time.
 
 It won't have anything to say if you don't tell it what happened, and it can't take the screenshot. If all you're after is one caption for tonight, copy one from this page. Claritia makes sense when you're posting every week and sending emails too. It's [$59 a month](/pricing) after 14 free days, or free for one account with 100 AI credits a month, and we've compared it with others in our guide to [AI Instagram post generators](/blog/best-ai-instagram-post-generators).
 

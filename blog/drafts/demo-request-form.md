@@ -168,7 +168,7 @@ Leads wait while someone decides whose turn it is.
 
 [Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice.
 
 Conditional logic, hidden fields and Slack alerts are on the Free plan, which takes 100 form submissions a month. Growth, at $59 a month, adds HubSpot and your own wording in follow-ups.
 

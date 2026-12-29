@@ -6,7 +6,7 @@ import solution_art
 
 HOME = dict(
     brand="Northwind", color="#6a4df4", order="CESFR",
-    C=("Describe your campaign.", "Claritia gives you a full timeline, with blog posts, email workflows and social posts for you to approve.",
+    C=("Describe your campaign.", "Claritia gives you a full timeline, with blog posts, email workflows and social posts.",
        "Timelines launches on January 12. Fill the workshop on the 14th too.", "Timelines launch", [("1/5", "blog", "Why project plans slip"), ("1/8", "page", "Planning workshop, January 14"), ("1/12", "mail", "Timelines is here"), ("1/13", "ig", "Every date. One page."), ("1/15", "flow", "After the workshop: your first plan")]),
     E=("Tia designs all your emails in the exact style of your brand,", "then decides which one goes out and at what time, with the conditional logic built in.",
        "w-nw-timeline", "Timelines is here", "See every date in your project on one page. Move one and the rest move with it.", "Try Timelines",
@@ -21,6 +21,6 @@ HOME = dict(
 HUES = {"C": 340, "E": 70, "S": 250, "F": 160, "R": 200}
 
 SECTION = f'''<section class="sp-sec su-sec" id="workspace" aria-labelledby="all-h"><div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="all-h">One workspace <span class="sp-tone">to rule it all</span></h2><p class="sp-lead">Tia is the marketing agent inside Claritia. Tell her what you need, look over what she made, and say yes when it’s right.</p></div>
+<div class="sp-head"><h2 class="sp-h2" id="all-h">One workspace <span class="sp-tone">to rule it all</span></h2><p class="sp-lead">Tia is the marketing agent inside Claritia. Tell her what you need, and she makes the emails, posts, forms and pages.</p></div>
 </div>{solution_art.cards(HOME, HUES)}</section>
 '''

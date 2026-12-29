@@ -245,7 +245,7 @@ What helps is to give it your page and the three whole messages. Then ask for a 
 
 In [Claritia](/platform/ai), this is built in to some extent. It reads your website and saves what it learns about how you sound as a note, and it uses that note for emails, posts and forms. You can open the note and change it.
 
-Do that on the first day, please. If your website is the one with the tie on, that's the voice it'll learn. Paste your page over it. It still won't know what you're like at 9:05 with a customer waiting, so read each draft before you approve it. Nothing goes out until you do. There's a small Free plan, paid plans cost from [$59 a month](/pricing), and you don't need it for anything in this guide.
+Do that on the first day, please. If your website is the one with the tie on, that's the voice it'll learn. Paste your page over it. It still won't know what you're like at 9:05 with a customer waiting, so read each draft first. There's a small Free plan, paid plans cost from [$59 a month](/pricing), and you don't need it for anything in this guide.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and give it your one page, then see if the first email sounds like you.
 

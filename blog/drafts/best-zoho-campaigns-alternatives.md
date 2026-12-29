@@ -56,7 +56,7 @@ Prices are from December 22, 2026, and from December 29 for Claritia. Brevo's ar
 
 [Claritia](/platform/email) is an AI marketing platform for email, social posts and forms. Zoho Campaigns gives you an editor and some AI help with the text, and you still plan each campaign yourself. In Claritia you begin with a goal, and it does the planning and drafting.
 
-Take a quiet period that comes around every year. If demos always dry up after the holidays, you could type "fill our demo calendar in January" at the end of November. You'd get a schedule with emails, social posts and a demo request form, all written in a style based on your website. You'd change what doesn't sound right and approve the rest.
+Take a quiet period that comes around every year. If demos always dry up after the holidays, you could type "fill our demo calendar in January" at the end of November. You'd get a schedule with emails, social posts and a demo request form, all written in a style based on your website. You'd change what doesn't sound right.
 
 You can keep Zoho's CRM if you like it. Claritia's forms can send new leads to [Zoho CRM](/integrations/zoho-crm), Pipedrive, Attio, HubSpot and monday CRM on a paid plan, so you'd only be replacing the email part.
 

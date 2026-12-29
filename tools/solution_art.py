@@ -57,10 +57,10 @@ def camp(request, name, items):
     out = ""
     for k, (when, kind, title) in enumerate(items):
         done = k < len(items) - 2
-        state = at(1.6 + k * .3, IC["check"] + "Approved", "su-ok", "span") if done else tag("To approve", "b")
+        state = at(1.6 + k * .3, IC["check"] + "Scheduled", "su-ok", "span") if done else tag("Draft", "b")
         out += at(.6 + k * .16, f'{day(when)}<i class="su-k">{KIND[kind][0]}</i>{two(title, KIND[kind][1])}{state}', "su-piece")
     n = len(items)
-    return (ask(.1, request) + at(.45, f'<p class="su-bar">{CL}<b>{name}</b><span>{n} pieces</span></p>{out}<p class="su-acts"><span class="su-btn">Approve the rest</span><span class="su-btn su-btn--o">Ask for a change</span></p>', "rw-c su-win"))
+    return (ask(.1, request) + at(.45, f'<p class="su-bar">{CL}<b>{name}</b><span>{n} pieces</span></p>{out}<p class="su-acts"><span class="su-btn">Schedule the rest</span><span class="su-btn su-btn--o">Ask for a change</span></p>', "rw-c su-win"))
 
 
 def letter(brand, photo, head, text, btn, d=.2, serif=False):

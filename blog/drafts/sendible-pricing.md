@@ -188,7 +188,7 @@ Sendible costs less for all three. If you only manage social media for your clie
 
 The comparison changes when you also send email for them. In Claritia, each client has their own plan. Six clients with up to five accounts each need six Growth plans at $59, which is $354. Each of those plans includes 10,000 emails a month, and there's no charge for contacts. The difference between the two tools is $155 a month, or about $26 for each client. If you pay more than that for each client's email tool today, one plan that covers both would cost you less in total.
 
-The way of working is different too. You write down what a client is launching, and Claritia drafts the emails, the posts and the form in that client's voice. A person who has the right to approve has to say yes before anything is sent. Here it has written two versions of an email, so that you can choose between them:
+The way of working is different too. You write down what a client is launching, and Claritia drafts the emails, the posts and the form in that client's voice. Here it has written two versions of an email, so that you can choose between them:
 
 ![Two versions of a feature email written by Claritia in a software company's own style](/assets/blog/ui/ui-email-write.webp)
 

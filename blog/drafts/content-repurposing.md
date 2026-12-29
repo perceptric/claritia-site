@@ -222,7 +222,7 @@ The time of day matters less than all of this. Once you're posting regularly, yo
 
 By hand, this takes about an hour the first time, and a good part of that is photos. Finding the parts is the interesting bit. Rewriting the phone test for the third time, then opening the fourth app to schedule it, is the bit that makes people stop.
 
-[Claritia](/platform/campaigns) does that bit. You give it an email or a report and ask for posts. It drafts one for each network, puts them on a calendar next to the email, and waits. You change the words or the days, and nothing's published until you approve it. Afterwards you can see how many sign-ups each piece brought in.
+[Claritia](/platform/campaigns) does that bit. You give it an email or a report and ask for posts. It drafts one for each network, puts them on a calendar next to the email, and waits. You change the words or the days. Afterwards you can see how many sign-ups each piece brought in.
 
 ![A request in Claritia to turn a report into posts for three networks, with the week's posts on a calendar beside it](/assets/blog/ui/ui-app-social.webp)
 

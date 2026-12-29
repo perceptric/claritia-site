@@ -411,7 +411,7 @@ If you sell software, the same plan works with a few changes. Take the discount 
 
 ## Sending It With Claritia
 
-Claritia is an AI marketing platform. You tell it your offer, the dates and what's not included, and its AI plans the emails and drafts them, with the matching posts for Instagram, Facebook, LinkedIn or X if you want them. You read each one, change it and approve it. Nothing goes out before that, which matters when the subject line has a price in it.
+Claritia is an AI marketing platform. You tell it your offer, the dates and what's not included, and its AI plans the emails and drafts them, with the matching posts for Instagram, Facebook, LinkedIn or X if you want them. You read each one and change it.
 
 You can pick who gets each email in plain words, like "bought last November, nothing since". For orders, you'd connect your Shopify store first.
 

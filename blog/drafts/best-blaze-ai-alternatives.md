@@ -56,7 +56,7 @@ We took the prices from each company's pricing page on December 22, 2026, and fr
 
 You start with a goal. If you make a backup tool for websites and type "ten new yearly plans in June," it plans a few weeks around that: a couple of emails to past customers, some posts, and a short form where people can ask for help with the setup. When someone fills in the form, an automatic reply can go out straight away, even if you're busy fixing a bug.
 
-Everything sits on a calendar, where you can read it, change it and approve it. Nothing is posted or sent before you do. Later, the results show which email or post brought people in, so you know what to repeat next time.
+Everything sits on a calendar, where you can read it and change it. Later, the results show which email or post brought people in, so you know what to repeat next time.
 
 Blaze is ahead on social media coverage. It lists 19 platforms, while Claritia posts to four: LinkedIn, Instagram, X and Facebook. Claritia also doesn't write website pages or blog posts, which Blaze does on its $149 plan.
 
@@ -68,7 +68,6 @@ If you only want social posts, you don't need to spend $59. SocialBee writes and
 
 **Where Claritia AI shines:**
 - **Email and social media cover the same offer**: You won't be promoting one thing on Instagram and another in your newsletter.
-- **You approve everything first**: That's true on every plan, including the free one. With Blaze, [approvals](https://help.blaze.ai/en/articles/12998604-how-to-use-approvals) belong to the $149 Growth plan, and you have to switch them on.
 - **Contacts are unlimited**: You can keep every past customer on the list without paying more for it.
 
 **What could be improved:**

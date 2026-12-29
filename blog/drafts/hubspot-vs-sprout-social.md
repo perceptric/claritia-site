@@ -159,7 +159,7 @@ Both tools are large purchases for three people. Some teams start looking at the
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is our product, and it plans the posts, emails and forms as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails, and then wait for your approval. Nothing goes out before that. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list. The connection is on every paid plan, and you can use it during the free trial.
+[Claritia](/) is our product, and it plans the posts, emails and forms as one campaign. For a new guide to restaurant payroll, it would write the posts, build the download form and draft the follow-up emails. New leads can go straight to HubSpot, because the two [stay in sync](/integrations/hubspot), so your sales side always has the latest list. The connection is on every paid plan, and you can use it during the free trial.
 
 ![A download form in Claritia that adds each new lead to HubSpot and posts a note in Slack](/assets/blog/ui/ui-app-forms.webp)
 

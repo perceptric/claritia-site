@@ -58,7 +58,7 @@ These figures are from each company's pricing page. We looked at Claritia's on D
 - **Pricing:** Free plan; Growth is $59, Pro $199 and Scale $499 a month
 - **What stands out:** a single approval list for a whole campaign
 
-[Claritia](/platform/campaigns) is an AI marketing platform for social posts, emails, forms and landing pages. You describe what you're planning in a sentence or two, and the AI agent drafts the pieces and puts them on a calendar. Each one stays a draft until an owner of the workspace approves it.
+[Claritia](/platform/campaigns) is an AI marketing platform for social posts, emails, forms and landing pages. You describe what you're planning in a sentence or two, and the AI agent drafts the pieces and puts them on a calendar. An owner of the workspace approves them.
 
 It approaches the approval problem from a different side than Loomly. When you launch something, the posts may go through Loomly while the email is checked as a test message and the sign-up page isn't checked by anyone. Claritia keeps them in one list, so the approver can see that the date in the email matches the date in the post.
 

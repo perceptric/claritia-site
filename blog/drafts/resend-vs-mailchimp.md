@@ -133,9 +133,7 @@ There's only one link, so nobody has to decide where to click. The request for r
 
 Look again at the "Growing" and "Taking off" stages in the first table. Between them, a startup can spend a long time with too much marketing to ignore and not enough to hire someone for. The founders write the newsletter in the evening, forget about the social posts, and still have to look after the app's emails.
 
-[Claritia](/solutions/founders) is our own product, and it's meant for that period. You type a request like "Tell our waitlist we're open", and it drafts the email, a few social posts and a sign-up page in your brand. You read the drafts and approve the ones you like. The same account can send your app's receipts and sign-in codes.
-
-![A chat in Claritia asking for approval before an email goes to a list](/assets/blog/ui/ui-ai-approval.webp)
+[Claritia](/solutions/founders) is our own product, and it's meant for that period. You type a request like "Tell our waitlist we're open", and it drafts the email, a few social posts and a sign-up page in your brand. You read the drafts and use the ones you like. The same account can send your app's receipts and sign-in codes.
 
 It charges by emails sent, and app emails and newsletters count toward the same total. For the café startup, with four newsletters a month, that works out as follows:
 

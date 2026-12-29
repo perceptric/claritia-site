@@ -136,7 +136,7 @@ The way you try each tool deserves some planning. Klaviyo's free plan doesn't en
 
 ActiveCampaign and Klaviyo are both good at sending the right email at the right time. You still have to decide what the email says. In a small team, that is often where the project stops: the automation is ready, and the emails inside it are still empty three weeks later.
 
-[Claritia](/platform/email), our agentic marketing platform, begins with that part. You type a request such as "Follow up with people who download our cleaning checklist." It drafts the emails, sets the days between them and asks for your approval. The form for the checklist and the social posts that announce it can come from the same request.
+[Claritia](/platform/email), our agentic marketing platform, begins with that part. You type a request such as "Follow up with people who download our cleaning checklist." It drafts the emails and sets the days between them. The form for the checklist and the social posts that announce it can come from the same request.
 
 ![A follow-up workflow in Claritia that splits by who opened the first email](/assets/blog/ui/ui-app-email.webp)
 

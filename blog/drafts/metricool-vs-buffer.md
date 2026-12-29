@@ -164,7 +164,7 @@ Both of these tools are made for social media. That becomes a limit when a post 
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is our own product, and it prepares the whole launch from one request. It writes the posts and the email, builds the sign-up form and places everything on a calendar by date. You approve each piece before it goes anywhere.
+[Claritia](/) is our own product, and it prepares the whole launch from one request. It writes the posts and the email, builds the sign-up form and places everything on a calendar by date.
 
 ![One launch week in Claritia, mixing emails, posts and a sign-up form](/assets/blog/ui/ui-campaigns-calendar.webp)
 

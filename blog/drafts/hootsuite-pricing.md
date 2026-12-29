@@ -189,10 +189,6 @@ The two tools charge for different things. Hootsuite charges for people. Clariti
 
 The piano teacher would be on our Growth plan, which has five social accounts. The garden center has eight, so it needs Pro, which has 15. The agency is different, because each client brand needs its own workspace in Claritia. With five clients, it would buy five Growth plans at $47 each, which is $235.
 
-The last two rows are the same on our side because approval isn't an extra. On every plan, Claritia drafts a post or an email and then waits until an owner says yes:
-
-![A Claritia approval card showing an email's subject, audience and time, with buttons to approve or change it](/assets/blog/ui/ui-ai-approval.webp)
-
 The price is only half of the choice, though, and Hootsuite does several things that we don't. Claritia connects to four networks: LinkedIn, Instagram, X and Facebook. Hootsuite's publishing page also names TikTok, YouTube, Threads and Bluesky, and it offers brand monitoring, which Claritia doesn't have. If you need any of those, Hootsuite is the safer choice.
 
 Claritia makes more sense when social media is one of several things your team does each week. If the same people also write a newsletter and collect sign-ups with a form, they'd pay for other tools next to Hootsuite, and in Claritia those are part of the plan. You can see [how our social tools work](/platform/social) before you decide.

@@ -246,7 +246,7 @@ If you'd like to see how it went for real teams, we've collected [12 small marke
 
 You can do all this with a table in a shared document. Where it usually slows down is around September 13, when somebody has to write three emails and there's a release the same week.
 
-[Claritia](/platform/campaigns) is an AI marketing platform that starts at that end. You write the goal as you'd say it, "Sell 18 pairs of places for Build Your First Dashboard by October 28, mostly to customers and trial users," and you get a calendar with the emails, the posts and the sign-up page already drafted. You move things around, rewrite the founder's story the way it really happened, and give each job to someone on the team with a date on it. Nothing is sent or posted before the owner of the account approves it.
+[Claritia](/platform/campaigns) is an AI marketing platform that starts at that end. You write the goal as you'd say it, "Sell 18 pairs of places for Build Your First Dashboard by October 28, mostly to customers and trial users," and you get a calendar with the emails, the posts and the sign-up page already drafted. You move things around, rewrite the founder's story the way it really happened, and give each job to someone on the team with a date on it.
 
 ![A campaign calendar in Claritia with a sign-up form, emails and social posts placed on five days in one week](/assets/blog/ui/ui-campaigns-calendar.webp)
 

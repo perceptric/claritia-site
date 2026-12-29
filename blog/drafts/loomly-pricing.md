@@ -151,7 +151,7 @@ Social posts are only part of what Claritia does, so the comparison also depends
 
 Claritia's Pro plan costs $199 a month and includes 50,000 emails, which is enough for a weekly newsletter to that list. The bookshop would save only $1, so the reason to choose it would be working in one place and not the price. With a cheaper email tool, Loomly would cost less, so do the same sum with your own.
 
-There is also a practical advantage when posts and emails belong to the same campaign. The bookshop can plan an author evening once, and the posts, the email and the sign-up form appear in one list, with a person's name beside each check. Nothing goes out until someone approves it:
+There is also a practical advantage when posts and emails belong to the same campaign. The bookshop can plan an author evening once, and the posts, the email and the sign-up form appear in one list, with a person's name beside each check. It all sits on one calendar:
 
 ![Claritia's task list for a campaign, with drafts done by AI and checks assigned to people](/assets/blog/ui/ui-campaigns-team.webp)
 

@@ -157,7 +157,7 @@ A connection that works today can still stop in three months, usually because so
 
 [Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns. If all you want is form answers in Salesforce, it's the wrong thing to buy. Go with Zapier.
 
-It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. You can build the form in it, or keep your Typeform and go on paying for that. Each answer comes into Claritia, the person gets an email you've approved, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
+It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. You can build the form in it, or keep your Typeform and go on paying for that. Each answer comes into Claritia, the person gets an email, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
 
 Scale is $499 a month, or $399 billed yearly, with 200,000 emails and 50 social accounts. Add up what you pay for those tools today. If it's less than $399, keep what you have. The trial includes [the Typeform connection](/integrations/typeform) but not [the Salesforce one](/integrations/salesforce), so use it to judge the emails.
 

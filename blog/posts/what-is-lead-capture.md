@@ -283,7 +283,7 @@ These five each suit a different job. We read the plans for OptinMonster and Typ
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-You can describe a form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It also drafts the follow-up emails in your brand's voice, and nothing goes out until you approve it.
+You can describe a form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It also drafts the follow-up emails in your brand's voice.
 
 For lead capture, you get:
 

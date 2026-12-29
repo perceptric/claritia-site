@@ -464,7 +464,7 @@ If social posts are the part you're stuck on, we have a guide to [social media m
 
 ## Write Your Newsletter in Claritia
 
-[Claritia](/platform/email) can do the writing and the sending, but not the finding. You tell it what happened, in your own words. "Sixty invoices went out twice because we released on a Friday. We only release Monday to Wednesday now. Tell people how to cancel a duplicate." It writes the newsletter in your colors and your tone, and it can write the posts for LinkedIn, Instagram, Facebook and X from the same few lines. You change what doesn't sound like you. Nothing is sent or posted until you approve it.
+[Claritia](/platform/email) can do the writing and the sending, but not the finding. You tell it what happened, in your own words. "Sixty invoices went out twice because we released on a Friday. We only release Monday to Wednesday now. Tell people how to cancel a duplicate." It writes the newsletter in your colors and your tone, and it can write the posts for LinkedIn, Instagram, Facebook and X from the same few lines. You change what doesn't sound like you.
 
 ![Four social posts written in Claritia from one sentence about a new feature](/assets/blog/ui/ui-social-posts.webp)
 

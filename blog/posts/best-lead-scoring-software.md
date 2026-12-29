@@ -103,7 +103,7 @@ If your CRM already has thousands of contacts and you only want to sort them, it
 
 **Where Claritia shines:**
 - **Answers a CRM can count**: Set choices and hidden fields give you consistent values, so your rules don't miss people because of how they typed something.
-- **Every lead gets a reply**: A workflow can send an email you've approved right after the form, and a different one to people who aren't ready yet.
+- **Every lead gets a reply**: A workflow can send an email right after the form, and a different one to people who aren't ready yet.
 - **No charge per user**: Paid plans have unlimited teammates, while most CRMs in this guide charge for each one.
 
 **What could be improved:**

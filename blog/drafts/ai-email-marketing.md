@@ -219,11 +219,11 @@ It reads your website first and keeps notes on how you sound, who you write to a
 
 ![Claritia's notes page, listing how a brand sounds, who it writes for and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
 
-Then you type your news, with the facts in it, and it writes the email. You can change the draft yourself or ask for changes. When it's ready, a card shows the subject, how many people will get it and when, and an owner has to say yes. Until then it isn't sent. That's the moment to catch something like the free setup.
+Then you type your news, with the facts in it, and it writes the email. You can change the draft yourself or ask for changes. When it's ready, a card shows the subject, how many people will get it and when. That's the moment to catch something like the free setup.
 
 It can still make mistakes. Claritia doesn't know which currencies your product supports unless your website says so, and you need the checklist with it as much as with anything else. The Free plan stops at 500 emails and 100 AI credits a month, and the next one up is Growth. If you send one newsletter a month and ChatGPT does the job, keep your $59.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next bit of news into an email, and read it through with the checklist before you say yes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn your next bit of news into an email, and run it through the checklist.
 
 ## Conclusion
 

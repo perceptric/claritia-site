@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
 <link rel="stylesheet" href="/assets/site.css?v=30">
-<link rel="stylesheet" href="/assets/recook/shared.css?v=17">
+<link rel="stylesheet" href="/assets/recook/shared.css?v=18">
 <link rel="stylesheet" href="/assets/own-ai.css?v=5">
 <script src="/assets/own-ai.js?v=5" defer></script>
 <link rel="stylesheet" href="/assets/products.css?v=7">
@@ -206,7 +206,7 @@
 <h2 id="what-are-webflow-forms">What are Webflow forms?</h2>
 <p>Webflow forms are forms you build with Webflow's own form block. The block holds the usual fields: text, email, dropdowns, checkboxes and a submit button. You style it like the rest of your page.</p>
 <p><a href="https://webflow.com/" target="_blank" rel="noopener">Webflow</a> itself is a visual website builder with hosting and a CMS. Marketers and designers use it to lay out pages on a canvas and publish without asking a developer for each change.</p>
-<p><a href="https://webflow.com/" target="_blank" rel="noopener"><img src="/assets/blog/tools/webflow.webp?v=3" alt="Webflow homepage" width="1440" height="900" loading="lazy"></a></p>
+<p><a href="https://webflow.com/" target="_blank" rel="noopener"><img src="/assets/blog/tools/webflow.webp?v=4" alt="Webflow homepage" width="1440" height="900" loading="lazy"></a></p>
 <p>Each site can:</p>
 <ul><li>Collect form submissions</li><li>Send notification emails, which you can edit</li><li>Export submissions as a CSV file</li></ul>
 <p>Your site plan sets the limits. You pay for each site separately, and we read these prices on <a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow's pricing page</a> on December 26, 2026:</p>
@@ -244,14 +244,14 @@
 <p>Open your form's <strong>Share</strong> tab and copy the embed code. It looks like this, with your form's own ID in place of FORM_ID:</p>
 <ul><li><code>&lt;script src="https://app.tryclaritia.com/forms/v1.js" async&gt;&lt;/script&gt;</code></li><li><code>&lt;claritia-form form-id="FORM_ID"&gt;&lt;/claritia-form&gt;</code></li></ul>
 <p>The same tab lets you choose how the form appears: in the page, or as a popup, a slide-in, a corner button or a side tab.</p>
-<p><img src="/assets/blog/ui/ui-forms-share.webp?v=3" alt="Claritia's share panel with the form link, the embed code and display options" width="1318" height="742" loading="lazy"></p>
+<p><img src="/assets/blog/ui/ui-forms-share.webp?v=4" alt="Claritia's share panel with the form link, the embed code and display options" width="1318" height="742" loading="lazy"></p>
 <p>Then add it to your site:</p>
 <ol><li>In the Webflow Designer, drag an <strong>Embed</strong> element to the spot where the form should go.</li><li>Paste the code and save.</li><li>Remove the old form block, so visitors don't find two forms.</li></ol>
 <p>The script loads after the page, so your content appears first and the form follows.</p>
 <h2 id="step-4-connect-an-existing-webflow-form-to-claritia">Step 4: Connect an existing Webflow form to Claritia</h2>
 <p>If you kept your form in step 1, skip steps 2 and 3 and start here. Your visitors won't notice a change.</p>
 <p>Webflow can send a webhook, an automatic message from one tool to another, each time someone submits a form. Claritia receives it and treats the submission like one from its own forms:</p>
-<figure class="bl-vis bl-v-steps bl-v-steps--row"><p class="bl-v-h">From your Webflow form to a reply</p><ol style="--n:4"><li style="--i:0"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-form"/></svg></span><span><b>Someone submits</b><small>On your own Webflow form</small></span></li><li style="--i:1"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-link"/></svg></span><span><b>Webflow sends a webhook</b><small>The answers reach Claritia</small></span></li><li style="--i:2"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-save"/></svg></span><span><b>The answers are saved</b><small>And sent to your CRM, from Growth</small></span></li><li style="--i:3"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-mail"/></svg></span><span><b>A follow-up goes out</b><small>From the workflow you approved</small></span></li></ol></figure>
+<figure class="bl-vis bl-v-steps bl-v-steps--row"><p class="bl-v-h">From your Webflow form to a reply</p><ol style="--n:4"><li style="--i:0"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-form"/></svg></span><span><b>Someone submits</b><small>On your own Webflow form</small></span></li><li style="--i:1"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-link"/></svg></span><span><b>Webflow sends a webhook</b><small>The answers reach Claritia</small></span></li><li style="--i:2"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-save"/></svg></span><span><b>The answers are saved</b><small>And sent to your CRM, from Growth</small></span></li><li style="--i:3"><span class="bl-v-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#sp-mail"/></svg></span><span><b>A follow-up goes out</b><small>From your workflow</small></span></li></ol></figure>
 <p>This route suits a short form that already looks the way you want. It adds nothing to the form itself, so the analytics company's 12 questions would still sit on one long page.</p>
 <h2 id="step-5-connect-a-webflow-form-to-hubspot">Step 5: Connect a Webflow form to HubSpot</h2>
 <p>From Growth, or in the free trial, connect <a href="/integrations/hubspot">HubSpot</a> to Claritia by signing in. Each submission then becomes a HubSpot contact, whether it came from an embedded form or your own Webflow form.</p>
@@ -282,27 +282,27 @@
 <p>All four of these tools work on a Webflow site. They differ in how they get onto your page and in what happens after someone submits. Their prices were read on December 22, 2026.</p>
 <h3 id="1-claritia">1. Claritia</h3>
 <p><a href="/">Claritia</a> is an agentic marketing platform for forms, email, social posts and campaigns, and it's the one we make. It suits you if the form and its follow-up emails should live in one place.</p>
-<p><a href="/"><img src="/assets/blog/tools/claritia-home.webp?v=3" alt="Claritia homepage" width="1440" height="900" loading="lazy"></a></p>
-<p>Describe the form in a sentence, or start from a template. Claritia then drafts follow-up emails in your brand's voice, and they wait for your approval before anything goes out.</p>
+<p><a href="/"><img src="/assets/blog/tools/claritia-home.webp?v=4" alt="Claritia homepage" width="1440" height="900" loading="lazy"></a></p>
+<p>Describe the form in a sentence, or start from a template. Claritia then drafts follow-up emails in your brand's voice.</p>
 <ul><li><strong>On every plan:</strong> pages, logic, the progress bar, submissions from your own Webflow form and a follow-up email workflow. The trial takes 250 submissions, and the Free plan takes 100 a month.</li><li><strong>On Growth, at $59 a month or $47 billed yearly:</strong> HubSpot, no Claritia badge, and your own wording and timing in the follow-up emails. It includes 2,500 submissions and 10,000 emails a month.</li></ul>
 <p><strong>Look elsewhere if</strong> you need a Zapier or Make app, because Claritia's aren't listed yet. It can't book meetings either, so you would add a scheduling tool.</p>
 <h3 id="2-hubspot-forms">2. HubSpot forms</h3>
 <p><a href="https://www.hubspot.com/products/marketing/forms" target="_blank" rel="noopener">HubSpot forms</a> is the form builder in HubSpot's Marketing Hub. If HubSpot is already your CRM, it saves visitors as contacts without a second tool.</p>
-<p><a href="https://www.hubspot.com/products/marketing/forms" target="_blank" rel="noopener"><img src="/assets/blog/tools/hubspot-forms.webp?v=3" alt="HubSpot forms homepage" width="1440" height="900" loading="lazy"></a></p>
+<p><a href="https://www.hubspot.com/products/marketing/forms" target="_blank" rel="noopener"><img src="/assets/blog/tools/hubspot-forms.webp?v=4" alt="HubSpot forms homepage" width="1440" height="900" loading="lazy"></a></p>
 <p>It includes:</p>
 <ul><li>A drag-and-drop editor, with templates for newsletter sign-ups, downloads and event registration</li><li>Forms you can embed, or publish as their own page</li><li>Follow-up emails that start from a submission</li><li>Reports on views, submissions and conversion rate</li></ul>
 <p>On Webflow, the HubSpot app embeds these forms or maps your Webflow form to HubSpot.</p>
 <p><strong>Look elsewhere if</strong> you need logic on a small budget. HubSpot's multi-step forms need a Starter plan, and conditional logic needs Marketing Hub or Content Hub Professional. Marketing Hub Professional is $800 a month billed yearly, plus $3,000 for onboarding. Our guide to <a href="/blog/hubspot-forms">HubSpot forms</a> lists what each plan includes.</p>
 <h3 id="3-typeform">3. Typeform</h3>
 <p><a href="https://www.typeform.com/" target="_blank" rel="noopener">Typeform</a> is an online form builder for forms and quizzes that ask one question at a time, like a chat. Each question can depend on the last answer, and it can draft a form from a written prompt.</p>
-<p><a href="https://www.typeform.com/" target="_blank" rel="noopener"><img src="/assets/blog/tools/typeform.webp?v=3" alt="Typeform homepage" width="1440" height="900" loading="lazy"></a></p>
+<p><a href="https://www.typeform.com/" target="_blank" rel="noopener"><img src="/assets/blog/tools/typeform.webp?v=4" alt="Typeform homepage" width="1440" height="900" loading="lazy"></a></p>
 <p>A Typeform can also:</p>
 <ul><li>Accept video and audio replies</li><li>Take Stripe payments and book Calendly meetings</li><li>Send answers to tools such as HubSpot, Google Sheets and Notion</li><li>Sum up themes and sentiment with AI</li></ul>
 <p>Its Webflow app adds the form without custom code and works on a free Webflow account, which makes it the easiest embed for a Starter site.</p>
 <p><strong>Look elsewhere if</strong> you expect many replies or want a popup. The free plan stops at 10 responses a month, and Basic costs $28 a month billed yearly for 100. The app supports the standard inline embed only.</p>
 <h3 id="4-jotform">4. Jotform</h3>
 <p><a href="https://www.jotform.com/" target="_blank" rel="noopener">Jotform</a> is a form builder for collecting more than contact details, such as payments, signatures and documents. It suits teams that run many kinds of form.</p>
-<p><a href="https://www.jotform.com/" target="_blank" rel="noopener"><img src="/assets/blog/tools/jotform.webp?v=3" alt="Jotform homepage" width="1440" height="900" loading="lazy"></a></p>
+<p><a href="https://www.jotform.com/" target="_blank" rel="noopener"><img src="/assets/blog/tools/jotform.webp?v=4" alt="Jotform homepage" width="1440" height="900" loading="lazy"></a></p>
 <ul><li><strong>Smarter questions:</strong> conditional logic, prefilled fields, translations and answer piping, which repeats an earlier answer in a later question.</li><li><strong>Payments:</strong> one-time or recurring, through many gateways.</li><li><strong>After submit:</strong> PDFs made from answers, and connections to CRMs and spreadsheets.</li><li><strong>Related tools:</strong> tables, approval workflows, e-signatures and reports.</li></ul>
 <p>The free plan includes 5 forms and 100 submissions a month. Bronze costs $34 a month billed yearly, for 25 forms and 1,000 submissions.</p>
 <p><strong>Look elsewhere if</strong> you want an app. Jotform has none in the Webflow Marketplace, so you paste its code into a Code Embed element, which needs a paid site plan.</p>
@@ -377,6 +377,6 @@
 </footer>
 
 <script src="/assets/site.js?v=18" defer></script>
-<script src="/assets/recook/recook.js?v=17" defer></script>
+<script src="/assets/recook/recook.js?v=18" defer></script>
 </body>
 </html>

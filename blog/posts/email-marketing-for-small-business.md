@@ -446,4 +446,4 @@ A small list that hears from you every month will do more for your business than
 
 Start today with the sentence that tells people what they'll get for joining. Priya's was "Two emails a month, and 10% off your first year." The form, the welcome email and the first newsletter all follow from it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card. Type that sentence, and it will draft the form and the welcome email for you to approve.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days with no card. Type that sentence, and it will draft the form and the welcome email.

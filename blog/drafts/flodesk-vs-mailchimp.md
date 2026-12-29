@@ -217,7 +217,7 @@ If the prices come out close, choose the tool you find easier to use. You'll ope
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform that writes your emails, social posts and forms as one campaign, then waits for your approval. It is our product. It suits you if email is only the first part of the job.
+[Claritia](/) is an agentic marketing platform that writes your emails, social posts and forms as one campaign. It is our product. It suits you if email is only the first part of the job.
 
 The florist's open studio is a good example. The invitation email is one piece of it. She also needs a post for the week before, another for the day itself, and a form for people who'd like a quote. In most email tools, she would make the email and then create the rest somewhere else. That means describing the same event several times, and changing it in several places if the date moves.
 
@@ -235,7 +235,7 @@ when: Monday at 12:00
 Getting married this year? Come and see the flowers before you choose them.
 Our studio is open on Saturday, March 6. Bring your colors, your questions and a friend.
 The link in our profile has the details.
-pop: check | Waiting for your approval | Nothing posts before that
+pop: check | All in one place | The email, the posts and the form
 :::
 
 The Growth plan costs $59 a month with 10,000 emails, and there is no charge for the size of the list. The flower studio's 6,000 people, at four emails a month, would need 24,000 emails, which comes to $89 with two extra packs. For email alone, Flodesk costs less and has the more artful templates, so we'd recommend it to someone who only sends a newsletter.

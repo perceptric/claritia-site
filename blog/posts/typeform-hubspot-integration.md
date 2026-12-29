@@ -223,7 +223,7 @@ pop: users | Three jobs left | Name one person before you go live
 
 Before you go live, agree who checks new contacts and how often.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write the reply your next lead gets, approve it once and have it go out on its own.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to write the reply your next lead gets, and have it go out on its own.
 
 ## Common problems with the Typeform HubSpot integration
 
@@ -265,7 +265,7 @@ Answers from before you connected may not be in HubSpot yet. Typeform's HubSpot 
 
 [Claritia](/) is an AI marketing platform for forms, follow-up emails, social posts and campaigns. It suits you if the reply is the missing step, because the form answer can start an email and send the contact to HubSpot at the same time.
 
-You describe the form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and you approve them before they're switched on.
+You describe the form in one sentence or start from one of 1,000 templates. Claritia writes the follow-up emails for you, in your brand's voice.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
@@ -282,7 +282,7 @@ title: Elena's request, answered the same evening
 form | Elena submits your typeform | It looks the same to her
 lock | Claritia checks the answer | With your Typeform secret
 users | HubSpot gets the contact | Ready for the morning
-mail | Elena gets your email | The one you approved last week
+mail | Elena gets your email | The one you wrote last week
 :::
 
 The email can be short. This one sets a deadline and asks one useful question:

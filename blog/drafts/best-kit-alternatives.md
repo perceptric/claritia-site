@@ -68,7 +68,7 @@ The prices were read on December 22 and 28, 2026, and Claritia's on December 29.
 
 [Claritia](/) is an AI marketing platform for email, social posts and forms. In Kit, launching a workshop means writing some emails. In practice you also need a page where people can sign up and two weeks of posts to tell them about it, and those are usually made somewhere else, late in the evening.
 
-With Claritia you'd type something like "Fill 20 places on my spring SQL course by April 10." It plans the emails, posts and page, puts them on a calendar and writes a first version of each in a tone it picked up from your website. You rewrite the parts that don't sound like you and approve the ones you want to use. On the Growth plan, the form can take the course fee through Stripe as well.
+With Claritia you'd type something like "Fill 20 places on my spring SQL course by April 10." It plans the emails, posts and page, puts them on a calendar and writes a first version of each in a tone it picked up from your website. You rewrite the parts that don't sound like you. On the Growth plan, the form can take the course fee through Stripe as well.
 
 It can run a [welcome series](/blog/welcome-email) too, with waits and different paths depending on what a reader does. That's the feature people usually leave Kit's free plan for.
 

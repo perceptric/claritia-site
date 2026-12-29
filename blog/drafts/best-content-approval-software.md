@@ -49,13 +49,13 @@ The prices are for the plan you'd need for approvals. We read them on the compan
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams where one person has the last word on emails and posts
+- **Best for:** small teams that check and send emails and posts in one place
 - **Pricing:** from $59 a month on Growth, or $47 billed yearly
-- **What stands out:** approval is always on, for people and for the AI
+- **What stands out:** the version that was approved is the one that's sent
 
-[Claritia](/platform/campaigns) is a marketing platform that writes, plans and sends emails and social posts. Approval is part of how it works and can't be switched off. Nothing is sent, scheduled or published until an owner says yes, and that includes everything the AI writes.
+[Claritia](/platform/campaigns) is a marketing platform that writes, plans and sends emails and social posts. Approval is included on every plan, for the work your team writes and for the AI's drafts.
 
-The person approving opens the finished email with its subject line, its recipients and its sending time, and approves exactly that. There's no exporting afterward, so an older version can't slip in between the yes and the sending. If something needs changing, they leave a comment beside it and the email waits.
+The person approving opens the finished email with its subject line, its recipients and its sending time, and approves exactly that. There's no exporting afterward, so an older version can't slip in between the check and the sending. If something needs changing, they leave a comment beside it and the email waits.
 
 Social posts work the same way, so a campaign with three emails and ten posts can be checked in one sitting. Teammates and reviewers are unlimited on paid plans.
 
@@ -299,7 +299,7 @@ It also helps to look at the last piece that went out late or wrong and find whe
 
 Then test it with your slowest reviewer. Send them a real draft on a Wednesday and see whether you have an answer by Friday without a reminder. If you approve only three things a month, you probably don't need software at all, and the log and the email below will be enough.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an email and its posts, and see how they wait for you before anything is sent.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an email and its posts and check them together.
 
 ## Keep an approval log
 

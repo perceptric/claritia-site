@@ -76,7 +76,7 @@ Claritia's prices assume four emails a month to everyone. beehiiv's are for Lite
 
 [Claritia](/) is an AI marketing platform for email, social posts and forms with landing pages. AWeber gives you the tools to build and send emails, and the writing is up to you. Claritia takes on more of that work. If you sell a password manager, you could type "get sign-ups for May's webinar on sharing passwords safely," and it would lay out what to send and when on a calendar, with a draft of each piece.
 
-You then read the drafts, change what you want and approve them. Nothing goes out before that. The wording and design follow your website, which the AI agent, Tia, reads when you set up your account.
+You then read the drafts and change what you want. The wording and design follow your website, which the AI agent, Tia, reads when you set up your account.
 
 You can also hand parts of a campaign to other people. One person might check the email while another picks a screenshot for LinkedIn, and both can log in at no extra cost on a paid plan.
 

@@ -187,7 +187,7 @@ pop: chat | One reply tells you which | So ask about the quote itself
 
 If it's the last one, send the summary the same day, while they still plan to share it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your first follow-up email drafted for you, and approve it before it goes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to get your first follow-up email drafted for you.
 
 ### 5. Follow-up email after one week
 
@@ -341,7 +341,7 @@ A few habits keep your emails welcome:
 
 ## How Claritia sends follow-up emails
 
-[Claritia](/) is our agentic marketing platform, and it sends follow-ups that begin with a form. Someone fills in the form, an email workflow starts, and the next message goes out without anyone having to remember it. You can build the form from a sentence or from one of 1,000 templates. Claritia drafts the emails in your brand's voice, and nothing sends until you approve it.
+[Claritia](/) is our agentic marketing platform, and it sends follow-ups that begin with a form. Someone fills in the form, an email workflow starts, and the next message goes out without anyone having to remember it. You can build the form from a sentence or from one of 1,000 templates. Claritia drafts the emails in your brand's voice.
 
 A workflow can wait, then branch on whether someone clicked the link in your last email. Marcus gets the booking link right after he asks for a demo. What happens next depends on that link:
 

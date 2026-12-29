@@ -309,7 +309,7 @@ The best choice depends on where your leads get stuck. HubSpot and OptinMonster 
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts the follow-up emails in your brand's voice, and they wait for your approval. What you get depends on the plan:
+You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts the follow-up emails in your brand's voice. What you get depends on the plan:
 
 - **Every plan, the Free one included:** hidden fields, spam protection and a follow-up email after each submission. Slack gets an alert with the answers.
 - **Growth, at $59 a month or $47 billed yearly:** leads also go to your CRM.

@@ -187,7 +187,7 @@ This makes a direct comparison depend on how often you write. The table assumes 
 
 AWeber Lite costs less than Claritia at every size in the table. Against Plus, Claritia costs less at 5,000 and 10,000 subscribers, about the same at 25,000, and more at the other sizes. If you send more than four emails a month, Claritia's price goes up. The beekeeper's launch month of 70,000 emails would cost $219: $199 for the Pro plan, which includes 50,000, and $20 for another 20,000.
 
-The other difference is how much of the work the tool does. AWeber sends the emails that you plan and write. Claritia starts earlier. You type a goal, such as "Open enrollment for spring beekeeping", and it plans the series, writes the emails and social posts, makes the sign-up form and gives everything a date. You can change any part of it, and nothing goes out until you approve it. When someone enrolls, a workflow can continue with the emails that follow:
+The other difference is how much of the work the tool does. AWeber sends the emails that you plan and write. Claritia starts earlier. You type a goal, such as "Open enrollment for spring beekeeping", and it plans the series, writes the emails and social posts, makes the sign-up form and gives everything a date. You can change any part of it. When someone enrolls, a workflow can continue with the emails that follow:
 
 ![A Claritia workflow that greets a new customer, waits two days and sends two more emails](/assets/blog/ui/ui-email-workflow.webp)
 

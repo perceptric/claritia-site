@@ -87,7 +87,7 @@ You make the form once and choose how it appears on each page. It could sit dire
 
 ![Claritia share panel with a form link, embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
-When someone submits, a workflow can send the follow-up. If a visitor asks for a checklist at 9 pm, the email goes out at 9 pm, and a second message can follow a few days later. The AI agent drafts these in your tone of voice, and they aren't used until you've approved them. On paid plans, the lead is also sent to a CRM such as HubSpot, Pipedrive or Attio.
+When someone submits, a workflow can send the follow-up. If a visitor asks for a checklist at 9 pm, the email goes out at 9 pm, and a second message can follow a few days later. The AI agent drafts these in your tone of voice. On paid plans, the lead is also sent to a CRM such as HubSpot, Pipedrive or Attio.
 
 Every form can record campaign tags, the page and the referrer in hidden fields. Bot checks and blocking of throwaway email addresses keep most fake leads off your list. The [Claritia forms](/products/forms) page shows each display format, and there's a separate page on the [HubSpot integration](/integrations/hubspot).
 

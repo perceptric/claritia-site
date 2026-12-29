@@ -62,7 +62,7 @@ Prices come from each company's pricing page, read on December 22, 2026 (Clariti
 
 [Claritia](/platform/forms) is an AI marketing platform that covers campaigns, email, social posts, and forms with landing pages. You type in what you're promoting, for example "fill the beginner workshop on June 10," and it drafts the page, the form and the email people get after they sign up. The drafts use the colors, fonts and tone it picked up from your website.
 
-It can also write posts for Instagram, Facebook, LinkedIn and X from the same plan, and puts everything on one calendar. That's the clearest difference from the other seven tools, which leave social media to you. You can change any draft, and nothing is sent or published before you approve it.
+It can also write posts for Instagram, Facebook, LinkedIn and X from the same plan, and puts everything on one calendar. That's the clearest difference from the other seven tools, which leave social media to you. You can change any draft.
 
 After the sign-up, an automated workflow can take over. It might send a confirmation, wait two days, and then send a different message to people who answered a question a certain way. The page itself goes on your own website.
 

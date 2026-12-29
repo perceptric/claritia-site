@@ -223,7 +223,7 @@ Claritia is the most expensive one here if all you want is posts. It also comes 
 
 ## A New Listing in Claritia
 
-[Claritia](/solutions/real-estate) is an AI marketing platform for social posts, email and forms. A new listing usually needs posts, an email to the buyers on your list, and a page where people can ask to see it. You type in the address and the facts, and Claritia drafts all of that together, with a different post for each network. You change what you want and approve it, and only then does it go out.
+[Claritia](/solutions/real-estate) is an AI marketing platform for social posts, email and forms. A new listing usually needs posts, an email to the buyers on your list, and a page where people can ask to see it. You type in the address and the facts, and Claritia drafts all of that together, with a different post for each network. You change what you want, and it goes out on the day you pick.
 
 It can only be as good as what you tell it. If you put in "3 bed, 1.5 bath," you'll get three beds and a bath and a half. Put in the piano.
 
@@ -263,7 +263,7 @@ You already know more about your part of town than anyone who follows you. You k
 
 If four a week sounds like a lot, begin with two. Next Monday, write one about a place and one that answers something a client asked you last week.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and approve every post before it goes up.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, no card needed, and plan your next month of posts.
 
 ## FAQ
 

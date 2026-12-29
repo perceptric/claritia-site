@@ -192,7 +192,7 @@ Do look through next week's posts every Friday, once they're going out by themse
 
 [Claritia](/platform/social) is for when the posts are only one part of it. The invitations in our example all lead to a form. An email to people who came in March would probably fill a few places as well. In separate tools that's three places to write the same date, and three to change it when the date moves.
 
-In Claritia you'd type "Fill 12 places at our beginners' video session on July 24," and it would draft the posts, the emails and the form, each with a day. You'd rewrite the ones that don't sound like you, approve them, and they'd go out on time. Afterward you can see how many sign-ups came from each post, without asking anyone on the call.
+In Claritia you'd type "Fill 12 places at our beginners' video session on July 24," and it would draft the posts, the emails and the form, each with a day. You'd rewrite the ones that don't sound like you, and they'd all go out on time. Afterward you can see how many sign-ups came from each post, without asking anyone on the call.
 
 ![A March calendar in Claritia with 16 posts planned across four networks](/assets/blog/ui/ui-social-calendar.webp)
 

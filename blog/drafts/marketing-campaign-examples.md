@@ -271,7 +271,7 @@ The two emails that brought in three sign-ups each look the same in that table, 
 
 That one week is a page, three emails, a video post and a screenshot. If the session then moves to Friday, the date has to change in all of them.
 
-[Claritia](/platform/campaigns) is an AI marketing platform that keeps those pieces together. You write one line, such as "Fill the last nine places in our live setup session next Thursday." It suggests the pieces and the days, puts them on one calendar, and drafts the emails, the posts and the sign-up form. You throw out what you don't need and add what only you know, like which customer would let you show their inbox. Every piece waits there until you say yes to it.
+[Claritia](/platform/campaigns) is an AI marketing platform that keeps those pieces together. You write one line, such as "Fill the last nine places in our live setup session next Thursday." It suggests the pieces and the days, puts them on one calendar, and drafts the emails, the posts and the sign-up form. You throw out what you don't need and add what only you know, like which customer would let you show their inbox.
 
 ![A spring release campaign in Claritia, planned over five days with emails, posts and a workshop sign-up](/assets/blog/ui/ui-campaigns-calendar.webp)
 

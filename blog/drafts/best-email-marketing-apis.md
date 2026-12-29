@@ -69,9 +69,9 @@ Prices and limits are from the companies' own pages, read on December 22, 2026, 
 
 After that, the two of you can work separately. If the wording or the logo changes next month, the marketer edits the design and your code stays the same.
 
-Marketing email is handled inside the app. Your colleague describes a campaign, and Claritia drafts the newsletter, the social posts and a sign-up form for them to edit and approve. Series can start when someone fills in a form or joins a list, or from a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment. Webhooks and an MCP server are available on every plan.
+Marketing email is handled inside the app. Your colleague describes a campaign, and Claritia drafts the newsletter, the social posts and a sign-up form. Series can start when someone fills in a form or joins a list, or from a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment. Webhooks and an MCP server are available on every plan.
 
-The API doesn't cover everything. Campaigns are planned and approved in Claritia, so you can't run a whole one from code. It also isn't built around custom events from your product, such as "project created."
+The API doesn't cover everything. Campaigns are planned in Claritia, so you can't run a whole one from code. It also isn't built around custom events from your product, such as "project created."
 
 **What you'd still build:** very little for receipts, newsletters and sign-up emails. If your series need to react to events in your app, ask about it before you plan the work, or choose Loops or Customer.io.
 

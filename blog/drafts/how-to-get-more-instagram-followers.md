@@ -205,7 +205,7 @@ With 25 a week from new users and, say, 100 more from the posts and the collab, 
 
 ## Where Claritia Fits
 
-We make [Claritia](/platform/social). It can plan the month's posts for you, write the captions in your tone from a line or two, and publish them at the times you set, after you've approved each one. Comments from Instagram and Facebook come into one inbox, and you can see how your followers and reach change.
+We make [Claritia](/platform/social). It can plan the month's posts for you, write the captions in your tone from a line or two, and publish them at the times you set. Comments from Instagram and Facebook come into one inbox, and you can see how your followers and reach change.
 
 It can't film your product, message the microphone company or add the line to your app, and those three do most of the work here. You don't need any paid tool to follow this guide. If you'd like help keeping up the three posts a week, and you send emails to customers as well, there's a [Free plan](/pricing) for one social account and 500 emails a month. The next one is $59.
 

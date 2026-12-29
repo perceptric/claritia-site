@@ -188,9 +188,7 @@ If you can't decide between Starter and Unlimited, begin with Starter. The page 
 
 ## Claritia as an alternative to GoHighLevel
 
-[Claritia](/platform/campaigns) is our product, and it does a smaller job than HighLevel. It plans and writes your marketing campaigns. You tell it what's happening, for example "our new class starts on September 8," and it plans the emails, the social posts, the form and the landing page on one calendar. It drafts all of them in the style of your business, and nothing goes out until an owner has approved it.
-
-![Claritia asking for approval before it sends an email to a list of people on the free plan](/assets/blog/ui/ui-ai-approval.webp)
+[Claritia](/platform/campaigns) is our product, and it does a smaller job than HighLevel. It plans and writes your marketing campaigns. You tell it what's happening, for example "our new class starts on September 8," and it plans the emails, the social posts, the form and the landing page on one calendar. It drafts all of them in the style of your business.
 
 The Growth plan costs $59 a month, or $47 when billed yearly, and 10,000 emails are included. A smaller Free plan sends 500 emails a month, for one person. For the clinic in our first example, this means that the 8,000 emails don't add anything to the bill. As with HighLevel, there's no limit on contacts, or on teammates once you're on a paid plan. An agency pays for one plan per client.
 

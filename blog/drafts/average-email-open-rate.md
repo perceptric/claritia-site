@@ -212,7 +212,7 @@ If your number is lower than you'd like, these are worth trying, starting with t
 
 ## Open Rates in Claritia
 
-Claritia is an AI marketing platform that writes and sends your emails, and afterwards [you can see who opened, clicked and bought](/platform/email). You can ask it to write two subject lines and send one to each half of your list, then compare them. You can ask in plain words how an email did, and it'll tell you which links people clicked. Nothing is sent before you've approved it.
+Claritia is an AI marketing platform that writes and sends your emails, and afterwards [you can see who opened, clicked and bought](/platform/email). You can ask it to write two subject lines and send one to each half of your list, then compare them. You can ask in plain words how an email did, and it'll tell you which links people clicked.
 
 ![A result in Claritia, read from a chat: how many emails were delivered, the click rate, the sign-ups and the top link](/assets/blog/ui/ui-mcp-results.webp)
 

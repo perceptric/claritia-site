@@ -8,10 +8,10 @@
     "short": "One place for every campaign",
     "icon": "users",
     "title": "Marketing Software for Marketing Teams",
-    "desc": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.",
+    "desc": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team makes it theirs.",
     "h1": "One place for your",
     "tone": "whole marketing team",
-    "lead": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.",
+    "lead": "Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team makes it theirs.",
     "crumb": "Spring launch",
     "ask": "Plan the spring launch and give each task an owner.",
     "tools": 6,
@@ -42,14 +42,14 @@
       "tag:Waiting"
      ],
      [
-      "icon:check|Approve the plan",
+      "icon:check|Use this plan",
       "You",
       "Mar 1",
       "tag:Needs you"
      ]
     ],
     "acts": [
-     "Approve the plan",
+     "Use this plan",
      "Open the campaign"
     ],
     "how": [
@@ -132,10 +132,10 @@
     "short": "Marketing without a full team",
     "icon": "flag",
     "title": "Marketing Software for Founders",
-    "desc": "Tell Claritia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 14 days.",
+    "desc": "Tell Claritia what you want to launch. Claritia plans the campaign and writes the emails and posts. Free for 14 days.",
     "h1": "Run your marketing",
     "tone": "without a full team",
-    "lead": "Tell Claritia what you want to launch. Claritia plans it, writes the emails and posts, and waits for your OK. Free for 14 days.",
+    "lead": "Tell Claritia what you want to launch. Claritia plans it and writes the emails and posts. Free for 14 days.",
     "crumb": "Launch",
     "ask": "We launch the new plan on Monday. What should we send?",
     "tools": 5,
@@ -179,7 +179,7 @@
      ]
     ],
     "acts": [
-     "Approve all 5",
+     "Schedule all 5",
      "Change the email"
     ],
     "how": [
@@ -507,7 +507,7 @@
     "crumb": "Calendar",
     "ask": "Plan next week's posts around the spring report.",
     "tools": 3,
-    "say": "I wrote 5 posts at your best times. They wait for your OK on the calendar.",
+    "say": "I wrote 5 posts at your best times. They're on the calendar.",
     "head": [
      "Day",
      "Post",
@@ -541,7 +541,7 @@
      ]
     ],
     "acts": [
-     "Approve all 5",
+     "Schedule all 5",
      "Next week"
     ],
     "how": [
@@ -1002,7 +1002,7 @@
      ]
     ],
     "acts": [
-     "Approve the workflow",
+     "Publish the workflow",
      "Change the timing"
     ],
     "how": [
@@ -1122,7 +1122,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the email"
     ],
     "how": [
@@ -1362,7 +1362,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the posts"
     ],
     "how": [
@@ -1383,7 +1383,7 @@
      [
       "pen",
       "Posts in your voice",
-      "Claritia writes LinkedIn posts from your report in the words you use, and you approve each one."
+      "Claritia writes LinkedIn posts from your report in the words you use."
      ]
     ],
     "works": [
@@ -1478,7 +1478,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the form"
     ],
     "how": [
@@ -1542,8 +1542,8 @@
       "Yes. There are {forms} ready-made healthcare forms. Start from one and change it in the editor or ask Claritia."
      ],
      [
-      "Who approves what our clinic sends?",
-      "You do. Tia writes the drafts, and a person at your clinic reads and approves them first."
+      "Who writes what our clinic sends?",
+      "Tia writes the first drafts, and a person at your clinic checks the medical details."
      ]
     ]
    },
@@ -1594,7 +1594,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the email"
     ],
     "how": [
@@ -1615,7 +1615,7 @@
      [
       "social",
       "Listings on social",
-      "Claritia writes posts for each listing and puts them on the calendar for your approval."
+      "Claritia writes posts for each listing and puts them on the calendar."
      ]
     ],
     "works": [
@@ -1710,7 +1710,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the posts"
     ],
     "how": [
@@ -1731,7 +1731,7 @@
      [
       "cal",
       "Posts on one calendar",
-      "Plan posts for open days and term dates on one calendar, and approve each one."
+      "Plan posts for open days and term dates on one calendar."
      ]
     ],
     "works": [
@@ -1942,7 +1942,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the offer"
     ],
     "how": [
@@ -2168,7 +2168,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the emails"
     ],
     "how": [
@@ -2189,7 +2189,7 @@
      [
       "cal",
       "Events on one calendar",
-      "Plan the emails and posts for each event on one calendar, and approve each one."
+      "Plan the emails and posts for each event on one calendar."
      ]
     ],
     "works": [
@@ -2233,7 +2233,7 @@
      ],
      [
       "Can volunteers help with the marketing?",
-      "Yes. Teammates are free on every paid plan, so you can invite anyone who’d like to write, check or approve."
+      "Yes. Teammates are free on every paid plan, so you can invite anyone who’d like to write or check."
      ]
     ]
    },
@@ -2284,7 +2284,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change the email"
     ],
     "how": [
@@ -2364,10 +2364,10 @@
     "short": "Plan every piece of a launch",
     "icon": "flag",
     "title": "Product Launch Campaigns for Every Channel",
-    "desc": "Tell Claritia what you are launching. Claritia plans the emails, posts and landing page, gives each a date, and waits for your OK.",
+    "desc": "Tell Claritia what you are launching. Claritia plans the emails, posts and landing page and gives each one a date.",
     "h1": "Launch with",
     "tone": "every piece planned",
-    "lead": "Tell Claritia what you are launching. Claritia plans the emails, posts and landing page, gives each a date and waits for your OK.",
+    "lead": "Tell Claritia what you are launching. Claritia plans the emails, posts and landing page and gives each one a date.",
     "crumb": "Report launch",
     "ask": "We publish our 2027 report on March 3. Plan the launch.",
     "tools": 6,
@@ -2411,7 +2411,7 @@
      ]
     ],
     "acts": [
-     "Approve all 7",
+     "Schedule all 7",
      "Open the campaign"
     ],
     "how": [
@@ -2426,8 +2426,8 @@
      ],
      [
       "check",
-      "You approve each piece",
-      "Each piece waits for an approver. Nothing is sent or posted until an owner confirms."
+      "Your team works on it together",
+      "Give each piece an owner and a date, and leave comments right next to the work."
      ],
      [
       "chart",
@@ -2526,7 +2526,7 @@
      ]
     ],
     "acts": [
-     "Approve the workflow",
+     "Publish the workflow",
      "Change the steps"
     ],
     "how": [
@@ -2601,14 +2601,14 @@
     "short": "A week of posts in one ask",
     "icon": "social",
     "title": "Plan a Week of Social Media Posts With AI",
-    "desc": "Ask Claritia for a week of posts. Claritia writes them in your brand voice, puts them on the calendar and waits for your approval.",
+    "desc": "Ask Claritia for a week of posts. Claritia writes them in your brand voice and puts them on the calendar.",
     "h1": "A week of posts",
     "tone": "in one ask",
-    "lead": "Ask Claritia for a week of posts. Claritia writes them in your brand voice, puts them on the calendar and waits for your approval.",
+    "lead": "Ask Claritia for a week of posts. Claritia writes them in your brand voice and puts them on the calendar.",
     "crumb": "Next week",
     "ask": "Write next week's posts for LinkedIn and Instagram.",
     "tools": 4,
-    "say": "I wrote 5 posts and spread them over the week at times your posts did best. All 5 wait for your approval.",
+    "say": "I wrote 5 posts and spread them over the week at times your posts did best. All 5 are on the calendar.",
     "head": [
      "Post",
      "Network",
@@ -2648,7 +2648,7 @@
      ]
     ],
     "acts": [
-     "Approve all 5",
+     "Schedule all 5",
      "Change a post"
     ],
     "how": [
@@ -2664,7 +2664,7 @@
      [
       "cal",
       "On one calendar",
-      "See every post by day or week, move it by dragging, and approve it when it is ready."
+      "See every post by day or week, and move it by dragging."
      ],
      [
       "chat",
@@ -2713,7 +2713,7 @@
      ],
      [
       "Can I change a post before it goes out?",
-      "Yes. Edit the words, the photo or the time, or ask Tia for another version. Nothing goes out until you approve it."
+      "Yes. Edit the words, the photo or the time, or ask Tia for another version."
      ]
     ]
    },
@@ -2881,7 +2881,7 @@
      ]
     ],
     "acts": [
-     "Approve all 7",
+     "Schedule all 7",
      "Set the goal"
     ],
     "how": [
@@ -2996,7 +2996,7 @@
      ]
     ],
     "acts": [
-     "Approve the emails",
+     "Schedule the emails",
      "Change the audience"
     ],
     "how": [
@@ -3292,10 +3292,10 @@
     "short": "Free for 14 days",
     "icon": "home",
     "title": "Small Business Marketing Software",
-    "desc": "Try Claritia free for 14 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $59 a month.",
+    "desc": "Try Claritia free for 14 days with unlimited forms. Claritia plans and writes your emails and posts. Growth is $59 a month.",
     "h1": "Big marketing for",
     "tone": "a small team",
-    "lead": "Try it free for 14 days with unlimited forms. Claritia plans your emails and posts, and nothing goes out until you say yes.",
+    "lead": "Try it free for 14 days with unlimited forms. Claritia plans and writes your emails and posts.",
     "crumb": "This week",
     "ask": "What should we send this week?",
     "tools": 4,
@@ -3328,7 +3328,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change one"
     ],
     "how": [
@@ -3344,7 +3344,7 @@
      [
       "spark",
       "Claritia does the drafting",
-      "Claritia writes emails and posts in your voice. You check them and say yes."
+      "Claritia writes emails and posts in your voice. You change what you like."
      ],
      [
       "bolt",
@@ -3513,10 +3513,10 @@
     "short": "Salesforce sync and no limits on submissions",
     "icon": "shield",
     "title": "Enterprise Marketing Software for Large Teams",
-    "desc": "Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.",
+    "desc": "Unlimited submissions, two-way Salesforce sync and your own domain for forms.",
     "h1": "Built for",
     "tone": "larger marketing teams",
-    "lead": "Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.",
+    "lead": "Unlimited submissions, two-way Salesforce sync and your own domain for forms.",
     "crumb": "Salesforce",
     "ask": "Is the Salesforce sync healthy?",
     "tools": 2,
@@ -3564,8 +3564,8 @@
      ],
      [
       "lock",
-      "Owners confirm",
-      "Only workspace owners can confirm a send, a schedule or a publish. Each piece can name its own approver."
+      "Clear roles",
+      "Sending and publishing are for workspace owners. Everyone else can write, edit and comment."
      ],
      [
       "in",

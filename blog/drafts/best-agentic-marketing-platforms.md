@@ -25,13 +25,11 @@ Most of these platforms include:
 - Your contacts, with some history for each one
 - An AI that turns a written request into a campaign
 - Email, and sometimes texts, social posts or forms
-- A step where a person approves the work
 
 ## What to look for in an agentic marketing platform
 
 - **Where does your customer data live today?** Pick a platform that connects to that place, because the AI can't plan around orders or conversations it never sees.
 - **How much does the AI plan by itself?** Some of these build a whole campaign, some build automations, and some only help with the writing.
-- **Who approves the work?** Check whether approval comes with your plan. One platform here only lists email approvals on its most expensive tier.
 - **What makes the bill go up?** It could be contacts, emails, users, clients or AI credits. Work out which of those will grow fastest for you.
 
 ## The 7 best agentic marketing platforms in 2027
@@ -62,7 +60,7 @@ The Claritia figures are for Growth and then Pro, with extra emails added. Klavi
 
 What it knows about your customers comes from your forms, the contacts you upload, and the store or CRM you connect. You can then ask for a group in plain words, like "people who asked about bulk orders," and use it for an email. With Shopify connected, a workflow can also start when someone becomes a customer, places an order, or leaves a checkout unfinished for an hour.
 
-The AI agent, Tia, learns your colors, fonts and tone from your website. [It drafts the work](/platform/ai) and then waits, because nothing sends or posts until you've approved it.
+The AI agent, Tia, learns your colors, fonts and tone from your website. [It drafts the work](/platform/ai) and puts it all on one calendar.
 
 The biggest gap is sales. Claritia has no pipeline or deal tracking, so it can't tell you that a buyer has been on the phone with a colleague all week. HubSpot is the better place for that information.
 
@@ -371,7 +369,7 @@ If the answer is a spreadsheet, tidy that up first. The AI can't remind the righ
 1. **Upload about 200 real contacts.** Include people you know well, because you'll notice straight away if the AI gets something wrong about them.
 2. **Ask for one campaign you really need.** Look at who it chose before you look at the writing.
 3. **Send it to 50 people.** Wait two days, then compare the clicks in the report with what you see on your own site or in your orders.
-4. **Find the approval setting.** Make sure you know what can go out without you, and test that on your own address.
+4. **Send yourself a test.** Run the first campaign to your own address and see exactly what arrives.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days, with 1,000 emails to test on real contacts.
 
@@ -384,10 +382,6 @@ It depends on how you sell. Klaviyo is the best fit for an online store, and Cla
 ### How much does an agentic marketing platform cost?
 
 For 10,000 contacts and four emails a month, expect between $104 and $189 for the five we could price, with HighLevel's usage fees on top. HubSpot Professional starts at $890 with 2,000 contacts, plus $3,000 for onboarding.
-
-### Can these platforms send emails without my approval?
-
-Claritia won't send anything until you approve it. Klaviyo and ActiveCampaign also say that you approve changes first. For the other four, look for the approval setting before you connect your list.
 
 ### What's the difference between an agentic platform and an AI agent?
 

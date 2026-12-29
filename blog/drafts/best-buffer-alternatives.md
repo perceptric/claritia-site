@@ -72,7 +72,7 @@ We read these prices on each company's own website on December 22, 2026, and on 
 
 [Claritia](/) is an AI marketing platform that writes and schedules [social posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms). Buffer helps you publish what you've already written. Claritia starts one step earlier and drafts it for you.
 
-Think of a new feature. You'd normally write it up for LinkedIn, change it for X, and then write it again for your newsletter. In Claritia, you type in what it does and when it's out, and you get all of those as drafts on one calendar, with different wording for each network. You change what doesn't sound like you and approve the rest. Nothing is published until you do.
+Think of a new feature. You'd normally write it up for LinkedIn, change it for X, and then write it again for your newsletter. In Claritia, you type in what it does and when it's out, and you get all of those as drafts on one calendar, with different wording for each network. You change what doesn't sound like you.
 
 Whether the price works depends on email. Five channels on Buffer Team cost $60 a month, and you'd pay for an email tool on top of that. Claritia's Growth plan is $59 and includes 10,000 emails, along with unlimited teammates.
 

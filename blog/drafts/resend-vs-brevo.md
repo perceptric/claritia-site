@@ -147,7 +147,7 @@ The arrangement becomes less comfortable when the jobs begin to overlap. The day
 
 ## Claritia as an alternative to Resend and Brevo
 
-[Claritia](/platform/email) is our own agentic marketing platform, and it's meant for teams where that overlap is common. Priya connects the API once. After that, Tom can edit the receipt, the welcome series and the newsletter in the same place, and he can ask Claritia to draft any of them. Nothing he drafts goes out until it's approved.
+[Claritia](/platform/email) is our own agentic marketing platform, and it's meant for teams where that overlap is common. Priya connects the API once. After that, Tom can edit the receipt, the welcome series and the newsletter in the same place, and he can ask Claritia to draft any of them.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 

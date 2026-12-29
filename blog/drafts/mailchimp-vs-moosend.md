@@ -130,7 +130,7 @@ Many people look for a cheaper email tool because their marketing as a whole cos
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is our own product, and it can replace the first three. You ask for something like "a summer iced-tea launch to past customers", and it drafts the emails, the posts and the form together for you to approve. It can also try two versions of an email on part of your list, and send the better one to everyone else.
+[Claritia](/) is our own product, and it can replace the first three. You ask for something like "a summer iced-tea launch to past customers", and it drafts the emails, the posts and the form together. It can also try two versions of an email on part of your list, and send the better one to everyone else.
 
 ![An A/B test in Claritia where version B won and went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)
 

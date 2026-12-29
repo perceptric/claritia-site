@@ -140,7 +140,7 @@ If that describes you, publish only from HubSpot for four weeks. Write down each
 
 ![One contact shown in HubSpot and in Claritia, with the new job title matching in both](/assets/blog/ui/ui-email-crm-sync.webp)
 
-The solar company would be on Growth, at $47 a month billed yearly. That includes five social accounts, 10,000 emails a month and a login for all three people. The barn roof campaign would be one piece of work: a LinkedIn post, a quote form, and a follow-up email that goes out when a farmer fills in the form. The posts and emails wait until an owner approves them.
+The solar company would be on Growth, at $47 a month billed yearly. That includes five social accounts, 10,000 emails a month and a login for all three people. The barn roof campaign would be one piece of work: a LinkedIn post, a quote form, and a follow-up email that goes out when a farmer fills in the form. The posts and emails share one calendar.
 
 For some needs, you should choose something else. Our four networks are LinkedIn, Instagram, X and Facebook. Claritia has no lead scoring, no inbox for private messages and no brand monitoring. If you need any of those, Hootsuite or HubSpot Professional is the better choice. Our page on [how we differ from HubSpot](/compare/hubspot) covers the rest.
 

@@ -12,11 +12,11 @@
     "desc": "Tell Claritia the goal and it plans the whole launch on one calendar, from emails to posts and forms. See what each piece brought in.",
     "h1": "Your whole launch,",
     "tone": "planned in minutes",
-    "lead": "Describe your campaign. Claritia gives you a full timeline, with blog posts, email workflows and social posts for you to approve, and shows what each one brought in.",
+    "lead": "Describe your campaign. Claritia gives you a full timeline, with blog posts, email workflows and social posts, and shows what each one brought in.",
     "crumb": "Spring launch",
     "ask": "Plan the launch of our spring report.",
     "tools": 6,
-    "say": "Here is the plan: 5 pieces and 4 tasks over two weeks. The pieces are drafts until you approve them.",
+    "say": "Here is the plan: 5 pieces and 4 tasks over two weeks. All of it is written and ready to look at.",
     "head": [
      "Piece",
      "Kind",
@@ -56,7 +56,7 @@
      ]
     ],
     "acts": [
-     "Approve all 5",
+     "Schedule all 5",
      "Open the campaign"
     ],
     "secs": [
@@ -395,7 +395,7 @@
      ]
     ],
     "acts": [
-     "Approve and start",
+     "Publish",
      "Open the workflow"
     ],
     "secs": [
@@ -1291,7 +1291,7 @@
     "crumb": "Chat",
     "ask": "What should we do for the spring launch?",
     "tools": 5,
-    "say": "I planned 5 pieces and 4 tasks. I remembered your goal of 200 sign-ups. Approve the plan to start.",
+    "say": "I planned 5 pieces and 4 tasks. I remembered your goal of 200 sign-ups. Want me to start writing?",
     "head": [
      "Skill",
      "What it does"
@@ -1319,7 +1319,7 @@
      ]
     ],
     "acts": [
-     "Approve the plan",
+     "Use this plan",
      "Open Notes"
     ],
     "secs": [
@@ -1370,7 +1370,7 @@
       "crumb": "Needs you",
       "ask": "What needs me today?",
       "tools": 2,
-      "say": "You have 3 pieces to approve and 1 task to review. One task is late.",
+      "say": "You have 3 pieces to look at and 1 task to review. One task is late.",
       "head": [
        "Item",
        "Why",
@@ -1379,17 +1379,17 @@
       "rows": [
        [
         "icon:mail|The report is here",
-        "Approve the piece",
+        "Open the piece",
         "tag:Needs you"
        ],
        [
         "logo:linkedin|3 things we learned",
-        "Approve the piece",
+        "Open the piece",
         "tag:Needs you"
        ],
        [
         "logo:x|Where budgets go",
-        "Approve the piece",
+        "Open the piece",
         "tag:Needs you"
        ],
        [
@@ -1404,7 +1404,7 @@
        ]
       ],
       "acts": [
-       "Approve all 3",
+       "Schedule all 3",
        "Send one back"
       ]
      },
@@ -1443,8 +1443,8 @@
     "also": [
      [
       "check",
-      "Confirm before it acts",
-      "Sending, scheduling and publishing show a Confirm card that only an owner can approve."
+      "Learns your brand",
+      "Claritia reads your website for colors, fonts and tone, then writes in your voice."
      ],
      [
       "spark",
@@ -1498,8 +1498,8 @@
       "Yes. Claritia AI saves notes about your goals, audience, lessons and facts. You can see and edit them."
      ],
      [
-      "Will it send anything on its own?",
-      "No. Every send, schedule or publish waits for an owner to confirm."
+      "Does it write in our voice?",
+      "Yes. It reads your website for your colors, fonts and tone, and you can edit the notes it keeps."
      ],
      [
       "Can I use Claritia from Claude or ChatGPT?",
@@ -1576,8 +1576,8 @@
       "Without an account, you can make live forms and change them. With your workspace, you can also read answers, write emails, send yourself a test, schedule a campaign and read its results. Publishing and sending from your workspace need one of its owners."
      ],
      [
-      "Will it send anything without asking me?",
-      "A new email is saved as a draft first, and most AI apps check with you before they use a tool. A campaign to more than 500 people always waits for someone to confirm it in Claritia."
+      "Where do the emails it writes go?",
+      "A new email is saved as a draft in your Claritia workspace. Open it there to change the words or the design."
      ],
      [
       "Why can't I see my form in my workspace?",

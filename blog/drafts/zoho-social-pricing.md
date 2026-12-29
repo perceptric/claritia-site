@@ -198,7 +198,7 @@ Total a month, billed yearly | $52.75 | +$47
 pop: mail | Four emails to 2,500 people | 10,000 emails a month
 :::
 
-The difference is $5.75 a month, which is too small to decide the question alone. Choose by the way you prefer to work. With Zoho, you get two tools, and each does more in its own area than ours does. In Claritia, you describe a campaign once, and it drafts the posts, the emails and the form together for you to approve. Afterward you can see which of them brought in the sign-ups:
+The difference is $5.75 a month, which is too small to decide the question alone. Choose by the way you prefer to work. With Zoho, you get two tools, and each does more in its own area than ours does. In Claritia, you describe a campaign once, and it drafts the posts, the emails and the form together. Afterward you can see which of them brought in the sign-ups:
 
 ![Sign-ups from one Claritia campaign, split between two emails, an Instagram post and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
 

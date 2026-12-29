@@ -175,7 +175,7 @@ Whatever customers keep asking your support team. If "can I block out my Fridays
 
 ## What Claritia Does
 
-Claritia is an AI marketing platform for emails, social posts and forms. You tell it what you want to say, and its AI writes the email in your voice with a subject line and two versions to choose from. You edit it, and nothing goes out until you approve it. It can also send welcome emails and other automatic ones, and make the sign-up form.
+Claritia is an AI marketing platform for emails, social posts and forms. You tell it what you want to say, and its AI writes the email in your voice with a subject line and two versions to choose from. You edit it in the same place. It can also send welcome emails and other automatic ones, and make the sign-up form.
 
 ![An announcement email for a software company being written in Claritia, with the request on the left and the finished email on the right](/assets/blog/ui/ui-email-write.webp)
 

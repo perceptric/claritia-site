@@ -99,7 +99,7 @@ Two of those need explaining. Typeform's $28 plan stops at 100 responses, so you
 
 ![A Claritia workflow that starts from a quote form and sends large teams to a list and a Slack alert, and smaller teams a series of emails](/assets/blog/ui/ui-forms-follow-up.webp)
 
-You can create the form from a sentence, from your website or from a template. Claritia also drafts the emails, and nothing goes out until you've approved it. For a software quote, the first one could be as simple as this:
+You can create the form from a sentence, from your website or from a template. Claritia also drafts the emails. For a software quote, the first one could be as simple as this:
 
 :::email
 from: Your device management company

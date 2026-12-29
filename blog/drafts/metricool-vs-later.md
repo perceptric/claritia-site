@@ -156,7 +156,7 @@ Posts help people discover a business, but they don't always bring them back. Fo
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is our own platform, and it plans the two together. Type "fill our June beginner lessons" and it drafts the posts, an email to past students and a short sign-up form for you to approve. When the campaign is over, you can see which piece brought people in:
+[Claritia](/) is our own platform, and it plans the two together. Type "fill our June beginner lessons" and it drafts the posts, an email to past students and a short sign-up form. When the campaign is over, you can see which piece brought people in:
 
 ![Sign-ups from one campaign in Claritia, with two emails and two posts compared](/assets/blog/ui/ui-campaigns-results.webp)
 

@@ -59,7 +59,7 @@ The prices were read on each company's own page on December 22, 2026, and Clarit
 
 [Claritia](/) is an AI marketing platform that drafts emails, social posts and forms from a short description. It's aimed at [small teams without a marketer](/solutions/small-business), where the person running the business is usually the one doing the marketing too.
 
-Imagine a small time-tracking app that's about to launch a plan for teams. It needs an email to current users, a post for LinkedIn, another for X, and a form for companies that want early access. In Claritia the founder can type "the team plan opens May 1, and we're taking names for early access" and get all of those as drafts on one calendar. She corrects anything that doesn't sound like her, then approves what should go out.
+Imagine a small time-tracking app that's about to launch a plan for teams. It needs an email to current users, a post for LinkedIn, another for X, and a form for companies that want early access. In Claritia the founder can type "the team plan opens May 1, and we're taking names for early access" and get all of those as drafts on one calendar. She corrects anything that doesn't sound like her.
 
 The AI picks up your colors, fonts and tone from your website, so the drafts start out looking like your business. You can also set up workflows that send a welcome email or follow up when someone fills in a form.
 
@@ -74,7 +74,6 @@ With a list of 300 and one newsletter a month, it's hard to justify. EmailOctopu
 **Where Claritia shines:**
 - **You only describe your news once**: The email, the posts and the form are all written from the same sentence, so the dates and prices should match everywhere.
 - **Growth doesn't cost much**: Going from 2,500 to 5,000 people adds $15 a month. The same change adds $40 on Mailchimp Standard.
-- **You check everything first**: Drafts wait for your approval, which is helpful when an employee is writing some of them.
 
 **What could be improved:**
 - **It's expensive for a short list**: At 500 people it has the highest price in the table above.

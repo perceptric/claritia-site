@@ -55,7 +55,7 @@ Prices and ratings come from the App Store and each company's own pages, read be
 
 [Claritia](/integrations/shopify) is an AI marketing platform that connects to your Shopify store. It has its own website and login, so you won't be working inside the Shopify admin.
 
-Say your store sells smart lights and a new desk lamp has just arrived. You type "our new smart desk lamp is here, it works without a hub, $48," and Claritia drafts the newsletter, an Instagram post, a Facebook post and a sign-up form for a live setup demo. You edit the drafts and approve them, and they go out on the dates in your calendar.
+Say your store sells smart lights and a new desk lamp has just arrived. You type "our new smart desk lamp is here, it works without a hub, $48," and Claritia drafts the newsletter, an Instagram post, a Facebook post and a sign-up form for a live setup demo. You edit the drafts, and they go out on the dates in your calendar.
 
 Your store can also start automatic emails. A new customer can get a welcome, an order can be followed by setup tips five days later, and a checkout left unfinished for an hour can bring a reminder and then a second one.
 
@@ -70,7 +70,6 @@ If you're happy with your social media and only want store emails, you'd be payi
 **Where Claritia shines:**
 - **Email and social come from one idea**: You describe the product once, and the posts and the newsletter say the same thing.
 - **Customer numbers don't affect the price**: Having 2,000 or 20,000 customers in the file costs the same. You're charged for the emails that go out.
-- **You see everything before it's sent**: Drafts wait for your approval, which matters when an AI is writing about your prices and stock.
 
 **What could be improved:**
 - **No emails about browsing**: Automations start from a customer, an order or a checkout, and product views aren't on that list.

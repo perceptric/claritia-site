@@ -223,7 +223,7 @@ If you'd like it all on one sheet with a budget next to it, use our [one-page ma
 
 Some of these ideas need a phone, a pen or a designer, and software won't do much for them.
 
-About a dozen come with some writing attached, though: the email to old trials, the waiting list and its form, the posts about the event with two partners, the invitation to 20 customers. [Claritia](/solutions/small-business) is an AI marketing platform that takes on that part. You type "Invite people whose trial ended last year to a free setup call on Tuesdays in October," and it drafts the email, a few posts and a sign-up form in your colors. You fix what it got wrong and say yes, and only then does anything go out.
+About a dozen come with some writing attached, though: the email to old trials, the waiting list and its form, the posts about the event with two partners, the invitation to 20 customers. [Claritia](/solutions/small-business) is an AI marketing platform that takes on that part. You type "Invite people whose trial ended last year to a free setup call on Tuesdays in October," and it drafts the email, a few posts and a sign-up form in your colors. You fix what it got wrong, and it's ready to go.
 
 It posts to Facebook, Instagram, LinkedIn and X. It won't update your directory listings or your Google profile, so numbers 1 and 12 are done by hand. After the 14-day trial there's a Free plan with 500 emails a month and one social account, which may be enough for one idea and a short list. The next plan is $59 a month, and that only makes sense if you do something every month.
 

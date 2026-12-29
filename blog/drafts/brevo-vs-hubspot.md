@@ -148,7 +148,7 @@ With these in place, starting small carries little risk. If you've already outgr
 
 Sometimes a team says that it needs a bigger tool when the actual problem is that nothing is being sent. The groomer knows that February is quiet and that an offer would help, but there is no time to write one between appointments. A CRM doesn't solve that, and a cheaper email plan doesn't either.
 
-[Claritia](/compare/hubspot) is our product, and this is the problem it's made for. The groomer types "Fill our quiet Tuesdays in February", and Claritia drafts an email to past clients, a week of posts and a request form, all placed on one calendar. The groomer reads them, changes what isn't right and approves the rest. Nothing goes out before that.
+[Claritia](/compare/hubspot) is our product, and this is the problem it's made for. The groomer types "Fill our quiet Tuesdays in February", and Claritia drafts an email to past clients, a week of posts and a request form, all placed on one calendar. The groomer reads them and changes what isn't right.
 
 ![A form answer in Claritia starting two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 

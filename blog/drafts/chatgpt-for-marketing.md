@@ -150,7 +150,7 @@ Notice what you fix. If you take out an exclamation mark every single time, put 
 
 Read all four. A lovely post on the wrong Thursday is still wrong.
 
-Some tools put in a stop of their own. Mailchimp says it shows you each change and asks you to confirm it. In Claritia, an email waits until an owner of the workspace approves it. With others, that sentence you just typed may be the only thing standing there. Find out which kind you have before you get to this stage.
+Some tools put in a stop of their own. Mailchimp says it shows you each change and asks you to confirm it. In Claritia, what it makes arrives as a draft. With others, that sentence you just typed may be the only thing standing there. Find out which kind you have before you get to this stage.
 
 ## A Week With ChatGPT at a Small Software Company
 
@@ -161,7 +161,7 @@ The first challenge is on Thursday, July 8, 2027, and there are 24 places. The f
 | Mon, June 28 | "Which of our posts got the most saves this month?" | It only reads |
 | Mon | "Make a sign-up form: name, email, and have you used a design app before?" | A form goes live. She fills it in once to test it |
 | Tue, June 29 | "Draft an email to our list with a link to the form. Send me a test." | One email, to her |
-| Tue | "Schedule it for Wednesday at 5 pm." | It waits for her yes in Claritia |
+| Tue | "Schedule it for Wednesday at 5 pm." | It's on the calendar in Claritia |
 | Wed, June 30 | "Write three Instagram posts for this. Show me a table first." | Nothing yet |
 | Wed | "Schedule the first two. I'll rewrite the third." | Two posts are on her calendar |
 | Fri, July 2 | "How many sign-ups so far, and how many people clicked the email?" | It only reads |
@@ -210,7 +210,7 @@ It has limits. Your campaigns and social posts can't be reached from ChatGPT yet
 
 If your ChatGPT plan lets you add a tool by address, you can try the form part before you even have an account. Use the second Claritia address above. ChatGPT makes the form and gives you a live link, and you have 14 days to claim it.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have ChatGPT draft your next email, and keep the last word for yourself.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have ChatGPT draft your next email in your own colors.
 
 ## Conclusion
 

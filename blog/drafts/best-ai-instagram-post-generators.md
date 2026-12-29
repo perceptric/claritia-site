@@ -60,7 +60,7 @@ Every price is from the company's own pricing page. We read them on December 22,
 - **Pricing:** Free plan with one social account; Growth $59/month with five
 - **What stands out:** it writes the Instagram caption and the email about the same news
 
-[Claritia](/) is an AI marketing platform that covers social media, email and forms. You tell it once what happened, and it writes an Instagram caption, versions for Facebook, LinkedIn and X, and an email to your list. They all land on a calendar, and nothing is published until you approve it.
+[Claritia](/) is an AI marketing platform that covers social media, email and forms. You tell it once what happened, and it writes an Instagram caption, versions for Facebook, LinkedIn and X, and an email to your list. They all land on one calendar.
 
 The versions differ in more than length. Say you sell mechanical keyboards online and have a new batch ready. People on your email list have bought from you before, so the email can simply say that the new model is out and there are only 90. People on Instagram may never have heard of you, so the caption tells the story of how it was made first.
 
@@ -77,7 +77,7 @@ If Instagram is the only place you post, it's more than you need. Buffer writes 
 **Where Claritia shines:**
 - **Different text for different readers**: Each network and the email get their own version, so your most loyal followers don't read the same thing three times.
 - **It includes the email**: No other tool here writes and sends one, so you'd normally need a second subscription for that.
-- **You check everything**: Posts wait on the calendar until you've read them, which matters when a caption mentions prices or dates.
+- **You check everything**: You can read a whole week of posts at once, which helps when a caption mentions prices or dates.
 
 **What could be improved:**
 - **No images or video**: Four of the other six tools can make a visual for you.

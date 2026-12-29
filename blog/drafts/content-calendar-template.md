@@ -192,7 +192,7 @@ It gets harder when something moves. Say the trainer is ill, and the workshop go
 
 ### Doing it in Claritia
 
-[Claritia](/platform/campaigns) works that way. The emails, posts and forms for one campaign sit on one calendar, and they go out from there. You'd type "Fill 16 places at our beginners' workshop on August 27," and it drafts the emails, the posts and a sign-up form, each with a date. You change what you like, and nothing leaves until it's approved.
+[Claritia](/platform/campaigns) works that way. The emails, posts and forms for one campaign sit on one calendar, and they go out from there. You'd type "Fill 16 places at our beginners' workshop on August 27," and it drafts the emails, the posts and a sign-up form, each with a date. You change what you like.
 
 ![One week in Claritia with emails, a form and social posts side by side on the same calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
 

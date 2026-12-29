@@ -62,7 +62,7 @@ Two tools charge separately for X, and that isn't in the totals. Metricool adds 
 
 [Claritia](/solutions/agencies) is an AI marketing platform for running full campaigns, where social posts are only one part. You give it a goal for a client, such as filling 30 seats at a payroll app's product workshop in May, and it drafts the posts, the emails and the sign-up form. It learns each client's colors, fonts and tone from their website.
 
-That's useful if you sell more than social media. With Sendible you'd plan the posts there, then log in to the client's email tool, and then find or rebuild the form. In Claritia, the client can approve all three together. When someone fills in the form, an automated email can go out, and someone from a company of 500 can get a different message from someone at a company of five.
+That's useful if you sell more than social media. With Sendible you'd plan the posts there, then log in to the client's email tool, and then find or rebuild the form. In Claritia, all three are planned together. When someone fills in the form, an automated email can go out, and someone from a company of 500 can get a different message from someone at a company of five.
 
 The price works differently from everything else here. Each client needs a separate workspace with a plan of its own, so your bill goes up by $59 every time. That can be fair if it replaces the email tool the client already pays for. For a client who only wants three posts a week, it's far too much.
 
@@ -75,7 +75,6 @@ For clients who only need social media, use something else. Metricool looks afte
 **Where Claritia shines:**
 - **You can sell more to the same client**: Each client gets 10,000 emails a month, forms and automated follow-ups, so you can add email to a contract without adding another tool.
 - **Your team is included**: Paid plans have no limit on teammates, so a designer or a copywriter can join any client.
-- **Clients see everything before it goes out**: Posts and emails wait for approval, which protects you when a client changes the offer at the last minute.
 
 **What could be improved:**
 - **The most expensive option with many clients**: At 12 clients you'd pay $708 a month, more than double Sendible's $299.

@@ -196,7 +196,7 @@ Posting regularly helps too. Buffer suggests three to five posts a week, and two
 
 At 7 in the evening, most small teams have closed their laptops. And the test only works if every post goes out on time. So write them when you have a quiet hour and let a scheduler do the posting. Buffer, Later, Metricool and Sprout Social can all do that, and they can all suggest a time for you too.
 
-[Claritia](/platform/social) does the same for Instagram, LinkedIn, X and Facebook. You tell it what's new, it drafts a post for each network, and it picks a time when your followers are online. You can change the time, which you'll want to do during the test. Nothing is published until you approve it. If the same news should also be an email, it writes that as well.
+[Claritia](/platform/social) does the same for Instagram, LinkedIn, X and Facebook. You tell it what's new, it drafts a post for each network, and it picks a time when your followers are online. You can change the time, which you'll want to do during the test. If the same news should also be an email, it writes that as well.
 
 ![A month of posts in Claritia, with a note that each goes out when followers are online](/assets/blog/ui/ui-social-calendar.webp)
 

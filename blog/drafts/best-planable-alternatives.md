@@ -56,7 +56,7 @@ Compare the columns from left to right as well as from top to bottom. If you pla
 
 [Claritia](/solutions/agencies) is an AI marketing platform for social posts, email and forms. Each client has a workspace with their own colors and tone of voice. You enter a goal, such as filling an HR platform's webinar on onboarding new hires, and it drafts the posts, a couple of emails and a sign-up form for you to edit.
 
-Approval works by signing in. You and the client look over the drafts, and nothing is sent or published until an owner approves it. It's a simple yes or no for each piece. Clients who like to go through several rounds of comments will be better served by Planable.
+Approval works by signing in. You and the client look over the drafts together. It's a simple yes or no for each piece. Clients who like to go through several rounds of comments will be better served by Planable.
 
 One advantage is what you can report at the end of the month. Because the form is part of the campaign, you can tell the client how many people signed up and which of them came from the email. That's easier for most business owners to understand than reach or impressions.
 

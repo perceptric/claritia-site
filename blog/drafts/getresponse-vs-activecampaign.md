@@ -182,7 +182,7 @@ GetResponse can follow up as well. Marketer and Creator have unlimited automatio
 
 GetResponse and ActiveCampaign both send the invitation once it exists. Someone still has to plan the two weeks, write eight emails and tell people on LinkedIn that the session is taking place. This work decides how many people come, and when one person does everything, it's often left until the last days.
 
-[Claritia](/solutions/webinar) is our own product, and it's made for this stage. The bookkeeper could type "Webinar on receipts for freelancers, July 20", and Claritia would plan the invitations, reminders, social posts and sign-up page. It writes the drafts and makes a task list for the team. She reads each piece, changes what she wants and approves it before it goes out.
+[Claritia](/solutions/webinar) is our own product, and it's made for this stage. The bookkeeper could type "Webinar on receipts for freelancers, July 20", and Claritia would plan the invitations, reminders, social posts and sign-up page. It writes the drafts and makes a task list for the team. She reads each piece and changes what she wants.
 
 ![A campaign task list shared between a team and Claritia](/assets/blog/ui/ui-campaigns-team.webp)
 

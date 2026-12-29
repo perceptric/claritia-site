@@ -217,7 +217,7 @@ In [Claritia](/solutions/saas), you write the workflow as a sentence or two, and
 
 > When a trial starts, welcome them and ask them to add five requests. After a day, offer to build the board if it isn't ready. Stop when they pay.
 
-The start can be an event your app sends through Claritia's API, which is on every plan. It can also come from Segment, from a filled-in form, from someone being added to a list, or from [Stripe](/integrations/stripe), which starts on the Growth plan. Nothing goes to a customer until an owner has read it and approved it.
+The start can be an event your app sends through Claritia's API, which is on every plan. It can also come from Segment, from a filled-in form, from someone being added to a list, or from [Stripe](/integrations/stripe), which starts on the Growth plan.
 
 Your developer can use the same API for receipts and sign-in codes, and there's a log of what happened to each one.
 

@@ -286,7 +286,7 @@ Before you choose, count the steps in your longest one. A welcome with three ema
 
 In [Claritia](/platform/email), you type in more or less the same sentence.
 
-"When somebody asks for a quote, reply right away and ask how many people will use it. If it's more than 200, tell Ingrid in Slack. Check in after three days." It makes the form if you don't have one, builds the steps and writes the emails. You read them, change what isn't right, and approve it. It doesn't start until you have.
+"When somebody asks for a quote, reply right away and ask how many people will use it. If it's more than 200, tell Ingrid in Slack. Check in after three days." It makes the form if you don't have one, builds the steps and writes the emails. You read them and change what isn't right. It doesn't start until you have.
 
 ![A Claritia workflow that starts from a quote form and splits into two paths by team size](/assets/blog/ui/ui-forms-follow-up.webp)
 

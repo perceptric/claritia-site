@@ -62,7 +62,7 @@ Prices come from each company's pricing page, read on December 22, 2026, and on 
 - **Pricing:** Free for 500 emails a month; paid plans from $59/month for 10,000 emails, or $47 billed yearly
 - **What stands out:** you pay for the emails you send, so past customers sitting on your list cost nothing
 
-[Claritia](/) is an AI marketing platform that plans a launch as one campaign. Suppose you sell mechanical keyboards and have a limited run coming out in October. You describe it, and Claritia drafts an early email for your regular customers, posts for the days around the launch, a sign-up form for people who want first pick, and the main announcement. Everything has a date on a shared calendar, and you approve each piece before it goes out.
+[Claritia](/) is an AI marketing platform that plans a launch as one campaign. Suppose you sell mechanical keyboards and have a limited run coming out in October. You describe it, and Claritia drafts an early email for your regular customers, posts for the days around the launch, a sign-up form for people who want first pick, and the main announcement. Everything has a date on a shared calendar.
 
 It connects to Shopify, where a new customer, an order, or a checkout left unfinished for an hour can start an automatic email or a series. You can also describe the group you want in plain words, such as "Shopify customers who haven't clicked an email in three months," and it builds the segment.
 

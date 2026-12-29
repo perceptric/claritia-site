@@ -71,7 +71,7 @@ Putting the form on your site is one copy and paste. The Share panel gives you a
 
 ![Claritia's Share panel with a form link, a short embed code and five ways to show the form](/assets/blog/ui/ui-forms-share.webp)
 
-What the other editors here don't focus on is the emails that come after. Claritia drafts those too, and once you've approved them, they go out whenever someone submits. If you sell a maps API and run workshops for developers, that could be a list of what to bring:
+What the other editors here don't focus on is the emails that come after. Claritia drafts those too, and they go out whenever someone submits. If you sell a maps API and run workshops for developers, that could be a list of what to bring:
 
 :::email
 from: Your developer workshop team

@@ -108,7 +108,7 @@ def faq_ld(qa):
 
 
 def close(line: str, box: str, go) -> str:
-    return kit.end(line, box, "Every workflow comes as a draft in your brand, so nothing is sent until you publish it. The first 14 days are free, with no card.", go, ("woman-glasses-laptop", "man-explaining"))
+    return kit.end(line, box, "Every workflow comes as a draft in your brand, ready to edit. The first 14 days are free, with no card.", go, ("woman-glasses-laptop", "man-explaining"))
 
 
 # The gallery -------------------------------------------------------------------------------------------------------
@@ -284,7 +284,7 @@ def faqs(w):
     return [
         (f"What starts the {nm} workflow?", begins),
         ("What ends it early?", stops),
-        ("Does anything go out before I'm ready?", f"No. The {n} emails{' and the form' if w['form'] else ''} arrive as drafts, with a short checklist of what's left, such as your own numbers and names. Nothing is sent until you publish."),
+        ("What do I get when I open it?", f"The {n} emails{' and the form' if w['form'] else ''} arrive as drafts, with a short checklist of what's left, such as your own numbers and names."),
         ("Is it free to use?", "Yes. It comes with every plan and with the 14-day free trial, which doesn't ask for a card."),
     ]
 

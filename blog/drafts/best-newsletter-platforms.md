@@ -59,7 +59,7 @@ Prices are per month for the smallest list or sending volume each platform sells
 - **Pricing:** Growth $59/month for 10,000 emails, with a Free plan for very small lists
 - **What stands out:** it drafts the issue, the social posts and a form from the same short description
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. You tell it what's happening, for example "our maps API gets live traffic on Thursday, and 40 teams can test it early," and it writes the newsletter, posts for Instagram, Facebook, LinkedIn and X, and a form where people can ask for early access. Everything waits on a calendar until somebody approves it.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. You tell it what's happening, for example "our maps API gets live traffic on Thursday, and 40 teams can test it early," and it writes the newsletter, posts for Instagram, Facebook, LinkedIn and X, and a form where people can ask for early access. Everything goes on one calendar.
 
 This helps with a very common problem. Plenty of small companies write a good newsletter and then never mention it anywhere else, because rewriting it for three social networks takes another hour nobody has. Here the posts come with the issue, so your followers hear the news as well as your subscribers.
 
@@ -75,8 +75,7 @@ If you only want to send a newsletter, it's the most expensive of the six busine
 
 **Where Claritia shines:**
 - **Less rewriting**: One short description gives you a draft for each channel, already adapted to where it'll appear.
-- **Nothing goes out by accident**: Every issue and post needs an approval, which is reassuring when several people share the account.
-- **Everyone can take part**: Paid plans don't limit logins, so a founder can approve what a colleague wrote.
+- **Everyone can take part**: Paid plans don't limit logins, so a founder can edit what a colleague wrote.
 
 **What could be improved:**
 - **The price for a plain newsletter**: A weekly issue to 2,500 readers costs $59 a month, almost three times EmailOctopus Pro.
@@ -474,7 +473,7 @@ Once you've written yours, build it in two of the platforms on this list, send b
 
 If the empty document is where you got stuck, this list of [newsletter ideas](/blog/newsletter-ideas) should get you started.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Your first issue and its posts stay drafts until you approve them.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days. Your first issue and its posts are drafted in one go.
 
 ## FAQ
 

@@ -138,7 +138,7 @@ If neither fits, our roundup of [email platforms for ecommerce](/blog/best-email
 
 Brevo and Klaviyo both answer the question of how an email gets sent, and to whom. Someone at the shop still has to decide what to say about the new begonias, write it, and publish the Instagram post on the same morning. In a small team, that part often takes the most time.
 
-[Claritia](/solutions/ecommerce) is our agentic marketing platform, and it helps with that part. You can ask for "a spring repotting campaign for people who bought twice but not lately". It finds that group, drafts the emails and the posts, and waits for you to check them.
+[Claritia](/solutions/ecommerce) is our agentic marketing platform, and it helps with that part. You can ask for "a spring repotting campaign for people who bought twice but not lately". It finds that group and drafts the emails and the posts.
 
 ![A group of quiet regular customers found from one plain sentence in Claritia](/assets/blog/ui/ui-email-segment.webp)
 

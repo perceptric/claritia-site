@@ -61,13 +61,13 @@ For comparison, Metricool Advanced with one X account is $77 and includes both k
 
 - **Best for:** small teams whose marketing includes emails and sign-ups as well as posts
 - **Pricing:** Free plan; paid plans from $59/month, or $47 billed yearly; 14-day free trial
-- **What stands out:** social posts, emails and forms are planned as one campaign, with approvals and unlimited people
+- **What stands out:** social posts, emails and forms are planned as one campaign, with unlimited people
 
-[Claritia](/platform/campaigns) is an AI marketing platform. You tell it what you're working toward, and it plans and drafts social posts, emails and a form with a landing page, all on one calendar. You edit the drafts, and nothing goes out until someone approves it.
+[Claritia](/platform/campaigns) is an AI marketing platform. You tell it what you're working toward, and it plans and drafts social posts, emails and a form with a landing page, all on one calendar. You edit the drafts right there.
 
 It's a good match for anything that needs people to register. If an analytics company starts a monthly webinar, for example, announcing it on LinkedIn is only part of the work. People need a place to sign up, and those who came last time should get an email. Claritia prepares all of that together, and afterward it shows how many sign-ups came from each post or email.
 
-For our example team, the price is simple. Growth has five social accounts and as many people as you like for $59 a month. X is included, and approvals are too, so there's nothing to add later.
+For our example team, the price is simple. Growth has five social accounts and as many people as you like for $59 a month. X is included, so there's nothing to add later.
 
 The reporting is much lighter than Metricool's. You can see reach, engagement and sign-ups, but there are no ad results and no competitor tracking. It also doesn't post to TikTok, YouTube or Pinterest, so a team that relies on video would need to do that part by hand.
 
@@ -79,7 +79,7 @@ If social media reports are the part you value, you'd be giving up too much. Con
 
 **Where Claritia shines:**
 - **Results you can connect to sign-ups**: Likes are nice to see, but knowing which post brought in 12 registrations helps you decide what to do next.
-- **Colleagues don't add to the bill**: On paid plans, adding colleagues and approvals doesn't change the price.
+- **Colleagues don't add to the bill**: On paid plans, adding colleagues doesn't change the price.
 - **Emails are part of the deal**: Growth includes 10,000 a month, along with forms and automatic follow-ups.
 
 **What could be improved:**
@@ -427,7 +427,7 @@ Metricool is still the better deal in several cases:
 - **You run ads.** It reports on Meta, Google and TikTok campaigns next to your normal posts.
 - **You use it with Claude or ChatGPT.** That connection works on every plan, including the free one.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and invite the colleagues who approve your posts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and invite your colleagues.
 
 ## Metricool alternatives FAQs
 

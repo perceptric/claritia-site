@@ -298,7 +298,7 @@ Then compare it with what an order is worth to you. Say the filament store keeps
 
 **You want to email people about things they looked at:** Klaviyo. It knows the most about your shoppers and lets you do the most with it. It also takes the longest to set up, so be honest about who's going to do that. Our [Klaviyo pricing guide](/blog/klaviyo-pricing) goes through the bill.
 
-**You want the emails, the posts and the sign-up form done together:** [Claritia](/solutions/ecommerce). You connect [Shopify](/integrations/shopify) or [Stripe](/integrations/stripe) and say what you'd like, for example "a thank-you when someone orders, tips four days later, and ask for a review after three weeks." It drafts all three and waits. Nothing gets sent until you've read it and said yes.
+**You want the emails, the posts and the sign-up form done together:** [Claritia](/solutions/ecommerce). You connect [Shopify](/integrations/shopify) or [Stripe](/integrations/stripe) and say what you'd like, for example "a thank-you when someone orders, tips four days later, and ask for a review after three weeks." It drafts all three and waits.
 
 A new product works the same way. Type "the new no-tangle spools are out on June 3" and it'll plan the email, the posts for Instagram, Facebook, X and LinkedIn, and a form if you need one, all on one calendar.
 

@@ -21,7 +21,7 @@ def section(src: str, folder: str) -> str:
 
 INTRO = f"""# Claritia
 
-> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and waits for your approval before anything is sent, scheduled or published.
+> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and puts them on one calendar.
 
 ## What it does
 

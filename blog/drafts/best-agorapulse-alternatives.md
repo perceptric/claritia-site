@@ -60,7 +60,7 @@ Prices are billed monthly unless we say otherwise. We read them on each company'
 - **Pricing:** Free plan for one person; team plans at $59, $199 and $499/month; 14-day free trial
 - **What stands out:** the whole team can log in on any paid plan at no extra cost
 
-Claritia is an AI marketing platform, and its [social media tools](/platform/social) include a shared inbox for comments. The inbox is only one part of it. You describe what you want to promote, and it drafts the social posts, the emails and a sign-up form on one calendar, then waits for you to approve them.
+Claritia is an AI marketing platform, and its [social media tools](/platform/social) include a shared inbox for comments. The inbox is only one part of it. You describe what you want to promote, and it drafts the social posts, the emails and a sign-up form on one calendar.
 
 Comments from LinkedIn, Instagram, X and Facebook arrive in one place. Suppose you're filling seats for an online user conference, and people start asking under the post whether the talks will be recorded. Anyone on the team can open the inbox and answer, and because the form and the reminder emails are in the same tool, you can also see how sign-ups are going.
 
@@ -75,7 +75,6 @@ It isn't a customer service inbox. Choose SocialPilot if you need private messag
 **Where Claritia shines:**
 - **Teammates are free on paid plans**: You can add a contractor for launch week or a colleague who only helps on Mondays without thinking about the bill. With Agorapulse, each of them would cost at least $99 a month.
 - **It covers what happens before the comments**: Posts, emails and forms are written together from one goal, so there's less copying between tools when you launch something.
-- **Nothing goes out unapproved**: Every post and email stays a draft until someone says yes, which is reassuring when a lot of people share one account.
 
 **What could be improved:**
 - **No private messages or reviews**: This is the main reason a support-heavy team should look elsewhere on this list.

@@ -57,7 +57,7 @@ These are monthly prices before tax and without sales, read on December 22, 2026
 - **Pricing:** plans from $59/month for 10,000 emails, plus a small free plan and a 14-day trial of Pro
 - **What stands out:** emails, social posts and a sign-up page for the same launch, drafted together
 
-[Claritia](/) is an AI marketing platform that turns a short description of a launch into a campaign. If you type "our new filament colors come out on Thursday, free shipping until Sunday," you get the emails, a sign-up page, and posts for Instagram, Facebook, LinkedIn and X, each with its own date. You edit whatever you don't like and approve the rest.
+[Claritia](/) is an AI marketing platform that turns a short description of a launch into a campaign. If you type "our new filament colors come out on Thursday, free shipping until Sunday," you get the emails, a sign-up page, and posts for Instagram, Facebook, LinkedIn and X, each with its own date. You edit whatever you don't like.
 
 That helps most in [stores with a small team](/solutions/ecommerce), because launch week is also when everyone is busy packing orders. The marketing often gets written late, or the emails go out and the social posts never do.
 

@@ -52,7 +52,7 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 
 [Claritia](/solutions/real-estate) is an AI marketing platform for email, social posts and forms. For an agent, its main use is getting through the small pile of work that comes with every listing: a page, an email to buyers, a few social posts, a sign-in form, and the floor plan that visitors ask for afterwards.
 
-You describe the listing once, for example "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden," and add your photos. Claritia drafts everything and puts it on a calendar. You then add the details that only someone who's been in the house would know, and approve each piece before it goes out.
+You describe the listing once, for example "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden," and add your photos. Claritia drafts everything and puts it on a calendar. You then add the details that only someone who's been in the house would know.
 
 It can also handle the follow-up. When a visitor fills in the sign-in form, a workflow can send the floor plan that evening and a different message to people who say they're thinking of selling. These automatic emails come from your own domain on the Pro plan, but not on Growth.
 

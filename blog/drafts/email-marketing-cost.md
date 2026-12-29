@@ -169,7 +169,7 @@ Zoho Campaigns, AWeber and Claritia don't show one, so ask.
 
 By software price, [Claritia](/) isn't one of the cheap ones. With 1,000 people it ties with beehiiv as the most expensive in that first table. With 5,000 it's in the middle, and with 25,000 only Mailchimp, ActiveCampaign and Klaviyo cost more. You pay for the emails you send, and people are free. There's a Free plan too, for up to 500 emails a month.
 
-What it's meant to bring down is the other half of the budget. You tell it what's going on in a line, "recurring invoices launch on October 3, and yearly plans are 20% off that week," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your company talks, so the drafts sound more like you. You fix them and approve them, and nothing goes out until you have.
+What it's meant to bring down is the other half of the budget. You tell it what's going on in a line, "recurring invoices launch on October 3, and yearly plans are 20% off that week," and it plans the campaign and drafts the emails, the posts for LinkedIn, Instagram, X and Facebook, and the sign-up form. It keeps notes on how your company talks, so the drafts sound more like you. You fix them first.
 
 ![Claritia's saved notes for a software company: its tone, its readers and its spring plans](/assets/blog/ui/ui-ai-notes.webp)
 

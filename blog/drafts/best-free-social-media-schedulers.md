@@ -407,7 +407,7 @@ A free plan is fine for as long as it lets you do your work. There are three com
 - **You're skipping posts to stay under the limit.** If you have something worth saying and don't publish it because of a cap, $5 or $6 an account is money well spent.
 - **You're writing everything twice.** This happens when you announce something on social media and then write it all again as an email.
 
-That third one is where Claritia can help. It's an AI marketing platform that drafts social posts and an email from the same goal, and puts them on one calendar for you to approve. Its Free plan has a single social account, which is why it isn't on the list above, and paid plans start at $59 a month. If you only schedule posts, Buffer is the better choice.
+That third one is where Claritia can help. It's an AI marketing platform that drafts social posts and an email from the same goal, and puts them on one calendar. Its Free plan has a single social account, which is why it isn't on the list above, and paid plans start at $59 a month. If you only schedule posts, Buffer is the better choice.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you send emails as well as posts. Afterwards you can stay on the Free plan with one social account.
 

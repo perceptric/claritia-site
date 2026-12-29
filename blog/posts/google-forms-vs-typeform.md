@@ -301,7 +301,7 @@ If your form brings in customers, plan the reply before you pay for a better for
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Claritia drafts the emails, and they wait until you approve them. For the software company, the first one could reach Amara while she's still at her desk:
+Claritia drafts the emails. For the software company, the first one could reach Amara while she's still at her desk:
 
 :::email
 from: Your reporting software
@@ -309,7 +309,7 @@ subject: Your sales reporting demo
 Hi Amara, thanks for asking about a demo. You said afternoons suit you, and we have free times on Tuesdays and Thursdays.
 You don't need to prepare anything, though a recent sales spreadsheet helps. Reply with the day you prefer, and we'll confirm the time tomorrow morning.
 button: See how a demo works
-pop: check | Approved once by the sales lead | It answers every new request
+pop: check | Answered right away | Every new request gets a reply
 :::
 
 You can see the rest on the [Claritia Forms](/products/forms) page. What helps you most depends on your current tool:

@@ -56,13 +56,13 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 
 - **Best for:** teams with good drafts that rarely get sent
 - **Pricing:** a Free plan, then $59/month for Growth or $199/month for Pro
-- **What stands out:** what it writes goes out from the same place, once you approve it
+- **What stands out:** what it writes goes out from the same place
 
 [Claritia AI](/platform/ai) is the AI agent inside [Claritia](/), a marketing platform for campaigns, email, social posts and forms. You can use it like Jasper and ask for a single piece of copy, but it works best when you give it a goal. If a company that makes an online whiteboard types "get 300 people to our October launch webinar," it plans the emails, the posts and a sign-up form that a campaign like that needs, and drafts all of them.
 
 The agent is called Tia. It reads your website to learn your tone, colors and fonts, and keeps notes on what it finds. Jasper asks you to set up brand voices yourself, while here you check what was picked up and correct it.
 
-The finished email appears next to the chat, already designed. You can change a line, approve it and choose a day for it to go out. Social posts work the same way, so nobody has to move text from one tool into another.
+The finished email appears next to the chat, already designed. You can change a line and choose a day for it to go out. Social posts work the same way, so nobody has to move text from one tool into another.
 
 It isn't a replacement for everything Jasper does. It doesn't write blog articles, and there's no image editor for removing backgrounds or enlarging photos.
 

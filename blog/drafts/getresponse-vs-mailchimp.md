@@ -148,7 +148,7 @@ If two rows describe you, choose by the one that brings in more of your income. 
 
 Omar's monthly class only works if people hear about it. Every month, that means a LinkedIn post two weeks before, an email one week before, a reminder, and a thank-you with the next date. GetResponse and Mailchimp can send the emails, but he still has to plan the month, write everything and publish the posts himself.
 
-[Claritia](/) is our own product, and it does this part. Omar would type "Fill my June class for new business owners". Claritia would then plan the campaign and draft the emails, the posts for LinkedIn and Facebook, and a sign-up form, each with its own date. He can change any of them, and nothing goes out until he approves it.
+[Claritia](/) is our own product, and it does this part. Omar would type "Fill my June class for new business owners". Claritia would then plan the campaign and draft the emails, the posts for LinkedIn and Facebook, and a sign-up form, each with its own date. He can change any of them.
 
 ![A campaign in Claritia with nine pieces planned from Monday to Friday](/assets/blog/ui/ui-campaigns-calendar.webp)
 

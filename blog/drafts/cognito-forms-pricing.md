@@ -203,7 +203,7 @@ check | A packing list follows | A few days later
 flag | A reminder about the balance | Two weeks later
 :::
 
-The director writes or approves these emails once. After that, every new family receives them without anyone having to remember, including the family that registers late on a Sunday evening. The registration details don't have to be copied anywhere, because the form and the emails are in the same place.
+The director writes or edits these emails once. After that, every new family receives them without anyone having to remember, including the family that registers late on a Sunday evening. The registration details don't have to be copied anywhere, because the form and the emails are in the same place.
 
 ![A report download form with three things switched on for each new answer: add to HubSpot, post in Slack and send the report](/assets/blog/ui/ui-app-forms.webp)
 

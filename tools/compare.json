@@ -56,7 +56,7 @@
      ],
      [
       "AI agent",
-      "Claritia plans a campaign from one line and drafts each piece. You approve before anything goes out",
+      "Claritia plans a campaign from one line and drafts each piece in your brand",
       "AI help for writing and design inside the email tools"
      ],
      [
@@ -136,8 +136,8 @@
       "Your Mailchimp campaigns stay in Mailchimp. Start new ones in Claritia, or save a campaign that worked as a template."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Teammates are free on every paid plan, and the Free plan is for one person."
      ]
     ],
     "note": "About Mailchimp: taken from Mailchimp's public website in December 2026. Plans and features change, so check Mailchimp's site for current details. Mailchimp is a trademark of its owner."
@@ -196,7 +196,7 @@
      ],
      [
       "AI agent",
-      "Claritia plans campaigns, writes emails, posts and forms, and waits for your approval",
+      "Claritia plans campaigns, and writes the emails, posts and forms",
       "AI features across its hubs"
      ],
      [
@@ -271,8 +271,8 @@
       "Yes. People from HubSpot join your audiences, and unsubscribes are kept."
      ],
      [
-      "Does anything go out without approval?",
-      "No. Sending, scheduling and publishing always wait for an owner to confirm."
+      "Can my whole team use it?",
+      "Yes. Teammates are free on every paid plan, and the Free plan is for one person."
      ]
     ],
     "note": "About HubSpot: taken from HubSpot's public website in December 2026. Plans and features change, so check HubSpot's site for current details. HubSpot is a trademark of its owner."
@@ -291,7 +291,7 @@
     "crumb": "Next week",
     "ask": "Write next week's posts for LinkedIn and Instagram.",
     "tools": 4,
-    "say": "I wrote 4 posts and linked each one to the spring guide page. All 4 wait for your approval.",
+    "say": "I wrote 4 posts and linked each one to the spring guide page. All 4 are on the calendar.",
     "head": [
      "Post",
      "Network",
@@ -325,7 +325,7 @@
      ]
     ],
     "acts": [
-     "Approve all 4",
+     "Schedule all 4",
      "Change a post"
     ],
     "cmp": [
@@ -341,7 +341,7 @@
      ],
      [
       "Writing posts",
-      "Claritia writes posts in your saved brand voice. You approve each one",
+      "Claritia writes posts in your saved brand voice",
       "AI help for writing posts"
      ],
      [
@@ -408,8 +408,8 @@
       "LinkedIn, Instagram, X and Facebook."
      ],
      [
-      "Will posts go out without me?",
-      "No. Each post waits for your approval before it is scheduled."
+      "Can I reply to comments?",
+      "Yes. Comments from your connected accounts land in one inbox, and you reply from there."
      ],
      [
       "Can I see how posts did?",

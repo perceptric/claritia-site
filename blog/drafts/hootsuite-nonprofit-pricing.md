@@ -153,7 +153,7 @@ The three logins are the limit to consider. A fourth person means moving to a mu
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-It suits a charity whose posts and emails are about the same things. For a winter coat drive, the food bank could describe the campaign in one line, and Claritia would draft a sign-up form for volunteers, a post for each network and a thank-you email. Everything waits on one calendar until an owner approves it, so a new volunteer can help without publishing something by mistake.
+It suits a charity whose posts and emails are about the same things. For a winter coat drive, the food bank could describe the campaign in one line, and Claritia would draft a sign-up form for volunteers, a post for each network and a thank-you email. Everything sits on one calendar, so a new volunteer can see what's planned.
 
 ![Claritia's week view, with posts for LinkedIn, Instagram and X placed on different days](/assets/blog/ui/ui-app-social.webp)
 

@@ -230,11 +230,11 @@ A new course shows the difference. An email to the studio's list will fill some 
 :::board
 title: Fill our spring wheel-throwing course
 columns: Piece | Where it goes | Status
-Course announcement | Email | ~Waiting for you
-Six Thursdays, one wheel each | facebook: Facebook | ~Waiting for you
-From first clay to finished bowl | instagram: Instagram | ~Waiting for you
-Course sign-up | Form | ~Waiting for you
-pop: check | You approve each piece | Nothing goes out before that
+Course announcement | Email | ~Draft
+Six Thursdays, one wheel each | facebook: Facebook | ~Draft
+From first clay to finished bowl | instagram: Instagram | ~Draft
+Course sign-up | Form | ~Draft
+pop: check | Four pieces, one course | All drafted together
 :::
 
 Each piece has a date, and the owner can read and change it before it goes out. When several people help, the task list shows what is finished and who is working on the rest, as in this example from a restaurant's campaign:

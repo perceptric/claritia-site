@@ -57,7 +57,7 @@ These are prices with yearly billing or a 12-month term, except for Averi, which
 - **Pricing:** Growth is $59 a month, or $47 billed yearly, for any number of people
 - **What stands out:** the plan arrives with first drafts of everything in it
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. You type your goal, for example "fill 180 more places at our September user conference," and it returns emails, posts and a sign-up form on a calendar, along with tasks for people on your team. You approve the plan first, and then each piece.
+[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. You type your goal, for example "fill 180 more places at our September user conference," and it returns emails, posts and a sign-up form on a calendar, along with tasks for people on your team.
 
 The drafts are the main difference between this and a project tool. A task called "write email 1" looks small on a board, but it needs a quiet hour, and in a busy team it can wait for weeks while everything after it waits too. Here there's already a version to work on. It won't be perfect, but editing is much quicker than starting from nothing.
 
@@ -148,7 +148,7 @@ There's no mention of email, so for a campaign aimed at past customers you'd hav
 
 It makes sense if social media brings in most of your customers and nobody has time to plan it.
 
-If you want to see exactly what goes out, ask about approvals first, because the page only mentions them for the $499 plan. Claritia asks for a yes before every post, although on four networks rather than 19.
+If you want to see exactly what goes out, ask about approvals first, because the page only mentions them for the $499 plan. Claritia covers four networks rather than 19.
 
 **Where Blaze shines:**
 - **Very wide reach**: You can plan for networks that Claritia and Okara don't cover.

@@ -163,9 +163,9 @@ It suits you less in three situations. If you only send app emails, a service th
 
 [Claritia](/solutions/saas) is for the third situation. Think of what happens when the gym app releases a new feature. The company needs an email to its customers, a few LinkedIn posts, a page where people can sign up, and follow-up emails for the ones who do. In a small company one person makes all of that, often with a different tool for each part.
 
-In Claritia, that person types what they're launching. Claritia plans the campaign and drafts the pieces, and the person edits them. Nothing is sent or published until someone approves it.
+In Claritia, that person types what they're launching. Claritia plans the campaign and drafts the pieces, and the person edits them.
 
-![A follow-up sequence in Claritia that waits for approval before it starts](/assets/blog/ui/ui-app-email.webp)
+![A follow-up sequence in Claritia with waits between the emails](/assets/blog/ui/ui-app-email.webp)
 
 Your app can also send its receipts through the same account, in the same design. As the chart shows, you'd pay more for the email part than you would with Loops. It makes sense when Claritia replaces other tools you pay for, such as a social media scheduler or a form builder. If you only write emails and you're happy with Loops, stay there.
 

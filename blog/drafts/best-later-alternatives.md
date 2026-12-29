@@ -72,7 +72,7 @@ The information comes from each company's website. We checked Claritia's on Dece
 
 Claritia is an AI marketing platform that plans [social posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms) together. It's quite a different kind of tool from Later. Where Later helps you arrange pictures, Claritia helps you prepare everything around a launch, a sale or an event.
 
-You describe what's coming up, such as a new webcam that goes on sale on Saturday, with the time and the launch price. It drafts an Instagram caption, a LinkedIn post, an email to your list and a form if you need one, and puts them on a calendar. The wording is different for each network. You then edit and approve each draft, and nothing is sent before you do.
+You describe what's coming up, such as a new webcam that goes on sale on Saturday, with the time and the launch price. It drafts an Instagram caption, a LinkedIn post, an email to your list and a form if you need one, and puts them on a calendar. The wording is different for each network. You then edit each draft.
 
 This is most useful once Instagram has grown into a proper business. When you have a few hundred people on a mailing list, a launch usually means writing the same news three or four times in different apps, and that's the work it takes over.
 

@@ -1,19 +1,19 @@
 ---
 title: What Is Agentic Marketing? How It Works, With Examples (2027)
-description: Agentic marketing means an AI agent plans and builds your campaign while you approve each step. See how it works, what to hand over, and how to start safely.
+description: Agentic marketing means an AI agent plans and builds your campaign from one goal. See how it works, what to hand over, and how to start safely.
 category: AI
 kind: campaign
 date: 2026-12-26
 updated: 2026-12-29
 ---
 
-Agentic marketing is the use of an AI agent to plan and carry out marketing work toward a goal you set. You describe the result you want. The agent works out the steps, drafts each piece and prepares it to send, and you approve the work before customers see it.
+Agentic marketing is the use of an AI agent to plan and carry out marketing work toward a goal you set. You describe the result you want. The agent works out the steps, drafts each piece and prepares it to send, and you review the work.
 
 The approval matters as much as the speed. An agent that can prepare a week of marketing in minutes can also put a wrong price in front of your whole list.
 
 This guide explains how agentic marketing works, follows one campaign from goal to results, and covers which tasks to hand over, which to keep, and how to choose a tool.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one line into a full campaign, and approve every piece before it goes out.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn one line into a full campaign.
 
 ## Key takeaways
 
@@ -52,7 +52,7 @@ make: form | Live demo form | Monday
 make: linkedin | Teaser post | Tuesday
 make: mail | Invitation email | Thursday
 make: x | Reminder post | Friday
-check: You review every piece | Nothing goes out until you approve it
+check: You review every piece | Then it goes on the calendar
 back: Ask for a change
 yes: Approve
 out: social | See your posts
@@ -83,7 +83,7 @@ An agent can handle most of the production work in a campaign. The exact list de
 - **Plan the campaign.** It proposes what to send, on which channel and on which day.
 - **Write and design.** It drafts emails, social posts, landing pages and forms.
 - **Select the audience.** You describe the group in plain language, such as "people who upgraded last year but haven't logged in since summer."
-- **Test versions.** It writes two subject lines for you to approve, then sends the stronger one to the rest of the list.
+- **Test versions.** It writes two subject lines, then sends the stronger one to the rest of the list.
 - **Follow up.** It sends an approved email when someone completes a form.
 - **Report results.** It shows which piece brought in the most sign-ups.
 
@@ -126,10 +126,6 @@ Four tasks should stay with a person:
 - **The facts.** Check every price, date, quantity and promise.
 - **Sensitive messages.** Write apologies, complaint replies and bad news yourself.
 - **The final approval.** Review everything customers will see.
-
-The tool should enforce the last one. In Claritia, sending, scheduling and publishing each show a card with the content, the audience and the time, and an owner has to approve it.
-
-![Claritia showing the subject, audience and send time of an email before asking for approval](/assets/blog/ui/ui-ai-approval.webp)
 
 Review in order of risk: the audience first, then the send time, then the facts, then the wording. You can live with a clumsy sentence. You can't take back an email sent to the wrong list.
 
@@ -230,7 +226,7 @@ Make sure the tool stores those corrections where you can see them. In Claritia,
 
 Send the first campaign to existing customers. They recognize your name, and they are more likely to tell you when something looks wrong.
 
-Before you approve the send, check three things:
+Before you send, check three things:
 
 - The link opens the right form on a phone.
 - The date, time and joining link match in every piece.
@@ -295,14 +291,14 @@ Use a trial to answer the first two. Give the tool a real campaign, leave out on
 You: Invite our customers to a live demo on March 12.
 Agent: I can do that. What time does it start? Your request doesn't say.
 You: 11 am to noon.
-Agent: Thanks. Here's a plan with five pieces. I'll start writing once you've approved it.
+Agent: Thanks. Here's a plan with five pieces. Want me to start writing?
 :::
 
-This is the right behavior. The agent found the gap, asked one question and waited for approval. If a tool invents a start time instead, expect to check all of its facts closely.
+This is the right behavior. The agent found the gap, asked one question and then showed its plan. If a tool invents a start time instead, expect to check all of its facts closely.
 
 ## How Claritia helps with agentic marketing
 
-[Claritia](/) is an agentic marketing platform for small teams. You type one line, and it plans the campaign, drafts the emails and posts, builds the form and puts everything on one calendar for your approval.
+[Claritia](/) is an agentic marketing platform for small teams. You type one line, and it plans the campaign, drafts the emails and posts, builds the form and puts everything on one calendar.
 
 - **One workspace.** Email, [social](/platform/social) and [forms](/platform/forms) sit together, so you don't copy details between tools.
 - **Four social networks.** You can post to LinkedIn, Instagram, X and Facebook.
@@ -343,7 +339,7 @@ No special skill is needed. State the goal, the audience, the date and anything 
 
 ## Get started with Claritia
 
-Agentic marketing works best with a clear goal, complete facts and a person who approves the result. Start with one campaign that has all three.
+Agentic marketing works best with a clear goal, complete facts and a person who reads the result. Start with one campaign that has all three.
 
 Pick an event, launch or offer you have coming up in the next month. Write its goal in one sentence, with a number and a date.
 

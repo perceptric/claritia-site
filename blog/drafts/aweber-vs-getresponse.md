@@ -163,7 +163,7 @@ The $24 difference is the price of having everything in one place. We'd pay it i
 
 AWeber and GetResponse both give you good tools for sending. What they leave to you is the plan. For each class, the cooking school has to decide what to send and when, and then prepare the announcement, the reminder and the Facebook post. For a small team, this often takes more time than anything that happens inside the email tool.
 
-[Claritia](/platform/campaigns) is our own product, and it starts with that step. You describe the goal, such as "Fill our March pasta class", and it plans the emails and social posts, writes them, and makes a sign-up page to match. You see everything on one calendar, change what you like, and approve each piece before it goes out.
+[Claritia](/platform/campaigns) is our own product, and it starts with that step. You describe the goal, such as "Fill our March pasta class", and it plans the emails and social posts, writes them, and makes a sign-up page to match. You see everything on one calendar and change what you like.
 
 ![A sign-up page for a planning workshop, made in Claritia from one line](/assets/blog/ui/ui-forms-landing-page.webp)
 

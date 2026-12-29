@@ -211,7 +211,7 @@ That's where the time you've saved ought to go anyway.
 
 [Claritia](/solutions/small-business) does email, social posts, forms and landing pages in one place. The three emails above look after people who already know you. To get new ones you probably also want to post now and then, tell people about the months with free dates, and have a page for it. Claritia plans and drafts those as one campaign.
 
-For the instant reply you'd type "When someone asks for a price, send them our costs and tell us in Slack." It makes the form, the email and the steps, in your colors. You check the prices and say yes, and nothing runs before that.
+For the instant reply you'd type "When someone asks for a price, send them our costs and tell us in Slack." It makes the form, the email and the steps, in your colors. You check the prices and switch it on.
 
 A form can also split people up by what they answer. In this one, from a company that sends quotes, bigger teams get a different email and somebody gets a message about it:
 

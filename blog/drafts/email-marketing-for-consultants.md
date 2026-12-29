@@ -262,7 +262,7 @@ It's slow, though. If you need work this month, write a personal note to five pe
 
 You can do this with a page from one tool, a form from another and emails from a third. [Claritia](/solutions/consulting) keeps them in one place, which helps most if you work alone.
 
-You'd ask for it in a line, something like "make a download page for my Unpaid Invoice Check, then five emails over two weeks that end with my calendar link." It builds the page and the form, writes the emails in your voice and sets the waits. You change what's wrong, and nothing goes live until you approve it. This is a similar set in the app, with a different second email for people who didn't open the first:
+You'd ask for it in a line, something like "make a download page for my Unpaid Invoice Check, then five emails over two weeks that end with my calendar link." It builds the page and the form, writes the emails in your voice and sets the waits. You change what's wrong. This is a similar set in the app, with a different second email for people who didn't open the first:
 
 ![A report follow-up in Claritia, with waits and a different second email for people who didn't open the first](/assets/blog/ui/ui-app-email.webp)
 

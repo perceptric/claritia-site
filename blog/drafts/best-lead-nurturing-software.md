@@ -65,7 +65,7 @@ Apart from HubSpot, none of them costs more than about $2.50 a lead before usage
 
 [Claritia](/solutions/lead-follow-up) is an AI marketing platform for email, forms and social posts. For lead nurturing, the useful part is that a form and the emails that follow it are created together, and the answers decide who gets what.
 
-Take a company that sells HR software as an example. Its quote form could ask, "When would you like to be up and running?" Someone who answers "in the next three months" gets an email with free times for a demo. Someone who answers "next year" gets a few emails about budgets and planning, spread over several months. You describe this in a sentence or two, and Claritia drafts the form and both sets of emails. You read them, change what you like, and approve them before anything is sent.
+Take a company that sells HR software as an example. Its quote form could ask, "When would you like to be up and running?" Someone who answers "in the next three months" gets an email with free times for a demo. Someone who answers "next year" gets a few emails about budgets and planning, spread over several months. You describe this in a sentence or two, and Claritia drafts the form and both sets of emails. You read them and change what you like.
 
 It relies on people telling you what they want. It doesn't score leads, track which pages they visit, or show a sales pipeline. If someone's plans change and they don't mention it, Claritia won't notice, while a tool like Zoho Campaigns might.
 

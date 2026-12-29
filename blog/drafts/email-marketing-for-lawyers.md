@@ -94,7 +94,7 @@ Then look at what's missing. She picked an area of law on the form, and the repl
 
 If you do family law, go a step further. Your firm's name by itself can say too much on a shared screen, so ask on the form whether email is all right in the first place. When it isn't, don't send one.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the short form and this first reply, and have a lawyer approve both before they're switched on.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build the short form and this first reply.
 
 ## When Nobody Picks Up
 
@@ -255,11 +255,7 @@ For Whitlow & Baines, that makes a year of four: wills in January, a question cl
 
 If the letter is all you want, don't spend much. [EmailOctopus](https://emailoctopus.com/pricing) is free for up to 2,500 people, with its own branding on your emails, and [MailerLite](https://www.mailerlite.com/pricing) is $33 a month for 2,500. We read both prices on December 22, 2026.
 
-[Claritia](/solutions/legal) is an AI marketing platform, and the plan you'd need is $59 a month. What you'd pay the extra for is the form, the first reply and the approval step. You describe the form in a sentence and it builds it, it drafts the reply and the quarterly letter, and it can write a LinkedIn post on the same topic.
-
-The approval is the bit lawyers tend to care about. Somebody at your firm answers for every public word, and with a shared login a draft can go out before that person has seen it. In Claritia nothing goes out until a workspace owner says yes, so make that person the owner. They see the subject, the list and the time all together:
-
-![Claritia waiting for a yes, with the subject, the list and the send time shown together](/assets/blog/ui/ui-ai-approval.webp)
+[Claritia](/solutions/legal) is an AI marketing platform, and the plan you'd need is $59 a month. What you'd pay the extra for is the form and the first reply. You describe the form in a sentence and it builds it, it drafts the reply and the quarterly letter, and it can write a LinkedIn post on the same topic.
 
 You'll want at least Growth, the $59 plan, because that's where you can put the first reply in your own words. On Pro, at $199, that reply comes from your firm's own domain too, which may be worth it when it's the first thing a worried person sees from you.
 

@@ -202,7 +202,7 @@ For the setup, from the form to pressing send, follow our [seven steps to create
 
 ## If You'd Like Help Writing It
 
-Claritia is what we make. You give its AI your three things in a few rough lines, and it writes the issue in your voice, with a subject line and a preview. You go through it, change what isn't you, and approve it before it's sent. Then you could ask it for a LinkedIn or Instagram post about the best of the three.
+Claritia is what we make. You give its AI your three things in a few rough lines, and it writes the issue in your voice, with a subject line and a preview. You go through it and change what isn't you. Then you could ask it for a LinkedIn or Instagram post about the best of the three.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to turn three notes from your week into a newsletter you can check and send.
 

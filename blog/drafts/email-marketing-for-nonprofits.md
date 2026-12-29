@@ -253,7 +253,7 @@ If you're on Mailchimp and don't want to move, [ask for the discount](https://ma
 
 [Claritia](/solutions/nonprofits) costs the most in the table for 2,500 people. If all you send is a newsletter, take one of the cheaper ones and spend the difference on fuel.
 
-It starts to make sense when one person writes the emails and does the Instagram and builds the donation form. On GivingTuesday that's the same number in about nine places, and then someone calls at noon to say it's 84 rides and not 90. In Claritia you'd type "GivingTuesday, 90 rides at $24 each," and it drafts the emails, the posts and the form together and puts them on one calendar. An owner has to approve each one, so nothing half-finished goes out.
+It starts to make sense when one person writes the emails and does the Instagram and builds the donation form. On GivingTuesday that's the same number in about nine places, and then someone calls at noon to say it's 84 rides and not 90. In Claritia you'd type "GivingTuesday, 90 rides at $24 each," and it drafts the emails, the posts and the form together and puts them on one calendar.
 
 It keeps the jobs a computer can't do on the same list, like taking the photo or calling the sponsor, and you can give those to people. Logins for volunteers are free on paid plans. The jobs in this one are for another campaign, but a charity's list looks the same:
 

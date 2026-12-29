@@ -210,7 +210,7 @@ For the day-to-day version, there's a [content calendar template](/blog/content-
 
 A plan this size doesn't need software. A shared document is fine, and so is a pinned message in Slack.
 
-The part that tends to stall is everything the plan asks for: the email to past trials, two posts a week, a page where people can ask for their half-price month. [Claritia](/platform/campaigns) is an AI marketing platform made for that part. You tell it the goal in a line, such as "Get 40 teams to try the release notes add-on at half price by the end of November," and it suggests the pieces, puts them on a calendar and drafts the emails, the posts and the form. You change what's wrong, and nothing goes out until you've said yes.
+The part that tends to stall is everything the plan asks for: the email to past trials, two posts a week, a page where people can ask for their half-price month. [Claritia](/platform/campaigns) is an AI marketing platform made for that part. You tell it the goal in a line, such as "Get 40 teams to try the release notes add-on at half price by the end of November," and it suggests the pieces, puts them on a calendar and drafts the emails, the posts and the form. You change what's wrong.
 
 ![Tasks shared between a small team and Claritia for one campaign, with dates and a status for each](/assets/blog/ui/ui-campaigns-team.webp)
 

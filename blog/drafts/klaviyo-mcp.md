@@ -206,7 +206,7 @@ An MCP server opens one product, so the real question is what you're working on.
 | Build emails | Yes | No | Yes | Yes |
 | Build forms | Not described | No | No | Yes |
 | Schedule social posts | Not described | Yes | No | No, posts stay in Claritia |
-| Send from the chat | Not described | Publishes posts | Yes | Schedules, once an owner approves |
+| Send from the chat | Not described | Publishes posts | Yes | Schedules |
 | Read-only setting | Yes, custom connector | Not described | Not described | Not described |
 
 Klaviyo has the advantage in the last row. When there's a customer list on the other side, it's a very good thing to have.
@@ -217,9 +217,7 @@ You can have several of them connected at the same time. We've written up [Metri
 
 If your store runs on Klaviyo's flows, keep it. It knows what everybody bought, and that's hard to replace.
 
-But some of what a store does has nothing to do with an order. Say the microphone store runs a live online session about recording a first podcast. It needs a sign-up form, a confirmation, and an email to the people who are coming, and half of them have never bought anything from it. [Claritia](/platform/mcp) covers that part. It's an AI marketing platform that makes the form and the emails together. You can ask Claude for the form, then for the email, and the email waits until you've seen who gets it and when:
-
-![Claritia asking an owner to approve an email, with the audience and send time listed](/assets/blog/ui/ui-ai-approval.webp)
+But some of what a store does has nothing to do with an order. Say the microphone store runs a live online session about recording a first podcast. It needs a sign-up form, a confirmation, and an email to the people who are coming, and half of them have never bought anything from it. [Claritia](/platform/mcp) covers that part. It's an AI marketing platform that makes the form and the emails together. You can ask Claude for the form, then for the email.
 
 A Claritia form can also [pass new sign-ups to Klaviyo](/integrations/klaviyo), so the people from the session end up in the welcome flow too.
 

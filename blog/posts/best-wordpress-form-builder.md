@@ -104,7 +104,7 @@ Over three years the order changes. Formidable Forms is the cheapest in year one
 
 You can describe the form in a sentence or begin with one of 1,000 templates. Logic, page skips, calculations and file uploads are on every plan, so the website move form above would work on the Free one.
 
-Most plugins stop once they've told you about a new entry. Claritia can also write to the person. It sends an email you've already approved, waits a few days, and then checks in again or takes a different route depending on what they answered. Someone who reported a hacked site could hear something quite different from someone who wants a theme updated:
+Most plugins stop once they've told you about a new entry. Claritia can also write to the person. It sends an email, waits a few days, and then checks in again or takes a different route depending on what they answered. Someone who reported a hacked site could hear something quite different from someone who wants a theme updated:
 
 :::email
 from: Your hosting company

@@ -300,7 +300,7 @@ Jotform's free plan covers the kit requests until deposits pass 10 a month, with
 
 [Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns in one workspace. It fits forms that start a conversation with a possible customer, because an answer can trigger a series of follow-up emails.
 
-You describe a form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice, and they wait for your approval. The [Claritia Forms](/products/forms) page shows everything the forms can do.
+You describe a form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice. The [Claritia Forms](/products/forms) page shows everything the forms can do.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
@@ -312,7 +312,7 @@ subject: What sensors for seven meeting rooms cost
 Hi Priya, thanks for asking about our sensors. They're $45 each, so seven meeting rooms come to $315.
 To try them first, send us a floor plan and a $40 deposit, and we'll reserve a test kit. We'll confirm your shipping date in the morning.
 button: Request a test kit
-pop: mail | Sent after the form | The wording was approved earlier
+pop: mail | Sent after the form | Written in your brand's voice
 :::
 
 What you gain depends on what you use now:

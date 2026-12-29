@@ -401,7 +401,7 @@ If your team already uses a CRM and likes it, the next section is for you.
 
 If your salespeople open the same CRM every morning and it has years of notes in it, don't move them because the newsletter could look better. Connect a separate email tool and leave the CRM alone.
 
-[Claritia](/) is one tool that works this way. It isn't a CRM, so it's not on the list above. You describe a campaign, it drafts the emails, social posts and form, and you approve them before they go out. What it shares with your CRM depends on [which one you have](/integrations):
+[Claritia](/) is one tool that works this way. It isn't a CRM, so it's not on the list above. You describe a campaign, and it drafts the emails, the social posts and the form. What it shares with your CRM depends on [which one you have](/integrations):
 
 | Your CRM | What the connection does | Plan |
 |---|---|---|

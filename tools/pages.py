@@ -154,7 +154,7 @@ IND_TAB = {
     "education": ("Tia plans enrollment from the first post to the first day, and answers the questions families always ask, before they have to.",
                   ["Sign-up forms families finish on a phone", "Welcome emails that say what to bring", "A plan for every open day and new term"]),
     "legal": ("People look for answers before they look for a lawyer. Tia explains the common questions in plain words, and your intake form asks the right ones back.",
-              ["An intake form that adapts to the case", "A reply that says what happens next", "Plain articles and posts you approve first"]),
+              ["An intake form that adapts to the case", "A reply that says what happens next", "Plain articles and posts about your work"]),
     "fitness": ("Tia fills the quiet classes, walks new people through their free week and writes to members you haven’t seen for a while.",
                 ["A free-week email series", "Posts for every class and challenge", "A friendly note to people who stopped coming"]),
     "b2b-services": ("Tia turns what your team knows into guides, posts and emails. When a serious company answers, sales hears about it in Slack.",

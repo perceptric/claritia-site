@@ -54,7 +54,7 @@ Every tool is cheaper than Marketer at 2,500 contacts. At 10,000 that's no longe
 
 [Claritia](/platform/email) is an AI marketing platform for email, social posts, and forms with landing pages. Say you sell help desk software and have 80 places left in a June webinar about your new chat feature. A follow-up email alone probably won't fill them. You'd also want an announcement, a few posts and a sign-up form that isn't from last year. In Claritia you can ask for all of that in one sentence, and it drafts the pieces and puts dates on them.
 
-Workflows can begin when someone fills in a form, joins a list, clicks a link or pays through Stripe, and there are extra ones for Shopify stores. They can wait, branch and send different emails to different people. No plan limits how many you build, and each one stays a draft until you approve it.
+Workflows can begin when someone fills in a form, joins a list, clicks a link or pays through Stripe, and there are extra ones for Shopify stores. They can wait, branch and send different emails to different people. No plan limits how many you build.
 
 The limit is on emails. GetResponse lets you send as many as you like on every plan, while Claritia's Growth plan includes 10,000 a month, and automated emails count toward it. For 2,500 contacts that's four each.
 

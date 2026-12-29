@@ -79,13 +79,13 @@ Prices were read on December 22, 2026, and Claritia's on December 29.
 
 Most platforms here are organized by tool, with email in one section and pages in another. In Claritia, everything for one event belongs to the same campaign. If the date changes, you can open that campaign and work through each piece that mentions it.
 
-It also handles what happens afterwards. A workflow can reply to someone who fills in a form, wait a few days and send a different email depending on what they did. Nothing goes out until somebody has approved it.
+It also handles what happens afterwards. A workflow can reply to someone who fills in a form, wait a few days and send a different email depending on what they did.
 
 It doesn't include a CRM, host webinars or run ads. From Growth up, form answers can go to the CRM you already use, with Salesforce reserved for Scale.
 
 #### Claritia pros and cons
 
-Claritia fits a small team where everyone does a bit of marketing between other work. All of them can log in on any paid plan, and the approval step means nobody has to worry about sending something unfinished.
+Claritia fits a small team where everyone does a bit of marketing between other work. All of them can log in on any paid plan.
 
 If sales calls are how you win customers, start with HubSpot or HighLevel. If your audience is on TikTok or YouTube, Zoho Social covers both, and Claritia doesn't.
 

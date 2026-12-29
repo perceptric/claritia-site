@@ -57,7 +57,7 @@ Prices are from each company's website, read on December 22, 2026. We read Socia
 
 [Claritia](/platform/social) is an AI marketing platform with a social calendar, email campaigns and forms. For a team, the useful part is that everything about one piece of news lives together. If you make an AI notetaker and a calendar integration comes out in February, for example, you need a post for each account and an email to current customers. If two people write those in separate tools, it's easy for one of them to have the wrong date.
 
-Here, someone describes the news once, and Claritia drafts the posts and the email onto the same calendar. Anyone on the team can edit them. Nothing goes out until an owner of the workspace approves it. You can also set regular posting times, so a new post takes the next free slot.
+Here, someone describes the news once, and Claritia drafts the posts and the email onto the same calendar. Anyone on the team can edit them. You can also set regular posting times, so a new post takes the next free slot.
 
 It covers LinkedIn, Instagram, X and Facebook. That's fewer networks than any other tool here, so a team that relies on TikTok or Pinterest should look at Buffer or Later. There's also just one approval step, where Planable and Social Champ offer more on their higher plans.
 
@@ -70,7 +70,6 @@ If you never send marketing emails, that extra value disappears. Social Champ or
 **Where Claritia shines:**
 - **You can invite everyone**: Paid plans have unlimited teammates, so occasional helpers can have their own login.
 - **Fewer mix-ups between channels**: The post and the email start from the same details, including the date and the price.
-- **Every post is checked**: Approval is part of how it works, so you don't need a higher plan for it.
 
 **What could be improved:**
 - **The sixth account is expensive**: Growth stops at five, and the next plan is $199 a month.

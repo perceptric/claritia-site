@@ -122,7 +122,7 @@ Agree on one rule before you connect them: each person gets marketing emails fro
 
 Some of the people comparing these tools already use HubSpot and are happy with it as a CRM. Their problem is the limit of ten automated actions, together with the emails and social posts that nobody finds time to write. Paying for Professional would remove the limit, but it wouldn't write anything.
 
-[Claritia](/compare/hubspot), our own product, can take over the marketing while HubSpot stays in place. It syncs contacts with HubSpot in both directions, so the salespeople keep working where they are. You describe a goal, such as "Invite past hotel clients to our spring collection", and it plans the emails, the LinkedIn posts and a sign-up form. You review them, and nothing is sent until you approve it.
+[Claritia](/compare/hubspot), our own product, can take over the marketing while HubSpot stays in place. It syncs contacts with HubSpot in both directions, so the salespeople keep working where they are. You describe a goal, such as "Invite past hotel clients to our spring collection", and it plans the emails, the LinkedIn posts and a sign-up form. You review them and change what you like.
 
 Because the pieces belong to one campaign, you can also see what each of them brought in:
 

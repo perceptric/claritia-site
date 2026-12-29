@@ -146,7 +146,7 @@ You don't have to choose one tool for everything. In a third arrangement, HubSpo
 
 ![A contact kept in step between HubSpot and Claritia](/assets/blog/ui/ui-email-crm-sync.webp)
 
-The first-aid company could then ask for "a renewal campaign for offices trained last spring." Claritia would draft the emails, a LinkedIn post and a rebooking form, and put them on one calendar for the company to read and correct. None of it goes out before someone approves it.
+The first-aid company could then ask for "a renewal campaign for offices trained last spring." Claritia would draft the emails, a LinkedIn post and a rebooking form, and put them on one calendar for the company to read and correct.
 
 It costs $59 a month with unlimited teammates. That includes 10,000 emails, which is enough for 2,500 people at four emails a month.
 

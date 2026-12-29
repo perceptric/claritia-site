@@ -267,7 +267,7 @@ So at this size MailerLite is $10 a month cheaper. If you were just under 2,500 
 
 ### Where Claritia helps, and where it doesn't
 
-[Claritia](/solutions/small-business) makes sense when filling November means an email to past guests and also a few posts for people who've never heard of you, all with the same dates and price. You upload your guest list as a CSV file and describe who you want in plain words: "stayed in October and said yes to our letter." It drafts the email and the posts in the way your hotel talks, and nothing goes out until an owner approves it.
+[Claritia](/solutions/small-business) makes sense when filling November means an email to past guests and also a few posts for people who've never heard of you, all with the same dates and price. You upload your guest list as a CSV file and describe who you want in plain words: "stayed in October and said yes to our letter." It drafts the email and the posts in the way your hotel talks.
 
 This group was made from an online store's customers. Guests work the same way, as long as what you're asking about is in the file:
 

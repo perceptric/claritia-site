@@ -127,7 +127,7 @@ Lead routing tools fall into two groups. Some live inside Salesforce and handle 
 
 [Claritia](/) is a forms, scheduling and follow-up app for small B2B teams. It gets each website lead to the right rep and booked into a meeting before they leave the page.
 
-It routes from the form itself. Rules read each answer and book the right meeting with the right person, then the team takes turns with weights, caps and away days. It also drafts follow-up emails in your brand's voice for you to approve.
+It routes from the form itself. Rules read each answer and book the right meeting with the right person, then the team takes turns with weights, caps and away days. It also drafts follow-up emails in your brand's voice.
 
 Every booking keeps a note of which rule matched and why that person was picked. On Business, a lead who's already in HubSpot or Salesforce books with their owner first. Routing by answer starts on Pro at $39 a seat a month ($31 billed yearly). See how [Claritia routing](/products/routing) works.
 

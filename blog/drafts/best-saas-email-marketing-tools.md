@@ -60,7 +60,7 @@ The prices were read on December 22, 2026, from each company's own page. Clariti
 
 [Claritia](/) is an AI marketing platform for planning and producing campaigns. For a SaaS company, that's most useful around launches. When you release a feature, trial users need one email and customers need another, and you probably want a LinkedIn post and a page to link to as well.
 
-You could type "we've added holiday planning, and trial users should try it first," and Claritia would draft all of those pieces in your brand and put them on a calendar. You edit them, and each one goes out once you've approved it.
+You could type "we've added holiday planning, and trial users should try it first," and Claritia would draft all of those pieces in your brand and put them on a calendar. You edit them in the same place.
 
 It handles some of the routine email that [software teams](/solutions/saas) need too. An API call sends receipts and sign-in codes. A trial series can begin when someone fills in a Claritia form, and a [Stripe](/integrations/stripe) payment can end it, so new customers don't keep getting reminders that their trial is running out.
 

@@ -69,7 +69,7 @@ Prices are per month and were read on December 22, 2026, on the companies' own s
 
 [Claritia](/platform/email) is an AI marketing platform that can write a sequence as well as send it. Many sequences are never finished. You plan five emails, write two on a quiet afternoon, and something else comes up, so nothing goes live and new people keep hearing nothing.
 
-With Claritia, you type a request like "five emails for people who downloaded our checklist about switching help desks, ending with an offer to call." It drafts all five using what it knows about your brand and sets the days between them. You edit the parts that aren't right, which usually takes less time than starting from scratch, and approve the sequence before anyone receives it.
+With Claritia, you type a request like "five emails for people who downloaded our checklist about switching help desks, ending with an offer to call." It drafts all five using what it knows about your brand and sets the days between them. You edit the parts that aren't right, which usually takes less time than starting from scratch.
 
 It can also make the form that starts the sequence, and social posts that send people to the form. Sequences can begin with a form, a Shopify order or an unfinished checkout, and they can branch and wait.
 

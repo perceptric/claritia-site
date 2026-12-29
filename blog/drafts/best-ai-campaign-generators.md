@@ -72,7 +72,7 @@ The information comes from each company's pricing and feature pages, read on Dec
 
 [Claritia](/) is an AI marketing platform that creates a campaign in two stages. You describe the campaign in a sentence, and it first shows you a plan on a calendar. You can move the pieces around or delete the ones you don't want.
 
-Once the plan looks right, it writes the emails and the posts and builds the sign-up form and landing page. The AI agent, Tia, takes the tone, colors and fonts from your website, so the drafts should already look like yours. You then edit each piece and approve it, and nothing goes out before that.
+Once the plan looks right, it writes the emails and the posts and builds the sign-up form and landing page. The AI agent, Tia, takes the tone, colors and fonts from your website, so the drafts should already look like yours. You then edit each piece and pick its date.
 
 Making everything in one place helps most when details change. The price in the email, the price on the form and the start time in the post all come from the same campaign, so you're less likely to send people to a form with the wrong time on it.
 

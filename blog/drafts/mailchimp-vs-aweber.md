@@ -141,7 +141,7 @@ Some people compare these two tools because the way they work takes too long, an
 
 ![A landing page made in Claritia from one line about a planning workshop](/assets/blog/ui/ui-forms-landing-page.webp)
 
-She reads each draft, changes what isn't right and approves the ones she wants. Nothing goes out before that. A form can take the payment through her own Stripe, PayPal or Square account. The price depends on the number of emails she sends, so her 2,200 people cost $59 a month at four emails a month, and anyone who helps her can log in without an extra charge.
+She reads each draft and changes what isn't right. A form can take the payment through her own Stripe, PayPal or Square account. The price depends on the number of emails she sends, so her 2,200 people cost $59 a month at four emails a month, and anyone who helps her can log in without an extra charge.
 
 Claritia has no phone line. If a person to call is what brought you to AWeber, choose AWeber. If the amount of writing and arranging is the problem, look at [what a campaign includes](/platform/campaigns) before you decide.
 

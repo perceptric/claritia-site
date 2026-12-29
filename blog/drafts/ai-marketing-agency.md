@@ -266,7 +266,7 @@ If your score points to a tool, choose the person before you choose the software
 
 1. You describe the campaign in a sentence.
 2. Claritia drafts the emails, posts, form and landing page.
-3. An owner reads each piece and approves what goes out.
+3.
 4. You see which piece brought people in, which is the same report you'd want from an agency.
 
 You supply the first and third steps, and they need the knowledge that only you have. The second is the part that used to take the afternoon. For the accounting firm, "ask clients for their papers before the deadline" could become this plan:
@@ -345,7 +345,7 @@ Most offer a mix of ads, search, content, email and reports, and use AI for part
 
 ### What are the best AI tools for a marketing agency?
 
-If you run the agency, look for separate client spaces, approvals and clear reports. [Claritia for agencies](/solutions/agencies) keeps each client's brand and contacts in its own workspace, and each client needs its own plan. You'll also need separate tools for ads and search.
+If you run the agency, look for separate client spaces and clear reports. [Claritia for agencies](/solutions/agencies) keeps each client's brand and contacts in its own workspace, and each client needs its own plan. You'll also need separate tools for ads and search.
 
 ### How long should you try an AI marketing agency?
 

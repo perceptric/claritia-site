@@ -163,9 +163,7 @@ For the solar company, we'd choose ActiveCampaign if it plans to use steps 5 to 
 
 Both tools give you a place to build a follow-up. Neither of them removes the work of planning seven steps, writing the emails and testing the paths, and that is hard to fit in when you're also answering the phone. A small company can buy an automation tool with the best intentions and still be on step 1 a year later.
 
-[Claritia](/solutions/lead-follow-up) is our agentic marketing platform, and it starts with that work. You explain what you want: "When someone asks for a solar quote, thank them, send financing info after four days, then check in weekly for a month." Claritia writes the emails and sets the waits between them. Your part is to read each email and say what should change, and nothing is sent until you approve it.
-
-![An email in Claritia waiting for the owner to approve it](/assets/blog/ui/ui-ai-approval.webp)
+[Claritia](/solutions/lead-follow-up) is our agentic marketing platform, and it starts with that work. You explain what you want: "When someone asks for a solar quote, thank them, send financing info after four days, then check in weekly for a month." Claritia writes the emails and sets the waits between them. You read each email and change what you like.
 
 There's a Free plan for one person, with 500 emails a month. Growth is $59 a month for 10,000 emails, whatever the number of contacts or teammates. The quote form is included, and a new answer on the form can start the follow-up by itself.
 

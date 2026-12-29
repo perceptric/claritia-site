@@ -164,7 +164,7 @@ Export your contacts as well, while you're at it. They should be fine. It's free
 
 You've kept a CRM full of customers, and it can send 2,000 emails a month with somebody else's logo on them. For the security company that isn't enough, so it needs a marketing tool that gets on with HubSpot.
 
-[Claritia](/compare/hubspot) is one way to do it. Sales stays in HubSpot and doesn't have to learn anything. Marketing happens in Claritia. You write what you want in a line, such as "remind trial users to run their first scan before the trial ends," and it drafts the emails, the social posts and the form. Nothing goes out until you approve it.
+[Claritia](/compare/hubspot) is one way to do it. Sales stays in HubSpot and doesn't have to learn anything. Marketing happens in Claritia. You write what you want in a line, such as "remind trial users to run their first scan before the trial ends," and it drafts the emails, the social posts and the form.
 
 The [HubSpot connection](/integrations/hubspot) brings your contacts in and keeps bringing changes, and it sends new leads to HubSpot. When somebody fills in a form, it shows up on their timeline there, so a salesperson can see what they asked for before calling. You can keep the HubSpot forms you have, too, and let Claritia pick up the answers and start the follow-up.
 

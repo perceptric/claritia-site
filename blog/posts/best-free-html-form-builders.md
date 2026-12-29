@@ -117,7 +117,7 @@ Because the script loads after your page does, visitors see your content first. 
 
 You can make the form by describing it in a sentence, dragging fields into place, or picking one of 1,000 templates. Logic, calculations and spam protection are all free. The spam part combines Cloudflare Turnstile, a hidden trap for bots, and a block on disposable email addresses.
 
-Then there's the reply. Claritia drafts follow-up emails in your brand's voice and holds them until you approve them. After that, a bug report sent in the evening is answered within moments:
+Then there's the reply. Claritia drafts follow-up emails in your brand's voice. After that, a bug report sent in the evening is answered within moments:
 
 :::email
 from: Your time tracking app

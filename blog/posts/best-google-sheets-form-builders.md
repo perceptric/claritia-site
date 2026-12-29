@@ -114,7 +114,7 @@ The same answer can go to other places too. You can post an alert in Slack, and 
 
 ![Claritia's list of integrations with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-The person who filled in the form can also get an email, which Claritia drafts and you approve once. For the sensor kits, it would confirm the order without anyone on the team having to write:
+The person who filled in the form can also get an email, which Claritia drafts. For the sensor kits, it would confirm the order without anyone on the team having to write:
 
 :::email
 from: Your sensor kit team

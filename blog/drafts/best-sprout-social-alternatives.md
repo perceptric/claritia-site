@@ -63,7 +63,7 @@ We took the prices and features from each company's website on December 22, 2026
 - **Pricing:** Free plan; Growth from $47/month and Pro from $159/month on yearly billing; 14-day free trial
 - **What stands out:** you can see which post or email each sign-up came from
 
-Claritia is an AI marketing platform that combines [social media](/platform/social) with email, forms and landing pages. You give it a goal, such as filling a product webinar, and it drafts the posts, the invitation, a reminder and the sign-up form. Everything appears on one calendar and waits for approval.
+Claritia is an AI marketing platform that combines [social media](/platform/social) with email, forms and landing pages. You give it a goal, such as filling a product webinar, and it drafts the posts, the invitation, a reminder and the sign-up form. Everything appears on one calendar.
 
 Because the form belongs to the same campaign as the posts, the results are connected too. Sprout can tell you that a post reached 9,000 people, but the registrations are usually counted in another tool. In Claritia, you can see how many sign-ups came from the Instagram post and how many from the email, which makes it easier to decide what to repeat.
 

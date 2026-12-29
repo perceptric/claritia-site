@@ -56,7 +56,7 @@ The last column is the one to use in your proposals. If a tool costs more for ea
 
 [Claritia](/solutions/agencies) is an AI marketing platform that plans a client's campaign and drafts the emails, posts and form in it. Imagine a client that sells HR software is running a webinar on its new time-off tracker. You'd normally write an email, shorten it for X, make it more formal for LinkedIn, and then build a sign-up page. Claritia drafts all of that from one request, using the tone it learned from the client's website.
 
-You edit the drafts, and the client can log in and approve them. There's no charge for client logins, and nothing is sent until someone says yes. After that, workflows can take care of follow-up emails when a person fills in the form.
+You edit the drafts, and the client can log in and look at them. There's no charge for client logins. After that, workflows can take care of follow-up emails when a person fills in the form.
 
 Every client needs a separate workspace with its own plan. That's simple to invoice, but ten clients cost ten times as much, and the pricing page doesn't list an agency discount. If you're bringing several clients, write to hello@tryclaritia.com and ask.
 
@@ -105,7 +105,7 @@ ClickUp won't publish or send anything. When a task says "post the release notes
 
 If deadlines currently live in people's heads or in chat messages, start here. It works with any of the other tools on this list, and new clients don't change the price.
 
-If your tasks are under control and the problem is making content or getting it approved, ClickUp won't help much. Look at Claritia or Planable instead.
+If your tasks are under control and the problem is making content, ClickUp won't help much. Look at Claritia or Planable instead.
 
 **Where ClickUp shines:**
 - **You can start for free**: The whole agency can move in and see if people really use it before you pay.

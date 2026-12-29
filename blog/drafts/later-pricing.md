@@ -195,7 +195,7 @@ On social posts alone, Later is cheaper in every row. This changes when the same
 
 Suppose three people run one shop with four accounts and 2,500 newsletter subscribers, and they write to everyone once a week. Later costs $41.25 for three people. An email tool comes on top, and [MailerLite's](https://www.mailerlite.com/pricing) Comfort plan for a list of that size is $29.70 a month, billed yearly. Together, the two tools cost $70.95. Four emails a month to 2,500 people is 10,000 emails, which Claritia's Growth plan includes. The shop would pay $47 a month for both jobs, and all three people could log in at no extra cost.
 
-The other difference is in how the work gets done. In Claritia, you describe an announcement once, and it drafts a version for each network and an email to go with it. You edit what you want, and nothing is published until you approve it:
+The other difference is in how the work gets done. In Claritia, you describe an announcement once, and it drafts a version for each network and an email to go with it. You edit what you want:
 
 ![Four versions of one announcement written by Claritia for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 

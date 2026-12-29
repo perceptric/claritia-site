@@ -218,13 +218,13 @@ For the garden center, we would choose Brevo. It has a long list, writes about o
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. AI drafts the work, and you approve it before anything goes out. We make it, so read this section with that in mind.
+[Claritia](/) is an agentic marketing platform for email, social posts, forms and campaigns. AI drafts the work. We make it, so read this section with that in mind.
 
 Like Brevo, it charges for what you send, and it has no limit on contacts. Its paid plans start higher, at $59 a month for 10,000 emails, and its Free plan covers 500. If email is all you need, Brevo costs less, and you should choose it. The price makes sense when email is only part of the work, because it also includes:
 
 - Social posting for five accounts
 - Forms and landing pages
-- AI that drafts all of it for your approval
+- AI that drafts all of it in your style
 
 The garden center's spring season shows the difference. To fill its planting workshops, it needs a page where people can sign up, emails that tell customers about it, and posts for people who aren't on the list yet. With an email tool, it writes the emails there and does the rest somewhere else. In Claritia, it could type "Fill our planting workshops in April" and review the emails, the posts and the sign-up form together. One of the posts could read:
 
@@ -234,7 +234,7 @@ when: Saturday at 8:30
 Our planting workshops are back every Saturday in April.
 Bring a pot from home, and take it away planted with herbs for your kitchen window.
 Tap the link in our profile to save a place.
-pop: check | Approved by you | Then it goes on the calendar
+pop: check | All on one calendar | Emails, posts and the form
 :::
 
 It can also run the kind of subject line test described earlier. Claritia sends each version to part of your list, then sends the winner to everyone else:

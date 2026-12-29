@@ -132,7 +132,7 @@ Some businesses fit both columns. A baker might sell cakes and also write a reci
 
 [Claritia](/) is our own product, and it's built for a problem that neither tool solves for Paul. When the roses arrive, the letter is only part of what he has to prepare. He also needs photos for Instagram, a Facebook post for his regular customers, and a page where people can reserve a plant. If the letter goes out on Thursday and the rest is done whenever he remembers, some customers hear about the roses after they've sold out.
 
-Claritia prepares all of it from one request, such as "Tell customers the bare-root roses are in." It drafts the emails, the posts, the page and the form, gives each a date, and waits for Paul to approve them. Afterward he can see which piece brought people in, so he knows what to repeat next season:
+Claritia prepares all of it from one request, such as "Tell customers the bare-root roses are in." It drafts the emails, the posts, the page and the form, and gives each a date. Afterward he can see which piece brought people in, so he knows what to repeat next season:
 
 ![Results for one campaign in Claritia, with sign-ups from each email and post](/assets/blog/ui/ui-campaigns-results.webp)
 

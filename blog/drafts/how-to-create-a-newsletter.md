@@ -239,7 +239,7 @@ To get past those first twenty people, see [how to build an email list](/blog/ho
 
 ## Creating a Newsletter With Claritia
 
-[Claritia](/platform/email) is an AI marketing platform. You tell it what the issue's about, in the words you'd use to a friend, and the AI writes it in your voice and your colors, with a subject line and preview. You change what you like and approve it, and only then does it go out. It makes the form and the welcome email, and walks you through step 3 as well. There are also [112 email templates](/email-templates) you can start from.
+[Claritia](/platform/email) is an AI marketing platform. You tell it what the issue's about, in the words you'd use to a friend, and the AI writes it in your voice and your colors, with a subject line and preview. You change what you like, and it goes out on the day you pick. It makes the form and the welcome email, and walks you through step 3 as well. There are also [112 email templates](/email-templates) you can start from.
 
 The Free plan sends 500 emails a month, for one person, so one short newsletter to 34 people costs nothing. MailerLite or Kit will do just as nicely. Paid plans start at $59 a month, which is more than you need for that. It begins to make sense when the same person is also writing the social posts, the sign-up page and the emails for the January workshop.
 

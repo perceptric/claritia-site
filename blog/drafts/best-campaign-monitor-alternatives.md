@@ -58,7 +58,7 @@ Campaign Monitor Essentials would be $117, with unlimited emails and users. Thes
 
 [Claritia](/platform/email) is an AI marketing platform that covers email, social media and forms. Say you make a video editor and you're holding an online user conference. In Campaign Monitor you'd write the invitation, then go to other tools for the LinkedIn post, the Instagram post and the registration form. In Claritia you describe the conference once, with its date, and all of those come back as drafts on a calendar.
 
-It suits teams where one person writes, another checks and a third approves. The checker can correct the start time directly in the email. The person approving sees the content, the audience and the send time before saying yes, and without that approval nothing goes out.
+It suits teams where one person writes and another checks. The checker can correct the start time directly in the email.
 
 There's no limit per contact. You pay for the total number of emails, so the bill follows how busy you are. With 5,000 contacts, a normal month of four emails each costs $74, and a busy month of eight costs $104.
 
@@ -66,7 +66,7 @@ That's less than Essentials, but most of the other tools here cost less again. I
 
 #### Claritia pros and cons
 
-Claritia is a good choice if your busy month is hard because of everything around the emails: the posts, the sign-up page and the back-and-forth over what's been approved.
+Claritia is a good choice if your busy month is hard because of everything around the emails: the posts, the sign-up page and all the messages back and forth.
 
 If your emails are already written and you just need to send more of them, Zoho Campaigns does that for $31 or Moosend for $48.
 
@@ -235,7 +235,7 @@ If you've built a longer welcome series in Campaign Monitor, you may not be able
 - **Free**: 500 contacts and 1,000 emails a month, with Benchmark's branding.
 - **Pro**: $49 a month for 5,000 contacts, or $42 billed yearly, for one user.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and have one person draft, one check and one approve, all in the same place.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and plan your next busy month with the whole team in one place.
 
 ### 6. Flodesk
 
@@ -352,7 +352,7 @@ These are the monthly costs on a [yearly plan](https://www.activecampaign.com/pr
 
 ## Which Campaign Monitor alternative should you choose?
 
-- You have the posts, forms and approvals to deal with as well as the emails: **Claritia**
+- You have the posts and forms to deal with as well as the emails: **Claritia**
 - You want unlimited emails at the lowest price: **Zoho Campaigns**
 - You want most of what Essentials does for less: **Moosend**
 - You want attractive emails and a simple website: **MailerLite**

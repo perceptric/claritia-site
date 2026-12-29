@@ -68,7 +68,7 @@ The prices come from each company's pricing page and were read on December 22, 2
 
 They share a design as well. In a lot of small companies, a developer wrote the order confirmation years ago and someone else designed the newsletter last spring, and the two look unrelated. In Claritia you design the receipt with the same colors and fonts as everything else, and your website sends it with [one API call](/platform/email). Anyone on the team can change the wording later.
 
-For newsletters, you describe what you want to say and get a finished draft to edit. Social posts, forms and landing pages are part of the plan too. Nothing is sent until you approve it.
+For newsletters, you describe what you want to say and get a finished draft to edit. Social posts, forms and landing pages are part of the plan too.
 
 Claritia isn't trying to be a cheap sending service. SendGrid gives you 50,000 app emails for $19.95, while the Claritia plan with the same volume is $199. You'd be paying for the marketing side, so it only makes sense if you'll use it.
 

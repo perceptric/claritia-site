@@ -150,7 +150,7 @@ If a better-known tool is on your list too, we've compared both with Mailchimp, 
 
 Brevo and MailerLite make sending inexpensive. They leave the writing to you, and the email is usually only half of it. When the rowing club opens a beginners' course, the news should also go on Instagram and Facebook, where people who aren't members yet can see it. In a team of one or two volunteers, that second half often doesn't happen.
 
-[Claritia](/platform/social) is our own platform, and it covers both halves. You write one line, such as "Learn-to-row week starts June 7". It drafts the email and a post for each of your networks, and holds them until you approve them.
+[Claritia](/platform/social) is our own platform, and it covers both halves. You write one line, such as "Learn-to-row week starts June 7". It drafts the email and a post for each of your networks.
 
 ![One idea turned into posts for LinkedIn, Instagram, X and Facebook in Claritia](/assets/blog/ui/ui-social-posts.webp)
 

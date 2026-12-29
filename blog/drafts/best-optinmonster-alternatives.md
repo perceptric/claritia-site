@@ -71,7 +71,7 @@ We read these prices on December 22, 2026, and Claritia's on December 29.
 
 [Claritia](/) is an AI marketing platform for campaigns, email, social posts and forms. You give it a goal, such as "grow our list before the spring release," and it drafts a sign-up form, a welcome email and a few social posts that all mention the same offer.
 
-Any form can open as a popup, slide in from the side of the page, or sit behind a button in the corner. You choose one and paste a line of code into your website. From there, a workflow sends the [emails](/platform/email) you've approved, with delays and branches if you want different messages for different people.
+Any form can open as a popup, slide in from the side of the page, or sit behind a button in the corner. You choose one and paste a line of code into your website. From there, a workflow sends your [emails](/platform/email), with delays and branches if you want different messages for different people.
 
 This helps most when the popup itself was never the problem. If you offer 10% off, someone still has to write the email with the code and the reminder a few days later, and getting those drafted along with the form saves a good part of the work.
 

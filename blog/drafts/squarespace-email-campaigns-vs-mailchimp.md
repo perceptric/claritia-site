@@ -123,7 +123,7 @@ Both tools in this guide help you write to people you already know. The guesthou
 
 [Claritia](/) is our own product, and it works alongside a Squarespace site. You [paste one snippet into a Code block](/integrations/squarespace), and your form can then appear in the page, as a popup or as a small tab at the side. More visitors see it, and you don't have to rebuild the website.
 
-It also helps with what comes next. You give it a goal, such as "Fill our quiet weeks in November", and it drafts a set of emails, posts for Instagram and Facebook, and a page to go with them. You approve each piece before it's used.
+It also helps with what comes next. You give it a goal, such as "Fill our quiet weeks in November", and it drafts a set of emails, posts for Instagram and Facebook, and a page to go with them.
 
 ![Ways to share a Claritia form, including a link, a popup and a snippet for a website](/assets/blog/ui/ui-forms-share.webp)
 

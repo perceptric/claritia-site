@@ -143,7 +143,7 @@ For the museum, the newsletter is only one part of each exhibition. There's a me
 
 ![Notes in Claritia about a brand's voice, its readers and its plans for spring](/assets/blog/ui/ui-ai-notes.webp)
 
-There's no limit on teammates on any paid plan, and the price depends on the emails you send. For 8,000 people at four emails a month, it's $104. Every email waits for an owner's approval before it's sent, so the director can still read everything first.
+There's no limit on teammates on any paid plan, and the price depends on the emails you send. For 8,000 people at four emails a month, it's $104.
 
 Campaign Monitor does more for agency billing, locked sections and phone help, and Claritia doesn't replace those. If one of them is the reason you're looking, start with Campaign Monitor's trial. If you're leaving Mailchimp, we've written down [what moves across and what doesn't](/blog/move-from-mailchimp-to-claritia).
 

@@ -50,7 +50,7 @@ The prices are for the cheapest paid plan with monthly billing. We read them in 
 
 [Claritia](/platform/social) is an AI marketing platform for social media, email and forms. You type your news, and it writes a version for LinkedIn, Instagram, X and Facebook. If you ask for it, you also get an email to your customers. It has read your website by then, so it knows what you sell and how you usually put things.
 
-The drafts appear on a calendar. You can edit them, add a photo and choose a time, and they're published once an owner has approved them. Because all of this happens in the same tool, there's no copying between windows.
+The drafts appear on a calendar. You can edit them, add a photo and choose a time. Because all of this happens in the same tool, there's no copying between windows.
 
 You can also give it something bigger than a single post. If you type "get 40 sign-ups for the July webinar," it plans a set of posts and emails for the weeks before, along with a sign-up form.
 
@@ -65,7 +65,7 @@ If you don't send email and only post on one or two networks, you don't need to 
 **Where Claritia shines:**
 - **The versions are properly different**: The LinkedIn post can speak to business buyers while the Facebook one tells existing users what's new.
 - **It covers email as well**: None of the other seven tools offers that as part of the same request.
-- **It publishes what it writes**: After your approval, each post goes out at the time you picked.
+- **It publishes what it writes**: Each post goes out at the time you picked.
 
 **What could be improved:**
 - **No images or videos**: Canva's free plan is an easy way to fill that gap.

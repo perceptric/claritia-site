@@ -163,7 +163,7 @@ This table shows both tools for the same setups, at yearly rates:
 
 For one person working alone, Metricool costs less. For an agency that only does social media, it costs much less, and we wouldn't suggest changing. The second row is where Claritia makes sense: one business, a few people, and other marketing work to do besides posting.
 
-That other work is the reason for the difference in price in the remaining rows. Claritia's $47 also covers 10,000 emails a month, forms and [campaigns that tie them together](/platform/campaigns). You describe what you want to achieve, and it drafts the posts, the emails and the sign-up form, places them on one calendar and waits for your approval:
+That other work is the reason for the difference in price in the remaining rows. Claritia's $47 also covers 10,000 emails a month, forms and [campaigns that tie them together](/platform/campaigns). You describe what you want to achieve, and it drafts the posts, the emails and the sign-up form, and places them on one calendar:
 
 ![A Claritia campaign with emails, posts and a sign-up form placed on five days](/assets/blog/ui/ui-campaigns-calendar.webp)
 

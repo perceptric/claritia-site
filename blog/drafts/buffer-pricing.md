@@ -126,7 +126,7 @@ The second person costs $48 a month and the third costs nothing. This is worth k
 
 A single channel on Team costs $12 a month, which is easy to overlook on a card statement. Over a year it is $144. A Pinterest account that someone opened for one campaign and never used again costs exactly as much as the Instagram account that brings in customers every day, and Buffer has no reason to tell you which is which.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a week of posts with your team, and approve each one before it's published.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to plan a week of posts with your team.
 
 ## How to pay less for Buffer
 
@@ -209,7 +209,7 @@ At three and four accounts, Buffer costs less. At five, the prices are almost th
 
 If you only need to schedule posts, that is most of the answer. The calculation changes when you also send email. Suppose a team of three has five social accounts and a mailing list of 2,500 people, and writes to the list four times a month. Buffer Team would cost $60. Its plans don't list newsletters, so the team needs a second tool, and Mailchimp's Standard plan for a list of that size is [another $60](https://mailchimp.com/pricing/marketing/). Together that is $120 a month. Four emails to 2,500 people is 10,000 emails, which is what Claritia's Growth plan includes, so the same team would pay $59 for both.
 
-In Claritia, the posts and emails for a campaign are planned on one calendar, and nothing is published until you approve it:
+In Claritia, the posts and emails for a campaign are planned on one calendar:
 
 ![A month of social posts in Claritia, with small icons for each network](/assets/blog/ui/ui-social-calendar.webp)
 

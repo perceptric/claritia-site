@@ -181,7 +181,7 @@ Comfort costs less than Claritia at every size in the chart. The two are closest
 
 MailerLite is the better choice if price matters most, or if you want the larger free plan. Its free plan covers 2,500 emails a month, and Claritia's covers 500. It's also the better choice if you sell digital products or paid newsletters, or need a simple website, because it has those built in and Claritia doesn't.
 
-Claritia makes sense when the email is one part of a larger job. When the rowing club holds its open day, it needs an invitation, two reminders, posts for Instagram and Facebook, and a sign-up form. In Claritia, someone describes the open day in one line and gets all of those pieces as drafts, each with a date. Every volunteer can have a login, because teammates are unlimited on the paid plans, and nothing goes out until the account's owner approves it. After the invitation goes out, the follow-up can depend on what each person did:
+Claritia makes sense when the email is one part of a larger job. When the rowing club holds its open day, it needs an invitation, two reminders, posts for Instagram and Facebook, and a sign-up form. In Claritia, someone describes the open day in one line and gets all of those pieces as drafts, each with a date. Every volunteer can have a login, because teammates are unlimited on the paid plans. After the invitation goes out, the follow-up can depend on what each person did:
 
 ![A follow-up in Claritia that sends one email to people who opened the first and another to people who didn't](/assets/blog/ui/ui-app-email.webp)
 

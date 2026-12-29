@@ -113,7 +113,7 @@ def campaign() -> str:
     return stage(0, "camp", "campaigns", "Plan your next campaign", page,
                  tia("Campaigns", "State of Email 2027", "Our State of Email report is ready. Can you plan the launch?", "Planning the launch",
                      "Plan a campaign",
-                     "Here's the plan: 5 pieces from Jan 11 to 13. I wrote 4 of them from your report. Nothing goes out until you approve it.",
+                     "Here's the plan: 5 pieces from Jan 11 to 13. I wrote 4 of them from your report. Want to look them over?",
                      made("Created", "Campaign", "State of Email 2027")))
 
 
@@ -172,7 +172,7 @@ def social() -> str:
     return stage(2, "social", "social", "Plan your next post", page,
                  tia("Calendar", "Calendar", "Turn the report into posts for LinkedIn, Instagram and X.", "Writing 3 posts",
                      "Write social posts",
-                     "I wrote 3 posts and gave each one a time this week. They go out once you approve them.",
+                     "I wrote 3 posts and gave each one a time this week. Take a look?",
                      made("Created", "Social post", "3 findings that surprised us")))
 
 

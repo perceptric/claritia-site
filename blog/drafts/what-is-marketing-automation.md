@@ -178,7 +178,7 @@ In [Claritia](/platform/email) you describe the workflow in a sentence and get a
 
 ![A workflow in Claritia that starts when a new customer arrives, sends a welcome email, waits two days and sends the next one](/assets/blog/ui/ui-email-workflow.webp)
 
-A workflow can start from a form, a click, a new name on a list, a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment. You can see every step before it runs, and it doesn't run until you approve it. If a customer signs up by phone, somebody still has to put that in the form. It also can't see inside your own app, so it won't know that a first pay run has gone out unless your app tells it.
+A workflow can start from a form, a click, a new name on a list, a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment. You can see every step before it runs. If a customer signs up by phone, somebody still has to put that in the form. It also can't see inside your own app, so it won't know that a first pay run has gone out unless your app tells it.
 
 If all you want is one welcome email, MailerLite's free plan will do that nicely. Claritia makes more sense when the forms, the emails and the social posts are all waiting for the same person to have a free afternoon.
 

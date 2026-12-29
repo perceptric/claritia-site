@@ -50,7 +50,7 @@ We checked the pricing pages from December 22 to December 29, 2026. As you can s
 
 [Claritia](/) is an AI marketing platform that plans campaigns across social media, email and forms. SocialPilot helps you schedule posts you've already written. Claritia starts a step earlier, by drafting them from a goal, and it includes the other pieces that usually go with them.
 
-Imagine an error-tracking tool planning a webinar for developers who are new to it. With SocialPilot you'd schedule the posts, and you'd still have to email people on a trial and build a page where they can sign up. With [a Claritia campaign](/platform/campaigns), you describe the webinar once and get drafts of all three. Your team can edit them on a shared calendar, and each one waits for approval before its date.
+Imagine an error-tracking tool planning a webinar for developers who are new to it. With SocialPilot you'd schedule the posts, and you'd still have to email people on a trial and build a page where they can sign up. With [a Claritia campaign](/platform/campaigns), you describe the webinar once and get drafts of all three. Your team can edit them on a shared calendar.
 
 A third person doesn't change the price, and neither does a tenth. Growth is $59 a month with unlimited teammates.
 

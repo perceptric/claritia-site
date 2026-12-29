@@ -388,7 +388,7 @@ EmailOctopus is highlighted because its free plan holds as many people as beehii
 
 [Claritia](/) isn't one of the eight, because its Free plan is small. It's for one person and sends 500 emails a month, so you could write to 125 people once a week. If a newsletter is all you need, any of the tools above gives you more for nothing.
 
-It's meant for a different situation, where the newsletter is only one of the things you have to get out. Claritia is an AI marketing platform that drafts the email, the social posts and the sign-up form from one description, and nothing goes out until you approve it. After a 14-day trial you can stay on Free or pay $59 a month for 10,000 emails, with no limit on contacts.
+It's meant for a different situation, where the newsletter is only one of the things you have to get out. Claritia is an AI marketing platform that drafts the email, the social posts and the sign-up form from one description. After a 14-day trial you can stay on Free or pay $59 a month for 10,000 emails, with no limit on contacts.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days if you need posts and a form as well as the newsletter.
 

@@ -68,7 +68,7 @@ We read the prices on each company's own page on December 22, 2026. X costs extr
 
 [Claritia](/) is an AI marketing platform that covers social posts, emails, forms and campaigns. It's on this list because a small business usually has more to say than fits in a post. If a company that makes invoicing software adds recurring invoices, for example, that's a post for followers and also an email to the customers who still type the same invoice every month. Claritia writes both from one line of instructions, in the tone it picks up from your website.
 
-For posts, it covers LinkedIn, Instagram, X and Facebook. You plan the month on a calendar, let posts go out when your followers tend to be online, and approve each one before it's published. Comments from all four networks arrive in a shared inbox.
+For posts, it covers LinkedIn, Instagram, X and Facebook. You plan the month on a calendar and let posts go out when your followers tend to be online. Comments from all four networks arrive in a shared inbox.
 
 The reports show followers, reach, engagement and your top posts for each account. They also show how many people signed up because of a post, which tells you more about whether social media is helping the business than a count of likes does.
 

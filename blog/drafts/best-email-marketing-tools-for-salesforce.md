@@ -60,7 +60,7 @@ We read the prices on December 22, 2026, and the price of Campaign Monitor's app
 - **Pricing:** Scale plan, $499/month or $399 billed yearly
 - **What stands out:** a two-way sync every five minutes, with no limit on contacts or logins
 
-[Claritia](/integrations/salesforce) is an AI marketing platform for email, social posts and forms. You describe a campaign, it drafts the emails, posts and form, and you approve each one before it goes out.
+[Claritia](/integrations/salesforce) is an AI marketing platform for email, social posts and forms. You describe a campaign, and it drafts the emails, the posts and the form.
 
 With Salesforce connected, leads, contacts and accounts come in every five minutes, so you're always writing to a current list. When someone fills in a form, Claritia creates a lead and puts each answer in its own field. If the email address is already in Salesforce, the answers are added to the existing record, which helps you avoid duplicates. It doesn't change lead owners or statuses, so a form can't take a lead away from the rep who's working on it. Each form can also add people to a Salesforce campaign, so a webinar or a trade show appears in your usual reports.
 

@@ -61,7 +61,7 @@ Prices come from each company's website and were read on December 22, 2026. Clar
 
 [Claritia](/) is an AI marketing platform for social posts, email and forms. On its own, scheduling a post to a Facebook Page is something every tool on this list can do for less. What Claritia adds is the rest of the work around that post.
 
-Imagine a field service app that runs a live training session on route planning, with ten places. A Facebook post will reach some followers, and a few of them will mean to sign up and forget. In Claritia, the marketer types "fill ten places at Thursday's route planning session" and gets a draft post, an email to current customers, and a form where people can sign up. The drafts sit on one calendar until they're approved, and then go out at the times they were given.
+Imagine a field service app that runs a live training session on route planning, with ten places. A Facebook post will reach some followers, and a few of them will mean to sign up and forget. In Claritia, the marketer types "fill ten places at Thursday's route planning session" and gets a draft post, an email to current customers, and a form where people can sign up. The drafts sit on one calendar and go out at the times they were given.
 
 Afterwards, the marketer can see how many sign-ups came from Facebook and how many came from the email. Meta Business Suite and Buffer can show likes and comments, but they don't run the email or the sign-up form, so they can't make that comparison.
 

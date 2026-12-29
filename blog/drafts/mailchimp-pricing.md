@@ -195,7 +195,7 @@ For a small list, Mailchimp costs less. At 2,500 contacts, Claritia costs $14 mo
 
 For the garden center, 4,300 readers and four emails a month come to 17,200 emails, which costs $74 a month. The 800 people who unsubscribed and the 250 shoppers make no difference, so there's nothing to archive. The price also covers social posts, forms and landing pages, and the weekend staff can log in without paying for seats.
 
-The way you work is different too. You describe what you want, such as "a spring planting campaign", and Claritia drafts the emails, the posts and the form, and lists the tasks for your team. You read each draft, change what you like, and nothing is sent until you approve it.
+The way you work is different too. You describe what you want, such as "a spring planting campaign", and Claritia drafts the emails, the posts and the form, and lists the tasks for your team. You read each draft and change what you like.
 
 ![A task list in Claritia for a spring campaign, with drafts done by Claritia and jobs for three teammates](/assets/blog/ui/ui-campaigns-team.webp)
 

@@ -73,7 +73,7 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 | **Claritia AI** | | | | | |
 | Build a form from one plain sentence | Yes | Yes | Yes | Yes | Yes |
 | Add and fix questions | Yes | Yes | Yes | Yes | Yes |
-| Draft emails and posts that wait for your approval | Yes | Yes | Yes | Yes | Yes |
+| Draft emails and posts in your brand voice | Yes | Yes | Yes | Yes | Yes |
 | **More connections** | | | | | |
 | API, MCP server and webhooks | Yes | Yes | Yes | Yes | Yes |
 | CSV export | Yes | Yes | Yes | Yes | Yes |

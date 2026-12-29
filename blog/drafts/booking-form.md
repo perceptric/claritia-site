@@ -250,7 +250,7 @@ Without a link, people cancel or don't show up.
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It builds forms from a sentence or one of 1,000 templates, opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice.
 
 Meeting booking inside forms, Google Calendar and Outlook, reminders a day and an hour before, and reschedule and cancel links are part of it. The Free plan is for one person, with unlimited forms and 100 submissions a month. Growth, at $59 a month ($47 billed yearly), adds unlimited teammates, 2,500 submissions and payments.
 

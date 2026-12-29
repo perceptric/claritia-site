@@ -195,7 +195,7 @@ You describe it the way you'd explain it to a new assistant:
 
 > Make a tour form for 18 Heron Point. Reply with the floor plan, tell us in Slack, and follow up after 3 days.
 
-[Claritia](/) builds the form, writes the emails and lays out the steps. You check the address, whether it's available, and the times, because those are what Lena will act on. Then you approve it, and until you do, nothing is sent.
+[Claritia](/) builds the form, writes the emails and lays out the steps. You check the address, whether it's available, and the times, because those are what Lena will act on.
 
 One answer can send people two ways, which is what the open house form needs. The picture below is from a company that sends quotes, but a "buying or selling?" form has the same shape.
 

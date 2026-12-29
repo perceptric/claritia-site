@@ -57,7 +57,7 @@ We read the prices in the last ten days of December 2026. X costs extra on Metri
 - **Pricing:** Growth $47/month billed yearly, or $59 month to month; there's a Free plan
 - **What stands out:** leads from its forms go straight into Zoho CRM
 
-[Claritia](/platform/social) is an AI marketing platform for social posts, email and forms. Many Zoho customers use Zoho Social for posts, Zoho Campaigns for email and another app for forms, and end up writing the same announcement three times. In Claritia, you describe it once. If you run an expense app that's about to add receipt scanning, it would draft the posts, an email to current customers and an early access form, and you'd approve each of them.
+[Claritia](/platform/social) is an AI marketing platform for social posts, email and forms. Many Zoho customers use Zoho Social for posts, Zoho Campaigns for email and another app for forms, and end up writing the same announcement three times. In Claritia, you describe it once. If you run an expense app that's about to add receipt scanning, it would draft the posts, an email to current customers and an early access form.
 
 The [Zoho CRM connection](/integrations/zoho-crm) works through the forms. When someone fills one in, they appear in your CRM as a lead. Your sales team can carry on as before while you change the marketing side.
 

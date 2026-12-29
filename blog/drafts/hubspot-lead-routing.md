@@ -131,7 +131,7 @@ HubSpot's own tools work well once you're on Professional. If you're not, or if 
 
 [Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page.
 
-It opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice for you to approve.
+It opens the right person's calendar the moment the form is sent, routes each lead by its answers, and drafts follow-up emails in your brand's voice.
 
 On Starter, each fill creates or updates a HubSpot contact matched by email, and either Claritia's routing or HubSpot's own rules can pick the owner. Contacts that already have an owner keep theirs. You can also keep your HubSpot forms, since Claritia hears the form send and opens the right calendar.
 

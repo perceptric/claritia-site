@@ -281,7 +281,7 @@ We read MailerLite's prices on December 22, 2026, and Claritia's on December 29,
 
 If you're starting out, go with MailerLite's free plan. You can find out whether anyone finishes your exercises before you've spent a cent. At 420 readers it's still $47 a month cheaper than Claritia. [Claritia](/) is worth the difference when the writing is what's stopping you.
 
-A launch has a lot of bits to it: the page, the welcome emails, the letters, the launch emails, the posts. You write them on six different evenings, and then the page says eight weeks and a post says two months. In Claritia you describe it once, and the pieces are drafted together. You edit whatever doesn't sound like you, and it all waits for your yes. This page was made for an event, and one for a free guide works the same way:
+A launch has a lot of bits to it: the page, the welcome emails, the letters, the launch emails, the posts. You write them on six different evenings, and then the page says eight weeks and a post says two months. In Claritia you describe it once, and the pieces are drafted together. You edit whatever doesn't sound like you. This page was made for an event, and one for a free guide works the same way:
 
 ![A sign-up page made in Claritia from one sentence, with a picture, a short pitch and an email box](/assets/blog/ui/ui-forms-landing-page.webp)
 

@@ -144,7 +144,7 @@ Wix email is a good fit when your website, bookings or store are already on Wix,
 
 It fits less well in two situations. The first is a growing list. Once you write to 1,000 people or more every week, you send at least 4,000 emails a month, and email has become a regular part of how you sell. At that point, compare the price in your dashboard with the tools in the table above, and look at their reports and automation as well as the price. The second is when email is only one part of what you do. If each announcement also needs social posts and a sign-up form, you'll be doing the same writing several times in different places.
 
-[Claritia](/platform/email), our agentic marketing platform, is made for the second situation. You type what you're announcing, and it drafts the email together with posts for Instagram, Facebook, LinkedIn and X. You change what you like, and nothing goes out until you approve it. If the yoga teacher were opening a second studio, she could plan the emails, the posts and the sign-up form for the first class as one campaign.
+[Claritia](/platform/email), our agentic marketing platform, is made for the second situation. You type what you're announcing, and it drafts the email together with posts for Instagram, Facebook, LinkedIn and X. You change what you like. If the yoga teacher were opening a second studio, she could plan the emails, the posts and the sign-up form for the first class as one campaign.
 
 ![An email drafted in Claritia for a software company, with a chat beside it for asking for changes](/assets/blog/ui/ui-email-write.webp)
 

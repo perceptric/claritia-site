@@ -229,7 +229,7 @@ Opens are less useful than they look, because Apple's Mail app opens a lot of em
 
 ## Lead Nurturing in Claritia
 
-Claritia is an AI marketing platform that can write and send a plan like this one. You tell it who fills in your form and what they usually ask, and it writes the form, [the follow-up emails and the waits between them](/solutions/lead-follow-up). It can send different emails depending on what people answered. You read them, change what doesn't sound like you, and approve them before any go out.
+Claritia is an AI marketing platform that can write and send a plan like this one. You tell it who fills in your form and what they usually ask, and it writes the form, [the follow-up emails and the waits between them](/solutions/lead-follow-up). It can send different emails depending on what people answered. You read them and change what doesn't sound like you.
 
 ![A series of emails in Claritia with delays between them, starting when a new customer arrives](/assets/blog/ui/ui-email-workflow.webp)
 

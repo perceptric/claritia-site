@@ -460,7 +460,7 @@ That also keeps you honest. You can't look up "212 people before lunch on Thursd
 
 ## Turning Ideas Into Posts With Claritia
 
-[Claritia](/platform/social) helps with the writing and the scheduling. You give it one idea in plain words, such as "the clocks change tonight, check any job that runs between 1 and 3, moving it to 4 is enough," and it writes a version for Facebook, Instagram, LinkedIn and X in your tone. You fix what isn't right and approve it, and it goes out when you choose. Nothing is posted without your yes.
+[Claritia](/platform/social) helps with the writing and the scheduling. You give it one idea in plain words, such as "the clocks change tonight, check any job that runs between 1 and 3, moving it to 4 is enough," and it writes a version for Facebook, Instagram, LinkedIn and X in your tone. You fix what isn't right, and it goes out when you choose.
 
 ![Four social posts written in Claritia from one sentence about a new feature](/assets/blog/ui/ui-social-posts.webp)
 

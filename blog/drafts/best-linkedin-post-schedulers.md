@@ -54,7 +54,7 @@ The last column is the monthly price for one person with a personal profile and 
 
 [Claritia](/) is an AI marketing platform that covers social posts, email and forms. It schedules to LinkedIn like the other tools here, but its main purpose is to run a whole campaign, with LinkedIn as one part.
 
-Say you sell a security scanner and you're hosting an online roundtable for IT managers. Your LinkedIn post will reach some of the people who follow you. People who tried the product two years ago probably won't see it, so they need an email, and everyone needs a place to say they're coming. You type "20 IT managers at our March roundtable," and Claritia drafts all three on one calendar. You change what doesn't sound like you and approve it, and nothing is published before then.
+Say you sell a security scanner and you're hosting an online roundtable for IT managers. Your LinkedIn post will reach some of the people who follow you. People who tried the product two years ago probably won't see it, so they need an email, and everyone needs a place to say they're coming. You type "20 IT managers at our March roundtable," and Claritia drafts all three on one calendar. You change what doesn't sound like you.
 
 Comments on your LinkedIn posts come into a [shared inbox](/platform/social), so a colleague can answer if you're busy. After the event, you can check whether the post or the email brought in more sign-ups.
 

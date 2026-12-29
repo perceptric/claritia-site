@@ -147,7 +147,7 @@ Before you pay, check how many people need to log in. ActiveCampaign's Starter a
 
 When people look for a more powerful tool, what they lack is sometimes time. The gym owner has the features she needs for most of her plans. She also teaches the early class and does the accounts in the evening, so the campaign to bring back past members has been on her list since spring.
 
-[Claritia](/platform/email) is our agentic marketing platform, and it's made for this situation. She could type "Bring back members who left in spring" and get the emails, the social posts and a form as drafts, which she then edits and approves. It can also write two subject lines, test both on part of the list and use the better one for everyone else:
+[Claritia](/platform/email) is our agentic marketing platform, and it's made for this situation. She could type "Bring back members who left in spring" and get the emails, the social posts and a form as drafts, which she then edits. It can also write two subject lines, test both on part of the list and use the better one for everyone else:
 
 ![Two versions of an email tested in Claritia, with the winner sent to the rest](/assets/blog/ui/ui-email-ab-test.webp)
 

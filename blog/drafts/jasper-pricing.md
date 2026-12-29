@@ -163,7 +163,7 @@ So before you decide, look at how the writing is spread across your team. If one
 
 ## Jasper vs Claritia pricing
 
-[Claritia AI](/platform/ai) is our own product, and it does a different job. Jasper writes copy and makes images. Claritia writes a campaign, then sends the emails and publishes the posts after an owner has approved them. So we can't say that one is simply cheaper than the other for the same work. What we can compare is how each bill changes when your team grows.
+[Claritia AI](/platform/ai) is our own product, and it does a different job. Jasper writes copy and makes images. Claritia writes a campaign, then sends the emails and publishes the posts. So we can't say that one is simply cheaper than the other for the same work. What we can compare is how each bill changes when your team grows.
 
 In the chart, Jasper is shown as one Pro account for each person, using the prices from December 22, 2026. Claritia is the Growth plan, which includes 10,000 emails a month, 5 social accounts and 2,000 AI credits. Both are billed monthly:
 

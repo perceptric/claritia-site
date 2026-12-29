@@ -140,7 +140,7 @@ agent: Works out the steps by itself | You can get back to the kitchen
 read: globe | Your website | Menu, colors, tone      (three "read" and four "make" lines look best; two or three "out")
 plan: One week | Four pieces, in order
 make: mail | Launch email | Thursday
-check: You read every piece | Nothing goes out until you say yes
+check: You read every piece | Then it goes on the calendar
 back: Ask for a change
 yes: Approve
 out: mail | Get your email

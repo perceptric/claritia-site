@@ -209,7 +209,6 @@ Sooner or later, somebody who doesn't write code will see you do this and ask if
 | Manage domains and API keys | Yes | No |
 | Make a form and read the answers | No | Yes |
 | Write a newsletter | Yes | Yes |
-| Have a person approve before it sends | Up to you and your AI app | An owner has to say yes |
 
 If all you send is receipts and login codes, stay with Resend. It's very good at that, and it costs less than Claritia's paid plans, which start at $59 a month. If your marketer keeps asking you to "just quickly" send something, theirs is `https://app.tryclaritia.com/api/mcp/workspace`, and they'll stop asking.
 

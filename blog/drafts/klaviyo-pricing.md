@@ -162,7 +162,7 @@ Text messages are billed separately, by message and by country. Each paid plan i
 
 If you plan to text your customers often, work out that cost by itself before you start. Email prices depend on the size of your list, so they don't change when you send one more newsletter. Text prices rise with every message, so a weekly text to a large list can end up costing more than the email plan it was added to.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a win-back email in your own voice, and approve it before it goes out.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft a win-back email in your own voice.
 
 ## How to pay less for Klaviyo
 
@@ -288,16 +288,16 @@ Growth also includes social posts for five accounts, forms and landing pages, un
 
 ![Claritia writing two versions of a feature email in a software company's style](/assets/blog/ui/ui-email-write.webp)
 
-The emails, posts and form for a campaign share one calendar, and nothing goes out until you approve it. A spring launch for a new keyboard could look like this:
+The emails, posts and form for a campaign share one calendar. A spring launch for a new keyboard could look like this:
 
 :::board
 title: Launch week for a quiet keyboard
 columns: Piece | Date | Status
-Email: the quiet keyboard is here | April 6 | +Approved
-instagram: Three things that make a keyboard loud | April 7 | +Approved
-Form: help me pick my switches | April 7 | ~Waiting for you
-facebook: Your questions about the new board | April 9 | ~Waiting for you
-pop: check | Two pieces need your approval | They stay unsent until then
+Email: the quiet keyboard is here | April 6 | +Scheduled
+instagram: Three things that make a keyboard loud | April 7 | +Scheduled
+Form: help me pick my switches | April 7 | ~Draft
+facebook: Your questions about the new board | April 9 | ~Draft
+pop: check | Two pieces are scheduled | Two are still drafts
 :::
 
 Klaviyo is the better choice in two situations. The first is when text messages matter to your sales, because they're built into Klaviyo and need your own Twilio account in Claritia. The second is when you rely on detailed store data. On Growth, Claritia can write to someone after a [Shopify](/integrations/shopify) order, or when a checkout sits unfinished for an hour, but it can't react to products that people only viewed. If either of those brings in a large part of your sales, stay with Klaviyo and use the steps above to lower the bill.

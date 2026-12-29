@@ -58,7 +58,7 @@ Prices were read on December 22, 2026, and Claritia's a week later. The Buffer, 
 
 That's useful for nonprofits because an event normally means writing the same information several times. The parents you know get an email, everyone else sees a post, and the form has to match both. When the date moves by a week, it's easy to miss one of them. Here they're all on one calendar, so you can see what needs changing.
 
-Volunteers can each have a login on the paid plans, and an owner approves what they write before it goes out. Growth has room for five social accounts and 10,000 emails a month. There's no limit on how many supporters you keep in your list, which helps if you have thousands of names and write to them once a month.
+Volunteers can each have a login on the paid plans. Growth has room for five social accounts and 10,000 emails a month. There's no limit on how many supporters you keep in your list, which helps if you have thousands of names and write to them once a month.
 
 It isn't the cheapest option for posts alone, and there's no nonprofit discount listed. The networks are limited too, to LinkedIn, Instagram, X and Facebook.
 

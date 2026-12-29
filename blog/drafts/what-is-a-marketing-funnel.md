@@ -203,7 +203,7 @@ And with small numbers, don't read too much into a single month. Six new custome
 
 ## Where Claritia Fits
 
-Claritia covers the middle of the funnel best. You tell it what you'd like to happen, for example "get more people to try the video editor in October," and it drafts [a campaign](/platform/campaigns): the page with the form, the emails that follow, and posts for LinkedIn, Instagram, Facebook and X. You approve each piece before it goes out. Afterwards it shows you which email or post brought in the sign-ups.
+Claritia covers the middle of the funnel best. You tell it what you'd like to happen, for example "get more people to try the video editor in October," and it drafts [a campaign](/platform/campaigns): the page with the form, the emails that follow, and posts for LinkedIn, Instagram, Facebook and X. Afterwards it shows you which email or post brought in the sign-ups.
 
 ![Campaign results in Claritia: 214 sign-ups in 14 days, with a bar for each email and post that brought them in](/assets/blog/ui/ui-campaigns-results.webp)
 

@@ -149,7 +149,7 @@ The result is different when two or three people share the work. Claritia doesn'
 
 These are monthly prices, and everyone on the list receives four emails a month. Under these conditions, Claritia costs less up to about 7,500 people. Flodesk costs $5 less at 10,000, and by 15,000 it's less than half the price. If you write more often than once a week, Flodesk catches up at a smaller list, because its emails are unlimited and ours aren't.
 
-You also get different things for the money. Flodesk is strongest at designing an email and selling from a checkout page. Claritia is made for planning a whole [campaign](/platform/campaigns). You describe it in one line, and it drafts the emails, the sign-up form and the posts for LinkedIn, Instagram, X or Facebook. Each piece waits for your approval:
+You also get different things for the money. Flodesk is strongest at designing an email and selling from a checkout page. Claritia is made for planning a whole [campaign](/platform/campaigns). You describe it in one line, and it drafts the emails, the sign-up form and the posts for LinkedIn, Instagram, X or Facebook.
 
 ![A spring release campaign in Claritia, spread over Monday to Friday with emails, posts and a form](/assets/blog/ui/ui-campaigns-calendar.webp)
 

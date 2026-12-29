@@ -184,7 +184,7 @@ You can also hand over half. The founder of the invoicing app might keep the com
 
 ## Where Claritia Fits
 
-Writing was the biggest row in that table, four hours a month, and it's the part [Claritia](/) cuts down. You type the idea, "invoices can now remind late payers by themselves, from Thursday," and it writes a post for each network in your company's tone, and suggests a time. You change what sounds wrong. Nothing is posted until you approve it.
+Writing was the biggest row in that table, four hours a month, and it's the part [Claritia](/) cuts down. You type the idea, "invoices can now remind late payers by themselves, from Thursday," and it writes a post for each network in your company's tone, and suggests a time. You change what sounds wrong.
 
 ![One idea typed into Claritia, with a finished post for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 

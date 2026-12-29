@@ -216,7 +216,7 @@ It sounds backwards, and it's the change that often makes the biggest difference
 
 ## Clicks in Claritia
 
-Claritia is an AI marketing platform. It writes the email in your own colors and tone, sends it once you've approved it, and shows you [who clicked, and which link they clicked on](/platform/email). It can write two versions, so you can test one button against another. Links in a campaign get their UTM tags added for you. If you want to write only to people who've clicked on something before, you can describe that group in a sentence.
+Claritia is an AI marketing platform. It writes the email in your own colors and tone, sends it, and shows you [who clicked, and which link they clicked on](/platform/email). It can write two versions, so you can test one button against another. Links in a campaign get their UTM tags added for you. If you want to write only to people who've clicked on something before, you can describe that group in a sentence.
 
 ![An email being written in Claritia, with one screenshot, one heading and one button](/assets/blog/ui/ui-email-write.webp)
 

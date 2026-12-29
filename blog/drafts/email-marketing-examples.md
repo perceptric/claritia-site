@@ -193,7 +193,7 @@ Then write it yourself, about something that happened to you. Our guide to [emai
 
 ## Making Yours With Claritia
 
-Claritia is an AI marketing platform for email, social posts and forms. You could tell it "write a shipping email that makes people smile, we make webcams", and its AI will write two versions in your brand's voice. Tell it what's true about the webcams and it'll do a better job. It can send the automatic ones as well, such as a welcome or a cart reminder for a Shopify store, once you've approved them. It has [112 email templates](/email-templates) if you'd rather begin with a layout.
+Claritia is an AI marketing platform for email, social posts and forms. You could tell it "write a shipping email that makes people smile, we make webcams", and its AI will write two versions in your brand's voice. Tell it what's true about the webcams and it'll do a better job. It can send the automatic ones as well, such as a welcome or a cart reminder for a Shopify store. It has [112 email templates](/email-templates) if you'd rather begin with a layout.
 
 It won't come up with the jet. That was twenty minutes with a person who was enjoying himself, and we'd leave those twenty minutes to you.
 

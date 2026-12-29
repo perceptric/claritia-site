@@ -124,7 +124,7 @@ The sections above come down to how often you publish and what stops you when yo
 
 ChatGPT gives you text and leaves the rest to you. Sintra helps with a little of everything, from social posts to your calendar. [Claritia AI](/) is our own product, and it sits between the two. It does only marketing, but it does the whole of a campaign.
 
-The baker would type something like "Book three spring weddings from the open day." Claritia plans the pieces, drafts the emails and the posts, and builds the form that couples fill in. They share one calendar, and each piece waits until an owner approves it. This also covers the newsletter that the other two leave open, because Claritia keeps the list and sends the emails.
+The baker would type something like "Book three spring weddings from the open day." Claritia plans the pieces, drafts the emails and the posts, and builds the form that couples fill in. They share one calendar. This also covers the newsletter that the other two leave open, because Claritia keeps the list and sends the emails.
 
 When the campaign is over, she can see which piece brought in the inquiries, so she knows what to repeat for the next open day:
 

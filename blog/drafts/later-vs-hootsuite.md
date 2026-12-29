@@ -156,7 +156,7 @@ A good feed makes people interested, but a follower who likes a photo hasn't bou
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-You describe the launch in one sentence. Claritia then writes a version of the post for each network, drafts the email and makes the form, and all of it waits for your approval:
+You describe the launch in one sentence. Claritia then writes a version of the post for each network, drafts the email and makes the form:
 
 ![A software company's announcement, rewritten by Claritia for four networks](/assets/blog/ui/ui-social-posts.webp)
 

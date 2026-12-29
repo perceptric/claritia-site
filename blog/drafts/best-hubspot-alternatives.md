@@ -58,7 +58,7 @@ We read these prices on the companies' own pages on December 22, 2026, and Clari
 - **Pricing:** $59/month for 10,000 emails on Growth; there's a small free plan and a 14-day trial of Pro
 - **What stands out:** it covers the social posting HubSpot saves for Professional, on every plan
 
-[Claritia](/) is an AI marketing platform that plans and drafts campaigns. You describe what you want to happen, for example "fill our March webinar on the new reporting features," and it prepares a sign-up form, an email to your trial users, a few social posts and a reminder. Everything appears on one calendar as a draft, and it's only sent once you've approved it.
+[Claritia](/) is an AI marketing platform that plans and drafts campaigns. You describe what you want to happen, for example "fill our March webinar on the new reporting features," and it prepares a sign-up form, an email to your trial users, a few social posts and a reminder. Everything appears on one calendar as a draft you can edit.
 
 Before it writes anything, its AI agent Tia reads your website and picks up your colors, fonts and the way you write. The first drafts therefore look like your company, which saves some of the time you'd otherwise spend setting up templates.
 

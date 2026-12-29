@@ -412,7 +412,7 @@ The form comes first because everything else asks people to fill it in. Each soc
 
 ![One idea turned into four posts by Claritia, one each for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-You can edit everything, and each piece needs your approval before it's sent or published. Simple follow-up is covered as well, such as an email that thanks people for filling in the form and a reminder a few days later.
+You can edit everything. Simple follow-up is covered as well, such as an email that thanks people for filling in the form and a reminder a few days later.
 
 #### Claritia pros and cons
 
@@ -423,7 +423,7 @@ If you only do one of these jobs regularly, a separate tool is cheaper. Brevo co
 **Where Claritia shines:**
 - **Fewer things to join up**: The form, the emails and the posts already link to each other.
 - **It does the planning too**: Brevo, Buffer and Tally each wait for you to decide what's needed.
-- **Teammates are free on paid plans**: Two people can plan and approve together without paying per seat.
+- **Teammates are free on paid plans**: Two people can plan together without paying per seat.
 
 **What could be improved:**
 - **It costs more than a small set of tools**: Growth is $59, compared with $21 for the paid plans of Brevo and Buffer plus free Tally forms.

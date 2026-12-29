@@ -46,7 +46,7 @@ tasks = stack(card(bar("Spring release", "3 of 5 done"),
                    _task(.2, True, "Write the launch email", "Due Monday", CLARITIA, "Done"), _task(.35, True, "Draft 6 posts", "Due Monday", CLARITIA, "Done"),
                    _task(.5, True, "Take the screenshots", "Due Tuesday", av("women-65"), "Done"), _task(.65, False, "Check the sign-up form", "Due Wednesday", av("men-46"), "In review", "b"),
                    _task(.8, False, "Update the help page", "Due Thursday", av("women-90"), "To do", "x")),
-              toast(1.6, f'{CLARITIA}<span><b>Both drafts are ready for you</b><small>Nothing goes out until you approve it</small></span>'))
+              toast(1.6, f'{CLARITIA}<span><b>Both drafts are ready for you</b><small>The launch email and 6 posts</small></span>'))
 
 _won = lambda d, ic, name, n, w: row_(d, f'{ic}<b>{name}</b><span class="rw-m"><i style="--w:{w}%"></i></span><b class="rw-num">{n}</b>', "rw-li--w")
 results = stack(card(at(.1, "<small>Sign-ups from Spring release</small><b>214</b><em>in 14 days</em>", "rw-big"),
@@ -70,11 +70,6 @@ notes = stack(card(bar("Notes", tag("Saved")), cls="rw-card--bar"),
               _note(.3, ICON["pen"], "How we sound", "Warm and short. We say “plan”, never “solution”, and we don’t shout.", "Learned from your website"),
               _note(.6, ICON["users"], "Who we write for", "Team leads who run projects next to their real job. They like things that take five minutes.", "Edited by Maya"),
               _note(.9, ICON["flag"], "This spring", "Fill the workshop on March 12 and help trial users invite their team.", "Added from your chat"))
-confirm = stack(at(.1, "Send the Timelines email to our free users.", "rw-c rw-bub"),
-                card(f'<div class="rw-ask2">{CLARITIA}<span><b>Send this email?</b><small>I’ll wait for your yes.</small></span></div>',
-                     at(.9, "<small>Subject</small><b>Timelines is here</b>", "rw-kv"), at(1.05, "<small>Goes to</small><b>Free plan, 2,410 people</b>", "rw-kv"), at(1.2, "<small>When</small><b>Thursday at 9:00</b>", "rw-kv"),
-                     at(1.5, "<span class='rw-go'>Approve and schedule</span><span class='rw-no'>Change something</span>", "rw-btns")))
-
 
 def _agent(logo, name, me, tool, say, body):
     """Another assistant (Claude, ChatGPT, Cursor) using Claritia."""
@@ -110,7 +105,6 @@ WIN = {
     "tools": ("Integrations", "Every lead goes straight to your team", "New leads land in HubSpot, Salesforce, Slack or Google Sheets the moment someone hits send. You can call while they're still warm.", ws.form_tools, "tools"),
     "flow": ("Workflows", "The follow-up takes care of itself", "Send big leads to sales and write back to everyone else. You draw the path once and it runs on every answer.", ws.form_flow, "flow"),
     "notes": ("Memory", "It remembers your brand and your goals", "Claritia AI saves your goals, your audience and what it learns as notes. You can read and change every note on the Notes page.", notes, "new"),
-    "confirm": ("Your say", "Nothing goes out without your yes", "Before Claritia AI sends or publishes anything, it shows you what, to whom and when. You approve it or change it.", confirm, "new"),
     "claude": ("Claude", "Write your next email from Claude", "Add Claritia as a connector and ask in the chat you already have open. Tia writes the email in your brand, and it waits as a draft in Claritia.", in_claude, "new"),
     "gpt": ("ChatGPT", "Build a live form in ChatGPT", "Describe the form and you get a link you can share. You can even try it before you sign up.", in_gpt, "new"),
     "cursor": ("Cursor and Claude Code", "Ask for your results where you code", "Create a key in Settings, add it to the command and ask how your emails are doing. No tab to switch to.", in_cursor, "new"),
@@ -133,7 +127,7 @@ def row(n: int, key: str, label=None, h=None, text=None, link=None) -> str:
 # The product page that shows more of each window
 HOME = {**dict.fromkeys(("agentic", "ab", "audience", "welcome", "tx", "sync"), "email"), **dict.fromkeys(("month", "post", "inbox", "stats"), "social"),
         **dict.fromkeys(("form", "landing", "tools", "flow"), "forms"), **dict.fromkeys(("calendar", "tasks", "results"), "campaigns"),
-        **dict.fromkeys(("notes", "confirm"), "ai"), **dict.fromkeys(("claude", "gpt", "cursor"), "mcp")}
+        **{"notes": "ai"}, **dict.fromkeys(("claude", "gpt", "cursor"), "mcp")}
 
 
 def rows(keys, label: str, links=None) -> str:

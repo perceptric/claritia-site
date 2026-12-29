@@ -119,7 +119,7 @@ Since these rows are yours, they stay put whatever happens to the form. If you s
 
 Then pick a time, say Monday at nine. Look at last week's total. If it's oddly low, check the form. Copy over the new addresses, put a name next to each, and start with whoever has waited longest.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have each sign-up answered by an email you've approved, while your sheet fills up.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to have each sign-up answered by email while your sheet fills up.
 
 ## What Happens When You Edit a Question?
 
@@ -159,7 +159,7 @@ You want it live when more than one person uses the sheet, because a downloaded 
 
 In all of this, somebody still has to open the sheet and write to each new person. On a busy week, that's what doesn't get done.
 
-[Claritia](/) takes over that part. You can keep your Typeform. Each answer comes into Claritia, goes on to [Google Sheets](/integrations/google-sheets) as a row, and starts a welcome email that you've read and approved. The person who signs up on Wednesday night gets the video call link and a short list of what to prepare, and nobody on the team has to be online to send it.
+[Claritia](/) takes over that part. You can keep your Typeform. Each answer comes into Claritia, goes on to [Google Sheets](/integrations/google-sheets) as a row, and starts a welcome email. The person who signs up on Wednesday night gets the video call link and a short list of what to prepare, and nobody on the team has to be online to send it.
 
 ![Claritia's list of connected tools, with HubSpot, Slack and Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 

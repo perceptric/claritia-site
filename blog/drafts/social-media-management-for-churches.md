@@ -204,7 +204,7 @@ We read these prices on December 22, 2026, and our own on December 29. The middl
 | [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) | Free | Facebook and Instagram only |
 | [Buffer](https://buffer.com/pricing) Free | Free | Three accounts, one login, 10 waiting posts on each account |
 | [Buffer](https://buffer.com/pricing) Team | $24, or $12 with the nonprofit discount | Unlimited logins, approvals |
-| [Claritia](/pricing) Growth | $59 | Unlimited logins, approvals, email and forms |
+| [Claritia](/pricing) Growth | $59 | Unlimited logins, email and forms |
 
 ### Meta Business Suite
 
@@ -218,7 +218,7 @@ Its page doesn't mention approvals, so the checking stays a habit and not a butt
 
 [![Buffer's homepage](/assets/blog/tools/buffer.webp)](https://buffer.com/)
 
-Buffer's Team plan is the one for a group of volunteers. Everybody gets a login, the youth leader can write a post, and it waits until an elder approves it. It reaches YouTube and TikTok too, which is useful if your services are on video.
+Buffer's Team plan is the one for a group of volunteers. Everybody gets a login, so the youth leader can write a post too. It reaches YouTube and TikTok too, which is useful if your services are on video.
 
 You pay $12 a month for each account, so two are $24 and five are $60. Nonprofits get 50% off, but you have to ask. Find out whether your church counts under Buffer's rules and what paper they'd like to see.
 
@@ -226,7 +226,7 @@ You pay $12 a month for each account, so two are $24 and five are $60. Nonprofit
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/solutions/nonprofits) makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Nothing is sent or posted until an owner in your workspace approves it. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
+[Claritia](/solutions/nonprofits) makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
 
 Growth is $59 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.
 

@@ -63,7 +63,7 @@ if (mode === "tools") {
     email: ["email-write", "email-ab-test", "email-workflow", "email-segment", "email-transactional", "email-crm-sync"],
     social: ["social-posts", "social-calendar", "social-inbox", "social-analytics"],
     forms: ["forms-build", "forms-landing-page", "forms-follow-up", "forms-integrations"],
-    ai: ["ai-notes", null, "ai-approval", null],
+    ai: ["ai-notes", null, null, null],
     mcp: ["mcp-claude", "mcp-chatgpt", "mcp-results"],
   };
   const port = 8794;

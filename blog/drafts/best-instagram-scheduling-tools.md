@@ -71,7 +71,7 @@ Seven of the eight support Reels and Stories. We didn't find either listed for C
 
 [Claritia](/) is an AI marketing platform that plans a campaign across social posts, email and forms. It isn't an Instagram specialist, and several tools below do more on Instagram for less money. It's here because a post often needs something behind it.
 
-Suppose a language learning app is running a live conversation evening with 12 places. Some followers will see the post and mean to sign up, and many regular users won't see it at all. In Claritia, you'd type "fill 12 places at our Spanish conversation evening," and it writes the Instagram caption, versions for your other networks, an email to current users and a sign-up form. You edit and approve each piece, and later you can see which one brought in the sign-ups.
+Suppose a language learning app is running a live conversation evening with 12 places. Some followers will see the post and mean to sign up, and many regular users won't see it at all. In Claritia, you'd type "fill 12 places at our Spanish conversation evening," and it writes the Instagram caption, versions for your other networks, an email to current users and a sign-up form. You edit each piece, and later you can see which one brought in the sign-ups.
 
 The gaps on Instagram are important, though. Reels and Stories aren't listed, and there's no grid preview. [The inbox](/platform/social) collects comments but not DMs. For day-to-day Instagram posting, Pallyy does more for less than half the price.
 

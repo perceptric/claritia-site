@@ -1,6 +1,6 @@
 # Claritia
 
-> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and waits for your approval before anything is sent, scheduled or published.
+> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and puts them on one calendar.
 
 ## What it does
 
@@ -43,8 +43,8 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 
 ### Who it's for
 
-- [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team approves it.
-- [Founders](https://tryclaritia.com/solutions/founders): Tell Claritia what you want to launch. Claritia plans the campaign, writes the emails and posts, and waits for your OK. Free for 14 days.
+- [Marketing teams](https://tryclaritia.com/solutions/marketing-teams): Plan campaigns, write emails and posts, collect leads and see results together. Claritia drafts the work and your team makes it theirs.
+- [Founders](https://tryclaritia.com/solutions/founders): Tell Claritia what you want to launch. Claritia plans the campaign and writes the emails and posts. Free for 14 days.
 - [Agencies](https://tryclaritia.com/solutions/agencies): Keep each client's brand, people and campaigns apart. Switch between workspaces, and let clients approve the work.
 - [Content teams](https://tryclaritia.com/solutions/content-teams): Start from a report, a post or a launch. Claritia writes the emails, posts and pages in your voice, and puts them on a calendar.
 - [Social media teams](https://tryclaritia.com/solutions/social-teams): Write posts for each network, schedule them on a week calendar, answer comments in one inbox and see what works.
@@ -69,9 +69,9 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 
 ### Use cases
 
-- [Launch a report or a product](https://tryclaritia.com/solutions/launch): Tell Claritia what you are launching. Claritia plans the emails, posts and landing page, gives each a date, and waits for your OK.
+- [Launch a report or a product](https://tryclaritia.com/solutions/launch): Tell Claritia what you are launching. Claritia plans the emails, posts and landing page and gives each one a date.
 - [Follow up every new lead](https://tryclaritia.com/solutions/lead-follow-up): Each form answer starts an email workflow. Send a reply in minutes, tell your team in Slack and send the lead to your CRM.
-- [Plan a week of social posts](https://tryclaritia.com/solutions/social-week): Ask Claritia for a week of posts. Claritia writes them in your brand voice, puts them on the calendar and waits for your approval.
+- [Plan a week of social posts](https://tryclaritia.com/solutions/social-week): Ask Claritia for a week of posts. Claritia writes them in your brand voice and puts them on the calendar.
 - [Grow your email list](https://tryclaritia.com/solutions/grow-your-list): Add signup forms and landing pages to your site, welcome each new person by email, and keep your list clean.
 - [Run a webinar](https://tryclaritia.com/solutions/webinar): A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Claritia plans it all.
 - [Win back old leads](https://tryclaritia.com/solutions/win-back): Find people who have not opened in a while, send them a win-back email, and clean out the ones who stay quiet.
@@ -80,9 +80,9 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 
 ### Company size
 
-- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 14 days with unlimited forms. Claritia plans your emails and posts and waits for your OK. Growth is $59 a month.
+- [Solo and small business](https://tryclaritia.com/solutions/small-business): Try Claritia free for 14 days with unlimited forms. Claritia plans and writes your emails and posts. Growth is $59 a month.
 - [Growing teams](https://tryclaritia.com/solutions/growing-teams): Add teammates for free, give tasks owners, send leads to your CRM and follow up from your own domain. Pro is $199 a month.
-- [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync, your own domain for forms and approvals that only owners can confirm.
+- [Enterprise](https://tryclaritia.com/solutions/enterprise): Unlimited submissions, two-way Salesforce sync and your own domain for forms.
 
 ## Compare
 

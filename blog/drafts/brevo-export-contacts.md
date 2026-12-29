@@ -163,7 +163,7 @@ Whichever it is, save these first: the untouched export, your last list of opt-o
 
 If you mostly send newsletters and Brevo does that fine, stay where you are. Both tools charge by the email. Brevo's Standard plan starts at [$18 a month for 5,000](https://www.brevo.com/pricing/), read on December 22, 2026, and Claritia's Growth plan is $59 for 10,000.
 
-People move to [Claritia](/platform/email) for the work around the email. Say the maps company has a webinar on its new routing API coming up. That's a newsletter, a few posts and a sign-up form, made by one person in three different places. In Claritia you describe the webinar once and get all of it as drafts, and nothing goes out until you approve it.
+People move to [Claritia](/platform/email) for the work around the email. Say the maps company has a webinar on its new routing API coming up. That's a newsletter, a few posts and a sign-up form, made by one person in three different places. In Claritia you describe the webinar once and get all of it as drafts.
 
 ![An email being written in Claritia, with the request on the left and the design on the right](/assets/blog/ui/ui-email-write.webp)
 

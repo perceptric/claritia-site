@@ -50,7 +50,7 @@ The prices were read on December 22, 2026, and Claritia's on December 29. They'r
 
 [Claritia](/) is an AI marketing platform that brings email, social posts and forms into one place. With Mailchimp, you usually begin with a blank email and then repeat the same news on LinkedIn, Instagram and a sign-up form in other tools. With Claritia, a company that makes an e-signature app could type a goal such as "Get 150 people to our May 14 webinar on contract templates," and it drafts all of those pieces and puts them on a calendar.
 
-You check each one, change whatever is wrong and approve it. Until then it stays a draft. After someone signs up, a workflow can send a confirmation, wait a few days and follow up with a reminder, and it can take a different path for people who didn't open the first email.
+You check each one and change whatever is wrong. After someone signs up, a workflow can send a confirmation, wait a few days and follow up with a reminder, and it can take a different path for people who didn't open the first email.
 
 The way it charges is different too. You pay for the emails you send, and contacts are unlimited, so the unsubscribed people who push up a Mailchimp bill have no effect here. The other side of that is that writing more often costs more.
 

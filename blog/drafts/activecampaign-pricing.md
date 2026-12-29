@@ -300,7 +300,7 @@ So the question to ask is who will look after it. A business that runs several a
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform that plans campaigns and drafts their emails, social posts and forms for your approval. It's our own product, so check these figures against your own list.
+[Claritia](/) is an agentic marketing platform that plans campaigns and drafts their emails, social posts and forms. It's our own product, so check these figures against your own list.
 
 The two tools charge for different things. ActiveCampaign charges for the contacts you have, and Claritia charges for the emails you send. This means that a large list you write to a few times a month costs less in Claritia, and a small list can cost more. Claritia's prices are from December 29, 2026. The table assumes four emails a month to everyone. Claritia is billed monthly and ActiveCampaign yearly:
 

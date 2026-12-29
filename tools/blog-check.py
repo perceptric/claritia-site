@@ -14,6 +14,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIRS = [ROOT / "blog" / "posts", ROOT / "blog" / "drafts"]
 GONE = r"\b(TikTok|YouTube|Pinterest) post\w* (?:in|from|with) Claritia|Claritia(?:'s)? (?:Starter|Business)\b"
 
+# The owner had this line taken out of every page: nothing goes out until someone approves it, it waits for your yes, you keep the last word.
+TIC = (r"\b(?:nothing|none of it|none of them)\b[^.\n|]{0,60}\b(?:until|before|unless|without)\b[^.\n|]{0,40}\b(?:approv\w*|sa(?:y|ys|id) (?:yes|so)|your (?:yes|OK))\b"
+       r"|\bwait(?:s|ing)? (?:for|on)[^.\n|]{0,30}\b(?:your|an owner's) (?:yes|OK|approval)\b|\b(?:draft|unsent)\b[^.\n|]{0,20}\buntil you(?:'ve)? approve|\byou (?:keep|get|have) the last word\b")
+
 
 def captions(body):
     """No captions, on anything (a photo's "note:" is the small card on it)."""
@@ -45,6 +49,8 @@ def check(slug):
     out += captions(body)
     text = re.sub(r"\]\([^)]*\)", "]", body)
     for m in re.finditer(GONE, text): say("claim:", m.group(0))
+    for m in re.finditer(TIC, text, re.I):
+        if "Claritia" in text[max(0, m.start() - 300):m.end() + 200]: say("the approval line:", m.group(0)[:80])
     for alt, src in re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", body):
         if not (ROOT / src.lstrip("/")).exists(): say("no picture at", src)
         if len(alt) < 12: say("short alt text for", src)

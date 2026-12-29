@@ -164,7 +164,7 @@ The connection uses a webhook, which is a web address that receives each answer 
 2. **Paste it into Tally.** Open your form's integrations, add a webhook and paste the address.
 3. **Send a test answer.** Fill in the form yourself and check that you appear as a contact in Claritia.
 
-After that, you decide what each person receives. The bakery could thank a customer as soon as the cake order comes in, ask for a photo of the party a week later, and then add the customer to the list that hears about the seasonal menu. You write or approve these emails once, and every new order starts the same series:
+After that, you decide what each person receives. The bakery could thank a customer as soon as the cake order comes in, ask for a photo of the party a week later, and then add the customer to the list that hears about the seasonal menu. You write these emails once, and every new order starts the same series:
 
 ![A workflow of three emails with a two-day wait, starting with a new customer](/assets/blog/ui/ui-email-workflow.webp)
 

@@ -301,7 +301,7 @@ One thing to know about Klaviyo. It charges for [everybody it can email](https:/
 
 ## Send Them With Claritia
 
-Cart emails are one of the things [Claritia](/solutions/ecommerce) does. If your store is on [Shopify](/integrations/shopify), a series can start when somebody begins a checkout and hasn't finished it an hour later. You tell it what you want, for example "remind them with the shipping cost, then answer the size question the next day," and it writes the emails in your brand's look and tone. You go through them, change things, and approve them. It works on the Free plan and in the free trial as well.
+Cart emails are one of the things [Claritia](/solutions/ecommerce) does. If your store is on [Shopify](/integrations/shopify), a series can start when somebody begins a checkout and hasn't finished it an hour later. You tell it what you want, for example "remind them with the shipping cost, then answer the size question the next day," and it writes the emails in your brand's look and tone. You go through them and change whatever you like. It works on the Free plan and in the free trial as well.
 
 It's only for Shopify, though, and it only knows about people who started the checkout and typed in an email address. Putting something in the cart or looking at a page doesn't start anything. Texts need your own Twilio account.
 

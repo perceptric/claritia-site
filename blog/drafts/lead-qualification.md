@@ -147,7 +147,7 @@ If no one knows why a lead went somewhere, mistakes go unnoticed.
 
 ### 1. Claritia
 
-[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page. It opens the right person's calendar the moment the form is sent and drafts follow-up emails in your brand's voice for you to approve.
+[Claritia](/) is a forms, scheduling and follow-up app built for small B2B teams that want every lead from their website to reach the right rep and book a meeting before they leave the page. It opens the right person's calendar the moment the form is sent and drafts follow-up emails in your brand's voice.
 
 It qualifies leads inside the form and books good fits on the spot, with conditional logic and calculations on every plan to show follow-up questions and add up a score.
 

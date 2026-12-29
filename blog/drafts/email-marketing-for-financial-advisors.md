@@ -236,13 +236,11 @@ The email's approved, everybody relaxes, and this is when things slip through:
 
 ## Doing This in Claritia
 
-[Claritia](/solutions/consulting) is an AI marketing platform for email, forms and social posts. You describe the email, it writes a draft, and then it stops. Nothing goes out until an owner of the workspace has seen the subject line, the recipients and the send time, and approved them.
-
-![Claritia's approval card for an email, showing its subject, how many people get it and the send time](/assets/blog/ui/ui-ai-approval.webp)
+[Claritia](/solutions/consulting) is an AI marketing platform for email, forms and social posts. You describe the email, and it writes a draft with your colors and tone.
 
 Teammates are free on every paid plan, so your reviewer can have a login and read the real email with its real links, which beats text pasted into a document. Two things we'd do at a regulated firm:
 
-- **Get compliance's yes in writing first, then approve in Claritia.** The button releases the email. It doesn't replace your firm's process.
+- **Get compliance's answer in writing first.** The send button in Claritia doesn't replace your firm's process.
 - **Tell the AI what to leave out, every time.** "Use only the facts I've given you. No numbers, no forecasts, no promises." Then read the draft anyway, because AI can still slip a claim in. And never put a client's details in the request.
 
 Now the part that may settle it. Claritia isn't a compliance archive, and it doesn't claim to meet your regulator's record-keeping rules, so you'd have to file copies in your own system. If your firm already has an approved tool with archiving, use that one. Everything in this guide works there too.
@@ -257,7 +255,7 @@ Send the seven questions today. While you're waiting, fill in the falling-market
 
 After that it's a quiet sort of routine. In June you submit July. And the next time markets open badly, all 210 of them hear from you before lunch.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and see an email wait for approval before you decide anything.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and draft your next client letter as a test.
 
 ## FAQ
 

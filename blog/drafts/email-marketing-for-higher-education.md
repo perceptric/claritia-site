@@ -221,9 +221,7 @@ And write the email so it's harmless if it does go astray. "There's news in your
 
 ## Sending College Emails With Claritia
 
-[Claritia](/solutions/education) plans campaigns and drafts the emails, posts and forms, and there are two reasons it suits a college where many departments write to the same people. Teammates are free and unlimited on every paid plan, so the library and the sports office can both have a login without anyone asking who's paying. And nothing goes out until an owner has seen the subject line, the list and the send time, and approved it. That's your second person, built in.
-
-![Claritia waiting for a yes, with the subject, the list and the send time shown together](/assets/blog/ui/ui-ai-approval.webp)
+[Claritia](/solutions/education) plans campaigns and drafts the emails, posts and forms, and it suits a college where many departments write to the same people. Teammates are free and unlimited on every paid plan, so the library and the sports office can both have a login without anyone asking who's paying.
 
 It isn't an admissions system. It doesn't connect to student records, so that weekly list of complete applications still comes from admissions. It also doesn't claim to meet any particular student privacy law, so show your privacy office what you'd like to store before you store it. If your admissions CRM already sends good emails to applicants, let it carry on, and use Claritia for the other three groups. It fits a small college, a language school or a continuing education office better than a big university.
 

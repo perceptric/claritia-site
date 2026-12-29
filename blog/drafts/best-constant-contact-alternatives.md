@@ -74,7 +74,7 @@ Claritia's is the only price that changes with how often you write. With one ema
 
 [Claritia](/) is an AI marketing platform that covers most of what people use Constant Contact for: email, social posts and event sign-ups. The difference is how you make them. In Constant Contact you create the invitation, the registration page, the reminder and the Facebook posts one at a time. In Claritia, a company that sells HR software might type "Fill our online workshop on parental leave rules on October 16, 60 places, $15 each," and get drafts of all of them on one calendar.
 
-The [form](/platform/forms) can take the $15 too, on any paid plan. Follow-up emails can go out automatically after someone books. The design and tone come from your website, but you'll need to check the facts, since Claritia can't know which speakers have confirmed or what the rules say this year. Each piece waits for your approval before it's sent or posted.
+The [form](/platform/forms) can take the $15 too, on any paid plan. Follow-up emails can go out automatically after someone books. The design and tone come from your website, but you'll need to check the facts, since Claritia can't know which speakers have confirmed or what the rules say this year.
 
 You pay for emails sent. A list of 4,700 people with two emails a month comes to 9,400, which fits in the $59 plan. Contacts are free to store, and everyone who helps can have a login.
 

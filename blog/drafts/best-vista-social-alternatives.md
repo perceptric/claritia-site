@@ -63,7 +63,7 @@ Notice that Vista Social costs $199 even before X. Compared with SocialPilot, th
 
 [Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts [whole campaigns](/platform/campaigns). For an agency, that means one client's posts, emails and forms are all made in the same workspace. A project management app that wants more demos booked in September could get posts for each network, an email to people whose trial ended and a demo request form from a single brief.
 
-Drafts follow the client's own colors and tone, which Claritia learns from their website. Clients can log in to look at the calendar, and nothing is published or sent before it's approved. X is one of its four networks, with no extra fee.
+Drafts follow the client's own colors and tone, which Claritia learns from their website. Clients can log in to look at the calendar. X is one of its four networks, with no extra fee.
 
 Each client needs a separate plan, so four clients come to $236 a month. If you currently pay for a scheduler, an email tool and a form tool for every client, that may still save you money. If you only publish posts, it's one of the more expensive choices in the table.
 

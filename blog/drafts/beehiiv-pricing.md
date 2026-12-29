@@ -164,7 +164,7 @@ Choose by what the newsletter is for. If the newsletter is the business, choose 
 
 The answer changes when you sell something else and the newsletter helps you sell it. A cooking school, for instance, sends a letter so that people book classes. Its week also includes a launch post on Instagram, a booking request form, and a reminder to the people who didn't respond. beehiiv's tools for ads and paid readers don't help with any of that, so the school would pay for them and still do the other work somewhere else.
 
-Claritia is made for that second case. You describe what's coming up in one line. It drafts the emails, a form and a post for each of your LinkedIn, Instagram, X and Facebook accounts, and nothing goes out until you've approved it:
+Claritia is made for that second case. You describe what's coming up in one line. It drafts the emails, a form and a post for each of your LinkedIn, Instagram, X and Facebook accounts:
 
 ![Posts for LinkedIn, Instagram, Facebook and X written in Claritia from one line about a feature launch](/assets/blog/ui/ui-social-posts.webp)
 

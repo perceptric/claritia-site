@@ -10,7 +10,7 @@ import solutions_plus as plus
 from solution_uses import USES
 
 NEVER = re.compile(r"tiktok|youtube|pinterest|\bon threads|hipaa|lead scor|round robin|route[sd]? (?:the |each |every )?lead|google analytics|\bvisitors?\b(?! come)|free plan|\bbook(?:s|ed)? (?:a |the )?(?:call|meeting|demo)|calendly|guarantee", re.I)
-OK_TWICE = {"Yes", "No", "If/else branch", "Approve the rest", "Ask for a change", "To approve", "Approved", "Right away", "Live on your site", "Brought from ChatGPT"}
+OK_TWICE = {"Yes", "No", "If/else branch", "Schedule the rest", "Ask for a change", "Draft", "Scheduled", "Right away", "Live on your site", "Brought from ChatGPT"}
 bad, seen = [], collections.defaultdict(set)
 if set(USES) != set(plus.PAGES):
     bad.append(f"pages without an entry, or the other way round: {set(USES) ^ set(plus.PAGES)}")

@@ -152,7 +152,7 @@ Some companies need both columns of the table at the start of this guide. They c
 
 If your questions belong in the form column, the tool you collect them with is only half of the work. Someone who asks for a kitchen quote expects an answer, and how soon it arrives often matters more than how the form looked.
 
-[Claritia](/), our own product, creates the form and the reply together. When someone asks for a home visit, a workflow that you've approved sends a thank-you, waits two days and then writes again. The lead can go to HubSpot or another CRM at the same moment. The workflow can also treat people differently, depending on what they answered:
+[Claritia](/), our own product, creates the form and the reply together. When someone asks for a home visit, a workflow sends a thank-you, waits two days and then writes again. The lead can go to HubSpot or another CRM at the same moment. The workflow can also treat people differently, depending on what they answered:
 
 ![A workflow in Claritia with an if/else step after a form is submitted](/assets/blog/ui/ui-forms-follow-up.webp)
 

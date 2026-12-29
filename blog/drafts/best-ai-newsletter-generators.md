@@ -70,7 +70,7 @@ These are monthly prices for the cheapest paid plan that sends newsletters, or t
 
 It also keeps notes on what it has learned about your brand, and you can read and correct them. If it has decided that you sound "playful" and you'd rather it didn't, you change the note once and later drafts follow it.
 
-What makes it different from the other newsletter tools here is the social side. The answer about false alarms is just as useful to people who follow the company and never joined the mailing list. Claritia can turn the same idea into posts for Instagram, Facebook, LinkedIn and X, and put everything on one calendar. Each piece waits for approval before it goes out. The [email page](/platform/email) shows how the editor and the sending work.
+What makes it different from the other newsletter tools here is the social side. The answer about false alarms is just as useful to people who follow the company and never joined the mailing list. Claritia can turn the same idea into posts for Instagram, Facebook, LinkedIn and X, and put everything on one calendar. The [email page](/platform/email) shows how the editor and the sending work.
 
 It won't collect links or articles for you. If your newsletter is a roundup of industry news, you'd have to gather the stories yourself, and Claude would be more help with reading and summarizing them.
 

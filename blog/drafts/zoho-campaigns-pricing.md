@@ -147,7 +147,7 @@ It's a harder fit for a business that finds the work around the email difficult.
 
 Zoho is cheaper in every row, by $42 to $55 a month up to 10,000 contacts and by $163 at 25,000. If you send more often than this, the difference gets larger, because Zoho's price stays the same and ours goes up. We can't win this comparison on price, so the question is whether Claritia saves you enough work to be worth about $1.50 a day, or more than $5 a day at 25,000 contacts.
 
-For the tutoring center, the work in question is the start of the school year. It needs parents to sign up for its fall reading groups, which means several emails, posts for Facebook and Instagram, and a form that asks for the child's grade. With Zoho, someone at the center writes all of it. In Claritia, the director types "Fill our fall reading groups" and receives a draft of each piece. She reads them, changes a few lines and approves them, and nothing goes out before she does. The form is made in the same way, from one sentence:
+For the tutoring center, the work in question is the start of the school year. It needs parents to sign up for its fall reading groups, which means several emails, posts for Facebook and Instagram, and a form that asks for the child's grade. With Zoho, someone at the center writes all of it. In Claritia, the director types "Fill our fall reading groups" and receives a draft of each piece. She reads them and changes a few lines. The form is made in the same way, from one sentence:
 
 ![A sign-up form being built from one sentence in Claritia, with name, email and a question](/assets/blog/ui/ui-forms-build.webp)
 

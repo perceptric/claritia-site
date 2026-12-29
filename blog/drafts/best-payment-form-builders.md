@@ -63,7 +63,7 @@ We checked the pricing pages on December 22, 2026, and [Claritia's](/pricing) a 
 
 [Claritia](/platform/forms) is an AI marketing platform with a form builder, email campaigns and social posts. Its forms can work out a price from someone's answers, then charge all of it or a part. A software training company's form could add up a course for 40 people and their exam fees, for example, and ask for 20% today.
 
-Once the payment is in, an email workflow can take over. Customers might get a thank-you straight away, joining instructions two days before, and a request for feedback the week after. You write or edit those emails once and approve them, and every new booking gets the same set.
+Once the payment is in, an email workflow can take over. Customers might get a thank-you straight away, joining instructions two days before, and a request for feedback the week after. You write or edit those emails once, and every new booking gets the same set.
 
 There are ready-made templates for a [deposit request](/templates/general-deposit-request) and an [event registration](/templates/events-registration). Payments go directly to your own [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square) account.
 

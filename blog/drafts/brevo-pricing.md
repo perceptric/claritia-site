@@ -184,9 +184,7 @@ At 5,000 emails a month, Brevo is much cheaper, at $18 on Standard against $59 f
 | 100,000 | $249 |
 | 150,000 | $499 |
 
-The higher starting price pays for the rest of the campaign. To fill a show, the theater needs more than an email. It also needs posts for its social accounts and a form for group bookings, and at a small organization those are often left until it's too late to help. In Claritia, someone types "Fill the seats for our spring show", and it drafts the emails, the posts and the sign-up form and places them on one calendar. On a paid plan, everyone at the theater can log in at no extra cost, and nothing goes out until an owner approves it.
-
-![A Claritia approval card showing the subject, the audience and the send time before an email goes out](/assets/blog/ui/ui-ai-approval.webp)
+The higher starting price pays for the rest of the campaign. To fill a show, the theater needs more than an email. It also needs posts for its social accounts and a form for group bookings, and at a small organization those are often left until it's too late to help. In Claritia, someone types "Fill the seats for our spring show", and it drafts the emails, the posts and the sign-up form and places them on one calendar. On a paid plan, everyone at the theater can log in at no extra cost.
 
 Brevo is the better choice if you want a bigger free plan, WhatsApp or text messages sold in the same account, or live chat and a sales pipeline next to your email. Claritia's Free plan stops at 500 emails a month and one person, its texts need your own Twilio account, and it has no CRM.
 

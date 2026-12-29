@@ -68,7 +68,7 @@ Prices are from each company's website, read on December 22, 2026, and December 
 - **Pricing:** Growth from $59/month, Pro from $199/month, and a small Free plan
 - **What stands out:** it plans and writes the emails, posts and form for a launch in one go
 
-[Claritia](/) is an AI marketing platform for email, social media and forms. It's aimed at the point where a newsletter alone stops being enough. If the makers of an AI notetaker open the waitlist for a mobile app, for example, that calls for an announcement, a reminder, a page with a form, and several days of posts. In MailerLite you'd make the emails and the page. In Claritia you type the goal and get drafts of everything on one calendar, ready to edit and approve.
+[Claritia](/) is an AI marketing platform for email, social media and forms. It's aimed at the point where a newsletter alone stops being enough. If the makers of an AI notetaker open the waitlist for a mobile app, for example, that calls for an announcement, a reminder, a page with a form, and several days of posts. In MailerLite you'd make the emails and the page. In Claritia you type the goal and get drafts of everything on one calendar, ready to edit.
 
 [The email side](/platform/email) covers what you're used to. There are automations with branches and delays, A/B tests, and segments that you describe in a sentence instead of building with filters. The editor starts from a prompt, so you can ask for a layout and then change it by hand.
 

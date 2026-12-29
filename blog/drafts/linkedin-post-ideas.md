@@ -353,7 +353,7 @@ Then answer the comments. That's where the person who'd introduce you to three o
 
 ## Drafting LinkedIn Posts in Claritia
 
-[Claritia](/platform/social) is an AI marketing platform that drafts and schedules social posts. You write to it the way you'd tell a colleague: "312 customers cancelled last year, 240 had never sent an invoice, Carla phoned 41 of them, we made the first invoice easier." It drafts the LinkedIn post, and shorter ones for X, Facebook and Instagram if you want them. You change what isn't you, you approve it, and it goes out at the time you pick.
+[Claritia](/platform/social) is an AI marketing platform that drafts and schedules social posts. You write to it the way you'd tell a colleague: "312 customers cancelled last year, 240 had never sent an invoice, Carla phoned 41 of them, we made the first invoice easier." It drafts the LinkedIn post, and shorter ones for X, Facebook and Instagram if you want them. You change what isn't you, and it goes out at the time you pick.
 
 If a draft comes with a neat little lesson at the end, delete it, and tell Claritia that you don't do lessons. It keeps a note of how you sound and you can edit that note.
 

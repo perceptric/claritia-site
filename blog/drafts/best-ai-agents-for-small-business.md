@@ -65,8 +65,6 @@ Prices are from each company's website on December 22, 2026, except Claritia's, 
 
 Say you run an invoicing app with 900 customers, and recurring invoices are launching on June 21. You could type "Recurring invoices launch June 21, ask customers to try them and tell a colleague." You'd get an email for those 900 people, posts for Instagram, Facebook, X and LinkedIn, and a form to link to. You can delete what you don't need and edit the rest between calls.
 
-[The agent](/platform/ai) can't send, schedule or publish anything until you approve it. That includes automatic follow-ups, so an email series can be written and ready, but it won't start by itself. If you've put off using an agent because you're worried about what it might send, that should help.
-
 It only covers marketing, though. It won't answer calls, sort your inbox or keep track of demo bookings, and there are better choices for all three further down.
 
 #### Claritia pros and cons
@@ -76,7 +74,6 @@ Claritia works well for a company with regular news, such as new features, webin
 If you're losing sales because nobody answers the phone, fix that first with Marblism. A campaign that brings in more calls won't help while you're still missing the ones you get.
 
 **Where Claritia shines:**
-- **You always get the last word**: Every email, post and follow-up needs a yes from you. Among the agents here, only Sintra is as clear about it.
 - **Your brand is learned from your website**: Tia picks up your colors, fonts and tone, and keeps notes that you can open and correct.
 - **The price doesn't depend on people**: Paid plans have unlimited teammates and contacts, where Lindy charges $49.99 for each user.
 
@@ -403,7 +400,7 @@ Include your real prices, because an agent without them may make some up. Update
 
 For the first two weeks, let it draft and approve everything yourself. If you find you're no longer changing anything in a certain kind of message, you can think about giving it more freedom there.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and approve each draft before your customers see it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days and see what it drafts for your next announcement.
 
 ## AI agents for small business FAQs
 
@@ -421,7 +418,7 @@ Yes, a few have free versions. Zapier's free plan includes 100 tasks a month, an
 
 ### Will an AI agent send things without asking me?
 
-Some will. Zapier carries out whatever you set up, and Marblism's site describes posts and follow-ups that go out on a schedule. Claritia and Sintra both wait for your approval before anything is published.
+Some will. Zapier carries out whatever you set up, and Marblism's site describes posts and follow-ups that go out on a schedule. Claritia and Sintra give you drafts first.
 
 ### Is an AI agent worth it if I work alone?
 

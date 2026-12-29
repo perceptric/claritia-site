@@ -77,7 +77,7 @@ We read Claritia's prices on December 29, 2026, and the rest on December 22.
 
 [Claritia](/platform/forms) is an AI marketing platform with forms, landing pages, email and social posts in one account. It reads your website to pick up your colors, fonts and tone, so a new form starts out looking like yours. You can describe what you want to ask, or build the form by hand.
 
-The main difference from Microsoft Forms is what happens to an answer. Say someone asks for a quote at nine in the evening. They get a reply within minutes, using wording you've approved, and a second email a couple of days later if they haven't come back to you.
+The main difference from Microsoft Forms is what happens to an answer. Say someone asks for a quote at nine in the evening. They get a reply within minutes, and a second email a couple of days later if they haven't come back to you.
 
 It also fits in with Microsoft tools you may already use. New answers can be added as rows in [Excel Online](/integrations/excel-online), and your team can get a message in a [Teams channel](/integrations/microsoft-teams). You can't import a form from Microsoft Forms, though, so you'd describe the old one and let Claritia build it again.
 

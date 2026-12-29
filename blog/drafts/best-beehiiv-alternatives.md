@@ -64,7 +64,7 @@ All prices come from each company's own website, read on December 22, 2026, or D
 - **Pricing:** paid plans from $59/month, plus a small Free plan and a 14-day trial of Pro
 - **What stands out:** the newsletter, the social posts and the sign-up form are drafted together from one goal
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. The newsletter is one piece of what it makes. You describe what you want to happen, for example "get 40 demo requests for our new cloud scanner by April 15," and it drafts the email, a few posts that say the same thing, and a form for requesting a demo. Everything sits on a shared calendar, where you edit it and approve each item before it goes out.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. The newsletter is one piece of what it makes. You describe what you want to happen, for example "get 40 demo requests for our new cloud scanner by April 15," and it drafts the email, a few posts that say the same thing, and a form for requesting a demo. Everything sits on a shared calendar, where you can edit it.
 
 The practical difference from beehiiv shows up after you press send. A form submission can start a workflow that replies, waits, and sends something different depending on what the person answered. You can also write to a segment you describe in plain words, such as people who opened the last two issues but haven't filled in the form.
 

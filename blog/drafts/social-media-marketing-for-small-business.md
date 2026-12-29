@@ -374,7 +374,7 @@ The cheapest tool isn't always the right one, because they don't do the same job
 - **LinkedIn or X as well:** Buffer. Its free plan covers three accounts, so the invoicing company in our examples could start there.
 - **Social posts, email and forms together:** [Claritia](/platform/social). It's an AI marketing platform that plans a campaign and drafts the emails, posts and form for it.
 
-Claritia costs more than the other two because it covers more than posting. The demo form from step 7, the thank-you email and the October email would all be in the same place as the posts. If you only need the posts, that isn't worth paying for. It drafts a version of your news for LinkedIn, Instagram, X and Facebook, and then waits for your approval. It doesn't post to TikTok, YouTube or Pinterest, so use Buffer or Metricool if those are your main networks.
+Claritia costs more than the other two because it covers more than posting. The demo form from step 7, the thank-you email and the October email would all be in the same place as the posts. If you only need the posts, that isn't worth paying for. It drafts a version of your news for LinkedIn, Instagram, X and Facebook. It doesn't post to TikTok, YouTube or Pinterest, so use Buffer or Metricool if those are your main networks.
 
 ## Using AI to write social media posts
 
@@ -399,7 +399,7 @@ pop: check | Check the 48 hours | A draft can't know if Dee is away
 
 Both drafts make the same offer. The LinkedIn one explains how it works, for people who read. The Instagram one is shorter and tells people to use the link in the profile, because they can't tap a link in the caption.
 
-The note about 48 hours shows why you have to check every draft. The AI repeated a promise that was true when the founder wrote it down. If the person who does the setup is away this week, it isn't true anymore, and only someone in the company knows that. Read each draft aloud, change anything you wouldn't say to a customer, and confirm names, prices and dates. For tools that plan a whole campaign and wait for your approval, see our guide to [agentic marketing](/blog/agentic-marketing).
+The note about 48 hours shows why you have to check every draft. The AI repeated a promise that was true when the founder wrote it down. If the person who does the setup is away this week, it isn't true anymore, and only someone in the company knows that. Read each draft aloud, change anything you wouldn't say to a customer, and confirm names, prices and dates. For tools that plan a whole campaign, see our guide to [agentic marketing](/blog/agentic-marketing).
 
 ## How to start social media marketing in 30 days
 

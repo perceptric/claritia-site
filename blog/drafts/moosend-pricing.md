@@ -164,7 +164,7 @@ Moosend is cheaper at every size here, and for a list of 1,000 it's much cheaper
 
 The number of emails can change this result. Moosend's price stays the same however often you send, and Claritia's goes up. If you write to 10,000 people three times a week, that is about 120,000 emails a month. Moosend would still cost $88, and Claritia would cost $499. Writing rarely has the opposite effect. With 12,000 contacts and one email a month, Moosend costs $160 and Claritia costs $74. So count your own emails before you compare.
 
-Price isn't the only difference. Moosend gives you a capable email tool, and you bring the plan and the words. Claritia also helps with those. The tree farm could write "Tree tagging opens on Saturday", and it would draft the emails, the social posts and a form to reserve a tree. The owner reads them, makes changes and approves what goes out. You can also describe the people you want to reach in plain words, such as past customers who have gone quiet:
+Price isn't the only difference. Moosend gives you a capable email tool, and you bring the plan and the words. Claritia also helps with those. The tree farm could write "Tree tagging opens on Saturday", and it would draft the emails, the social posts and a form to reserve a tree. The owner reads them and makes changes. You can also describe the people you want to reach in plain words, such as past customers who have gone quiet:
 
 ![A group of quiet customers found in Claritia from the words "customers who haven't clicked in 90 days"](/assets/blog/ui/ui-email-segment.webp)
 

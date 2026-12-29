@@ -222,7 +222,7 @@ The roastery should lean toward Klaviyo. Coffee runs out on a predictable schedu
 
 Klaviyo and Mailchimp are both built around messages, with some social features added. That's fine when messages are most of your work. But a small shop often spends as much time on Instagram posts, event sign-ups and seasonal launches. The email goes out from one app, the posts are written in another, the sign-up form is made in a third, and the plan that connects them is in somebody's head.
 
-In Claritia, you type one line, such as "Launch our holiday blend to past customers." It plans the campaign and puts every piece on one calendar. It then writes the emails and the posts, builds the sign-up form, and waits for you to approve each piece.
+In Claritia, you type one line, such as "Launch our holiday blend to past customers." It plans the campaign and puts every piece on one calendar. It then writes the emails and the posts, and builds the sign-up form.
 
 Here is a launch email for a holiday blend, with the request on the left and the draft on the right:
 
@@ -237,7 +237,7 @@ Tue | mail | First look by email | 10:00
 Wed | instagram | The first roast of the season | 12:00
 Thu | facebook | Tasting day | 9:00
 Fri | mail | Last day for early orders | 10:00
-pop: check | Nothing goes out without a yes | You approve each piece
+pop: check | One campaign, one calendar | Emails, posts and the form
 :::
 
 Claritia also charges differently. Klaviyo and Mailchimp both charge for the people on your list, and we charge for the emails you send. For 5,000 people who hear from you four times a month, that comes to $74. For 25,000, it's $249. The readers who never order don't add to the bill until you write to them.

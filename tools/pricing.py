@@ -126,7 +126,7 @@ MORE = [
     ("Claritia AI", [
         ("spark", "Build a form from one plain sentence", [Y, Y, Y, Y, Y]),
         ("pen", "Add and fix questions", [Y, Y, Y, Y, Y]),
-        ("check", "Draft emails and posts that wait for your approval", [Y, Y, Y, Y, Y]),
+        ("check", "Draft emails and posts in your brand voice", [Y, Y, Y, Y, Y]),
     ]),
     ("More connections", [
         ("bolt", "API, MCP server and webhooks", [Y, Y, Y, Y, Y]),

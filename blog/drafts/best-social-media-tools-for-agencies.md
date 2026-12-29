@@ -335,7 +335,7 @@ All [prices](https://www.kontentino.com/pricing/) are in euros, billed yearly an
 
 The comparison looks different when a client also gets a newsletter from you. Their $59 covers five social accounts, 10,000 emails a month and forms for their website, so you don't pay for a separate email tool. The AI learns each client's colors and tone from their website and keeps that apart from your other clients. You can then turn one piece of news into posts and an email at the same time.
 
-Clients get their own login at no extra cost and approve what you've written before it's published. You can put the plan on their invoice, or let them pay for it themselves, which makes things simpler if you part ways.
+Clients get their own login at no extra cost and can see what you've written. You can put the plan on their invoice, or let them pay for it themselves, which makes things simpler if you part ways.
 
 It posts to LinkedIn, Instagram, X and Facebook. For the example client in our table, that covers three of the four accounts, and TikTok would need another tool. Reports show reach, engagement, top posts and sign-ups, with no comparison to competitors.
 

@@ -150,7 +150,7 @@ Leave the order confirmations and shipping notices in Shopify. They work, custom
 
 Some stores go through the five signs and recognize none of them. Their emails are fine, and yet the marketing still isn't working as it should. For the sauce maker, the problem might be everything around the emails: the Instagram posts, the form for the tasting event and the page for wholesale customers, which are always planned and never finished.
 
-Klaviyo's more detailed data wouldn't solve that. [Claritia](/solutions/ecommerce), which is our own product, is meant for this case. You type a goal, such as "Launch our summer mango sauce to past customers", and it prepares a plan with emails, posts and a form on one calendar. You change what you want and approve each piece before it goes out:
+Klaviyo's more detailed data wouldn't solve that. [Claritia](/solutions/ecommerce), which is our own product, is meant for this case. You type a goal, such as "Launch our summer mango sauce to past customers", and it prepares a plan with emails, posts and a form on one calendar. You change what you want:
 
 ![A product launch laid out over a week in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
 

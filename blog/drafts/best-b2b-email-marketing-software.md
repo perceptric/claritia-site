@@ -53,7 +53,7 @@ Prices were read on each company's site on December 22, 2026. Campaign Monitor's
 - **Pricing:** Growth $59/month for 10,000 emails, with HubSpot included; a trial and a small free plan
 - **What stands out:** one topic becomes emails, LinkedIn posts and a landing page
 
-[Claritia](/) is an AI marketing platform that turns a goal or a topic into a campaign. Type "help IT managers get through their yearly security audit," and it drafts a few emails, LinkedIn posts on the same subject and a page with a checklist to download. You correct the details and approve what you want to use.
+[Claritia](/) is an AI marketing platform that turns a goal or a topic into a campaign. Type "help IT managers get through their yearly security audit," and it drafts a few emails, LinkedIn posts on the same subject and a page with a checklist to download. You correct the details and use what you like.
 
 This is useful to [B2B service companies](/solutions/b2b-services) because the early months are easy to fill and the later ones aren't. You can introduce the company, explain the service and make your case. After that, many teams are down to "just checking in" by the fifth month.
 

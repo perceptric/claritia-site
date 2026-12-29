@@ -226,7 +226,7 @@
       light(2, t);
       tagTo(aiTag, 'Writing', 'h-p pt-shimmer', t + 150);
       t = type(aiSmall, 'Hi Priya, thanks for booking Tuesday at 10:30...', 22, t + 200, true) + 250;
-      tagTo(aiTag, 'Needs approval', 'h-o', t);
+      tagTo(aiTag, 'Ready', 'h-o', t);
       var approve = document.createElement('span');
       approve.className = 'pt-approve';
       approve.textContent = 'Approve';

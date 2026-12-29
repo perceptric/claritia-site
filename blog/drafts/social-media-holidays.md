@@ -304,7 +304,7 @@ Copy your dozen into whatever you plan with, and add a second date to each one: 
 
 Meta Business Suite will schedule Facebook and Instagram posts for free, and [Buffer's free plan](https://buffer.com/pricing) covered three accounts when we checked on December 22, 2026. For a dozen holidays, that's enough.
 
-[Claritia](/platform/social) helps when a holiday is more than a post. For Cyber Monday you probably want an email to everyone on your free plan, a form for teams that want a quote and a few posts, all with the same dates in them. You describe it once, Claritia drafts all of it, and you change what you like and approve it before anything goes out. It posts to Instagram, Facebook, LinkedIn and X, and it doesn't do TikTok or Pinterest. The Free plan has one social account and 500 emails a month, and paid plans start at $59. It won't know when your offer ends until you tell it.
+[Claritia](/platform/social) helps when a holiday is more than a post. For Cyber Monday you probably want an email to everyone on your free plan, a form for teams that want a quote and a few posts, all with the same dates in them. You describe it once, Claritia drafts all of it, and you change what you like. It posts to Instagram, Facebook, LinkedIn and X, and it doesn't do TikTok or Pinterest. The Free plan has one social account and 500 emails a month, and paid plans start at $59. It won't know when your offer ends until you tell it.
 
 ![A week in Claritia with emails, posts and a sign-up form planned around one launch](/assets/blog/ui/ui-campaigns-calendar.webp)
 

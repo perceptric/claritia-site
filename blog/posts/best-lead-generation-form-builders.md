@@ -106,7 +106,7 @@ Zoho Forms would be free at both sizes. Typeform also sells extra responses on B
 
 [Claritia](/) is an AI marketing platform that combines forms with email, social posts and campaigns. It can write a lead form from one sentence or by reading your website, and there are 1,000 templates if you'd rather start from something finished.
 
-The follow-up is what makes it a good fit for lead generation. The AI drafts an email in your tone of voice, and once you've approved it, every new lead gets it right after submitting. For the connector company above, it might look like this:
+The follow-up is what makes it a good fit for lead generation. The AI drafts an email in your tone of voice, and every new lead gets it right after submitting. For the connector company above, it might look like this:
 
 :::email
 from: The connector company
@@ -147,7 +147,7 @@ All plans have forms, landing pages and social posts. The number of emails and s
 - **Pro:** $199 a month, or $159 billed yearly, with 10,000 submissions and 50,000 emails. Follow-ups can come from your own domain.
 - **Scale:** $499 a month, or $399 billed yearly, with unlimited submissions, 200,000 emails and your own form domain.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form and approve its first follow-up email this afternoon.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form and its first follow-up email this afternoon.
 
 ## 2. HubSpot forms
 

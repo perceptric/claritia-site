@@ -59,7 +59,7 @@ Prices come from the companies' own pages. We read Claritia's on December 29, 20
 
 [Claritia](/platform/forms) is an AI marketing platform that brings forms, email, social posts and campaigns together. It has its own form builder, but the more interesting part for a Tally user is what it does after someone presses submit.
 
-You set up a series of emails once, and each new answer starts it. Someone who asks for a demo might get a reply straight away, a useful email two days later and a reminder after that. You approve the emails before any of them go out. On paid plans, contact details can also be passed to your CRM.
+You set up a series of emails once, and each new answer starts it. Someone who asks for a demo might get a reply straight away, a useful email two days later and a reminder after that. On paid plans, contact details can also be passed to your CRM.
 
 You can do this without leaving Tally. [Connect the two](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact. The form your visitors see stays the same. The connection works on the Free plan, so you can test it with a live form before you decide on anything.
 

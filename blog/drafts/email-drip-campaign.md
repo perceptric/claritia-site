@@ -389,7 +389,7 @@ Check one thing before you write: how many steps fit in one automation. The payr
 
 **[Mailchimp](https://mailchimp.com/pricing/marketing/).** The Essentials plan, from $13 a month for 500 contacts, stops at 4 steps, so neither five emails nor the waits will fit. Standard starts at $20. It makes sense if your list and your designs are already there, but look up its step limit first.
 
-**[Claritia](/platform/email).** It's an AI marketing platform that plans a campaign from a description. Paste in the prompt above and it builds the whole thing, waits and all, in your colors. "Move the price earlier" is a fine way to change it. If people should split up, like the trial users on day 2, it can do that as well. It stays a draft until you approve it. The Free plan sends 500 emails a month, and your own wording and waits start on Growth, at $59 a month for 10,000 emails. Like the others, it can't hear your phone. Somebody still has to take Lena out when she calls.
+**[Claritia](/platform/email).** It's an AI marketing platform that plans a campaign from a description. Paste in the prompt above and it builds the whole thing, waits and all, in your colors. "Move the price earlier" is a fine way to change it. If people should split up, like the trial users on day 2, it can do that as well. The Free plan sends 500 emails a month, and your own wording and waits start on Growth, at $59 a month for 10,000 emails. Like the others, it can't hear your phone. Somebody still has to take Lena out when she calls.
 
 ![A follow-up drip in Claritia with four emails over five days and a split after the first one](/assets/blog/ui/ui-app-email.webp)
 

@@ -154,7 +154,7 @@ Most of the decision comes from what a finished form is worth and where the answ
 
 Some businesses change form tools because their leads don't turn into customers, and then find that the new form doesn't help. The form may not be the problem. If an inquiry arrives on Monday and nobody answers until Thursday, the person has had three days to ask someone else, and a more attractive question at the start wouldn't have changed that.
 
-[Claritia](/) is our own product, and it deals with this part. You can keep the form you have. Answers from [Tally](/integrations/tally) or [Typeform](/integrations/typeform) arrive in Claritia as soon as they're sent. A workflow then replies, waits a few days and writes again, using emails you've approved. The lead can go to your CRM at the same time.
+[Claritia](/) is our own product, and it deals with this part. You can keep the form you have. Answers from [Tally](/integrations/tally) or [Typeform](/integrations/typeform) arrive in Claritia as soon as they're sent. A workflow then replies, waits a few days and writes again. The lead can go to your CRM at the same time.
 
 You can also build the form in Claritia itself. It can show one question at a time on a phone, and it includes logic and file uploads. This catering form adds up the price while the customer chooses:
 

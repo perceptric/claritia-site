@@ -242,7 +242,7 @@ The driving school fits the third description. Its second follow-up would run on
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform. Its AI drafts emails, social posts, forms and whole campaigns, and you approve them before anything goes out. It's our own product, so please read this section with that in mind.
+[Claritia](/) is an agentic marketing platform. Its AI drafts emails, social posts, forms and whole campaigns. It's our own product, so please read this section with that in mind.
 
 In ActiveCampaign and Mailchimp, you build a follow-up by adding each step to a diagram and then writing each email. In Claritia, you describe it in a sentence, such as "When someone asks about lessons, send prices, wait two days, and send a reminder if they haven't opened it." Claritia returns the steps and the emails as drafts. You read each one, change what isn't right, and switch it on. The example below follows up on a report, with a different email for people who opened the first one:
 

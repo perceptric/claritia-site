@@ -104,7 +104,7 @@ Jotform isn't on the board because it doesn't allow a second user below Enterpri
 
 [Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns. Its forms can show one question at a time, so you can keep the part of Typeform that people like.
 
-What it adds comes afterwards. With Typeform, a person sees a thank-you screen and then waits. In Claritia, their answer can start a series of emails, with pauses in between and different messages for different answers. The AI writes the drafts and nothing goes out before you approve it. A founder who writes to a payments API company at 11 at night could get this a minute later:
+What it adds comes afterwards. With Typeform, a person sees a thank-you screen and then waits. In Claritia, their answer can start a series of emails, with pauses in between and different messages for different answers. The AI writes the drafts. A founder who writes to a payments API company at 11 at night could get this a minute later:
 
 :::email
 from: Your payments API team

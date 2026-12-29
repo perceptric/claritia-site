@@ -235,17 +235,17 @@ Part of what they'd get is the same as before. The app sends through Claritia wi
 The rest of the difference pays for the work around the email:
 
 - [Social posts](/platform/social), sign-up forms and campaigns on the same plan
-- Drafts written in your brand, which wait for your approval
+- Drafts written in your brand
 - A login for everyone on your team, at no extra charge on paid plans
 
-This matters most when there's something to announce. On Resend, the founders would write the dark mode email, and then open other tools to write and schedule the posts. In Claritia, they could describe the launch in one line of text. It drafts each piece, and nothing goes out until they approve it:
+This matters most when there's something to announce. On Resend, the founders would write the dark mode email, and then open other tools to write and schedule the posts. In Claritia, they could describe the launch in one line of text. It drafts each piece in their style:
 
 :::board
 title: Dark mode launch
 columns: Where | Draft | Status
-Email | Your bills, now in dark mode | ~Waiting for you
-linkedin: LinkedIn | Why our most requested feature took a month | ~Waiting for you
-instagram: Instagram | Splitting the bill at midnight? This one's for you. | ~Waiting for you
+Email | Your bills, now in dark mode | ~Draft
+linkedin: LinkedIn | Why our most requested feature took a month | ~Draft
+instagram: Instagram | Splitting the bill at midnight? This one's for you. | ~Draft
 :::
 
 Choose Resend if you're a developer who only needs to send. Consider Claritia if your app and your marketing share the same brand and the same customers, because one tool then covers both. Our [email page](/platform/email) shows how the two sides work together.

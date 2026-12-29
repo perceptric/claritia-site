@@ -7,13 +7,13 @@ SLACK, HUB, STRIPE, SHOP = "logo:slack.svg", "logo:hubspot.svg", "logo:stripe.sv
 
 PLATFORM = {
     "email": dict(
-        who=(("woman-laughing-laptop", "mail", "Email approved", "Goes out at 9:00"), ("man-smiling-office", "check", "On brand", "Your colors and logo")),
+        who=(("woman-laughing-laptop", "mail", "Email scheduled", "Goes out at 9:00"), ("man-smiling-office", "check", "On brand", "Your colors and logo")),
         rows=["agentic", "ab", "welcome", "audience", "tx", "sync"],
         band=("Got something to tell your customers?", "Type it the way you'd text a friend. Claritia turns it into an email that looks like you made it.",
               ["Tell everyone our new feature is live", "Thank everyone who came to the webinar", "Win back people whose trial ended", "Say hi to new sign-ups"], "yellow-postbox"),
         end=("Your next email", "could go out today"), faces=("woman-laughing-laptop", "man-denim-shirt")),
     "campaigns": dict(
-        who=(("agency", "sp-flag", "Launch planned", "9 pieces, 5 days"), ("founders", "check", "3 drafts ready", "Waiting for your yes")),
+        who=(("agency", "sp-flag", "Launch planned", "9 pieces, 5 days"), ("founders", "check", "3 drafts ready", "Written in your voice")),
         rows=["calendar", "tasks", "results"],
         band=("Name the goal. You'll have a plan before your coffee's cold.", "Claritia fills the calendar with emails, posts and a form. You move things around until it feels right.",
               ["Launch our spring release to free users", "Fill 40 seats for our March webinar", "Announce our new integration with Slack"], "team-lunch"),
@@ -31,8 +31,8 @@ PLATFORM = {
               ["A demo request form for our pricing page", "Sign-ups for our March webinar", "An onboarding form with a deposit"], "three-laptops-sofa"),
         end=("Your next form", "could be live in minutes"), faces=("woman-laptop-smile", "woman-scarf-phone")),
     "ai": dict(
-        who=(("heroR", "spark", "First draft done", "In your voice"), ("man-explaining", "check", "Approved", "Out Thursday at 9:00")),
-        rows=["notes", "tasks", "confirm", "claude"],
+        who=(("heroR", "spark", "First draft done", "In your voice"), ("man-explaining", "check", "Email scheduled", "Out Thursday at 9:00")),
+        rows=["notes", "tasks", "results", "claude"],
         band=("Ask for it like you'd ask a teammate.", "Claritia AI knows your brand and your goals, so you can skip the long brief.",
               ["What should we send this week?", "Which post brought in the most sign-ups?", "Write a thank-you email for new customers"], "two-women-red-laptop"),
         end=("Your marketing agent", "can start today"), faces=("heroR", "man-smiling-office")),
@@ -46,7 +46,7 @@ PLATFORM = {
 
 SOLUTIONS = {
     # ---------- Who it's for ----------
-    "marketing-teams": dict(who=(("teams", "cal", "One calendar", "Everyone sees it"), ("man-smiling-office", "check", "Launch approved", "6 pieces, all on time")),
+    "marketing-teams": dict(who=(("teams", "cal", "One calendar", "Everyone sees it"), ("man-smiling-office", "check", "Launch ready", "6 pieces, all on time")),
         band=("Less chasing, more marketing.", "Everyone sees the same plan, so nobody has to ask what goes out on Thursday.", ["Plan our Q2 launch with the whole team", "Turn the webinar into a week of posts", "Show me what's late this week"], "team-lunch")),
     "founders": dict(who=(("founders", "flow", "Launch week", "Planned from one line"), ("man-big-laugh", "mail", "Welcome email sent", "To a new sign-up")),
         band=("You build it. Claritia tells people.", "Say what you shipped in one sentence. You'll have the email, the posts and the page to look over.", ["We just shipped dark mode", "Tell the waitlist we're open", "Ask our first 50 users for feedback"], "two-men-cafe")),
@@ -60,7 +60,7 @@ SOLUTIONS = {
         band=("Spend your time on the idea, not the layout.", "Describe the email and it comes back designed. Change a word or change it all.", ["A product update with three new features", "A welcome series for new trials", "A thank-you for people who left a review"], "red-and-green-postboxes")),
     "growth-teams": dict(who=(("man-explaining", "form", "New sign-up", "From the pricing page"), ("woman-glasses-laptop", "bolt", "Followed up", "In a few seconds")),
         band=("Try the idea this afternoon.", "Put up a page, connect the follow-up and see by Friday if it worked.", ["A page for our free template", "Follow up with everyone who asked for a demo", "Compare sign-ups from LinkedIn and email"], "three-laptops-sofa")),
-    "freelancers": dict(who=(("heroR", "check", "Client approved", "Newsletter goes out Friday"), ("man-plants-desk", "cal", "Next week's done", "For three clients")),
+    "freelancers": dict(who=(("heroR", "check", "Client loved it", "Newsletter goes out Friday"), ("man-plants-desk", "cal", "Next week's done", "For three clients")),
         band=("Take the client call. Claritia has the first draft.", "Keep each client's brand saved, and start every job from something instead of nothing.", ["A newsletter for my software client", "Two weeks of posts for the fintech startup", "A project form for my own site"], "coffee-and-plant")),
     # ---------- Industries ----------
     "saas": dict(who=(("woman-big-screen", "user", "New trial", "From the pricing page"), ("man-denim-shirt", STRIPE, "Upgraded to Pro", "After email 3")),
@@ -109,8 +109,8 @@ SOLUTIONS = {
         band=("You've got customers to look after.", "Tell Claritia what's new in a sentence and it handles the email, the posts and the replies you'd never get to.", ["We're open late on Thursdays", "New spring flowers are in", "Thank people for their first order"], "flower-buckets")),
     "growing-teams": dict(who=(("three-laptops-sofa", "users", "3 new teammates", "No extra seats to buy"), ("founders", "cal", "Q2 is planned", "All on one calendar")),
         band=("New hire on Monday? They can ship by Tuesday.", "Your brand, your plans and your past campaigns are already there when they log in.", ["Plan April with the new team", "Show me our best campaign so far", "Draft a welcome email for a new market"], "open-office")),
-    "enterprise": dict(who=(("two-women-meeting", "check", "Approved by legal", "Ready for Tuesday"), ("man-in-suit", "logo:salesforce.svg", "Salesforce", "Synced both ways")),
-        band=("Big team. One clear plan.", "Every brand and region works in its own space, and nothing goes out until the right person says yes.", ["Plan the spring launch for three regions", "Show what each campaign brought in", "Draft the partner newsletter"], "office-evening")),
+    "enterprise": dict(who=(("two-women-meeting", "check", "Spring launch ready", "Three regions, one date"), ("man-in-suit", "logo:salesforce.svg", "Salesforce", "Synced both ways")),
+        band=("Big team. One clear plan.", "Every brand and region works in its own space, and you can still see the whole launch on one page.", ["Plan the spring launch for three regions", "Show what each campaign brought in", "Draft the partner newsletter"], "office-evening")),
 }
 
 COMPARE = {

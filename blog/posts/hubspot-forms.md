@@ -353,7 +353,7 @@ HubSpot Professional does far more than forms, so this is a fair comparison only
 
 [Claritia](/) is an agentic marketing platform, with forms, email, social posts and campaigns. It suits a team that's happy with HubSpot as a CRM and needs logic and a quick reply without paying for Professional.
 
-You start from one sentence or one of 1,000 templates. Claritia also drafts follow-up emails in your brand's voice, with waits and branches based on the answers, and you approve them before any go out. When Nadia picks "A switch from another tool," she gets a different email from someone who is setting up payroll for the first time:
+You start from one sentence or one of 1,000 templates. Claritia also drafts follow-up emails in your brand's voice, with waits and branches based on the answers. When Nadia picks "A switch from another tool," she gets a different email from someone who is setting up payroll for the first time:
 
 :::email
 from: Marta at your payroll company
@@ -426,4 +426,4 @@ A short HubSpot form on the free plan is a good first form. Add your domain to t
 
 Consider a second tool when people leave because the form asks everyone everything, or when leads wait a day or more for a first reply. The [HubSpot integration](/integrations/hubspot) is part of the free trial, so you can try the form, the follow-up email and the HubSpot connection together. Our [form templates](/templates) are ready to edit if you'd like a head start.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that only asks each person what applies to them, and approve your first follow-up email today.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form that only asks each person what applies to them, and write your first follow-up email today.

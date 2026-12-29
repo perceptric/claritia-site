@@ -159,7 +159,7 @@ Answering people is the last one to give away. You can get help with it, but som
 
 ### What Claritia does
 
-You tell [Claritia](/platform/social) what's going on ("offline mode launches on Thursday") and it writes a post for each network, suggests when to publish, and waits for you to approve. The comments from all your accounts arrive in one inbox. It also shows how many people signed up through your forms after each post, which helps with that question from the boss.
+You tell [Claritia](/platform/social) what's going on ("offline mode launches on Thursday") and it writes a post for each network and suggests when to publish. The comments from all your accounts arrive in one inbox. It also shows how many people signed up through your forms after each post, which helps with that question from the boss.
 
 ![Four drafts of the same announcement in Claritia, written for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 

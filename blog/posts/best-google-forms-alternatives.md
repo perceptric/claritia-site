@@ -127,7 +127,7 @@ Moving over is quick, because the import works from your form's edit link. It co
 
 ![Claritia's Share screen with the form link, the embed code and the ways the form can show on a page](/assets/blog/ui/ui-forms-share.webp)
 
-The email that follows is drafted for you and waits until you approve it. If you're on Growth or above, you can write it in your own words, decide when it goes out, and send a different message depending on the answers. For the notetaker company, a buyer who writes in at 9:40 in the evening could hear back while the office is closed:
+The email that follows is drafted for you. If you're on Growth or above, you can write it in your own words, decide when it goes out, and send a different message depending on the answers. For the notetaker company, a buyer who writes in at 9:40 in the evening could hear back while the office is closed:
 
 :::email
 from: Your AI notetaker team

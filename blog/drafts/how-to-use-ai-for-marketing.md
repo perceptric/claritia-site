@@ -272,7 +272,7 @@ You'll know when it's time, because you'll run into something.
 
 ### Where Claritia comes in
 
-[Claritia](/platform/ai) is for the second of those. It reads your website and keeps what it learned in notes that you can open and correct, a bit like your fact sheet from day 1. When you ask for an email or a week of posts, you get finished drafts with your colors and a time on the calendar, and they're sent or posted after you've said yes.
+[Claritia](/platform/ai) is for the second of those. It reads your website and keeps what it learned in notes that you can open and correct, a bit like your fact sheet from day 1. When you ask for an email or a week of posts, you get finished drafts with your colors and a time on the calendar.
 
 ![Notes in Claritia about how a business sounds, who it writes for and what it's working on this spring](/assets/blog/ui/ui-ai-notes.webp)
 

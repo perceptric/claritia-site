@@ -89,7 +89,7 @@ Once there's a draft, you keep asking for changes in the same plain language. He
 
 ![A sign-up form built by Claritia from one sentence, with a phone field added by chat](/assets/blog/ui/ui-forms-build.webp)
 
-The bigger difference from the other tools here is what happens after someone presses submit. Claritia can draft an email that goes out right away, wait a few days, and then send something different depending on the answers. You approve the wording before any of it goes live. A company that scans websites for security holes, for instance, could have this ready for every quote request:
+The bigger difference from the other tools here is what happens after someone presses submit. Claritia can draft an email that goes out right away, wait a few days, and then send something different depending on the answers. A company that scans websites for security holes, for instance, could have this ready for every quote request:
 
 :::email
 from: Your security scanning company

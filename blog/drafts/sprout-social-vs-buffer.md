@@ -109,7 +109,7 @@ The Advanced plan, at $399 for each person, can tell an upset message from a fri
 
 Sprout's reports become more detailed with each plan. Professional adds a comparison with your competitors, and Advanced adds reports on your team and on customer care. Buffer's reports are simpler. They cover your own posts, go back two years and explain the results in plain language. If you read the numbers yourself, that is usually enough. If you have to present them to a management team every month, Sprout gives you more to work with.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an event invitation and the posts for it, and send nothing until you've approved it.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to draft an event invitation and the posts for it.
 
 ## How to find out whether you need Sprout Social
 
@@ -151,7 +151,7 @@ If you're between the two, Hootsuite has an inbox on a plan that costs $99 for e
 
 For some teams, the count shows something else: customers aren't asking many questions, but too few of them hear what is going on. A larger social media tool doesn't help with that. When an author visits the bookshop, posts are only one part of the work. The shop also has to email its regular customers and give people a way to reserve a seat.
 
-[Claritia](/) is our own product, and this is what we built it for. It's an agentic marketing platform for email, social posts, forms and campaigns. The events manager could type "author evening on the 14th, 40 seats" and get drafts of the posts, the invitation email and a page where people save a seat. They're planned together on one calendar, and the owner approves each one before it goes out.
+[Claritia](/) is our own product, and this is what we built it for. It's an agentic marketing platform for email, social posts, forms and campaigns. The events manager could type "author evening on the 14th, 40 seats" and get drafts of the posts, the invitation email and a page where people save a seat. They're planned together on one calendar.
 
 ![A page for a planning workshop, written from one sentence in Claritia, with a box to save a seat](/assets/blog/ui/ui-forms-landing-page.webp)
 

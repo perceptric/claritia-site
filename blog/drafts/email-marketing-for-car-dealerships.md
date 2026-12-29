@@ -324,7 +324,7 @@ Here is how it works:
 
 1. **Describe the workflow.** For example: "When someone submits the test-drive form, reply immediately, notify Lena in Slack and check in after 2 days."
 2. **Review the steps and the emails.** Claritia drafts both, and you can change anything.
-3. **Approve the workflow.** An owner has to approve it before the first email is sent. After that, it runs for every new request.
+3. **Turn the workflow on.** After that, it runs for every new request.
 
 This example was built for a quote form, and a test-drive workflow has the same structure:
 

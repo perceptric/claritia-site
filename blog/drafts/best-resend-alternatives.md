@@ -61,7 +61,7 @@ We read these prices on each company's site on December 22, 2026, and Claritia's
 
 [Claritia](/) is an AI marketing platform that covers email, social media, forms and landing pages, and it has an API your app can send through. It's aimed at the marketer first, which makes it close to the opposite of Resend.
 
-Suppose you're launching a new feature. You type what it is and who should hear about it, and Claritia plans the emails, a few social posts and a form for people who want early access. Everything appears as a draft on a calendar. You make your changes, and nothing is sent or posted until you've approved it.
+Suppose you're launching a new feature. You type what it is and who should hear about it, and Claritia plans the emails, a few social posts and a form for people who want early access. Everything appears as a draft on a calendar. You make your changes right there.
 
 For the app's own messages, you design the welcome email or receipt in Claritia and your developer adds [one API call](/platform/email) that uses it. When the wording needs to change later, you change the design and the code stays as it is.
 

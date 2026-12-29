@@ -254,7 +254,7 @@ That does mean your form has to ask. Lots of B2B forms want a job title, a phone
 
 All of this depends on knowing who's at which stage, and that belongs in your CRM. Your email tool only needs a few things from it: name, company, job title, stage. If somebody copies those over by hand, they'll be wrong by the second week, so connect the two.
 
-In [Claritia](/solutions/b2b-services), you describe a campaign in a sentence, and it drafts the emails, the form and the LinkedIn posts, then waits for an owner to approve them. It doesn't have a CRM of its own, so it connects to yours:
+In [Claritia](/solutions/b2b-services), you describe a campaign in a sentence, and it drafts the emails, the form and the LinkedIn posts. It doesn't have a CRM of its own, so it connects to yours:
 
 | CRM | What happens | Plan |
 |---|---|---|

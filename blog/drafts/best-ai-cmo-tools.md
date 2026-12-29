@@ -37,7 +37,6 @@ Most of the hours are in the top half of that table. Researching five competitor
 Before you compare prices, ask these questions about each tool:
 
 - **Which channels does it cover?** Some tools only write articles, and others only do social posts. Make sure the one you pick covers the place your customers already pay attention to.
-- **Does anything go out without my approval?** This matters most for ads, where a mistake costs money as well as looking bad. If the website isn't clear about it, ask before you connect an account.
 - **Does it do the work or only recommend it?** A list of things to fix is useful if someone on your team has time to fix them. If nobody does, look for a tool that produces the finished email, post or article.
 - **What does the entry plan leave out?** Several tools here advertise a feature on the homepage that only comes with the second or third plan.
 
@@ -141,7 +140,7 @@ There are two [plans](https://www.averi.ai/pricing), and no yearly discount is s
 
 [Claritia](/) is an AI marketing platform that plans and produces whole campaigns. You type in a goal, such as "get 40 agencies to book a demo by June 30," and it comes back with a timeline of emails, social posts and a sign-up form, all laid out on one calendar. You can move things around, edit the drafts and hand tasks to other people on your team.
 
-The [AI agent](/platform/ai) is called Tia. It reads your website to learn your colors, fonts and tone, then saves what it learns about your brand, audience and goals as notes. You can open those notes and correct them, which is handy when it gets something wrong about your business. Every email and post stays a draft until you approve it.
+The [AI agent](/platform/ai) is called Tia. It reads your website to learn your colors, fonts and tone, then saves what it learns about your brand, audience and goals as notes. You can open those notes and correct them, which is handy when it gets something wrong about your business.
 
 It also handles the follow-up. When someone fills in your form, an email workflow can reply, wait a few days, and send a different message depending on their answers. Campaign results show which email or post brought in each sign-up.
 
@@ -155,7 +154,6 @@ If you're still working out who your customers are, though, it's not the right f
 
 **Where Claritia shines:**
 - **The whole campaign arrives together**: The email links to the form, the posts point to the same offer, and it's all on one calendar. With most tools on this list, you'd be copying that offer between two or three apps.
-- **Approval is built in**: Nothing sends without a yes, so there's no guessing about what might go out while you're away.
 - **One price covers the team**: Paid plans include unlimited teammates and contacts, so the bill doesn't go up each time someone joins or your list grows.
 
 **What could be improved:**

@@ -58,9 +58,9 @@ We read the prices from December 22 to December 29, 2026.
 
 [Claritia](/platform/social) is an AI marketing platform, and it takes the opposite approach to SocialBee. It doesn't store and recycle your posts. You tell it what's happening in your business, and it writes something new about it for each network.
 
-An invoicing app that has just added recurring invoices is a good example. A library of old tips can't mention the new feature. Claritia can draft a post for each network, an email to your list and a sign-up form for a short demo, using the tone it learned from your website. You edit them, approve them, and then they're published.
+An invoicing app that has just added recurring invoices is a good example. A library of old tips can't mention the new feature. Claritia can draft a post for each network, an email to your list and a sign-up form for a short demo, using the tone it learned from your website. You edit them, and they're published at the times you picked.
 
-The drawback is that nothing runs by itself in the background. SocialBee will keep posting from your categories while you're on holiday, but with Claritia the calendar only contains what you've planned and approved.
+The drawback is that nothing runs by itself in the background. SocialBee will keep posting from your categories while you're on holiday, but with Claritia the calendar only contains what you've planned.
 
 #### Claritia pros and cons
 

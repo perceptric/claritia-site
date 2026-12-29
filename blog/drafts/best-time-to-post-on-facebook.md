@@ -206,7 +206,7 @@ You may have noticed that all the good times are when you've gone home. You'll r
 
 If Facebook and Instagram are all you use, get Meta Business Suite. It's free, it does both, and you've already got it open from step 2.
 
-If you're also on LinkedIn or X, or if the same news should go out as an email, have a look at [Claritia](/platform/social). You tell it what's new and it drafts a post for each network. It picks a time when your followers are online, which you can change, and nothing goes up until you approve it. It also counts the sign-ups each post brought in, next to the reach and the likes:
+If you're also on LinkedIn or X, or if the same news should go out as an email, have a look at [Claritia](/platform/social). You tell it what's new and it drafts a post for each network. It picks a time when your followers are online, which you can change. It also counts the sign-ups each post brought in, next to the reach and the likes:
 
 ![Claritia's social results, with reach, engagement and sign-ups from posts](/assets/blog/ui/ui-social-analytics.webp)
 

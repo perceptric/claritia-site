@@ -67,7 +67,7 @@ Brevo Professional, with 10 seats, starts at $499 for the same team. We read the
 
 [Claritia](/) is an AI marketing platform with email, social posts, forms and landing pages. You give it a goal and it drafts the campaign. If an analytics startup typed "fill our first online user conference," it would get an invitation, a reminder, a week of posts and a page for registering, all with dates on one calendar.
 
-After that it works like a shared workspace. One person can swap in a newer screenshot while another corrects a speaker's job title, and each of them has their own login, so you can see who's doing what. A campaign only goes out once it's been approved, which takes care of the mystery edits that come with a shared password.
+After that it works like a shared workspace. One person can swap in a newer screenshot while another corrects a speaker's job title, and each of them has their own login, so you can see who's doing what. Everyone gets their own login on the paid plans, so nobody has to share a password.
 
 The pricing will feel familiar. You pay for the emails you send, contacts are free to store, and there's no $499 step in the way when a fourth person joins. It can also send receipts and other transactional email through its API.
 

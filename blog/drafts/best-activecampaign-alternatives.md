@@ -60,7 +60,7 @@ For comparison, ActiveCampaign costs $79 a month on Starter with one user, or $2
 
 [Claritia](/) is an AI marketing platform that covers email, social posts and forms. Where ActiveCampaign gives you a powerful builder to work in, Claritia starts from a request. You might type "Welcome everyone who fills in the demo form, and offer them a trial a week later," and its AI agent, Tia, drafts the workflow along with each email in it.
 
-Everything arrives as a draft, and nothing sends until someone approves it. That makes it easier to involve people who'd never open an automation builder. Someone in customer support can read the welcome email, notice that it describes an old version of the setup screen and fix it, because teammates are unlimited on every paid plan.
+Everything arrives as a draft that you can edit. That makes it easier to involve people who'd never open an automation builder. Someone in customer support can read the welcome email, notice that it describes an old version of the setup screen and fix it, because teammates are unlimited on every paid plan.
 
 Workflows can have branches and delays, and they start when somebody does something, such as filling in a form, joining a list or placing a Shopify order. The same account also handles [social posts](/platform/social) and landing pages, which you'd need separate tools for with MailerLite or Moosend if you want the social side too.
 

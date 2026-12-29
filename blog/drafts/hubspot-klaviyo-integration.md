@@ -115,7 +115,7 @@ When nearly everybody is in both, the question becomes how you make your money.
 
 **Keep HubSpot** if you sell by talking to people and your newsletter is simple. Starter is $20 a seat, with 1,000 marketing contacts and up to ten automated actions.
 
-**Keep HubSpot for sales and swap the marketing tool** if your reps need the CRM and one busy person does all the marketing. [Claritia](/integrations/hubspot) fits here. It brings your contacts in from HubSpot and keeps them current, and every new lead from a Claritia form goes to HubSpot. The marketing person types something like "a fall offer for resellers that haven't reordered since spring" and gets the email, a LinkedIn post and an order form as drafts. Nothing goes out until somebody approves it.
+**Keep HubSpot for sales and swap the marketing tool** if your reps need the CRM and one busy person does all the marketing. [Claritia](/integrations/hubspot) fits here. It brings your contacts in from HubSpot and keeps them current, and every new lead from a Claritia form goes to HubSpot. The marketing person types something like "a fall offer for resellers that haven't reordered since spring" and gets the email, a LinkedIn post and an order form as drafts.
 
 It works with Shopify as well. A new customer, an order or a checkout left unfinished for an hour can start an email. It can't react to somebody who only looked at a product, and it won't predict what they'll buy next. If a lot of your income comes from that sort of email, keep Klaviyo.
 

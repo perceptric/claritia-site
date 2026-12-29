@@ -233,7 +233,7 @@ If nothing moved at all, look at the next step before you blame the posts. Peopl
 
 ## Using Your Strategy in Claritia
 
-[Claritia](/platform/social) fits in after the page is written. You can put the page into its notes, so it knows who you're talking to, the three subjects and what you don't do. Then you ask for a week of posts, and it drafts them for Facebook, Instagram, LinkedIn or X in your tone, and puts them on a calendar. You cross out the ones that don't pass the test and approve the rest.
+[Claritia](/platform/social) fits in after the page is written. You can put the page into its notes, so it knows who you're talking to, the three subjects and what you don't do. Then you ask for a week of posts, and it drafts them for Facebook, Instagram, LinkedIn or X in your tone, and puts them on a calendar. You cross out the ones that don't pass the test.
 
 ![A month of posts for four networks on a calendar in Claritia](/assets/blog/ui/ui-social-calendar.webp)
 

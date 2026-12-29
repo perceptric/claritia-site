@@ -60,7 +60,7 @@ All prices come from the companies' own pricing pages, checked on December 22, 2
 
 [Claritia](/) is an AI marketing platform that plans and drafts campaigns across several channels. Hootsuite goes much deeper into social media. Claritia does less there, and covers more of the work around it.
 
-Say you're planning an online demo day. In Hootsuite, you'd schedule the posts, then someone would write an invitation in your email tool, and someone else would build a registration form in a third place. In Claritia, you describe the demo day once, and the AI agent drafts the posts, the emails and the form together. You edit what doesn't sound right and approve it, and nothing is published before that.
+Say you're planning an online demo day. In Hootsuite, you'd schedule the posts, then someone would write an invitation in your email tool, and someone else would build a registration form in a third place. In Claritia, you describe the demo day once, and the AI agent drafts the posts, the emails and the form together. You edit what doesn't sound right.
 
 You don't pay for people on the paid plans, so the colleague who helps on Sundays can simply have a login. The number of social accounts is what counts here. Growth includes five and Pro includes 15, so a team with eight accounts needs Pro.
 
@@ -75,7 +75,6 @@ If you only need social media, it's one of the more expensive options here for e
 **Where Claritia shines:**
 - **Campaigns stay consistent**: The email, the form and the posts come from the same plan, so a changed date doesn't have to be hunted down in three tools.
 - **Unlimited teammates on paid plans**: On Hootsuite Standard, a fourth person adds $1,188 a year. Here they add nothing.
-- **Approval is part of every plan**: Drafts wait for a yes, and you don't need an expensive tier to get that.
 
 **What could be improved:**
 - **No private messages or monitoring**: Teams that use social media for customer support will need something else.

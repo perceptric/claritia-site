@@ -72,7 +72,7 @@ Prices are from December 28, 2026, apart from OptinMonster's, read on December 2
 
 [Claritia](/platform/forms) is an AI marketing platform for email, social posts, campaigns and forms. Popups are one way to show a form. You describe what you want, something like "offer our free timesheet template, and ask for an email address and the team size," and Claritia writes the form. Then you choose whether it opens as a popup, slides in, or waits behind a corner button or a side tab.
 
-The popup is only the start of what it does. When someone asks for the template, a workflow can email them the link right away, and check in a week later. You approve those emails before the popup goes live. With the popup-only tools here, you'd connect a separate email service for that.
+The popup is only the start of what it does. When someone asks for the template, a workflow can email them the link right away, and check in a week later. With the popup-only tools here, you'd connect a separate email service for that.
 
 Forms can also be longer than most popups allow, with logic, calculations and file uploads included on every plan. A question can change depending on the previous answer, which keeps the first screen short.
 
@@ -85,7 +85,7 @@ Claritia suits a business that has been collecting addresses and never quite get
 If you just need a popup, $59 a month is too much, and Getsitecontrol will do the job for $19 or nothing. For detailed rules, compare OptiMonk and OptinMonster.
 
 **Where Claritia shines:**
-- **Follow-up is ready before the first sign-up**: You write and approve the emails when you make the popup, so nobody waits days for a reply.
+- **Follow-up is ready before the first sign-up**: You write the emails when you make the popup, so nobody waits days for a reply.
 - **A busy month doesn't use up your plan**: Since only sent forms count, a post that goes viral won't switch your popup off.
 - **It asks better questions**: Logic lets you show each person only the questions that apply to them.
 

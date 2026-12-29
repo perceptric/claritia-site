@@ -250,7 +250,7 @@ So give it your four lines and the thing that happened. That makes all the diffe
 
 *"Write to people who came to a summer webinar. Get them to book the live workshop on October 7, 10 a.m. Eastern, 24 places, $18, or $9 on a paid plan. Arun found a 41 MB photo of a stapler on a store's checkout page. Autumn's better because the holiday banners are new and there's time to fix them. Short, no hype."*
 
-You get two versions in your brand's voice with a subject line and a preview for each, and you can ask for changes in plain words. It doesn't send anything until you've approved it. Then do draft 4 yourself. Reading it aloud is still your job.
+You get two versions in your brand's voice with a subject line and a preview for each, and you can ask for changes in plain words. Then do draft 4 yourself. Reading it aloud is still your job.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to give it your four lines and see what comes back.
 

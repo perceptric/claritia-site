@@ -242,7 +242,7 @@ The first one made $192 more, so was it better? For that day, yes. But it went t
 
 ## Segments in Claritia
 
-In Claritia you [describe the group in plain words](/platform/email), for example "Stripe customers who haven't clicked in 90 days," and it writes the rules, shows them to you, and tells you how many people fit. New people join the group when they match. Then you can ask for an email for them, and it'll wait for your approval before anything's sent.
+In Claritia you [describe the group in plain words](/platform/email), for example "Stripe customers who haven't clicked in 90 days," and it writes the rules, shows them to you, and tells you how many people fit. New people join the group when they match. Then you can ask for an email for them.
 
 ![A group in Claritia of Stripe customers who haven't clicked in 90 days, with its two rules and 312 people who fit](/assets/blog/ui/ui-email-segment.webp)
 

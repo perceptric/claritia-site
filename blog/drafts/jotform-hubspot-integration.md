@@ -142,7 +142,7 @@ On his side, it's still Sunday night and nothing has happened since he pressed t
 
 You've got three ways to do it. You can write to each person yourself, which is the nicest and works up to about ten a month. You can use HubSpot, where Starter is $20 a seat and includes up to ten automated actions, and anything longer needs Professional, at $890 a month plus a one-time $3,000 for onboarding. Or you can use a form tool that sends the email too.
 
-[Claritia](/), an AI marketing platform with forms and email, is that third kind. Somebody sends the form, a contact appears in HubSpot with the answers on it, and an email you've already approved goes out the same evening:
+[Claritia](/), an AI marketing platform with forms and email, is that third kind. Somebody sends the form, a contact appears in HubSpot with the answers on it, and an email goes out the same evening:
 
 :::copy The Sunday night email
 **Subject:** Your demo, and one number to look up

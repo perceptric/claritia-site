@@ -316,7 +316,7 @@ After that they get your normal newsletter. If what you sell takes months to dec
 
 ## Doing This in Claritia
 
-In Claritia, you describe the form, and it [builds the form and the page around it](/platform/forms), with calculators and quizzes among the [templates](/templates). When somebody fills it in, it sends the email with your guide and carries on with the follow-ups. It writes the first draft of all of it, and nothing goes out until you've approved it. You can also ask it for the LinkedIn and X posts that tell people about the guide.
+In Claritia, you describe the form, and it [builds the form and the page around it](/platform/forms), with calculators and quizzes among the [templates](/templates). When somebody fills it in, it sends the email with your guide and carries on with the follow-ups. It writes the first draft of all of it. You can also ask it for the LinkedIn and X posts that tell people about the guide.
 
 ![A follow-up in Claritia that starts when someone fills in a form and sends a different email depending on their answer](/assets/blog/ui/ui-forms-follow-up.webp)
 

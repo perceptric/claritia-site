@@ -31,20 +31,19 @@ Most small teams end up using all three. The agent plans the workshop campaign, 
 
 - **Does it plan, or only write?** Ask for a campaign and see if you get dates and audiences along with the text.
 - **Does it know your customers?** The request above depends on knowing who's a paying customer. An agent that can't see your list can't separate those people from everyone else.
-- **Will it wait for you?** Look for a clear statement that you approve things first. If you can't find one, ask before you connect your accounts.
 - **What does the price count?** It could be people, contacts, emails, channels or credits. The cheapest tool today may not be the cheapest when your list doubles.
 
 ## The 7 best AI marketing agents in 2027
 
-| Agent | Best for | What you get from one request | Does it wait for approval? | Starts at |
-|---|---|---|---|---|
-| [Claritia](#1-claritia) | Whole campaigns | A plan with dates, emails, posts and a form | Yes | $59/month, or free |
-| [Brew](#2-brew) | Better-looking emails | A designed email or series | Not mentioned | $99/month |
-| [Jasper](#3-jasper) | A consistent brand voice | Copy and images | It doesn't publish | $69/month per seat |
-| [Simplified](#4-simplified) | Visual social posts | Posts, images and email copy | Yes | $19/month, billed yearly |
-| [Copy.ai](#5-copy-ai) | Research you repeat | A draft or a finished workflow | It only makes drafts | $29/month |
-| [Omnisend](#6-omnisend) | Online stores | Store emails, with who and when | Yes | $16/month, or free |
-| [Postiz](#7-postiz) | People who use an AI assistant daily | Scheduled posts | Not mentioned | $29/month |
+| Agent | Best for | What you get from one request | Starts at |
+|---|---|---|---|
+| [Claritia](#1-claritia) | Whole campaigns | A plan with dates, emails, posts and a form | $59/month, or free |
+| [Brew](#2-brew) | Better-looking emails | A designed email or series | $99/month |
+| [Jasper](#3-jasper) | A consistent brand voice | Copy and images | $69/month per seat |
+| [Simplified](#4-simplified) | Visual social posts | Posts, images and email copy | $19/month, billed yearly |
+| [Copy.ai](#5-copy-ai) | Research you repeat | A draft or a finished workflow | $29/month |
+| [Omnisend](#6-omnisend) | Online stores | Store emails, with who and when | $16/month, or free |
+| [Postiz](#7-postiz) | People who use an AI assistant daily | Scheduled posts | $29/month |
 
 We read the prices on December 22, 2026. Where the table says "not mentioned," the pages we read didn't answer the question.
 
@@ -54,7 +53,7 @@ We read the prices on December 22, 2026. Where the table says "not mentioned," t
 
 - **Best for:** small teams with a launch, a webinar or an event that needs more than one email
 - **Pricing:** $0 for 500 emails a month; Growth $59/month, Pro $199/month, Scale $499/month
-- **What stands out:** it plans who hears what, and when, before you approve anything
+- **What stands out:** it plans who hears what, and when, before it writes anything
 
 [Claritia](/platform/campaigns) is an AI marketing platform with an agent called Tia. From the workshop request, it would plan the whole campaign: a sign-up form, an email to paying customers, a second email to everyone else, and posts for LinkedIn, Instagram, X and Facebook. Each piece has a date and a first draft in your brand's colors and tone.
 
@@ -62,7 +61,7 @@ After that, it waits. For each email or post, you can see what will go out, when
 
 The form can take the $45 through Stripe on any paid plan, so people can book and pay in one step. Once people are booking, a workflow can send the video link to everyone who booked and a thank-you to everyone who came.
 
-What's left for you is a screenshot for the posts, any corrections and the final approval.
+What's left for you is a screenshot for the posts and any corrections.
 
 #### Claritia pros and cons
 

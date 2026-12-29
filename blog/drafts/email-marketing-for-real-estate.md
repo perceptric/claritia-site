@@ -312,7 +312,7 @@ It depends on what keeps going wrong. We read these prices on December 22, 2026.
 
 ![A Claritia workflow where one form answer leads to two different follow-ups](/assets/blog/ui/ui-forms-follow-up.webp)
 
-When you get a new listing, you write one line about it, and it drafts the email to "buyers who asked about Millbrook" and the posts for Instagram and Facebook. Then it waits until you've read them. Do read them, with the fair housing table next to you. You've been in the house and it hasn't.
+When you get a new listing, you write one line about it, and it drafts the email to "buyers who asked about Millbrook" and the posts for Instagram and Facebook. Do read them, with the fair housing table next to you. You've been in the house and it hasn't.
 
 Growth is $59 a month with 10,000 emails. If Ines has 900 people and each gets three emails a month, that's 2,700, so she won't come near the limit. Listing emails go out from her own domain on that plan, but the automatic ones after a form only do from Pro, at $199. There's no MLS connection, so she types in each listing herself. And it isn't a CRM.
 

@@ -70,7 +70,7 @@ If you recognize two of these, you may want two tools. A free project calendar n
 
 [Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts everything in it. The team behind a video editor could type "version 4 out June 11, get people to join the beta" and get a set of emails, social posts and a beta sign-up form, already placed on suitable dates.
 
-Those entries are the real thing, which is the main difference from a planning calendar. If the release moves by a week, you drag the email to its new date and it will be sent then. With CoSchedule you'd change the calendar and then change the date in your email tool too. Nothing is sent or posted until it's approved.
+Those entries are the real thing, which is the main difference from a planning calendar. If the release moves by a week, you drag the email to its new date and it will be sent then. With CoSchedule you'd change the calendar and then change the date in your email tool too.
 
 You can also add tasks for people between the emails and posts, such as recording the demo video. They're basic, though. For work with many steps, or a plan that covers a whole year of releases, you'd want a proper project tool like Asana.
 

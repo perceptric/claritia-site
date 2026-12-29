@@ -269,7 +269,7 @@ It depends on what else you do for your clients. These are monthly prices from e
 
 ![Claritia's saved notes about how a software company sounds and who it writes for](/assets/blog/ui/ui-ai-notes.webp)
 
-Each client gets their own workspace, with their own brand, people and sending domain, and you can invite the client in for nothing. Nothing goes out until an owner of the workspace has said yes.
+Each client gets their own workspace, with their own brand, people and sending domain, and you can invite the client in for nothing.
 
 Before you quote with it, know these four things. Each client needs their own plan, so three clients on Growth is $177 a month, or $141 paid yearly. There's no white label, so your client would see Claritia's name after logging in. Newsletters go out from the client's own domain on any plan, but the automatic emails after a form only do that from Pro, at $199. And there's no agency discount on the pricing page. If you'd be bringing several clients, write to hello@tryclaritia.com and ask.
 

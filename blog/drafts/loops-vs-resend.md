@@ -123,7 +123,7 @@ Loops and Resend both do email and nothing else in your marketing. When the dog-
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/solutions/saas) is our agentic marketing platform, and it's made for that person. You describe the launch, and it plans the pieces, writes them in your brand's voice and puts them on one calendar for you to approve. Your app can send its receipts through Claritia's API in the same design.
+[Claritia](/solutions/saas) is our agentic marketing platform, and it's made for that person. You describe the launch, and it plans the pieces, writes them in your brand's voice and puts them on one calendar. Your app can send its receipts through Claritia's API in the same design.
 
 ![A launch in Claritia with drafts for an email, posts and a webinar](/assets/blog/ui/ui-app-campaign.webp)
 
