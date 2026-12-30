@@ -387,6 +387,14 @@ def sitemap(posts: list):
     sm.write_text(text[:i].rstrip() + f"\n  <!-- blog:start -->\n{lines}\n  <!-- blog:end -->\n" + text[i:])
 
 
+def llms(posts: list):
+    """The articles at the end of llms.txt, so one that publishes on its day is listed without running tools/llms.py."""
+    f = ROOT / "llms.txt"
+    head = f.read_text().split("\n## Articles\n")[0].rstrip()
+    lines = [f"- [{p['title']}]({SITE}/blog/{p['slug']}): {p['description']}" for p in sorted(posts, key=lambda p: (p["title"].lower(), p["slug"]))]
+    f.write_text(head + "\n\n## Articles\n\n" + "\n".join(lines) + "\n")
+
+
 if __name__ == "__main__":
     POSTS.mkdir(parents=True, exist_ok=True)
     posts = sorted((read(f) for f in POSTS.glob("*.md")), key=lambda p: p["day"], reverse=True)
@@ -411,4 +419,5 @@ if __name__ == "__main__":
     for p in posts:
         (ROOT / "blog" / p["slug"] / "index.html").write_text(fresh_shots(post_page(p, [o for o in posts if o is not p])))
     sitemap(posts)
+    llms(posts)
     print(f"wrote blog/ with {len(posts)} post{'s' if len(posts) != 1 else ''}")
