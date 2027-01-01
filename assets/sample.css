@@ -269,11 +269,6 @@
 .sp-faq .sp-lead { max-width: 340px; }
 .sp-faq__list { border-top: 1px solid var(--line); }
 .sp-faq__i { border-bottom: 1px solid var(--line); }
-.sp-about__i { padding: 22px 0; border-bottom: 1px solid var(--line); }
-.sp-about__i h3 { font-size: 17px; font-weight: 500; letter-spacing: -.01em; }
-.sp-about__i p { max-width: 620px; margin-top: 6px; font-size: 15px; line-height: 24px; color: var(--body); }
-.sp-about__links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 20px; font-size: 15px; }
-.sp-about__links a { text-decoration: underline; text-underline-offset: 3px; }
 .sp-faq__q { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 64px; font-size: 17px; font-weight: 500; letter-spacing: -.01em; color: var(--ink); text-align: left; }
 .sp-faq__q .i { width: 18px; height: 18px; flex: none; color: var(--meta); transition: transform var(--enter) var(--ease-out); }
 .sp-faq__a { display: none; max-width: 620px; padding-bottom: 22px; font-size: 15px; line-height: 24px; color: var(--body); }

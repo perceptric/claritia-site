@@ -452,28 +452,9 @@ def faq() -> str:
 </section>"""
 
 
-def about() -> str:
-    """What Claritia is and how it uses Google, in plain words. Google's app review reads this page for both, so keep it
-    in step with the "Google user data" table in tools/legal.py."""
-    rows = [
-        ("Who it's for", "Marketing teams and small businesses that send emails, post on social media and collect leads with forms."),
-        ("What you do in it", "Build forms, write and send emails, plan social posts, set up follow-up workflows and see the results. Tia, our AI assistant, writes the drafts and your team edits them."),
-        ("How it uses Google", "You can sign in with Google. If you choose to, you can also send email from your Gmail address, save form answers to Google Sheets, Docs or Drive, import a Google Form, and see Google Ads results next to your leads. Claritia uses your Google data only for the features you turn on, and never to train AI."),
-        ("What Tia makes", "Words and page layouts for your marketing. Claritia doesn't make AI photos or videos of people, and sexual or intimate images are not allowed on it."),
-    ]
-    items = "".join(f'<div class="sp-about__i"><h3>{a}</h3><p>{b}</p></div>' for a, b in rows)
-    return f"""<section class="sp-sec sp-sec--bg" id="about" aria-labelledby="about-h">
-<div class="sp-frame sp-faq">
-<div><h2 class="sp-h2" id="about-h">What Claritia does</h2><p class="sp-lead">Claritia is a web app where a marketing team makes its forms, emails and social posts, sends them, and follows up with the leads that come in.</p><p class="sp-about__links"><a href="/privacy#google-user-data">How we handle Google data</a><a href="/terms">Terms</a></p></div>
-<div class="sp-faq__list">{items}</div>
-</div>
-</section>"""
-
-
 MAIN = f"""{ICONS}{app_ui.SYMBOLS}
 <div class="sp">
 {hero()}
-{about()}
 {diff()}
 {mcp()}
 {strip()}
