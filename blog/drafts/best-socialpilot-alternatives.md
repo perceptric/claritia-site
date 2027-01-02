@@ -36,7 +36,7 @@ The small team in this table has three people and five accounts: Instagram, Face
 | [Sendible](#6-sendible) | Agencies with a big staff | $99 with approvals | $299 |
 | [Vista Social](#7-vista-social) | Selling listening and reviews | $228 with X | $449 or more |
 
-We checked the pricing pages from December 22 to December 29, 2026. As you can see, a small team can save money with several of these, while an agency mostly can't.
+We checked the pricing pages from December 22 to December 29, 2026, and Claritia's on January 2, 2027. As you can see, a small team can save money with several of these, while an agency mostly can't.
 
 ## Alternatives for small teams
 
@@ -44,41 +44,64 @@ We checked the pricing pages from December 22 to December 29, 2026. As you can s
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that need to keep up with email as well as social media
-- **Pricing:** Growth $59/month with unlimited people; there's a Free plan for one
-- **What stands out:** one description of an event turns into posts, emails and a sign-up page
+- **Best for:** teams of three to ten with up to five accounts, who also send emails and run events
+- **Pricing:** Growth is $59/month however many people log in; Free plan for one
+- **What stands out:** a third login is free, where SocialPilot's next plan costs $40 more
 
-[Claritia](/) is an AI marketing platform that plans campaigns across social media, email and forms. SocialPilot helps you schedule posts you've already written. Claritia starts a step earlier, by drafting them from a goal, and it includes the other pieces that usually go with them.
+[Claritia](/) is an AI marketing platform that plans social posts, emails and forms as one campaign. SocialPilot schedules what you've prepared. Claritia adds the preparation: an AI agent called Tia drafts the pieces, and the team shares the tasks around them. As a pure social tool it does less. TikTok, YouTube and Pinterest aren't supported, private messages aren't collected, and posts can't be uploaded in bulk. Those three gaps decide whether the rest matters to you.
 
-Imagine an error-tracking tool planning a webinar for developers who are new to it. With SocialPilot you'd schedule the posts, and you'd still have to email people on a trial and build a page where they can sign up. With [a Claritia campaign](/platform/campaigns), you describe the webinar once and get drafts of all three. Your team can edit them on a shared calendar.
+#### How a team shares a campaign in Claritia
 
-A third person doesn't change the price, and neither does a tenth. Growth is $59 a month with unlimited teammates.
+1. **Start the campaign.** Describe a webinar for developers who are new to your error-tracking tool. Tia writes the goal, the dates, a brief and a list of pieces and tasks.
+2. **Divide the tasks.** Each one has an assignee, a due date and a priority, and can hold subtasks and comments. Tia can be an assignee too. Her finished tasks move to In review, with a note on what to check.
+3. **Write and edit.** She drafts the emails and the form, and also the posts if an account is connected. Anyone on the team can rewrite a draft by hand or ask her for a change.
+4. **Approve.** Everyday posts can be approved by any member. An important piece can have one named approver, and editing it afterward asks that person again.
+5. **Schedule and follow.** Every dated piece is on one calendar. The Results tab then counts sign-ups for each of them.
 
-For social media alone, though, SocialPilot does more. It posts to TikTok, YouTube and Pinterest, collects private messages, and lets you upload posts in bulk. Claritia does none of those.
+![Five launch tasks in Claritia, two done by Tia and three assigned to colleagues, with due dates from Monday to Thursday](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Key features
+
+- **Unlimited logins from Growth:** the designer who only adds pictures, the founder who only approves and the freelancer who writes can each have an account. There's no cheaper "viewer" seat to work out, because none of them costs anything.
+- **Views for different jobs:** the same [campaign](/platform/campaigns) can be seen as a table, board, timeline or calendar, and a view can be saved for the team.
+- **Post versions:** you write a text once and then adjust it for each of the four networks. The next free slot and suggested best times save deciding an hour for each.
+- **Sign-up forms and a page for them:** start from more than 1,000 form templates. From the form's Share tab, Tia can write a simple landing page with a headline, text, picture and the form.
+- **Reminders without extra work:** each new form gets a workflow with a confirmation email and a note to your team. You can add delays, branches and more emails to it.
+- **Comment inbox:** replies go out as the company, and Tia can suggest wording. Comments can't be assigned to a colleague.
+
+![A workshop landing page in Claritia, written from one sentence, with a product picture, a headline and a field to save a seat](/assets/blog/ui/ui-forms-landing-page.webp)
+
+#### Who benefits most
+
+- **The third person** who pushed you over SocialPilot's limit, whatever their role is.
+- **A product marketer running webinars** has the invitation, the form, the reminders and the posts in one plan, with the same date in all of them.
+- **A small team without a project tool** can use the campaign's tasks and docs in place of a separate board.
 
 #### Claritia pros and cons
 
-This is a good swap if you pay for SocialPilot and an email tool, and the emails keep getting postponed. You'd have one bill and one calendar.
+The swap works when email is the thing that keeps slipping. You'd pay $59 where SocialPilot's three-person price is $80, and the email tool and the form builder are included.
 
-It's the wrong one if TikTok is important to you or if customers mainly contact you by private message. SocialPilot already covers both, so you'd be giving something up.
+Social Champ is the better answer if you only want SocialPilot for less, at $45 for the example team with TikTok included. If customers write to you privately, stay with SocialPilot or look at Zoho Social.
 
 **Where Claritia shines:**
-- **No charge per person**: You can give a freelancer a login without doubling your bill, which is the exact problem with SocialPilot's Business plan.
-- **Sign-ups are connected to the campaign**: You can see which post or email brought people in, so you know what to repeat for the next event.
-- **Changes are easy to make**: You can edit the drafts by hand or ask Tia, the AI agent, to redo part of the plan.
+- **Growing the team doesn't change the plan**: You can hire a fourth and a fifth person and still pay for Growth.
+- **Work and content sit together**: The task "write the reminder" and the reminder are in the same campaign, so no status has to be updated twice.
+- **It shows which piece worked**: Sign-ups are listed for each post and email, which helps when you plan the next webinar.
 
 **What could be improved:**
-- **It covers four networks**: You can use LinkedIn, Instagram, X and Facebook. Anything else has to be posted by hand.
-- **No private messages**: The inbox is for comments only.
-- **Expensive for agencies**: Every client needs a plan, so eight clients would come to $472 a month.
+- **Four networks**: Our example team would have to post to TikTok by hand.
+- **Ten accounts cost a lot**: SocialPilot connects ten for $40. Here the sixth already needs Pro, at $199.
+- **No bulk upload or private messages**: Both are part of SocialPilot today, so check how often you use them.
+- **Expensive for agencies**: Every client needs a plan of its own, and eight of them come to $472 a month.
 
 #### Claritia pricing
 
-Most small teams would be choosing between [the first two paid plans](/pricing):
+Most small teams would choose between [the first two paid plans](/pricing):
 
-- **Growth**: $59/month, or $47/month if you pay for the year. It includes 5 accounts and 10,000 emails.
-- **Pro**: $199/month, or $159/month if you pay for the year. It includes 15 accounts and 50,000 emails.
-- **Free**: $0 for one person, with 1 account and 500 emails a month.
+- **Growth**: $59/month, or $47 a month if you pay for the year. 5 accounts, 10,000 emails and 2,500 form submissions.
+- **Pro**: $199/month, or $159 a month if you pay for the year. 15 accounts, 50,000 emails and 10,000 form submissions.
+- **Scale**: $499/month, or $399 a month if you pay for the year. 50 accounts and 200,000 emails.
+- **Free**: $0 for one person, with 1 account, 500 emails and 100 form submissions.
 
 ### 2. Social Champ
 

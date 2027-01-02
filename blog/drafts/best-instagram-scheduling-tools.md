@@ -59,46 +59,72 @@ The price column is for one person with an Instagram account and a Facebook page
 | [Buffer](#7-buffer) | Starting for free | Yes | No | Free, or $12 with first comments |
 | [Publer](#8-publer) | Every format at a low price | Yes | Not listed | Free, or from $5 |
 
-Seven of the eight support Reels and Stories. We didn't find either listed for Claritia. We read the prices on December 22, 2026, checked the Instagram details again on December 26, and read Claritia's prices on December 29.
+Seven of the eight support Reels and Stories. Claritia has neither. We read the prices on December 22, 2026, checked the Instagram details again on December 26, and checked Claritia on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that use Instagram to fill webinars, events or a waiting list
-- **Pricing:** Free plan; Growth $59/month; Pro $199/month; 14-day free trial
-- **What stands out:** it drafts the caption, the email and the sign-up form at the same time
+- **Best for:** tech companies that post pictures on Instagram to fill webinars, events or a waiting list
+- **Pricing:** Free plan with 1 social account; Growth $59/month; Pro $199/month; 14-day trial of Pro
+- **What stands out:** it ties an Instagram post to the sign-ups it brought in, and to the email and form in the same campaign
 
-[Claritia](/) is an AI marketing platform that plans a campaign across social posts, email and forms. It isn't an Instagram specialist, and several tools below do more on Instagram for less money. It's here because a post often needs something behind it.
+[Claritia](/) is an AI marketing platform with a scheduler for Instagram, LinkedIn, X and Facebook. Start with what it can't do on Instagram: there's no video upload, so no Reels, and no option for Stories. It has no grid preview, and its inbox doesn't take DMs. If you need any of those, go to Pallyy, Later or Planoly below. Claritia suits accounts that post pictures with a clear purpose, such as a launch or a beta.
 
-Suppose a language learning app is running a live conversation evening with 12 places. Some followers will see the post and mean to sign up, and many regular users won't see it at all. In Claritia, you'd type "fill 12 places at our Spanish conversation evening," and it writes the Instagram caption, versions for your other networks, an email to current users and a sign-up form. You edit each piece, and later you can see which one brought in the sign-ups.
+![Claritia's social calendar in January with an Instagram post, LinkedIn and X posts, and the AI agent reporting that it wrote three of them](/assets/blog/ui/ui-app-social.webp)
 
-The gaps on Instagram are important, though. Reels and Stories aren't listed, and there's no grid preview. [The inbox](/platform/social) collects comments but not DMs. For day-to-day Instagram posting, Pallyy does more for less than half the price.
+#### How Instagram scheduling works in Claritia
+
+1. **Connect the account.** Claritia also reads your website once and saves your logo, colors, fonts, three photos and a description of your tone. Captions start from that tone.
+2. **Tell Tia what the post is for.** Tia is the AI agent. You might write "the offline mode of our language app is in beta, ask people to join the waiting list". She drafts the caption, and a separate version for each other account you picked.
+3. **Add the picture.** You upload it, up to 5 MB, or take it from your library. Tia doesn't make images. If you forget it, Claritia tells you that Instagram needs one before you can schedule.
+4. **Choose the time.** "Next available slot" keeps your usual rhythm, "Best times" suggests one, and you can always set your own.
+5. **Approve and publish.** The post waits on the calendar as Scheduled. If something goes wrong, it moves to Failed with the reason.
+
+#### Key features
+
+- **Filters on the calendar:** you can show only the Instagram account, one campaign, one status or one author. A month of mixed posts then becomes a plan for Instagram alone.
+- **Undo after a drag:** if you drop a post on the wrong day, one click puts it back. This matters more than it sounds when a launch moves and you shift six posts.
+- **Comments in an inbox:** [the inbox](/platform/social) has two lists, Needs reply and Done. You can answer as your account, like the comment, or let Tia suggest a reply that you edit first.
+- **Results with a comparison:** you see reach, engagements and engagement rate for 7, 30 or 90 days, next to the same number of days before. There's also a table that puts Instagram beside your other accounts.
+- **Sign-ups per post:** when a follower fills in your Claritia form from a campaign's tracked link, the campaign's results credit the post. An Instagram post with few likes and 20 sign-ups stops looking like a failure.
+- **A launch in one place:** a campaign can hold the Instagram posts, the emails and the form, all from the same brief. Followers who miss the post may still open the email.
+
+![Claritia's social analytics with totals for reach, engagements and sign-ups, above the top posts from LinkedIn, Instagram and Facebook](/assets/blog/ui/ui-social-analytics.webp)
+
+#### Who benefits most
+
+- **Product marketers** who announce features with a screenshot can write the caption, the LinkedIn version and the launch email together.
+- **Founders without a social media manager** get captions for next week's free slots through "Fill with Tia", and only have to add pictures and edit.
+- **Small teams** can have any number of people write and approve on a paid plan. Pallyy and Later charge more once a second or third person joins.
 
 #### Claritia pros and cons
 
-Claritia is a good fit if your posts usually have a goal, such as trials or sign-ups, and you have an email list that could help reach it. People who miss the post may still open the email.
+Claritia is a good fit if your posts usually have a goal, such as trials or sign-ups, and you have an email list that could help reach it.
 
-If Instagram is where you find nearly all your customers, or if you post mostly Reels, this isn't the right tool. Choose Pallyy or Later.
+If Instagram is where you find nearly all your customers, or if you post mostly Reels, this isn't the right tool. Pallyy does far more on Instagram for less than half the price.
 
 **Where Claritia shines:**
-- **Each post has a next step**: People who are interested can sign up on a form that was made for that event.
-- **You can see what filled the places**: Sign-ups are tied back to the post or email they came from.
-- **Your brand's style carries over**: It learns your colors, fonts and tone from your website, so captions and emails sound like the same business.
+- **Results beyond likes**: A campaign counts the sign-ups each post brought, which tells you what to post again.
+- **Mistakes are caught early**: A missing picture or a caption that's too long shows up while you write, not at publishing time.
+- **Captions sound like your company**: The tone, the words to use and the words to avoid come from your brand settings, which you can edit.
 
 **What could be improved:**
-- **No Reels or Stories listed**: For many Instagram accounts, that's most of what they post.
+- **No Reels or Stories**: For many Instagram accounts, that's most of what they post.
+- **Few Instagram extras**: First comments, tagging, alt text and hashtag tools are all missing. HeyOrca has the fullest set here.
 - **DMs stay in Instagram**: You'll have to keep the app open if customers ask for help by message.
-- **Expensive for Instagram alone**: Using Instagram and one other network already means the $59 plan.
+- **No phone app**: If your photos are on your phone, you'll need to get them to a browser first.
 
 #### Claritia pricing
 
-The trial gives you 14 days of Pro and doesn't need a card. After that, [plans](/pricing) are:
+Instagram and one more network already need Growth. The [plans](/pricing) are the same for every feature described above, and only the amounts change:
 
-- **Free**: $0 with 1 social account and 500 emails a month.
-- **Growth**: $59/month, or $47 when billed yearly. 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 when billed yearly. 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 when billed yearly. 50 social accounts and 200,000 emails.
+- **Free**: $0 with 1 social account, 1 person and 100 AI credits a month.
+- **Growth**: $59/month, or $47 when billed yearly. 5 social accounts, 10,000 emails and 2,000 AI credits.
+- **Pro**: $199/month, or $159 when billed yearly. 15 social accounts, 50,000 emails and 7,500 AI credits.
+- **Scale**: $499/month, or $399 when billed yearly. 50 social accounts, 200,000 emails and 20,000 AI credits.
+
+The trial gives you 3 social accounts for 14 days and doesn't ask for a card.
 
 ### 2. Pallyy
 
@@ -406,7 +432,7 @@ Yes. Meta Business Suite is free, and Buffer, Publer, Metricool, HeyOrca and Pal
 
 ### Can you schedule Reels and Stories?
 
-You can in seven of the eight tools here, though not in Claritia, which doesn't list them. Songs from Instagram's library and stickers often turn a scheduled post into a reminder.
+You can in seven of the eight tools here, though not in Claritia, which has no video upload or Story option. Songs from Instagram's library and stickers often turn a scheduled post into a reminder.
 
 ### Do you need a business account to schedule Instagram posts?
 

@@ -169,7 +169,7 @@ Copy your three or four numbers into a sheet on the same day each month. The net
 
 [Claritia](/platform/social) is most useful for the first question. When people sign up through a Claritia form, it can show you which post they came from. So you see "84 sign-ups" next to a post, as well as its reach and engagement. It covers Instagram, Facebook, LinkedIn and X.
 
-![Top posts in Claritia, listed by how many people signed up because of each one](/assets/blog/ui/ui-social-analytics.webp)
+![Claritia's social analytics, with sign-ups from social by day and the top posts by engagements](/assets/blog/ui/ui-social-analytics.webp)
 
 There are things it can't do. It doesn't read your Google Analytics, so a sale on your website won't show up unless it went through a form. It doesn't cover TikTok or YouTube, and it won't track your competitors. If you need deep reports on every network, a proper analytics tool is the better choice. If you want your posts, forms and emails in one place, with a clear answer to "did that bring anyone in?", have a look. It's [$59 a month](/pricing) after the trial, or free with one social account.
 

@@ -4,7 +4,7 @@ description: Google Forms is free and suits teams. Jotform takes payments and si
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Choose Google Forms when the people answering are your own team, class or members, because it is free and several people can edit a form together. Choose Jotform when customers need to pay, sign or send you a file, because Google Forms has no payment or signature field and its uploads require a Google account.
@@ -36,7 +36,7 @@ These differences settle the choice for most people:
 | Users | Share with collaborators | 1 user until Enterprise |
 | Where answers go | Google Sheets | Your Jotform account, plus its integrations |
 
-We read these prices on December 22, 2026, and Claritia's on December 29. The Workspace price needs a one-year commitment. The number of signed documents was read in November 2026.
+We read these prices on December 22, 2026, and Claritia's on January 2, 2027. The Workspace price needs a one-year commitment. The number of signed documents was read in November 2026.
 
 ## What is Google Forms?
 
@@ -298,11 +298,16 @@ Jotform's free plan covers the kit requests until deposits pass 10 a month, with
 
 ## Claritia as an alternative to Google Forms and Jotform
 
-[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns in one workspace. It fits forms that start a conversation with a possible customer, because an answer can trigger a series of follow-up emails.
-
-You describe a form in one sentence or start from one of 1,000 templates. Claritia drafts the follow-up emails in your brand's voice. The [Claritia Forms](/products/forms) page shows everything the forms can do.
+[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns in one workspace. It fits forms that start a conversation with a possible customer. Google Forms stores the answer in a sheet, Jotform turns it into documents and tasks, and Claritia turns it into a contact who gets a series of emails.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
+
+### How a lead form works in Claritia
+
+1. **Create or import it.** You describe the form in one sentence, start from one of more than 1,000 templates, or paste a Google Form's edit link. Tia, the AI agent, can also rebuild a form from a PDF or a screenshot, which helps with a Jotform you want to move.
+2. **Shape it.** You set show-if rules, page skips and calculations, and check them with **Test logic**. The form already has your website's colors and fonts.
+3. **Share it.** You use a link, a QR code, a popup or an embed on your site.
+4. **Let the workflow reply.** The person gets a confirmation and your team gets a notice. You add waits, branches and more emails to the same workflow.
 
 A customer who asks the startup for a price on Sunday night could get this email while the office is closed:
 
@@ -315,20 +320,44 @@ button: Request a test kit
 pop: mail | Sent after the form | Written in your brand's voice
 :::
 
-What you gain depends on what you use now:
+### What you gain over each tool
 
-- **From Google Forms:** Paste a form's edit link to [import it](/integrations/google-forms), on any plan. The original stays unchanged.
-- **From Jotform:** Every plan includes unlimited forms, and every paid plan has unlimited teammates.
-- **From either one:** Conditional logic, calculations and hidden fields for UTM tags, which record the campaign someone came from, are on every plan. CRM connections, Stripe payments and e-signatures start on Growth, and Salesforce is on Scale.
+- **Compared with Google Forms:** you can show one question because of another, work out a price and give the form your own look. From Growth, it can take a signature too. You can [import a Google Form](/integrations/google-forms) on any plan, and the original stays unchanged.
+- **Compared with Jotform:** every plan includes unlimited forms, and every paid plan has unlimited teammates. From Growth, payments go through your own Stripe, PayPal or Square account.
+- **Compared with both:** UTM tags and ad click IDs are kept for a person's first and latest visit, so you can see which campaign brought them. A workflow can then wait up to 90 days for a click before it decides what to send.
 
-The 14-day free trial includes 250 submissions, and the Free plan after it has 100 a month. Growth costs $59 a month ($47 billed yearly), with 2,500 submissions a month and your own wording in the follow-up emails. Our [pricing](/pricing) page compares the plans.
+A form can also do the pricing. This one charges by person, adds onboarding when it's asked for, and takes 20% today:
+
+![A Claritia quote for a 40-person team plan with optional onboarding, a $2,560 total and a $512 deposit](/assets/blog/ui/ui-forms-plan-quote.webp)
+
+Answers can go on to Slack, Google Sheets, Excel, Airtable, Trello and others on every plan. HubSpot, Pipedrive and other CRMs start on Growth, and Salesforce is on Scale. The [Claritia Forms](/products/forms) page shows everything the forms can do.
+
+### Who should consider it
+
+- **Founders and sales leads** whose form asks "How can we help?" and who can't answer within the hour.
+- **Marketers** who send newsletters to the same people who fill in the forms, and want one contact list for both.
+- **Small teams that share the work**, because Google Forms' sheet or Jotform's single login gets awkward with five people.
+
+### What Claritia costs
+
+| Plan | Price a month | Submissions | Emails |
+|---|---|---|---|
+| Free | $0 | 100 | 500 |
+| Growth | $59, or $47 billed yearly | 2,500 | 10,000 |
+| Pro | $199, or $159 billed yearly | 10,000 | 50,000 |
+| Scale | $499, or $399 billed yearly | Unlimited | 200,000 |
+
+The 14-day free trial includes 250 submissions, along with payments and signatures. The [pricing](/pricing) page compares the plans in full.
+
+### Where Claritia falls short
 
 Look elsewhere if you need:
 
-- **Graded quizzes:** Google Forms has them, and Claritia doesn't.
-- **A bigger free plan:** Claritia's is for one person and stops at 100 submissions a month.
-- **Many small apps:** Its app marketplace and community are smaller, with no Zapier or Make apps listed yet.
-- **Meeting booking:** It isn't built in, so you would add a scheduling tool.
+- **Classroom quizzes:** Claritia has a quiz question, but Google Forms is the one made for grading a class.
+- **Signed contracts:** signatures are drawn and saved with the answer, without a certificate. Jotform is stronger for documents.
+- **Recurring payments:** a Claritia form takes one-time payments only.
+- **A bigger free plan:** Claritia's is for one person and stops at 100 submissions a month. Google Forms has no such limit.
+- **Zapier or Make:** neither has a Claritia app yet, so an unusual tool needs a webhook.
 
 :::banner drawing
 title: Start from a finished pilot form
@@ -354,7 +383,7 @@ The Starter plan is free. It gives you one user, 5 forms and 100 submissions a m
 
 ### Can Google Forms take payments?
 
-No, Google Forms has no payment question. Jotform has payment fields on every plan, and Claritia adds Stripe payments from Growth.
+No, Google Forms has no payment question. Jotform has payment fields on every plan, and Claritia adds payments through Stripe, PayPal or Square from Growth.
 
 ### Can I move my Google Forms to another tool?
 

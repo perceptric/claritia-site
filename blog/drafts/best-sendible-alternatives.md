@@ -50,45 +50,71 @@ These totals are for an agency with four people, billed monthly. Every client ha
 | Vista Social | $449 | $449 | $449 | $449 |
 | Claritia | $177 | $295 | $472 | $708 |
 
-Two tools charge separately for X, and that isn't in the totals. Metricool adds $10 a month for each X account, and Vista Social adds $29. We read all prices between December 22 and December 29, 2026.
+Two tools charge separately for X, and that isn't in the totals. Metricool adds $10 a month for each X account, and Vista Social adds $29. We read all prices between December 22 and December 29, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** agencies that run email as well as social media for their clients
-- **Pricing:** Growth $59/month per client, or $47 billed yearly
-- **What stands out:** a client's posts, emails and forms are made in one place
+- **Best for:** agencies with a few clients who want email and lead forms as well as posts
+- **Pricing:** $59/month for each client on Growth, or $47 billed yearly
+- **What stands out:** each client's brand, contact list, posts and emails live in one workspace
 
-[Claritia](/solutions/agencies) is an AI marketing platform for running full campaigns, where social posts are only one part. You give it a goal for a client, such as filling 30 seats at a payroll app's product workshop in May, and it drafts the posts, the emails and the sign-up form. It learns each client's colors, fonts and tone from their website.
+[Claritia](/solutions/agencies) is an AI marketing platform that an agency can use to run a client's social media, email and forms together. Sendible is built to publish for many clients from one account. Claritia is built to run campaigns for one company at a time, so every client needs a workspace and a plan. The cost rises by $59 with each new client and never gets cheaper per head. It's worth reading on if some of your clients also pay you, or would like to, for email.
 
-That's useful if you sell more than social media. With Sendible you'd plan the posts there, then log in to the client's email tool, and then find or rebuild the form. In Claritia, all three are planned together. When someone fills in the form, an automated email can go out, and someone from a company of 500 can get a different message from someone at a company of five.
+#### How running a client works in Claritia
 
-The price works differently from everything else here. Each client needs a separate workspace with a plan of its own, so your bill goes up by $59 every time. That can be fair if it replaces the email tool the client already pays for. For a client who only wants three posts a week, it's far too much.
+1. **Import the client's brand.** Claritia reads their home page and one more page. It saves the logo, colors, fonts, button style, three photos and a voice summary, and uses them in every draft. You check the facts it found about their offer and audience before Tia, the AI agent, can use them.
+2. **Bring in their contacts.** A CSV file can hold up to a million rows. Contacts, status and tags can also come across from Mailchimp, Kit or beehiiv, and people who unsubscribed there stay blocked.
+3. **Describe the goal.** "Fill 30 seats at a payroll app's product workshop in May" gives Tia enough to plan dates, tasks, posts, emails and the form.
+4. **Have the client approve.** They join with their own login and can be the named approver on any piece. It stays unscheduled before they've agreed.
+5. **Show what it brought in.** Results lists sign-ups by source and by piece, and the form's answers can be exported as a CSV file.
+
+![A client campaign planned over five days in Claritia, with a workshop sign-up form, three emails and five social posts](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+#### Key features
+
+- **Workflows you can charge a retainer for:** a form submission, a new signup or a Stripe payment can start a series of emails. Branches use up to 10 conditions, so a company of 500 gets a different message from a company of five.
+- **Ready-made starting points:** 28 workflows hold 100 written emails between them, including Trial to paid and Webinar sign-up to meeting. You adapt them to the client, which is faster than writing a series from a blank page.
+- **Lead forms with logic:** 77 field types, more than 1,000 templates, and questions that appear depending on an earlier answer. The form can be embedded in the client's own site or opened as a popup.
+- **Leads sent to the client's CRM:** from Growth, each answer can go to HubSpot, Pipedrive, Zoho CRM and others. It's a one-way transfer, so changes there don't come back.
+- **Posting for four networks:** LinkedIn, Instagram, X and Facebook, with a version for each, suggested times and a comment inbox. Fill with Tia drafts posts for the client's free slots next week.
+- **Notes about the client:** up to 60 goals, lessons and facts are kept in the workspace. A new account manager gets the same background as the last one.
+
+![A workflow in Claritia for a new customer, with a welcome email, a two-day delay and two follow-up emails](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Who benefits most
+
+- **Agency owners** can add email to a contract with a clear cost for each client. Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) covers how to package and price it.
+- **Account managers** have one place to look when a client asks where the May campaign stands.
+- **Designers and copywriters** can be added to any client's workspace, since paid plans don't charge for people.
 
 #### Claritia pros and cons
 
-Consider Claritia for the clients who keep asking whether you could do their newsletter too. Our guide to [email marketing for agencies](/blog/email-marketing-for-agencies) covers how to package and price that service.
+Claritia pays off client by client. If it replaces an email tool and a form builder that cost a client $59 or more together, the move is simple to justify.
 
-For clients who only need social media, use something else. Metricool looks after 15 of them for only $8 more than Claritia charges for one.
+For clients who only need posts, choose Metricool, which covers 15 brands for $67, or SocialPilot, which holds 20 accounts for $80. Vista Social is the one for clients who pay you to answer reviews.
 
 **Where Claritia shines:**
-- **You can sell more to the same client**: Each client gets 10,000 emails a month, forms and automated follow-ups, so you can add email to a contract without adding another tool.
-- **Your team is included**: Paid plans have no limit on teammates, so a designer or a copywriter can join any client.
+- **More services for the same client**: 10,000 emails a month, forms and automatic follow-ups are included in each Growth plan.
+- **Clients stay apart**: Contacts, brand notes and campaigns belong to one workspace, so one client's list can't be picked for another client's email.
+- **No limit on your team**: Sendible has the same advantage, so you wouldn't lose it by moving.
 
 **What could be improved:**
-- **The most expensive option with many clients**: At 12 clients you'd pay $708 a month, more than double Sendible's $299.
-- **No reports with your logo**: If a branded monthly report is part of your service, you'd have to build it yourself.
-- **Missing networks**: It doesn't post to TikTok, YouTube, Pinterest or Google profiles, and there's no inbox for private messages.
+- **It gets expensive fast**: Twelve clients come to $708 a month, more than double Sendible's $299.
+- **No client reports to send**: Social analytics can't be exported, and there's no report with your agency's logo on it.
+- **Missing networks**: TikTok, YouTube, Pinterest and Google profiles aren't covered, and the inbox leaves out private messages.
+- **Only two roles**: People are owners or members. A client can't be limited to approving posts.
 
 #### Claritia pricing
 
-There's no agency discount on [the pricing page](/pricing), though you can ask at hello@tryclaritia.com. For each client you'd choose one of these:
+[The pricing page](/pricing) lists no agency discount, though you can ask at hello@tryclaritia.com. For each client you'd choose one of these:
 
-- **Growth**: $59/month ($47 billed yearly). This covers 5 social accounts and 10,000 emails, which is enough for most small clients.
-- **Pro**: $199/month ($159 billed yearly). This covers 15 social accounts and 50,000 emails, for a client with a large list.
+- **Growth**: $59/month ($47 billed yearly). 5 social accounts, 10,000 emails and 2,500 form answers a month.
+- **Pro**: $199/month ($159 billed yearly). 15 social accounts, 50,000 emails and 10,000 form answers a month.
+- **Scale**: $499/month ($399 billed yearly). 50 social accounts, 200,000 emails and a client's own domain for forms.
 
-A Free plan with one social account and 500 emails is available for trying it on your own agency first.
+A Free plan with one person, one social account and 500 emails is enough to look around with your own agency's brand.
 
 ### 2. SocialPilot
 

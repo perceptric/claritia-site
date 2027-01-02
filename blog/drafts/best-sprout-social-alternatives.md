@@ -53,50 +53,75 @@ The prices below are for three people and eight accounts with yearly billing. So
 | [Metricool](#7-metricool) | Reports on posts and ads | Yes | Not listed | $53, plus $10 per X account |
 | [Buffer](#8-buffer) | Scheduling and nothing more | Not mentioned | No | $80 |
 
-We took the prices and features from each company's website on December 22, 2026. Claritia's were checked on December 29.
+We took the prices and features from each company's website on December 22, 2026. Claritia's were checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that post to get demo requests, registrations or trials
-- **Pricing:** Free plan; Growth from $47/month and Pro from $159/month on yearly billing; 14-day free trial
-- **What stands out:** you can see which post or email each sign-up came from
+- **Best for:** small teams that are asked how many demos or registrations social media brings in
+- **Pricing:** $159/month on yearly billing for 15 accounts and any number of people; $47 for 5 accounts
+- **What stands out:** each form sign-up is matched to the post or email it came from
 
-Claritia is an AI marketing platform that combines [social media](/platform/social) with email, forms and landing pages. You give it a goal, such as filling a product webinar, and it drafts the posts, the invitation, a reminder and the sign-up form. Everything appears on one calendar.
+Claritia is an AI marketing platform that combines [social media](/platform/social) with email and forms. It's an alternative to the publishing and reporting half of Sprout Social, for companies whose posts are meant to lead to a registration, trial or demo request. It doesn't cover the customer care half. Private messages, reviews, listening and sentiment are all missing, so a team that works from Sprout's inbox should go to Vista Social or Agorapulse.
 
-Because the form belongs to the same campaign as the posts, the results are connected too. Sprout can tell you that a post reached 9,000 people, but the registrations are usually counted in another tool. In Claritia, you can see how many sign-ups came from the Instagram post and how many from the email, which makes it easier to decide what to repeat.
+![Claritia's Results tab for a report launch at 186 of 250 sign-ups, split between LinkedIn, email, Google and X, with Tia's summary beside it](/assets/blog/ui/ui-app-results.webp)
 
-It's also much cheaper for a team. Paid plans include unlimited people, so the colleague who only looks at the results doesn't cost anything.
+#### How sign-ups are traced to a post in Claritia
 
-You would lose most of Sprout's customer care features. Claritia's inbox collects comments, and it doesn't handle private messages, reviews, listening or sentiment. A team that spends its days answering customers would be much better off with Vista Social or Agorapulse.
+1. **Set the target.** You write what you want, such as "250 sign-ups for our security webinar." Tia, the AI agent, plans the dates and the pieces, and the target appears at the top of the campaign with a progress meter.
+2. **Publish with a link tag.** Each campaign has its own tag. A visitor who follows a tagged link from LinkedIn arrives with the source attached.
+3. **Collect the answers on a Claritia form.** The form stores the campaign, the source, UTM tags and ad click IDs for the first and the latest visit. A hidden field can also save the page or the referrer.
+4. **Read the breakdown.** Results lists the sign-ups by source and by piece. You can ask Tia for a summary, which saves writing one for the weekly meeting.
+
+The method has a clear boundary. It counts people who fill in a Claritia form, so purchases or sign-ups completed elsewhere don't appear.
+
+#### Key features
+
+- **A separate page for reach:** Social analytics covers 7, 30 or 90 days with reach, engagements, engagement rate, top posts and a table of accounts. Each figure is set against the period before, and sign-ups from social are on the same page.
+- **Planning and approval:** the calendar has month, week and list views, and posts can be filtered by account, status, campaign and author. Any member can approve drafts. In a campaign, a piece can have one named approver.
+- **Publishing:** one post can have a version for LinkedIn, Instagram, X and Facebook. You can use suggested best times, and threads are supported.
+- **Email from the same brief:** the invitation and the reminder are drafted with the posts. Intelligent Send chooses an hour for each person from 180 days of their opens and clicks.
+- **Follow-up after the form:** a workflow can wait, branch on up to 10 conditions, and post a message in Slack when a large company registers.
+- **Answers in your CRM:** on paid plans, form answers can go to HubSpot, Pipedrive and others. Salesforce syncs both ways on Scale.
+- **Comment replies:** a Needs reply list collects comments, and Tia suggests answers. Conversations can't be assigned.
+
+![Social analytics in Claritia showing 212 sign-ups from social in 30 days, with a LinkedIn post at the top of the list](/assets/blog/ui/ui-social-analytics.webp)
+
+#### Who benefits most
+
+- **A head of marketing** can answer the finance question about social media with a number of registrations for each campaign.
+- **The person who makes the posts** learns which ones led to something, so the next plan is based on more than likes.
+- **Sales** gets each request with its source, and can see whether someone came from the webinar post or the newsletter.
+- **The colleague who looks once a month** has a login that adds nothing to the bill.
 
 #### Claritia pros and cons
 
-If you mainly use Sprout to publish, and your real aim is to get people to register or buy, Claritia gives you more of what you need. It can also take over from your email tool, so compare the total cost of both.
+Claritia fits teams that bought Sprout for publishing and reports, and that run an email tool next to it. Compare $159 a month with both bills together.
 
-If anyone on your team works from Sprout's inbox every day, don't choose it. The missing private messages alone would cause problems.
+Leave it out if anyone answers customers on social media for a living. Zoho Social has private messages for $40, and Vista Social comes closest to all of Sprout at $160.
 
 **Where Claritia shines:**
-- **Results beyond reach**: You see sign-ups next to engagement, so it's clear whether a popular post actually helped.
-- **The newsletter is included**: Pro covers 50,000 emails a month, along with automatic follow-ups after someone fills in a form.
-- **No seats to manage**: You can give access to a manager, an intern and a freelancer without asking for more budget.
+- **It reports the result you're asked about**: You can see registrations for each post as well as its reach.
+- **No seats**: Three people on Sprout Professional cost $897 a month. On Claritia the same three, or thirty, cost the same.
+- **Email is measured next to social**: Pro includes 50,000 emails a month, and both channels count toward one target.
 
 **What could be improved:**
-- **It isn't a support tool**: Private messages and Google reviews stay in their own apps.
-- **No listening**: You won't see it when someone mentions your brand without tagging you.
-- **Only four networks**: LinkedIn, Instagram, X and Facebook are supported. If some of your accounts are on TikTok or YouTube, you'd need to post there separately.
+- **No customer care tools**: Private messages, Google reviews and message assignment aren't available.
+- **No listening or sentiment**: A mention of your brand without a tag won't show up anywhere.
+- **Lighter reports**: There's no follower growth, competitor data or export for the social report.
+- **Four networks**: Accounts on TikTok or YouTube would need a second tool.
 
 #### Claritia pricing
 
-[Claritia's plans](/pricing) are cheaper if you pay for a year at a time:
+[Claritia's plans](/pricing) in the order of size, with the yearly rate first:
 
-- **Free**: $0 for one person who wants to try it, limited to 1 social account and 500 emails.
+- **Free**: $0 for one person, 1 social account and 500 emails a month.
 - **Growth**: $47/month billed yearly, or $59 month to month. 5 social accounts and 10,000 emails.
 - **Pro**: $159/month billed yearly, or $199 month to month. 15 social accounts and 50,000 emails.
 - **Scale**: $399/month billed yearly, or $499 month to month. 50 social accounts and 200,000 emails.
 
-With eight accounts, our example team needs Pro.
+The team in our example has eight accounts, so it needs Pro.
 
 ### 2. Vista Social
 

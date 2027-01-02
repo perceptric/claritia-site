@@ -47,47 +47,69 @@ These are monthly prices for a business that emails its whole list once a week, 
 | [GetResponse Starter](#8-getresponse) | Businesses that teach | $19 | $29 | $54 | Not stated |
 | [Mailchimp Standard](#9-mailchimp) | Connecting to other software | $20 | $60 | $100 | 5 |
 
-The prices were read on each company's own page on December 22, 2026, and Claritia's on December 29. GetResponse's list sizes start at 1,000, so that's the price shown for 500. Brevo keeps its prices for larger volumes in a menu we couldn't read.
+The prices were read on each company's own page on December 22, 2026, and Claritia's on January 2, 2027. GetResponse's list sizes start at 1,000, so that's the price shown for 500. Brevo keeps its prices for larger volumes in a menu we couldn't read.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** owners who handle the emails, the social posts and the forms themselves
-- **Pricing:** Free plan with 500 emails a month; paid plans from $59/month
-- **What stands out:** one sentence about your news becomes an email, posts and a form
+- **Best for:** small software businesses where the same one or two people write the emails, the social posts and the forms
+- **Pricing:** Free plan with 500 emails a month; paid plans from $59/month for 10,000
+- **What stands out:** it replaces an email tool, a social scheduler and a form builder with one account
 
-[Claritia](/) is an AI marketing platform that drafts emails, social posts and forms from a short description. It's aimed at [small teams without a marketer](/solutions/small-business), where the person running the business is usually the one doing the marketing too.
+[Claritia](/) is an AI marketing platform for [small teams without a marketer](/solutions/small-business). It drafts emails, posts and forms from a short description, sends and schedules them, and shows which ones brought sign-ups. The price depends on how many emails you send, so a growing list doesn't change the bill by itself. For a newsletter alone, it's the most expensive tool in the table at 500 people.
 
-Imagine a small time-tracking app that's about to launch a plan for teams. It needs an email to current users, a post for LinkedIn, another for X, and a form for companies that want early access. In Claritia the founder can type "the team plan opens May 1, and we're taking names for early access" and get all of those as drafts on one calendar. She corrects anything that doesn't sound like her.
+![Colors, font, button and field styles that Claritia read from a company's website](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-The AI picks up your colors, fonts and tone from your website, so the drafts start out looking like your business. You can also set up workflows that send a welcome email or follow up when someone fills in a form.
+#### How Claritia works for a small team
 
-Pricing works differently from most of this list. You pay for the emails you send and not for the people you store, and every paid plan includes unlimited logins.
+1. **Enter your website address.** Claritia saves the logo, colors, fonts, button style, photos and a summary of how you write. You can correct any of it, and a second import keeps your corrections.
+2. **Bring your contacts.** Upload a CSV, paste addresses, or move contacts, status and tags from Mailchimp, Kit or beehiiv. Repeats and disposable addresses are removed, and people who unsubscribed stay blocked.
+3. **Write one line about your news.** "The team plan opens May 1, and we're taking names for early access" becomes an email to current users, a form, and posts for the accounts you've connected, all as drafts.
+4. **Edit, test and send.** Click a sentence to change it, or ask Tia, the AI agent, to shorten it. Send it now, pick a time, or let Claritia choose the hour for each person.
+
+#### Key features for a small business
+
+- **A starting point for every email:** 112 email templates and 29 ready-made sections take your colors and fonts. Tia's Pre-send check and Proofread skills look over the draft before you send it.
+- **Welcome and follow-up workflows:** a new form gets a workflow with a confirmation email and a notice to your team. Another 28 complete workflows can be copied, among them one for failed payments with three emails over seven days.
+- **Segments in plain words:** write "people who joined this year and haven't clicked in 90 days," and Claritia turns it into a rule you can edit. The count and a few sample people appear as you change it.
+- **Social scheduling:** one post can go to LinkedIn, Instagram, X and Facebook, with a version for each. Comments from those accounts arrive in one inbox, where you can reply or ask for a suggested reply.
+- **Forms for more than sign-ups:** demo requests, surveys, file uploads and, from Growth, one-time payments. You can start from a template, or import a Google Forms, Typeform or Tally link.
+- **Protection for a new sending address:** a wizard lists the DNS records your domain needs. Campaign volume then starts at 500 a day and doubles each week until week eight, so mailbox providers don't see a sudden jump.
+
+![Sign-ups for one campaign in Claritia, with LinkedIn, email, Google and X listed by how many they brought](/assets/blog/ui/ui-app-results.webp)
+
+#### Who benefits most
+
+- **Founders** can prepare a release email, two posts and an early-access form in one session, then approve them together.
+- **A first marketing hire** gets a calendar, a task list and a contact list without connecting three products.
+- **Support or success staff** can write a product update themselves, since extra logins are free on paid plans.
 
 #### Claritia pros and cons
 
-Claritia is worth the money if email is only one of several marketing jobs on your plate, and you'd otherwise be paying for a scheduler and a form builder as well.
+Claritia earns its price when you publish on social media every week, collect leads through forms, and would pay for separate tools to do it. Compare your current bills for all three before you decide.
 
-With a list of 300 and one newsletter a month, it's hard to justify. EmailOctopus would do that job for free, and you can always switch later when posts and forms start taking up your evenings.
+If email is the only job, choose EmailOctopus or MailerLite. EmailOctopus is free up to 2,500 people, and MailerLite includes small websites. If you need many cheap logins for a newsletter, Zoho Campaigns has ten for $31 at 5,000 contacts.
 
 **Where Claritia shines:**
-- **You only describe your news once**: The email, the posts and the form are all written from the same sentence, so the dates and prices should match everywhere.
-- **Growth doesn't cost much**: Going from 2,500 to 5,000 people adds $15 a month. The same change adds $40 on Mailchimp Standard.
+- **Three tools on one bill**: Email, scheduling and forms share the contact list and the brand, so a form sign-up can get a welcome email without an integration.
+- **List growth is cheap**: Going from 2,500 to 5,000 people with a weekly email adds $15 a month. The same step adds $40 on Mailchimp Standard.
+- **Results in one place**: A campaign shows sign-ups from email and social side by side, so you can drop the channel that brings none.
 
 **What could be improved:**
-- **It's expensive for a short list**: At 500 people it has the highest price in the table above.
-- **The free plan won't last long**: You get 500 emails a month and one login, so a list of 300 can hear from you once.
-- **It doesn't post everywhere**: Instagram, Facebook, LinkedIn and X are covered, but TikTok and Pinterest aren't.
+- **High entry price**: A list of 500 costs $59 a month here and $12 on MailerLite Comfort.
+- **A small free plan**: It allows 500 emails, 100 AI credits, one social account and one login.
+- **AI use is metered**: A chat step takes one credit on the default model, and a whole form takes about ten. Growth includes 2,000 a month.
+- **No TikTok or Pinterest**: Social posting covers four networks, and the post editor doesn't accept video.
 
 #### Claritia pricing
 
-You choose a [plan](/pricing) by how many emails you send in a month:
+Every [plan](/pricing) has email, workflows, social posts and forms. The limits are what change:
 
-- **Free**: $0 for 500 emails, 100 AI credits and one person.
-- **Growth**: $59 a month, or $47 if you pay for the year. It includes 10,000 emails, and you can add 10,000 more for $15, up to three times.
-- **Pro**: $199 a month, or $159 on yearly billing, with 50,000 emails.
-- **Scale**: $499 a month, or $399 on yearly billing, with 200,000 emails.
+- **Free**: $0 for 500 emails, 100 form submissions and one person.
+- **Growth**: $59 a month, or $47 if you pay for the year. 10,000 emails, 2,000 AI credits, 5 social accounts. Add 10,000 emails for $15, up to three times.
+- **Pro**: $199 a month, or $159 on yearly billing, with 50,000 emails, 7,500 credits and 15 social accounts.
+- **Scale**: $499 a month, or $399 on yearly billing, with 200,000 emails and 20,000 credits.
 
 ### 2. MailerLite
 

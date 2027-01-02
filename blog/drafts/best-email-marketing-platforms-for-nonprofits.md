@@ -48,7 +48,7 @@ The last two columns show the cheapest paid plan that fits 5,000 contacts, bille
 | [Mailchimp](#7-mailchimp) | Connecting to a donation page | 15% | $63.75 | $297.50 |
 | [HubSpot](#8-hubspot) | Paid fundraising teams | 40% | Ask | Ask |
 
-Prices were read on December 22, 2026, except for Claritia's, which were read on December 29. The Claritia price covers four emails a month to everyone. If you send two, it's $59.
+Prices were read on December 22, 2026, except for Claritia's, which were checked on January 2, 2027. The Claritia price covers four emails a month to everyone. If you send two, it's $59.
 
 The table also shows why the discount alone doesn't tell you much. GetResponse takes 50% off and still costs slightly more than EmailOctopus does after 20%.
 
@@ -56,39 +56,62 @@ The table also shows why the discount alone doesn't tell you much. GetResponse t
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** groups that run events with a lot of volunteers
-- **Pricing:** Free plan for one person; $59/month for 10,000 emails and the whole team
-- **What stands out:** every volunteer can have a login at no extra cost
+- **Best for:** nonprofits that run events and share the work among many volunteers
+- **Pricing:** Free plan for one person; $59/month for 10,000 emails and unlimited logins; no published nonprofit discount
+- **What stands out:** an event's emails, posts, sign-up form and task list are kept in one campaign
 
-[Claritia](/solutions/nonprofits) is an AI marketing platform for email, social posts and forms. It's most useful when you're organizing something, because an event usually needs all three at once.
+[Claritia](/solutions/nonprofits) is an AI marketing platform for email, social posts and forms. A nonprofit can use it to announce an event, register people, assign the jobs and send the thank-you afterwards. Two things to know first: there's no published charity discount, and it isn't a donor database. Gift history belongs in a separate system.
 
-Say you type "river clean-up on Saturday, June 12, we need 40 people and somebody with a van." Claritia drafts a sign-up form, an invitation, a reminder, a few social posts and a thank-you email, and puts them on one calendar. You then edit the drafts and change the dates. Jobs that don't happen on a computer, such as borrowing gloves, can go on the same task list with a volunteer's name next to them.
+![Tasks for one campaign in Claritia, some finished by the AI agent and others assigned to teammates](/assets/blog/ui/ui-campaigns-team.webp)
 
-The way it handles teams is a good match for volunteer groups. Everyone gets their own login on any paid plan. A new volunteer can write their first email without any risk that all 5,000 supporters receive a half-finished draft.
+#### How an event works in Claritia
 
-Forms can also take donations through your own Stripe account from the Growth plan. Claritia doesn't store a giving history the way a donor database would, however, so you'd still keep those records somewhere else.
+1. **Describe the event.** You type the date, the place and what you need, such as "river clean-up on Saturday, June 12, we need 40 people and somebody with a van."
+2. **Get a plan.** Tia, the AI agent, writes the goal, the dates and a list of pieces: an invitation, a reminder, a sign-up form, a thank-you email, and posts if a social account is connected.
+3. **Divide the work.** Every job gets a person, a date and a status: To do, Doing, In review, Blocked or Done. Offline jobs, such as borrowing gloves, go on the same list. A task can also be given to Tia, who returns it for review.
+4. **Collect sign-ups.** Each form saves the person as a contact, sends a confirmation, and emails your team. You can close it on a date or once 40 people have signed up.
+
+#### Key features for nonprofits
+
+- **Unlimited logins on paid plans:** there are two roles, owner and member. When an email is sent or scheduled from the chat, only an owner can confirm it. You can also name one approver per piece, and a later change asks that person again.
+- **Volunteer forms:** ask for skills, T-shirt size or available dates with 77 field types, and show the license question only to people who offer to drive. Templates exist for many common forms, over 1,000 in all.
+- **One-time donations:** from Growth, a form takes payments through your own Stripe, PayPal or Square account, with a fixed or calculated amount. Recurring gifts aren't supported.
+- **Automatic reminders:** a workflow can wait until a set number of days before the event, then email everyone who signed up. Another email can go to those who haven't clicked.
+- **Shared knowledge for new volunteers:** the brand book holds your tone, rules and words to avoid, and up to 60 notes hold facts such as your charity's goal. Every teammate's chat uses them, so a newcomer's first draft starts from the same information.
+- **Consent and unsubscribes:** each contact has a recorded basis for consent. Double opt-in is available, and one-click unsubscribe is in every campaign email.
+
+![A sign-up form being built in Claritia from a short description, with a question added in the chat](/assets/blog/ui/ui-forms-build.webp)
+
+#### Who benefits most
+
+- **Volunteer coordinators** can see who's doing what, and which jobs are blocked, without a separate spreadsheet.
+- **The one person who writes everything** starts from drafts of the invitation, the reminder and the posts, and spends the evening editing.
+- **Occasional helpers** get their own login for one event, and the monthly price doesn't change.
+- **Board members** can leave a comment on the exact part of an email they want changed.
 
 #### Claritia pros and cons
 
-Claritia suits a group where several people share the work of promoting events, and where the emails, the posts and the sign-up form are currently made in different tools.
+Claritia suits a group that holds several events a year and now makes the emails, the posts and the form in different tools, with ten or more people helping.
 
-A group that sends one newsletter a month doesn't need all this. EmailOctopus does that job for about a third of the price, or for nothing if your list is small enough.
+A group with a monthly newsletter and few events should take EmailOctopus. It costs about a third as much at 5,000 people, or nothing for a list under 2,500. If you want new donors added from a donation page you already use, check Mailchimp first.
 
 **Where Claritia shines:**
-- **Logins don't cost extra**: Paid plans include unlimited teammates, so adding a tenth volunteer doesn't change the bill. On Mailchimp, the sixth person already means moving to Premium.
-- **An event is planned as a whole**: The invitation, the reminder and the posts all point to the same sign-up form, and you can see on the calendar when each one goes out.
+- **Ten logins cost the same as one**: At 5,000 contacts and four emails a month you pay $74 with any number of helpers. Mailchimp asks $297.50 for the same ten.
+- **The event stays together**: Sign-ups are counted by source, so you can tell if the Facebook post or the email filled the places.
+- **Old supporters can stay on file**: The plan limits emails, so a list from fifteen years of events doesn't raise the bill.
 
 **What could be improved:**
-- **There's no published nonprofit discount**: You can write and ask, but don't put one in your budget until you have an answer.
-- **Only one login comes with Free**: It covers 500 emails a month, which is enough for one email to 500 people.
-- **Social posting covers four networks**: You can post to Facebook, Instagram, LinkedIn and X. If your supporters are on TikTok, you'd have to post there yourself.
+- **No discount you can plan with**: Every other platform here publishes one. You can write and ask, but budget the full price.
+- **Free covers one login**: 500 emails a month is a single email to 500 people.
+- **No view of a donor's giving**: Payments are saved with the form answer. There are no gift totals and no recurring gifts.
+- **Four social networks**: Posts can go to Facebook, Instagram, LinkedIn and X, and there's no video upload in the post editor.
 
 #### Claritia pricing
 
-[Plans](/pricing) go by emails sent each month, and the number of contacts isn't limited:
+[Plans](/pricing) go by emails sent each month:
 
-- **Free**: $0, with 500 emails and one login.
-- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails. Another 10,000 emails cost $15, which is how 5,000 people emailed weekly comes to $74.
+- **Free**: $0, with 500 emails, 100 form submissions and one login.
+- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails, form payments and unlimited logins. One extra pack of 10,000 costs $15, which makes $74 for a weekly email to 5,000 people.
 - **Pro**: $199/month, or $159 billed yearly, for 50,000 emails.
 - **Scale**: $499/month, or $399 billed yearly, for 200,000 emails.
 

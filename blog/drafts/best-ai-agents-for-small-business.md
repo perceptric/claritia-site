@@ -42,7 +42,7 @@ If the work you'd hand over adds up to less than two hours a week, you may not n
 
 | Agent | Best for | Does it ask before acting? | Price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Campaigns across email, social and forms | Yes, before anything goes out | Free, then from $59 |
+| [Claritia](#1-claritia) | Campaigns across email, social and forms | Yes, to send, schedule or publish from the chat | Free, then from $59 |
 | [Lindy](#2-lindy) | Inbox, meetings and reports | Says approvals are built in, without details | $49.99 per user |
 | [Marblism](#3-marblism) | Phone calls | We couldn't find a required step | $44, or $24 billed yearly |
 | [Sintra](#4-sintra) | Social posts | Yes, before posting | $97, or $52 billed yearly |
@@ -51,7 +51,7 @@ If the work you'd hand over adds up to less than two hours a week, you may not n
 | [Gumloop](#7-gumloop) | Agents across a larger company | Not mentioned, though admins can set rules | By quote |
 | [Relevance AI](#8-relevance-ai) | High-volume sales and support | Not mentioned | By quote |
 
-Prices are from each company's website on December 22, 2026, except Claritia's, which are from December 29. Sintra was running a sale that day, and the table shows its full prices.
+Prices are from each company's website on December 22, 2026, except Claritia's, which were checked on January 2, 2027. Sintra was running a sale that day, and the table shows its full prices.
 
 ### 1. Claritia
 
@@ -59,37 +59,63 @@ Prices are from each company's website on December 22, 2026, except Claritia's, 
 
 - **Best for:** founders who have news to share and don't have time to write it up
 - **Pricing:** Free plan, then $59, $199 or $499 a month; 14-day trial with no card
-- **What stands out:** a sentence of news becomes a full set of drafts with dates
+- **What stands out:** you can hand the agent a task, and it comes back with a draft and a note on what to check
 
-[Claritia](/solutions/small-business) is an AI marketing platform for small teams. You tell it what's coming up, and its agent, Tia, prepares the emails, the social posts and a sign-up form, then puts them on a calendar.
+[Claritia](/solutions/small-business) is an AI marketing platform whose agent, Tia, does marketing work for a small team. She plans campaigns, writes emails, social posts and forms, finds the right contacts and reads the results. She only does marketing. Phone calls, your personal inbox and demo bookings need one of the other agents in this guide.
 
-Say you run an invoicing app with 900 customers, and recurring invoices are launching on June 21. You could type "Recurring invoices launch June 21, ask customers to try them and tell a colleague." You'd get an email for those 900 people, posts for Instagram, Facebook, X and LinkedIn, and a form to link to. You can delete what you don't need and edit the rest between calls.
+![A Claritia task list where the AI agent finished the launch email and six posts, and people have the other three tasks](/assets/blog/ui/ui-campaigns-team.webp)
 
-It only covers marketing, though. It won't answer calls, sort your inbox or keep track of demo bookings, and there are better choices for all three further down.
+#### How you hand work to Tia
+
+1. **Let her read your website.** The import saves your logo, colors, fonts, button style and tone. It also suggests facts about your offer and audience, each with the exact quote it came from. She only treats the ones you confirm as true, and the import uses no AI credits.
+2. **Give her the job.** You can type it in Chat, use the panel beside an email, form or campaign, or assign her a task. "Recurring invoices launch June 21, ask customers to try them" is enough for a campaign with dates, emails and a form. Posts are drafted too if a social account is connected.
+3. **Check the result.** A task she finishes moves to In review with a note on what to look at. You can change the text yourself or ask her for another version.
+4. **Confirm the last step.** Sending, scheduling or publishing from the chat stops at a Confirm card. Only an owner can press it, so a request typed in a hurry can't email the whole list.
+
+#### Key features
+
+- **Ready skills:** there are 15, including Write an email, Launch an event, Verify claims, Proofread and Improve open rates. They save you from writing a long instruction for a job you repeat.
+- **Notes you can correct:** Tia keeps up to 60 notes about your goals, audience, facts and lessons. You can add your own and correct hers, and every teammate's chat uses them.
+- **Follow-up after a form:** each new form comes with a workflow that emails the person who filled it in and tells your team. You can add a delay, a branch or a Slack message to it.
+- **Suggested replies to comments:** comments from LinkedIn, Instagram, X and Facebook arrive in one inbox. Tia can suggest an answer, and you send it from the company account.
+- **Help with finding people:** ask for "trial users who never opened an email" and she makes the group for you, with a count.
+- **A choice of AI model:** a chat step costs 1 credit on the default model, Haiku 5.5. It costs 2 on Sonnet 5.5 and 4 on Opus 5.5, so you can keep the larger models for harder jobs.
+
+![The Claritia inbox with comments from four social networks and a reply to one of them](/assets/blog/ui/ui-social-inbox.webp)
+
+#### Who benefits most
+
+- **Solo founders** get a first draft of everything a release needs, and their own time goes on facts and corrections.
+- **A two- or three-person startup** can share one task list with the agent, so it's clear who has the screenshots and who has the email.
+- **Customer success people who also do marketing** can reply to comments and send a product update without learning three tools.
 
 #### Claritia pros and cons
 
-Claritia works well for a company with regular news, such as new features, webinars, integrations or pricing changes, where each one needs several pieces written. It takes the place of an email tool, a social scheduler and a form builder.
+Claritia works well for a company with regular news, such as new features, webinars, integrations or pricing changes. It takes the place of an email tool, a social scheduler and a form builder.
 
-If you're losing sales because nobody answers the phone, fix that first with Marblism. A campaign that brings in more calls won't help while you're still missing the ones you get.
+If you're losing sales because nobody answers the phone, fix that first with Marblism. If your day disappears into your own inbox, Lindy is the agent to look at, since Tia can't read or answer your email.
 
 **Where Claritia shines:**
-- **Your brand is learned from your website**: Tia picks up your colors, fonts and tone, and keeps notes that you can open and correct.
+- **Clear limits on what it does alone**: Drafting is free of interruptions. Sending and publishing from the chat have their own confirmation, and most agents here don't say how theirs works.
+- **The agent has the tools it writes for**: The email is sent, the post is published and the form collects answers in the same account.
 - **The price doesn't depend on people**: Paid plans have unlimited teammates and contacts, where Lindy charges $49.99 for each user.
 
 **What could be improved:**
-- **It's marketing only**: There's no phone answering, inbox help or calendar for booking demos.
+- **It can't research for you**: Tia can't search the web. In the chat she takes text and one CSV or text file, so a PDF brief has to be pasted in.
+- **No pictures or videos**: She writes the post, and you add the screenshot. Sintra designs the image as well.
 - **No TikTok or YouTube**: Marblism says it publishes to both, along with Threads.
-- **The free plan is limited**: It allows 500 emails a month, so that invoicing app couldn't write to all 900 customers at once.
+- **The free plan is small**: 500 emails a month isn't enough to write to a list of 900 customers once.
 
 #### Claritia pricing
 
-[Pricing](/pricing) starts with a free plan for one person, and each step up raises the limits:
+[Pricing](/pricing) starts with a free plan for one person. The credits set how much work the agent can do:
 
-- **Free**: $0. Send 500 emails a month and connect 1 social account.
-- **Growth**: $59/month. Send 10,000 emails and connect 5 social accounts.
-- **Pro**: $199/month. Send 50,000 emails and connect 15 social accounts.
-- **Scale**: $499/month. Send 200,000 emails and connect 50 social accounts.
+- **Free**: $0 for 100 credits, 500 emails and 1 social account.
+- **Growth**: $59/month for 2,000 credits, 10,000 emails and 5 social accounts.
+- **Pro**: $199/month for 7,500 credits, 50,000 emails and 15 social accounts.
+- **Scale**: $499/month for 20,000 credits, 200,000 emails and 50 social accounts.
+
+A whole form uses about 10 credits. If you run out, 1,000 more cost $25 on Growth.
 
 ### 2. Lindy
 

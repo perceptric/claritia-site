@@ -50,23 +50,44 @@ If the post was finished and you forgot to publish it, you don't need AI at all.
 | [Simplified](#6-simplified) | Designing it yourself | Yes | Images and video | $19, billed yearly |
 | [Planoly](#7-planoly) | A tidy profile grid | Suggestions | No | $24, billed yearly |
 
-Every price is from the company's own pricing page. We read them on December 22, 2026, apart from Claritia's, which we checked on December 29.
+Every price is from the company's own pricing page. We read them on December 22, 2026, apart from Claritia's, which we checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage in December 2026](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses with their own photos and an email list
+- **Best for:** companies with their own photos or screenshots, and an email list
 - **Pricing:** Free plan with one social account; Growth $59/month with five
-- **What stands out:** it writes the Instagram caption and the email about the same news
+- **What stands out:** captions are written from your website, your confirmed facts and your own notes
 
-[Claritia](/) is an AI marketing platform that covers social media, email and forms. You tell it once what happened, and it writes an Instagram caption, versions for Facebook, LinkedIn and X, and an email to your list. They all land on one calendar.
+[Claritia](/) is an AI marketing platform that writes and schedules posts for Instagram, LinkedIn, X and Facebook, and does the same for email. Of the three jobs in this guide, it covers the words and the posting. It doesn't make images, carousels or video, and it can't upload a video either, so it's no help with Reels. If the picture is what's stopping you, go straight to Predis.ai or Simplified.
 
-The versions differ in more than length. Say you sell mechanical keyboards online and have a new batch ready. People on your email list have bought from you before, so the email can simply say that the new model is out and there are only 90. People on Instagram may never have heard of you, so the caption tells the story of how it was made first.
+![One sentence about a new feature, and the Instagram, LinkedIn, Facebook and X posts that Claritia wrote from it](/assets/blog/ui/ui-social-posts.webp)
 
-[The AI](/platform/ai) reads your website to learn how you write, and you can correct its notes when it gets something wrong. Comments from your connected accounts arrive in one inbox, so you can answer them in the same place.
+#### How a caption is generated in Claritia
 
-It doesn't create images or video, which is a real limit for Instagram. You'd add your own photos, or make a carousel in another tool and upload it.
+1. **It reads your website.** "Import from website" takes the home page and one more page. It saves a summary of your voice, your logo, colors, fonts and three photos, and doesn't use any AI credits.
+2. **It asks what's true.** The import suggests your offer, audience, problem, proof, competitors and goal, each with the sentence it came from. Only what you confirm is treated as fact. That's how you keep an invented battery life or price out of a caption.
+3. **You say what happened.** You write to [Tia, the AI agent](/platform/ai), in a sentence or a paragraph, or dictate it. You can attach a CSV or text file, such as a product list, but no picture, so describe what's in the photo.
+4. **You get a version per account.** The Instagram caption, the LinkedIn post and the X post are separate texts. You can edit any of them by hand or ask for a change, such as "shorter, and lead with the price".
+5. **You add the picture and schedule.** Claritia warns you if the Instagram version has no image. Then you choose the next free slot, a set time or Best times.
+
+#### Key features
+
+- **Notes the AI keeps using:** you can save up to 60, each a goal, an audience, a lesson or a fact. "Customers ask about noise before price" is a lesson that will improve the next twenty captions.
+- **Rules for your language:** the brand book lists words to use and avoid. If you never want exclamation marks, write that in the rules.
+- **Fill with Tia:** it writes drafts for the open slots in next week's calendar, which is the quickest way from nothing to a week of captions.
+- **Ready skills:** Tia has 15, including one that proofreads and one that checks claims. Both are useful before a caption with a date or a number in it is published.
+- **Choice of AI model:** the default is Haiku 5.5, at one credit for each step in a chat. Sonnet 5.5 takes two and Opus 5.5 four. Free's 100 credits therefore go a long way if you stay on the default.
+- **The email about the same news:** in a campaign, the caption and the email come from one brief. An online keyboard store can tell past customers that a batch of 90 is ready, and tell Instagram how it was made.
+
+![A month of planned posts in Claritia, with the days that have an Instagram post marked](/assets/blog/ui/ui-social-calendar.webp)
+
+#### Who benefits most
+
+- **Founders who take good product photos** and get stuck on the first line can start from a draft in their own tone.
+- **Marketers who also write the newsletter** stop rewriting the same announcement for every place.
+- **Teams with a strict brand** can correct the AI once, in the notes, and everyone's next draft follows it.
 
 #### Claritia pros and cons
 
@@ -75,14 +96,14 @@ Claritia is a good choice if you regularly share the same news on Instagram and 
 If Instagram is the only place you post, it's more than you need. Buffer writes captions and schedules them for free on up to three accounts. If you don't have photos, go for Predis.ai or Simplified.
 
 **Where Claritia shines:**
-- **Different text for different readers**: Each network and the email get their own version, so your most loyal followers don't read the same thing three times.
+- **Captions with your facts in them**: Confirmed details and saved notes give the AI something specific to work with, so there's less rewriting of captions that could be about anyone.
 - **It includes the email**: No other tool here writes and sends one, so you'd normally need a second subscription for that.
-- **You check everything**: You can read a whole week of posts at once, which helps when a caption mentions prices or dates.
+- **You see what worked**: A campaign's results count the sign-ups from each post, and the analytics page shows reach and engagement.
 
 **What could be improved:**
 - **No images or video**: Four of the other six tools can make a visual for you.
-- **Growth is too much for one account**: You'd be paying $59 for features you don't use.
-- **TikTok and Pinterest are missing**: If you post the same videos there, choose ContentStudio or Planoly.
+- **No hashtag tools or first comment**: You'd type hashtags yourself. Predis.ai writes them, and ContentStudio can schedule a first comment.
+- **A high price for Instagram alone**: Growth is $59, and SocialBee and ContentStudio both start at $29.
 
 #### Claritia pricing
 
@@ -93,7 +114,7 @@ The [Free plan](/pricing) is enough for a single Instagram account with a few po
 - **Pro**: $199/month, or $159 if billed yearly, with 15 social accounts and 7,500 AI credits.
 - **Scale**: $499/month, or $399 if billed yearly, with 50 social accounts and 20,000 AI credits.
 
-New accounts start with a 14-day trial of Pro, and you don't have to add a card.
+The 14-day trial of Pro needs no card, and includes 100 AI credits and 3 social accounts.
 
 ### 2. Buffer
 

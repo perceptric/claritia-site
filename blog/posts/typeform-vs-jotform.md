@@ -4,7 +4,7 @@ description: Typeform wins on design and team seats. Jotform costs less up to 2,
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Choose Typeform for short, branded forms and for teams of two to five people. Choose Jotform for long forms, signed documents and a lower bill for up to 2,500 answers a month.
@@ -314,9 +314,20 @@ The last row is about design, since Jotform's free plan also covers 100 submissi
 
 ## Claritia as an alternative to Typeform and Jotform
 
-[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It fits when each answer is a person you want to write back to, because an answer can set off a series of follow-up emails.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. It fits when each answer is a person you want to write back to. Typeform and Jotform are both stronger as pure form tools, so the reason to look at Claritia is what it does with the answer.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
+
+### How Claritia handles a question from a form
+
+1. **You ask for the form.** Tia, the AI agent, writes it from a sentence, a PDF or a screenshot. A Typeform can be imported from its link.
+2. **You choose one of two layouts.** One question at a time feels like Typeform, and all at once works like Jotform's classic form.
+3. **You edit the emails that come with it.** Each new form has a workflow holding a confirmation and a team notice. You can add up to 50 steps, including delays, branches, Slack messages and webhooks.
+4. **Answers sort themselves.** A person who picks "beginner track" can get one series, and a speaker application another.
+
+This is a form as Tia hands it over, before anyone has edited it:
+
+![A report download form in Claritia with four fields, next to the chat with Tia that created it](/assets/blog/ui/ui-app-forms.webp)
 
 Suppose Leila asks about the beginner track late one evening. The office is closed, and she still gets a reply:
 
@@ -329,21 +340,36 @@ button: See the beginner track
 pop: mail | Leila hears back tonight | The office opens at 9:00 tomorrow
 :::
 
-The [Claritia Forms](/products/forms) page explains how the forms work. If you're coming from Typeform or Jotform, these are the main differences:
+### Key differences from Typeform and Jotform
 
-- **Unlimited forms and teammates:** Forms are unlimited on every plan, and teammates on every paid plan.
-- **A full trial:** You get 250 submissions in 14 days, with conditional logic and calculations.
-- **Your Typeform can keep running:** On every plan, Claritia takes in answers from [Typeform](/integrations/typeform), so old forms stay live while you move.
-- **Payments and signatures:** You need Growth or higher for Stripe payments and e-signatures.
+- **Forms and seats:** forms are unlimited on every plan, and teammates on every paid plan. Typeform sells up to five seats, and Jotform has one until Enterprise.
+- **Payments:** from Growth, a form takes one-time payments through your own Stripe, PayPal or Square account, in five currencies.
+- **Where the form appears:** besides a link or an embed, it can be a popup, a slider, a side tab or a sticky bar. It can open on a click, after 10 or 30 seconds, or as someone leaves.
+- **Lead source:** hidden fields keep the page, the referrer and the campaign tags for the first and latest visit.
+- **Moving over:** you can leave old forms live while you switch, because Claritia can save the people who answer a [Typeform](/integrations/typeform) as contacts. The follow-up emails start once the form is rebuilt in Claritia. Jotform has no link import, so you'd give Tia a PDF or a screenshot of the form.
 
-Growth costs $59 a month ($47 billed yearly) and includes 2,500 submissions a month. The Free plan has 100 a month. The other plans are on the [pricing](/pricing) page.
+The [Claritia Forms](/products/forms) page explains how the forms work.
 
-Typeform and Jotform have been around longer, and it shows in a few places:
+### Who gets the most from it
 
-- Claritia has a smaller app marketplace and community, and nothing listed on Zapier or Make yet.
-- It has 1,000 templates, far fewer than Jotform.
-- It doesn't book meetings, so you would need a separate scheduling tool.
-- The free plan is small. It covers one person and 100 submissions a month, with a Claritia badge on the form.
+- **Conference and webinar teams:** registration, confirmation, reminders and the thank-you afterwards come from one place.
+- **Sales-led software companies:** demo requests get an answer within minutes, and from Growth the lead also goes to HubSpot, Pipedrive or another CRM.
+- **Small marketing teams:** the same plan covers the newsletter and social posts, which is what makes the price reasonable.
+
+### What you'd pay
+
+Growth costs $59 a month ($47 billed yearly) and includes 2,500 submissions and 10,000 emails a month. The Free plan has 100 submissions and 500 emails. Pro raises that to 10,000 submissions and 50,000 emails for $199 ($159 billed yearly). You can try everything in Pro for 14 days, with 250 submissions. The other plans are on the [pricing](/pricing) page.
+
+As a form tool alone, that's more than either of the other two for the same volume. Jotform Bronze, for instance, costs $34 a month for 1,000 submissions.
+
+### Where Typeform and Jotform do better
+
+- **Templates:** Claritia has just over 1,000, far fewer than Jotform.
+- **Documents:** signatures are drawn and saved without a signing certificate, so Jotform is the safer choice for contracts.
+- **Subscriptions:** Claritia's form payments can't repeat each month.
+- **Results:** there's a table, exports and a count for each page, but no chart for each question.
+- **Connections:** nothing is listed on Zapier or Make yet.
+- **Free use:** the Free plan covers one person and puts a Claritia badge on the form.
 
 :::banner drawing
 title: Start from a finished conference form

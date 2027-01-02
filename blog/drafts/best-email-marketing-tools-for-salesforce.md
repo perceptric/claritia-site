@@ -50,46 +50,68 @@ The monthly cost is for a company with two marketers, six sales reps and 9,000 c
 | [Campaign Monitor](#4-campaign-monitor) Essentials | Reps who want to look for themselves | App by Beaufort 12 | $207 with the app | Yes |
 | [Marketing Cloud](#5-salesforce-marketing-cloud) | Large marketing teams | Salesforce's own | Ask | Ask |
 
-We read the prices on December 22, 2026, and the price of Campaign Monitor's app on December 26. Salesforce's own pages wouldn't open for us, so there's no price for Marketing Cloud.
+We read the prices on December 22, 2026, and the price of Campaign Monitor's app on December 26. Claritia's were checked on January 2, 2027. Salesforce's own pages wouldn't open for us, so there's no price for Marketing Cloud.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that want form answers and emails on the Salesforce record
-- **Pricing:** Scale plan, $499/month or $399 billed yearly
-- **What stands out:** a two-way sync every five minutes, with no limit on contacts or logins
+- **Best for:** software companies that collect leads through forms and want the answers, emails and opt-outs on the Salesforce record
+- **Pricing:** Scale plan only, $499/month or $399 billed yearly
+- **What stands out:** a built-in two-way sync, read every five minutes, with no limit on contacts or logins
 
-[Claritia](/integrations/salesforce) is an AI marketing platform for email, social posts and forms. You describe a campaign, and it drafts the emails, the posts and the form.
+[Claritia](/integrations/salesforce) is an AI marketing platform for email, forms, workflows and social posts. On its Scale plan it syncs leads and contacts with Salesforce in both directions. Two facts decide if it's worth a closer look: the sync isn't in the free trial or on any cheaper plan, and it doesn't cover opportunities.
 
-With Salesforce connected, leads, contacts and accounts come in every five minutes, so you're always writing to a current list. When someone fills in a form, Claritia creates a lead and puts each answer in its own field. If the email address is already in Salesforce, the answers are added to the existing record, which helps you avoid duplicates. It doesn't change lead owners or statuses, so a form can't take a lead away from the rep who's working on it. Each form can also add people to a Salesforce campaign, so a webinar or a trade show appears in your usual reports.
+![A form being built in Claritia from a description, with the questions shown next to the chat](/assets/blog/ui/ui-forms-build.webp)
 
-A rep who opens the lead sees the form answers and the emails that were sent, logged as finished tasks. Clicks aren't on the list of things the integration page says it logs. If your reps want to know who clicked the price list, you could add a workflow step that posts it to Slack.
+#### How the Salesforce connection works in Claritia
 
-The main drawback is the plan. The Salesforce connection is only on Scale, and it isn't included in the free trial, so you'd need to see it in a demo.
+1. **Connect and map.** You link your Salesforce account and set a rule for each field. The rule decides how that field is handled between the two systems, so you can protect the ones your reps maintain.
+2. **Bring in leads and contacts.** Claritia checks Salesforce for changes every five minutes. Your lists follow the CRM, and nobody has to export a file before a campaign.
+3. **Capture new leads.** Someone fills in a Claritia form. Their answers go to Salesforce through the fields you mapped, and a workflow can send the confirmation and post in Slack at the same time.
+4. **Report activity back.** Emails and form submissions are added to the record as tasks. A rep who opens the lead before a call can read what the person was sent and what they asked for.
+
+#### Key features for Salesforce teams
+
+- **Opt-outs are part of the sync:** an unsubscribe is shared between the two systems. That lowers the risk of a rep or a marketer writing to someone who has asked to be left alone.
+- **Forms that qualify before the handover:** questions can appear based on an earlier answer, and free or disposable email addresses can be refused. Hidden fields pass the page or campaign a lead came from.
+- **Campaign source on each answer:** the form keeps UTM tags and ad click IDs from the first and the latest visit, so you can see if a webinar email or a LinkedIn post brought the lead.
+- **Workflows after the form:** up to 50 steps, with delays, waits for a click, branches of up to ten conditions, and alerts in Slack or Teams. If reps want to hear about a price list click, a wait step can lead to that alert.
+- **Segments from CRM data:** filter people by custom field, tag, country, source and engagement. The count and sample people show as you build, and new matches are added by themselves.
+- **AI drafts with fixed facts:** Tia, the AI agent, writes emails from your brand and from product facts that a person has confirmed. Comments and version history help when sales wants to check a claim.
+
+![A Claritia segment of customers who haven't clicked in 90 days, with its rules, sample people and a total](/assets/blog/ui/ui-email-segment.webp)
+
+#### Who benefits most
+
+- **Sales reps** open a lead and find the form answers there, so the first call can start with the person's actual question.
+- **Marketers** work from current contacts and don't need an admin to pull a list every month.
+- **Salesforce admins** set the field rules once and have one vendor to contact when something stops syncing.
+- **Marketing leads with long lists** can sync 5,000 or 50,000 people without a higher monthly price.
 
 #### Claritia pros and cons
 
-It makes the most sense if you collect leads through forms, have around 10,000 contacts or more, and want the sales team to see what each person asked for.
+The Scale plan makes the most sense from about 10,000 contacts, when forms are a main source of leads and more than five people need a login.
 
-For a simple newsletter it's hard to justify. Emailing 9,000 people once a week would cost $104 a month on the Growth plan with extra emails, so you'd be paying $395 more for Scale mostly to get the sync. Campaign Monitor would do that job for less.
+For a newsletter with opens and clicks on the record, Campaign Monitor and its app cost $207 a month for 10,000 contacts. With fewer than 5,000 contacts and detailed automation needs, ActiveCampaign Enterprise is cheaper. If everything must come from Salesforce itself, ask for a Marketing Cloud quote.
 
 **Where Claritia shines:**
-- **Form answers reach the rep**: Every reply lands in a Salesforce field, so nobody has to ask the lead the same questions again.
-- **The price doesn't follow your list**: You can sync 5,000 or 50,000 contacts for the same amount, while ActiveCampaign's price rises at each step.
-- **The whole team can log in**: Eight people cost the same as two, and reps can look at a campaign without asking marketing.
+- **One supplier for the connection**: The sync belongs to the product, so there's no separate app, bill or help desk as there is with Mailchimp and Campaign Monitor.
+- **Form answers reach the rep as data**: They arrive in fields you can report on, which an email notification can't offer.
+- **A fixed price**: Contacts and logins are unlimited. ActiveCampaign Enterprise goes from $145 to $589 between 1,000 and 10,000 contacts and includes five users.
 
 **What could be improved:**
-- **It needs the $499 plan**: A company with 900 contacts would be overpaying by a long way.
-- **There's no lead scoring**: Claritia won't rank leads for your reps.
-- **You can't test the sync in the trial**: Ask for a demo with your own fields, including how unsubscribes are handled, since the page doesn't explain that.
+- **$499 a month to start**: Emailing 9,000 people weekly would cost $104 on Growth with extra packs, so the sync accounts for most of the difference.
+- **No trial of the sync**: Ask to see it with your own fields, and include a duplicate lead and an unsubscribe.
+- **No opportunities**: You can't start an email from a deal stage or build a segment from deal value.
+- **No lead scoring**: Claritia rates email engagement from Not active to Very active, but it doesn't rank leads for sales.
 
 #### Claritia pricing
 
-Only the last of these [plans](/pricing) connects to Salesforce:
+Salesforce comes with only one of the four [plans](/pricing):
 
-- **Free, Growth and Pro**: $0, $59 and $199 a month. You can build forms and emails on them, but without Salesforce.
-- **Scale**: $499 a month, or $399 when billed yearly. 200,000 emails, 20,000 AI credits, 50 social accounts and the Salesforce sync.
+- **Free, Growth and Pro**: $0, $59 and $199 a month. They include forms, email and workflows. Growth and Pro can send form answers to other CRMs, such as HubSpot and Pipedrive, but not to Salesforce.
+- **Scale**: $499 a month, or $399 when billed yearly. 200,000 campaign and workflow emails, 250,000 transactional emails, unlimited form submissions and the Salesforce sync. Another 10,000 emails cost $7.
 
 ### 2. ActiveCampaign
 
@@ -332,4 +354,4 @@ Klaviyo's site lists Salesforce Commerce Cloud, which is the online store produc
 
 ### Will this slow Salesforce down?
 
-It's unlikely for a small team. Connected apps share a daily limit on requests, and Claritia pauses when you're close to it. Ask the other vendors how theirs behaves.
+It's unlikely for a small team. Connected apps share a daily limit on requests, so ask each vendor how many its sync uses. Claritia reads changes every five minutes.

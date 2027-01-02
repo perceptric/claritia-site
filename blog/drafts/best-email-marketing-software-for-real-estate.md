@@ -40,48 +40,70 @@ Many agents need both, and two small tools can cost less than one big one. Follo
 | [Follow Up Boss](#6-follow-up-boss) | Sharing leads across a team | Real estate CRM | $58, billed yearly | $290, billed yearly |
 | [HighLevel](#7-highlevel) | One system for everything | CRM and marketing | $97 and usage | $97 and usage |
 
-We read these prices on each company's website on December 22, 2026, and Claritia's on December 29. They're per month.
+We read these prices on each company's website on December 22, 2026, and Claritia's on January 2, 2027. They're per month.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** agents who never have time to promote each listing properly
+- **Best for:** agents and small teams that want every listing promoted by email, on social media and with a form
 - **Pricing:** Free for one person; $59/month for a solo agent or a whole team
-- **What stands out:** one description of a listing becomes a page, emails, posts and a sign-in form
+- **What stands out:** one listing description leads to an email, social posts, a sign-in form and the follow-up after the open house
 
-[Claritia](/solutions/real-estate) is an AI marketing platform for email, social posts and forms. For an agent, its main use is getting through the small pile of work that comes with every listing: a page, an email to buyers, a few social posts, a sign-in form, and the floor plan that visitors ask for afterwards.
+[Claritia](/solutions/real-estate) is an AI marketing platform for email, social posts and forms. Agents can use it to announce listings, register open house visitors, send the floor plan the same evening and keep in touch with past clients. It isn't a CRM: it has no deal stages, no call list and no link to Follow Up Boss. You type the listing details in yourself.
 
-You describe the listing once, for example "Open house at 42 Maple Street, Sunday 1 to 3, three bedrooms, big garden," and add your photos. Claritia drafts everything and puts it on a calendar. You then add the details that only someone who's been in the house would know.
+![A sign-up page written by Claritia from one sentence, with a picture, a short text and an email field](/assets/blog/ui/ui-forms-landing-page.webp)
 
-It can also handle the follow-up. When a visitor fills in the sign-in form, a workflow can send the floor plan that evening and a different message to people who say they're thinking of selling. These automatic emails come from your own domain on the Pro plan, but not on Growth.
+#### How a listing campaign works in Claritia
 
-Claritia isn't a CRM, so it won't tell you who to call today. Its forms can pass people on to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several other systems. Follow Up Boss isn't one of them, and there's no MLS feed, so you type in the listing details yourself.
+1. **Describe the listing.** Enter the address, the open house time and the features, such as "42 Maple Street, Sunday 1 to 3, three bedrooms, big garden." Tia, the AI agent, answers with a dated plan for the week.
+2. **Check the drafts.** You get an email to buyers, a reminder, a sign-in form, and posts for the social accounts you've connected. You add the listing photos and correct anything the AI couldn't know.
+3. **Collect visitors.** The form opens from a link on a tablet or from a QR code on the door. It can show one question at a time, and "When are you thinking of moving?" can appear only for buyers and sellers.
+4. **Follow up by answer.** Each form has its own workflow. An if/else step sends buyers the floor plan, and gives people who are thinking of selling a different email. You decide the wording and the delay.
+
+#### Key features for real estate
+
+- **Ready-made forms:** there's an open house template, and a form can also be built from a screenshot or PDF of your paper sign-in sheet. Answers can be exported as a CSV or a PDF.
+- **Separate lists for buyers and neighbors:** keep them apart with tags or a custom field, then send each segment its own update. New contacts that match a segment join it without extra work.
+- **Long delays:** a workflow can wait up to 365 days between steps. A neighbor who said "not now" can get a note after six months and another after a year.
+- **Social posts per listing:** the same news gets a version for Instagram, Facebook, LinkedIn and X. Posts take pictures of up to 5 MB, but the post editor doesn't accept video tours.
+- **A page for the open house:** from the form's Share tab, Tia writes a simple page with a headline, an image, three points and the form. The layout can't be edited, so treat it as a sign-up page and keep the full listing on your own site.
+- **CRM handover:** from Growth, form answers can go to [HubSpot](/integrations/hubspot), [HighLevel](/integrations/gohighlevel) and several other CRMs. The data goes one way, so a change in the CRM doesn't return to Claritia.
+
+![The Share screen of a Claritia form, with a link, an embed code and five ways to show it on a website](/assets/blog/ui/ui-forms-share.webp)
+
+#### Who benefits most
+
+- **Solo agents** can prepare the whole week around an open house in one sitting, including the email that goes out on Sunday evening.
+- **Teams of five** pay one price, and each agent has a login. An agent can write a listing email while the office manager keeps the calendar.
+- **Assistants and coordinators** see each listing's tasks, with a due date and a name for the photos, the flyer and the posts.
+- **Agents with many past clients** can keep all of them on file, because only sent emails count.
 
 #### Claritia pros and cons
 
-If you know what each listing deserves but usually stop after one email and one post, Claritia does most of the drafting for you. Teams also benefit, because five agents pay the same as one.
+It's a good match if the problem is unfinished promotion: listings that get one email and one post because the rest takes too long.
 
-If you're losing leads because nobody calls them back, start with Follow Up Boss. And if you only plan to send a monthly update, MailerLite costs a lot less.
+If leads go cold because nobody calls them, buy Follow Up Boss first. For one market update a month, MailerLite costs $33. HighLevel is the choice if you want booking, texts and a pipeline in one system.
 
 **Where Claritia shines:**
-- **Listings get full promotion**: The page, emails, posts and form are drafted together, so the later ones don't get skipped when the week fills up.
-- **Everyone on the team can log in**: Paid plans have no limit on teammates, whereas Flodesk and Brevo both stop at three.
-- **A bigger list costs nothing extra**: You pay for emails sent, so you can keep every past client and neighbor on file.
+- **The follow-up is ready before the visitors arrive**: The sign-in form and the floor plan email are set up together, so nothing has to be sent by hand on Sunday.
+- **Team size doesn't change the price**: Flodesk and Brevo stop at three logins.
+- **You can see which channel filled the open house**: Form sign-ups are counted for each email and post that carries the campaign's link.
 
 **What could be improved:**
-- **It doesn't replace a CRM**: You'll need a separate one for calls, deals and notes from viewings.
-- **It doesn't connect to Follow Up Boss**: That's a real drawback if your team already runs on it.
-- **There's no calendar booking**: Visitors can fill in a form, but they can't pick a viewing time without another tool.
+- **You'll still need a CRM**: There's nowhere to log calls, track offers or see who to ring today.
+- **No Follow Up Boss connection**: Mailchimp has one, which matters if your team already works there.
+- **Viewings need another tool**: The form's last page can show a Calendly or Google Calendar booking page, but Claritia has no calendar for viewings.
+- **Your own domain for follow-ups starts on Pro**: On Growth, the automatic emails after a form don't come from your domain.
 
 #### Claritia pricing
 
-All [plans](/pricing) include AI drafting, and 2,000 people twice a month comes to 4,000 emails:
+Writing to 2,000 people twice a month takes 4,000 emails, which fits the second of these [plans](/pricing):
 
-- **Free**: $0, with 500 emails and a single login.
-- **Growth**: $59/month ($47 on yearly billing) for 10,000 emails, 5 social accounts and unlimited logins.
-- **Pro**: $199/month ($159 on yearly billing) for 50,000 emails, plus automatic follow-ups from your own domain.
-- **Scale**: $499/month ($399 on yearly billing) for 200,000 emails.
+- **Free**: $0, with 500 emails, 100 form submissions, one social account and a single login.
+- **Growth**: $59/month ($47 on yearly billing) for 10,000 emails, 2,500 submissions, 5 social accounts and unlimited logins.
+- **Pro**: $199/month ($159 on yearly billing) for 50,000 emails, with follow-ups from your own domain.
+- **Scale**: $499/month ($399 on yearly billing) for 200,000 emails, with forms on your own domain.
 
 ### 2. MailerLite
 

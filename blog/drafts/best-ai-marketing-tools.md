@@ -49,7 +49,7 @@ There's one recommendation per job, with prices for monthly billing:
 | Video | [Blotato](https://www.blotato.com/pricing) | Makes short videos with voices and captions | 7-day trial, card needed | $29 |
 | Whole campaigns | [Claritia](/pricing) | Plans and drafts the email, posts and form together | Yes, 500 emails a month | $59 |
 
-Prices were read on December 22, 2026, except for Canva on December 28 and Claritia on December 29. Canva's prices differ by country, so check its page for yours.
+Prices were read on December 22, 2026, except for Canva on December 28 and Claritia on January 2, 2027. Canva's prices differ by country, so check its page for yours.
 
 ### 1. Claude for writing and planning
 
@@ -398,7 +398,11 @@ The [plans](https://www.blotato.com/pricing) are based on accounts and credits:
 - **Pricing:** Free for 500 emails a month, then $59, $199 or $499
 - **What stands out:** it starts from your goal and prepares every piece together
 
-[Claritia](/platform/ai) is an agentic marketing platform. The other tools here each do one job, while Claritia plans a campaign and drafts the emails, social posts and forms for it. You tell it something like "Tell customers they can book a free setup call in our October setup week," and it lays the pieces out by day:
+[Claritia](/platform/ai) is an agentic marketing platform. The other tools here each do one job. Claritia plans a campaign, drafts its emails, social posts and forms, then sends, publishes and counts the results. In the terms of this guide, it does the work of Brevo, Buffer and Tally, with an AI agent called Tia doing the first drafts.
+
+#### How a campaign comes together in Claritia
+
+You give Tia one sentence, such as "Tell customers they can book a free setup call in our October setup week." She writes the goal, dates, brief, pieces and tasks, and lays the pieces out by day:
 
 :::week
 title: The week before October setup week
@@ -408,11 +412,30 @@ Wed | mail | An invitation to customers | 10:00
 Fri | instagram | Three days left to book | 17:00
 :::
 
-The form comes first because everything else asks people to fill it in. Each social post is worded for its network, so one piece of news becomes four different posts:
+The form comes first because everything else asks people to fill it in. Then the drafts arrive, and there are three ways to change them. You can click and type, ask Tia for a different version, or drag a piece to another day.
+
+Each social post is worded for its network, so one piece of news becomes four different posts:
 
 ![One idea turned into four posts by Claritia, one each for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
 
-You can edit everything. Simple follow-up is covered as well, such as an email that thanks people for filling in the form and a reminder a few days later.
+Once it's live, the parts stay connected. Someone who fills in the form is saved as a contact, gets a confirmation email and appears in the campaign's results, next to the post or email that brought them.
+
+#### Key features
+
+- **Brand import:** Claritia reads your website and saves the logo, colors, fonts, button style and voice. Emails and forms use them from the first draft, where a chat assistant needs the details pasted in.
+- **Email editor:** 112 templates, 29 ready sections, and previews for Gmail, Apple Mail, Outlook and Yahoo. Every plan has A/B tests, automated workflows and sends timed to each person's usual hour.
+- **Social scheduling:** month, week and list calendars, a check for missing pictures or texts that are too long, and one inbox for comments. Fill with Tia drafts posts for next week's free slots.
+- **Forms:** over 1,000 templates, questions that depend on earlier answers, calculations, file uploads up to 20 MB and multi-page forms people can finish later. Thank-you pages can show a Calendly or Google Calendar booking page.
+- **Ready workflows:** 28 complete sequences, such as a webinar series from sign-up to meeting. You change the words and the waiting times.
+- **Sources for each answer:** a form answer keeps its campaign, source and ad click ID. You can tell whether the LinkedIn post or the email did more.
+
+![A form that Tia built in Claritia from one request, with the chat on the left and the form on the right](/assets/blog/ui/ui-forms-build.webp)
+
+#### Who benefits most
+
+- **The only marketer at a small software company** gets one calendar for everything and stops copying text between three tabs.
+- **Founders** can start from a goal when they don't yet know which emails and posts they need.
+- **Two or three people who share marketing** can assign tasks, comment on a draft and name one approver for a piece.
 
 #### Claritia pros and cons
 
@@ -428,16 +451,17 @@ If you only do one of these jobs regularly, a separate tool is cheaper. Brevo co
 **What could be improved:**
 - **It costs more than a small set of tools**: Growth is $59, compared with $21 for the paid plans of Brevo and Buffer plus free Tally forms.
 - **Only four networks**: LinkedIn, Instagram, X and Facebook are supported, against 12 on Buffer.
-- **It doesn't do SEO or video**: You'd keep Surfer or Blotato for those.
+- **No design, SEO or video**: Tia doesn't make images, and the post editor takes pictures only. You'd keep Canva for graphics, and Surfer or Blotato for the other two.
+- **Free forms have a limit**: The Free plan shows 100 answers a month. Later ones are saved but hidden until the next month or an upgrade, while Tally's are unlimited within fair use.
 
 #### Claritia pricing
 
 You can stay on Free for as long as you like or move to [a paid plan](/pricing):
 
 - **Free**: $0. One person, 500 emails, 100 AI credits and 100 form answers a month.
-- **Growth**: $59/month, or $47 a month for a full year. 10,000 emails and 5 social accounts.
-- **Pro**: $199/month, or $159 a month for a full year. 50,000 emails and 15 social accounts.
-- **Scale**: $499/month, or $399 a month for a full year. 200,000 emails and 50 social accounts.
+- **Growth**: $59/month, or $47 a month for a full year. 10,000 emails, 2,500 form answers and 5 social accounts.
+- **Pro**: $199/month, or $159 a month for a full year. 50,000 emails, 10,000 form answers and 15 social accounts.
+- **Scale**: $499/month, or $399 a month for a full year. 200,000 emails, unlimited form answers and 50 social accounts.
 
 ## Which AI marketing tools should you choose?
 

@@ -4,7 +4,7 @@ description: Compare the best Jotform alternatives for 2027. See which form buil
 category: Forms
 kind: form
 date: 2026-10-27
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 There isn't much Jotform can't do. It has a huge template library, a widget for almost any field, and payments, signatures and approvals in one place. If you're the only person building forms, you may never have a reason to leave.
@@ -58,7 +58,7 @@ If you're moving as a team, read the last column first:
 | [Zoho Forms](https://www.zoho.com/forms/) | Zoho users | 3 forms, 500 submissions a month | $10 a month | 1 on free and Basic, 10 on Standard |
 | [Formstack](https://www.formstack.com/) | Approvals and paperwork | No free plan, free trial | $83 a month | 1 builder on Forms |
 
-We checked every company's own page on December 22, 2026, and Claritia's on December 29. For Zoho Forms, the limits were read on December 26 and the price on December 29.
+We checked every company's own page on December 22, 2026, and Claritia's on January 2, 2027. For Zoho Forms, the limits were read on December 26 and the price on December 29.
 
 The "paid from" price can be misleading for a team, since some of those plans are for one person. This is the cheapest paid plan with room for four people:
 
@@ -85,38 +85,60 @@ Zoho Forms Standard has room for ten people at that price. Formstack's Suite cos
 - **Pricing:** Free plan; from $59/month for Growth, or $47 with yearly billing; 14-day free trial
 - **What stands out:** each form can send its own follow-up emails, and extra teammates cost nothing
 
-[Claritia](/) is an AI marketing platform that puts forms, email, social posts and campaigns together. You'd choose it over Jotform for what happens once the form has been sent. A new submission can start an email workflow that replies, waits a few days, and then sends something different depending on what the person answered.
-
-Suppose somebody asks for a demo of your field service app on a Sunday evening. Claritia can send them the product guide a minute later, and your sales team can call on Monday with the answers in front of them. The AI drafts those emails, and you edit them once.
-
-Rebuilding a Jotform is fairly quick. You describe the form in a sentence, or pick from 1,000 templates, and then check the questions. A Jotform import isn't listed, so expect to do this for each form. Forms can calculate a price and take a deposit through Stripe as well, starting on Growth, as this quote form does:
+[Claritia](/) is an AI marketing platform with forms, email, workflows and social posts. It removes the two Jotform limits that bother teams most: paid plans include unlimited users, and no plan caps the number of forms. It also takes over the email after the form. It's a weaker match for Jotform's widgets, approvals and mobile app.
 
 ![A Claritia plan quote form that adds up the cost for 40 people and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
-The price follows the number of emails you send. A fourth colleague or a fortieth form doesn't change the bill, which is the opposite of how Jotform's limits work.
+### How to rebuild a Jotform in Claritia
+
+1. **Give Tia the form.** There's no import from a Jotform link. Tia, the AI agent, can work from a screenshot, a PDF, pasted questions or a one-sentence description. A whole form uses about 10 credits, and Free includes 100 a month.
+2. **Or use a template.** The library has over 1,000, including quotes, job applications, agreements and event sign-ups.
+3. **Rebuild the logic.** In the Logic tab, set which answer shows a question, skips to a page or ends the form. Then use Test logic to follow the path.
+4. **Add prices.** Calculations can multiply, compare and round. The quote above adds onboarding only when it's chosen, and charges a share of the total.
+5. **Invite the team.** Each person gets a login as an owner or a member. Anyone can fix a typo in a form without asking the one account holder.
+6. **Change the embed on your site.** The Jotform version can stay live until the new one has been checked.
+
+### Key features
+
+- **77 field types:** the Add menu covers file uploads (20 MB), signatures, a matrix, ranking, a map pin, quiz questions and a repeating group, which lets someone add several products or people.
+- **A workflow for each form:** it's created with the form and starts with a confirmation and a team alert. You can build it out to 50 steps, with delays, branches, Slack messages and webhooks.
+- **Ready-made follow-ups:** there are 28 complete workflows. "Webinar sign-up to meeting", for instance, has five emails over 12 days.
+- **Save and continue:** people can leave a long form and finish through a link within 30 days.
+- **Retention settings:** you choose how long answers are kept. That helps with job applications, which many companies don't want to store forever.
+- **Exports and connections:** answers can be downloaded as CSV or PDF, or sent to tools such as Google Sheets, Airtable, Notion, Dropbox and Trello.
+
+![Claritia's Share screen, with a hosted link, a two-line embed and options to open the form in the page, as a popup or from a side tab](/assets/blog/ui/ui-forms-share.webp)
+
+### Who benefits most
+
+- **Teams that share one Jotform password** get separate logins without an Enterprise contract.
+- **Sales and marketing** see each request with its source, and can send it to HubSpot, Pipedrive or another CRM.
+- **People operations** can collect applications with CVs attached and set when they're deleted.
+- **Agencies and multi-product companies** can keep seasonal forms instead of deleting them to stay under 25 or 50.
 
 ### Claritia pros and cons
 
-Claritia is a good choice for a software company that gets demo and quote requests through forms and is slow to answer them. It also gives everybody a login on any paid plan.
+Claritia is a good choice for a software company that gets demo and quote requests through forms and is slow to answer them. It costs more than a form builder because it includes an email tool, so the sum works best if you'd cancel one.
 
-If your forms are mostly internal paperwork, you'd be paying for marketing tools you won't open. Fillout covers the user problem for less, and Formstack is better at formal approvals.
+For internal paperwork, look elsewhere. Fillout solves the user problem for $15 a month, Cognito Forms handles order forms with approvals, and Formstack is better at formal sign-off.
 
 **Where Claritia shines:**
-- **It answers people for you**: Someone who fills in a form at night hears from you straight away, without a separate email tool.
-- **There's no cap on forms**: That's true on the Free plan too, so last year's conference form can stay where it is.
-- **Uploads, logic and calculations aren't held back**: They're on every plan. Payments and e-signatures come with Growth.
+- **The price ignores headcount**: A fourth colleague or a fortieth form doesn't change the bill. Jotform counts both.
+- **Uploads, logic and calculations are on Free**: Only payments, signatures, CRM connections and removing the badge wait for Growth.
+- **Follow-up is built in**: You can answer someone at night, write again two days later and change course when they click, without a second subscription.
 
 **What could be improved:**
-- **It has fewer connections than Jotform**: The list of apps is shorter, and you can't use Zapier or Make with it yet.
-- **There's no mobile app**: Jotform has one for filling in and managing forms, while Claritia runs in your phone's browser.
-- **The Free plan is for one person**: It takes 100 submissions a month and shows a Claritia badge, so a team will need Growth.
+- **No Zapier or Make**: Jotform connects to far more apps. Check the built-in list, or plan to use webhooks.
+- **No mobile app**: You'd open Claritia in your phone's browser, and there's no app for filling in forms on site.
+- **Signatures have no certificate**: A drawn name is saved with the answer. Contracts that need proof of signing should go through DocuSign or PandaDoc.
+- **The Free plan is for one person**: It takes 100 submissions a month and shows a badge, the same number of answers as Jotform's free plan.
 
 ### Claritia pricing
 
 You get 14 days of Pro to begin with, no card needed. [Paid plans](/pricing) all have unlimited teammates:
 
 - **Free**: $0. 100 submissions, 500 emails and 100 AI credits a month.
-- **Growth**: $59/month, or $47 on yearly billing. 2,500 submissions, 10,000 emails, 2,000 AI credits, and connections to HubSpot and other CRMs.
+- **Growth**: $59/month, or $47 on yearly billing. 2,500 submissions, 10,000 emails, 2,000 AI credits, payments, signatures, and connections to HubSpot and other CRMs.
 - **Pro**: $199/month, or $159 on yearly billing. 10,000 submissions, 50,000 emails and 7,500 AI credits.
 - **Scale**: $499/month, or $399 on yearly billing. Unlimited submissions, 200,000 emails, 20,000 AI credits, Salesforce and your own domain for forms.
 

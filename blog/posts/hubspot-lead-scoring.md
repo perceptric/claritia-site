@@ -5,7 +5,7 @@ description: HubSpot lead scoring, step by step. See which HubSpot plans include
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 HubSpot lead scoring gives your contacts, companies and deals points for who they are and what they do, so your team knows who to call first. It comes with the Professional and Enterprise plans of Marketing Hub and Sales Hub.
@@ -377,21 +377,34 @@ Claritia fills a HubSpot score with data. Zoho CRM and Freshsales can score lead
 
 ### 1. Claritia
 
-[Claritia](/) is our agentic marketing platform, and it helps when your HubSpot fit rules have nothing to score. It builds the form that asks for company size or role, sends each answer to the HubSpot contact property you choose, and follows up with the lead by email. It has no lead scoring of its own.
+[Claritia](/) has no lead scoring of its own, and it can't read a HubSpot score. It's an agentic marketing platform that helps when your HubSpot fit rules have nothing to score. It asks for the missing facts in a form, puts each answer in the HubSpot contact property you choose, and follows up with the lead by email.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Hidden fields can carry UTM tags, the page and the referrer, so you can score by source too. The [HubSpot integration](/integrations/hubspot) works both ways, so a change in one place appears in the other:
+**How it fills a fit score:** start from the rules you wrote in step 3. For each one, add a question with set choices, such as "1 to 19", "20 to 200" and "More than 200". Tia, the AI agent, can draft the whole form from that list. Then sign in to HubSpot under **Apps** and match each question to the property your rule reads. From then on, every submission creates a contact or updates the one with that email, and HubSpot scores it.
 
-![A contact in HubSpot and the same contact in Claritia, with the job title and company matching on both sides](/assets/blog/ui/ui-email-crm-sync.webp)
+The same answer can go to other tools too. Here a new lead reached HubSpot, a Slack channel and a Google Sheet:
 
-What you get depends on the plan:
+![Claritia's Integrations screen with HubSpot, Slack and Sheets switched on, and a note that Ivy Lee's answers went to all three](/assets/blog/ui/ui-forms-integrations.webp)
 
-- **Every paid plan, from $59 a month ($47 yearly):** form calculations, which add up points as someone answers, and the HubSpot connection. The free trial has both. The Free plan has the calculations and no HubSpot.
-- **Pro, $199 a month ($159 yearly):** follow-ups from your own domain, and inbox health.
-- **Scale, $499 a month ($399 yearly):** unlimited form submissions, and Salesforce sync that works both ways.
+**What it can do around a score:**
 
-Your scores still live in HubSpot, so you need a HubSpot plan that has them. Claritia's answers arrive as contact properties, which suit fit rules, so test any rule that counts form submissions before you rely on it. Claritia's marketplace is also smaller than HubSpot's, and its Zapier and Make apps aren't listed yet.
+- **Short forms that still ask enough:** form logic shows the budget question only to companies above a size you pick, so small ones see fewer fields.
+- **Source as a fact:** hidden fields carry UTM tags, the page and the referrer. Map them to properties, and a rule can add points for people who came from the pricing page.
+- **Points inside the form:** a calculation can add up points as someone answers, and the total can go to a number property. It's fixed once the form is sent.
+- **Different emails by fit:** a workflow can check the answers with if/else branches. Companies over 200 people can get a demo invitation, and everyone else a guide.
+- **Segments and engagement:** Claritia rates each contact from **Not active** to **Very active** by itself. Segments can combine that level with a field, a tag or the source, which is useful for choosing who gets a newsletter.
+
+**Who benefits most:** marketing operations people whose fit rules keep finding empty fields, and small teams that want leads to hear back before HubSpot has finished sorting them.
+
+What you pay depends on where the answers go:
+
+- **Free, $0:** form calculations, logic and segments for 100 submissions a month, without HubSpot.
+- **Growth, $59 a month ($47 yearly):** the [HubSpot integration](/integrations/hubspot), 2,500 submissions and 10,000 emails. The 14-day trial has the connection too.
+- **Pro, $199 a month ($159 yearly):** 10,000 submissions, follow-ups from your own domain, and the Deliverability screen.
+- **Scale, $499 a month ($399 yearly):** unlimited form submissions, and Salesforce, the one CRM that syncs both ways.
+
+**Limits to know first:** your scores still live in HubSpot, so you need a HubSpot plan that has them. The connection only sends form answers, so Claritia can't start an email when a score passes your threshold. Use a HubSpot workflow for that. Claritia also doesn't see page visits. Its answers arrive as contact properties, which suit fit rules, so test any rule that counts form submissions before you rely on it.
 
 :::banner picture
 title: Start from a finished enterprise demo form
@@ -455,4 +468,4 @@ If your fit rules keep finding empty fields, fix the form first. Three questions
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a form with those questions and a follow-up email, free for 14 days.
 
-The [HubSpot integration](/integrations/hubspot), which feeds those answers to your score, is on every paid plan and in the free trial.
+The [HubSpot integration](/integrations/hubspot), which sends those answers to the properties your score reads, is on every paid plan and in the free trial.

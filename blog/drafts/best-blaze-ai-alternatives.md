@@ -42,7 +42,7 @@ This table assumes one person with five social accounts, billed monthly. Blaze i
 | [Okara](#6-okara) | Articles, ads and social media | Not mentioned | $129 or $249 |
 | [Marblism](#7-marblism) | Calls, inbox and posts | Cold emails and replies | $44 |
 
-We took the prices from each company's pricing page on December 22, 2026, and from Claritia's on December 29.
+We took the prices from each company's pricing page on December 22, 2026, and from Claritia's on January 2, 2027.
 
 ### 1. Claritia AI
 
@@ -50,39 +50,65 @@ We took the prices from each company's pricing page on December 22, 2026, and fr
 
 - **Best for:** businesses with a list of past customers they rarely write to
 - **Pricing:** starts free; Growth is $59/month with 5 social accounts
-- **What stands out:** one request gives you emails, posts and a form that belong together
+- **What stands out:** it writes the social posts and also emails the people who already know you
 
-[Claritia AI](/) is an AI marketing platform for email, social media and forms. Like Blaze, it plans and writes your marketing for you. The difference is that it also sends email, so it can reach people who've already bought from you as well as your followers.
+[Claritia AI](/) is a marketing platform with an AI agent, Tia, for email, social media and forms. Like Blaze, it writes posts in your brand's voice and publishes them. It also sends campaigns to your contact list and follows up automatically, which Blaze doesn't mention.
 
-You start with a goal. If you make a backup tool for websites and type "ten new yearly plans in June," it plans a few weeks around that: a couple of emails to past customers, some posts, and a short form where people can ask for help with the setup. When someone fills in the form, an automatic reply can go out straight away, even if you're busy fixing a bug.
+Check the networks first. Claritia posts to LinkedIn, Instagram, X and Facebook, and the post editor takes pictures only. If you need TikTok, YouTube or video, Blaze lists 19 platforms and makes the clips too.
 
-Everything sits on a calendar, where you can read it and change it. Later, the results show which email or post brought people in, so you know what to repeat next time.
+![A month of 16 scheduled posts for LinkedIn, Instagram, X and Facebook in Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
 
-Blaze is ahead on social media coverage. It lists 19 platforms, while Claritia posts to four: LinkedIn, Instagram, X and Facebook. Claritia also doesn't write website pages or blog posts, which Blaze does on its $149 plan.
+#### How a month of posts and emails works in Claritia
+
+1. **Import your brand.** Claritia reads your website for the colors, fonts, tone and a short description of your offer. You can edit all of it and add words the AI should avoid.
+2. **Give it a goal.** "Ten new yearly plans in June" from a company that makes a website backup tool becomes a few weeks of dated emails and posts, with a form at the end of the links.
+3. **Fill the gaps.** Fill with Tia drafts posts for the free slots in next week's calendar. You can also write one post yourself and adapt it for each account.
+4. **Add the pictures.** Choose them from your library or upload files of up to 5 MB. The editor tells you before scheduling if Instagram still needs one.
+5. **Pick the times.** Use the next free slot, a set time, or Best times. Posts can be dragged to another day later, and the scheduled post moves with them.
+6. **Email your past customers.** The email is drafted from the same brief, with the same offer and dates as the posts.
+
+#### Key features
+
+- **Approve posts:** drafts are shown one at a time, so you can go through a week in one sitting. Any teammate can approve, and posts that fail show the reason with a Try again button.
+- **Comment inbox:** comments wait under Needs reply until you've dealt with them. Tia suggests an answer, or you can add a link to your form.
+- **Email to chosen groups:** pick people by tag, list, country, join date or how recently they clicked. A past customer can get a different email from someone on the waitlist.
+- **Automatic replies:** a person who asks for help through your form gets a confirmation straight away. A second email can follow a few days later.
+- **Sign-ups from social:** analytics cover 7, 30 or 90 days and show reach, engagement and top posts. They also count the sign-ups that came from social.
+- **Credits without video costs:** a chat step uses 1 credit on the standard model. Growth has 2,000 a month. On Blaze Creator, a single video takes 70 of the 600 credits.
+
+![An announcement email written by Tia in Claritia, with the request on the left and a heading selected for editing](/assets/blog/ui/ui-email-write.webp)
+
+#### Who benefits most
+
+- **Solo founders with existing customers** can sell an upgrade to people who already trust them, and keep their page active with the same material.
+- **Small SaaS teams** can share the account, because paid plans don't limit logins. Blaze Creator is for one user.
+- **Product marketers** see whether the post or the email brought in the trial, and can repeat the better one.
 
 #### Claritia AI pros and cons
 
-If you have a few hundred past customers and the last time they heard from you was a receipt, Claritia is the best fit in this guide. A short email to people who already trust you will often bring in sales sooner than a month of posts.
+If you have a few hundred past customers and the last time they heard from you was a receipt, Claritia is the best fit in this guide.
 
 If you only want social posts, you don't need to spend $59. SocialBee writes and schedules them for $29, and Metricool can do the scheduling for free.
 
-**Where Claritia AI shines:**
+**Where Claritia shines:**
 - **Email and social media cover the same offer**: You won't be promoting one thing on Instagram and another in your newsletter.
 - **Contacts are unlimited**: You can keep every past customer on the list without paying more for it.
+- **Results in sign-ups**: A campaign lists each post and email with the number of people it brought in.
 
 **What could be improved:**
 - **No TikTok, YouTube or Pinterest**: If your product sells through video, choose Ocoya or stay with Blaze.
+- **Tia doesn't make images**: You supply every picture. Predis.ai can create them for you.
+- **No reposting or first comments**: Old posts aren't repeated automatically, which SocialBee does well.
 - **It costs $10 more than Blaze Creator**: That's only worth it if you'll use the email side.
-- **The Free plan is limited**: It includes 500 emails, 100 AI credits and one social account, which is enough to try it on something small.
 
 #### Claritia AI pricing
 
 [Each plan](/pricing) includes the AI agent, email, social media and forms, and you can test Pro free for 14 days:
 
-- **Free**: $0, with one social account and 500 emails a month.
-- **Growth**: $59/month, or $47 with yearly billing. 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 with yearly billing. 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 with yearly billing. 50 social accounts and 200,000 emails.
+- **Free**: $0, with one social account, 500 emails and 100 AI credits a month.
+- **Growth**: $59/month, or $47 with yearly billing. 5 social accounts, 10,000 emails and 2,000 credits.
+- **Pro**: $199/month, or $159 with yearly billing. 15 social accounts, 50,000 emails and 7,500 credits.
+- **Scale**: $499/month, or $399 with yearly billing. 50 social accounts, 200,000 emails and 20,000 credits.
 
 ### 2. SocialBee
 

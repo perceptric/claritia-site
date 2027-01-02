@@ -58,7 +58,7 @@ When you compare tools, use the list size you expect a year from now. If you hav
 | [Klaviyo](#7-klaviyo) | Online stores | Not mentioned | More than $150 |
 | [beehiiv](#8-beehiiv) | Earning from the newsletter | 2 | Between $139 and $199 |
 
-Prices are from each company's website, read on December 22, 2026, and December 29 for Claritia. Seats and prices are for the plan most like Comfort: Standard for Zoho, Marketer for GetResponse, Starter for ActiveCampaign, Email for Klaviyo and Lite for beehiiv. Where you see a range, we only know the prices on either side of 12,000.
+Prices are from each company's website, read on December 22, 2026, and January 2, 2027 for Claritia. Seats and prices are for the plan most like Comfort: Standard for Zoho, Marketer for GetResponse, Starter for ActiveCampaign, Email for Klaviyo and Lite for beehiiv. Where you see a range, we only know the prices on either side of 12,000.
 
 ### 1. Claritia
 
@@ -66,39 +66,62 @@ Prices are from each company's website, read on December 22, 2026, and December 
 
 - **Best for:** businesses where the newsletter has become one of many marketing jobs
 - **Pricing:** Growth from $59/month, Pro from $199/month, and a small Free plan
-- **What stands out:** it plans and writes the emails, posts and form for a launch in one go
+- **What stands out:** unlimited contacts and logins, with social posts and forms in the same account
 
-[Claritia](/) is an AI marketing platform for email, social media and forms. It's aimed at the point where a newsletter alone stops being enough. If the makers of an AI notetaker open the waitlist for a mobile app, for example, that calls for an announcement, a reminder, a page with a form, and several days of posts. In MailerLite you'd make the emails and the page. In Claritia you type the goal and get drafts of everything on one calendar, ready to edit.
+[Claritia](/) is an AI marketing platform for email, social media and forms. It fits the last row of the table above, when a growing company has more to send and post than one person can write. It isn't a way to make a weekly newsletter cheaper: at every size in the chart above, MailerLite costs less. What you'd pay for is the work around the newsletter, and the freedom to add people and contacts without a new tier.
 
-[The email side](/platform/email) covers what you're used to. There are automations with branches and delays, A/B tests, and segments that you describe in a sentence instead of building with filters. The editor starts from a prompt, so you can ask for a layout and then change it by hand.
+#### How Claritia handles a growing list
 
-Two things from MailerLite are missing. Claritia has no website builder, and you can't sell downloads with it. If you rely on either, you'd have to move those somewhere else as well.
+1. **You bring the list over as a CSV.** A file can have up to a million rows. Claritia cleans the addresses, removes repeats and disposable ones, and records how each person agreed to hear from you.
+2. **It sorts people by activity.** Every contact gets an engagement rating, from Not active to Very active, and there are ready views for people who opened in the last 30 days and people who never have.
+3. **You describe who should get the next email.** Type "customers who haven't clicked in 90 days," and Tia, the AI agent, writes the rule. You can change each condition, and the count updates as you do.
+4. **The email gets written and tested.** Tia drafts it in your colors and tone, you edit it, and up to four versions can go to part of the list first.
+5. **The same news becomes posts.** From the campaign's brief, you get drafts for LinkedIn, Instagram, X and Facebook, with a date for each.
 
-The pricing also works differently, because you pay per email sent. That's good for a long list that hears from you once a month. For a weekly newsletter, Claritia costs more than MailerLite at every size in the chart above.
+![A segment in Claritia made from one sentence, with two conditions and the 312 people who match](/assets/blog/ui/ui-email-segment.webp)
+
+#### Key features
+
+- **Segments that keep themselves current:** conditions include tags, custom fields, topics, country, join date, engagement and activity in one campaign or in the last 1 to 365 days. You can group them with "all" and "any" and exclude people. Someone who starts matching joins without an import.
+- **A/B tests that finish the job:** you compare the subject line, the preview text or the whole email. By default the test uses 20% of the list and waits four hours, and then the version with more clicks or opens goes to everyone else.
+- **A limit on how often people hear from you:** the default is three marketing emails per person in seven days, and quiet hours from 21:00 to 8:00. Both can be changed. On a team where several people send, this keeps one contact from getting four emails in a week.
+- **Workflows with up to 50 steps:** they can start from a form, a list, a link click, a Stripe payment or an event from your app. MailerLite Comfort caps the number of automations at 50, and Claritia allows 100 workflows on every plan.
+- **Gradual sending:** a large campaign can go out over 2 to 72 hours, which spreads the replies and the visits to your website.
+- **A post calendar beside the emails:** you write one text, adjust it for each network and pick a time. A counter follows the strictest limit, and a missing picture is flagged before you schedule.
+
+![One line about a feature launch turned into posts for LinkedIn, Instagram, Facebook and X in Claritia](/assets/blog/ui/ui-social-posts.webp)
+
+#### Who benefits most
+
+- **Marketing teams of four or more** stop sharing logins. Comfort has three seats, and Claritia's paid plans have no limit.
+- **Companies with a long list and few sends** pay for what goes out. With 20,000 contacts and two emails a month, you'd use 40,000 emails, which is $104.
+- **Product marketers** get the announcement, the reminder and a week of posts from one brief.
+- **Sales teams** receive form answers in HubSpot, Pipedrive or another CRM from the Growth plan. The data goes one way, from Claritia to the CRM.
 
 #### Claritia pros and cons
 
-Claritia is worth the higher price if it saves you from paying for a social scheduler and a form builder too, or from spending your evenings doing that work by hand.
+Consider Claritia if you already pay for a social scheduler or a form builder next to MailerLite, or if posts are the job that never gets done. [The email side](/platform/email) is complete enough to replace MailerLite's newsletters and automations.
 
 If MailerLite's cost is your only complaint, this isn't the answer. EmailOctopus and Flodesk are both much cheaper for sending a newsletter.
 
 **Where Claritia shines:**
-- **It covers the work around the newsletter**: Posts for LinkedIn, Instagram, X and Facebook are written and scheduled next to the emails.
-- **More people can help**: Paid plans have unlimited logins, so a fourth or fifth teammate doesn't force an upgrade.
-- **Contacts are free to store**: You won't need to prune old subscribers to stay under a tier.
+- **Old subscribers cost nothing**: You don't have to prune the list to stay below a tier, although removing people who never open still helps delivery.
+- **Growing teams aren't penalized**: The fifth person to log in costs the same as the first.
+- **Social media is part of the plan**: Growth connects five accounts, so you can drop a separate scheduler.
 
 **What could be improved:**
-- **It's expensive for weekly senders**: A list of 12,000 needs 48,000 emails a month, which takes the $199 Pro plan.
-- **No websites or digital products**: MailerLite includes both on its paid plans.
-- **A Free plan for testing only**: With 500 emails a month, it won't carry a real newsletter.
+- **It's expensive for weekly senders**: A list of 12,000 needs 48,000 emails a month. That's more than Growth can send, so you'd pay $199 for Pro.
+- **No website builder or digital products**: MailerLite includes both on its paid plans. Claritia makes simple landing pages for a form, without a layout editor.
+- **No newsletters from a blog feed**: Each issue has to be written or drafted from a prompt.
+- **Lighter reports than a store needs**: There's no revenue, heatmap or device report. Klaviyo is the better tool for that.
 
 #### Claritia pricing
 
-Extra emails can bridge the gap between two [plans](/pricing):
+Every paid [plan](/pricing) has unlimited contacts and logins. They differ in volume:
 
-- **Free**: $0 for 500 emails and 1 person.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, plus up to three packs of 10,000 at $15 each.
-- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, plus up to five packs of 10,000 at $10 each.
+- **Free**: $0 for 500 emails and 1 person, enough to try the editor.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, and up to three packs of 10,000 at $15 each.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, up to five packs at $10 each, and a report of bounces and complaints by mailbox provider.
 - **Scale**: $499/month, or $399 billed yearly. 200,000 emails, with more for $7 per 10,000.
 
 ### 2. EmailOctopus

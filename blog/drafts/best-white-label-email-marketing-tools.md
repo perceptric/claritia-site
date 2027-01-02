@@ -51,7 +51,7 @@ The price column is for an agency with six clients, where each client has 1,500 
 | [Brevo](#6-brevo) | Clients who own their account | Not stated | Yes, from $18 | $108 |
 | [MailerSend](#7-mailersend) | Emails sent by client websites | Not stated | Yes, from $35 | $35, website emails only |
 
-"Not stated" means the pricing page doesn't say, so it isn't necessarily a no. Everything comes from the companies' own pages, read on December 22, 2026, or December 29 for Claritia.
+"Not stated" means the pricing page doesn't say, so it isn't necessarily a no. Everything comes from the companies' own pages, read on December 22, 2026, or January 2, 2027 for Claritia.
 
 ### 1. HighLevel
 
@@ -101,28 +101,57 @@ Emails, texts, phone numbers and AI are charged separately on all of them.
 - **Pricing:** from $59/month for each client; Free plan for trying it out
 - **What stands out:** drafts start in the client's own colors, fonts and tone
 
-[Claritia](/solutions/agencies) is an AI marketing platform for email, social posts and forms. It isn't a white label product, because the app shows Claritia's name and no plan changes that. It's on this list for agencies whose clients only ever see the finished work.
+[Claritia](/solutions/agencies) is an AI marketing platform for email, social posts and forms. It isn't a white label product: the app shows Claritia's name, and no plan changes that. If clients have to log in and see your logo, choose HighLevel. It's on this list for agencies that do the work themselves, because the client's customers see the client's brand in the emails, posts and forms.
 
-You begin by giving it the client's website. Claritia learns their colors, fonts and way of writing from it, and keeps notes that you can correct. Then you describe what you need, such as "get people to try the new reporting dashboard before their trial ends," and it drafts an email, some posts and a form that look like they belong to that company. You edit them, and the campaign goes out from the client's own domain.
+#### How client work runs in Claritia
 
-So the client's customers see only the client's brand. If you invite the client in, however, they'll see Claritia in the app. If you want clients to believe the software is yours, choose HighLevel instead.
+1. **Open a workspace for the client.** Each brand has its own workspace and plan, so contacts, sending domain, results and billing stay apart from your other clients.
+2. **Import the client's brand.** You enter their website, and Claritia saves the logo, colors, fonts, buttons, photos and a description of how they write. You correct it once, and every draft starts from it.
+3. **Connect their domain and accounts.** Emails are sent from the client's own address after the DKIM, SPF and DMARC records are added. Their LinkedIn, Instagram, X and Facebook accounts are connected for posting.
+4. **Plan the month.** You type a goal, such as "get people to try the new reporting dashboard before their trial ends." Tia, the AI agent, drafts the emails, a form, the posts and a task list with dates.
+5. **Get the client's approval.** You can name the client as the approver of a piece, which means they join the workspace and see Claritia's name. Or you show them the draft yourself and keep them out of the app.
+6. **Report the sign-ups.** The campaign's results show how many people signed up and which email or post they came from.
 
-Some of the branding depends on the plan. Automatic emails after a form is filled in come from the client's domain on Pro, and putting forms on the client's own web address needs Scale.
+![A client-style report in Claritia with 214 sign-ups in 14 days, split between two emails, an Instagram post and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
+
+#### Where Claritia's name comes off
+
+- **Forms on every paid plan:** the Claritia badge is removed from Growth up. On Free it stays.
+- **Links in emails, from Pro:** you can track clicks through the client's own domain. Someone who hovers over a link then sees an address they know.
+- **Form follow-ups, from Pro:** the automatic email after a form is filled in can come from the client's domain.
+- **Form addresses, on Scale only:** forms and their landing pages can live on the client's web address. On lower plans you can embed the form in the client's website, so visitors don't see another address.
+
+#### Key features
+
+- **Campaign templates of your own:** you save a launch or webinar campaign and reuse it with a new start date. The brief, tasks and timing carry over, and the emails are drafted again for the next launch.
+- **Tasks with owners:** To do, Doing, In review, Blocked and Done, with subtasks, comments and due dates. An account manager can see what's late without a separate project tool.
+- **Automations from ready versions:** 28 workflows with 100 written emails cover trials, webinars, overdue invoices and more. You adapt one to the client and publish it.
+- **Answers sent to the client's tools:** form leads can go to HubSpot, Pipedrive, Google Sheets, Slack and others, so the client sees them where they already work.
+
+![A week of launch work planned in Claritia for one brand, with four emails, a workshop form and five social posts by day](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+#### Who benefits most
+
+- **Agencies with a monthly retainer** for email and social media make all of it from one plan per client.
+- **Account managers** get a first draft that already has the client's look, which shortens the first weeks with a new account.
+- **Freelancers** with a few clients can offer forms and posts as well as newsletters without buying three tools.
+- **Clients who want to check the work** can join at no extra cost, as long as they don't mind seeing another company's name.
 
 #### Claritia pros and cons
 
-It's a good match if you sell clients a monthly package that includes email and social media, since the same tool drafts all of it.
+It's a good match if you sell clients a package that includes email and social media, since the same tool drafts both.
 
-If you only send newsletters for them, it's too expensive. Six clients cost $354 a month here, compared with $108 on Brevo.
+If you only send newsletters for them, it's too expensive. Six clients cost $354 a month here, compared with $108 on Brevo or a bit over $29 on Mailjet.
 
 **Where Claritia shines:**
-- **It gets close to the client's style early**: You spend less time setting up brand colors and rewriting drafts for each new account.
-- **Clients can log in for free**: They can join any paid plan at no extra cost.
-- **It covers more of a retainer**: You can plan the email, posts and form for a campaign together, where an email tool would leave the social posts to you.
+- **It gets close to the client's style early**: Colors, fonts and tone are in the first draft, so there's less to correct.
+- **Clients stay separate**: Every brand has its own contacts, sending domain and results, so nothing has to be split up when a client leaves.
+- **Nobody pays per seat**: Your team and the client's team can all have logins on a paid plan.
 
 **What could be improved:**
-- **You can't add your logo to the app**: If that's a requirement, it rules Claritia out.
+- **Your logo can't go on the app**: If that's a requirement, it rules Claritia out.
 - **Each client needs a plan**: Three clients cost $177 a month and twelve cost $708, while HighLevel stays at $297 before usage.
+- **Only two roles**: People are owners or members. You can't give a client a view that only shows reports.
 - **No agency discount is listed**: You can write to hello@tryclaritia.com to ask about one.
 
 #### Claritia pricing
@@ -130,7 +159,7 @@ If you only send newsletters for them, it's too expensive. Six clients cost $354
 These are the [prices](/pricing) for one client brand:
 
 - **Growth**: $59/month or $47 billed yearly. 10,000 emails and 5 social accounts, which is enough for each client in our example.
-- **Pro**: $199/month or $159 billed yearly. 50,000 emails, 15 social accounts and form follow-ups from the client's domain.
+- **Pro**: $199/month or $159 billed yearly. 50,000 emails, 15 social accounts, and the client's domain on links and form follow-ups.
 - **Scale**: $499/month or $399 billed yearly. 200,000 emails, 50 social accounts and forms on the client's web address.
 
 With yearly billing, six clients on Growth come to $282 a month.

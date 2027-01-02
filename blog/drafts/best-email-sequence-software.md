@@ -49,7 +49,7 @@ Three hundred people times five emails is 1,500 a month. The company also sends 
 
 | Tool | Best for | Sequences on the entry plan | Cost for our example |
 |---|---|---|---|
-| [Claritia](#1-claritia) | People who never get around to writing the emails | No limit shown | $59 |
+| [Claritia](#1-claritia) | People who never get around to writing the emails | Up to 100 workflows | $59 |
 | [Sender](#2-sender) | Starting for free | No limit on steps | $0 |
 | [GetResponse](#3-getresponse) | Webinars and courses | A welcome series, plus one | $29 or $69 |
 | [ActiveCampaign](#4-activecampaign) | Sequences with lots of branches | No limit shown | $39, billed yearly |
@@ -57,46 +57,69 @@ Three hundred people times five emails is 1,500 a month. The company also sends 
 | [Customer.io](#6-customer-io) | Apps with a developer | No limit shown | About $35 to $79 |
 | [Loops](#7-loops) | Small software companies | No limit shown | $49 |
 
-Prices are per month and were read on December 22, 2026, on the companies' own sites. Claritia's were read on December 29.
+Prices are per month and were read on December 22, 2026, on the companies' own sites. Claritia's were checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** people who know what they want to say and haven't had time to write it
-- **Pricing:** Free with 500 emails; Growth $59/month with 10,000; Pro $199/month with 50,000
-- **What stands out:** it writes a first draft of the whole sequence
+- **Best for:** marketers who need help writing the emails and want the form, the sequence and the sending in one tool
+- **Pricing:** Free with 500 emails a month; Growth $59/month with 10,000; Pro $199/month with 50,000
+- **What stands out:** 28 complete sequences to start from, and an AI agent that drafts and edits the emails
 
-[Claritia](/platform/email) is an AI marketing platform that can write a sequence as well as send it. Many sequences are never finished. You plan five emails, write two on a quiet afternoon, and something else comes up, so nothing goes live and new people keep hearing nothing.
+[Claritia](/platform/email) is an AI marketing platform with an automation builder called Workflows. A workflow begins with a trigger, such as a form submission, and sends each person emails on their own schedule. The AI agent, Tia, writes the emails. From a description of a sentence or two, it also drafts a simple sequence of up to eight emails and delays. For branches, you start from a ready-made workflow or place the steps on the canvas yourself. Cold email isn't what it's for.
 
-With Claritia, you type a request like "five emails for people who downloaded our checklist about switching help desks, ending with an offer to call." It drafts all five using what it knows about your brand and sets the days between them. You edit the parts that aren't right, which usually takes less time than starting from scratch.
+![A Claritia workflow that starts with a form, waits two days and sends a different email to people who clicked in the first one](/assets/blog/ui/ui-app-email.webp)
 
-It can also make the form that starts the sequence, and social posts that send people to the form. Sequences can begin with a form, a Shopify order or an unfinished checkout, and they can branch and wait.
+#### How an email sequence works in Claritia
 
-Some details depend on the plan. You need Growth to set your own wording and timing for follow-ups after a form, and Pro to send those follow-ups from your own domain. Every email in a sequence also counts towards your monthly total.
+1. **Choose the trigger.** It can be a submitted form, a contact added to a list, a clicked link, an event from your app, a new signup in Clerk, Auth0 or Supabase, a Stripe payment, or a Shopify order. "Only if" conditions, up to ten, decide who gets in.
+2. **Lay out the steps.** Add Send email, Delay, Wait for event, If/else branch or A/B split. For a checklist download, that means five emails with delays between them and a check before the last one.
+3. **Write the emails.** Open one and tell Tia what it should do, such as "answer the worry about losing old tickets." Edit the draft by clicking on it, or ask for a shorter version.
+4. **Test and publish.** Pick a real contact, and the test shows the path that person would take without sending anything. Publishing then checks for missing subjects, unsafe links and leftover brackets.
+
+#### Key features for sequences
+
+- **Precise delays:** wait up to 365 days, until chosen weekdays at a set time, or until a number of days before an event date. Emails for a Thursday webinar can count backward from the webinar itself.
+- **Wait for event:** the sequence pauses for up to 90 days until the person clicks an email or submits a form. If they do, they take one path; if they don't, they take the other.
+- **Ready-made sequences:** the 28 workflows contain 100 emails. Webinar sign-up to meeting has five emails over 12 days, and Trial to paid has four over 11 days and stops on a Stripe payment.
+- **Entry rules:** a person enters once by default, or again after 1 to 365 days. That prevents a second set of emails when someone downloads the same checklist twice.
+- **Safe edits:** people already inside finish the version they started, and new people get the new one. Fixing email three doesn't disturb anyone who's halfway through.
+- **Protection from overload:** a cap of three marketing emails per person in seven days and quiet hours from 21:00 to 8:00 are on by default. Both can be changed.
+- **More than email:** steps can post to Slack, Teams or Discord, call a webhook, or send a text or WhatsApp message through your own Twilio account.
+
+![An email draft in Claritia's editor, with the request that produced it and a heading selected for editing](/assets/blog/ui/ui-email-write.webp)
+
+#### Who benefits most
+
+- **Marketers with an unfinished plan** start from written emails and spend their time correcting facts.
+- **SaaS founders** can connect a sequence to signups and payments, so trial reminders end when someone pays.
+- **Sales teams** get a Slack alert from the same workflow when a lead clicks the demo link.
+- **Developers** send one event from the app and leave the timing and the wording to marketing.
 
 #### Claritia pros and cons
 
-Claritia is a good fit if the writing is what's holding you up, especially if you also need a form and some posts to bring people in.
+Claritia fits teams that also need the download form and the posts that bring people to it. For a sequence alone, it costs more than most tools here.
 
-If your five emails are already written, you'd be paying for help you don't need. Sender will send them for free, and ActiveCampaign gives you more control over who gets what.
+If your five emails are already written, Sender can send them for free. ActiveCampaign suits sequences with many branches for different kinds of customers, and Customer.io can react when someone stops using your app.
 
 **Where Claritia shines:**
-- **You begin with a draft of every email**: The sequence goes live sooner because you only have to correct it.
-- **The form is made at the same time**: You don't have to connect a separate form tool before the first email can go out.
-- **The list size doesn't matter**: 2,500 contacts or 25,000 cost the same, as long as you send the same number of emails.
+- **You rarely face an empty page**: Both the step plan and the email text can start from something that exists.
+- **The form feeds the sequence directly**: Each new form already has a workflow with a confirmation, and you add the later emails behind it.
+- **Mistakes show up early**: The path test and the publishing checks catch a missing first name before 300 people see it.
 
 **What could be improved:**
-- **Your own domain for follow-ups starts on Pro**: At $199 a month, that's a big step up from Growth.
-- **No contact scoring listed**: If you want to rank people by how interested they are, you'll need another tool.
-- **A small free plan**: 500 emails a month covers about 100 people going through a five-email sequence.
+- **Steps can't update a contact**: A workflow can't add someone to a list, change a field or write to a CRM.
+- **It waits for clicks and forms only**: A demo booked in another system has to reach Claritia some other way before it can stop the emails.
+- **The A/B split doesn't choose a winner**: You compare the two paths and remove the weaker one by hand.
+- **Form follow-ups use your own domain from Pro**: That's $199 a month, a large step from Growth.
 
 #### Claritia pricing
 
-If you try [Pro](/pricing) for 14 days first, you don't need a card. The plans are:
+All four [plans](/pricing) have the workflow builder, with up to 100 workflows of 50 steps. Each email in a sequence counts toward the month:
 
-- **Free**: $0/month. 500 emails, 100 form submissions and one login.
-- **Growth**: $59/month. 10,000 emails, 2,500 form submissions and unlimited teammates.
+- **Free**: $0/month. 500 emails, or about 100 people going through five emails.
+- **Growth**: $59/month. 10,000 emails, which covers our example's 6,500, plus 2,500 form submissions.
 - **Pro**: $199/month. 50,000 emails, 10,000 form submissions and follow-ups from your domain.
 - **Scale**: $499/month. 200,000 emails and unlimited form submissions.
 
@@ -260,7 +283,7 @@ The [price](https://www.mailmodo.com/pricing/) increases with your contacts. For
 - **Pro**: $99/month, with 3,000 email credits, ten active journeys and three users.
 - **Max**: custom pricing, with unlimited credits and journeys.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get a first draft of your whole sequence to edit.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and start from a ready-made sequence, with every email open to edit.
 
 ### 6. Customer.io
 
@@ -357,7 +380,7 @@ This is the help desk example from the start: 2,500 contacts and 6,500 emails a 
 | Customer.io | About $35 to $79 | No limit shown | Free to start |
 | ActiveCampaign | $39, billed yearly | No limit shown | 14 days |
 | Loops | $49 | No limit shown | Free plan |
-| [Claritia](/pricing) | $59 | No limit shown | Free plan, or 14 days of Pro |
+| [Claritia](/pricing) | $59 | Up to 100 workflows | Free plan, or 14 days of Pro |
 | Mailmodo | More than $99 | 10 on Pro | Free plan |
 
 Apart from Mailmodo, the lowest price for each tool is under $60. For most businesses, one extra sale a month would cover the difference. So the best choice is the tool that gets your sequence written and running soonest.

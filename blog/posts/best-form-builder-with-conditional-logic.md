@@ -5,7 +5,7 @@ description: Compare 8 form builders with conditional logic. See which ones skip
 category: Forms
 kind: logic
 date: 2026-11-05
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Nobody likes answering questions that have nothing to do with them. If you sell a help desk app and ask a brand-new team how many old tickets they want to move, they start to wonder whether you read these things. Conditional logic fixes this by changing the form as someone fills it in, so each person only sees what applies to them.
@@ -77,7 +77,7 @@ The last column shows what you can do with rules before you pay anything:
 | [Zoho Forms](#7-zoho-forms) | Companies using Zoho CRM | 3 forms, 500 submissions a month | $10 a month, billed yearly | Not clear on the pricing page |
 | [Gravity Forms](#8-gravity-forms) | WordPress sites | None, demo only | $59 a year | Included with every license |
 
-Each price is from the company's own pricing page, read on December 22, 2026 (December 29 for Claritia). For Zoho Forms, the prices date from December 29 and the limits from December 26.
+Each price is from the company's own pricing page, read on December 22, 2026 (January 2, 2027 for Claritia). For Zoho Forms, the prices date from December 29 and the limits from December 26.
 
 If you'd like to stay on a free plan, the number of answers it accepts will matter more than its rules. Tally has no set limit, and this is how the other five with free logic compare:
 
@@ -99,9 +99,17 @@ Fillout: 1,000
 - **Pricing:** Free plan; from $59/month, or $47 billed yearly; free 14-day trial without a card
 - **What stands out:** the branches in the form continue in the emails
 
-[Claritia](/) is an AI marketing platform that brings forms, email and social posts together. You can write a form from one sentence or start with one of 1,000 templates, then add your rules. Show-if logic, page skips, calculations and formulas are available on all plans, so the Free plan and the paid ones work the same way here.
+[Claritia](/) is an AI marketing platform that brings forms, email and social posts together. Its logic works in two places. Inside the form, answers decide which questions and pages appear. After the form, the same answers decide which email goes out, how long the next one waits and who on your team hears about it. Both kinds are on every plan.
 
-Where it goes further than the rest of this list is after the submit button. An answer can start an email workflow that waits, checks what the person said, and takes one path or another. In this example, a company that gives quotes sends large teams one way and small teams another:
+### How conditional logic works in Claritia
+
+1. **Write the questions.** Describe the form in a sentence, or start with one of more than 1,000 templates.
+2. **Add show-if rules.** In the **Logic** tab, you pick a question, the earlier question it depends on and the answer that reveals it.
+3. **Add skips.** A choice can send someone to a later page or end the form early. "Starting fresh" could jump over the page about old data.
+4. **Run Test logic.** You pick answers and see the path they lead to, which shows up a page nobody can reach.
+5. **Branch the follow-up.** In the form's workflow, an **If/else branch** checks an answer and splits the steps that come after it.
+
+The workflow below starts from a quote form and asks whether the team has more than 50 people. The large teams trigger a Slack message, and smaller ones get a quote email, then a second email two days later:
 
 ![A Claritia workflow that starts from a form, branches on an answer, and takes different steps on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
@@ -116,7 +124,22 @@ button: Pick a day for the demo
 pop: flow | Sent for "new to the app" | Existing customers get another email
 :::
 
-Claritia writes the first version of these emails. Forms can also carry hidden fields, which record details like the campaign someone came from or the page they were on.
+### Key features
+
+- **Combined conditions:** the menus take one condition per rule. If you need "over 50 seats and moving from another tool", Tia, the AI agent, can write rules with "and" and "or".
+- **Calculations:** formulas use if, min, max, round and more. A total can add up seats, apply a minimum price and be shown on the page or used for a payment.
+- **Conditional prices:** an extra can be charged only when it's shown. In the example below, onboarding is added because the answer to that question was Yes.
+- **Hidden fields:** these record the page, the referrer, a fixed value or something from the link. They let you treat visitors from a pricing page differently from those who came from an ad.
+- **Branches with up to 10 conditions:** the workflow can check answers and clicks, so "asked for a demo but didn't open the booking link" can have its own email.
+- **Wait for event:** a workflow can hold someone for up to 90 days until they click a link or submit a form, then continue.
+
+![A quote worked out by a Claritia form for 40 people, with an onboarding fee that only shows when Onboarding is Yes](/assets/blog/ui/ui-forms-plan-quote.webp)
+
+### Who benefits most
+
+- **Sales teams that quote by size or plan** can ask the detailed questions only when the deal is large enough to need them.
+- **Customer success** can use one request form for new and existing customers, with a different reply for each.
+- **Marketers who sort answers by hand** can turn the rules in their head into branches, and check each one with a test contact before it's live.
 
 ### Claritia pros and cons
 
@@ -130,21 +153,22 @@ If the logic only needs to live inside the form, you don't have to spend $59 a m
 - **Known answers can be filled in**: A link can carry details you already have, so returning customers have less to type.
 
 **What could be improved:**
-- **Custom follow-ups start on Growth**: To use your own wording and timing in the emails, you need a paid plan.
-- **Zapier and Make aren't options yet**: If your other tools depend on one of those, check before you commit.
-- **Bookings happen elsewhere**: Claritia doesn't have its own meeting scheduler, so you'd link to one from the thank-you page.
+- **Hand-made rules are basic**: With one condition per rule in the menus, a heavily branched form means asking Tia or stacking several rules. Jotform gives you more control there.
+- **Skips only go forward**: A rule can't send someone back to an earlier page or loop through a section again.
+- **Imported logic is lost**: If you bring a form over from Typeform or Tally, the questions arrive and the rules don't.
+- **Drop-off is shown by page**: You can see which page people leave on, but not which question stopped them.
 
 ### Claritia pricing
 
 Since the logic is the same throughout, you're choosing by volume. You can see everything on the [pricing page](/pricing):
 
 - **Free**: $0 for one person. 100 submissions and 500 emails a month, with a badge on your forms.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, your own follow-up wording, CRM connections and Stripe payments.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, CRM connections, signatures and one-time payments in the form.
 - **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 50,000 emails and your own sending domain for follow-ups.
 - **Scale**: $499/month, or $399 billed yearly. No cap on submissions, 200,000 emails, Salesforce, and your own domain for forms.
 - **Enterprise**: custom.
 
-Extra emails come in packs of 10,000, at $15 on Growth, $10 on Pro and $7 on Scale.
+Each email in a branch counts toward the monthly number, so a three-email path for 500 people uses 1,500. Extra emails come in packs of 10,000, at $15 on Growth, $10 on Pro and $7 on Scale.
 
 ## 2. Typeform
 

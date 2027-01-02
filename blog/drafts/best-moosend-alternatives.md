@@ -84,7 +84,7 @@ Prices are per month, billed monthly:
 | [GetResponse](#6-getresponse) | Webinars and courses | Unlimited | $54 | $174 |
 | [Brevo](#7-brevo) | Sending a few times a year | You pay by these | From $18 | Not shown |
 
-Moosend is $48 and $160. The table uses the first paid plan of each tool, or Standard for Brevo because its Starter plan has no automations. Claritia's prices are for four emails a month to each contact, and Brevo's $18 covers one email to 5,000 people. We checked Claritia's page on December 29, 2026, and all the others on December 22.
+Moosend is $48 and $160. The table uses the first paid plan of each tool, or Standard for Brevo because its Starter plan has no automations. Claritia's prices are for four emails a month to each contact, and Brevo's $18 covers one email to 5,000 people. We checked Claritia on January 2, 2027, and all the others on December 22, 2026.
 
 ### 1. Claritia
 
@@ -92,40 +92,65 @@ Moosend is $48 and $160. The table uses the first paid plan of each tool, or Sta
 
 - **Best for:** small businesses that struggle to get the emails and posts written in time
 - **Pricing:** Free plan; Growth from $59/month; Pro $199/month past 40,000 emails; 14-day free trial
-- **What stands out:** it turns one goal into drafts of the emails, social posts and form
+- **What stands out:** it turns one goal into a plan with dates, tasks and drafts
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans and drafts whole campaigns. Moosend does a good job of sending an email once you've written it. Claritia helps with the part before that. If a time tracking app has a new calendar integration coming out on the 14th, its marketer can type that in and get an announcement email, a few social posts and a form for early access, all on a calendar.
+[Claritia](/platform/campaigns) is an AI marketing platform that plans and drafts whole campaigns, and then sends the emails and publishes the posts. Moosend is good at sending an email you've already written. Claritia starts earlier, at the brief.
 
-They'd read through it and correct anything that's wrong, such as which plans include the integration. The AI agent, Tia, takes colors, fonts and tone from your website, so the drafts look like they belong to your company.
+Check one thing before you read on. Claritia doesn't track which pages or products people view on your website, so Moosend automations that start from a page view can't be rebuilt in it. Emails are also counted: 5,000 contacts and four emails a month come to $74, which is $26 more than Moosend.
 
-There's one thing to check carefully before you move. Claritia doesn't track which pages or products people look at on your website, so automations that start from a product view won't come across. If you have a Shopify store, it can follow up on a new order or on a checkout that's been left for an hour.
+#### How a campaign gets made in Claritia
 
-The other change is that emails are counted. For 5,000 contacts and four emails a month, you'd pay $74, which is $26 more than Moosend.
+1. **You state the goal.** A time tracking app might enter "200 teams try the new calendar integration by the 28th." You can add a target number, and the campaign shows progress toward it.
+2. **Tia writes the plan.** Tia, the AI agent, adds start and end dates, a brief, a list of tasks and the pieces to make, such as an announcement, a reminder, posts and an early access form.
+3. **The drafts follow.** Emails and forms come out in the colors, fonts and tone that Claritia saved from your website. With a social account connected, you get post drafts too.
+4. **The team works through the tasks.** Each one has an owner, a due date and a status: To do, Doing, In review, Blocked or Done. A task can be given to Tia, who moves it to In review with a note on what to check.
+5. **You schedule everything together.** One button schedules all the pieces that are ready, and the calendar shows what goes out on which day.
+
+![The task list of a release campaign in Claritia, where three of five tasks are done and two people have work left](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Key features
+
+- **Approval for each piece:** you can name one person who has to approve an email or a post before it's scheduled. If someone edits it afterwards, it asks again. This suits a business where the founder checks prices and claims.
+- **Reusable campaigns:** you save a finished campaign as a template and start the next one with a new date. A monthly webinar or a yearly sale keeps its tasks, pieces and spacing.
+- **Automations with ready versions:** there are 28 workflows to copy, among them a trial series of four emails over 11 days that stops when Stripe records a payment. Steps include delays, if/else branches, and a wait for a click or a form for up to 90 days.
+- **Store triggers:** with Shopify connected, a workflow can begin with a new customer, a new order, or a checkout left for an hour. Product recommendations aren't available.
+- **A/B tests:** up to four versions go to 10% to 50% of the list. After 1 to 48 hours, the one with more clicks or opens is sent to the rest by itself.
+- **Domain protection:** sending pauses by itself when hard bounces reach 4% or spam complaints reach 0.2%. That limits the damage when an old list is imported.
+
+![An A/B test of a monthly newsletter in Claritia, where version B had more clicks and went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)
+
+#### Who benefits most
+
+- **Owners who do the marketing after hours** edit drafts and skip the blank page. Campaigns are less likely to slip because the writing wasn't done.
+- **Marketers who report to someone** have the brief, the approvals and the results in one place.
+- **Teams of six or more** can all log in. Moosend includes five users, and Claritia's paid plans have no limit.
+- **Software companies** can connect sign-ups from Clerk, Auth0 or Supabase and start an onboarding series from each new account.
 
 #### Claritia pros and cons
 
-If you're paying for Moosend but only send half the emails you mean to, because nobody has time to write them, Claritia deals with that directly.
+If you're paying for Moosend and only send half the emails you mean to, because nobody has time to write them, Claritia deals with that directly.
 
-If you already write a lot and send a lot, its pricing will work against you. Zoho Campaigns keeps your emails unlimited and costs less than Moosend.
+If you already write and send a lot, its pricing works against you. Zoho Campaigns keeps your emails unlimited for less than Moosend, and Brevo's automations can follow website visits.
 
 **Where Claritia shines:**
-- **The writing gets done**: You start from a finished draft, and that's usually what decides whether a campaign goes out on time.
-- **Social posts come with it**: Moosend sends you to Constant Contact for those. Claritia posts to LinkedIn, Instagram, X and Facebook.
-- **More people can help**: You'd go from five users to as many as you like on any paid plan.
+- **Planning is part of the tool**: The brief, the tasks and the deadlines sit next to the emails, so you don't need a separate project board.
+- **Social posts are included**: Moosend sends you to Constant Contact for those. Claritia publishes to LinkedIn, Instagram, X and Facebook.
+- **Contacts can grow freely**: Passing 10,000 people doesn't change the price by itself. Only the extra emails do.
 
 **What could be improved:**
-- **No automations based on browsing**: This is something Moosend does well, and there's no equivalent.
-- **A big step at 40,000 emails**: Growth can't go higher, and Pro costs $199 a month. With weekly emails, you'd reach that at about 10,000 contacts.
-- **The free plan is small**: It's useful for seeing how the drafts look, but 500 emails a month won't cover a real list.
+- **No automations based on browsing**: Page views and product views can't start a workflow or define a segment.
+- **A big step at 40,000 emails**: Growth stops there, and Pro is $199 a month. With weekly emails you reach it at about 10,000 contacts.
+- **Campaign results count sign-ups only**: Opens, clicks and reach are in the separate email and social reports, and there's no revenue figure.
+- **The free plan is small**: 500 emails a month is enough to judge the drafts, and too few for a real list.
 
 #### Claritia pricing
 
-What you pay depends on the emails you send, and the [plans](/pricing) are:
+These are the [plans](/pricing), with the yearly price shown per month:
 
-- **Free**: $0 a month, for 500 emails and 1 social account.
-- **Growth**: $59 a month ($47 billed yearly), for 10,000 emails and 5 social accounts. You can add up to three packs of 10,000 emails at $15 each.
-- **Pro**: $199 a month ($159 billed yearly), for 50,000 emails and 15 social accounts.
-- **Scale**: $499 a month ($399 billed yearly), for 200,000 emails and 50 social accounts.
+- **Free**: $0, for 500 emails, 100 AI credits and 1 social account.
+- **Growth**: $59, or $47 billed yearly, for 10,000 emails, 2,000 AI credits and 5 social accounts. Three packs of 10,000 emails can be added at $15 each.
+- **Pro**: $199, or $159 billed yearly, for 50,000 emails, 7,500 AI credits and 15 social accounts.
+- **Scale**: $499, or $399 billed yearly, for 200,000 emails, 20,000 AI credits and 50 social accounts.
 
 ### 2. Zoho Campaigns
 

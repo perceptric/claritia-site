@@ -39,7 +39,7 @@ We priced each tool for four people who run one brand with ten social accounts, 
 
 | Tool | Best for | How a post gets approved | Four people, a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Approving emails and forms along with posts | An owner approves the draft | $199, emails included |
+| [Claritia](#1-claritia) | Approving emails and forms along with posts | By one named approver for each piece | $199, emails included |
 | [Planable](#2-planable) | Discussing wording on the post itself | Optional on Basic, required on Pro | $59 |
 | [HeyOrca](#3-heyorca) | People who only need to see the calendar | In the calendar or from a shared link | $59 |
 | [Social Champ](#4-social-champ) | Approvers who only use email | From a link in an email | $59 |
@@ -48,50 +48,75 @@ We priced each tool for four people who run one brand with ten social accounts, 
 | [Sendible](#7-sendible) | One team with several locations | Assigned to someone, from the Plus plan | $99 |
 | [Buffer](#8-buffer) | A simpler tool with permissions | By anyone with permission, on Team | $120 |
 
-These figures are from each company's pricing page. We looked at Claritia's on December 29, 2026, and all the others on December 22.
+These figures are from each company's pricing page. We looked at Claritia's on January 2, 2027, and all the others on December 22, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** teams where the same person approves the posts, the emails and the forms
-- **Pricing:** Free plan; Growth is $59, Pro $199 and Scale $499 a month
-- **What stands out:** a single approval list for a whole campaign
+- **Best for:** teams where one person signs off the posts, the emails and the forms
+- **Pricing:** Growth is $59/month for 5 social accounts, and Pro is $199 for 15; people aren't counted on either
+- **What stands out:** a piece with an approver can't be scheduled early, and editing it asks for approval again
 
-[Claritia](/platform/campaigns) is an AI marketing platform for social posts, emails, forms and landing pages. You describe what you're planning in a sentence or two, and the AI agent drafts the pieces and puts them on a calendar. An owner of the workspace approves them.
+[Claritia](/platform/campaigns) is an AI marketing platform for campaigns that include social posts, emails and forms. Everything for one launch sits in a single list, and each item can have its own approver. That solves Loomly's fourth-person problem, because paid plans have no limit on people. Two things may rule it out early: an approval has one step, and posts go to LinkedIn, Instagram, X and Facebook only.
 
-It approaches the approval problem from a different side than Loomly. When you launch something, the posts may go through Loomly while the email is checked as a test message and the sign-up page isn't checked by anyone. Claritia keeps them in one list, so the approver can see that the date in the email matches the date in the post.
+#### How approvals work in Claritia
 
-It also shortens the step before approval. The first drafts are written for you in your brand's tone, based on what it learned from your website, and your team edits them from there.
+There are two routes, and the right one depends on how strict you need to be.
 
-The approval itself is basic, though. An owner says yes, and that's the only step. You can't set up a chain where a lawyer approves first and a brand manager second. Kontentino is made for that kind of process.
+1. **Create the drafts.** Write the posts yourself or describe the launch to Tia, the AI agent. She plans the pieces with dates and drafts the emails, the form and, with an account connected, the posts.
+2. **Choose the light route for everyday posts.** In Social, Approve posts shows the drafts one after another. Any member can approve, and Bulk approve clears a whole batch. It's a shared check, with no fixed person attached.
+3. **Choose the strict route for a launch.** Inside a campaign, give a piece one named approver. It can't be scheduled before that person agrees.
+4. **Handle changes.** If someone edits an approved piece, the approval is taken back and the approver is asked again. A price corrected on Thursday gets a second look.
+5. **Schedule what's approved.** Approve all and Schedule in bulk sit on the campaign's Overview. The calendar then shows every dated piece.
+
+![Claritia's Overview tab for a campaign, where Tia's drafts each have a Change and an Approve button and one button approves all four](/assets/blog/ui/ui-app-campaign.webp)
+
+#### Key features
+
+- **Emails and forms in the same review:** the approver opens the invitation, the sign-up form and the posts from one screen. A start time that differs between the email and the LinkedIn post is easy to catch there.
+- **Comments on the exact spot:** in the email editor, a comment can be pinned to a heading, picture or button. Version history shows earlier drafts and can restore one.
+- **Tasks around the approval:** statuses run from To do and Doing to In review, Blocked and Done. Each task has an assignee, dates, priority, subtasks and comments, so "check the pricing with finance" has an owner.
+- **Work given to Tia comes back for review:** a task assigned to her moves to In review, with a note on what to check. Her drafts go through the same steps as a colleague's.
+- **An activity record:** the Activity tab belongs to the campaign, next to Tasks, Pieces, Calendar, Docs and Results. It's the place to look when someone asks what happened to a piece.
+- **Docs for the agreed wording:** Tia can write a messaging guide, a launch checklist or a Q&A in the campaign. Settling the message there first leaves less to argue about in the drafts.
+- **Checks before approval:** the post editor points out a missing Instagram picture or a text that's too long, so the approver isn't the one who finds it.
+
+![A task list for a spring release with five items, three of them done, one in review and one still to do](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Who benefits most
+
+- **The approver** gets one list per launch, and sees the email and the form before they go live as well as the posts.
+- **Writers** start from drafts in the brand's tone, which Claritia learns from the company website, and can see which pieces are still open.
+- **Designers and subject experts** can have a login and their own tasks. In Loomly, a fourth user means a move from $65 to $332.
 
 #### Claritia pros and cons
 
-If you pay for Loomly and an email tool today, and one person has to check everything, Claritia can replace both and make that person's job easier.
+Claritia is the better move when the approval problem covers more than social media. Paying for Loomly and an email tool together is the situation where the price works.
 
-It's the most expensive option in this guide for ten accounts, because Growth only includes five and the next plan is $199. If you only publish social posts, Planable does the job for $59.
+If you only approve posts, choose Planable at $59 for all ten accounts, with comments on the post itself. Kontentino is built for several rounds in order, and Social Champ suits an approver who will only ever open an email.
 
 **Where Claritia shines:**
-- **The approver sees the whole campaign**: Mistakes that sit between two tools, such as a different price in the email and the post, are easier to notice.
-- **First drafts are done for you**: The team starts by editing, which is usually faster than starting from an empty calendar.
-- **No limit on teammates**: All paid plans include unlimited people, so the fourth person doesn't cause a jump in price.
+- **Edits can't slip past the approver**: Any change after approval reopens the question, so what goes live is the version that person saw.
+- **One review for every channel**: The sign-up form and the reminder email are checked with the same care as the posts.
+- **A fourth person costs nothing**: The same goes for the tenth, on all three paid plans.
 
 **What could be improved:**
-- **Only one approval step**: That's fine for a small company, and too simple for a regulated one.
-- **Four networks**: Loomly supports nine, including TikTok, YouTube and Pinterest. Claritia covers LinkedIn, Instagram, X and Facebook.
-- **Ten accounts need Pro**: With five accounts or fewer, you'd pay $59, and the comparison looks much better.
+- **A single approval step**: Legal first and brand second isn't possible, which is a problem for regulated companies.
+- **Approvers need a login**: They can't approve from an email or a shared link, as they can in Social Champ or HeyOrca.
+- **Fewer networks than Loomly**: TikTok, YouTube and Pinterest are on Loomly's list of nine and missing here.
+- **Ten accounts need Pro**: At $199, it's the highest price in this guide for our example team.
 
 #### Claritia pricing
 
-You'll find four self-serve plans on the [pricing page](/pricing). Yearly billing is 20% cheaper:
+Approvals, tasks and the calendar are on all the [plans](/pricing). What changes is how much you can connect and send:
 
-- **Free**: $0, for one person who wants to try it with 1 social account.
-- **Growth**: $59/month. It includes 5 social accounts and 10,000 emails.
-- **Pro**: $199/month. It includes 15 social accounts and 50,000 emails.
-- **Scale**: $499/month. It includes 50 social accounts and 200,000 emails.
+- **Free**: $0. One person and 1 social account, which is too small for an approval process.
+- **Growth**: $59/month, or $47 billed yearly. 5 social accounts and 10,000 emails.
+- **Pro**: $199/month, or $159 billed yearly. 15 social accounts and 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly. 50 social accounts and 200,000 emails.
 
-A new account starts with 14 days of Pro, and you don't need to enter a card.
+New accounts start on a 14-day trial of Pro without a card. It has room for three social accounts and unlimited people, so the approver can join the test.
 
 ### 2. Planable
 

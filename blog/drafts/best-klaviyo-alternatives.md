@@ -52,48 +52,81 @@ The prices below are for one month at 5,000 people, billed monthly, with everyon
 | [Moosend](#7-moosend) | Browsing-based emails on a budget | Check your plan | Not listed | $48 |
 | [Flodesk](#8-flodesk) | Good-looking emails at a flat price | There's a template | Not listed | $46 |
 
-Prices come from each company's pricing page, read on December 22, 2026, and on December 29 for Claritia.
+Prices come from each company's pricing page, read on December 22, 2026, and on January 2, 2027 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** stores that make most of their money around a few launches or sales a year
+- **Best for:** Shopify stores that make most of their money around a few launches or sales a year
 - **Pricing:** Free for 500 emails a month; paid plans from $59/month for 10,000 emails, or $47 billed yearly
 - **What stands out:** you pay for the emails you send, so past customers sitting on your list cost nothing
 
-[Claritia](/) is an AI marketing platform that plans a launch as one campaign. Suppose you sell mechanical keyboards and have a limited run coming out in October. You describe it, and Claritia drafts an early email for your regular customers, posts for the days around the launch, a sign-up form for people who want first pick, and the main announcement. Everything has a date on a shared calendar.
+[Claritia](/) is an AI marketing platform for email, social posts and forms, with a Shopify connection. It covers the store emails most small shops start with: a welcome, an order follow-up and a cart reminder. It doesn't show order history or revenue per email, it can't pull products from your store into an email, and you can't build segments from purchases. A store that lives on those should go to Omnisend, and so should any store outside Shopify that needs cart emails.
 
-It connects to Shopify, where a new customer, an order, or a checkout left unfinished for an hour can start an automatic email or a series. You can also describe the group you want in plain words, such as "Shopify customers who haven't clicked an email in three months," and it builds the segment.
+#### How store emails work in Claritia
 
-The pricing works differently from Klaviyo's. Contacts are unlimited on paid plans, and you pay for sends. That's good news if you have a big file of one-time buyers, and less so if you email everybody several times a week.
+1. **Connect Shopify.** Existing customers come in once, and new ones are added after that.
+2. **Choose what starts the email.** There are three Shopify triggers: a new customer, an order, and a checkout left for an hour without an order.
+3. **Add waits and branches.** A cart series could send a reminder, wait a day, check whether the person clicked and send a second email only to those who didn't.
+4. **Write the emails.** Tia, the AI agent, drafts them with your store's logo, colors and fonts. Product pictures and prices are added by hand or from your image library.
+5. **Test and turn on.** The test shows which path a real customer would follow, and no message leaves the account.
 
-Klaviyo does know much more about each shopper. It estimates what a customer is likely to spend and collects product reviews, and Claritia does neither.
+#### How a product launch works
+
+Suppose you sell mechanical keyboards and have a limited run in October. You describe it, and Claritia plans an early email for regular customers, a form for people who want first pick, the main announcement and posts for the days between. Each piece gets a date on one calendar. Results then show how many early-access sign-ups came from each email and post.
+
+![Claritia's Results tab for a campaign, listing sign-ups from LinkedIn, email, Google and X](/assets/blog/ui/ui-app-results.webp)
+
+#### Key features
+
+- **Segments from a sentence:** "Shopify customers who haven't clicked an email in 90 days" becomes a rule based on source and engagement. Country, tags, fields and past campaigns also work as conditions.
+- **Early-access forms:** a form can close on a date or after a set number of answers, and can open on your store as a popup when someone is about to leave.
+- **Sale emails:** a countdown block shows the time left, and Gradual Send spreads a big announcement over 2 to 72 hours so your shop isn't hit all at once.
+- **Limits per shopper:** the default is three marketing emails in seven days and no sends between 21:00 and 8:00. You can loosen both for the last week of November.
+- **Social posts with the launch:** LinkedIn, Instagram, X and Facebook posts are drafted from the same brief as the emails. Klaviyo users often have a separate scheduler for this.
+- **Order emails from a custom store:** if a developer runs your shop, "Connect your app" drafts six store emails and gives the code to send them. These have their own monthly limit.
+- **Tests on the big send:** up to four versions of a subject line or the whole email go to 20% of the list by default. The one with more clicks or opens is then sent to everyone else.
+
+![A Claritia A/B test in which version B won with 4.6% clicks and went to the rest of the list](/assets/blog/ui/ui-email-ab-test.webp)
+
+#### What moves from Klaviyo
+
+Customers who are in Shopify come in through the connection. Newsletter subscribers who never bought come from a CSV export. Export suppressed and unsubscribed profiles separately and import that file as Unsubscribed, so Claritia blocks those addresses.
+
+Flows, templates, predicted values, reviews, product catalog and each shopper's browsing and order history stay in Klaviyo. Two or three flows can be rebuilt in Claritia, but a flow that depends on what someone bought can't be copied faithfully. New domains start at 500 campaign emails a day, so move months before a holiday sale.
+
+#### Who benefits most
+
+- **Owners of stores with many one-time buyers** stop paying for people they rarely write to.
+- **Brands that sell in limited runs** get the early list, the emails and the posts prepared together.
+- **Seasonal helpers** can have their own login in November at no extra cost.
 
 #### Claritia pros and cons
 
-Claritia suits a store that's busy in bursts and struggles to get the email, the posts and the sign-up page ready at the same time. It can take the place of a separate social scheduler and form builder, as well as the newsletter part of Klaviyo.
+Claritia suits a Shopify store that's busy in bursts. It can replace the newsletter part of Klaviyo, a social scheduler and a form builder.
 
-If most of your income comes from automatic cart and browsing emails, Omnisend is a better replacement. The same goes for stores outside Shopify, because Claritia can't start a cart reminder from other platforms.
+If most of your income comes from automatic cart and browsing emails, Omnisend is a better replacement. If you only need checkout reminders and a newsletter, Shopify Messaging costs $10 a month at this size.
 
 **Where Claritia shines:**
-- **Quiet contacts don't cost anything**: You can keep every past customer on file and only pay when you write to them.
-- **Launch material comes as a set**: The early-access form, the emails and the posts are drafted around the same offer, so you aren't copying details between apps.
-- **Helpers can log in**: Every paid plan has unlimited teammates, which is useful when a friend or freelancer pitches in before the holidays.
+- **Quiet contacts are free**: A file of 10,000 past customers who get two emails a year doesn't need a bigger plan for its size.
+- **Launch material comes as a set**: The form, the emails and the posts use the same offer and dates.
+- **Workflows aren't rationed by plan**: Cart reminders and order follow-ups are available even on Free, within its 500 emails.
 
 **What could be improved:**
-- **Cart reminders are limited to Shopify**: Stores on WooCommerce, BigCommerce or Wix would need another tool for them.
-- **No predictions or reviews**: If you use Klaviyo's customer value estimates or review requests, you'd lose both.
+- **No revenue reporting**: You see opens, clicks and sign-ups, and have to look in Shopify to learn what an email sold.
+- **Thin shopper data**: No purchase segments, recommendations, reviews or predicted spending.
+- **Cart reminders are limited to Shopify**: WooCommerce, BigCommerce and Wix stores would need another tool.
 - **Small lists save very little**: At 2,500 people Klaviyo costs $60 and Claritia $59, and below that Klaviyo is cheaper.
 
 #### Claritia pricing
 
-You choose a [plan](/pricing) by monthly email volume:
+Estimate the emails you send in your busiest month, then pick a [plan](/pricing):
 
 - **Free**: $0, with 500 emails a month for one person.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, and up to three extra packs of 10,000 at $15 each.
-- **Pro**: $199/month, or $159 billed yearly. 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. 200,000 emails.
+- **Growth**: $59/month, or $47 billed yearly. It has 10,000 emails, and up to three extra packs of 10,000 at $15 each.
+- **Pro**: $199/month, or $159 billed yearly. It has 50,000 emails and lets automated emails come from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. It has 200,000 emails.
 
 A weekly email to 5,000 people is about 20,000 a month, which means Growth and one extra pack, or $74.
 

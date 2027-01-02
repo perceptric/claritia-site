@@ -44,48 +44,74 @@ The monthly bill is for four accounts and nine people, all with their own login.
 | [Publer](#6-publer) | One person repeating the same appeals | On a paid plan, ask which | Depends on people, use its slider |
 | [Hootsuite](#7-hootsuite) | Campaigning organizations | No, that's $1,431 on Advanced | $351, billed yearly |
 
-Prices were read on December 22, 2026, and Claritia's a week later. The Buffer, Loomly and Hootsuite figures include their nonprofit discounts. Check with Buffer and Loomly that the discount applies to monthly billing before you put it in a budget.
+Prices were read on December 22, 2026, and Claritia's were checked on January 2, 2027. The Buffer, Loomly and Hootsuite figures include their nonprofit discounts. Check with Buffer and Loomly that the discount applies to monthly billing before you put it in a budget.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/solutions/nonprofits)
 
-- **Best for:** small teams where the same person writes the posts, the emails and the sign-up form
-- **Pricing:** Free plan; Growth from $59/month, with a 14-day trial of Pro
-- **What stands out:** it prepares everything for an event together, from invitation to form
+- **Best for:** nonprofits where the same few people write the posts, the supporter emails and the sign-up forms
+- **Pricing:** Free plan for one person; Growth $59/month for any number of volunteers; 14-day trial of Pro
+- **What stands out:** an event's posts, invitation email and sign-up form are planned together, with one named approver for each piece
 
-[Claritia](/solutions/nonprofits) is an AI marketing platform that plans and drafts campaigns. You describe what you need in a sentence, such as "invite families to our spring auditions on April 12," and it prepares an email to your supporters, posts for social media and a form where people can sign up.
+[Claritia](/solutions/nonprofits) is an AI marketing platform with a social media calendar, email campaigns, forms and automated follow-up emails. For a nonprofit, its main use is an event or an appeal that has to reach supporters by email and everyone else on social media. It posts to LinkedIn, Instagram, X and Facebook. There's no nonprofit discount listed, so for posts alone Buffer costs less than half as much.
 
-That's useful for nonprofits because an event normally means writing the same information several times. The parents you know get an email, everyone else sees a post, and the form has to match both. When the date moves by a week, it's easy to miss one of them. Here they're all on one calendar, so you can see what needs changing.
+![A campaign's tasks in Claritia, with names, due dates and a status for each one](/assets/blog/ui/ui-campaigns-team.webp)
 
-Volunteers can each have a login on the paid plans. Growth has room for five social accounts and 10,000 emails a month. There's no limit on how many supporters you keep in your list, which helps if you have thousands of names and write to them once a month.
+#### How an event works in Claritia
 
-It isn't the cheapest option for posts alone, and there's no nonprofit discount listed. The networks are limited too, to LinkedIn, Instagram, X and Facebook.
+1. **Describe the event.** The coordinator types "invite families to our spring auditions on April 12". Tia, the AI agent, writes the goal, a plan with dates, and a task list. She then drafts the supporter email, the sign-up form and the posts.
+2. **Give out the tasks.** Each task has a person, a due date and a status: To do, Doing, In review, Blocked or Done. A volunteer can see that the photo is theirs and that the Instagram post is waiting for it.
+3. **Name the approver.** The coordinator can be the approver for every post and email. A piece with an approver can't be scheduled until they've said yes, and if a volunteer edits it later, it goes back to them.
+4. **Collect sign-ups.** The form goes on your website, behind a QR code on a poster, or out as a link. It can close on a date or after a set number of places.
+5. **Follow up.** Everyone who signs up gets a confirmation email, and your team gets a notice. You can add a reminder a few days before the event.
+
+#### Key features
+
+- **A login for every volunteer:** paid plans have unlimited people, so eight volunteers don't change the bill. When someone leaves, you remove one login and no account password has to change.
+- **Brand import:** Claritia reads your website and saves the logo, colors, fonts and tone. A new volunteer's first post then starts from the same style as the last one.
+- **Words to avoid:** the brand book holds rules such as "never name a child" or "say community, not clients". The AI drafts follow them, though a person still has to check photos and names.
+- **Supporter lists without a contact limit:** you can hold 8,000 names and pay for the emails you send. Segments group people by tag, by a field or by how recently they opened an email, such as past volunteers who still open your emails.
+- **Forms with consent, signatures and payments:** a form can have a consent box on any plan. From Growth, it can also take a drawn signature, or a one-time payment through your own Stripe, PayPal or Square account.
+- **One inbox for comments:** questions under posts on all four networks arrive in one list. An evening volunteer can work through Needs reply and ask Tia to suggest an answer.
+- **Sign-ups by source:** after the event, you can see how many people came from the email and how many from each post.
+
+![A workshop sign-up form being built in Claritia from a one-sentence description, with a question added on request](/assets/blog/ui/ui-forms-build.webp)
+
+#### Who benefits most
+
+- **The paid coordinator** sees every draft in one list, and knows who is late without chasing people by text.
+- **Volunteers** get a small, clear task and a draft to improve, which is easier than starting from nothing.
+- **Fundraisers** can send an appeal by email, post about it the same day and count the responses from each.
+- **Trustees and board members** can have a login to look at a plan before it goes out, at no extra cost.
 
 #### Claritia pros and cons
 
 It suits groups that run events or fundraisers and reach people by email as well as social media. If you're paying for a newsletter tool and a form tool already, add those up before you compare the $59 with the other prices here.
 
-If you don't email your supporters, Buffer costs less than half as much with its discount and covers 12 networks. The same goes for a group whose young volunteers want to be on TikTok.
+If you don't email your supporters, choose Buffer. It costs $24 for the same four accounts with its discount, and covers 12 networks. Groups whose supporters are all on Facebook and Instagram can stay with Meta Business Suite and pay nothing.
 
 **Where Claritia shines:**
-- **An event is prepared once**: The invitation, the posts and the form start from the same details, so there are fewer places for a wrong date to hide.
-- **Volunteers don't raise the price**: Nine people pay the same $59 as two people.
-- **Your supporter list can grow**: You're charged for emails sent and not for the number of names you keep.
+- **A safety check that holds**: An approved post can't be changed by someone else and go out unseen, because the change asks for approval again.
+- **An event is prepared once**: The email, the posts and the form start from the same details, so there are fewer places for a wrong date to hide.
+- **Nine people for the price of one plan**: Hootsuite would charge $351 a month for the same group, even with its discount.
 
 **What could be improved:**
 - **No published nonprofit price**: Buffer, Loomly, Publer and Hootsuite all have one.
-- **Four networks**: You'd need something else for TikTok, YouTube or Pinterest.
-- **You can't share the Free plan**: It allows one person, one social account and 500 emails a month.
+- **No monthly donations**: Payments on forms are one-time only, so you'd keep your donation platform for regular giving.
+- **No video or recycled posts**: You can't upload a video to a post or repeat an old appeal automatically. Publer does the second.
+- **Browser only**: There's no phone app, which is a drawback for volunteers who help from an event.
 
 #### Claritia pricing
 
-Most small nonprofits would be looking at one of these two [plans](/pricing):
+Most small nonprofits would be looking at one of the first two [plans](/pricing):
 
 - **Free**: $0. One person, 1 social account, 500 emails and 100 form submissions a month.
 - **Growth**: $59/month, or $47 billed yearly. Unlimited people, 5 social accounts, 10,000 emails and 2,500 form submissions.
+- **Pro**: $199/month, or $159 billed yearly. 15 social accounts, 50,000 emails and 10,000 form submissions, for organizations with several branches.
+- **Scale**: $499/month, or $399 billed yearly. 50 social accounts, 200,000 emails and unlimited form submissions.
 
-Pro is $199 a month for organizations that send up to 50,000 emails.
+Growth also includes 2,000 AI credits a month. Having Tia make a whole form takes about 10 of them.
 
 ### 2. Meta Business Suite
 

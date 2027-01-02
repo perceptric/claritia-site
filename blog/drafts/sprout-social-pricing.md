@@ -177,7 +177,7 @@ Agencies should calculate it differently, since each client needs its own plan i
 
 These numbers only help you if both tools can do the work, and they aren't equal there. Claritia has an inbox for comments and shows which posts brought in sign-ups. It has no listening, no review management and no way to tell an upset message from a happy one. It also covers fewer networks. You can publish to LinkedIn, Instagram, X and Facebook, while Sprout lists eleven networks, including TikTok, YouTube and Pinterest.
 
-![Claritia's social results, with reach, engagements and sign-ups from each post](/assets/blog/ui/ui-social-analytics.webp)
+![Claritia's social results, with reach, engagements, sign-ups and the top posts](/assets/blog/ui/ui-social-analytics.webp)
 
 So the choice depends on what the money is for. If you need to look after customers on social media, choose Sprout Social, because that is what it's built for. If a small team needs to plan posts, emails and forms together, look at [our social tools](/platform/social) and see whether they cover your networks.
 

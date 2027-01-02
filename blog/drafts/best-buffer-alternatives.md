@@ -60,50 +60,73 @@ The last column shows how many channels you need before each tool costs less tha
 | [Social Champ](#7-social-champ) | The smallest change from Buffer | $59 for 12 accounts, 5 people | 5 channels |
 | [Vista Social](#8-vista-social) | Reviews and brand mentions | $99 for 15 profiles, 2 people, no approvals, plus $29 per X profile | 9 channels |
 
-We read these prices on each company's own website on December 22, 2026, and on December 29 for Claritia.
+We read these prices on each company's own website on December 22, 2026, and on January 2, 2027 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams where one person looks after the posts, the newsletter and the sign-up form
-- **Pricing:** Free plan; Growth $59/month with 5 social accounts; 14-day free trial, no card needed
-- **What stands out:** you describe something once and get posts, an email and a form
+- **Best for:** small teams where the person who schedules the posts also writes them, along with the newsletter
+- **Pricing:** Growth is $59/month for 5 social accounts and any number of people; Free plan with 1 account
+- **What stands out:** it drafts a different version of a post for each network, then schedules all of them
 
-[Claritia](/) is an AI marketing platform that writes and schedules [social posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms). Buffer helps you publish what you've already written. Claritia starts one step earlier and drafts it for you.
+[Claritia](/) is an AI marketing platform for [social posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms). Buffer starts when you have something to publish. Claritia also helps with the step before, because its AI agent, Tia, writes the drafts from a sentence about your news. Check the networks first, because it covers LinkedIn, Instagram, X and Facebook, and Buffer covers 12. A channel on TikTok, YouTube, Pinterest or Threads would have to stay somewhere else.
 
-Think of a new feature. You'd normally write it up for LinkedIn, change it for X, and then write it again for your newsletter. In Claritia, you type in what it does and when it's out, and you get all of those as drafts on one calendar, with different wording for each network. You change what doesn't sound like you.
+#### How a week of posts works in Claritia
 
-Whether the price works depends on email. Five channels on Buffer Team cost $60 a month, and you'd pay for an email tool on top of that. Claritia's Growth plan is $59 and includes 10,000 emails, along with unlimited teammates.
+1. **Say what the news is.** In New post you choose the accounts and type one text, or press Write with Tia and describe it. "Our Timelines feature lands on Friday" is enough for a first draft.
+2. **Adjust each version.** The text starts out the same for every account you picked. You then open the LinkedIn, X or Instagram version and change it without touching the others. A counter follows the strictest character limit among them.
+3. **Add pictures.** They come from your library or an upload of up to 5 MB each. If Instagram has no picture, the editor says so while you can still fix it.
+4. **Choose when it goes out.** You can take the next available slot, pick one of the suggested best times, or set a date and hour.
+5. **Move things around.** Posts appear on a calendar with month, week and list views. Dragging one changes its time, and Undo puts it back.
 
-You should check the networks before you get too interested, though. Claritia posts to LinkedIn, Instagram, X and Facebook. Buffer covers 12 networks, including TikTok, YouTube, Pinterest and Threads, and Claritia supports none of those four.
+![A sentence about a feature launch turned into separate posts for LinkedIn, Instagram, X and Facebook, each with its own time on Friday](/assets/blog/ui/ui-social-posts.webp)
+
+#### Key features
+
+- **Slots that refill quickly:** Buffer users are used to a queue. Claritia has posting slots, and Fill with Tia writes drafts for next week's free ones. You read, edit or delete them, so the quiet weeks start from drafts instead of gaps.
+- **Threads on X:** a longer announcement can be split into a thread in the same editor, which saves you from counting characters in a separate document.
+- **Posts tied to a campaign:** if the post belongs to a launch, it's written from the same brief as the emails and the form. The date, offer and name of the feature are taken from one place.
+- **Approve posts:** this opens the drafts one at a time, and any colleague can approve them. Bulk approve handles a batch. Approvals come with every plan, while Buffer keeps them for Team.
+- **Failed posts explained:** posts are sorted into Drafts, Scheduled, Posted and Failed. A failed one shows the reason and has a Try again button.
+- **A comment inbox:** comments from all four networks sit under Needs reply until someone answers or marks them Done. Tia can suggest a reply for you to edit.
+- **Email in the same plan:** Growth sends 10,000 campaign and workflow emails a month with no contact limit. You can choose from 112 templates and test up to four subject lines on part of the list before the winner goes to the rest.
+
+![A month of LinkedIn, Instagram, X and Facebook posts on Claritia's social calendar](/assets/blog/ui/ui-social-calendar.webp)
+
+#### Who benefits most
+
+- **A founder doing the marketing** doesn't have to rewrite one update as four posts and a newsletter.
+- **A content marketer** keeps control of the wording and skips the copying, because each network has its own version inside one post.
+- **A second or third colleague** can write, check and answer comments. Nobody has to work out whether another login is worth the money.
 
 #### Claritia pros and cons
 
-If writing takes up more of your week than scheduling, and you send a newsletter too, Claritia can save you time and possibly a second subscription.
+Claritia fits when writing takes longer than scheduling, and when a newsletter goes to roughly the same audience as the posts. At five channels it costs a dollar less than Buffer Team, and the email tool is included.
 
-If you only do social media, Buffer or Social Champ will suit you better. The same goes if TikTok or Pinterest brings in customers.
+Stay with Buffer, or choose Social Champ, if social media is all you do. Choose SocialPilot if you have ten accounts and two people, since it asks $40 for that.
 
 **Where Claritia shines:**
-- **Less rewriting**: The launch, the webinar or the price change is written up for every channel at once, so you only have to edit.
-- **Email and forms in the price**: Comparing it with Buffer alone isn't quite fair, because it also does the work of an email tool.
-- **A full team for $59**: On Buffer, inviting a colleague doubles your price. Here it's free on every paid plan.
+- **One idea becomes a set of drafts**: You edit four short texts that already fit their networks, which is less work than rewriting your own post three times.
+- **Colleagues are free from $59**: Buffer moves every channel from $6 to $12 when a second person joins. Claritia's paid plans have no such step.
+- **It can replace a second subscription**: Newsletters, sign-up forms and automatic follow-ups are part of Growth.
 
 **What could be improved:**
-- **It covers a third of Buffer's networks**: For some businesses, that rules it out immediately.
-- **The sixth account is expensive**: You'd have to move from Growth at $59 to Pro at $199.
-- **Comments only**: As with Buffer, you'd answer private messages in the networks' own apps.
+- **A third of Buffer's networks**: For a team that grows through TikTok or YouTube, this ends the comparison.
+- **No video in the post editor**: You also can't choose between a Reel and a Story, tag people or add a first comment.
+- **The sixth account costs a lot**: Growth stops at five, and Pro is $199. Loomly holds 12 accounts for $65.
+- **Comments only**: Private messages stay in each network's own app.
 
 #### Claritia pricing
 
-There are four self-serve [plans](/pricing), and paying yearly takes 20% off:
+Claritia sells bundles of accounts, where Buffer charges for each channel. Yearly billing takes 20% off the paid [plans](/pricing):
 
-- **Free**: $0. It has 500 emails a month and 1 social account, for one person.
-- **Growth**: $59/month. It has 10,000 emails a month and 5 social accounts.
-- **Pro**: $199/month. It has 50,000 emails a month and 15 social accounts.
-- **Scale**: $499/month. It has 200,000 emails a month and 50 social accounts.
+- **Free**: $0 for one person. 1 social account, 500 emails and 100 AI credits a month.
+- **Growth**: $59/month. Up to 5 channels, 10,000 emails a month and 2,000 AI credits.
+- **Pro**: $199/month. Up to 15 channels, 50,000 emails a month and 7,500 AI credits.
+- **Scale**: $499/month. Up to 50 channels, 200,000 emails a month and 20,000 AI credits.
 
-Compared with Buffer Team, Growth is a dollar cheaper at five channels. The saving is larger if it replaces your email tool as well.
+With three channels you'd pay $36 for Buffer Team, so Claritia only makes sense at that size if it takes over your email too.
 
 ### 2. Loomly
 

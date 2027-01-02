@@ -5,7 +5,7 @@ description: "How to create a HubSpot form, embed it on any site and add a pop-u
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 You can create a HubSpot form on any plan, including the free one. Go to **Marketing**, then **Forms**, click **Create form**, add your questions and publish. Every submission then creates or updates a contact in your HubSpot CRM.
@@ -351,9 +351,31 @@ HubSpot Professional does far more than forms, so this is a fair comparison only
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform, with forms, email, social posts and campaigns. It suits a team that's happy with HubSpot as a CRM and needs logic and a quick reply without paying for Professional.
+[Claritia](/) is an agentic marketing platform, with forms, email, social posts and campaigns. It suits a team that's happy with HubSpot as a CRM and needs logic and a quick reply without paying for Professional. It replaces the form and the first emails, and HubSpot stays the place where contacts, owners and deals live.
 
-You start from one sentence or one of 1,000 templates. Claritia also drafts follow-up emails in your brand's voice, with waits and branches based on the answers. When Nadia picks "A switch from another tool," she gets a different email from someone who is setting up payroll for the first time:
+[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
+
+**How a Claritia form reaches HubSpot**
+
+1. **Connect HubSpot.** You sign in to HubSpot under **Apps**. This works in the trial and on every paid plan.
+2. **Build the form.** You describe it in a sentence, start from one of more than 1,000 templates, or give Tia, the AI agent, a screenshot of your current HubSpot form.
+3. **Map the questions.** In the form's settings, you match each question to a HubSpot property, such as company or job title.
+4. **Publish and embed it.** You paste two lines of code where the HubSpot embed used to be, or show the form as a popup.
+5. **Each submission goes out.** It creates a HubSpot contact, or updates the one with that email. The Claritia workflow starts at the same moment.
+
+The screen below shows a report download form in Claritia. In the chat on the right, Tia confirms that new leads will go to HubSpot and that the team will hear about them in Slack:
+
+![A report download form in Claritia, beside a chat where Tia says each new lead goes to HubSpot and the team hears about it in Slack](/assets/blog/ui/ui-app-forms.webp)
+
+**What it adds to HubSpot's free forms**
+
+- **Logic on every plan:** questions can appear because of an earlier answer, and a choice can skip pages or end the form early. The **Test logic** button shows the path a set of answers takes.
+- **Replies that depend on the answer:** the form's workflow can split with if/else branches of up to 10 conditions, wait for days or weeks, and stop to see whether someone clicked.
+- **Design from your website:** colors, fonts, buttons and fields are read from your site, and custom CSS works on every plan.
+- **More behind the form:** calculations, file uploads up to 20 MB, UTM tags for the first and latest visit, and a bot check.
+- **Your HubSpot meeting link:** the thank-you page can show your HubSpot Meetings calendar, so a good lead can book right after the form.
+
+When Nadia picks "A switch from another tool," she gets a different email from someone who is setting up payroll for the first time:
 
 :::email
 from: Marta at your payroll company
@@ -363,22 +385,17 @@ To save time on the call, reply with the tool you use now and the date of your n
 pop: flow | Chosen by her answer | First-time setups get their own email
 :::
 
-Conditional logic, multi-page forms with a progress bar, hidden fields for UTM tags and popup embeds are on every plan, the free one included. The [HubSpot integration](/integrations/hubspot) is on every paid plan and in the free trial. Paid plans start at $59 a month, or $47 billed yearly. The integration covers four jobs:
+**Who benefits most:** marketers on HubSpot Free or Starter who need branching, and salespeople who want to open a contact and find the answers already in the right properties.
 
-- **Contacts without duplicates:** each submission creates a HubSpot contact or updates the one with that email.
-- **Field mapping:** you match each question to a HubSpot property, such as company or job title.
-- **Timeline:** each submission shows on the contact's timeline in HubSpot.
-- **Two-way sync:** a change to a contact in one tool appears in the other.
+**What it costs:** the Free plan has the form, the logic and the follow-up emails, for 100 submissions and 500 emails a month, but it can't connect to HubSpot. Growth adds the [HubSpot integration](/integrations/hubspot) at $59 a month, or $47 billed yearly, with 2,500 submissions and 10,000 emails. Sending follow-ups from your own domain needs Pro, at $199 a month or $159 billed yearly.
 
-The screen below shows a report download form in Claritia, with a note from Tia, its AI assistant, about the HubSpot connection on the right:
+**Limits to plan for**
 
-![A report download form in Claritia, beside a chat where Tia says each new lead goes to HubSpot and the team hears about it in Slack](/assets/blog/ui/ui-app-forms.webp)
+- **The connection goes one way.** Form answers go to HubSpot. If a salesperson corrects a job title there, Claritia doesn't hear about it, and the same goes for lifecycle stages and owners.
+- **HubSpot still does the sales work.** Claritia doesn't choose an owner or create a deal from a form. Use HubSpot's own workflows for that, if your plan has them.
+- **Two places to unsubscribe.** If you also send marketing email from HubSpot, decide which tool sends what, so people don't get both.
 
-Growth also lets you write follow-up emails in your own words and set their timing. Sending them from your own domain needs Pro, at $199 a month or $159 billed yearly.
-
-HubSpot still decides who owns each lead, because Claritia doesn't assign owners. It's also a newer tool with a smaller marketplace, and its Zapier and Make apps aren't listed yet. It doesn't book meetings, so add your HubSpot meeting link to the thank-you screen.
-
-[![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
+Stay with HubSpot's forms if a short form is enough. Choose Fillout, below, if you want logic and the HubSpot connection for free and don't need the emails.
 
 ### 2. Fillout
 
@@ -418,7 +435,7 @@ Yes, on Marketing Hub or Content Hub Professional or Enterprise. Rules can show 
 
 ### Can I use another form builder with HubSpot?
 
-Yes. Fillout includes HubSpot on its free plan. Claritia has conditional logic on every plan, and on its paid plans it sends each submission to HubSpot as a contact.
+Yes. Fillout includes HubSpot on its free plan. Claritia has conditional logic on every plan, and on its paid plans it sends each submission to HubSpot as a contact. Changes made in HubSpot don't come back to Claritia.
 
 ## Get started with Claritia
 

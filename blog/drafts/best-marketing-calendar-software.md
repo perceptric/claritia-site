@@ -8,7 +8,7 @@ date: 2027-03-25
 
 A marketing calendar is easy to make and hard to keep up to date. On the first day, every email, post and event has a date and a name next to it. Then the launch moves to Monday, someone changes the date in two of the three places where it's written down, and after a month nobody quite trusts the calendar anymore.
 
-The tool you choose has a lot to do with this. Some calendars only show the plan, so each email and post also has to be scheduled somewhere else, and every change has to be made twice. Others send the emails or publish the posts themselves, so there's a single date to change.
+The tool you choose has a lot to do with this. Some calendars only show the plan, so each email and post also has to be scheduled somewhere else, and every change has to be made twice. Others send the emails or publish the posts themselves, so there are fewer dates to change.
 
 This guide compares 7 tools, two that publish and five that show the plan. You'll find what each costs for a team of five, what you'd pay on top for email and social posting, and how many changes it takes when a launch has to move because of a bug.
 
@@ -54,21 +54,46 @@ The totals are per month for five people, billed yearly.
 | [Notion](#6-notion) | Teams that mostly write | No | $50 |
 | [Airtable](#7-airtable) | Very large plans | No | $100 |
 
-All the pricing pages were read on December 22, 2026, except Claritia's, which was read on December 29.
+All the pricing pages were read on December 22, 2026, except Claritia's, which was checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 - **Best for:** small teams whose week is mostly emails and social posts
-- **Pricing:** Free plan for one person; Growth $59 a month, or $47 billed yearly
-- **What stands out:** moving an email on the calendar moves the email itself
+- **Pricing:** Free plan for one person; Growth $59 a month, or $47 billed yearly, for any number of people
+- **What stands out:** the calendar opens the real email, post or form, and the same tool sends it
 
-[Claritia](/platform/campaigns) is a marketing platform that plans, writes and sends emails and social posts from one calendar. On most calendars, the entry on Tuesday is a note about an email that's stored somewhere else. Here it is the email. If you drag it to Wednesday, that's when it goes out.
+[Claritia](/platform/campaigns) is a marketing platform that plans, writes and sends emails and social posts. On most calendars, the entry on Tuesday is a note about an email that's stored somewhere else. In Claritia, clicking it opens the draft, with its status, owner and approver. There are two calendars: one inside each campaign, with every dated piece, and one for all your social posts.
 
-You can start with a line such as "launch receipt scanning on May 14." Claritia then drafts emails, posts, a sign-up form and a few tasks for the team, and gives each one a date. You move things around until the plan makes sense, using a calendar, table, board or timeline.
+![A launch in Claritia's calendar, Monday to Friday, with a sign-up form, three emails and five social posts on their days](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Its tasks are simple. If you need timesheets, or long chains of tasks that depend on each other, ClickUp and Asana are much stronger there.
+#### How planning works in Claritia
+
+1. **Start the campaign.** You can begin blank, from a campaign your team saved as a template, or with a line such as "launch receipt scanning on May 14".
+2. **Let Tia draft the plan.** Tia, the AI agent, writes the goal, the brief, the dates, the pieces and the tasks. She then writes the emails and the form, and the posts once a social account is connected.
+3. **Arrange it.** You drag pieces to other days, add tasks for people, and name an approver where someone has to sign off.
+4. **Schedule it.** An email gets its own send time. You can send it at a set hour, at the hour each person usually reads email, or spread over 2 to 72 hours.
+5. **Know what moves with a date.** If you drag a scheduled social post, it goes out on the new day. If you drag an email or a form, only the planned date changes, and you have to change the email's send time as well.
+
+#### Key features
+
+- **Four views of one plan:** table, board, timeline and calendar. Views can be saved for the team, so the Monday meeting always opens the same one.
+- **A status on every piece:** Idea, Draft, Ready, Scheduled, Live, Done or Failed. You can tell a planned email from one that's really going out, which a plain calendar entry doesn't show.
+- **Tasks with blockers:** each has an assignee, dates, a priority, labels, subtasks and comments. "Record the demo" can block "schedule the launch email", so the team sees what's holding up the date.
+- **Protection when emails pile up:** by default, one person gets at most 3 marketing emails in 7 days, and none between 21:00 and 8:00. Both settings can be changed. This helps when two campaigns land in the same week.
+- **Docs in the campaign:** the brief, a launch checklist or a messaging guide sits behind its own tab, and Tia can write a first version.
+- **Templates with a new start date:** save this launch and use it for the next one. Claritia has no ready-made campaign plans, so the first has to be yours.
+- **Sign-ups by piece:** the Results tab shows which email or post brought each sign-up, which makes the next calendar easier to plan.
+
+![The tasks behind a release in Claritia: three done, one in review and one still to do, each with a due date](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Who benefits most
+
+- **Marketing managers** see what's late, what's waiting for approval and what's already scheduled, without asking anyone.
+- **Product marketers** can save a launch plan and run it again for each release.
+- **Writers** open the piece from the calendar and edit it there, so nobody has to search for the latest version.
+- **Sales and support** can have a login at no extra cost, and check what customers will hear and when.
 
 #### Claritia pros and cons
 
@@ -77,22 +102,24 @@ It's a good fit for a small team that sends a newsletter, posts a few times a we
 If your calendar is mostly events and production work, you'd be paying for sending features you don't use. ClickUp's free plan would do the job. And if TikTok or YouTube matter to you, CoSchedule publishes to both.
 
 **Where Claritia shines:**
-- **There's only one date**: You don't have to remember to change the email tool and the social scheduler as well.
-- **It fills the empty calendar for you**: You start from a drafted campaign and adjust it, so there's no blank month to stare at.
+- **Plan and sending share a tool**: An email or a post doesn't have to be copied anywhere, and a moved social post needs one change.
+- **You start with a draft plan**: The first month has dated pieces in it, and your job is to cut and correct.
 - **The price is per plan**: Five people pay the same as two, unlike the per-person tools further down.
 
 **What could be improved:**
+- **Emails have two dates**: The planned date and the send time are changed separately, so a moved launch still needs a check.
 - **Four social networks**: It posts to Instagram, Facebook, LinkedIn and X.
-- **No budgets or timesheets**: You'd track costs and hours elsewhere.
-- **One person on the Free plan**: To share the calendar with your team, you need Growth.
+- **No budgets or timesheets**: You'd track costs and hours elsewhere. ClickUp has timesheets on Business.
+- **Articles aren't on the campaign calendar**: There's a blog editor, but its posts aren't part of campaigns yet. Notion is better for a team that mostly writes.
 
 #### Claritia pricing
 
-[Paid plans](/pricing) have unlimited teammates, so the difference is mostly in volume:
+[Paid plans](/pricing) have unlimited teammates, and the calendar is the same on all of them:
 
 - **Free**: $0. One person, 500 emails a month and 1 social account.
 - **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 5 social accounts.
 - **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 50 social accounts.
 
 ### 2. CoSchedule
 
@@ -342,7 +369,7 @@ Most of these tools don't send email or publish posts, so the third column adds 
 
 | Tool | Calendar only | With email and posting | Dates to change |
 |---|---|---|---|
-| [Claritia](/pricing) Growth | $47 | $47 | 4 |
+| [Claritia](/pricing) Growth | $47 | $47 | 5 |
 | CoSchedule Suite | From $69 | From $98.70, with MailerLite | 5 |
 | ClickUp Free | $0 | $44.70 | 7 |
 | ClickUp Core | $45 | $89.70 | 7 |
@@ -351,13 +378,13 @@ Most of these tools don't send email or publish posts, so the third column adds 
 | monday.com Standard | $70 | $114.70 | 7 |
 | Airtable Team | $100 | $144.70 | 7 |
 
-With a calendar that only shows the plan, the email and both posts have to be moved a second time in the tools that send them, which makes seven changes instead of four. CoSchedule publishes posts itself, so only the email is left over.
+With a calendar that only shows the plan, the email and both posts have to be moved a second time in the tools that send them, which makes seven changes instead of four. Claritia and CoSchedule publish posts themselves, so only the email has a second date. In Claritia it's the send time on the email itself, and with CoSchedule it's in MailerLite.
 
 Three extra changes take a few minutes. The bigger problem is forgetting one. If it's the email, 1,800 people read on Friday morning that the feature is live, and some of them will log in, not find it and write to support.
 
 It's also possible to do this for nothing. ClickUp's free calendar, Buffer's free plan and [EmailOctopus](https://emailoctopus.com/pricing)'s free plan would cover this launch, as long as one person does the sending and remembers all three places. If your dates rarely change, that's a perfectly good setup.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put next week's emails and posts on one calendar, then move one and see what changes.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to put next week's emails and posts on one calendar, then move a post and see what changes.
 
 ## Which marketing calendar should you choose?
 

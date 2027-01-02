@@ -138,7 +138,7 @@ ActiveCampaign and Klaviyo are both good at sending the right email at the right
 
 [Claritia](/platform/email), our agentic marketing platform, begins with that part. You type a request such as "Follow up with people who download our cleaning checklist." It drafts the emails and sets the days between them. The form for the checklist and the social posts that announce it can come from the same request.
 
-![A follow-up workflow in Claritia that splits by who opened the first email](/assets/blog/ui/ui-app-email.webp)
+![A follow-up workflow in Claritia that splits by who clicked the first email](/assets/blog/ui/ui-app-email.webp)
 
 You pay for the emails you send, and your list can be any size. If you email everyone four times a month, 5,000 people cost $74 a month and 10,000 cost $104, billed monthly. Everyone on your team can log in on any paid plan, so the cleaning company's three people wouldn't change the price.
 

@@ -46,45 +46,72 @@ These prices are billed monthly, for a small team with five accounts and an appr
 | [Sendible](#6-sendible) Plus | Teams where many people post | $99 | $99 | Yes, in queues |
 | [Publer](#7-publer) Business | One person posting in bulk | Set by a slider | Set by a slider | Yes |
 
-We read the prices from December 22 to December 29, 2026.
+We read the prices from December 22 to December 29, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small businesses that would rather publish new posts than repeat old ones
-- **Pricing:** $59/month for a whole team on Growth; Free plan for one person
-- **What stands out:** it writes posts, emails and forms from a short description
+- **Best for:** small software companies whose recycled posts have gone stale
+- **Pricing:** Growth $59/month for the whole team and 5 social accounts; Free plan for one person
+- **What stands out:** it writes new drafts for the empty slots in next week's calendar
 
-[Claritia](/platform/social) is an AI marketing platform, and it takes the opposite approach to SocialBee. It doesn't store and recycle your posts. You tell it what's happening in your business, and it writes something new about it for each network.
+[Claritia](/platform/social) is an AI marketing platform that writes social posts, emails and forms from what it knows about your company. SocialBee keeps accounts active by repeating a library. Claritia does it by making new posts quicker to produce. It has no categories, queues or repeat setting, so if the loop is what you pay for, this isn't a replacement. It also covers four networks: LinkedIn, Instagram, X and Facebook.
 
-An invoicing app that has just added recurring invoices is a good example. A library of old tips can't mention the new feature. Claritia can draft a post for each network, an email to your list and a sign-up form for a short demo, using the tone it learned from your website. You edit them, and they're published at the times you picked.
+#### How new posts get written in Claritia
 
-The drawback is that nothing runs by itself in the background. SocialBee will keep posting from your categories while you're on holiday, but with Claritia the calendar only contains what you've planned.
+1. **Teach it the brand.** Import from website reads your home page and one more page. It saves a summary of your voice, and you can add a tagline, a tone, words to use, words to avoid and rules.
+2. **Confirm the facts.** It suggests what your offer, audience, problem and proof are, each with the exact quote from your site. Only the ones you confirm are used in drafts, which helps to keep made-up claims out.
+3. **Ask for posts.** Write with Tia, the AI agent, takes a sentence such as "recurring invoices are live." Fill with Tia drafts posts for the free slots in the coming week.
+4. **Edit for each network.** The same news can be a short story on LinkedIn and one line on X. Each version is separate once you've selected the accounts.
+5. **Schedule the week.** Use the next free slot, a suggested best time or your own. The calendar shows the month, and posts can be dragged to another day.
+
+![One sentence about a new feature written up as separate LinkedIn, Instagram, Facebook and X posts in Claritia](/assets/blog/ui/ui-social-posts.webp)
+
+#### Key features
+
+- **Notes that build up:** the workspace keeps up to 60 notes, sorted as Goal, Audience, Lesson or Fact. You add some, Tia saves others, and anyone can correct them. A lesson like "customers ask about late fees more than templates" then shapes the next drafts.
+- **A limited but useful kind of reuse:** there's no recycling for single posts. A whole campaign can be saved as a template and started again with a new date, which works for a monthly webinar or a yearly offer.
+- **Several posts from one document:** you can give her a text file, such as release notes, and ask for posts about it. She doesn't read PDFs or pictures in the chat.
+- **Approvals with no extra plan:** Approve posts shows drafts one by one, and any member can approve. SocialBee's cheapest plan has no approvals.
+- **A comment inbox:** questions under your posts collect in Needs reply, and a suggested answer is one click away.
+- **Email for the same news:** Tia can turn the update into a newsletter with your logo and colors. Growth sends 10,000 emails a month, with 112 templates to start from.
+
+![Notes in Claritia about how a company sounds, who it writes for and what it wants to achieve this spring](/assets/blog/ui/ui-ai-notes.webp)
+
+#### Who benefits most
+
+- **A founder who has run out of ideas** gets drafts about what shipped this month, which no library of old tips can offer.
+- **A two or three person marketing team** can split writing and checking without paying $10 for each extra login.
+- **Someone who wants to start a newsletter** can do it from the same news and in the same tone, without choosing another tool first.
 
 #### Claritia pros and cons
 
-Claritia is a good option if your posts have become stale, or if you also want to send a newsletter and don't want to run a separate tool for it. Adding a second or third person doesn't cost anything on a paid plan.
+Claritia suits a company with something new to say at least a few times a month: features, integrations, webinars, customer questions. The more there is to announce, the better the drafts are.
 
-If SocialBee's categories are the only reason your accounts are active, this would be the wrong move. CoSchedule or ContentStudio would keep that way of working.
+If nothing changes much and a good set of evergreen posts does the job, keep the loop. CoSchedule repeats posts in groups, and ContentStudio repeats them by category and handles two brands for $69.
 
 **Where Claritia shines:**
-- **Posts about what's happening now**: Launches, webinars and new features are quick to write about, so your feed stays current.
-- **Email is part of the plan**: Growth includes 10,000 emails a month. A post reaches some of your followers, while an email goes to everyone on your list.
-- **It writes in your tone**: It keeps notes about your brand that you can read and correct, so you don't have to explain your business each time.
+- **New posts instead of reruns**: Free slots are filled with fresh drafts, so followers don't see last spring's tip again.
+- **Its memory can be read and corrected**: The voice, facts and notes are all visible. If a draft sounds wrong, you can fix the cause as well as the sentence.
+- **Two people pay what one pays**: Growth costs $59 with two, three or ten people.
 
 **What could be improved:**
-- **No way to repeat posts**: There are no categories, queues or evergreen loops.
-- **No TikTok, YouTube or Pinterest**: SocialBee covers all three. Claritia is limited to LinkedIn, Instagram, X and Facebook.
-- **One brand for each plan**: A second business needs a second subscription, which makes ContentStudio cheaper if you have two.
+- **Nothing posts unless you've planned it**: During a holiday, the calendar only holds what was scheduled beforehand.
+- **No pictures or video from Tia**: She writes the text. You add images yourself, and the post editor doesn't accept video.
+- **SocialBee covers more networks**: TikTok, YouTube and Pinterest are on its list and not on this one.
+- **One brand per subscription**: A second product with its own accounts and tone needs its own plan.
 
 #### Claritia pricing
 
-Two of [the paid plans](/pricing) make sense for a small business, and yearly billing lowers both:
+AI credits matter here, because writing uses them. A chat step with the default model takes one credit, and the stronger models take two or four. The [plans](/pricing):
 
-- **Free**: $0 for one person. You can connect 1 social account and send 500 emails a month.
-- **Growth**: $59/month ($47 yearly), with 5 social accounts, 10,000 emails and unlimited teammates.
-- **Pro**: $199/month ($159 yearly), with 15 social accounts and 50,000 emails.
+- **Free**: $0 for one person. 1 social account, 500 emails and 100 credits a month.
+- **Growth**: $59/month, or $47 on yearly billing. 5 social accounts, 10,000 emails and 2,000 credits.
+- **Pro**: $199/month, or $159 on yearly billing. 15 social accounts, 50,000 emails and 7,500 credits.
+- **Scale**: $499/month, or $399 on yearly billing. 50 social accounts, 200,000 emails and 20,000 credits.
+
+Extra credits on Growth cost $25 for 1,000.
 
 ### 2. CoSchedule
 

@@ -4,7 +4,7 @@ description: Compare the 8 best WordPress form builders of 2027, with first-year
 category: Forms
 kind: form
 date: 2026-10-21
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 WordPress doesn't come with a proper form editor, so sooner or later most site owners go looking for one. There are plenty of good options, and at first they look nearly the same. They all have drag-and-drop fields, templates and a promise that you won't need code.
@@ -72,7 +72,7 @@ This is the first paid plan for each tool. Claritia and Jotform are hosted and p
 | [Forminator](https://wpmudev.com/project/forminator-pro/) | A strong free plugin | Yes, with logic and payments | $50 | $50 |
 | [Jotform](https://www.jotform.com/) | One form tool for many sites | 5 forms, 100 submissions a month | $34 a month, billed yearly | Same |
 
-Prices were read on each company's own pages between December 22 and 29, 2026, except for Formidable Forms, which we read in November 2026. Gravity Forms and Forminator show a single yearly price with no sale. Gravity Forms' page doesn't say whether a renewal costs the same, so ask before you buy.
+Prices were read on each company's own pages between December 22 and 29, 2026, except for Formidable Forms, which we read in November 2026, and Claritia, which was checked on January 2, 2027. Gravity Forms and Forminator show a single yearly price with no sale. Gravity Forms' page doesn't say whether a renewal costs the same, so ask before you buy.
 
 For the plugins, here's the first bill next to the second:
 
@@ -96,15 +96,21 @@ Over three years the order changes. Formidable Forms is the cheapest in year one
 
 - **Best for:** WordPress sites where inquiries go cold because nobody has time to answer
 - **Pricing:** Free plan; Growth $59/month, or $47 when you pay yearly; 14 days of Pro to try first
-- **What stands out:** it's a form and an email follow-up in one, with no plugin to install
+- **What stands out:** a form and its follow-up emails in one tool, with no plugin to install or update
 
-[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns. It isn't a WordPress plugin. You build the form in Claritia, copy a snippet, and paste it into a Custom HTML block on your page. It can sit in the page or open as a popup, and the [WordPress embed page](/integrations/wordpress) has the steps.
+[Claritia](/) is an AI marketing platform with forms, email, workflows and social posts. It has no WordPress plugin. You build the form in Claritia, copy a short code, and paste it into your page. That means no plugin updates and no entries in your WordPress database. It also means you don't read entries in WordPress admin, which rules it out for some site owners.
 
 ![Claritia's share panel with a form link, the embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
-You can describe the form in a sentence or begin with one of 1,000 templates. Logic, page skips, calculations and file uploads are on every plan, so the website move form above would work on the Free one.
+### How to add a Claritia form to WordPress
 
-Most plugins stop once they've told you about a new entry. Claritia can also write to the person. It sends an email, waits a few days, and then checks in again or takes a different route depending on what they answered. Someone who reported a hacked site could hear something quite different from someone who wants a theme updated:
+1. **Build the form.** Describe it to Tia, the AI agent, or choose one of more than 1,000 templates. The website move form above needs a file upload, a conditional question and a calculation, and all three are on the Free plan.
+2. **Match your theme.** Enter your site's address, and Claritia copies its colors, fonts, buttons and field style. You can add custom CSS for anything the theme does differently.
+3. **Copy the code from the Share tab.** Choose whether the form sits in the page or opens as a popup.
+4. **Paste it into a Custom HTML block.** The [WordPress embed page](/integrations/wordpress) shows where. Update the page and send a test answer.
+5. **Edit later without WordPress.** A new question or a fixed typo is published from Claritia, and the code on the page stays the same.
+
+After a submission, the form's own workflow sends a confirmation and a team alert. For a website move request, the confirmation could read:
 
 :::email
 from: Your hosting company
@@ -114,23 +120,39 @@ Someone from the migrations team will call you before 5 today to plan the move. 
 button: See how a move works
 :::
 
-Hidden fields record which campaign a person came from, and tags for Google Analytics, Google Tag Manager, Meta Pixel and Google Ads work as well.
+### Key features
+
+- **Five popup styles without a popup plugin:** popup, slider, floating button, side tab and sticky bar. Each can open on a click, after 10 or 30 seconds, or when someone moves to leave.
+- **Logic and price estimates:** questions can appear by an earlier answer, and a formula can add up a rough price from page count and options.
+- **Spam checks:** a Cloudflare bot check and a block on disposable addresses are built in, so you don't need a separate anti-spam plugin for the form.
+- **Different follow-ups:** the workflow can split on "What do you need?". A hacked site alerts the on-call channel in Slack, while a theme update gets an email with lead times.
+- **A landing page on your site:** from the Share tab, Tia can write a short page around the form and publish it to WordPress. It has a set order of sections and no layout editor, so treat it as an extra.
+- **Places for the answers:** they can go to Google Sheets, Airtable or Trello on any plan, and to HubSpot or another CRM from Growth.
+
+![A short landing page for a planning workshop, written from one sentence, with a product picture and an email field](/assets/blog/ui/ui-forms-landing-page.webp)
+
+### Who benefits most
+
+- **Small hosting and software companies** can confirm each request and send a second email without adding an email plugin.
+- **Web agencies** have one less plugin to update on each client's site. Every client brand needs its own workspace and plan.
+- **Marketers without admin access** can change a form after a developer has pasted the code once.
+- **Site owners with a slow or crowded WordPress** avoid one more plugin that writes to the database.
 
 ### Claritia pros and cons
 
-It suits a small hosting or software company where one person answers support, does the quotes and also looks after the website. The reply goes out even when that person is busy with another customer.
+It suits a small company that sells through its website and wants the answer, the email and the contact list in one place.
 
-If you only want entries saved in WordPress admin and an email alert, a plugin is cheaper. Fluent Forms costs $55 for the whole first year, and Forminator might cost you nothing.
+If you only want entries saved in WordPress admin and an email alert, a plugin is cheaper. Fluent Forms costs $55 for the whole first year, and Forminator might cost you nothing. Developers on a complex site should look at Gravity Forms.
 
 **Where Claritia shines:**
-- **Your site has less to do**: The form loads from Claritia's servers after your page, and nothing is written to your WordPress database.
-- **Follow-up is included**: Plugins usually need a separate email tool for this. Here an answer can start a workflow on any plan, and Growth lets you change the wording and timing.
-- **The number of sites doesn't matter**: You can put forms on as many websites as you like, while plugin licenses count them.
+- **Nothing to maintain in WordPress**: There's no plugin to update, and the same form works if you later change the site to Webflow or Framer.
+- **Emails are part of the form**: Delays, branches and later messages are on every plan. With most plugins you'd connect a separate email tool.
+- **The number of sites doesn't matter**: One plan can put forms on several of your own websites, while plugin licenses count them.
 
 **What could be improved:**
-- **Your entries aren't in WordPress**: You read them in Claritia, or send them to a spreadsheet or CRM.
-- **It costs more than a plugin**: Growth is $564 for a year. That only makes sense if you'll use the email side too.
-- **It's newer than the big plugins**: They have larger communities and far more add-ons.
+- **Entries live outside WordPress**: You read them in Claritia, export a CSV, or send them on. They can't be shown on your pages, which Formidable Forms can do.
+- **It costs more than a plugin**: Growth is $564 a year. That only makes sense if you'll use the email side too.
+- **Popups have no page rules**: They can't target certain pages or visitors by themselves, so paste the code only on pages where you want one.
 
 ### Claritia pricing
 
@@ -139,7 +161,7 @@ These are the [monthly prices](/pricing), with the yearly-billing price next to 
 | Plan | Price a month | Billed yearly | Each month | Adds |
 |---|---|---|---|---|
 | Free | $0 | $0 | 500 emails, 100 submissions, 100 AI credits, for one person | Logic, calculations, file uploads, with a Claritia badge |
-| Growth | $59 | $47 | 10,000 emails, 2,500 submissions, 2,000 AI credits | HubSpot and other CRMs, e-signatures, Stripe payments, unlimited teammates |
+| Growth | $59 | $47 | 10,000 emails, 2,500 submissions, 2,000 AI credits | HubSpot and other CRMs, signatures, payments, unlimited teammates |
 | Pro | $199 | $159 | 50,000 emails, 10,000 submissions, 7,500 AI credits | Follow-ups from your own domain |
 | Scale | $499 | $399 | 200,000 emails, unlimited submissions, 20,000 AI credits | Salesforce, forms on your own domain |
 

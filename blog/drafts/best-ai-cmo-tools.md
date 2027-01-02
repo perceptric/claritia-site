@@ -53,7 +53,7 @@ Here's how the six compare. The price is the cheapest paid plan, billed monthly:
 | [Writesonic](#5-writesonic) | Tracking what AI tools say about your brand | Not mentioned | $99 |
 | [Gemini](#6-gemini) | Research and planning before you pay for anything | Not mentioned | $4.99, or a free plan |
 
-Prices come from each company's own pricing page, read in the last week of December 2026.
+Prices come from each company's own pricing page, read in the last week of December 2026. Claritia's were checked on January 2, 2027.
 
 ### 1. Okara
 
@@ -136,30 +136,54 @@ There are two [plans](https://www.averi.ai/pricing), and no yearly discount is s
 
 - **Best for:** small teams that know what they want to say and don't have time to produce it
 - **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month; 14-day free trial of Pro
-- **What stands out:** emails, social posts and forms are planned together as one campaign
+- **What stands out:** it works from business facts you've confirmed, so it doesn't have to guess who you sell to
 
-[Claritia](/) is an AI marketing platform that plans and produces whole campaigns. You type in a goal, such as "get 40 agencies to book a demo by June 30," and it comes back with a timeline of emails, social posts and a sign-up form, all laid out on one calendar. You can move things around, edit the drafts and hand tasks to other people on your team.
+[Claritia](/) is an AI marketing platform that takes over the production half of a CMO's job. It turns a goal into a campaign, writes the emails, posts and forms, gives people their tasks and reports where the sign-ups came from. Positioning, budget and the choice of market stay with you. Compared with Okara, it does less strategy and no ads, and it does send email.
 
-The [AI agent](/platform/ai) is called Tia. It reads your website to learn your colors, fonts and tone, then saves what it learns about your brand, audience and goals as notes. You can open those notes and correct them, which is handy when it gets something wrong about your business.
+![Three notes in Claritia about tone, audience and this spring's goal, each marked with where it came from](/assets/blog/ui/ui-ai-notes.webp)
 
-It also handles the follow-up. When someone fills in your form, an email workflow can reply, wait a few days, and send a different message depending on their answers. Campaign results show which email or post brought in each sign-up.
+#### How Claritia learns your business
 
-Compared with Okara, Claritia does much less of the strategy. It will turn your goal into a plan, but it won't write your positioning, manage ads or work on your search rankings.
+1. **It reads your site.** Enter your address under Settings > Brand. The import covers the home page and one more page, and saves the logo, colors, fonts, three photos, a summary of your voice and a design guide.
+2. **It proposes facts.** Under Business, there are six headings: Offer, Audience, Problem, Proof, Competitor and Goal. Each suggestion comes with the exact quote from your site.
+3. **You confirm them.** The [AI agent](/platform/ai), Tia, only treats confirmed entries as facts. This is where you correct a wrong audience before it reaches twenty drafts.
+4. **You add the rules.** The brand book holds a tagline, tone, words to use, words to avoid and rules of your own. If you import the site again after a redesign, your edits stay.
+5. **You give it a goal.** "Get 40 agencies to book a demo by June 30" comes back with dates, a brief, pieces, tasks and first drafts.
+
+#### Key features
+
+- **A target that stays visible:** every campaign has an owner, a target number and a progress meter. Forty demos is a figure you can check on any day.
+- **Supporting documents:** Tia can write a messaging guide, a launch checklist or a Q&A in the campaign's Docs tab. Sales and support then work from the same answers as the emails.
+- **An overview for the person in charge:** all campaigns can be shown as a table, board, timeline or calendar, and each view can be saved for the team.
+- **Results by source:** the Results tab counts sign-ups by channel and by piece. Ask Tia how a launch did, and she compares the sources and suggests where to add more.
+- **Claim checks:** the Verify claims skill looks for statements without support in a draft. Pre-send check and Proofread are two of the other 14 skills.
+- **Shared memory:** up to 60 notes on goals, audience, lessons and facts apply to every teammate's chat. A lesson from March is still there in September.
+
+![Claritia's results for a launch with 186 of 250 sign-ups, split by LinkedIn, email, Google and X, with a summary from Tia](/assets/blog/ui/ui-app-results.webp)
+
+#### Who benefits most
+
+- **Founders who act as head of marketing** keep the decisions and hand over the drafting, scheduling and counting.
+- **A first marketing hire** starts with a documented brand, audience and offer, and doesn't have to collect them from old slides.
+- **Fractional CMOs** can set the goal, brief and approver, then leave production to the client's team.
+- **Sales leads** see which email or post produced a demo request, because the source is kept on the form answer.
 
 #### Claritia pros and cons
 
 If your marketing runs on email and social posts and the problem is getting it all done, Claritia can replace an email tool, a social scheduler and a form builder with one subscription.
 
-If you're still working out who your customers are, though, it's not the right first step. You'd get more from Okara's strategy or a few long conversations with Gemini.
+If you're still working out who your customers are, it's the wrong first step. You'd get more from Okara's strategy or a few long conversations with Gemini, and you can bring the answers to Claritia afterwards.
 
 **Where Claritia shines:**
-- **The whole campaign arrives together**: The email links to the form, the posts point to the same offer, and it's all on one calendar. With most tools on this list, you'd be copying that offer between two or three apps.
-- **One price covers the team**: Paid plans include unlimited teammates and contacts, so the bill doesn't go up each time someone joins or your list grows.
+- **You can trace what it believes**: Facts have a source quote, and notes show who added them. With a general chat assistant, you repeat the background each time.
+- **The work gets finished**: It produces the email, the post and the form and also sends them. Writesonic gives you a list of fixes for someone else to do.
+- **One price covers the team**: Paid plans include unlimited teammates and contacts.
 
 **What could be improved:**
-- **No ads or SEO**: You'll need another tool, or a person, for both.
+- **No market research**: Tia can't search the web, so competitor analysis has to come from you or from Okara.
+- **No ads or SEO**: There's a simple blog writer that turns your notes into a post, without keyword research or a content score. Averi is far stronger there.
+- **Results stop at sign-ups**: Revenue isn't reported, and email opens and social reach are on their own screens. A full board report still needs other numbers.
 - **Four social networks**: Claritia posts to LinkedIn, Instagram, X and Facebook. If you rely on TikTok, YouTube or Pinterest, look at Blaze.
-- **The Free plan is small**: It's for one person, with 500 emails and 100 AI credits a month. That's enough for one small campaign, but not for regular marketing.
 
 #### Claritia pricing
 
@@ -170,7 +194,7 @@ If you're still working out who your customers are, though, it's not the right f
 - **Pro**: $199/month, or $159/month billed yearly. 50,000 emails, 7,500 AI credits and 15 social accounts.
 - **Scale**: $499/month, or $399/month billed yearly. 200,000 emails, 20,000 AI credits and 50 social accounts.
 
-The 14-day trial of Pro doesn't need a card, and your account moves to the Free plan when it ends.
+The brand import uses no credits. The 14-day trial of Pro doesn't need a card, and it includes 1,000 emails and 100 credits in total.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and turn your next goal into a campaign you can edit.
 

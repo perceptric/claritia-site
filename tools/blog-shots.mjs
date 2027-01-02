@@ -15,6 +15,13 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 const [mode, ...only] = process.argv.slice(2);
 const TMP = path.join(tmpdir(), `blog-shots-${process.pid}`);
 mkdirSync(TMP, { recursive: true });
+/** Puts a picture's words right where the page it's taken from is behind the app. */
+const retext = (loc, words) =>
+  loc.evaluate((root, w) => {
+    const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) if (w[n.data.trim()]) n.data = w[n.data.trim()];
+  }, words);
+
 const webp = (png, out, width) =>
   execFileSync("python3", ["-c", "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');w=int(sys.argv[3]);im=im if im.width<=w else im.resize((w,round(im.height*w/im.width)),Image.LANCZOS);im.save(sys.argv[2],'WEBP',quality=84,method=6)", png, out, String(width)]);
 
@@ -85,6 +92,16 @@ if (mode === "tools") {
         await clean(page);
         // Claritia doesn't track opens or clicks on transactional emails, so their log never shows them.
         if (names[i] === "email-transactional") await pics.nth(i).evaluate((e) => e.querySelectorAll(".rw-tag").forEach((s) => { if (/^(Opened|Clicked)$/.test(s.textContent)) { s.textContent = "Delivered"; s.className = s.className.replace("rw-tag--b", "rw-tag--g"); } }));
+        if (names[i] === "social-inbox") await retext(pics.nth(i), { "To answer": "Needs reply" });
+        // Top posts go by engagements; sign-ups for each post are in a campaign's results.
+        if (names[i] === "social-analytics") await pics.nth(i).evaluate((e) => {
+          const walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+          const now = { "Sign-ups": "Engagements", 84: "612", 61: "445", 35: "255" };
+          let top = false;
+          for (let n = walk.nextNode(); n; n = walk.nextNode()) { const w = n.data.trim(); if (w === "Top posts") top = true; else if (top && now[w]) n.data = now[w]; }
+        });
+        // There's no "Add to list" step in workflows.
+        if (names[i] === "forms-follow-up") await retext(pics.nth(i), { "Add to list": "Send email", "Large teams": "Book a call with our team" }), await pics.nth(i).evaluate((e) => e.querySelectorAll('use[href="#sp-users"]').forEach((u) => u.setAttribute("href", "#sp-mail")));
         await pics.nth(i).screenshot({ path: png, timeout: 8000 });
         webp(png, path.join(ROOT, "assets/blog/ui", `ui-${names[i]}.webp`), 1326);
         console.log(names[i]);
@@ -100,6 +117,7 @@ if (mode === "tools") {
       const png = path.join(TMP, name + ".png");
       const card = forms.locator(".pd-card", { has: forms.locator(".pd-card__h", { hasText: title }) }).first();
       await card.evaluate((e) => { document.body.replaceChildren(e); Object.assign(document.body.style, { display: "block", minHeight: "0", width: "659px", padding: "28px", background: "var(--bg)" }); });
+      await retext(forms.locator("body"), { "Slide in": "Slider", "Corner button": "Floating button" });
       await forms.waitForTimeout(300);
       await forms.locator("body").screenshot({ path: png, timeout: 8000 });
       webp(png, path.join(ROOT, "assets/blog/ui", `ui-${name}.webp`), 1374);
@@ -115,6 +133,14 @@ if (mode === "tools") {
         document.querySelectorAll(".k-pop, header").forEach((e) => e.remove());
       }, i);
       await clean(page);
+      // A branch can't ask who opened an email, and the chat can't build a workflow: show the canvas on its own.
+      if (scenes[i] === "email") {
+        const k = page.locator(".sp-dstage .k").nth(i);
+        await retext(k, { "If/else branch": "Wait for event", "If they opened the first email": "A click in the first email, up to 3 days" });
+        await k.evaluate((e) => { e.querySelector(".au-panel").style.gridTemplateColumns = "minmax(0, 1fr)"; e.querySelector(".au-tia").remove(); });
+      }
+      // A campaign holds emails, posts and forms, not blog posts yet.
+      if (scenes[i] === "campaign") await retext(page.locator(".sp-dstage .k").nth(i), { "The State of Email 2027": "Get the report", "Blog post": "Form" }), await page.locator(".sp-dstage .k").nth(i).evaluate((e) => e.querySelector('.k-draft use[href="#au-book"]')?.setAttribute("href", "#au-form"));
       await page.waitForTimeout(400);
       const png = path.join(TMP, scenes[i] + "-app.png");
       const box = await page.locator(".sp-dstage .k").nth(i).evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, width: r.width, height: r.height }; });

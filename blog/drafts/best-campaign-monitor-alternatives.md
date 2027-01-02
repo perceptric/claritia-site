@@ -46,7 +46,7 @@ Here's the bill for that busy month, with 40,000 emails and three users. Prices 
 | [Mailchimp](#7-mailchimp) | Connecting to other systems | 10 | 3 | $75 |
 | [ActiveCampaign](#8-activecampaign) | Different emails for different people | 12 | 3 | $205, billed yearly |
 
-Campaign Monitor Essentials would be $117, with unlimited emails and users. These prices are from December 22, 2026, and Claritia's from December 29. Campaign Monitor had a holiday sale on at the time, which we've left out.
+Campaign Monitor Essentials would be $117, with unlimited emails and users. These prices are from December 22, 2026, and Claritia's from January 2, 2027. Campaign Monitor had a holiday sale on at the time, which we've left out.
 
 ### 1. Claritia
 
@@ -54,40 +54,65 @@ Campaign Monitor Essentials would be $117, with unlimited emails and users. Thes
 
 - **Best for:** teams that have a whole launch or event to prepare and not only the emails about it
 - **Pricing:** Free plan for one person; paid plans from $59/month for 10,000 emails; 14-day free trial
-- **What stands out:** the invitation, reminders, social posts and form are drafted together
+- **What stands out:** no limit per contact, so a month of reminders costs $15 or $30 more and the next one can go back down
 
-[Claritia](/platform/email) is an AI marketing platform that covers email, social media and forms. Say you make a video editor and you're holding an online user conference. In Campaign Monitor you'd write the invitation, then go to other tools for the LinkedIn post, the Instagram post and the registration form. In Claritia you describe the conference once, with its date, and all of those come back as drafts on a calendar.
+[Claritia](/platform/email) is an AI marketing platform that covers email, social media and forms. It charges for the total emails you send, however many each person gets. For Campaign Monitor users, the two things to weigh are the busy-month bill and whether the editor can hold your design. At eight emails to 5,000 contacts, the bill is $104, below Essentials but above most of this list.
 
-It suits teams where one person writes and another checks. The checker can correct the start time directly in the email.
+#### How a busy month works in Claritia
 
-There's no limit per contact. You pay for the total number of emails, so the bill follows how busy you are. With 5,000 contacts, a normal month of four emails each costs $74, and a busy month of eight costs $104.
+1. **Plan the month as one campaign.** From a sentence and a date, Tia, the AI agent, lays out the invitation, the reminders, the posts and the registration form, then drafts them.
+2. **Design the emails side by side.** The canvas shows several emails at once, so the invitation and both reminders can be compared and kept in one style.
+3. **Check each one.** Previews cover desktop, phone and dark mode, plus Gmail, Apple Mail, Outlook for Windows, Outlook.com and Yahoo.
+4. **Choose how it goes out.** Send now, set a time, let each person's own opening hour decide, or spread the send over 2 to 72 hours.
+5. **Add a pack if you need one.** When a month passes 10,000 emails on Growth, another 10,000 costs $15.
 
-That's less than Essentials, but most of the other tools here cost less again. If you only want the emails, you wouldn't be getting much for the difference.
+![A feature email being written in Claritia, with a chat on the left and the design with its heading selected on the right](/assets/blog/ui/ui-email-write.webp)
+
+#### Key features
+
+- **An editor for custom designs:** there are 16 block types, 29 ready sections, columns, countdowns and reusable snippets. You can click any part to edit it, or tell Tia what to change.
+- **Brand import:** Claritia takes the logo, colors, fonts and button style from your website. Importing again later keeps whatever you changed by hand.
+- **Comments and versions:** a checker pins a comment to one part of the email. If a late edit breaks the layout, version history restores the previous one.
+- **A cap to protect readers:** in a month with many sends, each person gets three marketing emails in seven days at most. Quiet hours hold sends from 21:00 to 8:00. Both are defaults you can change.
+- **Tests before the full send:** compare up to four subjects, preview texts or complete emails on 10% to 50% of the list. Clicks or opens pick the winner, which then goes to the rest. There's no check for statistical significance.
+- **Reports by link:** you see delivered, opened, clicked and unsubscribed for 7 days up to 12 months, and clicks on each link, with a CSV export. Opens caused by Apple's privacy feature and by bots are left out. There's no heatmap or device report.
+
+#### Bringing your newsletter over
+
+Your contacts come in as a CSV. Keep the unsubscribed people in their own file, as the moving steps below explain, and don't import them as active.
+
+Campaign Monitor templates don't move by themselves. If you have the HTML, import it in Claritia's classic editor, which turns it into blocks. Otherwise, start from your website's brand or one of the 112 [email templates](/email-templates), and hold the result against a screenshot of your best issue. Automated emails are also rebuilt, step by step. Your new sending domain is limited to 500 campaign emails a day in its first week and doubles each week, so don't make the move in your busiest month.
+
+#### Who benefits most
+
+- **The newsletter's editor** gets a first draft in the company's style and keeps control of each block.
+- **Whoever proofreads** can correct a start time in the email itself, with their own login.
+- **Event and launch owners** see invitations, posts and registrations on a single calendar.
 
 #### Claritia pros and cons
 
-Claritia is a good choice if your busy month is hard because of everything around the emails: the posts, the sign-up page and all the messages back and forth.
+Claritia is a good choice if your busy month is hard because of everything around the emails: the LinkedIn posts, the registration form and the confirmation messages.
 
-If your emails are already written and you just need to send more of them, Zoho Campaigns does that for $31 or Moosend for $48.
+If your emails are already written and you only need to send more of them, Zoho Campaigns does that for $31 or Moosend for $48. People who choose by design alone should try Flodesk first.
 
 **Where Claritia shines:**
-- **You keep unlimited users**: It's the only other tool in the table that doesn't cap them, so a larger team can move without choosing who loses access.
-- **Quiet months cost less**: Extra emails come in packs, so you can go back to the base price when the launch is over.
-- **The details match everywhere**: Since the posts and emails start from the same brief, you're less likely to publish two different start times.
+- **You keep unlimited users**: Campaign Monitor customers are used to this, and no one has to lose access after the move.
+- **The bill follows the work**: A normal month of four emails to 5,000 people is $74, and the packs are only needed when you send more.
+- **Real previews before sending**: Five mail apps and dark mode are part of the editor on every plan.
 
 **What could be improved:**
-- **No white label**: Agencies can't put their own name on it, which Campaign Monitor allows.
-- **Limited packs on Growth**: You can add three packs of 10,000 at most. Past 40,000 emails a month you need Pro, at $199.
-- **Support is by email**: There's no phone line. Campaign Monitor has one on its Premier plan.
+- **Three packs at most on Growth**: Past 40,000 emails a month you need Pro, at $199.
+- **A coded template needs checking**: You can paste its HTML, but Claritia turns it into blocks, so a custom layout can shift. Mailchimp Standard and Benchmark Email accept your own code.
+- **Deliverability reports start on Pro**: Bounces and complaints by mailbox provider aren't shown on Growth, and there's no inbox placement test on any plan.
 
 #### Claritia pricing
 
-Each [plan](/pricing) includes a set number of emails, and your list can be any size:
+List size plays no part in the price of a [plan](/pricing). What changes is the number of emails:
 
-- **Free**: $0, for one person and 500 emails.
-- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails. Packs of 10,000 more are $15 each.
-- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails and 15 social accounts.
-- **Scale**: $499/month, or $399 billed yearly, for 200,000 emails.
+- **Free**: $0 a month for 500 emails, enough to rebuild one newsletter and send it to colleagues.
+- **Growth**: $59, or $47 a month when paid yearly, for 10,000 emails and 5 social accounts.
+- **Pro**: $199, or $159 a month when paid yearly, for 50,000 emails and 15 social accounts.
+- **Scale**: $499, or $399 a month when paid yearly, for 200,000 emails and 50 social accounts.
 
 ### 2. Zoho Campaigns
 

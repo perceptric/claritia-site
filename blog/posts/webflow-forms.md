@@ -5,7 +5,7 @@ description: Learn what a Webflow form can and can't do, then add a multi-step f
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 A Webflow form collects answers on one page, saves each submission in your site settings and emails your team. That is enough for a contact form. Steps, conditional logic, HubSpot and follow-up emails each need an app, a script or another form tool.
@@ -21,7 +21,7 @@ This guide explains what Webflow's form block includes on each plan, shows how t
 - [Webflow](https://webflow.com/) forms sit on a single page. The free Starter plan includes 50 form submissions per site, and paid site plans have no limit.
 - The form block has no settings for steps, show-if logic or progress bars. Webflow's integrations directory points to apps and embeds for them.
 - You can replace the form with a [Claritia](/) form in one Embed element. Pages, logic and follow-up emails are on every plan.
-- You can also keep your Webflow form. Claritia receives its submissions by webhook and follows up on each one.
+- You can also keep your Webflow form. Claritia receives its submissions by webhook and saves each person as a contact, but automatic follow-ups need a Claritia form.
 - To reach HubSpot, use the [HubSpot](https://www.hubspot.com/products/marketing/forms) app for Webflow, HubSpot's tracking code, Webflow's API or a form tool that connects to HubSpot.
 
 ## What are Webflow forms?
@@ -90,11 +90,11 @@ On the free Starter plan, you can still add a button that links to your Claritia
 
 ## Step 1: Choose between a Webflow form and an embedded form
 
-Decide this first, because it tells you which steps to follow. The answers reach Claritia either way:
+Decide this first, because it tells you which steps to follow. Each person is saved in Claritia either way, but only an embedded Claritia form can start a follow-up or send the answers to HubSpot:
 
 | | Replace the form | Keep the form |
 |---|---|---|
-| Choose it when | You want steps, logic or prices in the form | You like the form as it is |
+| Choose it when | You want steps, logic or automatic replies | You like the form as it is |
 | What changes on your page | One Embed element | Nothing visitors can see |
 | Claritia plan | Any, Free included | Any, Free included |
 | Your next step | Steps 2 and 3 | Step 4 |
@@ -167,21 +167,23 @@ The script loads after the page, so your content appears first and the form foll
 
 If you kept your form in step 1, skip steps 2 and 3 and start here. Your visitors won't notice a change.
 
-Webflow can send a webhook, an automatic message from one tool to another, each time someone submits a form. Claritia receives it and treats the submission like one from its own forms:
+Webflow can send a webhook, an automatic message from one tool to another, each time someone submits a form. Claritia receives it and saves the person as a contact:
 
 :::steps
-title: From your Webflow form to a reply
+title: From your Webflow form to a contact
 form | Someone submits | On your own Webflow form
-link | Webflow sends a webhook | The answers reach Claritia
-save | The answers are saved | And sent to your CRM, from Growth
-mail | A follow-up goes out | From your workflow
+link | Webflow sends a webhook | To the address you copied from Claritia
+users | The person is saved | With the answers that match a contact field
+mail | You can write to them | In your next email campaign
 :::
+
+A submission that arrives this way doesn't start a workflow by itself and isn't passed on to your CRM. You can add the person to a list, and a workflow can start from that. If every lead should get a reply within minutes, replace the form instead.
 
 This route suits a short form that already looks the way you want. It adds nothing to the form itself, so the analytics company's 12 questions would still sit on one long page.
 
 ## Step 5: Connect a Webflow form to HubSpot
 
-From Growth, or in the free trial, connect [HubSpot](/integrations/hubspot) to Claritia by signing in. Each submission then becomes a HubSpot contact, whether it came from an embedded form or your own Webflow form.
+From Growth, or in the free trial, connect [HubSpot](/integrations/hubspot) to Claritia by signing in. Each submission of your embedded form then becomes a HubSpot contact. If you kept your own Webflow form, use one of the other [ways to send it to HubSpot](#ways-to-send-webflow-forms-to-hubspot).
 
 Contacts are matched by email. When someone writes to you again, HubSpot updates the existing record. This is what the analytics company sees after Marcus sends his form on a Friday night:
 
@@ -270,20 +272,33 @@ After any fix, send one more test from the live page.
 
 ## Tools for Webflow forms
 
-All four of these tools work on a Webflow site. They differ in how they get onto your page and in what happens after someone submits. Their prices were read on December 22, 2026.
+All four of these tools work on a Webflow site. They differ in how they get onto your page and in what happens after someone submits. Their prices were read on December 22, 2026, except Claritia's, which were checked on January 2, 2027.
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns, and it's the one we make. It suits you if the form and its follow-up emails should live in one place.
+[Claritia](/) is an agentic marketing platform with a form builder whose forms embed in a Webflow page. It also covers email, social posts and campaigns. It suits you if the form and its follow-up emails should live in one place, and if you need steps or logic that Webflow's form block doesn't have.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Describe the form in a sentence, or start from a template. Claritia then drafts follow-up emails in your brand's voice.
+**How it fits a Webflow site:** you give Claritia your website's address, and it reads the home page and one more page for your colors, fonts, buttons and fields. Every form starts with that style, so an embedded form doesn't look borrowed. You can adjust it with custom CSS:
 
-- **On every plan:** pages, logic, the progress bar, submissions from your own Webflow form and a follow-up email workflow. The trial takes 250 submissions, and the Free plan takes 100 a month.
-- **On Growth, at $59 a month or $47 billed yearly:** HubSpot, no Claritia badge, and your own wording and timing in the follow-up emails. It includes 2,500 submissions and 10,000 emails a month.
+![The colors, font, buttons and field style Claritia picked up from a website before making a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-**Look elsewhere if** you need a Zapier or Make app, because Claritia's aren't listed yet. It can't book meetings either, so you would add a scheduling tool.
+**What you get on your Webflow pages:**
+
+- **Steps and logic:** pages with a progress bar, questions that depend on an earlier answer, and skips to a later page or an early ending.
+- **Prices worked out on the page:** a calculation can turn the number of dashboards into an estimate. From Growth, the form can take a one-time deposit through Stripe, PayPal or Square.
+- **Popups without a second tool:** the same form can open as a popup, a slider, a side tab or a sticky bar. It opens on a click, after 10 or 30 seconds, or on exit intent.
+- **A reply for each kind of request:** the form's workflow confirms the request and tells your team. Longer waits, branches by answer and Slack alerts can go under that.
+- **Larger files:** uploads can be up to 20 MB, and people can save a form with several pages and return within 30 days.
+
+**Who benefits most:** agencies and freelancers who build in Webflow and want one form setup for each client, and marketers who can edit a page but don't want to write code. Each client brand needs its own workspace and plan.
+
+**What it costs:** the Free plan has everything above except payments, for 100 submissions and 500 emails a month, with a Claritia badge. Growth removes the badge and adds HubSpot and other CRMs, with 2,500 submissions and 10,000 emails, for $59 a month, or $47 billed yearly. The 14-day trial takes 250 submissions.
+
+**Limits:** you edit and style the form in Claritia, so it's a second place to update when your site's design changes. Popups can't be limited to certain pages from Claritia's settings, and there's no scroll trigger. Answers go to HubSpot one way, and changes there don't come back.
+
+**Look elsewhere if** a contact form with three fields is all you need. Webflow's form block does that already. Choose HubSpot forms if you'd rather have the form inside your CRM, or Jotform if you want a large template library.
 
 ### 2. HubSpot forms
 

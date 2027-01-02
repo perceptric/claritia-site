@@ -137,7 +137,7 @@ Some of those deserve a second look.
 
 Where it says "custom", your admin has to make that field in Salesforce first. You can't pick something that doesn't exist yet.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see each Typeform answer get a proper reply by email.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to see each form answer get a proper reply by email.
 
 ## What Can Break Later
 
@@ -157,9 +157,9 @@ A connection that works today can still stop in three months, usually because so
 
 [Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns. If all you want is form answers in Salesforce, it's the wrong thing to buy. Go with Zapier.
 
-It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. You can build the form in it, or keep your Typeform and go on paying for that. Each answer comes into Claritia, the person gets an email, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
+It's worth a look when you're also paying for an email tool and something to schedule social posts. Then it could take over all of it. For that, the form has to be in Claritia. Paste your Typeform's link and the questions come over; logic, scores and payments have to be set up again. Each answer starts an email to the person, and on the Scale plan it carries on to Salesforce as a lead or contact, matched by email. Changes in Salesforce come back every five minutes, so if a rep corrects a phone number, your email list has it.
 
-Scale is $499 a month, or $399 billed yearly, with 200,000 emails and 50 social accounts. Add up what you pay for those tools today. If it's less than $399, keep what you have. The trial includes [the Typeform connection](/integrations/typeform) but not [the Salesforce one](/integrations/salesforce), so use it to judge the emails.
+Scale is $499 a month, or $399 billed yearly, with 200,000 emails and 50 social accounts. Add up what you pay for those tools today. If it's less than $399, keep what you have. If you keep your Typeform, [the connection](/integrations/typeform) saves each person as a contact and stops there. The trial doesn't include [Salesforce](/integrations/salesforce), so use it to judge the form and the emails.
 
 ## Conclusion
 

@@ -391,7 +391,7 @@ Check one thing before you write: how many steps fit in one automation. The payr
 
 **[Claritia](/platform/email).** It's an AI marketing platform that plans a campaign from a description. Paste in the prompt above and it builds the whole thing, waits and all, in your colors. "Move the price earlier" is a fine way to change it. If people should split up, like the trial users on day 2, it can do that as well. The Free plan sends 500 emails a month, and your own wording and waits start on Growth, at $59 a month for 10,000 emails. Like the others, it can't hear your phone. Somebody still has to take Lena out when she calls.
 
-![A follow-up drip in Claritia with four emails over five days and a split after the first one](/assets/blog/ui/ui-app-email.webp)
+![A follow-up drip in Claritia with a wait and a split on who clicked in the first email](/assets/blog/ui/ui-app-email.webp)
 
 There are more tools, with their prices at different sizes, in our guide to [email sequence software](/blog/best-email-sequence-software).
 

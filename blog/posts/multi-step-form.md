@@ -5,7 +5,7 @@ description: What is a multi-step form? Learn when it beats a single page, how t
 category: Forms
 kind: form
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 A multi-step form is a form split into several short pages, with a **Next** button between them. It can ask the same questions as a single long page, but people see only a few at a time and skip the pages that don't apply to them.
@@ -345,7 +345,7 @@ No way back to page two | A back button that keeps every answer
 
 ## Tools that can build a multi-step form
 
-All five tools can split a form into pages. The biggest difference is what you pay to see partial answers. We read these prices on December 22, 2026, and Claritia's on December 29:
+All five tools can split a form into pages. The biggest difference is what you pay to see partial answers. We read these prices on December 22, 2026, and Claritia's on January 2, 2027:
 
 | Tool | Multi-step forms start on | Partial answers start on |
 |---|---|---|
@@ -359,18 +359,34 @@ If partial answers are the main thing you need, Gravity Forms and Tally cost the
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. You start from a sentence or from one of 1,000 templates, and Claritia drafts the follow-up emails.
+[Claritia](/) is an agentic marketing platform where forms, email, social posts and campaigns share one workspace. Its multi-step forms are on every plan, and each finished form can start a series of emails.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-What each plan gives a multi-step form:
+**How you build one:** you describe the form to Tia, the AI agent, and say how you'd like it divided, such as "company details first, uploads last". She writes the questions and the pages. You can also start from one of more than 1,000 templates, or paste a Typeform or Tally link. In the **Logic** tab, you choose which answers show a question, skip to a later page or end the form early. **Test logic** then shows which pages a given person would see.
 
-- **Every plan, including Free:** multi-page forms, progress bars, conditional logic, page skips, save and finish later, and a thank-you screen. The Free plan takes 100 submissions a month.
-- **From Growth, $59 a month ($47 billed yearly):** answers sent to your CRM, and 2,500 submissions a month.
+**What matters for a long form:**
 
-It has gaps. Claritia is newer than the other tools here, and its Zapier and Make apps aren't listed yet. It has no built-in meeting booking, so you pair it with a scheduling tool.
+- **Save and continue later:** people can stop on any form with several pages and come back through a link that works for 30 days.
+- **Drop-off by page:** the results show how many people viewed the form, reached each page and submitted it. That's the count you need to spot a page like the uploads one above.
+- **Two ways to split it:** you can group questions into pages or show one question at a time.
+- **Totals across pages:** a calculation can use answers from earlier pages and show a price at the end. An extra can appear only when someone asks for it, like the onboarding line here.
+- **Prefilled answers:** a link can carry what you already know, so a customer doesn't type their company name again.
 
-**Strong fit:** forms where an email should go out as soon as someone finishes. **Look elsewhere if** you need more than 100 free submissions a month.
+![A Claritia price summary where the onboarding line is shown only when the answer to Onboarding is Yes](/assets/blog/ui/ui-forms-plan-quote.webp)
+
+**Who benefits most:** teams with onboarding, intake or quote forms, where people need to find a document halfway through. The workflow behind the form sends the confirmation, tells your team, and can ask for a missing file a few days later.
+
+**Limits:**
+
+- Save and continue later is the visitor's choice. Don't count on it as a list of everyone who left, because Typeform and Tally show more of what people typed before they stopped.
+- Skips only go forward, so a rule can't return someone to an earlier page.
+- Drop-off is counted for each page, so a page with six questions won't tell you which one is the problem.
+- There's no A/B test to compare a three-page version with a five-page one.
+
+**Price:** the Free plan takes 100 submissions a month and includes pages, progress bars, logic and saving. Growth costs $59 a month ($47 billed yearly) for 2,500 submissions, and sends answers to your CRM.
+
+**Strong fit:** forms where an email should go out as soon as someone finishes. **Look elsewhere if** you need more than 100 free submissions a month, which Fillout and Tally both offer.
 
 ### 2. Typeform
 

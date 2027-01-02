@@ -4,7 +4,7 @@ description: Compare the 7 best free HTML form builder tools that give you a for
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 If you have a website and want a form on it, you could write the HTML yourself in an afternoon. The hard part is what happens when somebody presses the button. HTML can't save an answer, email it to you or stop spam, so you need something behind the form to do that.
@@ -87,7 +87,7 @@ pop: shield | Three junk messages stopped | Two requests left to answer
 | [Google Forms](https://www.google.com/forms/about/) | Quick, simple forms | Free with a Google account | $7 a user a month with Google Workspace | Embed HTML |
 | [Formspree](https://formspree.io/) | Your own HTML form | 50 submissions a month | $10 a month | Your form posts to it |
 
-The prices were read on December 22, 2026, and Claritia's on December 29. Five of the free plans count answers by the month, and there's a big gap between them:
+The prices were read on December 22, 2026, and Claritia's on January 2, 2027. Five of the free plans count answers by the month, and there's a big gap between them:
 
 :::chart
 title: Free answers each month
@@ -109,15 +109,19 @@ Tally only asks for fair use, and Google Forms allows 500,000 responses per form
 - **Pricing:** Free plan with 100 submissions a month; paid plans from $59/month, or $47 billed yearly
 - **What stands out:** a two-line embed, and an email to each person who submits
 
-[Claritia](/) is an AI marketing platform that has forms, email, social posts and campaigns together. For your website, the part that matters is one script tag. You paste it where the form should go, and then choose in Claritia how it shows: in the page, or as a popup, slide in, corner button or side tab.
+[Claritia](/) is an AI marketing platform that has forms, email, workflows and social posts together. For a hand-built website, it does the work behind the form: it hosts the script, saves the answers, checks for bots and sends the emails. You don't get a plain HTML form to host yourself. If you want to write your own `<form>` tag and only need somewhere to send it, Formspree is the better fit.
 
 ![Claritia's Share screen with a form link, a two-line embed code and five display options](/assets/blog/ui/ui-forms-share.webp)
 
-Because the script loads after your page does, visitors see your content first. The embed works on every plan and any site, and there are short guides for [WordPress](/integrations/wordpress) and [Webflow](/integrations/webflow).
+### How to put a Claritia form on an HTML page
 
-You can make the form by describing it in a sentence, dragging fields into place, or picking one of 1,000 templates. Logic, calculations and spam protection are all free. The spam part combines Cloudflare Turnstile, a hidden trap for bots, and a block on disposable email addresses.
+1. **Create the form.** Describe it to Tia, the AI agent, or start from one of more than 1,000 templates.
+2. **Take the style from your site.** Claritia reads your website for colors, fonts, buttons and fields. Custom CSS covers the rest.
+3. **Choose how it shows.** It can sit in the page, or open as a popup, slider, floating button, side tab or sticky bar.
+4. **Paste two lines.** The first loads the script with `async`, so the browser can go on loading the page. The second is a `<claritia-form>` tag that marks where the form goes.
+5. **Send a test answer.** It appears in the Submissions tab, and the form's workflow sends a confirmation to the person and a notice to you.
 
-Then there's the reply. Claritia drafts follow-up emails in your brand's voice. After that, a bug report sent in the evening is answered within moments:
+The code is the same on any site, and there are short guides for [WordPress](/integrations/wordpress) and [Webflow](/integrations/webflow). Here's a confirmation that a time tracking app could send after a bug report:
 
 :::email
 from: Your time tracking app
@@ -127,21 +131,41 @@ We'll email you an answer before noon tomorrow. If you can, reply with the name 
 button: See the status page
 :::
 
+### Key features
+
+- **Edits without a new upload:** once the code is on the page, you change questions in Claritia and publish. A static site doesn't need to be built and deployed again.
+- **Hidden fields:** a value can come from the address, the page, the referrer or a fixed word. One bug report form on ten help pages can record which page each report came from.
+- **Prefilled answers:** a link can fill in fields ahead of time, so an email to customers can open the form with their plan already chosen.
+- **Spam protection on Free:** there's a Cloudflare bot check, plus settings that refuse disposable or free email addresses.
+- **Logic and file uploads on Free:** a "Something's broken" choice can reveal a screenshot upload, up to 20 MB, and skip the sales questions.
+- **Webhooks and an API:** answers can go to your own code with a signed webhook. Google Sheets, Slack, Linear and Zendesk have ready connections.
+- **Forms from your own AI:** Claude, ChatGPT, Cursor, Claude Code and Codex can connect to Claritia, then make a form, publish it and read its answers.
+
+![ChatGPT connected to Claritia, with a workshop sign-up form it made from one request](/assets/blog/ui/ui-mcp-chatgpt.webp)
+
+### Who benefits most
+
+- **Freelance web developers** can add a working form to a static site without writing a backend.
+- **Founders with a hand-coded landing page** collect sign-ups and send the first emails from one account.
+- **Support teams at software companies** can sort bug reports from billing questions and alert the right Slack channel.
+- **Developers who work in Cursor or Claude Code** can create the form from the editor and paste its embed in the same session.
+
 ### Claritia pros and cons
 
-It's a good choice if the form on your site brings in work and you can't always answer right away. A small software company, a freelance developer or an agency would get something from the emails as well as the form.
+It's a good choice if the form on your site brings in work and you can't always answer right away. The Free plan is enough to learn whether the emails help.
 
 If you only want answers in your inbox, choose Tally or Fillout. Their free plans take many more, and Claritia's 100 a month will be tight for a busy site.
 
 **Where Claritia shines:**
-- **People hear back quickly**: The first email can go out by itself, on every plan. Tally and Fillout both charge before they'll email the person who answered.
-- **It doesn't hold up your page**: The form waits its turn, which is good for visitors on a slow connection.
-- **You can keep forms you already have**: Answers from Typeform, Tally and Webflow forms can come into Claritia on any plan.
+- **People hear back quickly**: Confirmations and later emails work on every plan, in your own words. Tally and Fillout both charge before they'll email the person who answered.
+- **The form isn't tied to your code**: Wording, questions and style change in Claritia, and the two lines on your page stay as they are.
+- **You can bring forms you already have**: Paste a Google Forms, Typeform or Tally link and the questions come over. Typeform and Tally logic has to be set up again.
 
 **What could be improved:**
 - **The Free plan is modest**: You get 100 submissions and 500 emails a month for one person, with a badge on the form.
-- **Some useful things need Growth**: CRM sync, a redirect after submit, payments and your own wording for the emails all start there.
-- **Zapier and Make aren't available**: Connections are built in or go through webhooks, so check that yours is covered.
+- **You can't own the markup**: The form runs from Claritia's script, so it needs JavaScript and can't be hosted on your own server.
+- **Popups don't target pages**: There's no rule for certain visitors or scroll depth. You decide by choosing which pages get the code.
+- **Payments and CRMs need Growth**: So does removing the badge. Zapier and Make aren't available on any plan.
 
 ### Claritia pricing
 

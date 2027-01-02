@@ -4,7 +4,7 @@ description: Compare the best form builder tools for small teams in 2027: free p
 category: Forms
 kind: form
 date: 2026-11-06
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 "Email us for a quote" sounds friendly, but it usually makes work for both sides. The first message leaves out half of what you need, so you write back with questions, wait a day, and then write again. A short form asks for everything at the start and lets you answer with a price.
@@ -71,7 +71,7 @@ The seats column shows how many people the first paid plan covers:
 | [Cognito Forms](#8-cognito-forms) | Quotes and totals | 100 entries a month | $19 a month | 1 |
 | [Google Forms](#9-google-forms) | Quick internal surveys | Free with a Google account | $7 a user, with Google Workspace | One per user |
 
-The prices were checked on December 22, 2026, on each company's website, and on December 29 for Claritia. Zoho Forms' prices were read on December 29 and its limits on December 26.
+The prices were checked on December 22, 2026, on each company's website, and on January 2, 2027 for Claritia. Zoho Forms' prices were read on December 29 and its limits on December 26.
 
 ## 1. Claritia
 
@@ -81,11 +81,21 @@ The prices were checked on December 22, 2026, on each company's website, and on 
 - **Pricing:** Free plan; paid plans from $59/month ($47 billed yearly); 14-day trial of Pro
 - **What stands out:** a new answer can get a reply and a follow-up without anyone writing it
 
-[Claritia](/) is an AI marketing platform, and forms are one part of it, along with email, social posts and campaigns. You can describe the form you want, choose a template, or build it question by question. It can also read your website first and pick up your colors, font and button style, so the form looks like it belongs on the page:
+[Claritia](/) is an AI marketing platform, and forms are one part of it, along with email, social posts and campaigns. For a small team, the difference from a stand-alone form builder is that the answer, the contact, the reply and the later emails are all in one account. Nobody has to connect a form tool to an email tool or copy people between them.
+
+### How a form works in Claritia, from draft to follow-up
+
+1. **Claritia reads your website.** You enter the address once, and it saves your colors, fonts, buttons and field style. Every form you make afterwards starts with that look.
+2. **You describe the form or pick a template.** Tia, the AI agent, writes the questions and pages. You can also build it question by question from a menu of 77 field types.
+3. **You publish it.** The form can be a link, a QR code, an embed on your site or a popup.
+4. **Someone fills it in.** They're saved as a contact, with their answers, the page they were on and the campaign that brought them.
+5. **The form's workflow runs.** A confirmation goes to the person and a notice goes to your team. Any emails you've added follow on their own schedule.
+
+This is what the first step picks up, so the form looks like it belongs on the page:
 
 ![Claritia reading acme.com to pick up its colors, font, button style and field style for a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-The reason to choose it is what comes next. When someone submits a form, an email workflow can start by itself. It can reply straight away, wait a few days, and take a different path depending on what the person answered. Claritia drafts those emails in your brand's voice. If the owner of a small agency asks for a price on a Sunday evening, he could have this a minute later:
+If the owner of a small agency asks for a price on a Sunday evening, he could have this a minute later:
 
 :::email
 from: Your invoicing software company
@@ -96,7 +106,26 @@ button: See how we work
 pop: check | Reply sent | Every new request gets one
 :::
 
-On paid plans, the same person can be added to HubSpot, Pipedrive, Attio or another CRM. If the AI is the part you're most curious about, our guide to [AI form builders](/blog/best-ai-form-builder) goes into more detail.
+### Key features for a small team
+
+- **Shared access:** every paid plan has unlimited teammates, in two roles: owner and member. There's no per-seat cost when support or sales also needs to see the answers.
+- **Submissions table:** answers can be searched, opened one at a time and exported to CSV or PDF. Each one shows its source.
+- **Page-by-page results:** you see how many people viewed the form, reached each page and submitted it, which tells you where a long form loses them.
+- **Direct connections:** answers can go to Slack, Google Sheets, Airtable, Notion, Trello, Linear, Zendesk and others on every plan. HubSpot, Pipedrive, Attio and other CRMs start on Growth.
+- **Form controls:** opening and closing dates, a submission limit, a bot check and blocked disposable addresses are in the settings. A webinar form can close itself at 200 sign-ups.
+- **Payments and signatures:** from Growth, a form can take a one-time payment through your own Stripe, PayPal or Square account and save a drawn signature.
+
+The connections are switched on from one screen. When a new answer arrives, it's passed to each tool that's on:
+
+![Claritia's Integrations screen with HubSpot, Slack and Google Sheets on, and a new answer sent to all three](/assets/blog/ui/ui-forms-integrations.webp)
+
+If the AI is the part you're most curious about, our guide to [AI form builders](/blog/best-ai-form-builder) goes into more detail.
+
+### Who benefits most
+
+- **Founders who answer their own leads** get a first reply that goes out while they're busy or asleep.
+- **A lone marketer** can run the sign-up form, the newsletter and the social posts with one brand setup and one contact list.
+- **Support and sales** see new requests in Slack or the CRM, without a login to yet another inbox.
 
 ### Claritia pros and cons
 
@@ -106,13 +135,14 @@ If you're happy to answer each request yourself, or one confirmation email is al
 
 **Where Claritia shines:**
 - **The price doesn't grow with your team**: All paid plans have unlimited teammates. Five people on Typeform would cost $91 a month.
-- **Follow-up is part of the form**: You don't have to connect an email tool and hope the link between them keeps working.
+- **Follow-up is part of the form**: The workflow is made with the form, so there's no link between two tools that can break without anyone noticing.
 - **You can make as many forms as you like**: Every plan has unlimited forms, with multi-page layouts, logic, calculations and file uploads.
 
 **What could be improved:**
 - **One person on Free**: That plan also has 100 submissions a month, shows a Claritia badge and doesn't connect to a CRM.
 - **No native mobile app**: You'd manage forms in a browser, where Jotform and Zoho Forms have apps.
-- **Some connections are missing**: Zapier and Make apps aren't available yet, and booking a meeting needs a separate tool.
+- **CRM updates go one way**: Answers are sent to HubSpot or Pipedrive, and changes made there don't come back. Only Salesforce, on Scale, syncs in both directions.
+- **No approvals between teammates**: A form can't wait for a manager to sign off a request. Jotform is the better pick for that.
 
 ### Claritia pricing
 
@@ -125,7 +155,7 @@ Plans are sized by emails, and each has a monthly allowance of submissions and A
 | Pro | $199 | $159 | 50,000 | 10,000 | 7,500 |
 | Scale | $499 | $399 | 200,000 | Unlimited | 20,000 |
 
-Growth removes the badge and adds CRM connections, e-signatures, Stripe payments and your own wording for follow-ups. Pro lets you send follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. An Enterprise plan is available at a custom price.
+Growth removes the badge and adds CRM connections, e-signatures and payments. Pro lets you send follow-ups from your own domain, and Scale adds Salesforce and a custom domain for forms. An Enterprise plan is available at a custom price.
 
 The trial lasts 14 days without a card and includes 250 submissions and 1,000 emails. If a busy month needs more, 10,000 extra emails cost $15 on Growth, up to three times.
 
@@ -543,7 +573,7 @@ It can be if the look of the form matters to your brand. Work out how many answe
 
 ### Can a form book a meeting?
 
-In some tools, yes. Fillout has scheduling forms, Paperform has an appointment field, and Typeform connects to Calendly. In Claritia, you'd add a button on the thank-you screen that opens your booking page.
+In some tools, yes. Fillout has scheduling forms, Paperform has an appointment field, and Typeform connects to Calendly. In Claritia, the thank-you page can show your Calendly, Cal.com or Google Calendar booking page.
 
 ### Do you pay for every teammate?
 

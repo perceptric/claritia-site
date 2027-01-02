@@ -43,46 +43,75 @@ Software won't settle who's in charge, though. Before you buy anything, choose o
 | [Kontentino](#5-kontentino) | Clients who approve on their phone | A seat, or an emailed link | Activity log from Standard | From €49 a month |
 | [Asana](#6-asana) | Approvals inside a larger project | Free guest | Audit logs on Enterprise | $24.99 a month per person |
 
-The prices are for the plan you'd need for approvals. We read them on the companies' own pages on December 22, 2026, with Claritia's added on December 29. Ziflow, Kontentino and Asana show yearly billing.
+The prices are for the plan you'd need for approvals. We read them on the companies' own pages on December 22, 2026, and checked Claritia's on January 2, 2027. Ziflow, Kontentino and Asana show yearly billing.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that check and send emails and posts in one place
-- **Pricing:** from $59 a month on Growth, or $47 billed yearly
-- **What stands out:** the version that was approved is the one that's sent
+- **Best for:** small marketing teams that approve emails and social posts and send them from the same tool
+- **Pricing:** from $59/month on Growth, or $47 billed yearly; the free plan is for one person
+- **What stands out:** a piece with an approver can't be scheduled until that person says yes, and changing it asks them again
 
-[Claritia](/platform/campaigns) is a marketing platform that writes, plans and sends emails and social posts. Approval is included on every plan, for the work your team writes and for the AI's drafts.
+[Claritia](/platform/campaigns) is a marketing platform where a team writes, approves and sends emails, social posts and forms. It belongs to the publishing kind of approval tool: the approved draft is the one that gets sent, so nobody copies it into another program. It doesn't proof images, video or print files. Ziflow is the tool for those.
 
-The person approving opens the finished email with its subject line, its recipients and its sending time, and approves exactly that. There's no exporting afterward, so an older version can't slip in between the check and the sending. If something needs changing, they leave a comment beside it and the email waits.
+![A campaign in Claritia with four drafts waiting, each with a Change and an Approve button, and an Approve all button above them](/assets/blog/ui/ui-app-campaign.webp)
 
-Social posts work the same way, so a campaign with three emails and ten posts can be checked in one sitting. Teammates and reviewers are unlimited on paid plans.
+#### How approval works in Claritia
 
-It's less convenient for people outside your company, who have to sign in to approve. That's free, but HeyOrca only needs a link. You also can't draw on an image or stop a video to leave a note, so labels and posters need a proofing tool like Ziflow.
+1. **Create the campaign.** You start blank, from a saved template, or by describing it to Tia, the AI agent. The campaign gets a goal, dates, an owner and a list of pieces.
+2. **Name an approver.** Each piece (an email, a post, a form or a workflow) can have one person who decides. Everyone else can edit and comment.
+3. **Review the draft.** The approver opens the email as it will arrive, with desktop, phone and dark views, plus previews for Gmail, Apple Mail, Outlook for Windows, Outlook.com and Yahoo. Comments are pinned to a part of the email, such as the headline or a button.
+4. **Say yes.** The piece can now be scheduled. Until then, Claritia doesn't allow it.
+5. **Handle late changes.** If someone edits an approved piece, the approval is withdrawn and the same person is asked again. This is the rule that stops a price from changing after sign-off.
+
+#### Key features
+
+- **Approve all:** the campaign's Overview tab lists the drafts that are waiting. A product launch with three emails and ten posts can be read and cleared in one sitting.
+- **Approve posts:** the social calendar has its own review screen, which shows drafts one by one. Here any teammate can approve. Use a campaign when the yes has to come from one named person.
+- **Version history for emails:** earlier versions are kept, with a Restore button. If the third round made things worse, you can go back to the second.
+- **Tasks with a review stage:** each task is To do, Doing, In review, Blocked or Done, with an assignee, dates, a priority, subtasks and comments. A task can list what it's blocked by, so "send the webinar email" waits visibly for "confirm the speaker".
+- **Activity tab:** every campaign has one, which makes it the first place to look when somebody asks what changed.
+- **Help before the reviewer sees it:** Tia has ready skills for a pre-send check, for proofreading and for verifying claims. A writer can run one first, so the approver spends less time on typos and unsupported numbers.
+- **A second stop for sends from chat:** when Tia is asked to send or schedule something, a Confirm card appears, and only a workspace owner can confirm it.
+
+![A campaign's task list in Claritia, with one task in review, one to do, and a person or the AI assigned to each](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Who benefits most
+
+- **Founders who want the last word** get one list of drafts to read and don't have to search through email attachments.
+- **Product marketers** know that the launch email still says what the product team accepted, because an edit would have reopened the question.
+- **Writers and freelancers on the team** see comments on the exact part of the email, and they know whose yes they need.
+- **Marketing leads** can look at the Blocked and In review tasks to find what's holding up a date.
 
 #### Claritia pros and cons
 
 It's a good match if you send your own emails and posts, and want the check and the sending to happen in the same tool.
 
-If you only need approvals and you're happy with your current email tool, it's more than you need. Choose HeyOrca for posts, or Ziflow's free plan for files.
+If you only need approvals and you're happy with your current email tool, it's more than you need. Choose HeyOrca for posts, or Ziflow's free plan for files. HeyOrca's clients approve from a link, and Ziflow's outside reviewers don't need a license.
 
 **Where Claritia shines:**
-- **The approved version is the one that's sent**: Nobody copies it into another program, which removes a common cause of mistakes.
+- **Approval can be required on the first paid plan**: Planable makes it optional on Basic, and you pay $20 more a month for Pro to enforce it.
+- **Edits reopen the decision**: A yes belongs to the version that was read, and the tool enforces that.
 - **It covers email**: The other publishing tools on this list are made for social posts, so newsletters would be approved somewhere else.
-- **You can't skip it by accident**: Planable needs its more expensive plan before approval is required.
+- **Reviewers don't cost extra**: Paid plans have unlimited people. On Asana's Advanced plan, each colleague costs $24.99.
 
 **What could be improved:**
-- **Outsiders have to sign in**: A client who dislikes accounts may put it off.
-- **No marking up of images or video**: Comments go beside the piece, and not on a spot in the picture.
-- **No approval record to download**: If you need a formal log, you'd keep it yourself.
+- **One approver per piece**: There are no chains, such as marketing first and legal second. Ziflow has review stages, and Planable's Enterprise plan has several levels.
+- **Outsiders need a login**: A client has to join your workspace as a member to approve. HeyOrca only needs a link.
+- **Two roles**: People are owners or members. You can't create a "can only review" role for a client or a lawyer.
+- **No marking up of images or video**: You can't circle a logo or stop a video at second 12.
 
 #### Claritia pricing
 
-You can try it free for 14 days without a card. After that, the paid [plans](/pricing) that suit a team start here:
+Campaigns and approvals come with every [plan](/pricing), but you need a paid one to add a second person:
 
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 5 social accounts and unlimited reviewers.
+- **Free**: $0. You'd be approving your own work, since it's limited to one person, 1 social account and 500 emails.
+- **Growth**: $59/month, or $47 billed yearly. Unlimited people, 10,000 emails and 5 social accounts.
 - **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 50 social accounts.
+
+The 14-day trial has unlimited people and doesn't ask for a card, so you can run one real approval with the person who decides.
 
 ### 2. Ziflow
 

@@ -45,14 +45,14 @@ Being charged each time a popup is shown is usually cheaper, as long as you don'
 
 - **What does it count?** Look up last month's visitors and page views in your website statistics, then check them against the plan. You'll need both numbers.
 - **What happens at the limit?** Popups pause at Getsitecontrol, Poptin and OptiMonk. Popupsmart can add more views and charge you for them.
-- **Is exit intent included?** It's free at Poptin and Popupsmart. At Getsitecontrol, OptinMonster and Popup Maker, you pay for it.
+- **Is exit intent included?** It's free at Claritia, Poptin and Popupsmart. At Getsitecontrol, OptinMonster and Popup Maker, you pay for it.
 - **Who sends the email afterward?** If the answer is "another tool," include that tool in the price.
 
 ## The 7 best popup builders in 2027
 
 | Tool | Best for | Exit intent | Paid plans from |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Popups with emails behind them | Not listed | $59 a month |
+| [Claritia](#1-claritia) | Popups with emails behind them | Free | $59 a month |
 | [Getsitecontrol](#2-getsitecontrol) | Good value on any website | From Pro | $19 a month |
 | [Poptin](#3-poptin) | Free exit popups on a small site | Free | $25 a month |
 | [OptiMonk](#4-optimonk) | Online stores | Check the plan | $29 a month |
@@ -60,46 +60,69 @@ Being charged each time a popup is shown is usually cheaper, as long as you don'
 | [Popup Maker](#6-popup-maker) | WordPress sites | From Pro | $99 a year |
 | [Popupsmart](#7-popupsmart) | A quick, good-looking popup | Free | $39 a month |
 
-Prices are from December 28, 2026, apart from OptinMonster's, read on December 22, and Claritia's, read on December 29.
+Prices are from December 28, 2026, apart from OptinMonster's, read on December 22, and Claritia's, checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that want new sign-ups to hear from them the same day
+- **Best for:** software companies that want a popup form to start an email series or alert the sales team
 - **Pricing:** Free plan with 100 submissions a month; Growth from $59/month
-- **What stands out:** views and visitors aren't counted, and the reply email is part of the tool
+- **What stands out:** it doesn't count views or visitors, and the emails after the popup are built in
 
-[Claritia](/platform/forms) is an AI marketing platform for email, social posts, campaigns and forms. Popups are one way to show a form. You describe what you want, something like "offer our free timesheet template, and ask for an email address and the team size," and Claritia writes the form. Then you choose whether it opens as a popup, slides in, or waits behind a corner button or a side tab.
+[Claritia](/platform/forms) is an AI marketing platform, and popups are one way to display its forms. Judge it on two sides. As a popup tool it's basic: it can't target by page or visitor, it has no scroll trigger, and it can't test two popups against each other. As a form and follow-up tool it does more than the other six, which mostly pass the address to an email service.
 
-The popup is only the start of what it does. When someone asks for the template, a workflow can email them the link right away, and check in a week later. With the popup-only tools here, you'd connect a separate email service for that.
+![The Share settings of a Claritia form, where it can be shown in the page, as a popup or from a side tab](/assets/blog/ui/ui-forms-share.webp)
 
-Forms can also be longer than most popups allow, with logic, calculations and file uploads included on every plan. A question can change depending on the previous answer, which keeps the first screen short.
+#### How popups work in Claritia
 
-As a popup tool, though, it's fairly basic. There are no prize wheels, no exit intent on its feature list, no way to test two popups against each other, and few rules about which visitors see what.
+1. **Write the form.** "Offer our free timesheet template, and ask for an email address and the team size" is enough for a first version. You can also pick one of over 1,000 templates or import a Typeform, Tally or Google Forms link.
+2. **Choose a display style.** The five options are Popup, Slider, Floating button, Side tab and Sticky bar.
+3. **Choose the trigger.** It can open on a click, after 10 seconds, after 30 seconds, or on exit intent. A link or button on your page can also open it, which suits a "Get the template" link in an article.
+4. **Add the code once.** Paste it into your site. It works with WordPress, Webflow, Framer, Wix, Squarespace and Shopify, and there's no WordPress plugin to install. Later changes to the questions or the design are made in Claritia.
+5. **Decide what happens next.** People see a thank-you message, a booking calendar or another page, while the workflow sends the template by email.
+
+#### Key features for popups
+
+- **Short first screens:** questions can appear one at a time, and a later one can depend on an earlier answer. Someone who picks "11 or more" can be asked for a company name, and everyone else can skip it.
+- **Automatic reply:** each new form has a workflow with a confirmation and a team notice. Add a delay and a second email, or an if/else branch by team size.
+- **Alerts for good leads:** the same workflow can post in Slack, Teams or Discord. From Growth, the answers can also go to HubSpot or Pipedrive.
+- **Brand import:** Claritia reads your website for colors, fonts, buttons and field styles. There are 108 form styles and custom CSS if the match isn't close enough.
+- **Protection from junk:** choose a Cloudflare bot check, double opt-in, and blocks for disposable or free email providers.
+- **Results by page of the form:** you see how many people viewed, reached each page and submitted. In a two-page popup, that shows if the second page loses them. Each answer also lists the campaign and source it came from.
+
+![A Claritia workflow that answers a form with an email, waits two days and then splits by who clicked in it](/assets/blog/ui/ui-app-email.webp)
+
+#### Who benefits most
+
+- **Content marketers** can offer a template under an article and deliver it by email without a second service.
+- **Sales teams** hear about a demo request from the pricing page in Slack, with the answers included.
+- **Small companies with uneven traffic** don't have to watch a view counter in a launch week.
+- **Developers** add the code one time and leave later changes to marketing.
 
 #### Claritia pros and cons
 
-Claritia suits a business that has been collecting addresses and never quite gets around to emailing them. The form, the welcome email and the newsletter all come from the same place.
+Claritia makes sense if the popup is the start of a conversation by email, and if you'd use its newsletter and forms too.
 
-If you just need a popup, $59 a month is too much, and Getsitecontrol will do the job for $19 or nothing. For detailed rules, compare OptiMonk and OptinMonster.
+For a popup alone, it's too expensive. Getsitecontrol costs $19 a month, or nothing below 10,000 views. Choose OptinMonster for detailed rules, OptiMonk for offers based on a cart, and Popup Maker on WordPress if you don't want another subscription.
 
 **Where Claritia shines:**
-- **Follow-up is ready before the first sign-up**: You write the emails when you make the popup, so nobody waits days for a reply.
-- **A busy month doesn't use up your plan**: Since only sent forms count, a post that goes viral won't switch your popup off.
-- **It asks better questions**: Logic lets you show each person only the questions that apply to them.
+- **Exit intent on every plan**: It's free here, as it is at Poptin and Popupsmart. Getsitecontrol, OptinMonster and Popup Maker charge for it.
+- **Traffic doesn't matter to the bill**: Our example site uses a few hundred submissions out of 2,500, with any number of page views.
+- **Real forms inside the popup**: File uploads, calculations and logic are on all plans. Payments start with Growth.
 
 **What could be improved:**
-- **Limited display rules**: You can't build separate popups for visitors from Google, Pinterest and your newsletter.
-- **No popup testing**: OptinMonster includes A/B tests from Plus, and Popupsmart from Advanced.
-- **100 submissions on Free**: That's fine for a new site, but a good offer could pass it in a month. Free forms also show a badge.
+- **No visitor or page rules**: You can't show one popup to people from Google and another to existing customers.
+- **Few triggers**: There are two fixed delays, and opening halfway down the page isn't possible.
+- **No A/B tests**: Popupsmart has them from Advanced and OptinMonster from Plus.
+- **A limit on answers**: Free shows 100 a month. Later ones are saved but hidden until you upgrade or the next month begins.
 
 #### Claritia pricing
 
-Popups are included at every level, so choose by the number of emails and submissions:
+All five display styles and all triggers are on every plan, so choose by submissions and emails:
 
-- **Free**: $0. 100 submissions and 500 emails a month for one person.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails.
+- **Free**: $0. 100 submissions and 500 emails a month for one person, with a badge.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails, CRM connections and no badge.
 - **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
 - **Scale**: $499/month, or $399 billed yearly. Unlimited submissions and 200,000 emails.
 
@@ -406,7 +429,7 @@ A popup sits in the middle of the screen, and you have to respond to it. A slide
 
 ### Does Claritia have popups?
 
-Yes, on every plan, including Free. A form can open as a popup, a slide-in, a corner button or a side tab. It doesn't offer prize wheels or tests between two popups.
+Yes, on every plan, including Free. A form can open as a popup, a slide-in, a floating button, a side tab or a sticky bar. It can't test two popups against each other.
 
 ### Do I need permission to email someone who fills in a popup?
 

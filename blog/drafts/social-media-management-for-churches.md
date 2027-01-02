@@ -197,7 +197,7 @@ If you have any questions before then, just reply. It comes to a real person.
 
 You can do everything in this article with the Facebook app and a sheet of paper on the office wall. Tools start to earn their place when several people post, because then you want each to have a login, and Kim wants a button that says yes.
 
-We read these prices on December 22, 2026, and our own on December 29. The middle column is for our example, with Facebook, Instagram and three helpers.
+We read these prices on December 22, 2026, and checked Claritia's on January 2, 2027. The middle column is for our example, with Facebook, Instagram and three helpers.
 
 | Tool | Per month | What you get |
 |---|---|---|
@@ -226,11 +226,26 @@ You pay $12 a month for each account, so two are $24 and five are $60. Nonprofit
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/solutions/nonprofits) makes sense when the same news has to go in an email, on Facebook and on a sign-up form. You type "Easter breakfast at 8, all welcome, we need six cooks" once, and it drafts all of them. Do read them. It knows breakfast is at 8, but it doesn't know that it's pancakes this year.
+[Claritia](/solutions/nonprofits) is a marketing platform that covers social posts, email and sign-up forms. It makes sense for a church when the same news has to go in an email, on Facebook and on a form. It posts to Facebook, Instagram, X and LinkedIn, with pictures but no video, so YouTube and recorded services stay a separate job.
 
-Growth is $59 a month with 10,000 emails, so a list of 600 people can hear from you every week and you'd use about a quarter of that.
+![Tasks shared between volunteers and the AI in Claritia, each with a name, a day and a status](/assets/blog/ui/ui-campaigns-team.webp)
 
-If you only need posts, go with Buffer. We don't have a nonprofit discount, and theirs brings it down to $12. Claritia also only posts to Facebook, Instagram, X and LinkedIn, so your YouTube videos would still be a separate job.
+**How it works:** someone types "Easter breakfast at 8, all welcome, we need six cooks". The AI, called Tia, drafts the email, the posts and the sign-up form, and puts dates on them. A volunteer corrects the details, because Tia doesn't know that it's pancakes this year. Each piece can have one approver, such as Kim. It can't be scheduled before she says yes, and if somebody changes it afterwards, it goes back to her.
+
+**Features a church would use:**
+
+- **Volunteer logins:** people are unlimited on paid plans. When a helper stops, you remove their login and leave the Facebook password alone.
+- **A shared calendar:** it shows the month's posts by account, author and status. If supper moves to Thursday, dragging the post moves its real publishing time.
+- **Sign-up forms with limits:** a form can close on a date or after a number of sign-ups, so six places for cooks stay six. Everyone who signs up gets a confirmation email.
+- **Written permission:** a photo form can have a consent box and, from Growth, a drawn signature that's saved with the answer.
+- **An email list with no size limit:** you pay for emails sent. Growth's 10,000 a month let 600 people hear from you every week, and use about a quarter of it.
+- **Comments in one place:** replies under posts on all four networks arrive in one inbox, marked Needs reply or Done. Private messages don't come in, so someone still has to check those.
+
+**Who it helps:** a staff member who does the newsletter and the page gets both from one draft. Volunteers get a task with a day on it. Whoever checks the posts has one list to read.
+
+**Where it falls short:** there's no nonprofit discount, while Buffer's brings its Team plan down to $12 for two accounts. There's no phone app for a volunteer who's taking photos on Sunday. Forms can take a one-time payment, but not a monthly gift, so your giving platform stays. If you only need posts, go with Buffer, or with Meta Business Suite if nobody needs an approval button.
+
+**Pricing:** Free is for one person, with 1 social account and 500 emails a month. Growth is $59 a month, or $47 billed yearly, with 5 social accounts and 10,000 emails. Pro is $199, which only makes sense for a church with several locations. The trial lasts 14 days, needs no card and has room for all your volunteers.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** and give every volunteer a login of their own.
 

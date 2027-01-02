@@ -48,7 +48,7 @@ If four or more of these apply to you, keep Sintra. You'd need three subscriptio
 | [Averi](#6-averi) | Blog articles | $99/month |
 | [Claude](#7-claude) | Advice and writing | Free, or $20/month |
 
-The prices are from each company's own site, read on December 22, 2026, or December 29 for Claritia.
+The prices are from each company's own site, read on December 22, 2026, or January 2, 2027 for Claritia.
 
 ### 1. Claritia AI
 
@@ -56,26 +56,63 @@ The prices are from each company's own site, read on December 22, 2026, or Decem
 
 - **Best for:** small teams that used Sintra for social posts and emails
 - **Pricing:** Free plan available; Growth at $59/month includes the whole team
-- **What stands out:** your posts, emails and forms are written together
+- **What stands out:** one agent writes the post and the email, and the platform sends both
 
-[Claritia AI](/) is an AI marketing platform. In Sintra, one helper writes your posts and a different one writes your emails. In Claritia you talk to a single agent about the whole campaign. Say you make an AI notetaker and type "fill the two beta groups that start in September." It suggests a plan with dates, then drafts an email to your waitlist, the social posts and a sign-up form, all about the same two groups.
+[Claritia AI](/) is a marketing platform with a single AI agent, Tia. In Sintra, one helper writes your posts and a different one writes your emails. Tia does both from the same brief, and she has the contact list, the social calendar and the forms to work with. She only does marketing. Your inbox, recruiting, support and website are outside her job.
 
-It learns your tone and colors from your website, and you can read and edit the notes it keeps about your business. Emails can also continue automatically, for example with a reply to everyone who fills in the form and a reminder a few days later.
+![A month of posts in Claritia's calendar, with Tia in the side panel after writing three posts from a report](/assets/blog/ui/ui-app-social.webp)
 
-It only does marketing. It won't build a website, sort your inbox, or write blog posts, and Sintra does all of those.
+#### What Tia does in place of Sintra's helpers
+
+Claritia's agent has 15 ready skills. These cover the marketing helpers most people used:
+
+| If you used Sintra for | In Claritia |
+|---|---|
+| Social posts | Write with Tia makes a post for each network. Fill with Tia drafts posts for next week's empty slots |
+| Marketing emails | The Write an email skill drafts it in your design. Claritia then sends it to your list |
+| Planning a launch | Plan a campaign gives you a goal, dates, pieces, tasks and drafts |
+| Checking copy | Proofread, Verify claims and Pre-send check |
+| Reading results | Review results compares the sources of your sign-ups |
+| Blog posts | Tia turns pasted notes into a post. There's no SEO help |
+
+#### How control works
+
+1. **Drafts are free to change.** Tia writes posts, emails and forms as drafts. You can edit the text or ask for a different version.
+2. **The chat can't send by itself.** When a request would send, schedule or publish something, it stops at a Confirm card. Only an owner of the workspace can accept it.
+3. **Posts have their own approval step.** Approve posts goes through the drafts one by one. Any member can approve, or you can name one person for a piece in a campaign.
+4. **Edits reopen the question.** If a campaign piece is changed after its approver has accepted it, they're asked again.
+5. **Workflows do run alone.** Once you publish a follow-up, it answers every new person by itself. Use Test first, which shows the path for a real contact without sending anything.
+
+#### Key features
+
+- **Brand knowledge you can check:** the website import saves your colors, fonts and voice. It also suggests facts about your offer and customers with the quote behind each one, and you decide which are true.
+- **Real email sending:** contacts, segments, A/B tests and reports on opens, clicks and unsubscribes are included. Sintra's page doesn't say whether it can send a newsletter to a list.
+- **Forms with follow-up:** ask for "a sign-up form for our September beta," and you get the form, a confirmation email and a notice for your team. Reminders can be added as later steps.
+- **Comments in one place:** reply to comments on LinkedIn, Instagram, X and Facebook, with a suggested answer if you want one.
+- **Shared notes:** up to 60 notes on goals, audience and lessons are used in every teammate's chat, so two people don't get two different brands.
+
+![A workshop sign-up form built by Tia in Claritia, with a later request to add a phone number](/assets/blog/ui/ui-forms-build.webp)
+
+#### Who benefits most
+
+- **Founders** who mostly talked to the social and email helpers keep those two jobs and gain a place to send from.
+- **Product marketers** get posts, emails and a form with the same dates and the same offer.
+- **Teams of two to ten** can work on the same drafts, because paid plans have unlimited members.
 
 #### Claritia AI pros and cons
 
-Claritia is a good replacement if email and social media were the parts of Sintra you used. You get sending, contact lists, forms and results in the same place, and Sintra's page doesn't say whether it can send a newsletter to a list.
+Claritia is a good replacement if email and social media were the parts of Sintra you used.
 
 If you used five or six different helpers, it won't cover enough. Marblism is closer to Sintra's range, and Claude can take over the advice and general writing.
 
-**Where Claritia AI shines:**
+**Where Claritia shines:**
 - **One plan behind everything**: The email and the posts mention the same dates and the same offer, because they come from one request.
+- **It reports on its own work**: You can ask which post or email brought the sign-ups and get an answer from your campaign's numbers.
 - **You can try it properly**: There's a free plan and a 14-day trial without a card, while Sintra asks you to pay first and request a refund if it doesn't suit you.
 
 **What could be improved:**
 - **Marketing only**: Admin, recruiting, support and websites all need other tools.
+- **No images or video**: Sintra designs the picture for a post. With Claritia, you upload one or take it from your library.
 - **Fewer networks than some**: It posts to LinkedIn, Instagram, X and Facebook, and not to TikTok or YouTube.
 - **It costs more than Sintra's yearly deal**: Growth is $47 a month when billed yearly. Sintra was on sale for $15.60 on the same terms when we looked, and is $52 at the regular price.
 
@@ -83,10 +120,10 @@ If you used five or six different helpers, it won't cover enough. Marblism is cl
 
 A second person needs [a paid plan](/pricing). After that, adding more people costs nothing:
 
-- **Free**: $0 for one person, one social account and 500 emails a month.
-- **Growth**: $59/month, or $47 paid yearly, for 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 paid yearly, for 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 paid yearly, for 50 social accounts and 200,000 emails.
+- **Free**: $0 for one person, one social account, 500 emails and 100 AI credits a month.
+- **Growth**: $59/month, or $47 paid yearly, for 5 social accounts, 10,000 emails and 2,000 credits.
+- **Pro**: $199/month, or $159 paid yearly, for 15 social accounts, 50,000 emails and 7,500 credits.
+- **Scale**: $499/month, or $399 paid yearly, for 50 social accounts, 200,000 emails and 20,000 credits.
 
 ### 2. Planable
 

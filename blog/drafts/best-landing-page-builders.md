@@ -53,48 +53,71 @@ The last column is the cheapest way to run one page with a form for twelve month
 | [Unbounce](#7-unbounce) | Companies that buy ads every month | From $149 a month | $264 |
 | [Instapage](#8-instapage) | Marketing teams with many ads | Yes | $948 |
 
-We read the prices between December 22 and 29, 2026.
+We read the prices between December 22 and 29, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small businesses that also need to tell people the page exists
+- **Best for:** small software teams that need a simple sign-up page with the emails and posts around it
 - **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month; 14-day trial of Pro
-- **What stands out:** the page, its form, the emails and the social posts come from the same request
+- **What stands out:** the page is attached to a form that already sends the reply and records where each sign-up came from
 
-[Claritia](/platform/forms) is an AI marketing platform for campaigns, email, social posts, and forms with landing pages. For a page, you describe the offer in a sentence, something like "a page for our two-hour API workshop, 14 places, $55, bring a laptop." Claritia writes the page with the form already on it, and you edit the parts you'd say differently.
+[Claritia](/platform/forms) is an AI marketing platform for email, forms, social posts and campaigns. Landing pages are a small part of it. Tia, the AI agent, writes a page around a form, and you can change its text and pictures. You can't move sections freely, start from a page template or test two versions. If the page itself is the project, choose Framer, Leadpages or Unbounce.
 
-Where it differs from the other builders here is the work around the page. The same goal can produce an email to past customers, a few social posts and a reminder, all placed on one calendar. When someone signs up, a workflow can send them a reply straight away and another message a few days later.
+![A short workshop page written by Claritia, with a picture, a headline and a field for an email address](/assets/blog/ui/ui-forms-landing-page.webp)
 
-Forms are a strong point too. You get logic, calculations and file uploads on every plan, along with 1,000 templates to start from, so a form can ask a different second question depending on the first answer. Payments and CRM sync start on the Growth plan.
+#### How a landing page works in Claritia
 
-It isn't a tool for improving ad pages, though. You can't run two versions of a page against each other or see heatmaps, which show where people click. It also costs far more than Carrd if a page is all you need.
+1. **Make the form first.** Describe it, choose one of over 1,000 templates, or import a form from Google Forms, Typeform or Tally.
+2. **Open the Share tab and describe the page.** "A page for our two-hour API workshop, 14 places, $55, bring a laptop" is enough to start.
+3. **Review the sections.** The page has a hero, a text section, an image, three points, a quote, the form, a button and a footer. Check each fact, and use only a quote that somebody really gave you.
+4. **Publish it.** Claritia can host the page, or you can put it on your WordPress or Shopify site. A page on your own domain through Claritia needs the Scale plan.
+5. **Announce it.** A campaign can add an email to your list and posts for LinkedIn, Instagram, X and Facebook, each with a link tag.
+
+#### Key features behind the page
+
+- **Brand import:** the logo, colors, fonts and button style come from your website, so the page and the emails look like the same company. You can correct any of it, and a later import keeps your corrections.
+- **A form with real logic:** questions can appear by an earlier answer, prices can be calculated, and files up to 20 MB can be uploaded. From Growth, the form takes one-time payments through Stripe, PayPal or Square.
+- **An instant reply:** the form has its own workflow with a confirmation. You can add a reminder a number of days before the workshop, or a second email after two days.
+- **Sign-ups by source:** UTM tags and ad click IDs are saved for the first and the latest visit. Results show views and submissions for the form, and which email or post brought people.
+- **Limits for an offer:** close the form on a date or after 14 submissions, so the page can't sell a fifteenth seat.
+- **CRM handover:** from Growth, new leads can go to HubSpot, Pipedrive, Attio and others, and to a Slack channel.
+
+![Sign-ups for one campaign in Claritia, listed by the LinkedIn post, email, search visit and X post they came from](/assets/blog/ui/ui-app-results.webp)
+
+#### Who benefits most
+
+- **Founders launching a beta** get a waitlist page, a confirmation and an announcement in one working session.
+- **Marketers who run webinars** can make one plain page per session and spend their time on filling it.
+- **Small teams without a designer** get a page in the company's style and only edit the words.
+- **Salespeople** see new demo requests in the CRM, with every answer attached.
 
 #### Claritia pros and cons
 
-Claritia makes sense if you'd otherwise pay for a page builder, an email tool and a social scheduler, and then spend an evening copying the same offer into each of them.
+Claritia makes sense if you'd otherwise buy a page builder, a form tool and an email tool for the same offer. In that case, $564 a year replaces several bills.
 
-If you only want a page and you already have an email tool you like, Carrd does that for $19 a year. If you're paying for clicks and need to know which headline wins, look at Landingi or Unbounce.
+If you only need a page, Carrd does it for $19 a year. Framer gives you control over the design. For ad traffic and A/B tests, compare Landingi at $69 a month with Unbounce. MailerLite is cheaper if the page only collects newsletter subscribers.
 
 **Where Claritia shines:**
-- **The promotion is planned along with the page**: A page needs visitors, and finding them is usually the part that gets put off. Here, the announcement email and the posts are drafted along with the page.
-- **Follow-up is included**: A new sign-up can get a reply without a second tool or a connection that might break. Leadpages, for comparison, leaves email to another app.
-- **Everyone can log in**: Paid plans include unlimited teammates, while Framer charges $20 a month for each extra editor.
+- **Nobody signs up and hears nothing**: The confirmation is part of the form, so there's no connection to another tool that can break.
+- **Visitors aren't counted**: The plan limits submissions and emails. Unbounce's Starter plan includes 500 visitors.
+- **The offer stays consistent**: The page, the email and the posts are drafted from one brief, with the same price and date.
 
 **What could be improved:**
-- **No page testing**: There's no way to compare two versions of a landing page, which rules it out for serious ad work.
-- **Your own form domain is expensive**: Serving forms from your own domain needs the $499 Scale plan. On the other plans, you share a link or put the form on your existing site.
-- **The Free plan carries a badge**: Free forms show Claritia's badge and stop at 100 submissions a month, for one user.
+- **No layout editor or page templates**: You work with the sections Tia provides, and a long product page isn't realistic.
+- **No A/B tests**: You can test the email that leads to the page, but not the page.
+- **Your own domain costs $499 a month**: On lower plans, use the address Claritia gives you, or publish to WordPress or Shopify.
+- **Drop-off is shown by form page only**: You can't see which question or section made people leave.
 
 #### Claritia pricing
 
-Landing pages come with all of the plans, so the difference is mostly volume:
+Pages are included in all four plans, and the limits apply to form submissions and emails:
 
-- **Free**: $0, with 100 form submissions, 500 emails and 100 AI credits a month.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails and no badge on your forms.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails and forms on your own domain.
+- **Free**: $0, with 100 submissions, 500 emails and 100 AI credits a month, and a badge on the form.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails, payments and no badge.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails, with replies sent from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails and your own domain for forms and pages.
 
 ### 2. Carrd
 

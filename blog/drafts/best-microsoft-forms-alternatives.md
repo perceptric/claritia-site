@@ -65,46 +65,71 @@ The price is for four people with no tool's name on the form, per month with yea
 | [Customer Voice](#7-dynamics-365-customer-voice) | Staying with Microsoft | Not read | Ask Microsoft |
 | [SurveyMonkey](#8-surveymonkey) | Detailed customer research | 4, at $92 each | $368 |
 
-We read Claritia's prices on December 29, 2026, and the rest on December 22.
+We checked Claritia's prices on January 2, 2027, and the rest on December 22, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** quote and enquiry forms where a quick reply wins the deal
-- **Pricing:** Free plan; Growth from $47/month billed yearly, with every teammate included
-- **What stands out:** it answers the person who filled in the form and keeps following up
+- **Best for:** customer-facing forms that should match your website and send a reply
+- **Pricing:** Free plan with a badge; Growth from $47/month billed yearly, with every teammate included
+- **What stands out:** it copies your website's look, and answers can still land in Excel and Teams
 
-[Claritia](/platform/forms) is an AI marketing platform with forms, landing pages, email and social posts in one account. It reads your website to pick up your colors, fonts and tone, so a new form starts out looking like yours. You can describe what you want to ask, or build the form by hand.
+[Claritia](/platform/forms) is an AI marketing platform with forms, email, workflows and social posts. It covers the two gaps that push people off Microsoft Forms: branding, and contact with the person who answered. It's meant for the forms customers see. Staff polls and training quizzes can stay where they are.
 
-The main difference from Microsoft Forms is what happens to an answer. Say someone asks for a quote at nine in the evening. They get a reply within minutes, and a second email a couple of days later if they haven't come back to you.
+![Claritia's record of a website's brand, with four colors, the Inter font, rounded buttons and 8px field corners](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-It also fits in with Microsoft tools you may already use. New answers can be added as rows in [Excel Online](/integrations/excel-online), and your team can get a message in a [Teams channel](/integrations/microsoft-teams). You can't import a form from Microsoft Forms, though, so you'd describe the old one and let Claritia build it again.
+#### How to move a customer form to Claritia
+
+1. **Add your website.** From the home page and one other page, Claritia takes the logo, colors, fonts, and the style of your buttons and fields. This uses no AI credits, and every value can be edited.
+2. **Bring the questions over.** Microsoft Forms links can't be imported. Copy the questions and paste them in, or give Tia, the AI agent, a screenshot or a PDF of the form.
+3. **Adjust the layout.** Choose all questions at once or one at a time, and pick from 108 styles if you want something other than your website's look.
+4. **Connect Excel and Teams.** New answers can go to a workbook in [Excel Online](/integrations/excel-online), and a message can post in a [Teams channel](/integrations/microsoft-teams).
+5. **Put it on your site.** Copy the embed code into the page, or replace the old link in your emails with the new one.
+
+#### Key features
+
+- **A confirmation to the customer:** every new form is set up with an email to the person who filled it in and another to your team. You can edit both, or add a later email that only goes to people who asked for a quote.
+- **Delays that respect working days:** a follow-up can wait a number of days or go out on chosen weekdays at a set time. A request sent on Friday night can get its second email on Tuesday at 9:00.
+- **Embeds and popups:** the form can sit in the page or open as a popup, slider, floating button, side tab or sticky bar. Popups open on a click, after a set 10 or 30 seconds, or on exit intent.
+- **More question types:** the Add menu has 77, with file uploads up to 20 MB, a matrix, ranking, NPS, a map pin and a repeating group.
+- **Translations:** Tia can translate a form, which helps a company that sells to customers in several countries.
+- **Payments and signatures:** from Growth, a form can take a one-time payment through Stripe, PayPal or Square, or a drawn signature.
+
+![The Share screen for a demo request form, with its link, a short embed code and the choice to show it in the page or as a popup](/assets/blog/ui/ui-forms-share.webp)
+
+#### Who benefits most
+
+- **Marketing managers** get a form that looks like the rest of the website without asking a designer for color codes.
+- **Sales teams** see requests in Teams and can add HubSpot, Dynamics 365 or another CRM on Growth.
+- **Office and finance staff** keep reading answers in Excel, with no new app to learn.
+- **Recruiters at tech companies** can collect CVs as file uploads and confirm each application by email.
 
 #### Claritia pros and cons
 
-Claritia is worth it when the forms bring in business and nobody has time to answer each one quickly. Growth covers the whole office, since teammates are unlimited on paid plans.
+Claritia is worth paying for when forms bring in business and replies are slow. One Growth subscription covers the whole office, so four people cost the same as one.
 
-For staff surveys and quizzes, Microsoft Forms already does the job. If you only want a nicer-looking form and you're happy to reply yourself, Tally is about half the price.
+Microsoft Forms is still the better choice for surveys inside the company. If you want a cleaner form and will answer people yourself, Tally costs about half as much. Fillout and Paperform also have their own booking, which Claritia doesn't.
 
 **Where Claritia shines:**
-- **Customers hear back outside office hours**: A form that gets its answers in the evening or at weekends benefits most from this.
-- **Excel and Teams stay in use**: Your colleagues can keep working from the spreadsheet and chat they already open every day.
-- **The branding is mostly done for you**: Because it learns your colors and fonts from your site, you spend less time matching things up.
+- **Branding from a web address**: Colors, fonts and the shape of buttons are read from your site, so most of the styling is done before you add a question.
+- **Customers hear back at any hour**: The confirmation is sent after the form comes in, including at weekends.
+- **Microsoft tools stay in place**: Answers can go to Excel, Teams and Dynamics 365, and a CSV file can be downloaded on every plan.
 
 **What could be improved:**
-- **No import from Microsoft Forms**: Each form has to be rebuilt, although a short one won't take long.
-- **The Free plan carries a badge**: It's also for one person, with 100 submissions a month.
-- **More than some teams need**: Email campaigns and social posting are part of the price even if you never use them.
+- **No direct import**: Pasting questions works for a short form, but branching has to be set up again under Logic.
+- **Excel gets a copy**: The connection runs one way. Editing a row in the workbook doesn't change the answer in Claritia.
+- **Few charts**: The Submissions table has search and export, with no chart for each question. Microsoft Forms or SurveyMonkey is better for presenting survey results.
+- **The badge stays on Free**: Removing it takes Growth, and Free is for one person.
 
 #### Claritia pricing
 
-All of the [paid plans](/pricing) remove the badge from your forms:
+The [first paid plan](/pricing) is the one that takes Claritia's name off the form:
 
-- **Free**: $0 with the badge on. It's for one person and includes 100 submissions and 500 emails a month.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, and forms on your own domain.
+- **Free**: $0 with the badge, for one login, 100 submissions and 500 emails a month.
+- **Growth**: $59/month, or $47 billed yearly. No badge, unlimited teammates, 2,500 submissions and 10,000 emails.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails, and your own domain on the confirmation.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails and form links on your own domain.
 
 ### 2. Tally
 

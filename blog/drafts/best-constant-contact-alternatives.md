@@ -60,7 +60,7 @@ Each price is for a month, billed monthly, with two emails to everyone on the li
 | [GetResponse](#8-getresponse) | Webinars and courses | $19 | $54 | $79 | $27 |
 | Constant Contact Standard | Staying where you are | $35 | $110 | $160 | $77, paid a year ahead |
 
-The prices are for MailerLite Comfort, EmailOctopus Pro, Zoho Campaigns Standard, Moosend Pro, AWeber Lite, Mailchimp Standard and GetResponse Starter, whose smallest size is 1,000 contacts. Those come from the companies' own pages on December 22, 2026, while Claritia's are from December 29.
+The prices are for MailerLite Comfort, EmailOctopus Pro, Zoho Campaigns Standard, Moosend Pro, AWeber Lite, Mailchimp Standard and GetResponse Starter, whose smallest size is 1,000 contacts. Those come from the companies' own pages on December 22, 2026, while Claritia's are from January 2, 2027.
 
 Claritia's is the only price that changes with how often you write. With one email a week, it would be $74 for 5,000 contacts and $104 for 10,000.
 
@@ -70,39 +70,69 @@ Claritia's is the only price that changes with how often you write. With one ema
 
 - **Best for:** small teams that promote events with emails, social posts and a sign-up form
 - **Pricing:** Free plan; Growth $59/month for 10,000 emails; Pro and Scale for more; 14-day free trial
-- **What stands out:** it drafts everything an event needs from one description
+- **What stands out:** the registration form can take the payment and then send the reminders
 
-[Claritia](/) is an AI marketing platform that covers most of what people use Constant Contact for: email, social posts and event sign-ups. The difference is how you make them. In Constant Contact you create the invitation, the registration page, the reminder and the Facebook posts one at a time. In Claritia, a company that sells HR software might type "Fill our online workshop on parental leave rules on October 16, 60 places, $15 each," and get drafts of all of them on one calendar.
+[Claritia](/) is an AI marketing platform that covers a large part of what people use Constant Contact for: email, social posts, surveys and event sign-ups. Its event tool is a form with limits, payments and follow-ups attached. There's no separate event manager behind it. Texts need your own Twilio account, and there's no published nonprofit discount.
 
-The [form](/platform/forms) can take the $15 too, on any paid plan. Follow-up emails can go out automatically after someone books. The design and tone come from your website, but you'll need to check the facts, since Claritia can't know which speakers have confirmed or what the rules say this year.
+#### How an event works in Claritia
 
-You pay for emails sent. A list of 4,700 people with two emails a month comes to 9,400, which fits in the $59 plan. Contacts are free to store, and everyone who helps can have a login.
+Take a company that sells HR software and runs a workshop on parental leave rules, with 60 places at $15 each.
 
-There are some gaps for nonprofits in particular. Claritia doesn't publish a nonprofit discount, and there's no phone number to call. Support answers by email within one business day.
+1. **Describe the event.** You type the topic, date, places and price. Tia, the AI agent, writes the brief and drafts the invitation, the reminder and the form, along with posts if you've connected a social account.
+2. **Set the limits.** The form can close after 60 submissions or on a set date. The limit counts submissions, so ask each person to sign up separately.
+3. **Take the payment.** On paid plans, the form charges through your own Stripe, PayPal or Square account. The amount can be fixed or worked out from the answers, for example with a lower price for members.
+4. **Confirm and remind.** Each form comes with a workflow that emails the person and alerts your team. A delay can be set to a number of days before the event, so late sign-ups still get the reminder on the right day.
+5. **See what filled the seats.** Results show sign-ups by email and by post.
+
+![Claritia building a workshop sign-up form from a description, with name, email, a question and a new phone field](/assets/blog/ui/ui-forms-build.webp)
+
+#### Key features
+
+- **Sign-up [forms](/platform/forms):** 77 field types and over 1,000 templates. You can share a form as a link, a QR code for printed material, or a popup, or embed it on WordPress, Wix, Squarespace and other sites.
+- **Calendar on the thank-you page:** after signing up, people can see a button, a message or a Calendly, Cal.com or Google booking calendar.
+- **Surveys:** rating, ranking, matrix and NPS questions are built in, and a question can depend on an earlier answer. Results export to CSV or PDF. There are no charts per question.
+- **Social posts:** one text becomes a version for each of LinkedIn, Instagram, Facebook and X. Claritia warns you about problems before scheduling, such as an Instagram post with no picture.
+- **Automations:** branches, delays and up to 50 steps are included on every plan. Constant Contact Standard allows three automations.
+- **Send limits for each reader:** three marketing emails in a week is the default maximum, which helps when an event series and a newsletter share one list.
+
+#### What you can take with you
+
+Your contact lists move by CSV, one file for each list. The import fixes addresses, drops repeats and filters out disposable ones, and each person gets a record of why you're allowed to email them. Export the unsubscribed people separately and don't add them as active contacts.
+
+Event history, email templates, survey results and automations stay in Constant Contact, so save what you need before you cancel. Claritia increases a new domain's campaign volume slowly, from 500 emails a day in week one, which is another reason to keep both tools for a month.
+
+#### Who benefits most
+
+- **Event organizers** stop copying the date and price into four tools.
+- **Finance** receives the fees in the company's own Stripe or PayPal account.
+- **Nonprofits** get [forms and examples made for them](/solutions/nonprofits), such as donation and volunteer sign-ups.
+- **Small teams** can give every helper a login, where Constant Contact Standard stops at three users.
 
 #### Claritia pros and cons
 
-If promoting an event means an evening of copying the same details into four places, Claritia will save you the most work of the tools here. If you're a nonprofit, it also has [forms and examples for you](/solutions/nonprofits), such as donation and volunteer sign-ups.
+If promoting an event means making an invitation, a registration page, a reminder and a week of posts, Claritia removes the most repeated work among the tools here.
 
-If you mainly send a newsletter, it's more than you need. MailerLite and EmailOctopus do that job for less, and both have a discount for nonprofits.
+If you mainly send a newsletter, it's more than you need. MailerLite and EmailOctopus do that job for less, and both have a discount for nonprofits. If you call support often, AWeber Plus has a phone line.
 
 **Where Claritia shines:**
-- **Sign-up and payment are in the same form**: You don't need a separate registration service for a small paid workshop.
-- **The bill doesn't depend on your list**: Someone who only gets your yearly customer survey costs you one email a year.
-- **Unlimited logins on paid plans**: Constant Contact Standard stops at three users.
+- **Registration, payment and reminders are connected**: Someone who signs up gets a confirmation, a contact record with their answers and a place in the reminder series.
+- **Yearly contacts cost almost nothing**: A former attendee who only gets one survey uses one email a year.
+- **Two emails a month to 4,700 people fit in $59**: That's 9,400 emails, against $110 for Constant Contact Standard at 5,000 contacts.
 
 **What could be improved:**
 - **No nonprofit price**: Five other tools here publish one, and GetResponse's is 50%.
-- **Texts need a Twilio account**: You'd have to open one yourself and connect it, while Constant Contact sells texts from $10 a month.
-- **Only four social networks**: It posts to Facebook, Instagram, LinkedIn and X.
+- **Payments are one-time only**: A form can't collect a monthly donation or an installment.
+- **Texts are extra work**: You open and pay for a Twilio account, while Constant Contact sells texts from $10 a month.
+- **Four social networks**: There's no TikTok, YouTube or Pinterest, and the post editor doesn't take video.
 
 #### Claritia pricing
 
-For an organization of this size, these are the [plans](/pricing) that matter:
+Each [plan](/pricing) has an email limit and a limit on form submissions, and both matter for events:
 
-- **Free**: $0, with 500 emails and 100 form submissions a month for one person.
-- **Growth**: $59 a month, or $47 if you pay for a year. It includes 10,000 emails and form payments, and more emails cost $15 per 10,000, up to three times.
-- **Pro**: $199 a month, or $159 if you pay for a year, for 50,000 emails.
+- **Free**: $0, with 500 emails and 100 submissions a month. Payments aren't included.
+- **Growth**: $59, or $47 on a yearly plan, with 10,000 emails, 2,500 submissions and form payments. More emails cost $15 per 10,000, up to three times.
+- **Pro**: $199, or $159 on a yearly plan, with 50,000 emails and 10,000 submissions.
+- **Scale**: $499, or $399 on a yearly plan, with 200,000 emails and no submission limit.
 
 ### 2. MailerLite
 

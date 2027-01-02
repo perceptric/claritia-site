@@ -60,48 +60,73 @@ If you're leaving because of a missing network, this second table will probably 
 | Typefully | Yes | Yes | No | No |
 | Planoly | No | No | No | Yes |
 
-The information comes from each company's website. We checked Claritia's on December 29, 2026, and the others on December 22.
+The information comes from each company's website, read on December 22, 2026, or on January 2, 2027 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small brands with a mailing list and regular launches
-- **Pricing:** Free plan; Growth from $59/month; 14-day free trial of the Pro plan
-- **What stands out:** each launch gets its posts, emails and sign-up form from one brief
+- **Best for:** brands that announce things on Instagram and then write the same news for X, LinkedIn and email
+- **Pricing:** Free plan; Growth $59/month with 5 social accounts; 14 days of Pro as a trial
+- **What stands out:** captions, posts and the email for a launch are written from one brief
 
-Claritia is an AI marketing platform that plans [social posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms) together. It's quite a different kind of tool from Later. Where Later helps you arrange pictures, Claritia helps you prepare everything around a launch, a sale or an event.
+Claritia is an AI marketing platform that plans [social posts](/platform/social), [emails](/platform/email) and [forms](/platform/forms) together. It solves two of the three common reasons for leaving Later: it posts to X, and paid plans have no limit on people. It isn't a visual planner. There's no grid preview, no link in bio page, and no posting to TikTok, Pinterest, YouTube, Threads or Snapchat. Anyone who arranges nine squares at a time should go straight to Pallyy.
 
-You describe what's coming up, such as a new webcam that goes on sale on Saturday, with the time and the launch price. It drafts an Instagram caption, a LinkedIn post, an email to your list and a form if you need one, and puts them on a calendar. The wording is different for each network. You then edit each draft.
+![Claritia's social calendar for January with posts for LinkedIn, X and Instagram, and Tia's panel where a report was turned into three posts](/assets/blog/ui/ui-app-social.webp)
 
-This is most useful once Instagram has grown into a proper business. When you have a few hundred people on a mailing list, a launch usually means writing the same news three or four times in different apps, and that's the work it takes over.
+#### How an Instagram post works in Claritia
 
-It isn't a visual planner, though. There's no grid preview, and it doesn't post to TikTok, Pinterest, YouTube, Threads or Snapchat. If those matter to you, Pallyy is a much closer replacement for Later.
+1. **Connect Instagram and the other accounts.** LinkedIn, X and Facebook can sit beside it. Growth holds five accounts.
+2. **Choose the picture.** You upload one of up to 5 MB or take it from your library. If a caption has no picture, Claritia says so before the post can be scheduled.
+3. **Write the caption once, then split it.** The first text goes to every account you selected. You can then shorten it for X or make it more formal for LinkedIn, and the Instagram caption stays as it was.
+4. **Ask for a draft when you're stuck.** Write with Tia, the AI agent, produces the text from a description such as "the new webcam ships on Saturday at a launch price." She writes captions and doesn't make the pictures.
+5. **Pick the time.** The choices are the next free slot, a suggested best time, or your own date. The post then appears on the calendar, where you can drag it to another day.
+
+#### Key features
+
+- **A calendar with three views:** month, week and list, filtered by account, status, campaign or author. It shows when each post goes out. It can't show how the pictures will look together on your profile.
+- **Captions in your own tone:** Claritia reads two pages of your website and saves a voice summary, along with your colors, fonts and logo. You can edit that summary and list words you never use.
+- **Launches as campaigns:** the announcement, the teaser, the email to your list and a waitlist form are planned with one goal and one set of dates. Post drafts are included once an account is connected.
+- **Email to the same audience:** Growth sends 10,000 emails a month. Emails use the logo, colors and fonts saved from your site, and you can preview them on a phone or in dark mode.
+- **Forms you can link to:** a waitlist or early access form has its own link and QR code. You can send people there from a post, and each answer is saved with the campaign and source it came from.
+- **Comments from four networks:** the inbox has a Needs reply list, and a reply can include a link to one of those forms.
+- **Results by post:** analytics list reach, engagements, engagement rate, top posts and sign-ups from social. Follower growth isn't tracked.
+
+![An email announcing a feature in Claritia, drafted from a short request, with the heading selected for editing](/assets/blog/ui/ui-email-write.webp)
+
+#### Who benefits most
+
+- **A founder selling a gadget or an app** gets the Instagram caption and the launch email from the same short description.
+- **A social media manager** who now has to cover X and LinkedIn can keep a separate version for each network inside one post.
+- **A second teammate** can join without an upgrade. Later's Starter plan can't add anyone.
 
 #### Claritia pros and cons
 
-Choose Claritia if posting is now the smaller part of each launch, and the emails and sign-ups take up most of your time. It also gives you X, which Later doesn't have.
+Choose Claritia if the emails, the form and the other networks take up more of your time than the Instagram post itself. Later sells planning for pictures, and Claritia sells the writing and timing around a launch.
 
-If all you want is to schedule photos, it's more tool than you need and it costs more than twice as much as Pallyy Pro. People who care most about how their profile looks should also choose something else.
+It's the wrong tool for a feed built on video. The post editor has no video upload and no choice between a Reel and a Story. Metricool or Buffer will suit those accounts better, and Planoly is made for people who plan by look.
 
 **Where Claritia shines:**
-- **Email is included**: Growth covers 10,000 emails a month, so you may be able to cancel a separate email tool.
-- **Different text for each network**: You don't have to rewrite an Instagram caption by hand to make it work on LinkedIn.
-- **Your team can join**: Paid plans have no limit on people, while Later's Starter plan is for one person and Growth is for two.
+- **X is included**: It counts as one of your accounts, with no separate fee.
+- **Posts aren't what you pay for**: The plans differ by accounts, emails and AI credits. Later Starter stops at 30 posts a month for each profile.
+- **Launch emails come with it**: You could cancel a separate email tool, which changes the sum for anyone paying for both.
 
 **What could be improved:**
-- **No grid preview**: You'd have to check how photos look next to each other in Instagram itself.
-- **It leaves out visual networks**: TikTok and Pinterest are big gaps for anyone who sells with pictures.
-- **Five accounts on Growth**: A sixth account means the Pro plan at $199 a month.
+- **No grid preview or bio link page**: You'd check the look of your profile in Instagram itself, and keep another tool for the link.
+- **Missing Instagram extras**: There's no tagging, first comment, alt text or hashtag tool in the post editor.
+- **TikTok and Pinterest aren't covered**: Both are on Later's list, so a brand that sells there would lose reach.
+- **Five accounts on Growth**: A sixth means Pro, at $199 a month.
 
 #### Claritia pricing
 
-There's a free plan and three paid ones. You can see all the limits on the [pricing page](/pricing):
+Later counts social sets, and Claritia counts single accounts. One brand on Instagram, Facebook, LinkedIn and X uses four. All limits are on the [pricing page](/pricing):
 
-- **Free**: $0 for one person, with 1 social account and 500 emails.
-- **Growth**: $59/month ($47 billed yearly). You can connect 5 social accounts and send 10,000 emails.
-- **Pro**: $199/month ($159 billed yearly). This goes up to 15 social accounts and 50,000 emails.
-- **Scale**: $499/month ($399 billed yearly), for larger teams with 50 social accounts and 200,000 emails.
+- **Free**: $0. You get 1 account, 500 emails a month and no teammates.
+- **Growth**: $59/month, or $47 if you pay yearly, for 5 accounts and 10,000 emails.
+- **Pro**: $199/month, or $159 if you pay yearly, for 15 accounts and 50,000 emails.
+- **Scale**: $499/month, or $399 if you pay yearly, for 50 accounts and 200,000 emails.
+
+That's more than twice the price of Pallyy Pro, so the email has to matter to you.
 
 ### 2. Pallyy
 

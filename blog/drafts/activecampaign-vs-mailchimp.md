@@ -244,9 +244,9 @@ The driving school fits the third description. Its second follow-up would run on
 
 [Claritia](/) is an agentic marketing platform. Its AI drafts emails, social posts, forms and whole campaigns. It's our own product, so please read this section with that in mind.
 
-In ActiveCampaign and Mailchimp, you build a follow-up by adding each step to a diagram and then writing each email. In Claritia, you describe it in a sentence, such as "When someone asks about lessons, send prices, wait two days, and send a reminder if they haven't opened it." Claritia returns the steps and the emails as drafts. You read each one, change what isn't right, and switch it on. The example below follows up on a report, with a different email for people who opened the first one:
+In ActiveCampaign and Mailchimp, you build a follow-up by adding each step to a diagram and then writing each email. In Claritia, you describe it in a sentence, such as "When someone asks about lessons, send prices, wait two days, and send a reminder if they haven't opened it." Claritia returns the steps and the emails as drafts. You read each one, change what isn't right, and switch it on. The example below follows up on a report, with a different email for people who clicked in the first one:
 
-![Claritia's email screen, where readers who opened get one email and everyone else gets another](/assets/blog/ui/ui-app-email.webp)
+![Claritia's email screen, where readers who clicked get one email and everyone else gets another](/assets/blog/ui/ui-app-email.webp)
 
 This works well for the first two follow-ups in this article. ActiveCampaign is stronger for long automations that you want to adjust in detail, or that need to predict the best sending time. Claritia has no sales pipelines either.
 

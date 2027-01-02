@@ -40,7 +40,7 @@ Check this a month before your renewal date, so you have time to move if you dec
 
 ## What to look for in an alternative
 
-- **Do you need exit intent?** Sender and Privy have it. The pricing pages for MailerLite, Omnisend, GetResponse and Flodesk don't mention it, and Claritia doesn't list it.
+- **Do you need exit intent?** Sender and Privy have it. The pricing pages for MailerLite, Omnisend, GetResponse and Flodesk don't mention it. Claritia has it on every plan, without rules for who sees the popup.
 - **Does it send the emails?** All seven can, which lets you drop a separate tool. Privy also sells popups alone if you'd rather keep the email tool you have.
 - **What does the price follow?** Most of these charge by the size of your list. Privy's popup plan counts page views, and Flodesk charges the same for everyone.
 - **Will it hide popups from subscribers?** Asking your regular customers to sign up again gets annoying quickly, so look for this before you switch.
@@ -51,7 +51,7 @@ This table uses 2,500 contacts, billed yearly where the company offers it. Optin
 
 | Tool | Best for | Exit intent | A year for 2,500 people |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Popups, emails and social posts together | Not listed | [$564](/pricing) |
+| [Claritia](#1-claritia) | Popups, emails and social posts together | Yes, on Free | [$564](/pricing) |
 | [Sender](#2-sender) | Exit intent for free | Yes, on Free | $0 up to 2,500 |
 | [Privy](#3-privy) | Better popups for an online shop | Yes | From $288, popups only |
 | [MailerLite](#4-mailerlite) | A simple newsletter | Not mentioned | $356 |
@@ -59,48 +59,69 @@ This table uses 2,500 contacts, billed yearly where the company offers it. Optin
 | [GetResponse](#6-getresponse) | Sending lots of emails | Not mentioned | $285 |
 | [Flodesk](#7-flodesk) | Design | Not mentioned | $456 |
 
-We read these prices on December 22, 2026, and Claritia's on December 29.
+We read these prices on December 22, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that need the popup, the emails after it and posts to bring people in
+- **Best for:** small software teams that want the popup, the emails behind it and the newsletter in one account
 - **Pricing:** Free plan; paid from $59/month, or $47 billed yearly
-- **What stands out:** the popup and the email it promises are written at the same time
+- **What stands out:** each popup form comes with its own email workflow, and exit intent is on every plan
 
-[Claritia](/) is an AI marketing platform for campaigns, email, social posts and forms. You give it a goal, such as "grow our list before the spring release," and it drafts a sign-up form, a welcome email and a few social posts that all mention the same offer.
+[Claritia](/) is an AI marketing platform for forms, email and social posts. Any form in it can open as a popup. Compared with OptinMonster, the display rules are short: a click, 10 seconds, 30 seconds or exit intent. There's no scroll trigger, no targeting by page or visitor, and no A/B test for popups. What you gain is everything that happens after someone submits.
 
-Any form can open as a popup, slide in from the side of the page, or sit behind a button in the corner. You choose one and paste a line of code into your website. From there, a workflow sends your [emails](/platform/email), with delays and branches if you want different messages for different people.
+![Claritia's Share screen with the code for a website and the choice between a popup, a slide-in, a corner button and a side tab](/assets/blog/ui/ui-forms-share.webp)
 
-This helps most when the popup itself was never the problem. If you offer 10% off, someone still has to write the email with the code and the reminder a few days later, and getting those drafted along with the form saves a good part of the work.
+#### How Claritia replaces OptinMonster
 
-Claritia's popups are simple compared with OptinMonster's. It doesn't list exit intent or prize wheels, and you can't run A/B tests on forms.
+1. **Make the form.** Describe the offer, such as "10% off a yearly plan for joining our weekly editing tips." Tia, the AI agent, drafts the form with your colors and fonts.
+2. **Pick a style.** Popup, Slider, Floating button, Side tab or Sticky bar. The last one stays at the edge of the page, for sites where a box in the middle is too much.
+3. **Choose when it opens.** Set one trigger and paste the code into your site. It works on WordPress, Webflow, Framer, Wix, Squarespace, Shopify and custom sites, without a WordPress plugin.
+4. **Finish the emails.** The form's workflow already has a confirmation. Add the discount code, a two-day delay and a reminder for people who haven't clicked.
+
+#### Key features for list growth
+
+- **Cleaner sign-ups:** the form can refuse disposable and free email addresses, run a Cloudflare bot check and ask people to confirm by email. A popup on a busy page collects fewer useless contacts that way.
+- **Popups with more than one question:** ask for a team size first, then show a question that fits the answer. Logic is on every plan.
+- **Source tracking:** UTM tags are saved for a person's first and latest visit. You can tell if the sign-up came from a newsletter swap, an ad or a social post.
+- **Welcome series:** workflows have up to 50 steps with delays, branches and an A/B split. People enter once, so a second sign-up with the same address doesn't repeat the series.
+- **Regular [email](/platform/email):** newsletters use the same editor and contact list. Subject lines can be tested with up to four versions, and the winner goes to the rest by itself.
+- **Posts to bring visitors:** the offer can also be drafted for LinkedIn, Instagram, X and Facebook. A popup can't help a page that nobody visits.
+
+![Four social posts for the same launch, written in Claritia for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
+
+#### Who benefits most
+
+- **Marketers who pay for a popup tool and an email tool** can end one subscription and the connection between the two.
+- **Founders with one main offer** get a popup and a welcome email the same afternoon.
+- **Small teams** can share the work, because logins are unlimited on paid plans.
 
 #### Claritia pros and cons
 
-Pick Claritia if sign-ups are one of several marketing jobs you're trying to keep up with and you'd like them handled in one tool. It costs less than half of OptinMonster Pro and MailerLite combined.
+Switch to Claritia if your popups are simple and the emails behind them are missing or late. At $564 a year, it costs less than half of OptinMonster Pro plus MailerLite.
 
-If you show four audiences four different offers, OptinMonster's targeting is far better and probably worth its price. If you only want a popup and a newsletter, Sender and MailerLite are both cheaper.
+Stay with OptinMonster if different visitors must see different offers. Sender is the better pick for free exit popups with a newsletter, and Privy is made for stores that want carts, coupons and prize wheels.
 
 **Where Claritia shines:**
-- **The follow-up gets written**: The welcome email is drafted when the form is, so new subscribers aren't left waiting for a message nobody had time to write.
-- **It brings visitors as well**: Posts for LinkedIn, Instagram, X and Facebook sit on the same calendar. A popup can't collect anyone if the site is quiet.
-- **Your list size doesn't affect the price**: Contacts are unlimited, so a longer list doesn't cost more by itself the way it does with MailerLite. You pay for the emails you send.
+- **Exit intent without a top plan**: It's included on Free. OptinMonster starts it on Pro, which renews at $870 a year.
+- **No count of views or visitors**: The plan limits submissions and emails, so a traffic peak doesn't use up your popups.
+- **The list can grow without a higher tier**: Contacts aren't counted, while MailerLite and Omnisend raise the price as people join.
 
 **What could be improved:**
-- **No exit intent**: If most of your sign-ups come from people about to leave, that's a real loss.
-- **No tests for forms**: You'd have to change the wording and compare months yourself.
-- **The Free plan is for trying things out**: It has 500 emails a month, 100 form submissions and one user, and shows a badge on your forms.
+- **No targeting**: You can't show a popup only to new visitors or only on the pricing page through a rule.
+- **Two fixed delays**: 10 or 30 seconds. You can't choose 20 seconds or half of the page.
+- **No popup tests or wheels**: To compare two offers, run one after the other and compare the results.
+- **A badge on Free**: It goes away from Growth on. Free also stops showing new answers after 100 a month.
 
 #### Claritia pricing
 
-A weekly email to 2,500 people is about 10,000 a month, which is what Growth includes:
+Popups are part of every plan. A weekly email to 2,500 people is about 10,000 a month, which fits Growth:
 
-- **Free**: $0, with 500 emails and 100 AI credits a month.
-- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails and 2,500 form submissions.
-- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails and 10,000 form submissions.
-- **Scale**: $499/month, or $399 billed yearly, for 200,000 emails and unlimited form submissions.
+- **Free**: $0, with 100 form submissions and 500 emails a month for one person.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails and no badge.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 10,000 submissions, and the welcome series comes from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails and a form address on your domain.
 
 ### 2. Sender
 
@@ -405,7 +426,7 @@ We'll tell you when the yearly plan is on offer, and that's all we'll write abou
 **[Let me know]**
 :::
 
-If you make that promise, keep it. Someone who asked about one offer shouldn't be added to the weekly list. This popup also needs exit intent, so you'd use Sender, Privy or OptinMonster for it. The first two work in any tool here.
+If you make that promise, keep it. Someone who asked about one offer shouldn't be added to the weekly list. This popup also needs exit intent, so you'd use Claritia, Sender, Privy or OptinMonster for it. The first two work in any tool here.
 
 Check these before you switch anything on:
 
@@ -440,7 +461,7 @@ Yes, it's designed to work with one. Basic only has basic connections, while Zap
 
 ### Does Claritia have popups?
 
-Yes. Any [Claritia form](/platform/forms) can open as a popup on every plan, including Free. It doesn't list exit intent.
+Yes. Any [Claritia form](/platform/forms) can open as a popup on every plan, including Free. It can open on a click, after 10 or 30 seconds, or on exit intent.
 
 ### What happens to my subscribers if I cancel?
 

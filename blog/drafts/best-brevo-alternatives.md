@@ -55,50 +55,74 @@ The prices are for 7,500 contacts, two emails a month to each and four users, bi
 | [Moosend](#7-moosend) | Something close to Brevo Standard | 5 | Contacts | $64 |
 | [ActiveCampaign](#8-activecampaign) | Advanced automation | 3 | Contacts | $289, billed yearly |
 
-Brevo Professional, with 10 seats, starts at $499 for the same team. We read the prices on December 22, 2026, on each company's website, and Claritia's on December 29.
+Brevo Professional, with 10 seats, starts at $499 for the same team. We read the prices on December 22, 2026, on each company's website, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that handle email, social media and sign-up pages together
+- **Best for:** teams of four or more that handle email, social media and sign-up forms together
 - **Pricing:** Free plan; Growth from $59/month; Pro $199/month; 14-day free trial of Pro
 - **What stands out:** it charges by emails sent, as Brevo does, and doesn't limit teammates
 
-[Claritia](/) is an AI marketing platform with email, social posts, forms and landing pages. You give it a goal and it drafts the campaign. If an analytics startup typed "fill our first online user conference," it would get an invitation, a reminder, a week of posts and a page for registering, all with dates on one calendar.
+[Claritia](/) is an AI marketing platform with campaigns, transactional email, social posts and forms. The billing logic will be familiar: contacts are free to store and sends are what you pay for. The difference for a growing team is that every paid plan has unlimited people. It has no live chat, CRM or push messages, and texts and WhatsApp only work through a Twilio account of your own.
 
-After that it works like a shared workspace. One person can swap in a newer screenshot while another corrects a speaker's job title, and each of them has their own login, so you can see who's doing what. Everyone gets their own login on the paid plans, so nobody has to share a password.
+#### How four people share the work in Claritia
 
-The pricing will feel familiar. You pay for the emails you send, contacts are free to store, and there's no $499 step in the way when a fourth person joins. It can also send receipts and other transactional email through its API.
+1. **Each person gets a login.** There are two roles, owner and member, so there's little to configure and also no custom permissions.
+2. **A campaign holds everything.** It has an owner, a goal with a target number, dates, an audience and a list of pieces: emails, posts, forms and workflows.
+3. **Work is assigned as tasks.** A task can have subtasks, labels, comments and a note on what blocks it. One given to Tia, the AI agent, comes back in review with a list of things to check.
+4. **Comments sit on the email itself.** A colleague pins a remark to the headline or the button, and the writer answers there. Version history brings back an older draft if an edit goes wrong.
+5. **One person signs off.** Each piece can have a named approver, and changing it afterward asks that person again. There are no chains of approvers.
 
-It doesn't replace all of Brevo. There's no live chat, no push messages and no sales tool, and texts only work if you connect a Twilio account of your own.
+![The launch plan for a spring release in Claritia, with nine emails, posts and a sign-up form spread over five days](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+#### Key features
+
+- **Two separate sending limits:** campaign and workflow emails have one monthly count, and transactional emails have another. Growth includes 10,000 of each, so a product announcement never uses up your password resets.
+- **Transactional email through an API:** your app sends a template's ID with the data, and Claritia fills in the rest. Templates are designed in the same editor as newsletters, and a call with missing data is refused before it goes out.
+- **Logs for support questions:** every transactional email has a timeline and a copy of what was sent. The data and the Resend button stay for 30 days.
+- **Workflows without an automation tier:** branches, waits and up to 50 steps per workflow are on every plan. Triggers include forms, clicked links, Stripe payments, Shopify orders and events from your app.
+- **Shared views:** the team can look at the same campaign as a table, board, timeline or calendar, and save a view for everyone.
+- **Protection for your sender name:** sending pauses by itself if hard bounces reach 4% or spam complaints reach 0.2%. That limits the damage when someone uploads an old list.
+
+#### What you can bring from Brevo
+
+Export your contacts as a CSV file and import it. Claritia accepts up to 1,000,000 rows, cleans the addresses and removes duplicates. Import the people who opted out as a separate Unsubscribed file, and Claritia blocks those addresses.
+
+Brevo's automations, email templates, chat history and deals have to be rebuilt or left behind. If your website sends receipts through Brevo, a developer needs to change that code to call Claritia's API. Run both accounts while that happens, because a new domain starts at 500 campaign emails a day and doubles weekly.
+
+#### Who benefits most
+
+- **Marketing leads** see who's late and what's ready without asking in a meeting.
+- **Product and support colleagues** can fix a screenshot or a job title in the email directly.
+- **Developers** hand the wording of receipts and sign-in emails to marketing and keep one API call in the code.
 
 #### Claritia pros and cons
 
-If the people who write your newsletter also run your LinkedIn page and put up your webinar pages, Claritia brings that work into one place. That's when $74 a month makes sense for a list like the one in the table.
+If the people who write your newsletter also run your LinkedIn page and put up your webinar forms, $74 a month buys one shared place for all of it, at the sending level in the table.
 
-If you only send a newsletter, EmailOctopus is about half the price and has unlimited users too.
+If you only send a newsletter, EmailOctopus is about half the price and has unlimited users too. If texts or WhatsApp matter, Zoho Campaigns includes the builder for both.
 
 **Where Claritia shines:**
-- **Nobody has to share a login**: All paid plans include unlimited teammates, so four people cost the same as one.
-- **A large list is free to keep**: As with Brevo, an old contact costs nothing until you email them.
-- **The whole launch is planned at once**: The announcement, the posts and the sign-up page come from the same goal, so the date and the offer match everywhere.
+- **The fourth person is free**: So is the tenth, and there's no $499 step between you and them.
+- **A large, quiet list stays cheap**: This is the part of Brevo most people want to keep.
+- **Campaign and receipt share a design**: A rebrand is done once, and your transactional emails don't fall behind.
 
 **What could be improved:**
-- **A higher starting price**: Growth is $59 a month, more than twice what Brevo Starter and Standard cost added together.
-- **No chat or CRM**: If your team answers website visitors in Brevo or tracks deals there, you'd need something else for that.
-- **One person on Free**: You can't use the Free plan to try working as a team, so do that during the Pro trial.
+- **A higher starting price**: Growth at $59 a month is more than twice what Brevo Starter and Standard cost added together.
+- **No chat, CRM or built-in texts**: A team that answers visitors or tracks deals in Brevo needs other software for that.
+- **No click data on transactional email**: You can see that a receipt arrived, and nothing after that.
+- **Only one person on Free**: Working as a team has to be tried during the Pro trial.
 
 #### Claritia pricing
 
-All the [plans](/pricing) are priced by monthly emails:
+These are monthly prices, and paying yearly lowers the three paid [plans](/pricing) to $47, $159 and $399:
 
-- **Free**: $0 for 500 emails and one user.
-- **Growth**: $59/month for 10,000 emails. With one extra pack of 10,000 for $15, it covers the 15,000 emails in this example.
-- **Pro**: $199/month for 50,000 emails, with extra packs at $10.
-- **Scale**: $499/month for 200,000 emails, with extra packs at $7.
-
-Paying yearly brings those down to $47, $159 and $399.
+- **Free**: $0 for one person, with 500 marketing and 100 transactional emails.
+- **Growth**: $59 for 10,000 marketing and 10,000 transactional emails. One extra pack at $15 covers the 15,000 in this example.
+- **Pro**: $199 for 50,000 of each, with extra packs at $10.
+- **Scale**: $499 for 200,000 marketing and 250,000 transactional emails.
 
 ### 2. Zoho Campaigns
 

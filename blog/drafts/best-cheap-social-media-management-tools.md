@@ -43,47 +43,72 @@ The two price columns are for four accounts: Facebook, Instagram, LinkedIn and X
 
 Zoho Social and Social Champ show why both columns matter. Zoho is $5 cheaper for one person, and $36 more expensive once you need approvals.
 
-We read the prices on each company's own page on December 22, 2026, then checked Social Champ again on December 26 and Claritia on December 29.
+We read the prices on each company's own page on December 22, 2026, then checked Social Champ again on December 26 and Claritia on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small businesses that pay for a social tool, an email tool and a form tool
-- **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month; 14-day free trial
-- **What stands out:** posts, emails and forms come out of one plan and one bill
+- **Best for:** small software companies that also pay for an email tool and a form tool
+- **Pricing:** Free plan with 1 social account; Growth $59/month with 5; 14-day trial of Pro, no card
+- **What stands out:** posts, email campaigns and forms are on one bill, with no charge per person or per contact
 
-[Claritia](/) is an AI marketing platform that covers social posts, email campaigns, and forms with landing pages. It has the highest starting price for a paid plan on this list, so if you only want to schedule posts, every other tool here is cheaper.
+[Claritia](/) is an AI marketing platform with a social media scheduler, email campaigns, automated workflows and forms. It has the highest starting price on this list, so it's a poor deal for scheduling alone. It becomes a cheap option when it replaces two or three subscriptions. It posts to LinkedIn, Instagram, X and Facebook only, which settles the question if you need TikTok or YouTube.
 
-The reason to look at it is that many small businesses don't only post. Say you make a time-tracking app and its mobile version comes out in October. You'd probably want a few weeks of posts, an email to current customers, and a form for people who want early access. In Claritia you type that goal, and it drafts all three on one calendar in the style of your website. You edit what isn't right.
+![One launch note in Claritia turned into separate posts for LinkedIn, Instagram, X and Facebook, each with its own time](/assets/blog/ui/ui-social-posts.webp)
 
-When the sign-ups arrive, you can see whether they came from an email or from a post. If you use three separate tools for this, you usually have to piece that together yourself. [Comments](/platform/social) from all your connected networks also arrive in one inbox, though private messages don't.
+#### How social posting works in Claritia
 
-It posts to LinkedIn, Instagram, X and Facebook. Zoho Social and Buffer cover far more networks than that for less money.
+1. **Import your brand.** You enter your website address. Claritia reads the home page and one more page, then saves your logo, colors, fonts, photos and a summary of how you write. This uses no AI credits.
+2. **Write one post for several accounts.** You type the text once and choose the accounts. Each one can then have its own version. A counter shows the strictest character limit among them. Tia, the AI agent, can write the first draft.
+3. **Pick a time.** The options are the next available slot, a time you set, or "Best times". Claritia points out problems at this stage, such as an Instagram post with no picture.
+4. **Check it on the calendar.** You can look at a month, a week or a list, and drag a post to another day. Undo puts it back.
+5. **Answer the comments.** [Comments from the connected accounts](/platform/social) go into one inbox, split into Needs reply and Done.
+
+#### Key features
+
+- **Fill with Tia:** it drafts posts for next week's empty slots. A founder who posts between other jobs edits a set of drafts and doesn't start from a blank calendar.
+- **Approvals at no extra cost:** "Approve posts" shows the waiting drafts one at a time, and any teammate can approve them. Buffer and Zoho Social put approvals on a higher plan.
+- **Failed posts with a reason:** a post that didn't publish goes to its own list, with the cause and a Try again button. Without this, a small team often finds out days later.
+- **Email campaigns included:** there are 112 email templates and an editor with phone and dark mode previews. Growth covers 10,000 campaign and workflow emails a month, and you can store any number of contacts.
+- **Forms included:** you can build a demo request or beta sign-up form from a description or from one of over 1,000 templates. Growth takes 2,500 answers a month and removes the Claritia badge.
+- **Sign-ups from social:** the analytics page shows this number beside reach, engagements and engagement rate, for 7, 30 or 90 days. It tells you which posts brought people in, so you can spend your limited time on those.
+
+![Social results in Claritia: reach, engagements, posts and sign-ups from social, with the top posts ranked by engagements](/assets/blog/ui/ui-social-analytics.webp)
+
+#### Who benefits most
+
+- **Founders who do their own marketing** write the product update once and get the post, the email and the form from the same place.
+- **A marketer with part-time help** can give a colleague a login and check their drafts without moving to a dearer plan.
+- **Companies with a growing list** keep the same price when contacts go from 2,500 to 10,000. Only the number of emails sent counts.
 
 #### Claritia pros and cons
 
-Claritia is worth the price if it lets you cancel an email or form subscription, or if several people need to log in. Teammates don't cost extra on paid plans, so the bill is the same for one person or six.
+The $59 makes sense if it lets you cancel an email or form subscription, or if several people need to log in. One person or six, the bill is the same.
 
 If social media is all you need help with, it's more than you should pay. Zoho Social does that job for $15 if you work alone, and Social Champ does it for $29 if there are two of you.
 
 **Where Claritia shines:**
-- **One bill for three jobs**: Email, forms and social posts are all included on every plan. Further down, we add up what the same mix costs with separate tools.
-- **No charge for extra people or contacts**: On a paid plan you can invite everyone who helps, and a growing email list doesn't raise the price by itself.
+- **Extra people are free**: Every paid plan has unlimited teammates. On Zoho Social, approvals and three seats cost $65.
+- **Three tools for one price**: Posts, emails and forms come with every plan, including Free. Further down, we add up what the same mix costs with separate tools.
+- **You can see what a post led to**: Clicks that end in a form answer are counted for the post, without a separate analytics product.
 
 **What could be improved:**
-- **It's expensive for posting alone**: The jump from the Free plan to $59 is big if all you wanted was a second social account.
-- **Only four networks**: TikTok, YouTube, Pinterest, Threads and Google Business Profile aren't covered.
-- **There's no mobile app**: You'll do your planning in a browser.
+- **The first paid step is big**: Free has one social account. A second one means $59, when Buffer has three for nothing.
+- **Only four networks**: TikTok, YouTube, Pinterest, Threads and Google Business Profile aren't covered. Buffer and Zoho Social reach far more.
+- **No video and no recycling**: The post editor takes pictures up to 5 MB and can't upload video, repeat old posts or import a spreadsheet of them. Publer does the last two.
+- **No phone app**: Planning and replies happen in a browser. Meta Business Suite has a free app for Facebook and Instagram.
 
 #### Claritia pricing
 
-You can see everything included on the [pricing page](/pricing). In short:
+The [plans](/pricing) differ by volume, and a sixth social account is what pushes a small company from Growth to Pro:
 
-- **Free**: $0, with 1 social account, 500 emails a month and 1 person.
-- **Growth**: $59/month, or $47 if you pay yearly. You get 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 paid yearly, with 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 paid yearly, with 50 social accounts and 200,000 emails.
+- **Free**: $0 for 1 person, 1 social account, 500 emails, 100 form answers and 100 AI credits a month.
+- **Growth**: $59/month, or $47 billed yearly. 5 social accounts, 10,000 emails and 2,000 credits.
+- **Pro**: $199/month, or $159 billed yearly. 15 social accounts, 50,000 emails and 7,500 credits.
+- **Scale**: $499/month, or $399 billed yearly. 50 social accounts, 200,000 emails and 20,000 credits.
+
+Another 10,000 emails cost $15 on Growth, up to three times a month. Most chat requests to Tia use one credit per step on the default AI model.
 
 ### 2. Meta Business Suite
 

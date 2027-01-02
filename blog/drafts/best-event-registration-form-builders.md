@@ -50,7 +50,7 @@ The card fees use [Stripe's US rate](https://stripe.com/pricing) of 2.9% plus 30
 
 If your event is free, the cost is $0 in all seven, as long as you stay within each tool's free limits.
 
-We read these fees on December 28, 2026, and Claritia's prices on December 29.
+We read these fees on December 28, 2026, and Claritia's prices on January 2, 2027.
 
 ## The 7 best event registration form builders in 2027
 
@@ -70,42 +70,66 @@ Card fees come on top, except with Humanitix, which includes them, and Eventbrit
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that run several events a year and have to fill the seats
-- **Pricing:** free for up to 100 sign-ups a month; card payments from $59/month
-- **What stands out:** the invitation, reminders and posts are created along with the form
+- **Best for:** software companies that run webinars, workshops and user events through the year
+- **Pricing:** Free for up to 100 sign-ups a month; card payments from $59/month with no percentage taken
+- **What stands out:** registration, payment, confirmation, reminders and invitations run from one account
 
-[Claritia](/platform/forms) is an AI marketing platform. You type something like "API workshop, Thursday October 14, 80 places, $45 with lunch, beginners welcome," and it drafts a registration form with a page around it, an invitation email, a reminder for the week before, and posts for LinkedIn and X. You edit the drafts in the same place.
+[Claritia](/platform/forms) is an AI marketing platform with a form builder. For an event, the form collects names, answers and one-time payments, and a workflow sends the emails before and after the date. It doesn't issue tickets with a code, and it has no check-in app for the door. Above a couple of hundred guests, that usually rules it out.
 
-The form can change with the answers. It might ask about lunch, then ask for details only if someone mentions an allergy. People can pay in the same form through Stripe, PayPal or Square, and Claritia doesn't take a percentage of the ticket price.
+![A workshop sign-up form with 40 seats being built in Claritia from a short description](/assets/blog/ui/ui-forms-build.webp)
 
-The emails are the main reason to consider it. An event usually fills up because of the invitation, the second invitation, and the message that says there are only a few places left. If you hold four or five events a year, writing all that takes longer than making the form.
+#### How event registration works in Claritia
 
-It isn't a ticketing system, though. Guests don't get a ticket with a code, and there's no app for checking them in at the door.
+1. **Describe the event.** You type "API workshop, Thursday October 14, 80 places, $45 with lunch, beginners welcome." Tia, the AI agent, builds the form in your brand, or you can start from a template.
+2. **Set the limits.** Enter a closing date and a maximum of 80 submissions. The form stops taking registrations at whichever comes first.
+3. **Take the money.** Connect your own Stripe, PayPal or Square account. The price can be fixed or calculated from the answers, such as two seats plus a recorded session.
+4. **Confirm and remind.** The form's workflow sends a confirmation, then waits until a set number of days before the event and sends the reminder. Your team gets an email for each new registration.
+5. **Follow up.** Afterward, the same contacts can get the slides, a feedback form and the next date.
+
+#### Key features for events
+
+- **Questions that depend on answers:** ask about lunch, and ask for allergy details only when someone needs them. There are 77 field types, including file uploads, choices, a signature for a waiver and a repeating group for several guests.
+- **A confirmation page with a next step:** after paying, people see a message with a button, a booking calendar such as Calendly, or a redirect to your own page.
+- **Several ways to share:** a link, a QR code for a slide or a poster, an embed for your website, a popup, or the first question inside the invitation email itself.
+- **A ready webinar sequence:** Webinar sign-up to meeting contains five emails over 12 days. You replace the details and adjust the delays, and can add a branch for people who didn't click.
+- **Source of each registration:** UTM tags are saved with every form. A campaign's results show if the seats were filled by the LinkedIn post, the first invitation or the last one.
+- **Event campaigns to reuse:** save the event's plan, with its pieces, documents and tasks, as a template. For the next workshop, enter a new start date and every planned date moves with it. The pieces come back as ideas, so their texts are drafted again.
+- **Lists for the day:** search the answers or pick a date range, then export a CSV or a PDF to check people in.
+
+![A week of event emails, social posts and a sign-up form on Claritia's campaign calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+#### Who benefits most
+
+- **Product marketers** who repeat a webinar every month can reuse the campaign's plan and tasks with a new date.
+- **Founders holding paid workshops** keep the ticket price minus card fees, and the money goes to their own payment account.
+- **Customer success teams** can ask about skill level or current plan at registration and prepare the session around it.
+- **Whoever fills the seats** can write the second and third invitation in the same place, and send it only to people who haven't clicked.
 
 #### Claritia pros and cons
 
-Claritia works well when events are part of how your business finds customers. You keep everyone who came as a contact, so you can write to them about the next one.
+Claritia fits companies where events are a regular way to find customers, because every guest stays a contact for the next invitation.
 
-If this is your only event of the year, a monthly plan is more than you need, and Tally or Ticket Tailor will be simpler. For a big conference or a large public event, choose one of the ticketing tools.
+For one small paid event a year, Tally costs less and does enough. Ticket Tailor is the better value for proper tickets, and Eventbrite is the one to pay when you need people who've never heard of you. If guests bring partners and need table seats, take RSVPify.
 
 **Where Claritia shines:**
-- **Promotion is included**: The form, invitations, reminders and social posts all have the same dates and details, because they come from the same description.
-- **No cut of your sales**: On Growth, you pay $59 whether you sell 80 tickets or 800. You only add your payment provider's card fees.
-- **You can stay in touch afterwards**: A thank-you email with a link to the next date can go out by itself.
+- **A flat price for paid events**: Growth costs $59 whether you sell 80 tickets or 800. You only add the card fees of Stripe, PayPal or Square.
+- **Reminders follow the event date**: You set "two days before" once, and the workflow works out the send date for everyone who has registered.
+- **Promotion uses the same details**: The invitation, the posts and the form are drafted from one brief, which lowers the risk of two different start times.
 
 **What could be improved:**
-- **No scannable tickets**: You'd check people in from a list, which gets slow with a big crowd.
-- **Payments need a paid plan**: The Free plan can't charge a card. You can sell tickets during the 14-day trial, but a paid event after that costs you at least a month of Growth.
-- **It won't bring in strangers**: There's no public list of events for people to browse.
+- **No tickets or door scanning**: You check names on a list. Humanitix and RSVPify both have code check-in.
+- **Free can't charge**: Payments work in the 14-day trial and from Growth on, so one paid event costs at least a month.
+- **No recurring payments**: A form takes one-time payments in five currencies, so a yearly membership needs another tool.
+- **No audience of its own**: Claritia has no public event listing. You bring the guests through email, social posts and your website.
 
 #### Claritia pricing
 
-What matters for events is how many sign-ups and emails each [plan](/pricing) allows in a month:
+Two numbers matter for events, the sign-ups and the emails that each [plan](/pricing) includes in a month:
 
 - **Free**: $0, for 100 sign-ups and 500 emails, without payments.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 sign-ups, 10,000 emails and card payments.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 sign-ups and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. Unlimited sign-ups and 200,000 emails.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 sign-ups, 10,000 emails, payments and signatures.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 sign-ups, 50,000 emails, and reminders from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited sign-ups, 200,000 emails and forms on your own domain.
 
 ### 2. Eventbrite
 

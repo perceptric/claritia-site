@@ -51,7 +51,7 @@ The costs below are for one person handling 480 leads a year, or about 40 a mont
 | [HighLevel](#6-highlevel) Starter | Teams that sell by text | A conversation | $1,164 and usage | $2.43 and usage |
 | [Follow Up Boss](#7-follow-up-boss) Grow | Real estate agents | Your steps | $828 | $1.73 |
 
-Prices come from the companies' own pages. Claritia's was read on December 29, 2026, and the rest on December 22.
+Prices come from the companies' own pages. Claritia's was checked on January 2, 2027, and the rest were read on December 22, 2026.
 
 Apart from HubSpot, none of them costs more than about $2.50 a lead before usage fees. If one extra sale is worth hundreds or thousands to you, pick the tool that matches how your customers behave and don't worry too much about the last column.
 
@@ -59,42 +59,65 @@ Apart from HubSpot, none of them costs more than about $2.50 a lead before usage
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that can sort their leads with one good question
-- **Pricing:** Free for up to 100 form answers a month; Growth $59/month
-- **What stands out:** each answer on a form can start its own series of emails
+- **Best for:** small B2B teams that can sort leads with one or two form questions
+- **Pricing:** Free for up to 100 form submissions a month; Growth $59/month for 2,500
+- **What stands out:** the form answer decides which emails a lead gets, and for how many months
 
-[Claritia](/solutions/lead-follow-up) is an AI marketing platform for email, forms and social posts. For lead nurturing, the useful part is that a form and the emails that follow it are created together, and the answers decide who gets what.
+[Claritia](/solutions/lead-follow-up) is an AI marketing platform for forms, email and social posts. For lead nurturing, it connects the question you ask at the start with the emails that follow. A lead who wants to begin this quarter and one who's planning for next year go down separate paths. It doesn't score leads and it has no sales pipeline, so the path depends on what people say and click.
 
-Take a company that sells HR software as an example. Its quote form could ask, "When would you like to be up and running?" Someone who answers "in the next three months" gets an email with free times for a demo. Someone who answers "next year" gets a few emails about budgets and planning, spread over several months. You describe this in a sentence or two, and Claritia drafts the form and both sets of emails. You read them and change what you like.
+![A report download form in Claritia, next to a chat that says new leads go to HubSpot and Slack](/assets/blog/ui/ui-app-forms.webp)
 
-It relies on people telling you what they want. It doesn't score leads, track which pages they visit, or show a sales pipeline. If someone's plans change and they don't mention it, Claritia won't notice, while a tool like Zoho Campaigns might.
+#### How lead nurturing works in Claritia
 
-There's one detail to check before you choose a plan. On Growth you can change the words and timing of the follow-up emails, but they only come from your own domain on Pro.
+1. **Build the form.** You describe it to Tia, the AI agent, or start from one of over 1,000 templates. For HR software, the key question could be "When would you like to be up and running?"
+2. **Open its workflow.** Every new form gets one, with a confirmation to the lead and an email to your team already in place.
+3. **Branch on the answer.** An if/else step takes up to ten conditions. "In the next three months" leads to demo times, and "next year" leads to emails about budgets and planning.
+4. **Write each path.** You place the delays and email steps, and Tia drafts the text of each one in your brand's tone. Then you edit the wording and check every price.
+5. **Notice the reply.** A Slack or Teams step tells your team when a quiet lead clicks the demo link or fills in a second form.
+
+#### Key features for lead nurturing
+
+- **Delays that match long decisions:** one delay can last up to 365 days, and a workflow has room for 50 steps. An eight-month series can stay in a single workflow.
+- **Waiting for interest:** the Wait for event step holds a lead for up to 90 days until they click an email or submit a form. Leads who act can move to shorter intervals, and the rest stay on the slow path.
+- **Test with a real contact:** you see which path a person would take before anything is published. That's the quickest way to find a branch that sends demo times to someone who is only comparing.
+- **A limit on total email:** nobody gets more than three marketing emails in seven days by default, even when a newsletter and a nurture series overlap.
+- **Engagement groups:** contacts are rated from Not active to Very active. A segment of old leads who have clicked in the past 30 days gives sales a short list to call.
+- **Lead details for the CRM:** from Growth, answers can go to HubSpot, Pipedrive, Attio, Close, Freshsales or Zoho CRM. The data goes one way, so a closed deal there doesn't stop the emails here.
+
+![A group of people in Claritia who haven't clicked an email in 90 days, built from one sentence](/assets/blog/ui/ui-email-segment.webp)
+
+#### Who benefits most
+
+- **Founders who sell** stop keeping track of "ask me again in spring" in their own heads, because the delay does it.
+- **A marketer working with two salespeople** can send hot leads to Slack and keep the rest warm by email.
+- **Salespeople** see what a lead answered before the first call, in the CRM they already have.
+- **Teams with long lists of old inquiries** can write to them again without paying for each contact.
 
 #### Claritia pros and cons
 
-It suits businesses whose customers can answer a simple question about timing, budget or company size, and where nobody has time to write three separate series of emails.
+Claritia suits companies whose buyers will answer a direct question about timing, budget or team size, and where nobody has had time to write the later emails.
 
-If you want to know who keeps coming back to your pricing page, you'll need scoring, so Zoho Campaigns or HubSpot would be a better choice.
+If interest shows in page visits and repeated opens, you want points. Zoho Campaigns has scoring for $12 a month, and HubSpot adds it to a full sales record. Teams that sell by text and phone should look at HighLevel.
 
 **Where Claritia shines:**
-- **People sort themselves**: You don't have to guess from clicks, since the lead has told you when they plan to buy.
-- **The writing is done for you**: You get a first draft of the form and all the emails, where most tools here start you with an empty automation.
-- **You don't pay for old leads**: There's no limit on contacts, so someone who inquired two years ago can stay on your list.
+- **The sorting is transparent**: You can read why someone is on a path, since it's their own answer. A score needs weeks of adjusting first.
+- **Form and emails are in one place**: There's no connection to maintain between the quote form and the series behind it.
+- **Old leads cost nothing to keep**: An inquiry from two years ago can stay on file until there's news worth sending.
 
 **What could be improved:**
-- **It can't score leads**: Every "next year" answer looks the same, even if one of them opens each email within a minute.
-- **There's no CRM**: You'd keep quotes, calls and deals in another system.
-- **The Free plan limits follow-ups**: You can't change their words or timing until you're on a paid plan.
+- **No lead scoring**: Two leads who both said "next year" are treated alike until one of them clicks.
+- **Workflows can't change a record**: No step adds a tag, updates a field or creates a CRM task partway through a series.
+- **Nothing reacts to website visits**: A lead who returns to your pricing page three times won't start an email or an alert.
+- **Form follow-ups come from your own domain on Pro only**: Growth sends them from another address.
 
 #### Claritia pricing
 
-For lead nurturing, look at the form submissions as well as the emails in each [plan](/pricing):
+Each lead uses one form submission and then one email per step, on every [plan](/pricing):
 
-- **Free**: 500 emails and 100 form submissions a month, for one person.
-- **Growth**: $59/month, or $47 with yearly billing. 10,000 emails and 2,500 submissions.
+- **Free**: 500 emails and 100 form submissions a month, for one person. 40 leads with five emails each would use 200.
+- **Growth**: $59/month, or $47 with yearly billing. 10,000 emails, 2,500 submissions and the one-way CRM connections.
 - **Pro**: $199/month, or $159 with yearly billing. 50,000 emails, 10,000 submissions, and follow-ups from your domain.
-- **Scale**: $499/month, or $399 with yearly billing. 200,000 emails and unlimited submissions.
+- **Scale**: $499/month, or $399 with yearly billing. 200,000 emails, unlimited submissions and a two-way Salesforce sync.
 
 ### 2. ActiveCampaign
 

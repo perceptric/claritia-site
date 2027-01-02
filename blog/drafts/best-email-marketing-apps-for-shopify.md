@@ -43,45 +43,69 @@ The prices here are for a store with 2,000 subscribers that sends one newsletter
 | [Mailchimp](#7-mailchimp) | Stores with years of contacts in it already | Everyone stored | $45 to $60 |
 | [Drip](#8-drip) | Building detailed automations yourself | Active people | $39 |
 
-Prices and ratings come from the App Store and each company's own pages, read between December 22 and 28, 2026.
+Prices and ratings come from the App Store and each company's own pages, read between December 22 and 28, 2026. Claritia's are from January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** owners who write the newsletter and run the store's Instagram too
-- **Pricing:** Free for 500 emails a month; Growth $59/month for 10,000 emails; 14-day trial of Pro
-- **What stands out:** a new product becomes an email, social posts and a form in one go
+- **Best for:** small Shopify teams that write the newsletter and run the store's social accounts too
+- **Pricing:** Free for 500 emails a month; Growth $59/month for 10,000; 14-day trial of Pro without a card
+- **What stands out:** a product launch is drafted as emails, social posts and a form, with workflows that start from Shopify events
 
-[Claritia](/integrations/shopify) is an AI marketing platform that connects to your Shopify store. It has its own website and login, so you won't be working inside the Shopify admin.
+[Claritia](/integrations/shopify) is an AI marketing platform that connects to Shopify. Three limits matter before anything else: it can't pull products into an email, it doesn't store order history, and it doesn't report revenue per email. It's a tool for launches, newsletters, social posts and a few automatic emails. Stores that target by past purchases should go straight to Klaviyo or Omnisend.
 
-Say your store sells smart lights and a new desk lamp has just arrived. You type "our new smart desk lamp is here, it works without a hub, $48," and Claritia drafts the newsletter, an Instagram post, a Facebook post and a sign-up form for a live setup demo. You edit the drafts, and they go out on the dates in your calendar.
+![An email announcing a new feature in Claritia's editor, next to the chat that wrote it](/assets/blog/ui/ui-email-write.webp)
 
-Your store can also start automatic emails. A new customer can get a welcome, an order can be followed by setup tips five days later, and a checkout left unfinished for an hour can bring a reminder and then a second one.
+#### How Claritia works with a Shopify store
 
-It can't tell that someone has looked at the same lamp three times without buying. Klaviyo and Omnisend both can, so if those browsing emails are what you're after, choose between those two.
+1. **Connect the store.** Your existing customers are copied in once, and each new customer is added from then on. This works on every plan, Free included.
+2. **Import the brand.** Claritia reads your storefront's home page and one more page, and saves the logo, colors, fonts, button style and tone. Emails and forms start from those.
+3. **Turn on the automatic emails.** A workflow can start from a new Shopify customer, a Shopify order, or a checkout that has gone an hour without an order. You add the emails and the waiting time between them.
+4. **Describe the next launch.** For "our smart desk lamp is here, it works without a hub, $48," Tia, the AI agent, drafts a newsletter, posts for your connected accounts and a form. You add the product photo, price and link yourself.
+
+#### Key features for a store
+
+- **Three Shopify triggers:** each can have up to ten "only if" conditions, and people can enter once or again after 1 to 365 days. You decide if a repeat buyer gets the same setup tips twice.
+- **Steps after the trigger:** delays of up to 365 days, if/else branches, an A/B split, and texts or WhatsApp through your own Twilio account. An order can lead to setup tips on day five and a request for feedback on day 20.
+- **Email editor:** 16 content blocks, including a countdown for a sale, and 29 ready-made sections. You can preview the result as Gmail, Apple Mail, Outlook or Yahoo shows it, in dark mode too.
+- **Tests on sale emails:** compare up to four subject lines or whole emails on 10% to 50% of the list. The version with more clicks or opens then goes to everyone else without another step.
+- **Brakes on volume:** by default, nobody gets more than three marketing emails in seven days, and none arrive between 21:00 and 8:00. Both settings can be changed, and they help when a launch and a welcome series overlap.
+- **Social posts next to the emails:** Instagram, Facebook, LinkedIn and X, each with its own version of the text. A warning appears if an Instagram post has no picture.
+- **Sign-up forms in the theme:** a form can be pasted into a page or open as a popup on exit intent, or after 10 or 30 seconds. It can't be aimed at certain products or pages.
+
+![Posts for LinkedIn, Instagram, Facebook and X that Claritia wrote from one line about a launch](/assets/blog/ui/ui-social-posts.webp)
+
+#### Who benefits most
+
+- **Owners who do their own social media** write one description and edit the drafts, where they'd otherwise start each channel from zero.
+- **Stores with few, important launches** get the teaser, the launch email and the last reminder onto one calendar.
+- **Stores with many one-time buyers** can keep all of them on file, since the number of customers doesn't change the price.
+- **A small team with a part-time helper** can share the account, because every paid plan has unlimited logins.
 
 #### Claritia pros and cons
 
-If you're the one doing the email, the posts and everything else, Claritia saves you from running two or three separate apps. The welcome, order and cart emails are covered as well.
+Claritia makes sense when the email app, the social scheduler and the form tool would be three separate bills, and when your sales come mostly from announcements.
 
-If you're happy with your social media and only want store emails, you'd be paying for things you won't use. Shopify Messaging does the basics for free, and Omnisend does more with shopping behavior for $30.
+It's the wrong choice if email revenue is the number you manage by. Klaviyo and Omnisend react to product views and past orders. If you only need a newsletter and a checkout reminder, Shopify Messaging does both for free, and Seguno lets you place products without leaving the admin.
 
 **Where Claritia shines:**
-- **Email and social come from one idea**: You describe the product once, and the posts and the newsletter say the same thing.
-- **Customer numbers don't affect the price**: Having 2,000 or 20,000 customers in the file costs the same. You're charged for the emails that go out.
+- **One description, several channels**: The newsletter and the posts are written from the same facts, so the price and the date match.
+- **The bill follows emails sent**: A file of 20,000 past customers costs the same as one of 2,000 if you send the same number of emails.
+- **A form can lead into a workflow**: A waitlist for a restock saves each person, sends a confirmation, and can wait for their click before the next email.
 
 **What could be improved:**
-- **No emails about browsing**: Automations start from a customer, an order or a checkout, and product views aren't on that list.
-- **It lives outside Shopify**: You'll have one more tab open. Seguno and Shopify Messaging keep you in the admin.
-- **It's expensive for a short list**: A store with a few hundred subscribers can do its newsletter for nothing elsewhere.
+- **Products are added by hand**: You paste the photo, name, price and link into the email. Shopify Messaging fills them in for you.
+- **No purchase-based groups**: You can segment by tag, source, country, engagement or joining date. "Bought a lamp but no bulbs" isn't possible.
+- **No sales in the reports**: You see delivered, opened, clicked and unsubscribed. To know what an email sold, tag its links and check your store's own reports.
+- **It's a separate website**: There's another login, and Claritia sends its own invoice.
 
 #### Claritia pricing
 
-The Shopify connection works on every [plan](/pricing), including Free:
+The Shopify connection is part of every [plan](/pricing), and customers aren't counted on any of them:
 
-- **Free**: $0, with 500 emails a month and 1 social account.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 5 social accounts.
+- **Free**: $0, with 500 emails a month, 1 social account and 1 login.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 5 social accounts, with 2,500 form submissions. Another 10,000 emails cost $15.
 - **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
 - **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 50 social accounts.
 
@@ -414,7 +438,7 @@ You can. Some stores send newsletters from Shopify and use another app for popup
 
 ### How do I connect Claritia to Shopify?
 
-You connect it from the integrations page inside Claritia, and it takes a few minutes. It works on every plan and during the trial. To show a Claritia form in your store, paste its code into a Custom Liquid section of your theme.
+You connect it from Apps inside Claritia. Existing customers are copied in once, and new ones are added after that. It works on every plan and during the trial. To show a Claritia form in your store, paste its code into a Custom Liquid section of your theme.
 
 ### What happens to my subscribers if I change apps?
 

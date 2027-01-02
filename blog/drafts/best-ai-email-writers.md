@@ -47,7 +47,7 @@ Claritia and Brew take an email all the way to the inbox. The other six help wit
 | [Jasper](#7-jasper) | Turning one announcement into several formats | Not mentioned | $69 |
 | [Grammarly](#8-grammarly) | Polishing emails you write yourself | Not mentioned | Free plan; Pro price unclear |
 
-Prices are the cheapest paid plan, billed monthly. We read them on each company's site between December 22 and 29, 2026. ChatGPT is the exception: we couldn't open its pricing page, so those figures come from search results that quote it.
+Prices are the cheapest paid plan, billed monthly. We read them on each company's site between December 22 and 29, 2026, and Claritia's on January 2, 2027. ChatGPT is the exception: we couldn't open its pricing page, so those figures come from search results that quote it.
 
 ### 1. Claritia
 
@@ -57,37 +57,61 @@ Prices are the cheapest paid plan, billed monthly. We read them on each company'
 - **Pricing:** Free for one person; paid plans at $59, $199 and $499/month; 14-day trial
 - **What stands out:** the same tool writes, designs and sends
 
-[Claritia](/) is an AI marketing platform, and email is one of the main things it does. You describe the email you need, and it comes back [fully designed](/platform/email) with a subject line, preview text, your logo and your colors. It gets all of that from your website, along with the tone you write in. To change something, you either click on it or ask for the change in plain words.
+[Claritia](/) is an AI marketing platform, and its AI agent, Tia, writes the emails. What comes back from a request is a [finished email](/platform/email): subject line, preview text, body, buttons, colors and logo. It sits in an editor next to your contact list, so the remaining three steps in this guide (design, approve, send) happen without copying anything. It's the wrong purchase if you only need help with a paragraph now and then, because you'd be paying for a whole marketing platform.
 
-The email then stays in one place while your team works on it. People can leave comments on it, so you don't end up with three copies called "final". It goes out to the group you picked at the time you picked. You can describe that group in a sentence too, such as "customers who haven't opened an email since March".
+#### How Claritia writes an email
 
-If your team already works in ChatGPT or Claude, you can [connect Claritia](/platform/mcp) to either one and ask for emails from there. That gives you the chat you're used to, and the finished email lands where it can be checked and sent.
+1. **It learns your voice from your website.** The import reads your home page and one more page and saves a summary of how you write, along with colors, fonts and photos. In the brand book you can add a tagline, words to use and words to avoid.
+2. **You confirm the facts.** Claritia suggests your offer, audience, problem and proof, and quotes the line on your site behind each one. Tia treats only the ones you've confirmed as facts.
+3. **You make the request.** You type or dictate what the email is about and who it's for. You can attach a text file with your notes.
+4. **You change what's off.** Ask for "a shorter opening," or click the sentence and type. Comments from colleagues are pinned to the part they're about.
+5. **You choose who gets it and when.** The audience can be a list, or a description such as "customers who haven't opened an email since March," which Claritia turns into an editable rule.
 
-The main reason to skip it is price. You're paying for a whole marketing platform, and if you only want help with a paragraph now and then, most of it will go unused.
+![A request for a short, warm launch email in Claritia, with the designed result and a list of what it used from the brand](/assets/blog/ui/ui-email-write.webp)
+
+#### Key features
+
+- **Skills for common jobs:** Tia has 15 ready instructions, including Write an email, Pre-send check, Proofread, Verify claims and Improve open rates. Verify claims matters most for AI text, where a sentence can sound sure and still be wrong.
+- **Shared memory:** the team can save up to 60 notes, such as a goal or a lesson from the last launch. All chats use them, so each person doesn't have to explain the company again.
+- **A choice of model:** chats run on Claude Haiku 5.5 by default, at one credit a step. You can switch to Sonnet 5.5 for two credits or Opus 5.5 for four when a draft needs more care.
+- **Versions you can test:** two or more drafts sit side by side on the canvas, and up to four can be sent to a part of the list. The one that gets more clicks or opens goes to the rest.
+- **Work from ChatGPT or Claude:** you can [connect Claritia](/platform/mcp) to either assistant, and to Cursor. They can write an email in Claritia, send a test, schedule it and read the results. A send to more than 500 people has to be confirmed in the app.
+- **The matching posts:** in a campaign, the same brief becomes drafts for LinkedIn, Instagram, X and Facebook.
+
+![An email about a feature launch requested in Claude and saved as a draft in Claritia, with its subject, button and brand](/assets/blog/ui/ui-mcp-claude.webp)
+
+#### Who benefits most
+
+- **Small marketing teams** keep one copy of each email, with its comments and version history, in place of three files called "final."
+- **Founders who aren't writers or designers** get a layout and a text they can correct.
+- **Product marketers** can ask for an announcement, a reminder and the posts from one description.
+- **People who already work in Claude or ChatGPT** keep their chat and skip the pasting.
 
 #### Claritia pros and cons
 
-Claritia suits a small team that sends marketing email most weeks and loses days between the first draft and the send. It also writes social posts to go with the email, which helps if the same person looks after both.
+Claritia suits a team that sends marketing email most weeks and loses days between the first draft and the send.
 
-If you send one email a month and like the tool you send it with, keep that tool. Use Claude's or Gemini's free plan for the words and save the $59.
+If you send one email a month and like the tool you send it with, keep that tool. Use Claude's or Gemini's free plan for the words and save the $59. Brew is the better choice if you want to export designs to another email platform.
 
 **Where Claritia shines:**
-- **No copying between tools**: The draft is already designed and sitting next to your contact list. You don't have to rebuild it in another editor, which is where a lot of small mistakes creep in.
+- **No copying between tools**: The draft is already designed and has an unsubscribe link, a subject line and a list to go to.
+- **It works from facts you've checked**: This lowers the chance that an invented number reaches a customer, though you should still read each email.
 - **Teammates and contacts don't add to the bill**: Both are unlimited on paid plans, so three people cost the same as one.
 
 **What could be improved:**
-- **It costs more than a writing assistant**: Growth is $59 a month, while Copy.ai gives five people a writing tool for $29. The gap gets smaller once you add a sending tool, but it doesn't disappear.
-- **AI credits are limited**: You get 100 in the trial, or each month on Free. If you like to ask for lots of versions, they'll go quickly.
-- **Free is too small for most teams**: It gives one person 500 emails a month, so a list of 900 people is already too big for it.
+- **It costs more than a writing assistant**: Growth is $59 a month, and Copy.ai gives five people a writing tool for $29.
+- **AI use is metered**: The trial and the Free plan have 100 credits. Asking for many versions on Opus uses them four times as fast as on Haiku.
+- **Tia can't research or read PDFs in the chat**: She doesn't search the web, and she accepts text and CSV files only. Claude handles long documents better.
+- **Only marketing and automated email**: It doesn't draft replies in your inbox. Gemini does that in Gmail.
 
 #### Claritia pricing
 
 [The plans](/pricing) differ mainly in how many emails and AI credits you get each month:
 
-- **Free**: $0 for 500 emails and 100 AI credits.
-- **Growth**: $59, or $47 if you pay yearly. 10,000 emails and 2,000 AI credits.
-- **Pro**: $199, or $159 if you pay yearly. 50,000 emails and 7,500 AI credits.
-- **Scale**: $499, or $399 if you pay yearly. 200,000 emails and 20,000 AI credits.
+- **Free**: $0 for 500 emails and 100 AI credits, for one person.
+- **Growth**: $59, or $47 if you pay yearly. 10,000 emails and 2,000 AI credits. Another 1,000 credits cost $25.
+- **Pro**: $199, or $159 if you pay yearly. 50,000 emails and 7,500 AI credits. Extra credits are $22 per 1,000.
+- **Scale**: $499, or $399 if you pay yearly. 200,000 emails and 20,000 AI credits, with more at $18 per 1,000.
 
 You can try Pro for 14 days without a card, with up to 1,000 emails.
 

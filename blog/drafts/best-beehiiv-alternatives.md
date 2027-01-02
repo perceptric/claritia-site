@@ -52,7 +52,7 @@ beehiiv costs more than most of these at normal speeds, but it also does things 
 | [Substack](#7-substack) | Testing a paid newsletter | No monthly bill at all | 10% of paid subscriptions |
 | [EmailOctopus](#8-emailoctopus) | Small teams with a simple letter | A much lower bill | $10, or a free plan |
 
-All prices come from each company's own website, read on December 22, 2026, or December 29 for Claritia. Starting prices are for the smallest list each tool sells.
+All prices come from each company's own website, read on December 22, 2026, or January 2, 2027 for Claritia. Starting prices are for the smallest list each tool sells.
 
 ## 5 beehiiv Alternatives for Newsletters That Sell Something Else
 
@@ -62,41 +62,65 @@ All prices come from each company's own website, read on December 22, 2026, or D
 
 - **Best for:** companies that want each issue to lead to trials, demo requests or sales
 - **Pricing:** paid plans from $59/month, plus a small Free plan and a 14-day trial of Pro
-- **What stands out:** the newsletter, the social posts and the sign-up form are drafted together from one goal
+- **What stands out:** it follows a reader from the click to the form they fill in, and can write to them afterward
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. The newsletter is one piece of what it makes. You describe what you want to happen, for example "get 40 demo requests for our new cloud scanner by April 15," and it drafts the email, a few posts that say the same thing, and a form for requesting a demo. Everything sits on a shared calendar, where you can edit it.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. It treats a newsletter as one step toward something else, usually a trial or a demo. It has no paid subscriptions, ad network, podcast hosting or reader recommendations. If the newsletter earns its own money, keep it on beehiiv.
 
-The practical difference from beehiiv shows up after you press send. A form submission can start a workflow that replies, waits, and sends something different depending on what the person answered. You can also write to a segment you describe in plain words, such as people who opened the last two issues but haven't filled in the form.
+#### How an issue turns into demo requests in Claritia
 
-Results are shown by campaign, so you see how many sign-ups came from the email and how many from each post. If your newsletter is supposed to bring in work, that tells you more than an open rate does.
+1. **Write the issue.** You give Tia, the AI agent, the points to cover, or start from one of 112 [email templates](/email-templates). The draft uses the colors, fonts and voice saved from your website.
+2. **Attach a form.** Link to it from the issue, or place its first question inside the email so that a reader answers with a click and finishes on the form.
+3. **Test the subject.** Up to four versions go to part of the list, 20% unless you change it. After 1 to 48 hours the version with more clicks or opens goes to everyone else.
+4. **Follow up by behavior.** A workflow can start when someone clicks a link or submits the form. It can then wait, check what they did and send a different email to each group.
+5. **Read the result.** The email report counts forms filled within seven days of a click, and the campaign report counts sign-ups per email and per post.
 
-![Campaign results in Claritia showing how many people each email and post signed up](/assets/blog/ui/ui-campaigns-results.webp)
+![Claritia's campaign results, with 214 sign-ups split between two emails, an Instagram post and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
 
-If you do switch, your readers can come over with their tags and their unsubscribes. This [guide to moving from beehiiv](/blog/move-from-beehiiv-to-claritia) covers the steps, including the parts that don't transfer.
+#### Key features
+
+- **Segments from a sentence:** type "people who clicked the March issue and joined this year" and Tia turns it into rules you can edit. Conditions include tags, fields, engagement, sign-up source, country and what someone did in recent campaigns.
+- **Engagement ratings:** each contact is rated from Not active to Very active without any setup. That makes it simple to rest quiet readers or send them one last email.
+- **Different content in one issue:** a block can be shown only to people with a certain tag or plan. Customers see the release note while prospects see the demo button.
+- **Posts from the same brief:** with accounts connected, Tia drafts the LinkedIn, Instagram, X and Facebook posts that announce the issue's main story.
+- **A limit on how much people hear from you:** by default, one person gets at most three marketing emails in seven days, with quiet hours from 21:00 to 8:00. Both settings can be changed.
+- **Forms with depth:** the demo form can show questions by earlier answers, block free email addresses and pass each answer to HubSpot, Pipedrive, Slack or a Google Sheet.
+
+#### Moving from beehiiv
+
+Claritia has a direct migration under Apps. It brings subscribers, their status and their tags, and people who unsubscribed on beehiiv stay blocked. This [guide to moving from beehiiv](/blog/move-from-beehiiv-to-claritia) goes through the steps.
+
+Automations, templates, paid subscriptions and referral programs don't come across. Your past issues can be exported from beehiiv, but Claritia isn't a place to publish an archive. New sending domains warm up from 500 campaign emails a day in week one, so move a large list over several weeks.
+
+#### Who benefits most
+
+- **Growth leads** can see that an issue produced 12 demo requests, and which link or post they came from.
+- **Sales teams** get each request in the CRM or Slack channel they already use, with the answers attached.
+- **A marketer who also runs LinkedIn** writes the issue and the posts in one sitting.
 
 #### Claritia pros and cons
 
-Claritia suits a company that writes weekly or less and also has to keep up a social account and a form or two. It would replace beehiiv plus whichever tools you use for those, and everyone on the team can log in on a paid plan.
+Claritia suits a company that writes weekly or less and judges the letter by the leads it brings. It can take over from beehiiv, a form builder and a social scheduler, with unlimited logins on paid plans.
 
-If your newsletter earns its own money, stay with beehiiv. Claritia has no ad network, no paid subscriptions, no podcast hosting and no recommendations from other newsletters. It's also a poor choice for daily writers, who would pay far less with MailerLite or Flodesk.
+Daily writers should choose MailerLite or Flodesk, which cost far less at that pace. People who want a public site with every issue on it should choose Ghost.
 
 **Where Claritia shines:**
-- **The offer stays consistent**: The email, the posts and the form come from the same plan, so you don't have to update a date or a price in three places.
-- **You can follow up on interest**: Readers who signed up and readers who ignored you can get different emails, without exporting anything to another tool.
-- **Your list can grow for free**: There's no contact limit on any plan. You pay for what you send, which works well for a large list that hears from you once or twice a month.
+- **You can measure leads, and not only opens**: A form filled in after a click is tied to the email that caused it.
+- **Follow-up needs no second tool**: Readers who clicked and left can hear from you three days later, from the same account.
+- **A bigger list isn't a bigger bill**: Contacts are unlimited, which helps when 8,000 people hear from you once a month.
 
 **What could be improved:**
-- **Frequent sending is expensive**: Writing to 5,000 people every weekday costs $499 a month, more than four times beehiiv Lite.
-- **The Free plan is small**: It covers 500 emails a month, while beehiiv lets you send as much as you like to 2,500 subscribers for nothing.
-- **No publishing tools**: You can't sell subscriptions or ad space, so it won't work as the home of a media business.
+- **Frequent sending is expensive**: Five thousand readers every weekday need the $499 plan, more than four times beehiiv Lite.
+- **Free is tiny next to beehiiv's**: You get 500 emails a month, while beehiiv allows unlimited sends to 2,500 subscribers.
+- **No RSS emails or paid newsletters**: An issue can't be built from your blog's feed, and you can't charge readers.
+- **No shared inbox for replies**: When readers answer the newsletter, those conversations don't appear in Claritia.
 
 #### Claritia pricing
 
-The price depends on emails sent per month, and extra emails can be added before you need a bigger [plan](/pricing):
+Divide your monthly sends by your list size to find the right [plan](/pricing):
 
-- **Free**: $0 for 500 emails a month and one person.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, which covers 2,500 readers once a week. Another 10,000 costs $15, up to three times.
-- **Pro**: $199/month, or $159 billed yearly. 50,000 emails.
+- **Free**: $0. One person, 500 emails and 100 form submissions.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails cover 2,500 readers every week. Up to three more packs of 10,000 cost $15 each.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, and follow-ups sent from your own domain.
 - **Scale**: $499/month, or $399 billed yearly. 200,000 emails.
 
 ### 2. MailerLite

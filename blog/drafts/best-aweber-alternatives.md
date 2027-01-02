@@ -62,7 +62,7 @@ This table shows the first paid plan of each tool, or $0 where a free plan cover
 | [Sender](#7-sender) | A free plan with automations | $0 | $0 | $39 |
 | [beehiiv](#8-beehiiv) | Earning money from a newsletter | $59 | $79 | $109 |
 
-Claritia's prices assume four emails a month to everyone. beehiiv's are for Lite, the first plan with automations, though its free plan covers 2,500 subscribers too. We read all of these pages on December 22, 2026, and Claritia's on December 29.
+Claritia's prices assume four emails a month to everyone. beehiiv's are for Lite, the first plan with automations, though its free plan covers 2,500 subscribers too. We read all of these pages on December 22, 2026, and Claritia's on January 2, 2027.
 
 [AWeber Lite](https://www.aweber.com/pricing.htm) costs $25, $35 and $60 at the same three sizes. Six of the eight tools beat it at 2,500 subscribers, so a lower price alone won't help you choose.
 
@@ -72,42 +72,66 @@ Claritia's prices assume four emails a month to everyone. beehiiv's are for Lite
 
 - **Best for:** small teams that need help producing campaigns as well as sending them
 - **Pricing:** Free plan; Growth from $59/month; 14-day free trial of Pro
-- **What stands out:** it plans a whole campaign from one goal, then drafts the emails, posts and form
+- **What stands out:** it plans a campaign from one goal and drafts the emails and form, plus posts once a social account is connected
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms with landing pages. AWeber gives you the tools to build and send emails, and the writing is up to you. Claritia takes on more of that work. If you sell a password manager, you could type "get sign-ups for May's webinar on sharing passwords safely," and it would lay out what to send and when on a calendar, with a draft of each piece.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. AWeber Lite stops at three automations, three landing pages, one list and one saved segment. Claritia doesn't ration those the same way: a workspace holds up to 100 workflows, and its monthly limits are on emails, form answers and AI credits. It costs more than Lite at every size in the table, so it makes sense when producing the campaign is the harder part.
 
-You then read the drafts and change what you want. The wording and design follow your website, which the AI agent, Tia, reads when you set up your account.
+#### How a campaign comes together in Claritia
 
-You can also hand parts of a campaign to other people. One person might check the email while another picks a screenshot for LinkedIn, and both can log in at no extra cost on a paid plan.
+1. **Set up the brand once.** Claritia reads your website's home page and one more page, then saves your logo, colors, fonts, button style and a summary of your voice. You can edit all of it.
+2. **State the goal.** A password manager might ask for "sign-ups for May's webinar on sharing passwords safely." Tia, the AI agent, writes the goal, dates, brief and tasks, and lists the pieces the campaign needs.
+3. **Edit the drafts.** Emails and the form arrive written. Each one opens in its own editor, where you click a part to change it or ask Tia for a new version.
+4. **Hand out the work.** Tasks carry an assignee, a date, a priority and comments, and move from To do to In review to Done.
+5. **Schedule and count.** Pieces sit on a calendar, and the Results tab shows how many sign-ups each one brought in.
 
-![A task list in Claritia for a spring release, with three of five jobs done and two waiting for people](/assets/blog/ui/ui-campaigns-team.webp)
+![A Claritia task list for a spring release with three of five jobs done, one in review and one to do](/assets/blog/ui/ui-campaigns-team.webp)
 
-Because it includes social posts and forms, Claritia is priced above the plain newsletter tools here. If you only send a weekly email, you'd be paying for a lot you won't use.
+#### Key features, limit by limit
+
+- **Automations:** every new form gets its own workflow with a confirmation to the person and an alert to your team. You add delays, branches and more emails from there. One workflow can have 50 steps.
+- **Ready-made series:** the [workflow library](/workflow-templates) has 28, such as "Webinar sign-up to meeting," with five emails over 12 days. The text is written, so the work is editing.
+- **Lists and segments:** you can describe a segment in a sentence, such as "trial users who joined in March and never clicked," and Tia writes the rule. The count and a few sample people show while you adjust it. New matches join by themselves.
+- **Forms:** there are 77 field types and over 1,000 templates. A form can be embedded on your site, shared by link or QR code, or opened as a popup. Form logic can show a question only when an earlier answer calls for it.
+- **Campaign templates of your own:** save this month's webinar as a template, give it a new start date next month, and the plan shifts with it.
+- **Landing pages:** Tia can write a simple page around a form. There's no layout editor or page testing, so AWeber or MailerLite is stronger if pages are your main need.
+
+#### Moving over from AWeber
+
+Subscribers arrive through a CSV import, which takes up to 250 MB and removes repeats and throwaway addresses. Each contact also keeps a consent basis.
+
+Your automations, templates, landing pages and sign-up forms don't transfer. Lite users have three automations at most, so the rebuild is short. If you sell products through AWeber's pages, know that a Claritia form takes one-time payments through your own Stripe, PayPal or Square from the Growth plan. It doesn't handle subscriptions.
+
+#### Who benefits most
+
+- **The person who does marketing among other jobs** gets a dated plan and first drafts, which removes the planning session before each launch.
+- **Colleagues who only check things** get their own login and see the tasks given to them.
+- **Teams that run a webinar every month** reuse one saved campaign and change the dates and topic.
 
 #### Claritia pros and cons
 
-Claritia is a sensible replacement if your real limit is time. A new feature or webinar usually means a landing page, a few emails and some posts, and it drafts all of them together.
+Claritia is a sensible replacement if your real limit is time. AWeber has AI connections too, but you'd still assemble each campaign from separate parts.
 
-If you came here because Lite is too expensive, choose something else. MailerLite and EmailOctopus both cost less than Lite, and Claritia costs more than Lite at all three sizes in the table.
+If Lite feels expensive, look elsewhere on this list. MailerLite and EmailOctopus both cost less than Lite, and people who rely on AWeber's phone support should stay and upgrade to Plus.
 
 **Where Claritia shines:**
-- **It does the first draft**: You start each campaign with something to edit. AWeber has AI connections too, but you'd still assemble the campaign yourself.
-- **There's no contact limit**: The price depends on emails sent, so old subscribers you rarely write to don't push you up a plan.
-- **More than email is included**: [Email](/platform/email), social posts and landing pages come with every plan, so you may be able to cancel another tool.
+- **One plan, several outputs**: [Email](/platform/email), posts and the form use the same brief, so a changed date is easy to trace through the campaign.
+- **Room to build**: Going from three automations to 100 means you won't delete one series to make space for another.
+- **Dormant subscribers cost nothing**: Growth is priced on 10,000 emails a month and never looks at how many people you store.
 
 **What could be improved:**
-- **No phone support**: Help is by email, with chat on the Scale plan. If you've relied on AWeber's phone line, you'll notice.
-- **The Free plan is only for trying it out**: You get 500 emails a month and one user, which won't stretch to a list of 1,000.
-- **No built-in booking**: If your sales team takes demo calls, they'll still need a separate booking page.
+- **The Free plan is only for trying it out**: 500 emails a month and one user won't serve a list of 1,000.
+- **No recurring payments or checkout pages**: AWeber can sell subscriptions, and a Claritia form can't.
+- **Growth counts every email**: Five emails to 2,500 people is 12,500, which needs an extra pack.
+- **Automated emails use your own domain only from Pro**: On Growth, that applies to campaigns alone.
 
 #### Claritia pricing
 
-For a small list, these are the two [plans](/pricing) to look at:
+A list of 1,000 to 5,000 people fits the first two [plans](/pricing). The other two are for heavier sending:
 
-- **Free**: one person can send 500 emails a month, with 100 AI credits for drafting.
-- **Growth**: $59/month, or $47 billed yearly. The 10,000 emails cover one a week to 2,500 people, and another 10,000 cost $15.
-
-Pro ($199) and Scale ($499) are for larger sending, at 50,000 and 200,000 emails a month.
+- **Free**: $0, with 100 AI credits and 100 form submissions each month.
+- **Growth**: $59/month, or $47 billed yearly. It sends one email a week to 2,500 people, and the next 10,000 emails cost $15.
+- **Pro**: $199/month, or $159 billed yearly. It raises the limits to 50,000 emails and 10,000 form answers.
+- **Scale**: $499/month, or $399 billed yearly, with 200,000 emails.
 
 ### 2. MailerLite
 

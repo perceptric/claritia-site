@@ -4,7 +4,7 @@ description: Compare 8 form builders for Google Sheets that add every answer as 
 category: Integrations
 kind: integration
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Plenty of small businesses run on a spreadsheet. Orders, sign-ups, stock and leads all end up in one, and somebody has to type them in. A form that's connected to Google Sheets takes over that job, because each answer arrives as a new row.
@@ -83,7 +83,7 @@ The free plan column is the one to compare, since the Google Sheets connection c
 | [Typeform](https://www.typeform.com/) | Branded, one-question forms | 10 responses a month | Free plan | $28 a month |
 | [Zoho Forms](https://www.zoho.com/forms/) | High volume at a low price | 3 forms and 500 submissions a month | Free plan | $10 a month |
 
-These prices and limits are from each company's own page, read on December 22, 2026, or December 29 for Claritia. For Zoho Forms, the prices and form count are from December 29 and the submission limits from December 26. We read what each Google Sheets connection does in November 2026.
+These prices and limits are from each company's own page, read on December 22, 2026, or January 2, 2027 for Claritia. For Zoho Forms, the prices and form count are from December 29 and the submission limits from December 26. We read what each Google Sheets connection does in November 2026.
 
 Google Forms and Tally don't set a monthly number. For the other six, this is how many rows you'd get for free:
 
@@ -104,17 +104,21 @@ Typeform: 10
 
 - **Best for:** sheets where every new row is a person you need to write back to
 - **Pricing:** Free plan with Google Sheets included; Growth $47/month on yearly billing, $59 otherwise
-- **What stands out:** one answer can add a row, send an email and create a lead in your CRM
+- **What stands out:** one answer can go to a sheet, a chat channel and a CRM, and start an email
 
-[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns in one workspace. You describe your form in a sentence or choose one of 1,000 templates, connect a Google Sheet, and the answers start to arrive as rows.
-
-The [Google Sheets integration](/integrations/google-sheets) is careful in the ways that matter. Every answer is saved in Claritia before it's sent on, and the send is tried again if Google is busy. When a send runs twice, it looks for its own row first, so you don't get duplicates. If you add a question to the form, the column is created with the next answer.
-
-The same answer can go to other places too. You can post an alert in Slack, and on paid plans create a lead in HubSpot or another CRM:
+[Claritia](/) is an AI marketing platform with forms, email, workflows and social posts. Its [Google Sheets connection](/integrations/google-sheets) is on every plan and sends each new answer to a spreadsheet you choose. It works in one direction, from the form to the sheet. If someone edits a row or adds one by hand, nothing changes in Claritia, so use the sheet for reading, sorting and sharing.
 
 ![Claritia's list of integrations with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-The person who filled in the form can also get an email, which Claritia drafts. For the sensor kits, it would confirm the order without anyone on the team having to write:
+### How an answer reaches your sheet
+
+1. **Make the form.** Describe it to Tia, the AI agent, choose from over 1,000 templates, or paste the link of a Google Form to import its questions.
+2. **Connect Google once.** Sign in to Google Sheets under Apps, then pick the spreadsheet this form should fill.
+3. **Publish and send a test answer.** The answer is stored in the form's Submissions tab, and a copy goes to the sheet.
+4. **Let the workflow run.** At the same time, the person can get a confirmation and your team a notice. Both emails are created with the form.
+5. **Check the full record when needed.** Submissions has a search box, and CSV and PDF exports. If a row in the sheet is deleted or overwritten, the original answer is still there.
+
+For the sensor kit order above, the confirmation could be this short:
 
 :::email
 from: Your sensor kit team
@@ -124,28 +128,47 @@ Need to change it? Reply before Tuesday at noon and we'll update your order.
 button: See what's in the kit
 :::
 
+### Key features
+
+- **Calculated columns:** a form can work out a total, a score or a rounded price before the answer is sent. Formulas use if, min and max, so the sheet receives a finished number.
+- **Hidden fields:** the campaign, the page or a fixed word such as "spring-kit" can be saved with each answer. You can then filter orders by source without asking the customer.
+- **Cleaner answers:** required questions, a Cloudflare bot check and blocks on disposable or free email addresses keep test entries and spam out of the list.
+- **A cut-off for orders:** the form can close on a date you set or after 50 submissions, so nobody orders after the packing list is final.
+- **Other destinations:** the same answers can go to Excel, Airtable, Notion, PostgreSQL or MySQL. CRM connections such as HubSpot and Pipedrive start on Growth.
+- **Different emails by answer:** an if/else branch in the workflow reads what was chosen. A small-kit order gets shipping details, and a bulk order alerts sales in Slack.
+
+![A workflow that begins when a form is submitted, emails the person, waits two days and sends one of two follow-ups](/assets/blog/ui/ui-app-email.webp)
+
+### Who benefits most
+
+- **Operations teams at hardware startups** pack or plan from a shared sheet while customers get their confirmations.
+- **Sales teams without a CRM** can keep a lead list in Sheets and still send a second and third email.
+- **Event and community managers** get a live attendee list to share, plus reminders timed to the date.
+- **Data and finance staff** can build pivots on the sheet and leave the original answers untouched.
+
 ### Claritia pros and cons
 
-If your sheet is really a list of leads or customers waiting to hear from you, Claritia handles both halves. Without it, you'd fill the sheet with one tool and write to people with another.
+Claritia is the right kind of tool if your sheet is really a list of leads or customers. It fills the list and writes to the people on it.
 
-If the sheet is all you want, you're better off with Tally or Fillout, which take far more answers for free.
+If the sheet is the end of the job, choose Tally or Fillout, which take far more answers for free. For changing a row that already exists, Jotform is the better match, and Paperform can build a form from a sheet you have.
 
 **Where Claritia shines:**
-- **You can change the form without fixing the sheet**: New questions get new columns by themselves, and the older rows stay as they were.
-- **Rows are easy to trace**: Each one starts with the time, the submission's ID and the name of the form.
-- **Follow-up emails can depend on the answer**: Someone who orders a small kit and someone who asks about a bulk order don't have to get the same message.
+- **Sheets costs nothing extra**: The connection is on Free, and so are the confirmation email, logic and calculations.
+- **The sheet isn't the only copy**: Answers stay in Submissions, where a sorting mistake in Google can't harm them.
+- **People become contacts**: Each person is saved with a timeline, so you can email everyone on the list without exporting addresses.
 
 **What could be improved:**
-- **The Free plan stops at 100 submissions a month**: It also has one login and a badge on the form.
-- **It's made for adding rows**: Changing a row that's already there isn't listed, so look at Jotform or Paperform for that.
-- **There's no Zapier or Make app**: Webhooks are included, but they need somebody technical.
+- **No sync back from Google**: Marking a row "Shipped" can't start an email or update a contact. You'd do that in Claritia or through its API.
+- **100 submissions on Free**: Later answers in the month are saved and hidden until the next month or an upgrade.
+- **No charts in the results**: Claritia shows a table and page-by-page drop-off, so you'd build any chart in Sheets.
+- **No Zapier or Make app**: Webhooks can fill a gap, but they need somebody technical.
 
 ### Claritia pricing
 
 Google Sheets works on all of these [plans](/pricing), and in the 14-day trial of Pro, which doesn't need a card:
 
 - **Free**: $0. 100 submissions a month with one login, plus 500 emails.
-- **Growth**: $59/month ($47 yearly). 2,500 submissions, 10,000 emails, CRM connections, payments and your own wording for follow-ups.
+- **Growth**: $59/month ($47 yearly). 2,500 submissions, 10,000 emails, CRM connections, payments and unlimited teammates.
 - **Pro**: $199/month ($159 yearly). 10,000 submissions, 50,000 emails.
 - **Scale**: $499/month ($399 yearly). Unlimited submissions, 200,000 emails, Salesforce.
 
@@ -523,7 +546,7 @@ You can also look through Claritia's other [integrations](/integrations) if your
 
 ### What's the best form builder for Google Sheets?
 
-Google Forms for internal forms, and Tally or Fillout for forms your customers see. If each row is a lead who should hear from you, Claritia sends the email as well, and you can write it in your own words from Growth.
+Google Forms for internal forms, and Tally or Fillout for forms your customers see. If each row is a lead who should hear from you, Claritia sends the email as well, and you can write it in your own words on every plan.
 
 ### Can I connect a form to a Google Sheet I already have?
 

@@ -47,48 +47,69 @@ Here's what each tool adds, what you'd lose, and the lowest price for a form wit
 | [Typeform](#6-typeform) | One question at a time, AI follow-ups | A free plan you can rely on | $91/month |
 | [SurveyMonkey](#7-surveymonkey) | Survey analysis | Simplicity and a low price | $90/month |
 
-Prices come from the companies' own pages. We read Claritia's on December 29, 2026, and the others on December 22.
+Prices come from the companies' own pages. Claritia's were checked on January 2, 2027, and we read the other six on December 22, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** forms that get plenty of answers and slow replies
+- **Best for:** people who like their form but need more than one email after it
 - **Pricing:** Free plan with 100 submissions a month; Growth $59/month for 2,500
-- **What stands out:** it can add follow-up emails to the Tally form you already have
+- **What stands out:** it imports a Tally form from its link, then adds a full email workflow
 
-[Claritia](/platform/forms) is an AI marketing platform that brings forms, email, social posts and campaigns together. It has its own form builder, but the more interesting part for a Tally user is what it does after someone presses submit.
+[Claritia](/platform/forms) is an AI marketing platform that brings forms, email, workflows and social posts together. Compared with Tally, it adds what happens over the days after an answer: timed emails, different paths for different people, and a contact list you can write to later. The cost is the unlimited answers. Free stops at 100 a month and Growth at 2,500.
 
-You set up a series of emails once, and each new answer starts it. Someone who asks for a demo might get a reply straight away, a useful email two days later and a reminder after that. On paid plans, contact details can also be passed to your CRM.
+![A Claritia workflow that starts from a form, sends an email, waits two days until 9:00 AM and then splits into two different emails](/assets/blog/ui/ui-app-email.webp)
 
-You can do this without leaving Tally. [Connect the two](/integrations/tally), and every answer to your Tally form arrives in Claritia as a contact. The form your visitors see stays the same. The connection works on the Free plan, so you can test it with a live form before you decide on anything.
+#### How the follow-up works in Claritia
 
-If you replaced Tally with Claritia's own forms, you'd gain landing pages, templates and logic in the same account as your email, and you'd lose the unlimited answers.
+1. **Import the form.** Paste your Tally link under New form and the questions come over. Tally logic, scores and payments don't, so set those up again. The [Tally page](/integrations/tally) also explains how to keep Tally in front. In that case Claritia saves each person as a contact, but the answer doesn't start a workflow.
+2. **Open the form's workflow.** It's created with the form and has two emails in it: a confirmation to the person, and a notice to your team.
+3. **Add steps.** A delay can last up to 365 days, or end on chosen weekdays at a set time. "Wait for event" holds a person for up to 90 days until they click a link or send in another form.
+4. **Split by answer.** An if/else branch takes up to 10 conditions. Someone who picked "More than 50 seats" can trigger a Slack message, while everyone else gets a product guide.
+5. **Run a test.** Test shows the path one real contact would take, without sending. Publishing then checks for missing subjects and unsafe links.
+
+#### Key features
+
+- **Contacts built from answers:** each person who submits is saved with their details, tags and an activity timeline. You can segment them by tag, list, country, engagement or custom field, and email the group.
+- **PayPal and Square:** Tally names Stripe only. On Growth, Claritia can charge through any of the three, once per submission, for a fixed or calculated amount.
+- **Logic and formulas on Free:** conditional questions, page skips, calculations, hidden fields and prefilled links don't need an upgrade, so most of what a Tally form does can be rebuilt at $0.
+- **Drop-off by page:** results show how many people viewed the form, reached each page and submitted. On every plan, that tells you which page loses people.
+- **Popup formats:** the same form can open as a slider, side tab, floating button or sticky bar, after 10 or 30 seconds, or on exit intent.
+- **CRM delivery:** from Growth, answers can go to 11 CRMs, such as HubSpot, Attio and Close. Scale adds Salesforce.
+
+#### Who benefits most
+
+- **Founders who answer every demo request** can hand over the first and third messages and keep the personal one.
+- **Growth marketers** can see the campaign and source of each answer, and write again to the people who never clicked.
+- **Customer success teams** can send a feedback form and split the next email by the rating people give.
+- **Product teams running a beta** can close the form at a set number of sign-ups and send onboarding in stages.
 
 #### Claritia pros and cons
 
-This is the right direction if your form works and the trouble starts afterwards. Keeping Tally in front and adding Claritia behind it gives you the free form as well as the follow-up.
+Move to Claritia if the form works and the trouble starts after it. You'd be replacing Tally and an email tool, so compare the price with both.
 
-If you only want forms, Claritia is an expensive way to get them. Fillout covers the same 1,500 answers for $15 a month.
+If forms are all you need, it's an expensive swap. Fillout handles the same 1,500 answers for $15 a month, and staying on Tally Pro costs $24. Cognito Forms is the one to pick for approvals or a client portal.
 
 **Where Claritia shines:**
-- **You don't have to rebuild anything**: Your existing Tally form, its link and its design can all stay as they are.
-- **Follow-up over several days**: Tally Pro can send one email when the form comes in, while Claritia can wait, check the answers and send different emails to different people.
-- **Leads reach your CRM**: Paid plans connect to 12 CRMs, although Salesforce needs Scale.
+- **Messages over days or weeks**: Tally Pro sends one email when the form comes in. A Claritia workflow can have up to 50 steps.
+- **The form can be imported**: A long Tally form doesn't have to be typed out again, even on the Free plan.
+- **Extra answers aren't lost on Free**: Past 100 in a month, new ones are saved but hidden. They show again next month or after an upgrade.
 
 **What could be improved:**
-- **Answers are limited**: Free has 100 submissions a month and Growth has 2,500, so a very popular form is cheaper to keep in Tally.
-- **Unfinished answers cost much more**: Seeing where people stopped needs Pro at $199 a month, and Tally includes that for $29.
-- **One person on Free**: Teammates are unlimited, but only once you pay.
+- **The answer limits are real**: A form with 5,000 answers a month would need Pro at $199, while Tally has no set number.
+- **Drop-off isn't shown by question**: You'll see the page where people leave, so put one question on a page if you need more detail.
+- **No Zapier or Make app**: If your Tally forms feed other tools that way, check the built-in connections and webhooks first.
+- **One login on Free**: Teammates are unlimited from Growth up.
 
 #### Claritia pricing
 
-You can compare the [plans](/pricing) by how many answers and emails they include:
+Free has [every form feature](/pricing) except payments, signatures, CRM connections, badge removal and your own domain:
 
-- **Free**: $0, with 100 submissions and 500 emails.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails and CRM connections.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails, plus partial answers.
-- **Scale**: $499/month, or $399 billed yearly. No limit on submissions, and Salesforce.
+- **Free**: $0, with 100 submissions, 500 emails and a badge on the form.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails, payments, CRM connections and no badge.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails, sent after the form from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. No limit on submissions, 200,000 emails, Salesforce and forms on your own domain.
 
 ### 2. Fillout
 
@@ -408,7 +429,7 @@ We haven't found another free plan here with no set limit on answers. Fillout co
 
 ### Can I import my Tally forms into another tool?
 
-It depends on the tool. Claritia's connection brings in the answers, but to move the form itself you'd build it again. With the others, look for an import option during a trial before you start copying questions.
+It depends on the tool. Claritia imports the questions from a Tally link, but logic, scores and payments have to be set up again. With the others, look for an import option during a trial before you start copying questions.
 
 ### Which alternative feels the most like Tally?
 
@@ -416,7 +437,7 @@ Paperform. You type on the page and add questions as you go, and there's more ro
 
 ### Does Tally work with HubSpot?
 
-We didn't find a direct connection on its pages, but Zapier or Make can link the two. Fillout connects to HubSpot on its free plan, and [Claritia does](/integrations/hubspot) on every paid plan.
+We didn't find a direct connection on its pages, but Zapier or Make can link the two. Fillout connects to HubSpot on its free plan, and [Claritia sends answers to it](/integrations/hubspot) on every paid plan.
 
 ### Is Tally good enough for a business?
 

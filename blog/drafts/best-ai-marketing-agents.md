@@ -45,7 +45,7 @@ Most small teams end up using all three. The agent plans the workshop campaign, 
 | [Omnisend](#6-omnisend) | Online stores | Store emails, with who and when | $16/month, or free |
 | [Postiz](#7-postiz) | People who use an AI assistant daily | Scheduled posts | $29/month |
 
-We read the prices on December 22, 2026. Where the table says "not mentioned," the pages we read didn't answer the question.
+We read the prices on December 22, 2026, and checked Claritia's on January 2, 2027. Where the table says "not mentioned," the pages we read didn't answer the question.
 
 ### 1. Claritia
 
@@ -53,15 +53,37 @@ We read the prices on December 22, 2026. Where the table says "not mentioned," t
 
 - **Best for:** small teams with a launch, a webinar or an event that needs more than one email
 - **Pricing:** $0 for 500 emails a month; Growth $59/month, Pro $199/month, Scale $499/month
-- **What stands out:** it plans who hears what, and when, before it writes anything
+- **What stands out:** the agent has 15 ready skills and the tools to carry them out
 
-[Claritia](/platform/campaigns) is an AI marketing platform with an agent called Tia. From the workshop request, it would plan the whole campaign: a sign-up form, an email to paying customers, a second email to everyone else, and posts for LinkedIn, Instagram, X and Facebook. Each piece has a date and a first draft in your brand's colors and tone.
+[Claritia](/platform/campaigns) is an AI marketing platform with an agent called Tia. She plans a campaign and then makes the emails, posts and forms in it. The contact list, the email sending and the social publishing are in the same account, so she can also see who a message would reach. For the workshop request above, you'd get a dated plan, a sign-up form, separate emails for customers and for everyone else, and posts for your connected networks.
 
-After that, it waits. For each email or post, you can see what will go out, when, and who'll receive it. Check the audience as carefully as the text. A small typo won't do much harm, but thanking 840 people for a subscription they never bought would be awkward.
+![A launch planned by Tia in Claritia, with four drafts to approve and the chat that created them](/assets/blog/ui/ui-app-campaign.webp)
 
-The form can take the $45 through Stripe on any paid plan, so people can book and pay in one step. Once people are booking, a workflow can send the video link to everyone who booked and a thank-you to everyone who came.
+#### How the workshop request works in Claritia
 
-What's left for you is a screenshot for the posts and any corrections.
+1. **You send the request.** Tia uses the Plan a campaign skill and writes the goal (16 places), the dates, a brief, the pieces and the tasks.
+2. **She drafts the form.** A whole form uses about 10 AI credits. You switch on payment and connect your own Stripe account to charge the $45.
+3. **The audience is split.** Customers can be picked by a tag, a custom field or a list. You describe the group, and Tia writes the rule and shows how many people match.
+4. **You read the drafts.** Each email opens beside the chat. Click the text to edit it, or ask for a change such as "shorter, and mention the recording."
+5. **You schedule.** The emails and posts get their times. From the chat, this step needs a Confirm card pressed by a workspace owner.
+6. **The bookings are handled.** A workflow sends each person a confirmation. You can add the video link and a reminder for the day before.
+
+#### Key features
+
+- **Skills for single jobs:** besides planning, Tia has skills to write an email, find an audience, improve open rates, proofread and review results. You can use one without starting a campaign.
+- **Two places to work:** there's a full chat, and a panel beside whatever you have open. In the panel she already knows which form or email you mean.
+- **Fixed rules for groups:** a segment is saved as conditions you can read. It can include tags, engagement, join date, country or whether someone got an earlier campaign.
+- **Final checks before sending:** previews show Gmail, Apple Mail, Outlook and Yahoo. Publishing a workflow runs a check for missing subjects, unsafe links and leftover brackets.
+- **Use from your own AI:** Claude, ChatGPT, Cursor, Claude Code and Codex can connect to Claritia. From there you can make forms, write and schedule emails and read results. A send to more than 500 people is confirmed in Claritia itself.
+
+![Claude connected to Claritia, writing a draft email about a product launch](/assets/blog/ui/ui-mcp-claude.webp)
+
+#### Who benefits most
+
+- **Product marketers** can ask for a whole launch and spend their time on the message and the screenshots.
+- **Customer success teams** running workshops get the form, the payment, the confirmation and the reminder in one place.
+- **Developer advocates** can write a changelog email from Claude Code or Cursor, in the company's design.
+- **Founders** can ask "which post brought the most sign-ups?" and get an answer from the campaign's own numbers.
 
 #### Claritia pros and cons
 
@@ -70,23 +92,24 @@ If your marketing is mostly launches, webinars, events or limited offers, Clarit
 It's a weaker choice for a store that lives on repeat orders, because Omnisend has more ready-made emails for that. If you're happy with your current email tool and only want nicer designs, Brew is simpler to add.
 
 **Where Claritia shines:**
-- **Different people get different messages**: You can describe a group in plain words, and the plan can treat customers and new people separately.
+- **Different people get different messages**: The agent can see your contacts, so the customer email and the general one go to separate groups.
 - **Sign-ups are part of the plan**: The emails and posts lead to a form made for the same campaign. With Brew, Jasper or Copy.ai, you'd have to build one elsewhere.
 - **The whole team can use it**: Paid plans don't charge for extra teammates, while Jasper costs $69 for each seat.
 
 **What could be improved:**
+- **Tia works with text**: She can't make pictures or video, search the web or open a PDF in the chat. Simplified makes the design and the caption together.
+- **Branches are built by hand**: She can draft a workflow of up to eight emails and delays from a description. You add branches, Slack messages and other steps in the builder.
 - **No video networks**: It doesn't post to TikTok or YouTube, so it won't help much if your customers are mainly there.
-- **Paid sign-ups aren't on Free**: Payments work in the trial, and after that you need Growth to keep charging through a form.
-- **It doesn't manage ads or articles**: You'd still need another tool or a person for paid ads and search traffic.
+- **Your own AI gets part of the product**: Campaign plans, social posts and segments can only be made inside Claritia. Postiz is made for scheduling posts from an assistant.
 
 #### Claritia pricing
 
 What changes [between plans](/pricing) is mainly how much you can send and create in a month:
 
-- **Free**: $0. 500 emails, 100 form submissions and one person.
-- **Growth**: $59/month. 10,000 emails and 2,500 form submissions.
-- **Pro**: $199/month. 50,000 emails and 10,000 form submissions.
-- **Scale**: $499/month. 200,000 emails and unlimited form submissions.
+- **Free**: $0. 500 emails, 100 AI credits, 100 form submissions and one person.
+- **Growth**: $59/month. 10,000 emails, 2,000 credits and 2,500 form submissions. Payments on forms start here.
+- **Pro**: $199/month. 50,000 emails, 7,500 credits and 10,000 form submissions.
+- **Scale**: $499/month. 200,000 emails, 20,000 credits and unlimited form submissions.
 
 If you pay for the year, Growth costs $47 a month, Pro $159 and Scale $399.
 

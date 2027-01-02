@@ -38,7 +38,7 @@ Each total is for one month, billed monthly unless the table says otherwise, wit
 | [Kontentino](#7-kontentino), billed yearly | European agencies | People and accounts | €109 | €109 | €199 |
 | [Claritia](#8-claritia), with email | Clients who also need newsletters | Clients | $177 | $472 | $885 |
 
-We read the prices on December 22, 2026, on each company's own pages. Social Champ's were checked again on December 26, and Claritia's are from December 29.
+We read the prices on December 22, 2026, on each company's own pages. Social Champ's were checked again on December 26, and Claritia's on January 2, 2027.
 
 The order changes if your clients look different. With two accounts each, tools that charge for accounts get much cheaper. With eight each, you'd do better with a price per client. And if you plan to hire, look twice at the ones that count people.
 
@@ -327,40 +327,66 @@ All [prices](https://www.kontentino.com/pricing/) are in euros, billed yearly an
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** agencies that also run their clients' emails
-- **Pricing:** Growth $59 a month for each client, or $47 billed yearly; 14-day free trial
-- **What stands out:** posts, newsletters and website forms are in each client's price
+- **Best for:** agencies that run a client's emails and sign-up forms as well as their posts
+- **Pricing:** Growth $59 a month for each client, or $47 billed yearly; 14-day free trial of Pro
+- **What stands out:** each client's workspace holds their brand, posts, emails, forms and contacts
 
-[Claritia](/solutions/agencies) is an AI marketing platform for emails, social posts, forms and campaigns. It's last here because it's the most expensive choice if you only manage social media. Every client needs their own workspace with their own plan, at $59 a month.
+[Claritia](/solutions/agencies) is an AI marketing platform for social posts, email campaigns, workflows and forms. It's last here because every client needs a workspace with its own plan, which makes it the most expensive choice if you only manage social media. It posts to LinkedIn, Instagram, X and Facebook. For the example client in our table, that covers three of the four accounts, and TikTok would need another tool.
 
-The comparison looks different when a client also gets a newsletter from you. Their $59 covers five social accounts, 10,000 emails a month and forms for their website, so you don't pay for a separate email tool. The AI learns each client's colors and tone from their website and keeps that apart from your other clients. You can then turn one piece of news into posts and an email at the same time.
+![Brand notes for one company in Claritia: how it sounds, who it writes for and its goal for the season](/assets/blog/ui/ui-ai-notes.webp)
 
-Clients get their own login at no extra cost and can see what you've written. You can put the plan on their invoice, or let them pay for it themselves, which makes things simpler if you part ways.
+#### How client work runs in Claritia
 
-It posts to LinkedIn, Instagram, X and Facebook. For the example client in our table, that covers three of the four accounts, and TikTok would need another tool. Reports show reach, engagement, top posts and sign-ups, with no comparison to competitors.
+1. **Set up the client's brand.** You enter their website address. Claritia saves the logo, colors, fonts, button style, three photos and a summary of the voice. It also suggests facts about the client's offer and audience, each with a quote from the site, and you confirm the ones that are right.
+2. **Plan the month or the launch.** You describe the campaign to Tia, the AI agent. She writes the brief, the dates, the pieces and the tasks, and then drafts the posts, emails and form.
+3. **Split the work.** Tasks go to your writer, your designer or Tia, with due dates, priorities and a Blocked status for work that's waiting on the client.
+4. **Get the client's yes.** You name the client as the approver of a piece. They sign in, read it and approve it. It can't be scheduled before that, and a later edit asks them again.
+5. **Publish and answer.** Posts go out from the calendar. Comments from the client's accounts come into one inbox, where your team replies as the account.
+
+![A report launch in Claritia with a form, an email and social posts waiting for approval](/assets/blog/ui/ui-app-campaign.webp)
+
+#### Key features
+
+- **Brand book per client:** it has a tagline, a tone, words to use, words to avoid and rules. When a payroll client bans the word "cheap", the AI's drafts for that client avoid it, whichever colleague asks for them.
+- **Reusable campaign templates:** you can save a campaign that worked and start it again with new dates. A webinar plan with its tasks doesn't have to be rebuilt each quarter.
+- **Email design:** the editor has 112 templates, 29 ready sections, and previews for Gmail, Apple Mail, Outlook and Yahoo. Growth includes 10,000 campaign and workflow emails a month for that client, with no limit on contacts.
+- **Automated follow-ups:** there are 28 ready workflows, such as one that takes webinar sign-ups to a meeting in five emails. You can offer this as a separate service without buying another tool.
+- **Forms for the client's site:** these can be embedded on Webflow, WordPress, Framer, Wix, Squarespace or Shopify, or shown as a popup. From Growth, they carry no Claritia badge.
+- **Results down to sign-ups:** you can tell a client how many sign-ups came from each post and email in a campaign, beside the reach and engagement on the social page.
+
+#### Who benefits most
+
+- **Account managers** have one place to check what a client still has to approve.
+- **Small agencies that sell social media and email together** can price one retainer around one tool, and put the $59 on the client's invoice.
+- **Copywriters with several clients** get a first draft in the right voice each time and don't need to reread an old style guide.
+- **Clients** have their own login, and keep their contacts, forms and past emails in one workspace.
 
 #### Claritia pros and cons
 
 Consider it for clients who pay you for social media and email together, since the $59 may replace two subscriptions.
 
-If you don't offer email, choose SocialPilot or Metricool. You'd pay far less and cover more networks.
+If you don't offer email, choose SocialPilot or Metricool. You'd pay far less and cover more networks. If clients refuse to sign in anywhere, Social Champ and Kontentino let them approve from an emailed link.
 
 **Where Claritia shines:**
-- **More than social in one price**: Email, landing pages and forms are included for each client.
-- **Every client has their own voice**: Brand notes are separate and editable, so you can correct them when a client changes their style.
-- **Everyone can join**: Your colleagues and the client's team can all have a login, with no charge per person.
+- **More than social in one price**: Email, workflows and forms are included for each client, where the other seven tools focus on social media.
+- **Everyone can join**: Your colleagues and the client's team can all have a login, with no charge per person. Pallyy asks for $10 each after the third.
+- **Approval is binding**: On Planable's $39 plan, a colleague could still publish something the client hasn't seen.
 
 **What could be improved:**
 - **Expensive for social alone**: Eight clients cost $472 a month, against $128 on SocialPilot.
-- **Four networks**: TikTok, Pinterest, YouTube and Google profiles aren't supported.
-- **No agency discount listed**: The pricing page doesn't show a lower price for several clients.
+- **No client reports to send**: Social results can't be exported, and there's no version with your logo. Metricool and SocialPilot are far better for this.
+- **Only two roles**: A client is a member like your own staff, so you can't limit them to viewing and approving.
+- **One approver per piece**: If a colleague has to check before the client does, Social Champ's rounds of approval fit better.
 
 #### Claritia pricing
 
-You'd buy one [plan](/pricing) for each client:
+You'd buy one [plan](/pricing) for each client, and most clients fit Growth:
 
-- **Growth**: $59/month, or $47 billed yearly. 5 social accounts, 10,000 emails and 2,000 AI credits.
-- **Pro**: $199/month, or $159 billed yearly. 15 social accounts, 50,000 emails and 7,500 AI credits.
+- **Growth**: $59/month, or $47 billed yearly. 5 social accounts, 10,000 emails, 2,500 form submissions and 2,000 AI credits.
+- **Pro**: $199/month, or $159 billed yearly. 15 social accounts, 50,000 emails, 10,000 submissions and 7,500 credits.
+- **Scale**: $499/month, or $399 billed yearly. 50 social accounts, 200,000 emails, unlimited submissions and 20,000 credits.
+
+There's no agency discount listed on the pricing page.
 
 For tools that cover the rest of the agency, from email to project planning, see our list of [marketing software for agencies](/blog/best-marketing-software-for-agencies).
 

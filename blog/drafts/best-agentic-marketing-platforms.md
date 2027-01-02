@@ -38,7 +38,7 @@ The two cost columns assume you email everyone on your list about four times a m
 
 | Platform | Best for | What it knows best | 10,000 contacts | 15,000 contacts |
 |---|---|---|---|---|
-| [Claritia](#1-claritia) | Launches across email, social and forms | Form answers, uploads, connected stores | $104 | $209 |
+| [Claritia](#1-claritia) | Launches across email, social and forms | Form answers, uploads, Shopify and Stripe events | $104 | $209 |
 | [Klaviyo](#2-klaviyo) | Online stores | Orders | $150 | $350 |
 | [HubSpot](#3-hubspot) | Sales and marketing teams that share customers | Deals, calls and notes | From $890 | Ask for a quote |
 | [ActiveCampaign](#4-activecampaign) | Lots of automatic follow-up | What people do with your emails | $189 | $265 |
@@ -46,7 +46,7 @@ The two cost columns assume you email everyone on your list about four times a m
 | [Brevo](#6-brevo) | Long lists you email now and then | Your list | Not shown | Not shown |
 | [HighLevel](#7-highlevel) | Agencies | Each client's customers | $147 plus usage | $147 plus usage |
 
-The Claritia figures are for Growth and then Pro, with extra emails added. Klaviyo is its Email plan, ActiveCampaign is Plus billed yearly, Mailchimp is Standard, and HighLevel is Starter with one AI Employee add-on. Claritia's prices were read on December 29, 2026, and the others on December 22.
+The Claritia figures are for Growth and then Pro, with extra emails added. Klaviyo is its Email plan, ActiveCampaign is Plus billed yearly, Mailchimp is Standard, and HighLevel is Starter with one AI Employee add-on. Claritia's prices were checked on January 2, 2027, and the others on December 22, 2026.
 
 ### 1. Claritia
 
@@ -54,40 +54,62 @@ The Claritia figures are for Growth and then Pro, with extra emails added. Klavi
 
 - **Best for:** small teams that make each part of a launch in a different app today
 - **Pricing:** free for 500 emails a month; paid plans at $59, $199 and $499; 14 days of Pro to try, without a card
-- **What stands out:** one request produces the emails, the posts and the form
+- **What stands out:** one agent picks the audience, plans the dates and writes the emails, posts and form
 
-[Claritia](/) is an AI marketing platform for email, social posts, and forms with landing pages. You describe the result you're after, such as "launch the new webcam on September 9," and it plans a set of emails, posts and a sign-up form around that day and puts them on a calendar.
+[Claritia](/) is an AI marketing platform with email, social posts, forms, automated workflows and a contact list in one account. Its agent, [Tia](/platform/ai), works across all of them. She can turn a goal into a campaign, find the people it's for, write the drafts and read the results. Her view of a customer is made of form answers, imported contacts, email activity and events from tools such as Shopify and Stripe. She has no view of a sales pipeline.
 
-What it knows about your customers comes from your forms, the contacts you upload, and the store or CRM you connect. You can then ask for a group in plain words, like "people who asked about bulk orders," and use it for an email. With Shopify connected, a workflow can also start when someone becomes a customer, places an order, or leaves a checkout unfinished for an hour.
+![A sentence, "Stripe customers who haven't clicked in 90 days", turned into a Claritia segment of 312 people with its two conditions](/assets/blog/ui/ui-email-segment.webp)
 
-The AI agent, Tia, learns your colors, fonts and tone from your website. [It drafts the work](/platform/ai) and puts it all on one calendar.
+#### How a goal becomes a campaign in Claritia
 
-The biggest gap is sales. Claritia has no pipeline or deal tracking, so it can't tell you that a buyer has been on the phone with a colleague all week. HubSpot is the better place for that information.
+1. **Connect what you know.** Upload a CSV of up to 1,000,000 rows, or bring contacts over from Mailchimp, Kit or beehiiv with their tags and status. Shopify customers come in once when you connect the store, and new ones follow.
+2. **Describe the audience.** Write something like "Stripe customers who haven't clicked in 90 days." Tia writes the rule, and you see the conditions, the number of people and a few sample names. You can edit the rule by hand.
+3. **State the goal.** A sentence about the launch gives you a goal, dates, a brief, a list of pieces and the tasks around them. The email and form drafts follow, plus post drafts if a social account is connected.
+4. **Edit and confirm.** When you ask Tia to send, schedule or publish, she shows a Confirm card. Only a workspace owner can press it.
+5. **Ask what happened.** Campaign results count sign-ups by source and by piece, and Tia can read them and suggest what to do next.
+
+#### Key features
+
+- **Segments that stay current:** rules can combine tags, custom fields, engagement, join date, source, country, lists and past campaigns, in groups with all, any or exclude. New matches join by themselves, so there's no list to rebuild before each send.
+- **Workflows that start from an event:** a new Stripe payment, a Shopify order, a checkout left for an hour, a new sign-up in Clerk, Auth0 or Supabase, a form answer or an event from your own app can each start one. A workflow holds up to 50 steps, with delays, if/else branches and a wait for a click or a form.
+- **Limits on how much one person gets:** by default, nobody receives more than 3 marketing emails in 7 days, or any of them between 21:00 and 8:00. Both settings can be changed. They matter more when an agent makes it easy to plan extra emails.
+- **Send time per person:** Intelligent Send uses 180 days of someone's opens and clicks to choose their hour. Without that history, it uses 10:00 in their time zone.
+- **Automatic test winners:** try up to 4 versions on 10% to 50% of the list. After 1 to 48 hours, the version with more clicks or opens goes to everybody else.
+- **Skills and notes:** 15 ready skills cover jobs such as finding an audience or a pre-send check. Up to 60 saved notes give every teammate's chat the same facts about your goals and customers.
+
+![A workflow in Claritia that starts with a new Stripe customer and sends three emails](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Who benefits most
+
+- **Product marketers** get launch emails, posts and a form from one brief, with the audience already chosen.
+- **Growth leads at SaaS companies** can start onboarding or win-back emails from sign-ups and Stripe payments without building the trigger themselves.
+- **Founders without a marketer** can ask for a group of people in plain words and skip the filter menus.
 
 #### Claritia pros and cons
 
-Claritia suits a tech company whose marketing comes in bursts, with a launch one month and a webinar the next. Each of those usually needs emails, posts and a form at the same time, and it's easier to keep the dates and the message consistent when they're made together.
+Claritia fits a tech company whose marketing comes in bursts, with a launch one month and a webinar the next. Each one needs several channels at the same time, and the agent plans them against the same dates.
 
-If you have salespeople who call accounts every day, you'll want a CRM first, and HubSpot covers both jobs. If almost all your income is repeat orders from an online store, Klaviyo can work from much deeper order history.
+Choose HubSpot if salespeople call your accounts every day, because its AI can read deals, calls and notes. Choose Klaviyo if most of your income is repeat orders. It works from the full order history, and Claritia only sees new ones.
 
 **Where Claritia shines:**
-- **The pieces match each other**: The email, the Instagram post and the landing page come from the same plan. If the date changes, you can see on the calendar what else has to change.
-- **Contacts and teammates don't raise the bill**: Paid plans charge by emails sent. A list of 15,000 costs the same as a list of 5,000 if you send the same number of emails.
-- **It covers social posts as well as email**: Klaviyo keeps full social marketing for its more expensive plan, and HubSpot starts social tools at $890 a month.
+- **The plan covers more than email**: Posts for LinkedIn, Instagram, X and Facebook belong to the same campaign as the emails. HubSpot starts social tools at $890 a month.
+- **The audience is easy to check**: A segment is a visible rule with a count, so a wrong condition is easy to find and fix.
+- **Contacts and teammates don't raise the bill**: A list of 15,000 costs the same as a list of 5,000 if you send the same number of emails.
 
 **What could be improved:**
-- **There's no CRM inside**: You can send form answers to one from Growth up, but Salesforce only connects on Scale at $499.
-- **Social stops at four networks**: LinkedIn, Instagram, X and Facebook are covered. TikTok, YouTube, Pinterest and Threads aren't.
+- **No purchase, page visit or revenue data in segments**: You can start a workflow from an order, but you can't ask for "people who spent over $200."
+- **No CRM inside**: Form answers go one way to HubSpot, Pipedrive and others from Growth. Only Salesforce syncs in both directions, and it needs the $499 plan.
+- **Tia drafts only simple workflows**: From a description on the New workflow screen, she writes up to eight emails and delays. You add the branches yourself, and the chat can't do any of it. ActiveCampaign builds full automations from one.
 - **Frequent senders pay more**: Eight emails a month to 10,000 people comes to $229, up from $104 for four. Klaviyo's $150 already includes ten per person.
 
 #### Claritia pricing
 
-[The plans](/pricing) differ mainly in how many emails you can send each month:
+[The plans](/pricing) differ mainly in emails and AI credits. A segment made from plain words uses 1 credit:
 
-- **Free**: $0 for 500 emails, one person and one social account.
-- **Growth**: $59/month for 10,000 emails. You can add 10,000 more for $15, up to three times.
-- **Pro**: $199/month for 50,000 emails. Up to five extra packs of 10,000 cost $10 apiece.
-- **Scale**: $499/month for 200,000 emails, then $7 for every 10,000 on top.
+- **Free**: $0 for 500 emails and 100 credits a month, one person and one social account.
+- **Growth**: $59/month for 10,000 emails and 2,000 credits. You can add 10,000 emails for $15, up to three times.
+- **Pro**: $199/month for 50,000 emails and 7,500 credits. Up to five extra packs of 10,000 cost $10 apiece.
+- **Scale**: $499/month for 200,000 emails and 20,000 credits, then $7 for every 10,000 emails on top. Adds the Salesforce sync.
 
 Paying yearly brings those down to $47, $159 and $399 a month.
 

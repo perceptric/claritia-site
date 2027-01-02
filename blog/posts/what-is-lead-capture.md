@@ -4,7 +4,7 @@ description: Lead capture turns website visitors into leads you can follow up wi
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Lead capture is how a business collects contact details from people who visit its website, usually a name and an email, in exchange for something they want. A visitor who leaves without sharing anything can't be contacted again. One who fills in a short form can.
@@ -275,7 +275,7 @@ If more than one sounds familiar, fix the follow-up plan first. A long form stil
 
 Almost any website builder can make a basic form, and that may be all you need for now. Choose a dedicated tool when you want logic, popups or a follow-up that runs on its own.
 
-These five each suit a different job. We read the plans for OptinMonster and Typeform on December 22, 2026, and those for HubSpot and Tidio on December 26.
+These five each suit a different job. We read the plans for OptinMonster and Typeform on December 22, 2026, those for HubSpot and Tidio on December 26, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
@@ -283,22 +283,33 @@ These five each suit a different job. We read the plans for OptinMonster and Typ
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-You can describe a form in one sentence, let Claritia read your website and build one, or start from one of 1,000 templates. It also drafts the follow-up emails in your brand's voice.
+**How it works:** you tell Tia, the AI agent, what you offer and what you need to know. She writes the form in your website's colors and fonts. You put it on your site, and each person who fills it in becomes a contact with a source, a consent record and their answers. A confirmation email goes to them and a notice goes to you. Both are there from the start, and you can rewrite them or add more.
 
-For lead capture, you get:
-
-- **On every plan, including Free:** hidden fields, conditional logic, spam protection and follow-up emails, plus alerts in Slack. The Free plan takes 100 form submissions a month.
-- **From Growth, $59 a month or $47 billed yearly:** connections to HubSpot, Pipedrive, Attio and other CRMs.
-- **On Scale:** Salesforce.
-
-One form can appear in five ways, which you choose on the Share screen:
+One form can appear in several ways, which you choose on the Share screen:
 
 ![Claritia's Share screen with a link, an embed code and five ways to show a form](/assets/blog/ui/ui-forms-share.webp)
 
-- **Strong fit:** small teams that want a form, an instant reply and email campaigns together.
-- **Look elsewhere if:** you need live chat, built-in meeting booking, automatic lead assignment or a free plan for more than 100 leads a month. Claritia has none of those.
+**Features that cover the practices above:**
 
-The [Claritia forms](/products/forms) page shows how each part works.
+- **Asking less:** a question can stay hidden until an earlier answer calls for it, so most people see a shorter form.
+- **Keeping the source:** the page, the referrer, UTM tags and ad click IDs are saved for the first and the latest visit.
+- **Replying at once:** the workflow can wait, check an answer and send a second email. It can also post the answers in Slack.
+- **Blocking spam:** there's a Cloudflare bot check, and you can refuse disposable or free email addresses.
+- **Being clear about data:** the form can have a consent box and double opt-in, and you can set how long answers are kept.
+- **Popups:** they open on a click, after 10 or 30 seconds, or when someone is about to leave the page.
+
+**Who benefits most:** founders and small marketing teams whose leads come from a website. Salespeople who work in a CRM benefit too, because each lead arrives there with its answers.
+
+**Plans:**
+
+- **Free, $0:** 100 submissions and 500 emails a month for one person, with all the features above and a Claritia badge on the form.
+- **Growth, $59 a month, or $47 when you pay for a year:** 2,500 submissions, 10,000 emails, no badge, and connections to HubSpot, Pipedrive, Attio and other CRMs. Leads go to the CRM, and changes made there don't come back.
+- **Scale, $499 a month:** unlimited submissions, and Salesforce with changes going both ways.
+
+The [Claritia forms](/products/forms) page shows how each part works. In short:
+
+- **Strong fit:** small teams that want a form, an instant reply and email campaigns together.
+- **Look elsewhere if:** you need live chat, automatic lead assignment or a free plan for more than 100 leads a month. Claritia has none of those, and it can't tell you who visited without filling in a form. Tidio has the chat, and OptinMonster can show different popups on different pages.
 
 ### 2. HubSpot
 

@@ -52,7 +52,7 @@ There are four emails and one post, and each gives people a new reason to buy. A
 
 | Tool | Best for | What it makes from a prompt | Price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | A complete campaign | Plan, emails, posts, form and landing page | Free, then from $59 |
+| [Claritia](#1-claritia) | A complete campaign | Plan, tasks, emails, posts and form | Free, then from $59 |
 | [GetResponse](#2-getresponse) | Email with a landing page | Landing page, welcome email, newsletter | $19 for 1,000 contacts |
 | [Mailmodo](#3-mailmodo) | Emails people can answer directly | Interactive emails and automations | Free for 500 contacts, then $99 |
 | [Predis.ai](#4-predis-ai) | Images and short videos | Posts, ads, videos and captions | $32 |
@@ -60,7 +60,7 @@ There are four emails and one post, and each gives people a new reason to buy. A
 | [Anyword](#6-anyword) | Ad copy and headlines | Several versions of the text | $49 |
 | [HubSpot](#7-hubspot) | Campaigns that lead to a sales call | We couldn't tell from the page | From $20 per seat |
 
-The information comes from each company's pricing and feature pages, read on December 22, 2026.
+The information comes from each company's pricing and feature pages, read on December 22, 2026. Claritia's was checked on January 2, 2027.
 
 ### 1. Claritia
 
@@ -68,15 +68,36 @@ The information comes from each company's pricing and feature pages, read on Dec
 
 - **Best for:** making every part of a campaign from one description
 - **Pricing:** Free plan; Growth $59/month for 10,000 emails; Pro $199/month for 50,000; Scale $499/month for 200,000
-- **What stands out:** you see and edit the plan before anything is written
+- **What stands out:** the result is a working campaign with dates, drafts, tasks and a goal to measure
 
-[Claritia](/) is an AI marketing platform that creates a campaign in two stages. You describe the campaign in a sentence, and it first shows you a plan on a calendar. You can move the pieces around or delete the ones you don't want.
+[Claritia](/) is an AI marketing platform with a campaign generator built around its agent, Tia. You describe the campaign in a sentence. She writes the plan first and the drafts after it, and everything lands in one place where it can be edited, scheduled and measured. It sends the emails, publishes the posts and hosts the form itself, so there's no export step.
 
-Once the plan looks right, it writes the emails and the posts and builds the sign-up form and landing page. The AI agent, Tia, takes the tone, colors and fonts from your website, so the drafts should already look like yours. You then edit each piece and pick its date.
+![The sentence "Launch our spring release to free users" turned into a five-day plan of nine pieces in Claritia](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Making everything in one place helps most when details change. The price in the email, the price on the form and the start time in the post all come from the same campaign, so you're less likely to send people to a form with the wrong time on it.
+#### How one sentence becomes a campaign
 
-You can also save a finished [campaign](/platform/campaigns) as a template. If you run the same event every year, next year's version mostly needs new dates.
+1. **Choose Plan with Tia.** A new campaign can also start blank or from a template you saved earlier.
+2. **Write the request.** Include the offer, the date, the price and who it's for. Tia fills in the goal, the start and end dates and the brief.
+3. **Review the pieces.** The plan is a list of emails, posts and forms, each with its own date. Tasks for people are listed next to them. Delete what you don't need and drag the rest to other days on the calendar.
+4. **Get the drafts.** Tia writes the emails and builds the form in your brand's colors, fonts and tone. Posts are drafted when LinkedIn, Instagram, X or Facebook is connected. **Write all** fills any pieces that are still only ideas.
+5. **Approve and schedule.** You can do this for one piece or for all of them together. Each piece then shows whether it's Draft, Ready, Scheduled, Live, Done or Failed.
+
+#### Key features
+
+- **A brief that the pieces share:** the emails and posts are written from the same goal, audience and offer. That reduces the risk of two prices or two start times in one campaign.
+- **Forms with payment:** the form can charge through your own Stripe, PayPal or Square account, with a fixed price or one worked out from the answers. Payments are one-time. This is what a ticket sale needs, and it starts on Growth.
+- **Tests inside the email:** try up to 4 subjects, preview texts or whole emails on part of the list. Claritia sends the winner to the rest after the time you set, which is 4 hours by default.
+- **A reply for everybody who signs up:** every new form comes with a workflow that sends a confirmation and tells your team. Reminders before the event date can be added as further steps.
+- **Goal and sources:** the campaign header shows progress against a target number. Results then list sign-ups by source and by piece, using a link tag on the campaign's links.
+- **Campaigns as templates:** save a finished [campaign](/platform/campaigns) and start it again with a new date. Next year's user conference keeps the same pieces and spacing.
+
+![A sign-up form that Tia built from a description in Claritia, with a phone field added by a follow-up request](/assets/blog/ui/ui-forms-build.webp)
+
+#### Who benefits most
+
+- **Product marketers** who launch something every month get a full first version on the day the date is agreed.
+- **Event and community managers** can sell places, confirm them and remind people from the campaign that advertises the event.
+- **Small teams without a copywriter** start from drafts in their own style and spend their time on the facts.
 
 #### Claritia pros and cons
 
@@ -85,14 +106,15 @@ It's the best fit in this guide if you run campaigns regularly and each one need
 If you only need one email for one event, it's more than you need, and Mailmodo's free plan would do the job. If your campaigns depend on paid ads, look at Predis.ai for the images and Anyword for the copy.
 
 **Where Claritia shines:**
-- **The plan comes first**: You can check the order and the dates while they're still easy to change. We couldn't confirm that GetResponse's AI gives you dates at all.
-- **The form is included**: Forms and landing pages are part of the campaign, and paid plans can take payments on the form.
-- **Finished campaigns can be reused**: A saved template keeps the structure that worked, so you don't have to write a new prompt each time.
+- **You can correct the plan as a plan**: Order, dates and number of pieces are visible in one list. We couldn't confirm that GetResponse's AI gives you dates at all.
+- **The pieces are ready to send**: The output is a real email, post or form with its own editor, so there's no text to copy out.
+- **People and deadlines are included**: Tasks have an owner, a due date and what they're blocked by, so the plan covers the screenshot and the demo video too.
 
 **What could be improved:**
-- **No ads and no blog posts**: It creates email, social and forms, and the rest of your marketing needs another tool.
-- **Payments need a paid plan**: You can try them during the trial, but once it ends, taking money through a form means Growth or higher.
-- **Four networks only**: Posts go to LinkedIn, Instagram, X and Facebook. Ocoya covers TikTok and YouTube Shorts as well.
+- **No pictures, videos or ads**: Tia writes the posts, and you add images from your library or upload them. Predis.ai makes the visuals.
+- **Changes don't spread by themselves**: If the start time moves, you edit each piece that mentions it, or ask Tia to. Moving an email on the calendar changes its planned date only.
+- **Four networks**: Posts go to LinkedIn, Instagram, X and Facebook. Ocoya covers TikTok and YouTube Shorts as well.
+- **No ready-made campaign templates**: The first campaign starts from your sentence or a blank page.
 
 #### Claritia pricing
 
@@ -103,7 +125,7 @@ You can start free, and [paid plans](/pricing) include as many teammates and con
 - **Pro**: $199/month, or $159 paid yearly. 50,000 emails and 7,500 AI credits.
 - **Scale**: $499/month, or $399 paid yearly. 200,000 emails and 20,000 AI credits.
 
-There's also a 14-day trial of Pro that doesn't ask for a card.
+There's also a 14-day trial of Pro that doesn't ask for a card. It includes 1,000 emails and 100 AI credits in total, which is enough for one campaign.
 
 ### 2. GetResponse
 
@@ -260,7 +282,7 @@ It doesn't send email or build forms, so it can't run a campaign by itself. You 
 - **Team**: $79/month. 20 channels and 1,500 credits.
 - **Agency**: $199/month. 100 channels and 5,000 credits.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get a dated plan for your next event before anything is written.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and get a dated plan for your next event, with the first drafts.
 
 ### 6. Anyword
 
@@ -399,7 +421,7 @@ To catch this, go through each draft and ask where every fact came from. If it i
 
 Then test how the tool handles a correction. Ask it to remove the free months everywhere, and look at the reminder email and the form as well. If all of them were updated, the tool treats your campaign as one project. If only one changed, you'll need to fix every piece yourself when a detail moves.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own six facts, and check the plan before it writes the emails.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** with your own six facts, and check the plan before you read the emails.
 
 ## AI campaign generator FAQs
 

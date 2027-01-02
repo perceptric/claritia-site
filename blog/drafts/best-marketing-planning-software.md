@@ -45,7 +45,7 @@ You can do all of this in a spreadsheet, and for one campaign at a time that's f
 | [Asana](#6-asana) | Several campaigns at once | You | You | $99.96 |
 | [Trello](#7-trello) | Teams that want something simple | You, from a starter board | You | $20 |
 
-These are prices with yearly billing or a 12-month term, except for Averi, which only shows a monthly price. Averi's Team plan includes "up to 3 teammates", so ask whether that counts you. Okara doesn't say how many people can log in. We read each pricing page on December 22, 2026, and Claritia's a week later.
+These are prices with yearly billing or a 12-month term, except for Averi, which only shows a monthly price. Averi's Team plan includes "up to 3 teammates", so ask whether that counts you. Okara doesn't say how many people can log in. We read each pricing page on December 22, 2026, and Claritia's on January 2, 2027.
 
 ## 4 tools that write the plan with you
 
@@ -55,15 +55,41 @@ These are prices with yearly billing or a 12-month term, except for Averi, which
 
 - **Best for:** small teams where the person who plans the campaign also has to write it
 - **Pricing:** Growth is $59 a month, or $47 billed yearly, for any number of people
-- **What stands out:** the plan arrives with first drafts of everything in it
+- **What stands out:** the plan arrives with first drafts of its emails and forms, and tasks for the team
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts what's in it. You type your goal, for example "fill 180 more places at our September user conference," and it returns emails, posts and a sign-up form on a calendar, along with tasks for people on your team.
+[Claritia](/platform/campaigns) is an AI marketing platform with campaign planning built in. Each campaign holds the goal, the brief, the tasks, the calendar, the documents and the real emails, posts and forms. A planning tool such as ClickUp stores a card that says "write email 1." In Claritia the card's work is there too, and the finished email can be sent from it.
 
-The drafts are the main difference between this and a project tool. A task called "write email 1" looks small on a board, but it needs a quiet hour, and in a busy team it can wait for weeks while everything after it waits too. Here there's already a version to work on. It won't be perfect, but editing is much quicker than starting from nothing.
+![A Claritia campaign called Spring release with five tasks, their owners, due dates and status](/assets/blog/ui/ui-campaigns-team.webp)
 
-Once the campaign is running, workflows can follow up with people who fill in your form, and the results show which email or post brought them in. That gives you the number you need for your halfway check.
+#### How planning works in Claritia
 
-It only knows what you tell it, so mention the things that matter, such as a public holiday in the second week. It also only handles marketing. The venue, the speakers and the travel for the same event would need to be planned somewhere else.
+1. **Start the campaign.** Choose Blank, From a template or Plan with Tia, the AI agent.
+2. **Give a goal with a number.** From "180 more sign-ups for our September user conference," Tia writes the goal, start and end dates, brief, pieces and tasks. The campaign header then shows a progress meter against 180.
+3. **Assign the work.** Each task gets a person, a due date, a priority and labels. It can have subtasks and comments, and it moves through To do, Doing, In review, Blocked and Done.
+4. **Give Tia some of it.** Assign her "draft the speaker announcement," and the task comes back In review with a note on what to check.
+5. **Move the dates.** Drag any piece on the calendar. For a scheduled social post, the real post moves with it. For an email or form, only the planned date changes, so reschedule the send as well.
+6. **Check progress.** The Results tab lists sign-ups by source and by piece, which is the number you need for a halfway check.
+
+#### Key features
+
+- **Dependencies:** a task can show which other tasks it's blocked by. If the demo video is late, you can see that the page and the email are waiting for it.
+- **Four views of all campaigns:** table, board, timeline and calendar. You can save a view for the whole team, so everyone opens the same picture on Monday.
+- **Documents beside the plan:** a block editor holds briefs and notes. Tia can write a messaging guide, a launch checklist or a Q&A from the campaign.
+- **One approver per piece:** the piece can't be scheduled without that person's approval, and changing it asks them again. That answers the question of who signs off.
+- **Bulk actions:** Write all, Approve all and Schedule work on several pieces at once.
+- **Reusable plans:** a good campaign can be saved as a template. Give it a new start date for next quarter's webinar, and the structure stays.
+- **An activity log:** the Activity tab shows what changed, so nobody has to ask in a meeting.
+
+![A launch week in Claritia with nine pieces across email, forms, LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+#### Who benefits most
+
+- **Marketing leads** see the goal, the late tasks and the sign-ups on one screen, and can prepare a status update from it.
+- **Product marketers** get a launch plan and its drafts on the day the release date is set.
+- **Designers and developers who help out** receive a task with a date and the brief attached. They don't need a paid seat of their own.
+- **Founders** can read the plan and approve the announcement without following every comment.
+
+![Campaign results in Claritia with 214 sign-ups in 14 days, listed by email and social post](/assets/blog/ui/ui-campaigns-results.webp)
 
 #### Claritia pros and cons
 
@@ -73,13 +99,14 @@ If someone on your team enjoys writing and the problem is keeping track, you don
 
 **Where Claritia shines:**
 - **Drafts come with the dates**: You can start editing on the same day you set the goal.
-- **It writes emails**: None of the other three AI tools here mention email on their pricing pages.
+- **The plan reflects what really happened**: A piece shows Scheduled, Live or Failed because Claritia does the sending and posting. On a board, somebody has to move the card.
 - **It's one price for the team**: Four people pay $47 with yearly billing, and a fifth wouldn't change that.
 
 **What could be improved:**
-- **No ads and no blog articles**: Okara covers ads, and Averi covers articles.
-- **Only four networks**: Posts go to Instagram, Facebook, LinkedIn and X.
-- **Not for general projects**: It has simple tasks, but nothing like ClickUp's Gantt charts.
+- **Not for general projects**: Tasks belong to a marketing campaign, and there's nothing like ClickUp's Gantt charts. Keep venue, travel and product work in ClickUp or Asana.
+- **One level of approval**: A piece has a single approver, so a legal check followed by a manager's check can't be set up as a chain.
+- **No ready-made campaign templates**: You begin with Tia's plan, a blank page or a campaign you saved.
+- **A narrow set of channels**: Ads aren't covered, posts go to Instagram, Facebook, LinkedIn and X, and blog posts are written outside campaigns. Okara covers ads, and Averi covers articles.
 
 #### Claritia pricing
 
@@ -88,6 +115,9 @@ You can try Pro for 14 days without a card, then choose one of the [plans](/pric
 - **Free**: $0 for one person, with 100 AI credits and 500 emails a month.
 - **Growth**: $59/month, or $47 billed yearly. 2,000 AI credits, 10,000 emails and 5 social accounts.
 - **Pro**: $199/month, or $159 billed yearly. 7,500 AI credits, 50,000 emails and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly. 20,000 AI credits, 200,000 emails and 50 social accounts.
+
+Tasks, views, documents and approvals are on every plan, and only the limits change.
 
 ### 2. Averi
 

@@ -48,48 +48,70 @@ Email can't fix a confusing screen, though. If many people reply to say they wer
 | [Postmark](#6-postmark) | Codes and receipts that can't be late | Emails | $15, or a free plan |
 | [Brevo](#7-brevo) | Products with thousands of inactive accounts | Emails | $9, or a free plan |
 
-The prices were read on December 22, 2026, from each company's own page. Claritia's were read on December 29.
+The prices were read on December 22, 2026, from each company's own page. Claritia's were checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** the only marketer at a startup
-- **Pricing:** Free; $59/month for 10,000 emails; $199/month for 50,000; $499/month for 200,000
-- **What stands out:** it prepares a whole feature launch, including the social posts and landing page
+- **Best for:** the only marketer at a software company, covering launches, trial emails and app email together
+- **Pricing:** Free; $59/month for 10,000 marketing emails and 10,000 app emails; $199 and $499 for higher volume
+- **What stands out:** receipts, trial sequences and launch campaigns use one brand, one editor and one contact list
 
-[Claritia](/) is an AI marketing platform for planning and producing campaigns. For a SaaS company, that's most useful around launches. When you release a feature, trial users need one email and customers need another, and you probably want a LinkedIn post and a page to link to as well.
+[Claritia](/) is an AI marketing platform for [software companies](/solutions/saas). It sends the three kinds of email described above: app emails through an API, trial sequences through workflows, and news through campaigns. It adds social posts and forms for launches. Its weak spot is detailed product behavior, because a workflow can start from an app event but can't wait for a second one.
 
-You could type "we've added holiday planning, and trial users should try it first," and Claritia would draft all of those pieces in your brand and put them on a calendar. You edit them in the same place.
+![A receipt designed in Claritia with the API call that sends it, above a log of delivered app emails](/assets/blog/ui/ui-email-transactional.webp)
 
-It handles some of the routine email that [software teams](/solutions/saas) need too. An API call sends receipts and sign-in codes. A trial series can begin when someone fills in a Claritia form, and a [Stripe](/integrations/stripe) payment can end it, so new customers don't keep getting reminders that their trial is running out.
+#### How SaaS email works in Claritia
 
-Detailed product emails are where it falls behind the others here. There are no push or in-app messages and no ready-made connection to sign-in tools such as Clerk or Auth0. If your emails depend on the exact step where someone stopped, choose Loops.
+1. **Connect signups and payments.** New users from Clerk, Auth0 or Supabase Auth can start a workflow, and so can a new [Stripe](/integrations/stripe) customer or payment. Anything else, such as "trial started," is sent as an API event.
+2. **Get the app emails.** "Connect your app" drafts seven emails for a software product, in your brand. Your developer gets the code, or a prompt for an AI coding tool, and each template can be edited later without a release.
+3. **Set up the trial.** The ready-made Trial to paid workflow has four emails over 11 days and stops on a Stripe payment. You change the wording, the delays and the branches.
+4. **Launch features.** Describe the release, and Tia, the AI agent, plans the dates and drafts the emails and a waitlist form, plus posts for connected accounts. Free users and customers can each get their own email.
+
+#### Key features for SaaS
+
+- **Separate counts for app email:** receipts and sign-in codes have their own monthly allowance. A newsletter to every free account can't use up the emails your login page depends on.
+- **Event workflows:** up to ten conditions decide who enters, and steps include delays, branches, webhooks and Slack messages. One signup can send a welcome email and tell your team about a new trial.
+- **Content by plan:** a block can show only to people on a given plan or with a given tag. One changelog email can offer an upgrade to free users and a setup link to paying ones.
+- **Segments for inactive readers:** "Stripe customers who haven't clicked in 90 days" can be typed as a sentence and edited as a rule. Segments don't see page visits, purchases or revenue.
+- **Logs for support:** open a sent app email to see its timeline, its content and the data behind it. Resend works for 30 days.
+- **Launch tracking:** campaign results count form sign-ups by email and post, so you know if the waitlist grew from LinkedIn or from the newsletter.
+
+![A Claritia workflow for new Stripe customers with three emails and a two-day delay](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Who benefits most
+
+- **A solo marketer** can run a launch without separate tools for forms, posts and email.
+- **Founders** start with written trial and app emails, and only correct what doesn't match the product.
+- **Developers** send an event or one API call, then stop getting requests to fix wording.
+- **Support teams** can check which invoice email a customer received and send it again.
 
 #### Claritia pros and cons
 
-Claritia is a good match if you're responsible for launches, social media, landing pages and email, and there's nobody to hand any of it to.
+Claritia fits a small SaaS team that launches often, has one marketer, and wants the trial emails good enough without a specialist tool.
 
-If trial emails are the only thing you need, you'd be paying for a lot you won't use. Loops does that job better and costs $10 a month less at the start.
+If onboarding depends on the exact step where a user stopped, choose Loops. For in-app messages or push, it's Customer.io or Userlist, and Userlist also understands company accounts. A developer with no budget should start on Resend.
 
 **Where Claritia shines:**
-- **Launches take less time**: You start with drafts of every piece and only have to edit, so an announcement on short notice is manageable.
-- **You aren't charged for free users**: Contacts are unlimited, so 10,000 inactive accounts don't add anything to the bill until you email them.
-- **Everything else you'd promote with is there**: Forms, landing pages and four social networks come with the plan, which saves you two or three other subscriptions.
+- **Launches and lifecycle email share a home**: The person who announces a feature can also add it to the trial sequence the same day.
+- **Inactive accounts are free to keep**: 10,000 free users cost nothing until you email them, while Loops and Userlist count them.
+- **Trial reminders end on payment**: The ready-made workflow stops on a Stripe payment, which prevents the awkward "your trial is ending" email to a new customer.
 
 **What could be improved:**
-- **Limited view of what happens in your app**: Workflows start from forms, lists, orders and payments. Tools made for SaaS can react to almost anything your app reports.
-- **Email is the only way to reach users directly**: You'd need Customer.io for push or in-app messages.
-- **The price jumps at higher volume**: Growth goes up to 40,000 emails with extra packs. After that you're on Pro at $199.
+- **No check for what a user hasn't done**: The Wait for event step listens for an email click or a form, so "hasn't created a project" isn't a condition you can wait on.
+- **Stripe data is basic**: New customers and payments come in. Existing customers, renewals and cancellations don't.
+- **No open or click tracking on app emails**: You see that a code was delivered, and nothing after that.
+- **Email only inside the product journey**: There are no in-app or push messages. Texts need your own Twilio account.
 
 #### Claritia pricing
 
-You can test the full product for 14 days without a card. [Plans](/pricing) after that are:
+The trial gives you 14 days of Pro without a card, limited to 1,000 emails in all. The [plans](/pricing) are:
 
-- **Free**: $0 for a single user, with 500 emails and 100 AI credits each month.
-- **Growth**: $59/month with 10,000 emails, 2,000 AI credits and 5 social accounts. Another 10,000 emails cost $15.
-- **Pro**: $199/month with 50,000 emails, 7,500 AI credits and 15 social accounts.
-- **Scale**: $499/month with 200,000 emails, 20,000 AI credits and 50 social accounts.
+- **Free**: $0 for one user, with 500 marketing emails and 100 app emails a month.
+- **Growth**: $59/month with 10,000 of each kind, 2,000 AI credits and 5 social accounts. Another 10,000 marketing emails cost $15, up to three times.
+- **Pro**: $199/month with 50,000 of each kind, 7,500 AI credits and a custom tracking domain.
+- **Scale**: $499/month with 200,000 marketing emails, 250,000 app emails and 20,000 AI credits.
 
 ### 2. Loops
 
@@ -347,7 +369,7 @@ For this table, we assumed that every user gets four product or news emails and 
 |---|---|---|---|---|
 | Resend | App emails and contacts | $0 | $60 | $100 |
 | Loops | Contacts | $49 | $49 | Ask |
-| [Claritia](/pricing) | Emails | $59 | $89 | $199 |
+| [Claritia](/pricing) | Emails | $59 | $74 | $104 |
 | Customer.io | Emails, active and stored people | $38 to $48 | $89 to $139 | $183 to $283 |
 | Userlist | Users | $149 | $149 | $149 |
 | Postmark, receipts only | Emails | $15 | $15 | $15 |
@@ -357,9 +379,9 @@ A few notes on these numbers:
 
 - Loops costs $49 at 1,000 users because 5,000 emails is more than the free plan allows.
 - Customer.io has a range because the page doesn't make clear whether someone counts as active when you email them or only when they use your app.
-- Claritia's $89 is Growth with two extra packs of emails.
+- Claritia counts app emails apart from marketing emails, and Growth includes 10,000 of each. $74 is Growth with one extra pack of marketing emails, and $104 is Growth with three.
 
-Userlist changes the most in comparison with the others. At 1,000 users it's about three times the price of Loops, and at 10,000 it costs less than Claritia and Customer.io. Look at the column you expect to be in next year.
+Userlist changes the most in comparison with the others. At 1,000 users it's about three times the price of Loops, and at 10,000 it costs less than Customer.io. Look at the column you expect to be in next year.
 
 At 1,000 users, though, the differences are small enough that the price shouldn't decide it. Pick the one your team is most likely to use.
 

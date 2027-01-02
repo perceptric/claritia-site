@@ -183,7 +183,7 @@ MailerLite is the better choice if price matters most, or if you want the larger
 
 Claritia makes sense when the email is one part of a larger job. When the rowing club holds its open day, it needs an invitation, two reminders, posts for Instagram and Facebook, and a sign-up form. In Claritia, someone describes the open day in one line and gets all of those pieces as drafts, each with a date. Every volunteer can have a login, because teammates are unlimited on the paid plans. After the invitation goes out, the follow-up can depend on what each person did:
 
-![A follow-up in Claritia that sends one email to people who opened the first and another to people who didn't](/assets/blog/ui/ui-app-email.webp)
+![A follow-up in Claritia that sends one email to people who clicked in the first and another to people who didn't](/assets/blog/ui/ui-app-email.webp)
 
 You can also use the two together. Claritia connects to [MailerLite](/integrations/mailerlite), so the answers from a form can go straight into your MailerLite list.
 

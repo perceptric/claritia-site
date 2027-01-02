@@ -33,7 +33,7 @@ The last column is the monthly price for one person with a personal profile and 
 
 | Tool | Best for | PDF carousels | First comment | Replies | Price a month |
 |---|---|---|---|---|---|
-| [Claritia](#1-claritia) | Posts with an email and form behind them | Not listed | Not listed | Yes | $59 |
+| [Claritia](#1-claritia) | Posts with an email and form behind them | Not listed | No | Yes | $59 |
 | [Buffer](#2-buffer) | Most people starting out | Not listed | Paid plans | Yes | Free, or $12 |
 | [Taplio](#3-taplio) | People who find clients on LinkedIn | Yes, with a maker | Yes | Yes | From $39 |
 | [Typefully](#4-typefully) | Writers | Yes | Yes | Not listed | Free |
@@ -42,46 +42,68 @@ The last column is the monthly price for one person with a personal profile and 
 | [Metricool](#7-metricool) | Monthly reports | PDFs, but it doesn't say where | Not listed | Yes | $25 |
 | [HeyOrca](#8-heyorca) | Posts that several people work on | Not listed | Yes | $39 extra on Basic | Free, or $59 |
 
-"Not listed" means we couldn't find the feature on the company's website, so ask before you rely on it. Publer and SocialPilot mention first comments without saying they work on LinkedIn in particular. We read all of this on December 22, 2026, and Claritia's page on December 29.
+"Not listed" means we couldn't find the feature on the company's website, so ask before you rely on it. Publer and SocialPilot mention first comments without saying they work on LinkedIn in particular. We read all of this on December 22, 2026, and checked Claritia on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small businesses whose LinkedIn posts usually promote something
-- **Pricing:** Free plan; paid plans from $59/month, or $47 on yearly billing
-- **What stands out:** a LinkedIn post, an email and a sign-up form drafted from one goal
+- **Best for:** B2B software teams whose LinkedIn posts promote a webinar, a report or a demo
+- **Pricing:** Free plan with 1 social account; paid plans from $59/month, or $47 on yearly billing
+- **What stands out:** it writes from your own notes about your product and readers, and counts the sign-ups each post brings
 
-[Claritia](/) is an AI marketing platform that covers social posts, email and forms. It schedules to LinkedIn like the other tools here, but its main purpose is to run a whole campaign, with LinkedIn as one part.
+[Claritia](/) is an AI marketing platform that schedules to LinkedIn, Instagram, X and Facebook, and runs email campaigns and forms alongside them. On LinkedIn itself it does less than the specialists. It can't schedule a first comment, tag people or companies, or upload video, and PDF carousels aren't listed. Its strengths are the writing before the post and the results after it.
 
-Say you sell a security scanner and you're hosting an online roundtable for IT managers. Your LinkedIn post will reach some of the people who follow you. People who tried the product two years ago probably won't see it, so they need an email, and everyone needs a place to say they're coming. You type "20 IT managers at our March roundtable," and Claritia drafts all three on one calendar. You change what doesn't sound like you.
+![Notes that Claritia's AI works from: how the company sounds, who it writes for and what it wants this spring](/assets/blog/ui/ui-ai-notes.webp)
 
-Comments on your LinkedIn posts come into a [shared inbox](/platform/social), so a colleague can answer if you're busy. After the event, you can check whether the post or the email brought in more sign-ups.
+#### How LinkedIn posts are made in Claritia
 
-For LinkedIn on its own, there are two gaps. PDF carousels and first comments aren't listed on the plans page. If you use either one regularly, Publer or SocialPilot will suit you better.
+1. **Set up the brand once.** Claritia reads your website and saves a summary of your voice. It also suggests facts about your offer, audience, problem and competitors, each with the exact quote from your site. Only the ones you confirm are used as facts.
+2. **Add notes.** A note is a goal, an audience, a lesson or a fact, and a workspace holds up to 60. "We write for IT managers at companies with 50 to 500 people" is a useful one. Every teammate's drafts use the same notes.
+3. **Ask for the post.** You tell Tia, the AI agent, what you want to say. For a security scanner that could be "invite IT managers to our March roundtable on alert fatigue". You can paste or dictate the details, or attach a CSV or text file.
+4. **Edit each version.** If the post also goes to X, you write or generate a shorter version beside the LinkedIn one. On X it can be a thread.
+5. **Schedule and reply.** You pick a slot, and the comments that follow come into a [shared inbox](/platform/social), where a colleague can answer as the account.
+
+#### Key features
+
+- **Brand book:** you can list words to use, words to avoid and rules for the tone. If your founder never says "leverage", you only have to write that down once.
+- **Claim checking:** Tia has a ready skill called Verify claims. It's worth running before a post with numbers in it goes to an audience of specialists.
+- **A weekly rhythm:** "Next available slot" and "Fill with Tia" keep the coming week's times filled with drafts. You delete what you don't like and edit the rest.
+- **One-by-one approval:** "Approve posts" takes a reviewer through the waiting drafts. In a campaign, you can name the one person who has to say yes, which suits a post written for a director.
+- **Campaigns around a post:** the roundtable can have its LinkedIn posts, an invitation email and a sign-up form in one plan, with dates and tasks.
+- **Sign-ups by source:** the campaign's results count form sign-ups for each post and email, so LinkedIn can be compared with your mailing list directly.
+
+![Results of a report launch in Claritia, where a LinkedIn post brought 71 sign-ups and the email brought 58](/assets/blog/ui/ui-app-results.webp)
+
+#### Who benefits most
+
+- **B2B marketers** can show how many registrations came from LinkedIn, which likes and impressions don't tell a sales team.
+- **Founders who post between meetings** get a draft based on their own notes and spend their time on the opinion in it.
+- **Sales and customer success** can answer questions under a post from the inbox and add a demo request form to the reply.
 
 #### Claritia pros and cons
 
-If you promote events, reports, offers or consultations on LinkedIn, Claritia takes care of the pieces that usually get forgotten, such as the form and the invitation email. The price includes your whole team.
+If you promote events, reports or trials on LinkedIn, Claritia takes care of the pieces that usually get forgotten, such as the form and the invitation email. The price includes your whole team.
 
-If you only want one post to go out each Tuesday, it's more than you need. Buffer will do that for nothing.
+If you only want one post to go out each Tuesday, it's more than you need. Buffer will do that for nothing, and Taplio does far more on LinkedIn itself for $39.
 
 **Where Claritia shines:**
-- **It's more than a post**: The form and email are ready at the same time, so interested readers have somewhere to go.
-- **It writes in your tone**: The AI agent learns from your website, and you can edit the notes it keeps if it gets something wrong.
+- **Drafts with real context**: Confirmed facts and shared notes mean less rewriting than a blank AI prompt.
+- **A number you can take to sales**: A campaign counts sign-ups per post, and the social analytics show the total for 7, 30 or 90 days.
 - **Any colleague can help**: Paid plans have unlimited teammates, where Buffer and SocialPilot charge more for extra people.
 
 **What could be improved:**
-- **No carousels or first comments listed**: These are two of the most used LinkedIn features.
-- **One social account on Free**: You can connect your profile or your page, but not both.
-- **High price for scheduling only**: Taplio does much more on LinkedIn itself for $39.
+- **No first comments or tags**: If you put your links in the first comment, choose SocialPilot, Taplio or Typefully.
+- **No carousels listed**: The post editor takes pictures. Publer publishes PDF carousels for much less.
+- **One social account on Free**: A personal profile and a company page need two, which means a paid plan.
+- **Results can't be exported from the social screen**: If you send a monthly LinkedIn report, Metricool makes one as a PDF.
 
 #### Claritia pricing
 
-[Every plan](/pricing) includes social posts, email and forms:
+[Every plan](/pricing) includes social posts, email and forms. Writing uses AI credits, and a chat step costs one credit on the default model:
 
 - **Free**: $0 for 1 person and 1 social account, with 500 emails and 100 AI credits a month.
-- **Growth**: $59/month, or $47 on yearly billing.  Up to 5 social accounts, 10,000 emails and 2,000 AI credits a month.
+- **Growth**: $59/month, or $47 on yearly billing. Up to 5 social accounts, 10,000 emails and 2,000 AI credits a month.
 - **Pro**: $199/month, or $159 on yearly billing. Up to 15 social accounts, 50,000 emails and 7,500 AI credits a month.
 - **Scale**: $499/month, or $399 on yearly billing. Up to 50 social accounts, 200,000 emails and 20,000 AI credits a month.
 

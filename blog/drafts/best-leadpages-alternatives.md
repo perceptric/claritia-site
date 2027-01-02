@@ -50,48 +50,69 @@ All prices below are billed monthly for 2,500 contacts and about 10,000 emails a
 | [AWeber](#7-aweber) | Help from a real person | Unlimited on Plus | Everyone on Plus | $55 |
 | [ClickFunnels](#8-clickfunnels) | Selling courses and products | Unlimited funnels, for now | 2 people | $97 |
 
-Prices come from each company's pricing page, read on December 22, 2026 (Claritia's on December 29).
+Prices come from each company's pricing page, read on December 22, 2026 (Claritia's on January 2, 2027).
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that promote something new every month
+- **Best for:** small software teams that used Leadpages for sign-up pages and want the email in the same tool
 - **Pricing:** Free for one person; paid plans at $59, $199 and $499 a month; 14-day trial of Pro
-- **What stands out:** the social posts that lead people to the page are part of the same plan
+- **What stands out:** a form, a simple page, the follow-up emails and the social posts, with unlimited logins on paid plans
 
-[Claritia](/platform/forms) is an AI marketing platform that covers campaigns, email, social posts, and forms with landing pages. You type in what you're promoting, for example "fill the beginner workshop on June 10," and it drafts the page, the form and the email people get after they sign up. The drafts use the colors, fonts and tone it picked up from your website.
+[Claritia](/platform/forms) is an AI marketing platform for email, forms, social posts and campaigns. It can replace the form, the connection and the email tool behind a Leadpages page. It can't replace the page editor: there are no page templates, no free layout, no heatmaps and no split tests. Teams that publish many different pages or buy ads should read on to another tool, or stay.
 
-It can also write posts for Instagram, Facebook, LinkedIn and X from the same plan, and puts everything on one calendar. That's the clearest difference from the other seven tools, which leave social media to you. You can change any draft.
+![A page for a planning workshop that Claritia wrote from one line, with the sign-up field at the bottom](/assets/blog/ui/ui-forms-landing-page.webp)
 
-After the sign-up, an automated workflow can take over. It might send a confirmation, wait two days, and then send a different message to people who answered a question a certain way. The page itself goes on your own website.
+#### How Claritia replaces Leadpages and an email tool
 
-What you'd miss from Leadpages is the optimization side. Claritia has no heatmaps, no split tests for pages, and no pages that change to match an ad.
+1. **Rebuild the form.** Type what you need, or upload a screenshot of the old one in the form studio. Claritia recreates the questions and applies your brand.
+2. **Add a page if you need one.** From the form's Share tab, Tia, the AI agent, writes a hero, a short text, three points, the form and a button. You can also embed the form in a page on your own site.
+3. **Complete the workflow.** The form already sends a confirmation and tells your team. You add a delay, a second email or a branch for people who gave a certain answer.
+4. **Move the contacts.** Upload a CSV, or bring contacts, status and tags from Mailchimp, Kit or beehiiv. Automations and templates don't come along, so plan time to rebuild them.
+
+#### Key features for lead pages
+
+- **Hosting choices:** Claritia hosts the page, or it goes on your WordPress or Shopify site. Your own domain through Claritia needs Scale.
+- **Follow-up with conditions:** a workflow can wait up to 90 days for a click or a form, then take one of two paths. It can also send people a reminder some days before an event date.
+- **Demo booking on the last screen:** the thank-you page can show Calendly, Cal.com, HubSpot Meetings or Google Calendar, so a lead picks a time while they're still there.
+- **Popups on the same form:** the form can also open on exit intent, on a click, or after 10 or 30 seconds on your website.
+- **Promotion in the same plan:** a campaign holds the announcement email and the posts for LinkedIn, Instagram, Facebook and X, with dates, tasks and one approver per piece.
+- **Results by source:** sign-ups are counted for each email and post that carries the campaign's link tag.
+
+![Form sign-ups from one launch in Claritia, split between two emails, an Instagram post and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
+
+#### Who benefits most
+
+- **Teams locked out by the single Leadpages seat** can give marketing, sales and the founder a login each.
+- **Product marketers** get the webinar form, its confirmation and the invitation email from one brief.
+- **Founders** pay one bill and no longer check if the sign-up reached the newsletter tool.
 
 #### Claritia pros and cons
 
-Claritia is a good replacement if you were using Leadpages, an email tool and a social scheduler to promote the same few things. At $59, it costs less than Leadpages and MailerLite together, and the work happens in one place.
+At $59 a month, Claritia costs $23 less than Leadpages Business with MailerLite Comfort, and it adds the social posts.
 
-It's a poor swap if you use Leadpages for its tests. You'd be better off staying where you are. If all you send is a plain newsletter, MailerLite costs $26 a month less.
+It's the wrong move if your pages are the product of your work. Keep Leadpages for tests and ad matching. MailerLite gives you more control over a page for $33, AWeber Plus has no page limit, and Systeme.io is the cheapest way to sell from a funnel.
 
 **Where Claritia shines:**
-- **You promote the page from the same tool**: Emails and posts point to the right page from the start, so there's no copying links between apps.
-- **The whole team can edit**: Every paid plan has unlimited teammates, which fixes one of the main complaints about Leadpages.
-- **Your list can grow for free**: Contacts aren't limited on any plan. You pay for the emails you send instead.
+- **No link between two tools**: The form, the contact and the email are in one account, so a sign-up can't get lost on the way.
+- **Everyone can edit**: Logins are unlimited from Growth. Leadpages asks $199 a month for three seats.
+- **The form asks better questions**: Logic, calculations and 77 field types let you sort demo requests before anyone calls.
 
 **What could be improved:**
-- **Nothing for testing pages**: If you regularly compare headlines, you'll lose a feature you depend on.
-- **Follow-ups from your own domain cost more**: Campaigns go out from your domain on every plan, but form follow-up emails only do so from Pro, at $199.
-- **Four social networks only**: TikTok, YouTube, Pinterest and Threads aren't covered.
+- **A basic page builder**: You edit text and images in fixed sections. A detailed product page belongs on your website or in another tool.
+- **Nothing for testing pages**: You can A/B test emails only.
+- **Your own domain costs more for follow-ups**: Newsletters use it on every plan, but the emails after a form need Pro at $199.
+- **A monthly limit on answers**: Growth includes 2,500 submissions. Leadpages doesn't limit traffic.
 
 #### Claritia pricing
 
-With 2,500 contacts and weekly emails, Growth is the plan you'd need:
+A weekly email to 2,500 contacts takes about 10,000 emails a month, so Growth is the plan to compare:
 
-- **Free**: $0 for one person. 500 emails and 100 form submissions a month.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 2,500 submissions, with CRM sync.
+- **Free**: $0 for one person. 500 emails and 100 form submissions a month, with a badge on the form.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 2,500 submissions, payments on forms and CRM sync.
 - **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 10,000 submissions.
-- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and unlimited submissions.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails, unlimited submissions and your own domain for forms.
 
 ### 2. MailerLite
 
@@ -456,7 +477,7 @@ Carrd, at $19 a year, if you only need the page. For pages and email with a list
 
 ### Can I use my own domain?
 
-Usually, but check the plan. Claritia puts the page on your website, Systeme.io includes one custom domain for free, and ClickFunnels Launch has five.
+Usually, but check the plan. Claritia hosts the page or puts it on your WordPress or Shopify site, and its own-domain option needs the Scale plan. Systeme.io includes one custom domain for free, and ClickFunnels Launch has five.
 
 ### Which alternative is best for a SaaS company?
 

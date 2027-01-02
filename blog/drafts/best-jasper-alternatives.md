@@ -48,7 +48,7 @@ The last column shows what each tool costs a small company where three people ea
 | [Simplified](#7-simplified) | Images and design | Posted on social media | $39, billed yearly |
 | [Claude](#8-claude) | General writing with your own instructions | You copy it | $60 |
 
-We read these prices on each company's website on December 22, 2026, and Claritia's on December 29. Except for Simplified, they're for monthly billing.
+We read these prices on each company's website on December 22, 2026, and Claritia's on January 2, 2027. Except for Simplified, they're for monthly billing.
 
 ### 1. Claritia AI
 
@@ -58,13 +58,34 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 - **Pricing:** a Free plan, then $59/month for Growth or $199/month for Pro
 - **What stands out:** what it writes goes out from the same place
 
-[Claritia AI](/platform/ai) is the AI agent inside [Claritia](/), a marketing platform for campaigns, email, social posts and forms. You can use it like Jasper and ask for a single piece of copy, but it works best when you give it a goal. If a company that makes an online whiteboard types "get 300 people to our October launch webinar," it plans the emails, the posts and a sign-up form that a campaign like that needs, and drafts all of them.
+[Claritia AI](/platform/ai) is the writing agent inside [Claritia](/), a marketing platform for campaigns, email, social posts and forms. It's called Tia. You can ask for one piece of copy, as you would in Jasper, or give it a goal and get a set of emails, posts and a form. The draft opens as a designed email or a real post, ready to edit and schedule.
 
-The agent is called Tia. It reads your website to learn your tone, colors and fonts, and keeps notes on what it finds. Jasper asks you to set up brand voices yourself, while here you check what was picked up and correct it.
+![Notes in Claritia on how a brand sounds and who it writes for, one learned from the website and one edited by a teammate](/assets/blog/ui/ui-ai-notes.webp)
 
-The finished email appears next to the chat, already designed. You can change a line and choose a day for it to go out. Social posts work the same way, so nobody has to move text from one tool into another.
+#### How brand voice works in Claritia
 
-It isn't a replacement for everything Jasper does. It doesn't write blog articles, and there's no image editor for removing backgrounds or enlarging photos.
+1. **It starts from your website.** The import reads your home page and one more page, then writes a voice summary. You don't have to upload samples.
+2. **You tighten it in the brand book.** Add a tone, a tagline, words to use, words to avoid and your own rules. This is the place to paste a voice you saved from Jasper.
+3. **You confirm the facts.** The import also suggests your offer, audience, problem, proof, competitor and goal, each with the sentence it came from. Tia only uses the confirmed ones as facts.
+4. **It keeps learning.** Notes such as "we say plan, never solution" are saved for the whole team, up to 60 of them. Every teammate's chat uses the same set.
+
+#### From the draft to the inbox
+
+- **The email editor:** Tia's draft appears on a canvas with your colors and logo. Click any line to rewrite it, or ask for "a shorter intro." Different versions can sit side by side, with phone and dark previews.
+- **Comments and history:** teammates can pin a comment to a part of the email, and older versions can be restored. Jasper keeps document collaboration on its Business plan.
+- **Subject line tests:** send up to 4 versions of the subject, the preview text or the full email to a part of your list. The one with more clicks or opens goes to the rest automatically. It's a way to settle the headline debates that Anyword answers with a prediction.
+- **Editing skills:** Proofread, Verify claims, Pre-send check and Improve open rates are four of the 15 ready skills. Verify claims looks for statements you haven't backed up.
+- **Posts by network:** one text becomes a version for LinkedIn, Instagram, X or Facebook, with a counter for the shortest limit.
+- **Personal details in the copy:** blocks can change by name, company, plan, tag or custom field. One email can then speak to trial users and paying customers separately.
+
+![An A/B test in Claritia where the second subject line won with 4.6% clicks and was sent to everyone else](/assets/blog/ui/ui-email-ab-test.webp)
+
+#### Who benefits most
+
+- **Product marketers** who write launch emails and posts can schedule them in the tab where they were drafted.
+- **Small teams with several writers** share one voice, one word list and one set of facts without a seat for each person.
+- **Founders** can describe a launch webinar in one sentence and get the invitation, the reminder and the posts.
+- **Editors and team leads** can be named as the approver of a piece. If the text changes later, their approval is asked for again.
 
 #### Claritia AI pros and cons
 
@@ -72,19 +93,20 @@ Choose Claritia if most of what you wrote in Jasper was emails and social posts,
 
 If you used Jasper mainly for blog posts, go with Averi. If you only need captions, Buffer is simpler, cheaper and covers more networks.
 
-**Where Claritia AI shines:**
-- **Drafts turn into sent emails**: The step where most copy gets forgotten isn't there, because the text is already in the tool that sends it.
+**Where Claritia shines:**
+- **Drafts turn into sent emails**: The text is already in the tool that sends it, with the audience and the design in place.
 - **Three people cost the same as one**: Growth has unlimited teammates, while three Jasper Pro accounts cost $148 more each month.
-- **It plans as well as writes**: You can start from a goal, and it suggests which emails and posts you need.
+- **You learn from the copy**: Clicks per link and sign-ups per piece show which wording worked. A separate AI writer never sees those numbers.
 
 **What could be improved:**
-- **No blog writing**: You'd need a second tool, or a person, for articles.
-- **Fewer image features than Jasper**: If you regularly edit photos, Simplified is a closer match.
+- **Blog writing is limited**: Tia can turn pasted notes into a post and publish it to WordPress, Webflow, Shopify, HubSpot or Ghost. It doesn't offer keyword research, an SEO score or pictures.
+- **No image tools**: Tia can't create or edit a picture. If you regularly edit photos, Simplified is a closer match.
+- **Little material for the chat to read**: You can attach one CSV or text file, so the text of a PDF style guide has to be pasted in.
 - **Only four social networks**: Those are LinkedIn, Instagram, X and Facebook. Blaze and Buffer both go much further.
 
 #### Claritia AI pricing
 
-Everyone on your team is included in the [paid plans](/pricing). Paying for a year brings each of them down:
+Everyone on your team is included in the [paid plans](/pricing). Writing uses AI credits, at 1 for each chat step on the default model:
 
 - **Free**: $0 for one person, with 500 emails and 100 AI credits a month.
 - **Growth**: $59/month, or $47 on a yearly plan, with 10,000 emails and 2,000 credits.
@@ -443,7 +465,7 @@ It can be, for drafts. As with Claude, you write the instructions yourself and m
 
 ### Which Jasper alternative is best for blog posts?
 
-Averi, because it also chooses topics and publishes the articles. Blaze writes blog posts too, starting with its Growth plan. Claritia doesn't write them.
+Averi, because it also chooses topics and publishes the articles. Blaze writes blog posts too, starting with its Growth plan. Claritia can turn your notes into a post, without keyword research or an SEO score.
 
 ### Do I need an AI writer at all?
 

@@ -177,7 +177,7 @@ Many small teams compare these two tools when they need something simpler than e
 
 [Claritia](/) is our agentic marketing platform, and it starts with the writing. You type a line such as "Get sign-ups for our free puppy checklist," and it writes the page with the form already in it, and the emails that go out afterward. You put the page on your own site. A follow-up can also change depending on what the reader does:
 
-![A follow-up in Claritia that sends a report, waits two days, then sends a different email to people who didn't open it](/assets/blog/ui/ui-app-email.webp)
+![A follow-up in Claritia that sends a report, waits two days, then sends a different email to people who didn't click in it](/assets/blog/ui/ui-app-email.webp)
 
 It also writes the posts that bring people to the page, for LinkedIn, Instagram, X and Facebook.
 

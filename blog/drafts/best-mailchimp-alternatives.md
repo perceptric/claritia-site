@@ -38,7 +38,7 @@ If it's still too expensive, or if price was never the problem, here are the too
 | [beehiiv](#8-beehiiv) | Newsletters that earn money | 2,500 people | $0, or $79 with automations |
 | [AWeber](#9-aweber) | Help from a support team | None listed | $35 |
 
-The prices were read on December 22, 2026, and Claritia's on December 29. They're for one month, billed monthly unless the table says otherwise.
+The prices were read on December 22, 2026, and Claritia's on January 2, 2027. They're for one month, billed monthly unless the table says otherwise.
 
 ### 1. Claritia
 
@@ -46,40 +46,63 @@ The prices were read on December 22, 2026, and Claritia's on December 29. They'r
 
 - **Best for:** small teams that promote the same thing by email, on social media and with a form
 - **Pricing:** Free plan; Growth $59/month; Pro $199/month; Scale $499/month
-- **What stands out:** you describe a launch or an offer, and it drafts everything needed to promote it
+- **What stands out:** the bill follows the emails you send, and it imports Mailchimp contacts, tags and unsubscribes directly
 
-[Claritia](/) is an AI marketing platform that brings email, social posts and forms into one place. With Mailchimp, you usually begin with a blank email and then repeat the same news on LinkedIn, Instagram and a sign-up form in other tools. With Claritia, a company that makes an e-signature app could type a goal such as "Get 150 people to our May 14 webinar on contract templates," and it drafts all of those pieces and puts them on a calendar.
+[Claritia](/) is an AI marketing platform with an email editor, automated workflows, social scheduling and forms. For someone leaving Mailchimp, two things change. Contacts are never counted, so the people who've unsubscribed don't affect the bill. And a campaign holds the email, the social posts and the sign-up form together, where Mailchimp is mostly about the email. This [comparison of Claritia and Mailchimp](/compare/mailchimp) goes through the two side by side.
 
-You check each one and change whatever is wrong. After someone signs up, a workflow can send a confirmation, wait a few days and follow up with a reminder, and it can take a different path for people who didn't open the first email.
+#### How moving from Mailchimp to Claritia works
 
-The way it charges is different too. You pay for the emails you send, and contacts are unlimited, so the unsubscribed people who push up a Mailchimp bill have no effect here. The other side of that is that writing more often costs more.
+1. **Connect the old account.** Under Apps > Migrate, Claritia copies your Mailchimp contacts with their status and tags. People who unsubscribed come over as blocked, so a campaign can't reach them by mistake.
+2. **Import the brand.** You enter your website's address. Claritia saves the logo, colors, fonts, button style and a summary of how you write, and you can edit all of it.
+3. **Connect the sending domain.** A wizard works out who hosts your DNS and lists the DKIM, SPF and DMARC records to add.
+4. **Plan the first campaign.** You type a goal, such as "Get 150 people to our May 14 webinar on contract templates." Tia, the AI agent, writes a brief, dates, tasks and drafts of the emails and the form. Post drafts are included once a social account is connected.
+5. **Rebuild the automations.** Mailchimp's automations don't transfer, and neither does the template library. A single email can come over if you paste its HTML, which Claritia turns into blocks. You start from one of 28 ready workflows or from a blank one.
 
-Mailchimp is ahead in a few areas. It connects to more than 300 apps, while Claritia connects to about 65, so check that the ones you depend on are covered. This [comparison of Claritia and Mailchimp](/compare/mailchimp) goes through the differences in more detail.
+![A five-day campaign for a product release in Claritia, with a sign-up form, emails and posts for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-campaigns-calendar.webp)
+
+#### Key features
+
+- **Campaign calendar:** every dated email, post and form appears in one month view. You drag a scheduled post to a new day and the real post moves with it. For an email, dragging changes the planned date only, and you reschedule the send in the email itself.
+- **Email editor:** you ask Tia for a change or click the text and type. There are 112 email templates and 29 ready sections, and you can preview an email as it looks in Gmail, Apple Mail, Outlook and Yahoo, with phone and dark views.
+- **Longer automations:** a workflow can have up to 50 steps, with delays, if/else branches, A/B splits and Slack messages. Mailchimp Essentials stops at four. The webinar workflow, for example, sends five emails over 12 days.
+- **Segments from a sentence:** you write "customers who haven't clicked in 90 days" and Claritia turns it into a rule you can edit. The number of matching people updates as you change it, and new matches join on their own.
+- **Sign-up forms that start the follow-up:** each new form comes with a confirmation email to the person and a notice to your team. You can embed it, show it as a popup or share it as a link or QR code.
+- **Results by source:** a campaign shows how many sign-ups came from each email and post. Opens and clicks are in the email reports, with Apple's automatic opens and bots left out.
+
+![An email about a new feature in Claritia's editor, with the request typed on the left and the heading selected for editing](/assets/blog/ui/ui-email-write.webp)
+
+#### Who benefits most
+
+- **A marketer working alone** writes one brief and gets first drafts for every channel, so the date and the offer are the same in all of them.
+- **Teams with a long, old list** can keep past customers and unsubscribed people on file without cleaning the list to save money.
+- **Companies with more than five people in the account** can add everyone. Mailchimp's Standard plan stops at five logins.
+- **Founders who run webinars and launches** see which email or post brought the sign-ups.
 
 #### Claritia pros and cons
 
-If a couple of people at your company look after the newsletter, the social accounts and the sign-up forms, Claritia can replace several tools at once and save a good part of the time that work takes.
+Claritia pays for itself when it replaces a social scheduler and a form builder as well as Mailchimp, or when the same few people do all three jobs.
 
-If you only send a newsletter, MailerLite and EmailOctopus do that for less. A large online store will get more from Klaviyo, which knows far more about each shopper's orders.
+If you only send a newsletter, MailerLite and EmailOctopus cost less. A large online store should choose Klaviyo, since Claritia has no order history, no products pulled in from the store and no revenue reports.
 
 **Where Claritia shines:**
-- **One message in every place**: Your email, posts and form are written from the same goal, so the date and the offer match everywhere.
-- **No charge for contacts**: You can keep past customers and people who've unsubscribed on file without watching a limit.
-- **Everyone can log in**: Paid plans include unlimited teammates, where Mailchimp's Standard plan stops at five.
+- **Unsubscribed contacts are free**: There's nothing to archive every few months, and no price step at 2,500 people.
+- **A direct importer for Mailchimp**: Tags and unsubscribes arrive with the contacts, which removes the riskiest part of the move.
+- **One plan for the whole promotion**: Emails, posts and forms share a goal, a calendar and a brand.
 
 **What could be improved:**
-- **Fewer integrations**: About 65 is a long way behind Mailchimp's 300, and there's no Zapier app to fill the gaps.
-- **Four social networks**: TikTok, YouTube and Pinterest aren't supported.
-- **The Free plan is limited**: You get 500 emails a month and a single user, which is about the same as Mailchimp's free plan.
+- **Fewer integrations**: Mailchimp's directory has more than 300 apps and Claritia's is much shorter. There's no Zapier app yet, so look up the ones you depend on first.
+- **Writing often costs more**: 10,000 people fit Growth with three extra packs at one email a week. At two a week you'd need Pro with three extra packs, or $229.
+- **Four social networks**: LinkedIn, Instagram, X and Facebook are covered. TikTok, YouTube and Pinterest aren't.
+- **The Free plan is for trying it out**: It sends as few emails as Mailchimp's, and has one user.
 
 #### Claritia pricing
 
-Choose a [plan](/pricing) by adding up your emails for a month:
+To find your [plan](/pricing), multiply your readers by the emails each one gets in a month:
 
-- **Free**: $0 for 500 emails.
-- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails.
-- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly, for 200,000 emails.
+- **Free**: $0 for 500 emails, 100 form submissions and one social account.
+- **Growth**: $59/month, or $47 billed yearly. It sends 10,000 emails and takes up to three extra packs of 10,000 at $15.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, plus links that use your own tracking domain.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and two-way Salesforce sync.
 
 ### 2. MailerLite
 
@@ -435,7 +458,7 @@ Be careful with Mailjet's daily limit. At 200 emails a day, a newsletter to 1,00
 4. **Replace the forms on your website.** Until you do, new sign-ups will keep going to Mailchimp.
 5. **Keep both accounts open** until a full week has gone by without problems.
 
-Claritia's importer brings in names, tags, sign-up dates and unsubscribes directly from Mailchimp. This [step-by-step guide to moving](/blog/move-from-mailchimp-to-claritia) covers what to check in the first week.
+Claritia's importer brings in contacts, tags and unsubscribes directly from Mailchimp. This [step-by-step guide to moving](/blog/move-from-mailchimp-to-claritia) covers what to check in the first week.
 
 ## When to Stay With Mailchimp
 

@@ -4,7 +4,7 @@ description: Compare 8 lead generation form builders on free plans, prices and w
 category: Forms
 kind: integration
 date: 2026-10-31
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Almost any form tool can collect a name and an email address. For lead generation, what matters more is what happens in the next few minutes, because people who ask you for a quote have often asked two other companies as well. The one that replies first has a head start.
@@ -66,7 +66,7 @@ If you only looked at clicks, you'd put more money into the wrong ad.
 | [Unbounce](https://unbounce.com/) | Ad landing pages | The lead is passed to your other tools | 14-day trial | $29 a month |
 | [Zoho Forms](https://www.zoho.com/forms/) | Teams on Zoho CRM | The lead goes to Zoho CRM | 500 submissions, 3 forms | $10 a month, billed yearly |
 
-We read these prices on December 22, 2026, with a few exceptions: Unbounce's are from December 28, and Claritia's and Zoho Forms' from December 29.
+We read these prices on December 22, 2026, with a few exceptions: Unbounce's are from December 28, Zoho Forms' from December 29, and Claritia's from January 2, 2027.
 
 The free plans differ a lot. HubSpot isn't in this chart because its pricing page doesn't mention a submission limit for forms:
 
@@ -104,9 +104,17 @@ Zoho Forms would be free at both sizes. Typeform also sells extra responses on B
 - **Pricing:** Free plan; Growth $59 a month; Pro $199; Scale $499; free 14-day trial
 - **What stands out:** the follow-up can change depending on what the lead answered
 
-[Claritia](/) is an AI marketing platform that combines forms with email, social posts and campaigns. It can write a lead form from one sentence or by reading your website, and there are 1,000 templates if you'd rather start from something finished.
+[Claritia](/) is an AI marketing platform that combines forms with email, social posts and campaigns. For lead generation, its strength is the part after the form: each submission starts an email workflow, and the answers decide what that workflow does. The form builder itself covers logic, pages, calculations and more than 1,000 templates.
 
-The follow-up is what makes it a good fit for lead generation. The AI drafts an email in your tone of voice, and every new lead gets it right after submitting. For the connector company above, it might look like this:
+### How a lead form works in Claritia
+
+1. **You say what a good lead looks like.** For example, "a quote form for software companies that need a custom connector, and ask which two apps and how soon." Tia, the AI agent, turns that into questions.
+2. **You qualify inside the form.** A question about budget can appear only after someone picks "this quarter", and people who aren't a fit can be sent to an early ending with a link to your docs.
+3. **You write the first reply.** Every new form already has a workflow with a confirmation email and a notice to the team. Tia can rewrite the text in your tone of voice.
+4. **You add what comes next.** Waits, if/else branches, Slack messages and more emails go under the confirmation.
+5. **Each lead moves through it alone.** You can open a contact and see what they answered, which emails they got and what they clicked.
+
+For the connector company above, the first email might look like this:
 
 :::email
 from: The connector company
@@ -116,11 +124,28 @@ To help us get it right, please reply with the names of the two apps and a link 
 button: See connectors we've built
 :::
 
-You can also treat leads differently. The workflow below checks one answer from a quote form. Large teams go to a list and trigger a Slack message, and everyone else gets a quote email with a second one two days later:
+The workflow below checks one answer from a quote form. Large teams trigger a Slack message, and everyone else gets a quote email with a second one two days later:
 
 ![A Claritia workflow that starts from a quote form, checks one answer, and follows up differently on each side](/assets/blog/ui/ui-forms-follow-up.webp)
 
-For tracking, hidden fields catch UTM tags, and you can add Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags on any plan. On paid plans, leads are also sent to HubSpot, Pipedrive, Attio and other CRMs. You can read more about the [HubSpot integration](/integrations/hubspot).
+### Key features for lead generation
+
+- **Follow-up timing:** a delay can last up to 365 days, or end on chosen weekdays at a set hour. A lead who writes on Friday night can get the second email on Tuesday at 9:00.
+- **Stop or switch on a click:** a workflow can wait up to 90 days for a click or another form, then send people who acted one way and everyone else another.
+- **Spam and junk control:** a bot check, blocked disposable addresses and, if you choose, blocked free addresses. The form can also close on a date or after a set number of answers.
+- **Source on every lead:** UTM tags, the page and the referrer are saved with the answers, which shows which ad or post brought each request.
+- **Ready lead workflows:** there are 28 templates, such as webinar sign-up to meeting, which sends 5 emails over 12 days. You replace the text and publish.
+- **Delivery to your tools:** answers go to Slack, Google Sheets, Notion or a webhook on any plan, and to HubSpot, Pipedrive, Attio and other CRMs from Growth. You can read more about the [HubSpot integration](/integrations/hubspot).
+
+If the form is part of a wider campaign, the results show how many sign-ups each email and post produced:
+
+![Sign-ups from a product release in Claritia, counted for each email, Instagram post and LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
+
+### Who benefits most
+
+- **Founder-led sales:** requests get a useful answer while you're in meetings, and the larger ones reach you in Slack.
+- **Demand generation marketers:** the source, the answers and the later emails are on one contact, so you can tell which channel brought serious leads.
+- **Agencies and consultancies that quote:** the form can work out a price range from the answers, and the reply can ask for the one missing detail.
 
 ### Claritia pros and cons
 
@@ -130,22 +155,25 @@ If you get a dozen leads a month and answer them all the same day, the paid plan
 
 **Where Claritia shines:**
 - **Replies go out right away**: You don't have to connect a form tool to an email tool and hope the link holds.
-- **Spam protection on every plan**: It combines a bot check, a honeypot, a rate limit and a block on disposable addresses. Fillout keeps CAPTCHA for paid plans.
+- **Spam protection on every plan**: The bot check and the block on disposable addresses are included in Free. Fillout keeps CAPTCHA for paid plans.
 - **No cost per person**: Paid plans include unlimited teammates, while Jotform allows one user on everything below Enterprise.
 
 **What could be improved:**
-- **No built-in booking**: The thank-you screen can link to your booking page, but the calendar itself has to come from another tool.
-- **CRM sync isn't free**: You need Growth, and Salesforce needs the $499 Scale plan.
-- **Changing the email's wording needs Growth**: The Free plan sends a follow-up, but your own text and timing are paid features.
+- **No scoring or lead owners**: Claritia doesn't rank leads or assign them to salespeople. Your CRM has to do both.
+- **CRM sync isn't free and goes one way**: You need Growth to send leads, changes in HubSpot don't come back, and Salesforce needs the $499 Scale plan.
+- **No A/B test of two forms**: You can test emails against each other, but not two versions of a lead form. Unbounce is the tool here for testing pages.
+- **No booking calendar of its own**: The thank-you page can show Calendly, Cal.com, HubSpot Meetings or a similar calendar.
 
 ### Claritia pricing
 
-All plans have forms, landing pages and social posts. The number of emails and submissions goes up with each one:
+All plans have forms, workflows and social posts. The number of emails and submissions goes up with each one:
 
 - **Free:** $0 for 100 submissions and 500 emails a month. It's for one user, and forms show a Claritia badge.
 - **Growth:** $59 a month, or $47 billed yearly, with 2,500 submissions, 10,000 emails, CRM sync and payments.
 - **Pro:** $199 a month, or $159 billed yearly, with 10,000 submissions and 50,000 emails. Follow-ups can come from your own domain.
 - **Scale:** $499 a month, or $399 billed yearly, with unlimited submissions, 200,000 emails and your own form domain.
+
+Workflow emails count toward the monthly total. With three emails for each lead, Growth's 10,000 would cover about 3,300 leads, so the 2,500 submissions run out first.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** to build a lead form and its first follow-up email this afternoon.
 
@@ -491,7 +519,7 @@ Pick a tool with spam protection on the plan you'll use. Claritia has it on ever
 
 ### Can a lead form book a meeting?
 
-Some can. Paperform has an appointment field and Fillout has scheduling forms. Claritia doesn't have its own calendar, but the thank-you screen can show a button that opens your booking page.
+Some can. Paperform has an appointment field and Fillout has scheduling forms. Claritia doesn't have its own calendar, but the thank-you page can show the one you use, such as Calendly, or a button that opens it.
 
 ### Which lead form builders connect to HubSpot?
 

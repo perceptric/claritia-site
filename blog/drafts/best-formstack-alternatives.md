@@ -51,7 +51,7 @@ This is how they compare. The yearly cost is for the cheapest plan that does the
 | Gravity Forms | Salesforce leads from WordPress | Not listed | $259 |
 | Formspree | Salesforce leads from a coded form | 2 | $240 |
 
-Prices were read on each company's own page on December 22, 2026.
+Prices were read on each company's own page on December 22, 2026. Claritia was checked again on January 2, 2027.
 
 ## For website forms
 
@@ -61,42 +61,65 @@ Contact forms, quote requests and sign-ups are the easiest to move. They're quic
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** website forms that should turn into customers
+- **Best for:** website forms where the next step is an email, a CRM record or a call
 - **Pricing:** Free plan, then $59, $199 or $499 a month for Growth, Pro and Scale
-- **What stands out:** the reply, the follow-up emails and the CRM update can all start from the form
+- **What stands out:** each form comes with its own follow-up workflow, and the price doesn't count builders or forms
 
-[Claritia](/platform/forms) is an AI marketing platform that puts forms and landing pages together with email campaigns and social posts. You can describe the form you want or build it by dragging in questions, and its AI agent picks up your colors and tone from your website.
+[Claritia](/platform/forms) is an AI marketing platform that covers forms, email, workflows and social posts. It can replace Formstack Forms on a company website: demo requests, quotes, event sign-ups and support requests. It isn't a replacement for the whole Suite. There are no approval steps between coworkers, and it has no HIPAA support, so health forms and internal sign-offs should go to another tool on this page.
 
-Formstack is mainly about getting information in and turning it into paperwork. Claritia is about what the person hears next. Someone asks for a quote, a reply goes out within minutes, and their details are saved to HubSpot, Pipedrive or [another CRM](/integrations). Different answers can lead to different emails, so a large company could be promised a call while your sales team gets a message in Slack.
+![A report download form in Claritia with name, work email, company and role, built from a request in the chat beside it](/assets/blog/ui/ui-app-forms.webp)
 
-It covers some document work too. Answers can fill in a [Google Docs](/integrations/google-docs), [DocuSign](/integrations/docusign) or [PandaDoc](/integrations/pandadoc) template. You need your own account with those services, so add any subscription to the total.
+#### How a website form works in Claritia
 
-There are two jobs it doesn't do. It has no steps for passing a request between coworkers for approval, and it doesn't support HIPAA.
+1. **Bring in the brand.** Enter your web address and Claritia saves the logo, colors, fonts, and button and field styles. New forms use them from the start.
+2. **Rebuild the form.** There's no Formstack import. You give Tia, the AI agent, a screenshot or PDF of the old form, describe it in a sentence, or paste the questions. A whole form uses about 10 AI credits.
+3. **Choose where answers go.** An answer is saved in Claritia, and it can also be sent to a CRM, a spreadsheet, a chat channel or a document tool.
+4. **Set up the reply.** The form's workflow starts with two emails, one to the person and one to your team. You can add a Slack message, a wait of two days, a second email or a split by answer.
+5. **Publish it.** Share a link, or paste the embed code over the old Formstack code on the same page.
+
+#### Key features
+
+- **Different paths for different answers:** an if/else branch checks up to 10 conditions. A request from a company of 200 can post to the sales channel in Teams, while a team of five gets a pricing guide by email.
+- **Document tools:** answers can be passed to [Google Docs](/integrations/google-docs), [DocuSign](/integrations/docusign) or [PandaDoc](/integrations/pandadoc). You need your own account there, so count that subscription in the total.
+- **Signatures on the form:** people can draw a signature, and it's saved with their answer. That suits a simple acceptance. There's no signing certificate, so use DocuSign for a contract that needs one.
+- **CRM delivery:** Growth sends new answers to 11 CRMs, including HubSpot, Pipedrive, Zoho CRM and Dynamics 365. These connections go [one way](/integrations), from the form to the CRM.
+- **Salesforce:** the [Salesforce sync](/integrations/salesforce) runs in both directions. It covers leads and contacts, has a rule for each field, and logs form and email activity as tasks. Changes made in Salesforce are read every five minutes.
+- **Access and clean-up settings:** opening and closing dates, a submission limit, a Cloudflare bot check, a consent box, and a setting for how long answers are kept.
+
+![Connected apps in Claritia, with HubSpot, Slack and Sheets switched on and a new form answer sent to all three](/assets/blog/ui/ui-forms-integrations.webp)
+
+#### Who benefits most
+
+- **Sales teams** get each new request in their CRM and chat, and can open the full answer with its source and campaign.
+- **Marketers** can change a question or an email themselves, without one shared builder login.
+- **Operations leads** replace several notification rules with one workflow that has a run history and a Try again button.
+- **Small legal or finance teams** can have form answers passed to a document tool instead of copying them over.
 
 #### Claritia pros and cons
 
-If your forms sit on your website and the slow part is replying, Claritia is the closest match on this list. It costs $564 a year on Growth, against $996 for Formstack Forms, and the price includes email marketing.
+If you pay for Formstack Forms and mostly use it on your website, Claritia is the closest match here. Growth costs $564 a year against $996, and it includes the email tool.
 
-For internal requests, Cognito Forms is a better choice. Anything filled in by patients belongs in Jotform or Cognito Forms Enterprise.
+Internal requests that need a yes from a manager belong in Cognito Forms. Anything that holds patient details should go to Jotform or Cognito Forms Enterprise. Paperform is simpler when every form ends in a signed document.
 
 **Where Claritia shines:**
-- **People get an answer quickly**: The first reply doesn't depend on someone being at their desk, which helps when customers write to several companies at once.
-- **Leads go where your team works**: Growth connects to 11 CRMs, so nobody has to copy details over by hand.
-- **No limits on forms or teammates**: Paid plans include unlimited users, while Formstack Forms gives you one builder and 25 forms.
+- **No count of forms or builders**: Every paid plan has unlimited teammates, and no plan limits the number of forms. Formstack Forms includes one builder and 25 forms.
+- **The reply is part of the form**: You don't need to connect a separate email tool and keep the two matched.
+- **Lead sources are kept**: Hidden fields, UTM tags and ad click IDs are saved for a person's first and latest visit, so each request shows where it came from.
 
 **What could be improved:**
-- **No HIPAA support**: That rules it out for telehealth companies and most health forms.
-- **Salesforce is expensive**: The two-way [Salesforce](/integrations/salesforce) connection is on Scale at $499 a month, which is more than Formstack's Suite. Don't buy it for that alone.
-- **The Free plan is limited**: It has 100 submissions a month, one user and a Claritia badge on your forms.
+- **Not suitable for health data**: Without HIPAA support, a telehealth company should rule it out for patient forms.
+- **Salesforce needs Scale**: At $499 a month it costs more than Formstack's Suite, it isn't in the trial, and it doesn't create opportunities.
+- **Signatures are basic**: A drawn signature is stored with the answer, with no certificate, and Paperform or DocuSign is the safer choice for contracts.
+- **The Free plan is for testing**: 100 submissions a month, one user and a badge won't carry a busy contact page.
 
 #### Claritia pricing
 
-The [plans](/pricing) differ mostly in how much you can send and collect:
+Each [plan](/pricing) raises the number of answers and emails, and a few connections start at a certain level:
 
-- **Free**: $0, with 100 submissions and 500 emails a month.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails, CRM sync and e-signatures.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails and Salesforce.
+- **Free**: $0. 100 submissions, 500 emails and one login.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails, CRM connections, payments and signatures.
+- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails. Replies can be sent from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails, Salesforce and your own form address.
 
 ### 2. Fillout
 

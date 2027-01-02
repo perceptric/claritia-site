@@ -34,7 +34,7 @@ The prices are for 900 contacts who get about two emails a month, so the table s
 
 | Tool | Best for | Works with this CRM | Users | Monthly price |
 |---|---|---|---|---|
-| [Claritia](#1-claritia) | Small teams that struggle to keep content coming | HubSpot | Unlimited | $59 |
+| [Claritia](#1-claritia) | Small teams that struggle to keep content coming | HubSpot and others, one way; Salesforce on Scale | Unlimited | $59 |
 | [HubSpot](#2-hubspot) | Sales and marketing in one system | Its own | 3 | $60 on Starter |
 | [ActiveCampaign](#3-activecampaign) | Complex follow-ups with Salesforce | Salesforce | 5 | $145, billed yearly |
 | [Campaign Monitor](#4-campaign-monitor) | One careful newsletter a month | Salesforce, through an app | Unlimited | $72 with the app |
@@ -43,48 +43,71 @@ The prices are for 900 contacts who get about two emails a month, so the table s
 | [Userlist](#7-userlist) | Software companies | Uses data from your app | 5 | $149 |
 | [GetResponse](#8-getresponse) | Finding customers through webinars | Ask them | Not stated | $69 |
 
-Prices were read on each company's site on December 22, 2026. Campaign Monitor's is for 2,500 contacts, because the next size down is 500.
+Prices were read on each company's site on December 22, 2026. Campaign Monitor's is for 2,500 contacts, because the next size down is 500. Claritia's price and features were checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small B2B teams that run out of things to say during a long sale
-- **Pricing:** Growth $59/month for 10,000 emails, with HubSpot included; a trial and a small free plan
-- **What stands out:** one topic becomes emails, LinkedIn posts and a landing page
+- **Best for:** B2B marketing teams of one to five that have to fill a long sales cycle with email and LinkedIn
+- **Pricing:** Growth $59/month for 10,000 emails and one-way CRM connections; Salesforce sync on Scale at $499/month; free plan and a 14-day trial
+- **What stands out:** emails, LinkedIn posts and lead forms are drafted from one brief and share one contact list
 
-[Claritia](/) is an AI marketing platform that turns a goal or a topic into a campaign. Type "help IT managers get through their yearly security audit," and it drafts a few emails, LinkedIn posts on the same subject and a page with a checklist to download. You correct the details and use what you like.
+[Claritia](/) is an AI marketing platform that covers email, social posts, forms and automated follow-ups. A [B2B team](/solutions/b2b-services) uses it to plan a few months of contact with the same accounts, collect new leads, and pass each lead to the CRM with the answers attached. It has no CRM of its own, and only the Salesforce connection reads data back.
 
-This is useful to [B2B service companies](/solutions/b2b-services) because the early months are easy to fill and the later ones aren't. You can introduce the company, explain the service and make your case. After that, many teams are down to "just checking in" by the fifth month.
+![A campaign for a report launch in Claritia, with drafts for an email, a LinkedIn post and an X post ready to approve](/assets/blog/ui/ui-app-campaign.webp)
 
-Everyone can log in on a paid plan, so an engineer can check a draft before a customer reads it. That's worth having in any business where a technical mistake would be embarrassing.
+#### How a B2B campaign works in Claritia
 
-With HubSpot connected, your contacts come in from there, and new leads go back with their form answers attached. Pipedrive and Zoho CRM can receive leads as well. Salesforce syncs in both directions, but only on the $499 Scale plan, which is too much for a list of 900.
+1. **Give it the facts.** Claritia reads your website for the logo, colors, fonts and tone. It also suggests what you offer, who buys it and the proof you have, each with the quote it came from. Only the ones you confirm are treated as facts in later drafts.
+2. **Describe the campaign.** You enter a topic, such as "help IT managers prepare for a yearly security audit." Tia, the AI agent, writes the goal, dates, pieces and tasks, then drafts the emails and a form. LinkedIn posts are added if the account is connected.
+3. **Have colleagues check it.** An engineer can pin a comment to one paragraph of an email. You can also name one approver for each piece, and it can't be scheduled before that person agrees.
+4. **Send, then follow up by behavior.** Each form starts its own workflow with a confirmation to the lead and a notice to your team. You add delays, branches and a Slack message from there.
+
+#### Key features
+
+- **Paragraphs that change by reader:** one email can show a technical section to people tagged "IT" and a cost section to people tagged "finance." Blocks can also depend on company, plan or a custom field, so you don't maintain two newsletters for one account.
+- **Workflows built for slow deals:** a delay can last up to 365 days, and a step can wait up to 90 days for a click or a form submission. One workflow holds 50 steps, enough for a nine-month sequence with branches.
+- **Lead forms that keep out weak addresses:** a setting blocks free email providers, and another blocks disposable ones. The form also saves the UTM tags of the first and the latest visit, so you can see which campaign produced a demo request.
+- **CRM delivery:** from Growth, a form answer can go to HubSpot, Pipedrive, Attio, Close, Zoho CRM, Dynamics 365 or monday CRM. It can also post in Slack or Teams, so a salesperson hears about it right away.
+- **Salesforce in both directions:** on Scale, leads and contacts sync with a rule for each field, opt-outs included. Email and form activity is added as tasks, and changes are read every five minutes. Opportunities aren't part of it.
+- **Engagement you can act on:** every contact is rated from Not active to Very active, and a segment such as "clicked any campaign in 90 days" keeps itself up to date. Opening a person shows their details, lists, tags and a timeline of activity.
+- **LinkedIn from the same brief:** posts can go out at a time you choose, in the next available slot or at the account's best times. That reaches directors who never joined the list.
+
+![Claritia's integrations page with HubSpot, Slack and Sheets on, and a new lead added to all three](/assets/blog/ui/ui-forms-integrations.webp)
+
+#### Who benefits most
+
+- **A lone B2B marketer** gets editable drafts for months five to nine, when most teams have run out of material.
+- **Sales** gets new leads in the CRM it already uses, with the form answers included.
+- **Technical colleagues** can correct a draft inside the email, because paid plans don't charge for logins.
+- **Founders who sell** can see which contacts are still clicking and call those first.
 
 #### Claritia pros and cons
 
-If you have HubSpot for sales, a small marketing team and an empty content calendar, Claritia solves the most pressing problem at a reasonable price. It also covers LinkedIn, where the people who never joined your list can still see you.
+Claritia fits a small marketing team that writes its own material, uses LinkedIn, and wants forms and follow-ups in the same account as the newsletter.
 
-If your salespeople live in Salesforce, Campaign Monitor or ActiveCampaign will connect for much less. And if you want to score leads, look at Zoho Campaigns or HubSpot, because Claritia can't do it.
+If your salespeople need to see opens and clicks inside the CRM, choose by CRM. Campaign Monitor or ActiveCampaign costs much less with Salesforce, and HubSpot's own tools are the better match for HubSpot. For lead scoring on a small budget, take Zoho Campaigns.
 
 **Where Claritia shines:**
-- **It helps you keep going**: You can start from a customer's question and get a month of material to edit.
-- **Email and LinkedIn say the same thing**: A manager might read the email while a director sees the post, and both get the same message.
-- **Colleagues can review drafts**: There's no charge for extra logins, so you don't have to send documents around for comments.
+- **Email and LinkedIn carry one message**: Both are written from the same confirmed facts, so a manager and a director don't read two different claims.
+- **The price ignores list size**: You can keep every contact from old trade shows and webinars, because only emails sent are counted.
+- **Reviews happen on the draft**: Comments, versions and the approver are in the editor, which replaces a document sent around by email.
 
 **What could be improved:**
-- **There's no lead scoring**: Your salespeople will have to judge interest from clicks and replies.
-- **No built-in meeting booking**: You can link to a scheduling page, but it isn't part of the product.
-- **Salesforce is on the top plan**: That puts it out of reach for most small companies.
+- **Most CRM connections go one way**: HubSpot gets the form answer, but later changes there don't come back, and email clicks aren't written to the HubSpot record.
+- **No lead scoring**: Contacts get an automatic engagement rating, but you can't add points for job title or company size.
+- **Salesforce needs the $499 plan**: It isn't in the trial either, so you can't test the sync before you pay.
+- **Nothing starts from a website visit**: A workflow can begin with a form, a link click or an app event, but it can't react to someone reading your pricing page.
 
 #### Claritia pricing
 
-You get email, social posts and forms on every [plan](/pricing), and CRM connections begin with Growth:
+All [plans](/pricing) include campaigns, workflows, social posts and forms, with no contact limit:
 
-- **Free**: $0. One person can send 500 emails a month, without a CRM connection.
-- **Growth**: $59/month, or $47 on yearly billing. 10,000 emails, and the HubSpot connection.
-- **Pro**: $199/month, or $159 on yearly billing. 50,000 emails.
-- **Scale**: $499/month, or $399 on yearly billing. 200,000 emails, and the Salesforce sync.
+- **Free**: $0 for one person, 500 emails and 100 form submissions a month. No CRM sync.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 2,500 submissions, 5 social accounts and the one-way CRM connections.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, plus bounce and complaint reports by mailbox provider.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and the two-way Salesforce sync.
 
 ### 2. HubSpot
 
@@ -229,7 +252,7 @@ Standard is cheaper by $5, but it leaves out scoring, changing content and advan
 
 If you're on Zoho CRM, start here and only look further if something's missing. It'll be hard to find a better deal.
 
-If your salespeople are in HubSpot or Salesforce, the biggest reason to choose it disappears. Claritia fits better with HubSpot, and Campaign Monitor with Salesforce.
+If your salespeople are in HubSpot or Salesforce, the biggest reason to choose it disappears. Claritia can pass form leads to HubSpot, and Campaign Monitor fits better with Salesforce.
 
 **Where Zoho Campaigns shines:**
 - **B2B features at a low price**: Scoring and personalized sections usually cost several times as much.

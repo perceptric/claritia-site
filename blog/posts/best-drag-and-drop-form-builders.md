@@ -4,7 +4,7 @@ description: Compare the 8 best drag and drop form builder tools for 2027. See h
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Most drag and drop form builders make a great first impression. You pull a few fields onto a page, the form looks tidy, and you're done before your coffee gets cold. The trouble usually starts later, when the form has grown to 15 questions and someone asks you to add one in the middle.
@@ -53,7 +53,7 @@ The second column describes what building feels like, which is the part a price 
 | [Cognito Forms](#7-cognito-forms) | Drag and drop, with calculations | Order forms and totals | 100 entries a month | $19 a month, billed yearly |
 | [Google Forms](#8-google-forms) | Add questions and drag to reorder | Quick internal forms | Free with a Google account | $7 a user a month with Workspace |
 
-We took these prices from the companies' pricing pages on December 22, 2026. Claritia's and Zoho's were read on December 29.
+We took these prices from the companies' pricing pages on December 22, 2026. Zoho's were read on December 29, and Claritia's on January 2, 2027.
 
 ## 1. Claritia
 
@@ -63,15 +63,35 @@ We took these prices from the companies' pricing pages on December 22, 2026. Cla
 - **Pricing:** Free plan; paid plans at $59, $199 and $499/month; 14 days of Pro to try first
 - **What stands out:** you start with a finished draft and change it, so there's no blank page
 
-[Claritia](/) is an AI marketing platform that covers forms, email, social posts and campaigns. Its form builder works the other way round from most of this list. You type something like "a sign-up form for our developer workshop, with experience level, laptop type and a box for the code of conduct," and it writes the questions and splits them into pages.
+[Claritia](/) is an AI marketing platform that covers forms, email, social posts and campaigns. Its form builder works the other way round from most of this list. You type something like "a sign-up form for our developer workshop, with experience level, laptop type and a box for the code of conduct," and it writes the questions and splits them into pages. The visual editor is for what comes after that: changing fields, adding new ones and setting the look.
 
-After that, it's an ordinary editor. You can change any question by hand, or ask Claritia to add or fix one for you. There are 36 field types, and multi-page forms, show-if rules and calculations are available on every plan. If you'd like to see what's possible first, you can look through 1,000 [form templates](/templates) without an account.
+### How building a form works in Claritia
 
-Putting the form on your site is one copy and paste. The Share panel gives you a link, a short piece of code, and five ways to show the form:
+1. **Pick a starting point.** **New form** offers a description to Tia (the AI agent), a template, a link to an existing Google Forms, Typeform or Tally form, or a blank page. You can look through more than 1,000 [form templates](/templates) without an account.
+2. **Edit in the Build tab.** The form is on screen as visitors will see it. You click a question to change it, or open the **Add** menu to put in another.
+3. **Set the rules in the Logic tab.** A question can appear because of an earlier answer, and a choice can skip people to a later page or end the form early. **Test logic** shows the path before anyone else sees it.
+4. **Publish from the Share tab.** You copy a link, a short embed code or a QR code.
+
+The Share panel is also where you decide how the form shows up on your site:
 
 ![Claritia's Share panel with a form link, a short embed code and five ways to show the form](/assets/blog/ui/ui-forms-share.webp)
 
-What the other editors here don't focus on is the emails that come after. Claritia drafts those too, and they go out whenever someone submits. If you sell a maps API and run workshops for developers, that could be a list of what to bring:
+### Key features of the editor
+
+- **Field types:** the Add menu has 77, in groups such as contact, choices, ratings, files and location. A repeating group lets one person enter several attendees with the same set of questions for each.
+- **Two layouts:** the same form can show everything at once or one question at a time, so you don't rebuild it to compare the two.
+- **Design:** there are 108 styles to start from. Importing your website brings in its colors, fonts, buttons and field shapes, and custom CSS handles the details after that.
+- **Calculations:** formulas can add, round, compare and use "if", which covers a seat price with a volume discount.
+- **Long forms:** people can save a form with several pages and continue from a link that works for 30 days.
+- **Popups:** besides the embed, the form can open as a popup, slider, floating button, side tab or sticky bar. It can open on a click, after 10 or 30 seconds, or when someone is about to leave.
+
+The draft already matches the website, so there's usually less styling to do by hand. This is what the import reads from a site:
+
+![The colors, font, button style and field style that Claritia read from a website called acme.com](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
+
+### What happens after someone submits
+
+Every new form comes with an email workflow. It starts with a confirmation to the person and a notice to your team, and you can add waits, branches and Slack messages. If you sell a maps API and run workshops for developers, the confirmation could be a list of what to bring:
 
 :::email
 from: Your developer workshop team
@@ -82,6 +102,12 @@ button: See the full checklist
 pop: shield | No health details here | Those stay with the events team
 :::
 
+### Who benefits most
+
+- **People who build a form twice a year** don't have to relearn an editor, because asking for a change in words works too.
+- **Event and community teams** can send the confirmation, a reminder some days before the date and a follow-up from the same place as the form.
+- **Marketers on Webflow, WordPress, Framer, Wix, Squarespace or Shopify** paste one piece of code, with no developer needed.
+
 ### Claritia pros and cons
 
 Claritia is a good match if you know what you need to ask but don't enjoy building forms, and if each answer should lead to an email. You can also run your newsletters and social posts from the same subscription, which helps to justify the price.
@@ -90,25 +116,26 @@ If you like arranging every field yourself, a classic editor such as Jotform wil
 
 **Where Claritia shines:**
 - **The first version is quick**: Correcting a draft takes less time than building from an empty form, especially when there are 15 questions.
-- **The important fields aren't all behind a paywall**: File uploads, logic and calculations are included on Free, so you can build most of a real form before paying.
+- **The important fields aren't all behind a paywall**: File uploads up to 20 MB, logic and calculations are included on Free, so you can build most of a real form before paying.
 - **Everyone can help**: Unlimited teammates come with each paid plan, where Cognito Forms and Zoho Forms start with a single user.
 
 **What could be improved:**
-- **Payments and signatures need Growth**: They're in the 14-day trial, but the Free plan you move to afterwards doesn't have them.
-- **Fewer connected apps**: It's a newer product, and Zapier and Make apps aren't listed yet.
-- **No appointment booking**: If people need to pick a time slot, you'll have to add a scheduling tool.
+- **Payments and signatures need Growth**: They're in the 14-day trial, but the Free plan you move to afterwards doesn't have them. Payments are one-time only, so a subscription can't start in the form.
+- **Simple rules in the menus**: Each rule you set by hand takes one condition. For "and" or "or", you ask Tia to write it.
+- **Popups can't be targeted**: There's no scroll trigger, and no setting to show a popup only on certain pages or to certain visitors.
+- **No WordPress plugin**: You paste code into the page. If you want the whole builder inside your WordPress dashboard, choose WPForms.
 
 ### Claritia pricing
 
-You pay by how many emails you send, and [each plan](/pricing) comes with a monthly number of form submissions:
+The editor is the same on [each plan](/pricing). What changes is how many people can fill in your forms, and how many emails follow:
 
 - **Free**: $0 for one person. Unlimited forms with a Claritia badge, 100 submissions, 500 emails and 100 AI credits.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, plus e-signatures, Stripe payments, HubSpot and other CRMs.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, no badge, plus e-signatures, payments through Stripe, PayPal or Square, and CRM connections.
 - **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 50,000 emails, and follow-ups sent from your own domain.
 - **Scale**: $499/month, or $399 billed yearly. No submission limit, 200,000 emails, Salesforce and forms on your own domain.
 - **Enterprise**: custom volume with a named account manager.
 
-The trial needs no card and has room for 250 submissions. Another 10,000 emails cost $15 a month on Growth.
+The trial needs no card and has room for 250 submissions. On Free, answers past 100 in a month are still saved, but you can't see them until you upgrade or the next month starts.
 
 ## 2. Jotform
 

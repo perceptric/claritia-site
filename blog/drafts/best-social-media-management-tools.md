@@ -56,39 +56,62 @@ The price below is for the cheapest plan that covers posts, replies and reports 
 | [Hootsuite](#8-hootsuite) | A big tool with a bit of everything | Not named | Yes | $198, billed yearly |
 | [Sprout Social](#9-sprout-social) | Customer care teams | Not listed | Yes | $398, billed yearly |
 
-We read the prices on each company's own page on December 22, 2026. X costs extra with Metricool, Vista Social and Agorapulse, so add that if you use it.
+We read the prices on each company's own page on December 22, 2026, and checked Claritia's on January 2, 2027. X costs extra with Metricool, Vista Social and Agorapulse, so add that if you use it.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small businesses where one person writes both the posts and the emails
-- **Pricing:** Free plan; paid plans cost $59, $199 or $499 a month
-- **What stands out:** one idea becomes a set of posts and an email in the same draft
+- **Best for:** small software companies where one or two people look after social media and email
+- **Pricing:** Free plan; paid plans cost $59, $199 or $499 a month, with no charge per person
+- **What stands out:** posts, comment replies and results are all on the first plan, and the results include sign-ups
 
-[Claritia](/) is an AI marketing platform that covers social posts, emails, forms and campaigns. It's on this list because a small business usually has more to say than fits in a post. If a company that makes invoicing software adds recurring invoices, for example, that's a post for followers and also an email to the customers who still type the same invoice every month. Claritia writes both from one line of instructions, in the tone it picks up from your website.
+[Claritia](/) is an AI marketing platform that covers social media, email campaigns, workflows and forms. It does all three jobs in this guide on LinkedIn, Instagram, X and Facebook. Two things are missing that matter to many small businesses: it doesn't connect to a Google Business Profile, so posts and reviews there stay on Google, and its inbox takes comments but no private messages.
 
-For posts, it covers LinkedIn, Instagram, X and Facebook. You plan the month on a calendar and let posts go out when your followers tend to be online. Comments from all four networks arrive in a shared inbox.
+![A month of scheduled posts for LinkedIn, Instagram, X and Facebook in Claritia's calendar](/assets/blog/ui/ui-social-calendar.webp)
 
-The reports show followers, reach, engagement and your top posts for each account. They also show how many people signed up because of a post, which tells you more about whether social media is helping the business than a count of likes does.
+#### How the three jobs work in Claritia
 
-The biggest gap is Google. Claritia doesn't post to a Google Business Profile or bring in reviews, so you'd keep doing that on Google itself. Vista Social and SocialPilot both connect to it.
+1. **Posts.** You write one text, pick the accounts, and adjust the version for each network. Tia, the AI agent, can write the draft in the tone Claritia saved from your website. You then choose the next available slot, a fixed time or Best times.
+2. **Replies.** Comments from every connected account come into one inbox with two lists, Needs reply and Done. You open one, see the post it belongs to, and answer as the account. You can ask Tia for a suggested reply, and edit it before you send it.
+3. **Reports.** The analytics page covers 7, 30 or 90 days and compares each number with the period before. It shows reach, engagements, engagement rate, posts published, sign-ups from social, your top posts and a table of accounts.
+
+![Comments waiting for an answer in Claritia's inbox, next to the post they were left on](/assets/blog/ui/ui-social-inbox.webp)
+
+#### Key features
+
+- **Checks while you write:** a counter follows the strictest character limit among the chosen accounts. Missing items, such as the picture Instagram requires, are pointed out before you schedule.
+- **Drag and undo:** the calendar has month, week and list views. Moving a post moves its real publishing time, and Undo reverses it.
+- **Failed posts in one list:** each one shows why it failed and has a Try again button, so a broken connection doesn't go unnoticed for weeks.
+- **Form links in replies:** if someone asks about a demo under a post, you can put a demo request form straight into the answer.
+- **Email from the same news:** a campaign takes one brief and produces posts and emails from it. If an invoicing app adds recurring invoices, followers see a post and existing customers get an email with the same dates and price.
+- **Workflows for new sign-ups:** a form starts its own sequence, with a confirmation email and a notice to your team. You can add delays, if/else branches and a Slack message.
+- **Lists of any size:** contacts are free on every plan. Growth sends 10,000 campaign and workflow emails a month.
+
+![Totals for reach, engagements, posts and sign-ups over 30 days, each with its change, in Claritia's social analytics](/assets/blog/ui/ui-social-analytics.webp)
+
+#### Who benefits most
+
+- **Founders** who get to the third job last can open one page and see which posts brought sign-ups.
+- **A marketer working alone** writes the post and the newsletter in one sitting and doesn't keep two tools in step.
+- **Support and sales colleagues** can answer comments with their own login, at no added cost.
 
 #### Claritia pros and cons
 
-Claritia makes sense if you'd otherwise pay for a social tool and an email tool, and spend time keeping the two in step. At $59 with 10,000 emails included, it can replace both.
+Claritia makes sense if you'd otherwise pay for a social tool and an email tool. At $59 with 10,000 emails included, it can replace both.
 
-If you never send emails, SocialPilot does the social part for $19 a month less and adds private messages. And if reviews bring in most of your customers, Vista Social is the better choice.
+If you never send emails, SocialPilot does the social part for $19 a month less and adds private messages, Google and five more networks. And if reviews bring in most of your customers, Vista Social is the better choice.
 
 **Where Claritia shines:**
-- **Posts and emails share one plan**: You write about a new feature once and get versions for social and email, so the date and the price match in both.
-- **Your whole team can log in**: Growth has no limit on teammates, so a third or fourth helper doesn't change the bill the way it does with Agorapulse or Hootsuite.
+- **Nothing is held back for a higher plan**: Calendar, inbox and analytics come with every plan. Zoho Social keeps the full inbox for its $65 one.
+- **Your whole team can log in**: Growth has no limit on teammates, while a third person on Agorapulse adds $99 a month.
 - **Reports go as far as sign-ups**: You can see which post led someone to fill in your form, as well as how many people saw it.
 
 **What could be improved:**
-- **No private messages**: The inbox handles comments. You'd still open Instagram or Facebook to answer direct messages.
-- **Four networks only**: TikTok, YouTube, Pinterest and Google profiles aren't covered.
-- **No competitor comparison**: You can follow your own results, but not how a competitor is doing. Metricool has that.
+- **No private messages**: You'd still open Instagram, Facebook or LinkedIn to answer those.
+- **No assigning in the inbox**: You can't hand a comment to a colleague. Agorapulse does this from its Professional plan.
+- **Basic reports**: There's no follower growth, competitor comparison or report export. Metricool has detailed reports you can download.
+- **Pictures only**: The post editor doesn't take video, and TikTok, YouTube and Pinterest aren't connected at all.
 
 #### Claritia pricing
 
@@ -99,7 +122,7 @@ The [plans](/pricing) differ in how many emails, social accounts and AI credits 
 - **Pro**: $199/month, or $159 billed yearly. 15 accounts and 50,000 emails.
 - **Scale**: $499/month, or $399 billed yearly. 50 accounts and 200,000 emails.
 
-You can test Pro for 14 days without entering a card.
+You can test Pro for 14 days without entering a card. The trial connects up to 3 social accounts.
 
 ### 2. Metricool
 

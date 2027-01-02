@@ -4,7 +4,7 @@ description: Compare 7 lead capture software tools for small B2B teams, from for
 category: Forms
 kind: integration
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Lead capture software collects contact details from people who visit your website, through a form, a popup, a chat window or a landing page. For most small B2B teams, a short form with a quick follow-up email is the best place to start, and Claritia, Typeform and Fillout are the form tools to compare.
@@ -54,7 +54,7 @@ If you're not sure where to begin, choose the page closest to a purchase. It pro
 | [Fillout](https://www.fillout.com/) | Lots of leads on a small budget | Forms, including scheduling | 1,000 responses a month | $15 a month, billed yearly |
 | [Unbounce](https://unbounce.com/) | Paid ads | Landing pages with forms | 14-day trial | $22 a month, billed yearly |
 
-Prices come from each company's own pages, read between December 22 and 29, 2026.
+Prices come from each company's own pages, read between December 22 and 29, 2026. Claritia's were checked on January 2, 2027.
 
 Here's what the first paid plan costs a team of two for a year at normal prices, with two seats counted for HubSpot:
 
@@ -81,21 +81,48 @@ Claritia is the most expensive in this chart. Its plan also covers email campaig
 - **Pricing:** Free plan; Growth $59 a month, or $47 billed yearly; 14-day trial
 - **What stands out:** the form and the follow-up emails are in the same tool
 
-[Claritia](/) is an AI marketing platform with forms, landing pages, email, social posts and campaigns. For lead capture, you describe the form in a sentence or start from one of 1,000 templates, and it's built in your brand's colors and fonts.
+[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns. For lead capture, it covers the form on your site, the popup that shows it, the source of each lead and the emails that follow. There's no live chat and no chatbot, so it only catches visitors who are willing to fill something in.
 
-You make the form once and choose how it appears on each page. It could sit directly on your pricing page, slide in on blog posts, and wait behind a side tab everywhere else. You pick the format in the share panel:
+### How lead capture works in Claritia
+
+1. **Make the form.** You describe it in a sentence or start from one of more than 1,000 templates. It's built in the colors, fonts and button style Claritia read from your website.
+2. **Choose how it appears.** One form can sit in the page, open as a popup, slide in, or wait behind a floating button, a side tab or a sticky bar.
+3. **Choose when a popup opens.** The options are a click, 10 seconds, 30 seconds, or exit intent, which is when the visitor moves to leave.
+4. **Claritia saves the lead.** The person becomes a contact, with their answers, the page, the referrer and the campaign tags from the link.
+5. **The workflow replies.** A confirmation goes out straight away, your team gets an email, and later steps can wait, branch or post to Slack.
+
+You pick the format in the share panel, next to the link and the code for your site:
 
 ![Claritia share panel with a form link, embed code and display options](/assets/blog/ui/ui-forms-share.webp)
 
-When someone submits, a workflow can send the follow-up. If a visitor asks for a checklist at 9 pm, the email goes out at 9 pm, and a second message can follow a few days later. The AI agent drafts these in your tone of voice. On paid plans, the lead is also sent to a CRM such as HubSpot, Pipedrive or Attio.
+If a visitor asks for a checklist at 9 pm, the email goes out at 9 pm, and a second message can follow a few days later. Tia, the AI agent, drafts both in your tone of voice.
 
-Every form can record campaign tags, the page and the referrer in hidden fields. Bot checks and blocking of throwaway email addresses keep most fake leads off your list. The [Claritia forms](/products/forms) page shows each display format, and there's a separate page on the [HubSpot integration](/integrations/hubspot).
+### Key features
+
+- **First and latest source:** UTM tags and ad click IDs are kept for the first visit and the most recent one. If someone found you through a LinkedIn post and came back through an ad, you can see both.
+- **Lead quality checks:** a Cloudflare bot check and a block on disposable email addresses are in the form's settings. You can also refuse free addresses such as Gmail when you only sell to companies.
+- **Double opt-in and consent:** the form can have a consent box and ask people to confirm their address by email. Each contact keeps the basis you have for writing to them.
+- **Prefilled links:** an email to existing contacts can open the form with their details already in it, so they only answer what's new.
+- **Question inside an email:** the first question can be placed in the email itself, and a tap on an answer opens the rest of the form.
+- **Simple landing pages:** Tia can write a page around the form, with a headline, three points, a quote and a footer. It has no layout editor and no A/B test, so treat it as a quick page for one offer.
+
+When a form belongs to a campaign, sign-ups are counted by source and by the post or email that led to them:
+
+![Claritia campaign results showing 186 sign-ups, split between LinkedIn, email, Google and X](/assets/blog/ui/ui-app-results.webp)
+
+The [Claritia forms](/products/forms) page shows each display format, and there's a separate page on the [HubSpot integration](/integrations/hubspot).
+
+### Who benefits most
+
+- **B2B founders** get an instant reply to demo and price requests, including the ones that arrive at the weekend.
+- **Marketers running several channels** can compare which post, ad or email brought people who filled in the form.
+- **Sales teams with a CRM** receive each lead in HubSpot, Pipedrive, Attio or Close from Growth, with a Slack alert on any plan.
 
 ### Claritia pros and cons
 
 Claritia fits a small team that gets leads from its website and doesn't always answer them quickly. You don't have to connect a form tool to an email tool, and the same subscription covers your newsletter and social posts.
 
-If your visitors mostly want to ask a question, look at Tidio, because Claritia has no live chat. If you only need a form and expect a lot of responses, Fillout is much cheaper.
+If your visitors mostly want to ask a question, look at Tidio, because Claritia has no live chat. If you only need a form and expect a lot of responses, Fillout is much cheaper. If popups are your main channel, OptinMonster gives you far more control over who sees them.
 
 **Where Claritia shines:**
 - **Leads hear back within minutes**: The reply is part of the form's setup, so it doesn't depend on someone checking an inbox in the evening.
@@ -103,13 +130,14 @@ If your visitors mostly want to ask a question, look at Tidio, because Claritia 
 - **Adding people is free**: Paid plans have unlimited teammates, while HubSpot charges for each seat.
 
 **What could be improved:**
+- **Popups have few triggers**: There's no scroll trigger, no choice of pages or visitors, and no A/B test of two forms.
 - **No lead owners**: It doesn't assign a lead to a person, so you'll need your CRM for that.
+- **Only people who fill in a form are captured**: Claritia doesn't identify anonymous visitors, and it can't start a workflow from a page visit.
 - **No Zapier or Make app yet**: Webhooks and built-in connections work on every plan, but CRM connections start on Growth.
-- **No built-in meeting booking**: You can link to a scheduling tool, though Fillout includes scheduling forms.
 
 ### Claritia pricing
 
-You mainly pay for the number of emails you send. The trial doesn't need a card:
+You mainly pay for the number of emails you send, and contacts are unlimited. The trial doesn't need a card:
 
 - **Free:** $0 for one person. 100 submissions, 500 emails and 100 AI credits a month, with a Claritia badge on forms and no CRM sync.
 - **Growth:** $59 a month, or $47 billed yearly. 2,500 submissions and 10,000 emails, plus CRM sync, payments and e-signatures.

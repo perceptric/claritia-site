@@ -47,44 +47,71 @@ These prices are for a team of three where each brand has four social accounts. 
 
 With one brand, there's no saving to be made. With two, Zoho costs $59.50, and Social Champ, Loomly and Metricool are already cheaper. With three, the gap is bigger still.
 
-We read the prices in the last ten days of December 2026. X costs extra on Metricool and Vista Social, and isn't included in the totals.
+We read the prices in the last ten days of December 2026, and Claritia's on January 2, 2027. X costs extra on Metricool and Vista Social, and isn't included in the totals.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that want to keep Zoho CRM and replace several other Zoho apps
-- **Pricing:** Growth $47/month billed yearly, or $59 month to month; there's a Free plan
-- **What stands out:** leads from its forms go straight into Zoho CRM
+- **Best for:** companies that want to keep their CRM and replace separate apps for posts, email and forms
+- **Pricing:** Growth $47/month billed yearly, or $59 month to month; Free plan without CRM connections
+- **What stands out:** form answers go to Zoho CRM, and the same connection exists for HubSpot, Pipedrive and others
 
-[Claritia](/platform/social) is an AI marketing platform for social posts, email and forms. Many Zoho customers use Zoho Social for posts, Zoho Campaigns for email and another app for forms, and end up writing the same announcement three times. In Claritia, you describe it once. If you run an expense app that's about to add receipt scanning, it would draft the posts, an email to current customers and an early access form.
+[Claritia](/platform/social) is an AI marketing platform for social posts, email and forms. It suits people who leave Zoho Social because the rest of their software has changed, or because posts, newsletters and forms live in three different apps. The link to the CRM works differently here. Zoho Social can turn a message into a lead. Claritia sends the answers from a form, and comments stay in its inbox. It posts to LinkedIn, Instagram, X and Facebook only.
 
-The [Zoho CRM connection](/integrations/zoho-crm) works through the forms. When someone fills one in, they appear in your CRM as a lead. Your sales team can carry on as before while you change the marketing side.
+#### How a lead reaches Zoho CRM from Claritia
 
-Comments and messages don't go to the CRM, which is something Zoho Social does better. If someone asks a question under a post, you'd need to reply with a link to your form to capture their details.
+1. **Connect the CRM once.** The [Zoho CRM connection](/integrations/zoho-crm) is set up under Apps and works from Growth. If your sales team later moves to HubSpot, you connect that and keep the marketing side as it is.
+2. **Make the form.** Describe it to Tia, the AI agent, or start from a template. An early access form for an expense app's receipt scanning might ask for name, company, team size and current tool.
+3. **Put the link where people see it.** Use it in a post, in a reply to a comment, in an email or on your website. Each answer keeps its campaign and source.
+4. **Let the answer go to sales.** The fields you've matched are sent to the CRM for each submission. The contact is also saved in Claritia.
+5. **Follow up by email.** Each new form has a workflow with a confirmation. You can add branches, so a company with 200 employees gets a different email from a team of four.
+
+The data moves in one direction. A deal stage or phone number changed in Zoho CRM doesn't come back to Claritia.
+
+![Claritia's list of integrations with HubSpot, Slack and Sheets turned on, and a note that a form answer was sent to all three](/assets/blog/ui/ui-forms-integrations.webp)
+
+#### Key features
+
+- **A choice of destinations:** form answers can also go to Attio, Close, Dynamics 365, Freshsales and monday CRM, or to Slack, Google Sheets and Notion. The [integrations list](/integrations) has them all.
+- **Salesforce in both directions:** this needs the Scale plan. Leads and contacts sync with a rule for each field, and changes are read every five minutes.
+- **Social publishing:** one post, a version for each network, and a choice of the next slot, a best time or a fixed hour. The editor warns you when Instagram has no picture.
+- **Comments with a way to capture details:** when someone asks a question under a post, the reply can include a form link. It takes one more step than Zoho's message-to-lead feature, and the person has to fill in the form.
+- **Email campaigns:** the announcement goes to a list or segment, in your colors, from the same brief as the posts. Growth includes 10,000 emails a month.
+- **Workflows with Stripe and Shopify events:** a new Stripe customer or an abandoned Shopify checkout can start a series of emails. Existing Stripe customers and renewals don't come in.
+
+![A Claritia workflow where a new Stripe customer gets a welcome email, then two more after a two-day delay](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Who benefits most
+
+- **Sales teams on Zoho CRM** keep working where they are, and each new record arrives with the answers the person gave.
+- **A marketer using three Zoho apps** can write an announcement once and get the post, the email and the form as drafts.
+- **Companies in the middle of a CRM change** can set up marketing now and switch the destination later.
 
 #### Claritia pros and cons
 
-Claritia is a good option if you have one brand, like Zoho CRM, and are tired of moving between separate Zoho apps for marketing.
+Claritia is a good choice for one brand that takes its leads from forms. At $47 on yearly billing, it costs $7 more than Zoho Social Premium and includes email and forms.
 
-With several brands it becomes one of the more expensive tools here, since every brand needs a plan. Social Champ would cover three for about the price of one.
+If your leads come from private messages, stay with Zoho Social. For two or three brands, Social Champ costs about the same for all of them as Claritia does for one. Vista Social is the option for teams on Salesforce or Zendesk who need a full inbox.
 
 **Where Claritia shines:**
-- **Your CRM can stay**: It also connects to HubSpot, Pipedrive, Shopify, Stripe and [other apps](/integrations), so it doesn't tie you to one company's software.
-- **Email follows on from the form**: A new lead can get a reply straight away, and different answers can lead to different follow-ups.
-- **No charge for more people**: Zoho charges $10 a month for each member after the third.
+- **It isn't tied to one company's software**: You can change the CRM and leave your forms, emails and posts alone.
+- **Better questions before the sales call**: A form can ask about budget, timing and team size, which a comment rarely tells you.
+- **Extra people are free**: Zoho charges $10 a month for each member after the third.
 
 **What could be improved:**
-- **Four networks against Zoho's fifteen**: LinkedIn, Instagram, X and Facebook are covered. YouTube, TikTok, Pinterest and WhatsApp aren't.
-- **Social conversations stay outside the CRM**: Only form answers are sent across.
-- **No mobile app**: If you do most of your posting from your phone, that's a drawback.
+- **Comments don't become leads**: The CRM only receives what someone typed into a form.
+- **A short network list**: Zoho Social has fifteen channels. YouTube, TikTok, Pinterest and WhatsApp are among those you'd give up.
+- **No phone app**: Posting and replying happen in the browser.
+- **Each brand needs a plan**: Three brands cost $141 a month on yearly billing, against $79 at Zoho.
 
 #### Claritia pricing
 
-CRM connections start on Growth, so [the Free plan](/pricing) won't be enough to test that part. The trial of Pro will:
+CRM connections start on Growth, so [the Free plan](/pricing) can't show you that part. The 14-day trial of Pro can:
 
-- **Growth**: $47/month billed yearly, or $59 monthly. 5 social accounts, 10,000 emails and 2,500 form answers.
-- **Pro**: $159/month billed yearly, or $199 monthly. 15 social accounts, 50,000 emails and 10,000 form answers.
+- **Growth**: $47/month billed yearly, or $59 monthly. 5 social accounts, 10,000 emails and 2,500 form submissions.
+- **Pro**: $159/month billed yearly, or $199 monthly. 15 social accounts, 50,000 emails and 10,000 form submissions.
+- **Scale**: $399/month billed yearly, or $499 monthly. 50 social accounts, 200,000 emails and the Salesforce sync.
 
 ### 2. Social Champ
 

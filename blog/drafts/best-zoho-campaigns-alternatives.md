@@ -44,7 +44,7 @@ The last column compares each price with Zoho's $17 a month for 2,500 contacts, 
 | [Brevo](#6-brevo) | Big lists and few emails | Not stated | $9 to $18 | 0 to 2 minutes |
 | [Flodesk](#7-flodesk) | Good design for a team of one | 1 | $46 | 58 minutes |
 
-Prices are from December 22, 2026, and from December 29 for Claritia. Brevo's are for 5,000 emails a month, or two to each contact. If your time is worth more than $30 an hour, the number of minutes goes down.
+Prices are from December 22, 2026, and from January 2, 2027 for Claritia. Brevo's are for 5,000 emails a month, or two to each contact. If your time is worth more than $30 an hour, the number of minutes goes down.
 
 ### 1. Claritia
 
@@ -52,40 +52,63 @@ Prices are from December 22, 2026, and from December 29 for Claritia. Brevo's ar
 
 - **Best for:** owners whose newsletter is always late because nobody has written it
 - **Pricing:** $59/month on Growth, which covers four emails a month to 2,500 people; small free plan
-- **What stands out:** it writes the first draft of the emails, posts and form for you
+- **What stands out:** it drafts the emails, posts and form, and it can pass new leads to Zoho CRM
 
-[Claritia](/platform/email) is an AI marketing platform for email, social posts and forms. Zoho Campaigns gives you an editor and some AI help with the text, and you still plan each campaign yourself. In Claritia you begin with a goal, and it does the planning and drafting.
+[Claritia](/platform/email) is an AI marketing platform that drafts emails, social posts and forms from a goal you type, then sends and publishes them. It costs $42 a month more than Zoho Campaigns at 2,500 contacts, so it has to save you 84 minutes. The time comes from three jobs: writing the emails, adapting them for social media, and building the form with its follow-up. If you only do the first, and only once a month, you won't save that much.
 
-Take a quiet period that comes around every year. If demos always dry up after the holidays, you could type "fill our demo calendar in January" at the end of November. You'd get a schedule with emails, social posts and a demo request form, all written in a style based on your website. You'd change what doesn't sound right.
+#### Where Claritia saves the time
 
-You can keep Zoho's CRM if you like it. Claritia's forms can send new leads to [Zoho CRM](/integrations/zoho-crm), Pipedrive, Attio, HubSpot and monday CRM on a paid plan, so you'd only be replacing the email part.
+1. **Brand setup, once.** You enter your website and Claritia saves your logo, colors, fonts, buttons and a summary of your tone. Later emails, forms and posts begin with those, so nobody fixes templates by hand.
+2. **Facts about the business.** The same import suggests your offer, audience, proof and competitors, each with the sentence it came from. You confirm the right ones, and only those are used as facts in a draft.
+3. **The draft.** You type "fill our demo calendar in January" and Tia, the AI agent, returns a brief, a schedule, emails and a demo request form. She adds posts if a social account is connected.
+4. **The edits.** You click on a sentence and retype it, or ask for a change such as "shorter, and mention the free setup call."
+5. **The follow-up.** Every form you create already has a confirmation email and a notice to your team. You can add delays, reminders and a Slack message below them.
 
-The price is the drawback. It costs $42 a month more than you're paying now, and it counts emails, which Zoho doesn't. For one short newsletter a month, you won't save 84 minutes. If you're also writing social posts and building forms, you probably will.
+![A launch campaign open in Claritia, with an email and two social posts drafted by Tia and ready to edit](/assets/blog/ui/ui-app-campaign.webp)
+
+#### Key features
+
+- **Forms connected to Zoho CRM:** each answer can create a lead in [Zoho CRM](/integrations/zoho-crm), so you can keep it and replace only the email part. HubSpot, Pipedrive, Attio and monday CRM work too. This needs Growth or higher, and changes you make in the CRM don't come back to Claritia.
+- **Form building from what you have:** you can describe the form, upload a screenshot or PDF of an old one, or paste a Google Forms link. Over 1,000 templates are available as well.
+- **Posts from the same brief:** you write the news once and adjust a copy for LinkedIn, Instagram, X or Facebook. "Fill with Tia" drafts posts for the free slots in the next week.
+- **Shared notes:** you can save up to 60 notes on goals, audience and lessons learned. Everyone's chat with Tia uses them, so a colleague doesn't have to explain the product again.
+- **Starts from your billing tool:** a new Stripe customer or payment can begin a series, which ends the weekly copying for companies that bill through Stripe. Customers from before the connection have to be imported as a CSV.
+- **Ready segments:** contacts who opened in the past 30 days, never opened, or filled in a form each have their own view.
+
+![A form for a workshop being built in Claritia, with a phone number field added by a typed request](/assets/blog/ui/ui-forms-build.webp)
+
+#### Who benefits most
+
+- **Founders who write the newsletter themselves** turn a slow evening of writing into a round of edits.
+- **Zoho CRM users** keep their sales records where they are and get better forms in front of them.
+- **Teams of up to ten people who share Zoho today** keep everyone's login, because paid plans don't limit users.
+- **Marketers who also run social media** stop rewriting each issue for four networks.
 
 #### Claritia pros and cons
 
-Claritia is worth the extra money when the writing is what holds you up, or when you're paying for a social media scheduler and a form tool as well.
+Claritia is worth the extra money when writing is what holds you up, or when you also pay for a social media scheduler and a form tool.
 
-If you enjoy writing your newsletter and only want nicer software for it, MailerLite is $26 a month cheaper. Teams that rely on Zoho's contact scoring should also look elsewhere, because Claritia doesn't have it.
+If you enjoy writing your newsletter and only want nicer software, MailerLite is $26 a month cheaper. Teams that depend on Zoho's contact scoring should look at ActiveCampaign, because Claritia doesn't have it.
 
 **Where Claritia shines:**
-- **You start with a draft**: Editing something takes far less time than writing it from nothing, so campaigns are more likely to go out.
-- **You lose no users**: Moving from Zoho's ten seats to a tool with one or three can be a real problem, and Claritia's paid plans have no limit.
-- **It covers social media too**: The same campaign includes posts for LinkedIn, Instagram, X and Facebook, which Zoho sells as a separate product.
+- **The first version is done for you**: For a team with no writer, that's the largest part of the 84 minutes.
+- **It fits around Zoho CRM**: You can change the email tool without touching the sales side.
+- **Social media is in the same plan**: Zoho sells that as a separate product.
 
 **What could be improved:**
-- **It costs about three and a half times as much**: At 2,500 contacts that's $59 against $17.
-- **Sending is limited**: Growth includes 10,000 emails a month, and each extra 10,000 costs $15.
-- **It has no CRM**: You'd keep using Zoho's or connect another one.
+- **It costs about three and a half times as much**: You'd pay $59 where Zoho charges $17.
+- **Sending is limited**: Growth includes 10,000 emails a month. Zoho doesn't count them.
+- **Leads go to the CRM one way**: A phone number corrected in Zoho CRM won't update the contact in Claritia. Only Salesforce syncs in both directions, on Scale.
+- **Texts need your own Twilio account**: Zoho sells SMS and WhatsApp credits itself.
 
 #### Claritia pricing
 
-What you send sets the [price](/pricing), and your number of contacts doesn't matter:
+The [price](/pricing) depends on sending and AI use, never on how many contacts you keep:
 
-- **Free**: $0. It's for a single user, with 500 emails and 100 AI credits to try things out.
-- **Growth**: $59/month, or $47 billed yearly, with 10,000 emails and 2,000 AI credits.
-- **Pro**: $199/month, or $159 billed yearly, with 50,000 emails and 7,500 AI credits.
-- **Scale**: $499/month, or $399 billed yearly, with 200,000 emails and 20,000 AI credits.
+- **Free**: $0. One user, 500 emails and 100 AI credits a month. CRM connections aren't included.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 2,000 AI credits and 2,500 form submissions. A whole form takes about 10 credits.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, 7,500 AI credits and 10,000 form submissions.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails, 20,000 AI credits and unlimited submissions.
 
 ### 2. MailerLite
 

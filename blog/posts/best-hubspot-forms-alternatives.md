@@ -4,7 +4,7 @@ description: Compare 8 HubSpot Forms alternatives that still send every lead to 
 category: Integrations
 kind: integration
 date: 2026-10-20
-updated: 2026-12-29
+updated: 2027-01-02
 logo: /assets/logos/hubspot.svg
 name: HubSpot
 ---
@@ -68,7 +68,7 @@ The last column shows the route each lead takes into HubSpot:
 | [Formstack](#7-formstack) | Large teams with paperwork | No, free trial | $83 a month, billed yearly | One of its 300+ integrations |
 | [Tally](#8-tally) | Free forms without a submission cap | Unlimited within fair use | $24 a month, billed yearly | Through Zapier or Make |
 
-All prices are from December 22, 2026, except Claritia's, which are from December 29. HubSpot's form features come from its help pages, read on December 26, and the details of each connection were read in November 2026.
+All prices are from December 22, 2026, except Claritia's, which were checked on January 2, 2027. HubSpot's form features come from its help pages, read on December 26, and the details of each connection were read in November 2026.
 
 The first paid plan isn't always the one you'd need, so here's what it costs to send 120 form answers to HubSpot in one month:
 
@@ -93,13 +93,21 @@ Two of those need explaining. Typeform's $28 plan stops at 100 responses, so you
 
 - **Best for:** small HubSpot teams that can't always reply to a lead right away
 - **Pricing:** Free plan without HubSpot; Growth at $59/month, or $47 billed yearly, and up; 14-day trial with HubSpot included
-- **What stands out:** the lead goes to your CRM and gets its first email from the same tool
+- **What stands out:** the lead goes to HubSpot and gets its first email from the same form
 
-[Claritia](/) is an AI marketing platform for forms, email, social posts and campaigns. As a replacement for HubSpot's forms, it does two jobs at once. On Growth and above, a new answer creates or updates the contact in HubSpot, and a workflow sends that person an email. You can add another for a few days later, or send different people down different paths. This workflow puts large teams on a list and alerts someone in Slack, while smaller teams get a series of emails:
+[Claritia](/) is an AI marketing platform with forms, email, workflows and social posts. In front of HubSpot, it does two jobs: it sends each new form answer to your CRM, and it runs the emails that follow. The [HubSpot connection](/integrations/hubspot) goes one way, from Claritia to HubSpot. A change a colleague makes in HubSpot later doesn't come back, so keep HubSpot as the record your team edits.
 
-![A Claritia workflow that starts from a quote form and sends large teams to a list and a Slack alert, and smaller teams a series of emails](/assets/blog/ui/ui-forms-follow-up.webp)
+![A sign-up form made in Claritia, with a note that it uses the company's colors and sends answers to HubSpot](/assets/blog/ui/ui-forms-build.webp)
 
-You can create the form from a sentence, from your website or from a template. Claritia also drafts the emails. For a software quote, the first one could be as simple as this:
+### How a lead moves from Claritia to HubSpot
+
+1. **Build the form.** Describe it to Tia, the AI agent, start from a template, or show her a screenshot of the HubSpot form you're replacing.
+2. **Add hidden fields.** A hidden field can take its value from the web address, the page, the referrer or a fixed word, such as "pricing-page". Map it to a HubSpot property and your source reports keep working.
+3. **Connect HubSpot.** It's in Apps, on Growth and above. Match each question to the right property and send one test answer.
+4. **Edit the follow-up.** The form's workflow already holds an email to the lead and an email to your team. Add a delay, a branch or a Slack message.
+5. **Replace the embed.** Paste the new code where the HubSpot form was. New answers are then saved in Claritia and passed to the CRM.
+
+The first email can be short. This one answers a request for a software quote:
 
 :::email
 from: Your device management company
@@ -109,35 +117,49 @@ We'll send you a price by noon tomorrow. If you'd like to add more computers bef
 button: See what's included
 :::
 
-The [HubSpot connection](/integrations/hubspot) works in both directions. If a colleague corrects a job title in HubSpot, it changes in Claritia too, so your emails don't go out with old details:
+### Key features
 
-![A contact in HubSpot and the same contact in Claritia, with matching job title and company](/assets/blog/ui/ui-email-crm-sync.webp)
+- **Logic on every plan:** "How many servers do you have?" can appear only for companies with more than 50 computers. HubSpot asks for a paid plan to do the same.
+- **Branches by company size:** an if/else step in the workflow checks up to 10 conditions. Large companies can trigger a message in Slack for a salesperson, and small ones can get a three-email series.
+- **Filters for poor leads:** a form can refuse free email addresses, block disposable ones, run a Cloudflare bot check and ask for double opt-in. Fewer junk contacts reach your CRM.
+- **First and latest source:** UTM tags and ad click IDs are stored for a person's first visit and their most recent one.
+- **HubSpot Meetings after the form:** the thank-you page can show your HubSpot calendar, so a qualified lead can pick a time at once.
+- **A contact record outside HubSpot:** every lead is saved in Claritia with an activity timeline, and you can segment them by tag, country or engagement for a later email.
+
+![A workflow for a report download form: an email, a two-day delay and a split by who clicked in the first email](/assets/blog/ui/ui-app-email.webp)
+
+### Who benefits most
+
+- **Sales teams on HubSpot's free tools** get conditional forms and timed follow-ups without moving to Marketing Hub Professional.
+- **Marketers** can change a form and its emails in one place and match them to the website.
+- **Revenue operations** keep HubSpot as the main record and control which question fills which property.
+- **Founders** answer leads in minutes, including those who write at night.
 
 ### Claritia pros and cons
 
-Claritia makes sense if your main problem is what happens after the form, and you don't want to pay $800 a month for HubSpot's automation. You get logic, follow-up emails and the sync on a $59 plan.
+Claritia makes sense if the problem is what happens after the form and you don't want to pay $800 a month for HubSpot's automation. Logic, follow-up emails and the HubSpot connection come together on a $59 plan.
 
-If you only want a better form that feeds HubSpot, Fillout does that for free. And if your forms need to open deals or tickets, go with Jotform, since Claritia works with contacts only.
+If you only want a better form that feeds HubSpot, Fillout does that for free. If a form should open a deal or a ticket, use Jotform. And if your emails must always use the newest HubSpot data, send them from HubSpot.
 
 **Where Claritia shines:**
-- **Leads hear from you quickly**: The first email can go out while your team is in a demo or asleep, and HubSpot still has the full record.
-- **Logic doesn't depend on the plan**: Show-if rules, page skips and calculations are on Free as well as the paid plans.
-- **Campaign details come along**: Hidden fields can save the UTM tags, the page and the referrer with each lead.
+- **Leads hear from you quickly**: The first email goes out after the form, whether or not someone is at their desk.
+- **Form rules don't depend on the plan**: Conditional questions, page skips and calculations are on Free as well as the paid plans.
+- **Campaign details come along**: Hidden fields can pass the UTM tags, the page and the referrer with each lead.
 
 **What could be improved:**
 - **HubSpot isn't on the Free plan**: You can use the connection in the trial, and after that it takes Growth.
-- **You'll need another scheduler**: Claritia doesn't book meetings, so link to HubSpot's scheduler from the thank-you screen.
-- **It's a younger product**: The choice of connected apps is smaller than Typeform's or Jotform's, and there's no Zapier or Make app so far.
+- **Updates go one way**: Correct a job title in HubSpot and Claritia keeps the old one. Salesforce is the only CRM it syncs in both directions, and that's on Scale.
+- **No existing HubSpot lists**: Workflows can't start from a HubSpot list or deal stage. They start from a form, a click, an event or a few connected apps.
+- **No Zapier or Make app**: The built-in connections, webhooks and API are the ways out.
 
 ### Claritia pricing
 
 What you pay depends on how many emails you send in a month. The full comparison is on the [pricing page](/pricing):
 
 - **Free**: $0 for one person, without HubSpot. 100 submissions and 500 emails a month.
-- **Growth**: $59/month, or $47 billed yearly. HubSpot and other CRMs, 2,500 submissions, 10,000 emails, and your own wording and timing for follow-ups.
+- **Growth**: $59/month, or $47 billed yearly. HubSpot and other CRMs, 2,500 submissions and 10,000 emails.
 - **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 50,000 emails, and emails from your own domain after a form.
 - **Scale**: $499/month, or $399 billed yearly. Submissions without a limit, 200,000 emails and a Salesforce connection.
-- **Enterprise**: custom.
 
 The 14-day trial is on Pro and doesn't ask for a card. It includes 250 submissions and 1,000 emails. Extra emails cost $15 for 10,000 on Growth, $10 on Pro and $7 on Scale.
 
@@ -284,7 +306,7 @@ Prices below assume yearly billing:
 - **Silver**: $39/month, 50 forms and up to 2,500 submissions.
 - **Gold**: $99/month, 100 forms and up to 10,000 submissions.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** to connect HubSpot during the trial and see a test lead arrive in both places.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** to connect HubSpot during the trial and see a test lead arrive in your CRM.
 
 ## 5. Paperform
 
@@ -512,7 +534,7 @@ link: /templates/it-managed-it-quote
 show: pages
 :::
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to test your form, the HubSpot sync and the first follow-up email together.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to test your form, the HubSpot connection and the first follow-up email together.
 
 If you'd like to see what else it connects to, there's a full list of [integrations](/integrations).
 

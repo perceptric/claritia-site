@@ -12,7 +12,7 @@ This guide compares eight platforms on the things you'd notice in an ordinary mo
 
 For small teams that need emails, social posts and forms together, we'd start with Claritia. Blaze is the better choice if you only do social media, and Klaviyo is the better one for an online store.
 
-Prices were read on December 22, 2026, the rules about credits on December 28, and Claritia's own prices on December 29.
+Prices were read on December 22, 2026, the rules about credits on December 28, and Claritia's prices on January 2, 2027.
 
 ## What is an AI marketing platform?
 
@@ -76,21 +76,43 @@ The price column is for 2,500 contacts and about 10,000 emails a month, which is
 
 - **Best for:** small teams that announce the same news by email, on social media and on a form
 - **Pricing:** Growth is $59/month, Pro $199 and Scale $499, with a small Free plan and a 14-day trial
-- **What stands out:** email, social posts, forms and landing pages come from one request
+- **What stands out:** one pool of AI credits covers every channel, and the cost of each job is easy to work out
 
-[Claritia](/) is an AI marketing platform that puts four kinds of work in one place. You write a line such as "Webinar on signing contracts from your phone, July 14, free, 200 sign-ups by the end of June," and it drafts a sign-up form with its page, two or three emails, and posts for Instagram, Facebook, LinkedIn or X. Every piece appears on one calendar with a date.
+[Claritia](/) is an AI marketing platform where the AI writes the work and the platform delivers it. It sends email to your contact list, publishes to LinkedIn, Instagram, X and Facebook, and hosts forms. The agent, Tia, can make each item separately or plan them together as one campaign. Growth includes 2,000 AI credits a month, and the example month in this guide would use 230 of them at most.
 
-From there, you edit. You can change the wording, move an email to another day, or ask Tia, the AI agent, for a different version.
+![Claritia's email editor, with a request to Tia on the left and the finished announcement email beside it](/assets/blog/ui/ui-email-write.webp)
 
-The AI allowance is large for a small team. A minor change uses 1 credit and a new form uses 10. Even if all 17 pieces in our example month cost as much as a form, and you made 60 small changes afterwards, you'd use 230 of the 2,000 credits on Growth.
+#### How the AI and the credits work
 
-It doesn't cover everything the word "marketing" can mean. There are no blog articles, ads or video editing, and it isn't a CRM.
+1. **You ask for something.** Each step Tia takes in the chat costs 1 credit on Haiku 5.5, which is the default model. Sonnet 5.5 costs 2 and Opus 5.5 costs 4.
+2. **She makes it in your style.** Logo, colors, fonts and voice come from an import of your website. That import is free of credits, and every part can be edited.
+3. **You correct it.** Click the text and type, or ask Tia for a change, which uses another step.
+4. **Claritia sends or publishes it.** Credits measure the AI's work. Emails and social accounts have limits of their own.
+
+Other jobs have their own price. A whole form takes about 10 credits, a workflow 2, and a segment described in plain words 1. On Growth, 2,000 credits would pay for about 200 complete forms, or 500 chat steps on the most expensive model.
+
+#### Key features
+
+- **Email with real sending options:** send now, at a set time, at each person's best hour, or spread over 2 to 72 hours. You can test up to 4 versions, and the winner goes to the rest of the list by itself.
+- **Posts with a version per network:** start from one text, then adjust it for each account. A counter shows the strictest length limit, and problems such as a missing Instagram picture are flagged before you schedule.
+- **Forms from a description or a file:** Tia can build one from a sentence, a screenshot or a PDF. There are 77 field types, and each answer saves the contact and starts a follow-up email.
+- **Brand facts with sources:** the import suggests statements about your offer, audience and proof, each with its quote. Only the ones you confirm are used as facts in drafts.
+- **Protection for your sending domain:** a new domain is warmed up automatically, from 500 campaign emails a day in the first week. Sending pauses at 4% hard bounces or 0.2% complaints.
+- **Predictable limits:** there's no charge for contacts on any plan. Once the month's emails are used, campaign and workflow emails wait for the next month unless you buy a pack.
+
+![One line about a feature launch turned into separate posts for LinkedIn, Instagram, Facebook and X in Claritia](/assets/blog/ui/ui-social-posts.webp)
+
+#### Who benefits most
+
+- **Marketing teams of one to five** get writing, sending, posting and forms on one bill that doesn't change when a colleague joins.
+- **Founders who watch costs** can keep routine edits on the 1-credit model and use a larger one for the launch email.
+- **Product marketers** can write a release once and have it ready for each channel the same day.
 
 #### Claritia pros and cons
 
 If you'd otherwise pay for an email tool, a social scheduler and a form builder, Claritia can replace all three, and you only need to write the news once.
 
-It's not a good match if you depend on TikTok or YouTube, since it can't post there. Blaze would suit you better. A company with a sales team should look at HubSpot, and a store with a long order history should look at Klaviyo.
+It's the wrong match if you depend on TikTok or YouTube, since it can't post there. Blaze would suit you better. A company with a sales team should look at HubSpot, and a store with a long order history should look at Klaviyo.
 
 **Where Claritia shines:**
 - **All the usual channels are covered**: Email, social posts and forms are all on the first paid plan. HubSpot only adds social media at $890 a month.
@@ -98,9 +120,10 @@ It's not a good match if you depend on TikTok or YouTube, since it can't post th
 - **The price is easy to predict**: You pay for emails sent, so adding contacts or colleagues on a paid plan changes nothing.
 
 **What could be improved:**
-- **Social networks are limited**: You get four, compared with 19 on Blaze.
-- **Only comments reach the inbox**: You can answer comments from your networks in one place, but private messages aren't included.
-- **There's no mobile app**: It works in a browser.
+- **Text only**: The AI doesn't make images or video, and the post editor doesn't take video uploads. Blaze edits photos and makes short videos.
+- **Blog posts are basic**: Tia can turn your notes into an article and publish it to WordPress, Webflow, Shopify, HubSpot or Ghost. It has no pictures, keyword research or SEO score.
+- **The trial's credits are limited**: You get 100 for the whole 14 days, so save them for a real campaign.
+- **Only comments reach the inbox**: You can answer comments from your networks in one place, but private messages aren't included. There's no phone app either.
 
 #### Claritia pricing
 
@@ -110,6 +133,8 @@ Each [plan](/pricing) sets a monthly limit for emails, AI credits and social acc
 - **Growth**: $59/month for 10,000 emails, 2,000 credits and 5 accounts. That's $47 if you pay yearly.
 - **Pro**: $199/month for 50,000 emails, 7,500 credits and 15 accounts, or $159 paid yearly.
 - **Scale**: $499/month for 200,000 emails, 20,000 credits and 50 accounts, or $399 paid yearly.
+
+Another 1,000 credits cost $25 on Growth, $22 on Pro and $18 on Scale.
 
 ### 2. Blaze
 

@@ -76,7 +76,7 @@ It helps to read the difference between two rows as the price of the extra featu
 | [Ghost](#6-ghost) | Keeping every issue online | Writing is, the website isn't | $15, billed yearly |
 | [Mailchimp](#7-mailchimp) | Connecting to other apps | Less than the others | $13, or a free plan |
 
-Prices were read on December 22, 2026, and Claritia's on December 29. They're the lowest paid price each company lists, for its smallest list or volume.
+Prices were read on December 22, 2026, and Claritia's on January 2, 2027. They're the lowest paid price each company lists, for its smallest list or volume.
 
 ### 1. Claritia
 
@@ -86,38 +86,64 @@ Prices were read on December 22, 2026, and Claritia's on December 29. They're th
 - **Pricing:** Free plan; Growth $59/month with unlimited logins; Pro and Scale for bigger senders
 - **What stands out:** one sentence about your launch is enough to start the letter, the posts and the sign-up form
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. EmailOctopus sends a newsletter perfectly well, but a launch needs more than that. If the makers of a note-taking app want testers for a new browser extension, someone has to write the email, post about it, make a form for applying and remind everybody two days before it closes. It's usually the same person each time.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. EmailOctopus does one job with few settings. Claritia does several, so it only makes sense once the requests for LinkedIn posts, sign-up forms and launch results have started coming in. You run most of it by asking Tia, its AI agent, in plain sentences.
 
-In Claritia you'd type "Get 30 testers for the extension beta that opens on April 24" and it [drafts all of it together](/platform/campaigns), so the date and the details match everywhere. You correct the details, and they go out on the days you've chosen. When someone fills in the form, they can get a confirmation automatically.
+#### How the newsletter and the posts get made in Claritia
 
-Afterwards you can see how many people signed up from each email and post. If the second email brought in most of your testers and Facebook brought in two, you'll know where to spend your time on the next launch.
+1. **Say what's happening.** The makers of a note-taking app could type "Get 30 testers for the extension beta that opens on April 24."
+2. **Get the set of drafts.** Claritia [plans the campaign](/platform/campaigns) with a goal and dates, then writes the email and the form. It writes posts as well if at least one social account is connected.
+3. **Adjust each network.** LinkedIn can have a longer version, while X gets a short one. A counter shows the strictest character limit.
+4. **Pick the times.** Posts can take the next free slot, a fixed time or a suggested best time. The email can go out at once, later, or at the hour each reader usually opens.
+5. **Compare the pieces.** The campaign shows how many testers came from each email and each post.
 
-There is more to learn than with EmailOctopus, though most of the time you're asking for things in plain sentences.
+![Claritia turning one line about a feature into four dated posts for LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-posts.webp)
+
+#### Key features
+
+- **A social calendar:** posts show by month, week or list, and dragging one changes its real publishing time. An Undo button covers mistakes.
+- **Fill with Tia:** when next week has empty slots, Tia drafts posts for them. You edit or delete what you don't want.
+- **An inbox for comments:** replies people leave on your posts are listed under Needs reply or Done. Tia can suggest an answer, and you choose whether to post it.
+- **Notes that the whole team shares:** up to 60 short notes hold your goals, audience and lessons, such as "readers prefer one topic per letter." Tia uses them in everyone's drafts.
+- **A confirmation for every form:** each new form starts with a workflow that thanks the person and tells your team. Adding a welcome series means adding steps to it, with no limit of five.
+- **Social results:** sign-ups, reach and engagement for 7, 30 or 90 days, next to the period before. There's no follower growth chart or report export.
+
+#### What moves from EmailOctopus
+
+Your list moves as a CSV file. The import tidies addresses, removes duplicates and lets you organize people with lists and tags afterward.
+
+Templates, automations, forms and old reports don't move. For most EmailOctopus accounts that's one template, one form and up to three short automations, so the rebuild is small. Two practical points: a new sending domain begins at 500 campaign emails a day, and the 14-day trial includes 1,000 emails in all. Try it with part of your list.
+
+#### Who benefits most
+
+- **A one-person marketing team** gets a first version of everything a launch needs, and spends the evening editing.
+- **A founder who posts on LinkedIn** can reuse the newsletter's main story without rewriting it from the beginning.
+- **A new head of growth** sees which channel brought testers, and can filter a year of email results.
 
 #### Claritia pros and cons
 
-Claritia is worth a look if your newsletter has turned into several jobs and you often run betas, webinars or launches that people have to sign up for. Your colleagues can each have their own login on a paid plan.
+Claritia is worth a look if your newsletter has become several jobs and you often run betas, webinars or launches that people sign up for.
 
-If you send one letter a month and that's all you need, don't switch. You'd go from $0 or $20 a month to $59 and use very little of it.
+If you send one letter a month and nobody wants more, stay where you are. You'd go from $0 or $20 a month to $59. If a website is what's missing, MailerLite is cheaper and has a proper page builder.
 
 **Where Claritia shines:**
-- **Launches take less work**: You start with drafts of the invitation, the posts and the reminder, and only have to fix the details.
-- **You find out what worked**: Sign-ups are counted for each email and post, which EmailOctopus can't tell you about social media.
-- **Your list can be any size**: There's no limit on contacts, so past customers and old trial users can stay on file.
+- **Social posts are part of the plan**: EmailOctopus leaves them to another tool, and Growth includes five accounts.
+- **Launch results are in one table**: If the second email brought 19 testers and Facebook brought two, you can see it without a spreadsheet.
+- **Nobody is deleted to save money**: Former users can stay on file, because there's no contact limit.
 
 **What could be improved:**
 - **It costs more**: At 2,500 people and four letters a month, it's $39 more than EmailOctopus Pro.
 - **The Free plan is much smaller**: It stops at 500 emails a month, and EmailOctopus gives you 10,000.
-- **Only four networks**: It posts to LinkedIn, Instagram, X and Facebook, so if you post product videos on TikTok, you'd need something else for those.
+- **More to learn**: Campaigns, workflows, forms and social each have their own screens.
+- **Social has gaps**: You can't upload a video in the post editor, and TikTok isn't supported. Tia doesn't make pictures either, so you bring your own.
 
 #### Claritia pricing
 
-The cost depends on how many emails leave your account each month:
+What you send in a month sets the plan, and the [pricing page](/pricing) lists every limit:
 
-- **Free**: $0 for 500 emails, 1 person and 1 social account.
-- **Growth**: $59/month, or $47 if you pay yearly. 10,000 emails, and $15 for each extra 10,000, up to three times.
-- **Pro**: $199/month, or $159 if you pay yearly. 50,000 emails.
-- **Scale**: $499/month, or $399 if you pay yearly. 200,000 emails.
+- **Free**: $0 for 500 emails and 1 social account.
+- **Growth**: $59/month, or $47 if you pay yearly. You get 10,000 emails and 5 social accounts, and can add 10,000 emails for $15 up to three times.
+- **Pro**: $199/month, or $159 if you pay yearly. This raises it to 50,000 emails and 15 accounts.
+- **Scale**: $499/month, or $399 if you pay yearly, with 200,000 emails and 50 accounts.
 
 ### 2. MailerLite
 

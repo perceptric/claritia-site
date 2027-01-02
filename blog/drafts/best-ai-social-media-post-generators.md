@@ -38,39 +38,62 @@ It's different from an AI social media manager, which also decides what you shou
 | [Blotato](#7-blotato) | Reusing long content | A video, article or recording | Several posts | $29 |
 | [Typefully](#8-typefully) | LinkedIn and X posts | Notes or a voice memo | One polished text post | See its site, or a free plan |
 
-The prices are for the cheapest paid plan with monthly billing. We read them in the last ten days of December 2026. For ChatGPT and Canva, we relied on search results that quote their own pages, so check those two before you buy.
+The prices are for the cheapest paid plan with monthly billing. We read them in the last ten days of December 2026, and checked Claritia's on January 2, 2027. For ChatGPT and Canva, we relied on search results that quote their own pages, so check those two before you buy.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that share the same news on social media and by email
+- **Best for:** companies that share the same news on social media and by email
 - **Pricing:** Free plan; paid plans from $59/month, or $47 billed yearly
-- **What stands out:** one sentence becomes four different posts and an email
+- **What stands out:** one sentence becomes a separate post for each network, ready to schedule in the same screen
 
-[Claritia](/platform/social) is an AI marketing platform for social media, email and forms. You type your news, and it writes a version for LinkedIn, Instagram, X and Facebook. If you ask for it, you also get an email to your customers. It has read your website by then, so it knows what you sell and how you usually put things.
+[Claritia](/platform/social) is an AI marketing platform for social media, email and forms. As a post generator, it takes a sentence, a paste of notes or a text file, and returns a draft for each account you choose on LinkedIn, Instagram, X and Facebook. It also publishes them. It writes only, so the picture has to come from you, from your library or from a tool such as Canva.
 
-The drafts appear on a calendar. You can edit them, add a photo and choose a time. Because all of this happens in the same tool, there's no copying between windows.
+![The line "Our Timelines feature lands on Friday" and the four different posts written from it, each with a publishing time](/assets/blog/ui/ui-social-posts.webp)
 
-You can also give it something bigger than a single post. If you type "get 40 sign-ups for the July webinar," it plans a set of posts and emails for the weeks before, along with a sign-up form.
+#### What goes in and what comes out
 
-It doesn't create images, so you'll need your own photos or a design tool next to it. It's also limited to those four networks, which rules it out if TikTok or Pinterest is important to you.
+1. **Your brand goes in first.** You give Claritia your website address. It saves how you write, along with your logo, colors and fonts, and suggests facts about your product for you to confirm. You do this once.
+2. **Then your news.** In New post, you choose the accounts and use "Write with Tia". Tia is the AI agent. For an expense app, the input could be "half of failed receipt scans were taken in the dark, night mode is out on Friday".
+3. **You get a version per account.** The one for X stays within its limit, or becomes a thread if there's more to say. The one for LinkedIn can speak to finance teams. Each is its own text, so changing one leaves the others alone.
+4. **You correct it.** Click into the text and type, or tell Tia what's wrong with it.
+5. **You finish the post.** Add a picture of up to 5 MB, and choose the next free slot, your own time or Best times. Claritia points out what's missing before it lets you schedule.
+
+#### Key features
+
+- **Limits checked while you edit:** the counter follows the strictest network you've selected. You don't find out from X that the post was 12 characters too long.
+- **Facts kept apart from style:** the voice comes from your site, while facts come from what you've confirmed. This lowers the risk of an "award-winning" that nobody gave you.
+- **Editable memory:** up to 60 notes hold things like "finance managers care about month-end, not features". Every later draft starts from them, on every teammate's account.
+- **Batches:** "Fill with Tia" writes posts for all of next week's open slots. You can then approve or delete them in bulk.
+- **Campaigns from one line:** type "get 40 sign-ups for the July webinar", and you get a plan with posts, emails and a sign-up form. The email isn't a longer post. It has its own subject line, design and button.
+- **Predictable cost:** a chat step uses one credit on the default model, two or four on the stronger ones. Growth's 2,000 credits are more than a team posting daily is likely to use on captions alone.
+
+![Drafts for LinkedIn, Instagram and X placed on Claritia's calendar, with the chat that asked for them](/assets/blog/ui/ui-app-social.webp)
+
+#### Who benefits most
+
+- **Product marketers** can turn a release note into posts for four audiences before the release meeting is over.
+- **Founders** who have ideas and no patience for reformatting get the shorter and longer versions done for them.
+- **Customer success teams** can suggest a post from a common support question, and someone else approves it.
+- **Anyone with a neglected mailing list** gets the email written while the news is still fresh.
 
 #### Claritia pros and cons
 
 Claritia is a sensible choice if you have a mailing list and tend to forget about it. Your followers and your customers hear the same news, and you only write it down once.
 
-If you don't send email and only post on one or two networks, you don't need to pay this much. ChatGPT or Buffer will do the job for nothing.
+If you don't send email and only post on one or two networks, you don't need to pay this much. ChatGPT or Buffer will do the job for nothing. If your material is a long video or a podcast, Blotato is the one that can read it.
 
 **Where Claritia shines:**
 - **The versions are properly different**: The LinkedIn post can speak to business buyers while the Facebook one tells existing users what's new.
 - **It covers email as well**: None of the other seven tools offers that as part of the same request.
-- **It publishes what it writes**: Each post goes out at the time you picked.
+- **Results come back to the draft**: You can see which posts brought sign-ups, and ask for more like the best one.
 
 **What could be improved:**
-- **No images or videos**: Canva's free plan is an easy way to fill that gap.
+- **No images or videos**: Predis.ai, Ocoya and Canva all make the visual. Claritia can't generate one, and it can't upload a video.
+- **Text is the only input**: You can't give Tia a photo, a PDF or a link to a recording and ask for a post about it.
 - **Few networks**: Buffer supports 12, and Blotato lists 13.
-- **The Free plan is for light use**: It has 100 AI credits a month and one social account.
+- **The Free plan is for light use**: It has 100 AI credits a month and one social account, so you can't compare versions for four networks on it.
 
 #### Claritia pricing
 
@@ -81,7 +104,7 @@ Social accounts and AI credits are the numbers to compare on [these plans](/pric
 - **Pro**: $199/month for 15 accounts and 7,500 AI credits, or $159 with annual billing.
 - **Scale**: $499/month for 50 accounts and 20,000 AI credits, or $399 with annual billing.
 
-The Pro trial runs for 14 days without a card.
+The Pro trial runs for 14 days without a card. It has 3 social accounts, which is enough to compare three versions of the same post.
 
 ### 2. ChatGPT
 

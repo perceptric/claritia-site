@@ -39,7 +39,7 @@ All nine send email, so the table covers everything else. "Not listed" means we 
 
 | Platform | Social posts | Landing pages | CRM | Texts |
 |---|---|---|---|---|
-| [Claritia](#1-claritia) | 4 networks | Yes | Connects to yours | With your own Twilio account |
+| [Claritia](#1-claritia) | 4 networks | Simple ones | Sends form answers to yours | With your own Twilio account |
 | [Zoho](#2-zoho) | In Zoho Social | Not listed | In Zoho CRM | With credits |
 | [systeme.io](#3-systeme-io) | Not listed | Yes | Contacts and tags | Listed, no price |
 | [ClickFunnels](#4-clickfunnels) | Not listed | Yes | A sales pipeline | Not listed |
@@ -65,7 +65,7 @@ The costs below are for one example: a small company that makes a project planni
 | ActiveCampaign | Detailed automations | $15, billed yearly | $245 with Buffer, billed yearly |
 | Brevo | Large lists you rarely email | $9 | Not shown |
 
-Prices were read on December 22, 2026, and Claritia's on December 29.
+Prices were read on December 22, 2026, and Claritia's were checked on January 2, 2027.
 
 ### 1. Claritia
 
@@ -73,31 +73,57 @@ Prices were read on December 22, 2026, and Claritia's on December 29.
 
 - **Best for:** two or three people who share the emails, the posts and the forms
 - **Pricing:** Free plan; Growth $59, Pro $199 and Scale $499 a month; 14-day trial
-- **What stands out:** it's organized around campaigns, so related pieces stay together
+- **What stands out:** email, social posts and forms use one contact list, one brand and one calendar
 
-[Claritia](/platform/campaigns) is an AI marketing platform for email, social posts, forms and landing pages. You type a goal, such as "get 200 people to our launch webinar," and it drafts the emails, the posts and a sign-up form. They all appear on one calendar, where your team can edit them and share out tasks.
+[Claritia](/platform/campaigns) is an all-in-one marketing platform for email, social posts, forms and automated follow-up, with an AI agent called Tia. Related pieces are kept together as a campaign, so a webinar's invitation, posts, form and reminder are on the same screen. It doesn't include a sales pipeline, webinars, courses or a website builder. If one of those is the main job, another platform in this guide is the better start.
 
-Most platforms here are organized by tool, with email in one section and pages in another. In Claritia, everything for one event belongs to the same campaign. If the date changes, you can open that campaign and work through each piece that mentions it.
+![A week of a product release in Claritia, with a form, emails and social posts on the same calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-It also handles what happens afterwards. A workflow can reply to someone who fills in a form, wait a few days and send a different email depending on what they did.
+#### How the parts work together in Claritia
 
-It doesn't include a CRM, host webinars or run ads. From Growth up, form answers can go to the CRM you already use, with Salesforce reserved for Scale.
+1. **One brand.** Enter your website address, and Claritia saves the logo, colors, fonts, buttons and tone. Emails and forms start from those settings.
+2. **One campaign.** Describe the goal, and Tia writes the dates, a brief, the pieces, the tasks and the first drafts. You can also start blank.
+3. **One contact list.** A person who fills in a form becomes a contact with their consent, source and answers. They can receive the next email without an export.
+4. **One follow-up.** Each new form has a workflow with a confirmation email and a message to your team. It can go on to wait three days, check whether a link was clicked and send a second email.
+5. **One set of results.** The campaign shows which post, email or other source brought each sign-up.
+
+This is the test suggested earlier in this guide. If you fill in your own form, your name should appear in the email list, and here it does.
+
+#### What's included
+
+- **Email:** a visual editor, 112 templates, scheduled and staggered sending, A/B tests, segments and reports on opens, clicks and unsubscribes. Receipts and password resets have their own monthly count, separate from campaigns.
+- **Automation:** up to 100 workflows with 50 steps each, on every plan. They can start from a form, a clicked link, a Shopify order, a Stripe payment or an event from your app.
+- **Social media:** scheduling for LinkedIn, Instagram, X and Facebook, a comment inbox, and reports on reach, engagement and sign-ups.
+- **Forms:** 77 field types, logic, calculations, popups and embeds. From Growth, a form can take one-time payments and signatures.
+- **Landing pages:** a simple page around a form, which Tia writes from a description. There's no layout editor.
+- **Teamwork:** tasks with assignees and deadlines, comments on emails, documents, and one named approver for each piece.
+- **Connections:** form answers can go to Slack, Google Sheets, Notion and other apps. CRMs such as HubSpot, Pipedrive, Attio and Zoho CRM need Growth.
+
+![The Claritia integrations screen with HubSpot, Slack and Sheets switched on, and a new form answer sent to all three](/assets/blog/ui/ui-forms-integrations.webp)
+
+#### Who benefits most
+
+- **Small marketing teams** can see who has which task and which draft is still open, without a separate project tool.
+- **Founders who pay for three or four subscriptions** get one bill based on emails sent.
+- **Customer success teams** can send onboarding emails from the same contact record that marketing uses.
+- **Salespeople** receive form answers in their CRM or Slack, with the campaign and source attached.
 
 #### Claritia pros and cons
 
 Claritia fits a small team where everyone does a bit of marketing between other work. All of them can log in on any paid plan.
 
-If sales calls are how you win customers, start with HubSpot or HighLevel. If your audience is on TikTok or YouTube, Zoho Social covers both, and Claritia doesn't.
+If sales calls are how you win customers, start with HubSpot or HighLevel. If your audience is on TikTok or YouTube, Zoho Social covers both, and Claritia doesn't. For a course or a live class, systeme.io and GetResponse have the tools built in.
 
 **Where Claritia shines:**
 - **Campaigns are easy to correct**: All the pieces are listed together, so you're less likely to miss a reminder with an old date.
 - **Three logins cost the same as one**: ActiveCampaign would charge our example team $205 for three users, before any social tool.
-- **Contacts aren't limited**: You can keep every past trial user on the list and pay only for the emails you send.
+- **Moving in is simple for contacts**: You can import from Mailchimp, Kit or beehiiv with tags and status, and people who unsubscribed stay blocked. Templates and automations have to be rebuilt.
 
 **What could be improved:**
-- **There's no CRM of its own**: You can connect one, but you'd be paying for a second product.
-- **Social is limited to four networks**: Instagram, Facebook, LinkedIn and X are included, while TikTok, YouTube, Pinterest and Threads aren't.
-- **No Zapier or Make app yet**: Connecting a less common tool may need a developer.
+- **There's no CRM of its own**: Data goes one way to most CRMs. Only Salesforce syncs in both directions, and it's on Scale.
+- **No revenue reporting**: Campaigns count sign-ups. HubSpot keeps deals in the same record as the emails, so it's better for that question.
+- **Social is limited to four networks**: TikTok, YouTube, Pinterest and Threads aren't included.
+- **No Zapier or Make app yet**: There's an API and webhooks, so a less common tool may need a developer.
 
 #### Claritia pricing
 
@@ -107,6 +133,8 @@ The example team would pay $74 a month [on Growth](/pricing), which is $59 plus 
 - **Growth**: $59/month, or $47 with yearly billing. 10,000 emails and 5 social accounts, and more emails at $15 per 10,000.
 - **Pro**: $199/month, or $159 with yearly billing. 50,000 emails and 15 social accounts.
 - **Scale**: $499/month, or $399 with yearly billing. 200,000 emails, 50 social accounts and Salesforce.
+
+The number of contacts isn't limited on any of them.
 
 ### 2. Zoho
 

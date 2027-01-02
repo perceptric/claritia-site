@@ -4,7 +4,7 @@ description: Compare 7 lead scoring software tools for small B2B teams, with the
 category: Forms
 kind: logic
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 For most small teams, the best lead scoring software is whatever comes with the CRM they already use. If you're choosing from scratch, [Zoho CRM](https://www.zoho.com/crm/) has scoring rules from $14 a user a month, which is the lowest price in this guide. If you already pay for [HubSpot](https://www.hubspot.com/) Professional, scoring is included.
@@ -68,7 +68,7 @@ HubSpot's figures are list prices, and the others are billed yearly apart from S
 
 Prices for Salesforce, Zoho CRM, Freshsales and ActiveCampaign are billed yearly.
 
-We read the prices for Zoho CRM's yearly plans, ActiveCampaign and Marketing Hub on December 22, 2026, for Freshsales and Sales Hub on December 26, and for Claritia on December 29. Salesforce, Pipedrive and anything marked November were read in November 2026.
+We read the prices for Zoho CRM's yearly plans, ActiveCampaign and Marketing Hub on December 22, 2026, for Freshsales and Sales Hub on December 26, and for Claritia on January 2, 2027. Salesforce, Pipedrive and anything marked November were read in November 2026.
 
 ## 1. Claritia
 
@@ -78,9 +78,17 @@ We read the prices for Zoho CRM's yearly plans, ActiveCampaign and Marketing Hub
 - **Pricing:** Free plan; $59 a month with CRM sync, or $47 billed yearly
 - **What stands out:** forms can add up points while someone fills them in
 
-[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns. It isn't lead scoring software, so you'd use it alongside one of the CRMs below. What it does is collect the details your scoring rules depend on, and follow up with each lead by email.
+[Claritia](/) has no lead scoring. It doesn't rank contacts, predict who will buy or keep a score up to date, so you'd use it alongside one of the CRMs below. It's an AI marketing platform with forms, email, social posts and campaigns. In a scoring setup it does three jobs: it asks the questions your rules depend on, sends the answers to your CRM, and groups and emails people by what they answered and how active they are.
 
-You describe a form in a sentence or pick one of 1,000 templates. Set choices work much better than open text here, because a rule can count "20 to 99" and can't do anything with "a fairly big team." For the help desk company, the form might be:
+### How Claritia feeds a lead score
+
+1. **Ask with set choices.** You describe a form in a sentence or pick one of more than 1,000 templates. Set choices work much better than open text, because a rule can count "20 to 99" and can't do anything with "a fairly big team."
+2. **Show only the questions that matter.** Form logic can ask for a switch date only when someone has picked "I'm comparing tools", so people who are just looking aren't asked to qualify themselves.
+3. **Add up points, if you want them.** A calculation in the form can give 20 points for "Head of support" and 15 for "This quarter", then save the total with the answers.
+4. **Send everything to the CRM.** From Growth, each question fills a field in HubSpot, Pipedrive, Zoho CRM, Close, Freshsales or another CRM. Salesforce is on Scale.
+5. **Let the CRM score.** Its rules use those fields, along with the emails, calls and visits it can see.
+
+For the help desk company, the form might be:
 
 :::form
 title: See every customer question in one place
@@ -91,9 +99,29 @@ When would you like to switch? | *This quarter* / This year / Just looking
 button: Ask for a demo
 :::
 
-Calculations can add points as the person answers, so the lead reaches your CRM with both a total and the reasons for it. Hidden fields also record the campaign, the page and where the visitor came from. These features are on every plan.
+### Key features next to a scoring tool
 
-Sending leads to a CRM starts on Growth. It covers HubSpot, Pipedrive, Zoho CRM, Close, Freshsales and others, and Salesforce is on Scale. After that, the CRM takes over the scoring, because Claritia won't update the points when someone opens an email or visits a page. The [Claritia forms](/products/forms) page has more on how forms work.
+- **Hidden fields:** the page, the referrer, UTM tags and fixed values are saved with each answer. "Came from the pricing page" can then be a scoring rule in your CRM.
+- **Work email checks:** the form can block disposable and free email addresses, which removes some of the negative rules you'd otherwise need.
+- **Engagement levels:** Claritia rates every contact from **Not active** to **Very active** by itself. It's a label with no points behind it, and you can use it as a condition in a segment to separate readers from people who ignore you.
+- **Segments:** you can combine a tag, a field, the engagement level, the source, the country and recent campaign activity, with all, any and exclude groups. New matches join on their own.
+- **If/else branches:** a workflow can send a demo invitation to companies with 20 or more people and a guide to everyone else. That gives each fit level its own next step without a score.
+
+Segments can be written in plain words. Tia, the AI agent, turns the sentence into rules, and the count and sample people appear as you edit:
+
+![A Claritia segment of Stripe customers who haven't clicked in 90 days, with 312 people in it](/assets/blog/ui/ui-email-segment.webp)
+
+Each connection is switched on once, and new answers then go to all of them. Here one lead has been added to HubSpot, posted in Slack and saved in Google Sheets:
+
+![Claritia's Integrations screen with HubSpot, Slack and Sheets on, and a note that a new lead reached all three](/assets/blog/ui/ui-forms-integrations.webp)
+
+The [Claritia forms](/products/forms) page has more on how forms work.
+
+### Who benefits most
+
+- **Sales operations** get fields with the same few values every time, so rules match everyone they should.
+- **Marketers** can keep sending useful emails to leads the CRM marked as not ready.
+- **Small teams without a scoring CRM** can use segments and branches as a simple sorting method until they have enough leads for real scores.
 
 ### Claritia pros and cons
 
@@ -107,15 +135,16 @@ If your CRM already has thousands of contacts and you only want to sort them, it
 - **No charge per user**: Paid plans have unlimited teammates, while most CRMs in this guide charge for each one.
 
 **What could be improved:**
-- **It doesn't score leads**: Points from a form are fixed when it's sent. You still need a CRM for a score that changes over time.
-- **CRM sync costs $59 a month**: The Free plan has the calculations but keeps the answers inside Claritia unless you export them or use a webhook.
-- **No Zapier or Make app yet**: If your CRM isn't on its list of connections, you'd need a developer to set up a webhook.
+- **It doesn't score leads**: Points from a form are fixed when it's sent. They don't go up when someone opens an email, and there's no score to build a segment on.
+- **The CRM's score doesn't come back**: HubSpot and the other CRMs only receive answers. Salesforce is the one connection that syncs in both directions.
+- **No website tracking**: Claritia can't see page visits after the form, so rules such as "visited pricing twice" belong in HubSpot.
+- **CRM sync costs $59 a month**: The Free plan has the calculations but can't send answers to a CRM. You'd export them, use a webhook or send them to Google Sheets.
 
 ### Claritia pricing
 
 You can test CRM sync during the 14-day trial, apart from Salesforce. After that:
 
-- **Free:** $0 for one person, with 100 submissions a month, form calculations and logic.
+- **Free:** $0 for one person, with 100 submissions a month, form calculations, logic and segments.
 - **Growth:** $59 a month, or $47 billed yearly. 2,500 submissions, 10,000 emails and most CRM connections.
 - **Pro:** $199 a month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
 - **Scale:** $499 a month, or $399 billed yearly. Unlimited submissions, 200,000 emails and two-way Salesforce sync.

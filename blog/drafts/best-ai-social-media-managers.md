@@ -46,23 +46,45 @@ Plan on about an hour a week for this. If that's more time than you have, a free
 | [Okara](#6-okara) | Software companies | Drafts Reddit replies on Pro | $129 |
 | [Metricool with an AI chat](#7-metricool-with-claude-or-chatgpt) | People who like to give instructions | You reply in Metricool | Free, or $25 |
 
-The prices come from each company's pricing page, read on December 22, 2026, or December 29 for Claritia. The details about comments come from their help pages, which we read on December 28.
+The prices come from each company's pricing page, read on December 22, 2026, or January 2, 2027 for Claritia. The details about comments come from their help pages, which we read on December 28.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that want their posts and emails planned together
+- **Best for:** software companies that want an AI to plan posts and emails toward one goal
 - **Pricing:** Free for one social account; from $59/month for five
-- **What stands out:** it plans around a goal and drafts the email along with the posts
+- **What stands out:** the AI plans the campaign, writes it, suggests replies and reads the results in one chat
 
-[Claritia](/platform/ai) is an AI marketing platform with an agent called Tia. You tell it what you want to happen, and it plans a small campaign to get there. For "fill the two beginner webinars in November," it would suggest posts on different days, an email to people who've asked for a demo before, and a sign-up form, and then write all of them in the tone of your website.
+[Claritia](/platform/ai) is an AI marketing platform with an agent called Tia. She covers five of a social media manager's jobs: deciding what to post, writing it, setting dates, suggesting replies and reviewing the numbers. She doesn't make pictures or videos, and she works when you ask. No batch of posts appears by itself on a Monday, as it does with Sintra. Claritia posts to LinkedIn, Instagram, X and Facebook.
 
-You go through the plan and change what isn't right. On the paid plans, colleagues can prepare posts with you at no extra cost.
+![A chat in Claritia where the AI agent planned a report launch, next to the email and posts it drafted for it](/assets/blog/ui/ui-app-campaign.webp)
 
-It also helps after a post is live. Comments from LinkedIn, Instagram, X and Facebook come into one inbox, where the AI can draft a reply for you to check. You can ask how a campaign went, and it will read the numbers and suggest what to do next. It keeps notes on what it learns about your business, and you can open and edit them.
+#### How Tia does the job
 
-It doesn't make images or videos, so you'd use your own. Private messages stay in each network's own app.
+1. **She learns the business.** Claritia reads your website and saves the voice, colors and fonts. It also suggests facts about your offer, audience, problem, proof, competitors and goal, with a quote for each. You confirm the right ones, and she uses only those as facts.
+2. **She turns a goal into a plan.** For "fill the two beginner webinars in November", she writes a brief, a set of dated posts and emails, a sign-up form and a task list.
+3. **She writes the pieces.** "Write all" drafts everything in the plan. Outside a campaign, "Fill with Tia" drafts posts for the free slots in next week's calendar.
+4. **She stops for a confirmation.** If you ask her in chat to schedule or send something, a Confirm card shows what will happen. Only an owner of the workspace can press it.
+5. **She reviews the month.** Ask how the webinar campaign went, and she reads the sign-ups by post and email, then suggests what to do next.
+
+#### Key features
+
+- **Notes that grow:** Tia saves some of what she learns, and you can add your own, up to 60 notes in all. Each is a goal, an audience, a lesson or a fact. Anyone on the team can correct them, which is how you stop a mistake from coming back.
+- **Tasks you can hand over:** give Tia a campaign task, such as "write the reminder post". She moves it to In review and leaves a note about what to check.
+- **15 ready skills:** these include Plan a campaign, Launch an event, Proofread, Verify claims and Review results. Each is a set way of doing a job, so you don't have to write a long prompt.
+- **Reply suggestions:** comments from the four networks come into one inbox. Tia can suggest an answer to any of them, and you edit it and send it yourself.
+- **Choice of model:** a chat step costs one credit on Haiku 5.5, two on Sonnet 5.5 and four on Opus 5.5. You could use the cheap one for captions and the strongest for planning a launch.
+- **Work from your own material:** you can type, dictate or attach a CSV or text file. Release notes or a list of customer questions make a good start.
+
+![The AI agent in Claritia summing up a launch: 186 sign-ups, 71 of them from one LinkedIn post](/assets/blog/ui/ui-app-results.webp)
+
+#### Who benefits most
+
+- **Founders with no marketing hire** can go from a goal to a dated plan and first drafts, then spend their hour on corrections.
+- **A marketing team of one** gets a second pair of hands for drafts, proofreading and the monthly summary.
+- **Product marketers** can plan the posts, the emails and the form for a release in one conversation.
+- **Teams** share one set of notes, so the AI gives everyone the same picture of the product.
 
 #### Claritia pros and cons
 
@@ -71,12 +93,14 @@ Claritia fits a business where social media is one part of the marketing and ema
 If you never send email, you'd be paying for things you don't need, and SocialBee costs half as much. If you need pictures or videos made for you, look at Blaze, Sintra or Marblism.
 
 **Where Claritia shines:**
-- **It works toward a result**: Most tools here aim to fill a calendar. Claritia starts from what you want people to do, such as signing up for a webinar.
-- **You can answer comments in one place**: Sintra only helps with Facebook pages, and several others don't cover replies at all.
+- **It works toward a result**: A campaign has a target number, such as 250 sign-ups, and a progress meter. Most tools here aim to fill a calendar.
+- **It remembers corrections**: Notes and brand rules are visible and editable, so you can see why a draft says what it says.
+- **Comments on all four networks**: Sintra only helps with Facebook pages, and several others don't cover replies at all.
 
 **What could be improved:**
-- **No images or video**: That's a gap for businesses without good photos of their own.
-- **Only four networks**: You can't use it for TikTok, YouTube, Pinterest or Threads.
+- **No images or video**: You bring your own pictures, and the post editor can't take a video at all.
+- **It doesn't start by itself**: You have to open it and ask. Sintra and Marblism come to you with drafts or questions.
+- **No research on the web**: Tia can't look up news, trends or competitors' posts. Okara finds outside conversations to join.
 - **No private messages**: If customers mostly write to you by DM, you'll still be checking the apps.
 
 #### Claritia pricing
@@ -88,7 +112,7 @@ The [plans](/pricing) grow with the number of social accounts, emails and AI cre
 - **Pro**: $199/month, or $159 on annual billing. 15 accounts and 7,500 AI credits.
 - **Scale**: $499/month, or $399 on annual billing. 50 accounts and 20,000 AI credits.
 
-There's a 14-day trial of Pro, which connects up to three social accounts.
+Another 1,000 credits cost $25 on Growth. There's a 14-day trial of Pro, which connects up to three social accounts and includes 100 credits.
 
 ### 2. SocialBee
 
@@ -250,7 +274,7 @@ The [single plan](https://www.marblism.com/pricing) includes all of the AI emplo
 - **Monthly**: $44/month.
 - **Yearly**: $24/month, paid for the year.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and ask for next week's posts. You'll see each one before your followers do.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and ask for next week's posts, based on a goal you already have.
 
 ### 6. Okara
 

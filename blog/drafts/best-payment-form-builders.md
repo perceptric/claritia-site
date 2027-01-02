@@ -51,48 +51,71 @@ The prices are for an example hardware startup that builds custom keyboards. It 
 
 Your processor's own fee is added in every case. Tally and Paperform say they don't charge one on top, and Claritia doesn't handle the money. The other four don't mention it on their pricing pages, so ask before you decide.
 
-We checked the pricing pages on December 22, 2026, and [Claritia's](/pricing) a week later, on December 29.
+We checked the pricing pages on December 22, 2026, and [Claritia's](/pricing) on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** bookings that need reminders and instructions after the payment
+- **Best for:** paid bookings and deposits that need instructions and reminders afterwards
 - **Pricing:** Growth $59/month, or $47 billed yearly; no payments on the Free plan
-- **What stands out:** a payment can start a series of emails
+- **What stands out:** the amount can come from the answers, and the same form starts the emails
 
-[Claritia](/platform/forms) is an AI marketing platform with a form builder, email campaigns and social posts. Its forms can work out a price from someone's answers, then charge all of it or a part. A software training company's form could add up a course for 40 people and their exam fees, for example, and ask for 20% today.
+[Claritia](/platform/forms) is an AI marketing platform with forms, email, workflows and social posts. Its forms collect a payment as part of the submission, through your own [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square) account. Two limits decide whether it fits: payments need a paid plan, and every charge is one-time. For a subscription or a monthly installment, you'd need another tool.
 
-Once the payment is in, an email workflow can take over. Customers might get a thank-you straight away, joining instructions two days before, and a request for feedback the week after. You write or edit those emails once, and every new booking gets the same set.
+![A quote form total of $2,560 for 40 people with onboarding, and a 20% deposit of $512 to pay today with Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
-There are ready-made templates for a [deposit request](/templates/general-deposit-request) and an [event registration](/templates/events-registration). Payments go directly to your own [Stripe](/integrations/stripe), [PayPal](/integrations/paypal) or [Square](/integrations/square) account.
+#### How a payment form works in Claritia
 
-The main catch is the Free plan, which doesn't include payments. They do work during the 14-day trial, so you can test the complete form first, but you'll need Growth to keep charging cards after that.
+1. **Start from a template or a request.** There are ready forms for a [deposit request](/templates/general-deposit-request) and an [event registration](/templates/events-registration). You can also describe the order to Tia, the AI agent.
+2. **Set the price.** Enter a fixed amount, or write a calculation that uses the answers. The example above multiplies 40 people by $52, adds $480 for onboarding when it's chosen, and takes 20% of the total.
+3. **Connect the processor.** You link your own account and choose one of five currencies. The money goes to that account, and the processor takes its usual fee.
+4. **Decide what people see after paying.** The thank-you page can show a message and a button, a calendar for picking a time, or a page on your website.
+5. **Write the emails.** The form comes with a confirmation to the customer and a notice to the team. Add the later ones to the same workflow.
+
+#### Key features
+
+- **Calculated amounts:** formulas use if, min, max and rounding, so a form can add an early-bird discount, set a minimum charge, or ask for a share of a changing total.
+- **Extras that appear when needed:** a question such as "Do you need on-site setup?" can show for hardware orders only, and its price joins the sum when the answer is yes.
+- **Limits on places:** a form can close on a set date or after a number of submissions. For a training day with 12 seats, set the limit to 12.
+- **Reminders before the date:** a delay can be counted back from an event date. Joining instructions can go out two days before a session, whenever the person booked.
+- **Workflows that start from Stripe:** a new Stripe customer or a Stripe payment can begin a workflow too, including payments made outside the form.
+- **Signature with the payment:** people can draw a signature under the terms. It's saved with the answer, without a signing certificate.
+
+![A workflow that starts from a new Stripe customer and sends three emails, with a two-day delay after the first](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Who benefits most
+
+- **Hardware startups** taking preorders can hold a place with a deposit and send build updates to the same list.
+- **Training and events teams** sell a seat, confirm it and send the joining link from one setup.
+- **Agencies and consultants for software companies** can charge a share of a quote that changes with the scope.
+- **Finance staff** get a table of submissions they can search, export as CSV or save as PDF.
 
 #### Claritia pros and cons
 
-Claritia pays off when you're typing the same instructions to every customer. It replaces the separate email tool you'd need with most of the other forms here.
+Claritia pays for itself when someone is writing the same instructions to every buyer. It replaces the email tool you'd connect to most of the other forms here.
 
-If you only want a payment button, $59 a month is far too much. Use Tally with Stripe, or Paperform's free plan if you prefer PayPal or Square.
+If all you need is a pay button, $59 a month is far too much. Use Tally with Stripe, or Paperform's free plan for PayPal and Square. Cognito Forms is better for a business that only sells in one season.
 
 **Where Claritia shines:**
-- **It can charge a share of a changing total**: That's how most deposits work, and several tools here don't say if they can do it.
-- **Customers know what happens next**: Confirmations and reminders arrive without you remembering to send them.
-- **The price is the same in a busy month**: Growth includes 2,500 submissions, so 120 orders don't change what you pay.
+- **Deposits from a changing total**: The percentage is worked out from the calculated price, so large and small orders each pay the right share.
+- **The same bill in a busy month**: Growth includes 2,500 submissions, so 8 deposits and 120 orders cost the same.
+- **Buyers stay on your contact list**: You can later email everyone who ordered, with a segment based on a tag, a list or a custom field.
 
 **What could be improved:**
-- **The Free plan can't take payments**: Run a small test during the 14-day trial, because after that you'd need Growth.
-- **It doesn't close a form when you're full**: For a workshop with limited places, you'd have to watch the number yourself.
-- **It's the most expensive one in a quiet month**: Four of the other tools cost nothing for eight deposits.
+- **No payments on Free**: They work in the 14-day trial, so run a small real charge then. Keeping them takes Growth.
+- **No subscriptions or installment plans**: The second half of a deposit needs a second form, with its link sent in an email.
+- **Weak value in a quiet month**: Four of the other tools cost nothing for eight deposits.
+- **Three processors only**: Anyone tied to Authorize.Net should look at Wufoo, and Mollie users at Gravity Forms.
 
 #### Claritia pricing
 
-Every paid plan can take payments:
+Payments are included in every paid plan, and the submission limit is the number to check:
 
-- **Free**: $0, for building and testing the form without charging anyone.
+- **Free**: $0, for building the form and testing its calculations.
 - **Growth**: $59/month, or $47 billed yearly, with 2,500 submissions and 10,000 emails.
-- **Pro**: $199/month, or $159 billed yearly, with 10,000 submissions and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly, with unlimited submissions and 200,000 emails.
+- **Pro**: $199/month, or $159 billed yearly, with 10,000 submissions, 50,000 emails and follow-ups from your own domain.
+- **Scale**: $499/month, or $399 billed yearly, with unlimited submissions, 200,000 emails and your own form domain.
 
 ### 2. Tally
 

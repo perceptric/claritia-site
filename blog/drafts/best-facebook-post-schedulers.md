@@ -49,47 +49,71 @@ The prices below are for one Facebook Page and one Instagram account. The second
 | [Sendible](#6-sendible) | Pages that run ads | Comments, including on ads | $35 | $99 |
 | [Statusbrew](#7-statusbrew) | Large Pages with a spam problem | Comments, with automatic hiding | $69, billed yearly | $229, billed yearly |
 
-Prices come from each company's website and were read on December 22, 2026. Claritia's were read on December 29.
+Prices come from each company's website and were read on December 22, 2026. Claritia's were checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** businesses that use Facebook to fill webinars, demos or workshops
-- **Pricing:** Growth $59/month; Pro $199/month; there's also a small Free plan
-- **What stands out:** it creates the Facebook post, an email and a sign-up form for the same event
+- **Best for:** companies that use Facebook to fill webinars, demos or training sessions
+- **Pricing:** Growth $59/month for 5 social accounts; Pro $199/month for 15; the Free plan has 1
+- **What stands out:** the post, the sign-up form behind it and the confirmation email are made in the same tool
 
-[Claritia](/) is an AI marketing platform for social posts, email and forms. On its own, scheduling a post to a Facebook Page is something every tool on this list can do for less. What Claritia adds is the rest of the work around that post.
+[Claritia](/) is an AI marketing platform that schedules to Facebook, Instagram, LinkedIn and X, and also runs email campaigns and forms. Every tool on this list can schedule a Page post for less. Claritia is worth a look when the post asks people to register, book or start a trial, because it handles those steps too. It doesn't cover Messenger, Stories or ads, so you'd keep Meta Business Suite open for those.
 
-Imagine a field service app that runs a live training session on route planning, with ten places. A Facebook post will reach some followers, and a few of them will mean to sign up and forget. In Claritia, the marketer types "fill ten places at Thursday's route planning session" and gets a draft post, an email to current customers, and a form where people can sign up. The drafts sit on one calendar and go out at the times they were given.
+![A workshop sign-up form made by describing it to the AI in Claritia, with a name, an email, a choice question and a phone field](/assets/blog/ui/ui-forms-build.webp)
 
-Afterwards, the marketer can see how many sign-ups came from Facebook and how many came from the email. Meta Business Suite and Buffer can show likes and comments, but they don't run the email or the sign-up form, so they can't make that comparison.
+#### How a Facebook post works in Claritia
 
-It doesn't replace Meta's app, because Messenger, Stories and ads aren't covered. You'd still need Meta Business Suite for those.
+1. **Make the form first.** You describe it in a sentence, such as "sign-up for Thursday's route planning session, ten places". Tia, the AI agent, builds it in your colors and fonts, which Claritia has read from your website. You can set a closing date and a limit on submissions, so the form closes when the ten places are gone.
+2. **Write the post.** In New post, you choose your Facebook Page and any other accounts, write the text or ask Tia for it, and add pictures of up to 5 MB each. Every account can have its own wording, so Facebook can get a longer version than X.
+3. **Add the form's link and choose when it goes out.** You can take the next free slot, set a time, or use Best times.
+4. **Watch the calendar.** Drag the post if the session moves. A post that fails is listed with the reason and a Try again button.
+5. **Let the follow-up run.** Each new form comes with its own workflow. It emails a confirmation to the person who signed up and a notice to your team.
+
+#### Key features
+
+- **An inbox for comments:** comments from Facebook and the other three networks arrive in [one list](/platform/social), marked Needs reply or Done. You answer as the Page, like the comment, or ask Tia for a suggested reply.
+- **A form link inside a reply:** when someone writes "is there still room?", you can add the sign-up form to your answer from the inbox. They don't have to go looking for the original post.
+- **Reminders by workflow:** you can add steps after the confirmation, such as an email one day before the session date. Delays can count back from an event date, and an if/else step can send different emails to different people.
+- **Email to the people who missed the post:** a campaign can include an email to current customers, written from the same brief. Growth includes 10,000 campaign and workflow emails a month.
+- **Sign-ups by source:** the results show how many people came from the Facebook post and how many from the email. Meta Business Suite and Buffer stop at reach, likes and comments, since neither runs the form.
+- **Fill with Tia:** for the days between events, it drafts posts for the empty slots in next week's calendar.
+
+![Comments from Instagram, LinkedIn, Facebook and X in Claritia's inbox, with a reply being written to one of them](/assets/blog/ui/ui-social-inbox.webp)
+
+#### Who benefits most
+
+- **Event and webinar organizers** get the post, the form, the place limit and the reminder from one tool.
+- **Customer success teams** that run training sessions can invite current users by email and followers by post, then compare the two.
+- **Support staff** can clear Facebook comments next to those from LinkedIn and Instagram without sharing a Facebook password.
+- **Founders** see whether their Page brings in sign-ups at all, which helps them decide how much time to give it.
 
 #### Claritia pros and cons
 
-If your posts usually ask people to do something, such as register, start a trial or request a demo, Claritia handles the steps after the click as well. It's especially useful if you have a customer email list that you don't use enough.
+If your posts usually ask people to do something, and you have a customer email list that you don't use enough, Claritia covers the whole path from the post to the confirmation.
 
-If your Page is mostly news and photos, and there's nothing to sign up for, use Meta Business Suite or Buffer instead. You'd be paying $59 for features you never open.
+If your Page is mostly news and photos with nothing to sign up for, use Meta Business Suite or Buffer. You'd be paying $59 for features you never open.
 
 **Where Claritia shines:**
-- **The post leads somewhere**: The form is made with the post, so interested people have an obvious next step.
-- **You can compare channels**: Seeing which sign-ups came from Facebook helps you decide how much time the Page deserves.
-- **Facebook comments sit with the others**: Comments from Facebook, Instagram, LinkedIn and X arrive in [one inbox](/platform/social).
+- **The form can close itself**: A limit on submissions or a closing date stops late sign-ups, even if the post is still being shared.
+- **People hear back at once**: The confirmation email is part of every new form, so nobody has to send it by hand.
+- **Approvals for any number of people**: A colleague can write and another can approve on Growth, at the same $59.
 
 **What could be improved:**
-- **No Messenger**: If customers usually message your Page, you'll have to answer them somewhere else. Pallyy is better for that.
-- **No Stories or ads**: Claritia doesn't cover either of them.
-- **One social account on Free**: A Page plus an Instagram account already needs the Growth plan.
+- **No Messenger**: The inbox is for comments. If customers usually message your Page, Pallyy is better.
+- **Pictures and text only**: You can't upload a video or choose a Reel or Story. Publer handles all three.
+- **No repeated posts**: A seasonal tip has to be scheduled again by hand, while Publer can recycle it.
+- **Ad comments aren't covered**: Claritia has no ads features. Sendible brings in the comments under your ads.
 
 #### Claritia pricing
 
-There are four [plans](/pricing), and these are the ones that matter for a small Page:
+A Page plus an Instagram account counts as two social accounts, so most readers would need Growth. All four [plans](/pricing) include forms and email:
 
 - **Free**: $0 for 1 social account, 500 emails a month and 100 form submissions.
 - **Growth**: $59/month, or $47 on yearly billing, for 5 social accounts, 10,000 emails and 2,500 submissions.
 - **Pro**: $199/month, or $159 on yearly billing, for 15 social accounts, 50,000 emails and 10,000 submissions.
+- **Scale**: $499/month, or $399 on yearly billing, for 50 social accounts, 200,000 emails and unlimited submissions.
 
 ### 2. Meta Business Suite
 

@@ -5,7 +5,7 @@ description: Inbound lead generation for small B2B teams: the channels that brin
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Inbound lead generation is the work of attracting potential buyers and getting them to contact you first. It needs two things: a reason for buyers to find you, and a quick way for them to reach you once they do.
@@ -220,7 +220,7 @@ columns: People to train | Who takes it | Next step
 pop: cal | Small teams skip the call | They can start on their own
 :::
 
-Claritia has no booking of its own. On every plan, the form's thank-you screen can have a button to your booking page, and from Growth the form can send people straight there.
+Claritia has no booking of its own. On every plan, the form's thank-you page can show your Calendly, Cal.com or HubSpot Meetings calendar, have a button to your booking page, or send people straight there.
 
 ## How to follow up with inbound leads
 
@@ -246,7 +246,7 @@ In Claritia, each form submission can start an email workflow. It can send an em
 
 ![A Claritia workflow that starts from a quote form, splits by team size, alerts the team in Slack about large teams and emails everyone else](/assets/blog/ui/ui-forms-follow-up.webp)
 
-Your own wording and wait times start on Growth. Two emails and one wait are enough to begin with.
+You can change the wording and the wait times on every plan. Two emails and one wait are enough to begin with.
 
 ***Pro tip:** Decide how the emails stop before you switch them on. If your tool only sees clicks and can't tell who booked, write "if you haven't picked a time yet" in the reminder, so it still makes sense to someone who has.*
 
@@ -301,20 +301,31 @@ A shared inbox that everyone watches | Jon's name on her request
 
 ## Tools for inbound lead generation
 
-The best choice depends on where your leads get stuck. HubSpot and OptinMonster prices were read on December 22, 2026.
+The best choice depends on where your leads get stuck. HubSpot and OptinMonster prices were read on December 22, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
-[Claritia](/) is an agentic marketing platform for forms, email, social posts and campaigns. It suits small teams that want the form and its follow-up emails in one place.
+[Claritia](/) is an agentic marketing platform that plans campaigns and produces the emails, social posts and forms in them. It suits small teams that want the post that attracts a lead, the form that catches it and the emails that follow in one place.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-You can describe a form in a sentence, have Claritia read your website and build one, or start from one of 1,000 templates. It drafts the follow-up emails in your brand's voice. What you get depends on the plan:
+**How it works:** you give Tia, the AI agent, a goal such as "40 demo requests for our security training in March". She writes a campaign with a brief, dates and tasks, then drafts the emails, the form and, once an account is connected, posts for LinkedIn, Instagram, X or Facebook. You edit the drafts, schedule them and see every date on one calendar. Each link carries a campaign tag, so a sign-up is counted for the piece that brought it:
 
-- **Every plan, the Free one included:** hidden fields, spam protection and a follow-up email after each submission. Slack gets an alert with the answers.
-- **Growth, at $59 a month or $47 billed yearly:** leads also go to your CRM.
+![Results of a Claritia campaign, with sign-ups listed by source: LinkedIn, email, Google and X](/assets/blog/ui/ui-app-results.webp)
 
-**Look elsewhere if** you need booking built in or rules that choose an owner for each lead. Claritia has neither, so you'd add a scheduling tool and agree on owners between you.
+**What it does for inbound leads:**
+
+- **Forms that qualify:** show-if rules, page skips and calculations are on every plan. The form can be embedded, shared as a link or shown as a popup on exit intent.
+- **First and latest source:** UTM tags and ad click IDs are kept for both visits, which helps when someone reads an article in May and asks for a demo in June.
+- **Instant reply:** every new form gets a workflow with a confirmation email and a notice to your team. Waits, branches and Slack alerts can be added on any plan.
+- **Nurture emails:** a lead who isn't ready can join a longer series with up to 50 steps, or a segment that gets your newsletter.
+- **Booking on the thank-you page:** it can show your Calendly, Cal.com, SavvyCal or HubSpot Meetings calendar.
+
+**Who gets the most from it:** a marketing team of one to five people that publishes content and has no one watching the inbox all day.
+
+**Price:** the Free plan covers 100 submissions and 500 emails a month for one person. Growth costs $59 a month, or $47 billed yearly, for 2,500 submissions and 10,000 emails, and sends leads to HubSpot, Pipedrive, Attio and other CRMs. Salesforce is on Scale, at $499 a month.
+
+**Look elsewhere if** you need rules that choose an owner for each lead, lead scores, or the names of companies that visit your site without filling anything in. Claritia has none of those. It also doesn't run ads or do keyword research. Choose Unbounce for testing landing pages, and OptinMonster for popups aimed at certain pages.
 
 ### 2. HubSpot
 

@@ -56,7 +56,7 @@ So before you compare features, decide which situation is closest to yours:
 | [MailerLite](#6-mailerlite) | Turning blog posts into an issue | Articles on your site | $19 for 1,000 people |
 | [rasa.io](#7-rasa-io) | Associations with a large membership | Member news from several teams | By quote |
 
-These are monthly prices for the cheapest paid plan that sends newsletters, or that writes them in Claude's case. All of them were read in the last ten days of December 2026.
+These are monthly prices for the cheapest paid plan that sends newsletters, or that writes them in Claude's case. They were read in the last ten days of December 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
@@ -66,35 +66,58 @@ These are monthly prices for the cheapest paid plan that sends newsletters, or t
 - **Pricing:** Free plan with 500 emails a month; Growth costs $59/month and Pro $199/month
 - **What stands out:** one idea becomes a newsletter and the posts that go with it
 
-[Claritia](/) is an AI marketing platform for small teams. You type something like "a newsletter about why false alarms happen, using what Priya tells customers," and you get a designed issue with a subject line. The colors, logo and tone come from your website, so the first version already looks like yours.
+[Claritia](/) is an AI marketing platform for small teams. Of the three starting points above, it's made for the first: you have one idea and want it written, designed and sent. It can also work from pasted notes. It won't collect material for you, because it can't read a blog feed or search the web, so for a roundup of industry news you'd do better with Claude or MailerLite.
 
-It also keeps notes on what it has learned about your brand, and you can read and correct them. If it has decided that you sound "playful" and you'd rather it didn't, you change the note once and later drafts follow it.
+#### How Claritia turns an idea into an issue
 
-What makes it different from the other newsletter tools here is the social side. The answer about false alarms is just as useful to people who follow the company and never joined the mailing list. Claritia can turn the same idea into posts for Instagram, Facebook, LinkedIn and X, and put everything on one calendar. The [email page](/platform/email) shows how the editor and the sending work.
+1. **Import the brand.** Claritia takes your logo, colors, fonts, photos and a summary of your voice from your website. This uses no AI credits, and importing again later keeps your edits.
+2. **Give it the idea and the details.** You write "a newsletter about why false alarms happen, using what Priya tells customers," and paste Priya's answer below it. Tia, the AI agent, also takes a text file with notes, or dictation.
+3. **Get a designed issue.** It has a subject line, preview text, sections and a button. You can move blocks, click to retype a line, or ask for a different opening.
+4. **Pick the readers and the time.** An issue can go to everyone or to a segment you describe in a sentence. You send it now, schedule it, or let Claritia use the hour each person tends to open.
+5. **Turn it into posts.** "Write with Tia" makes versions for LinkedIn, Instagram, X and Facebook, and you place them in the calendar.
 
-It won't collect links or articles for you. If your newsletter is a roundup of industry news, you'd have to gather the stories yourself, and Claude would be more help with reading and summarizing them.
+![Three notes saved in Claritia about tone, readers and this season's goal, one of them edited by a teammate](/assets/blog/ui/ui-ai-notes.webp)
+
+#### Key features
+
+- **Notes you can read and correct:** Claritia stores goals, audience, lessons and facts as short notes, up to 60 of them. You add some and Tia adds others. If one says you sound "playful" and you disagree, you edit it once and later drafts follow the new version.
+- **Rules for your language:** the brand book holds your tone, the words you use and the ones you avoid. That helps when several people write issues.
+- **Facts with a source:** the import suggests what you sell, who it's for and what proves it, with the quote from your website. Only the ones a person confirms are given to Tia as facts.
+- **Sections to reuse:** 29 ready sections and your own saved snippets cover the parts that repeat in each issue, such as the next setup session or the support hours.
+- **A check before sending:** the Pre-send check and Proofread skills go over the draft. You can also preview it in Gmail, Apple Mail, Outlook and Yahoo.
+- **Results you can use for the next issue:** the report lists clicks for each link, so you can see which story people opened. Tia can read the results and suggest what to change.
+
+![A single sentence about a Friday release, and the LinkedIn, Instagram, Facebook and X posts Claritia wrote from it](/assets/blog/ui/ui-social-posts.webp)
+
+#### Who benefits most
+
+- **A founder or support lead with something to say** can turn a customer question into an issue without designing anything.
+- **Marketers who publish weekly** save the most, because the layout, the voice and the repeating parts are already there. [The email page](/platform/email) shows the editor.
+- **Teams with more than one writer** share the same notes, brand rules and version history.
+- **Companies with followers who never subscribed** reach them with the same answer, as a post.
 
 #### Claritia pros and cons
 
-Claritia works well for a small software company that wants to say the same thing by email and on social media without writing it twice. You save the most time when you publish every week.
+Claritia works well for a small software company that wants to say the same thing by email and on social media without writing it twice.
 
 For one email a month and no social posts, it's more than you need to spend. MailerLite sends to the same 1,000 people for $19, and the free combination in the cost table below is cheaper still.
 
 **Where Claritia shines:**
-- **A finished issue from one sentence**: You get the text, layout and subject line together. After that, you're editing something that already looks right.
-- **Your voice is written down where you can see it**: Most tools guess at your tone. Here you can open the guess and fix it.
-- **Several issues a month don't cost extra**: Growth includes 10,000 emails, so a weekly newsletter to 1,000 people uses less than half of them.
+- **A finished issue from one request**: The text, layout and subject line arrive together, so you start with editing.
+- **Your voice is written down where you can see it**: You can open the summary, find the word that's wrong and change it.
+- **Extra issues don't cost more**: A weekly newsletter to 1,000 people uses about 4,000 of Growth's 10,000 emails.
 
 **What could be improved:**
-- **No feed or link gathering**: It can't build an issue from your latest blog posts by itself, which MailerLite can.
-- **The Free plan won't fit many lists**: 500 emails a month is fine for a first test, but not for a list of 1,000.
+- **No feed or link gathering**: MailerLite can build an issue from your latest blog posts. In Claritia you paste the text in.
+- **It doesn't make pictures**: Tia uses the photos from your website and your library. Flodesk and Brew put more into the design.
+- **The Free plan won't fit many lists**: 500 emails a month is fine for a first test, and too few for a list of 1,000.
 - **Four social networks**: TikTok, YouTube, Pinterest and Threads aren't covered.
 
 #### Claritia pricing
 
-Contacts are unlimited on [every plan](/pricing), so the price follows how much you send:
+Contacts are unlimited on [every plan](/pricing), so the price follows how much you send and how much AI you use:
 
-- **Free**: 500 emails, 100 AI credits and one user, at no cost.
+- **Free**: 500 emails, 100 AI credits and one user, at no cost. A step in the chat uses one credit on the default model.
 - **Growth**: 10,000 emails and 2,000 AI credits for $59/month, or $47 on yearly billing.
 - **Pro**: 50,000 emails and 7,500 AI credits for $199/month, or $159 on yearly billing.
 - **Scale**: 200,000 emails and 20,000 AI credits for $499/month, or $399 on yearly billing.

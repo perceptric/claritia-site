@@ -49,7 +49,7 @@ The main cost is your time, so be realistic about how often you'll write. A plan
 | [beehiiv](#8-beehiiv) | Finding new readers | 2,500 readers | $59 |
 | [Ghost](#9-ghost) | A site and newsletter you control | None, only a trial | $15, billed yearly |
 
-Prices are per month for the smallest list or sending volume each platform sells, read on each company's own page on December 22, 2026. For the six business tools, you'll also find the price for 2,500 readers below, which is a more useful comparison.
+Prices are per month for the smallest list or sending volume each platform sells, read on each company's own page on December 22, 2026, and Claritia's on January 2, 2027. For the six business tools, you'll also find the price for 2,500 readers below, which is a more useful comparison.
 
 ### 1. Claritia
 
@@ -59,37 +59,64 @@ Prices are per month for the smallest list or sending volume each platform sells
 - **Pricing:** Growth $59/month for 10,000 emails, with a Free plan for very small lists
 - **What stands out:** it drafts the issue, the social posts and a form from the same short description
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. You tell it what's happening, for example "our maps API gets live traffic on Thursday, and 40 teams can test it early," and it writes the newsletter, posts for Instagram, Facebook, LinkedIn and X, and a form where people can ask for early access. Everything goes on one calendar.
+[Claritia](/) is an AI marketing platform whose email tool covers everything a company newsletter needs: a visual editor, templates, sign-up forms, segments, tests and reports. Around that it adds social scheduling, so each issue can also go out as posts. It's for companies that sell something else. There are no paid subscriptions, so if readers pay for your writing, go to Substack, beehiiv or Ghost.
 
-This helps with a very common problem. Plenty of small companies write a good newsletter and then never mention it anywhere else, because rewriting it for three social networks takes another hour nobody has. Here the posts come with the issue, so your followers hear the news as well as your subscribers.
+#### How an issue gets made in Claritia
 
-There are proper newsletter tools underneath. You can start a design from a prompt and edit it by hand, test two versions with part of your list before the rest goes out, and send an issue only to a certain group, which you describe in plain words.
+1. **You say what's new.** For example: "Our maps API gets live traffic on Thursday, and 40 teams can test it early." You can also begin with one of 112 templates or an empty email.
+2. **Tia drafts the issue.** Tia, the AI agent, writes the subject line, preview text and body, and lays them out with your logo, colors and fonts.
+3. **You edit it on the canvas.** Click a part to change it, or ask for a rewrite. Colleagues can attach comments to a picture or a paragraph, and earlier versions can be brought back.
+4. **You choose the readers.** Pick a list, a topic people signed up for, or a segment such as "people who joined since October."
+5. **You pick the time.** Send it at once, at a set hour, or spread over 2 to 72 hours. Intelligent Send uses the hour when each reader usually opens.
+6. **The news goes on your social accounts.** In a campaign, the posts are written from the issue's brief and placed on the same calendar.
 
-You don't have to pay by the reader. What counts is the number of emails you send, so a business with 5,000 contacts that writes twice a month fits the Growth plan.
+![A draft announcement in Claritia's editor with a screenshot, a headline and one button](/assets/blog/ui/ui-email-write.webp)
+
+#### Key features
+
+- **Building blocks for regular issues:** there are 16 types of block and 29 ready sections, including columns, a countdown and an embedded social post. You can save a section as a snippet, so the closing note or the event list doesn't have to be rebuilt.
+- **Previews by inbox:** you see how the issue looks in Gmail, Apple Mail, Outlook for Windows and Yahoo, on a phone and in dark mode. Campaign Monitor keeps inbox previews for its $74 plan.
+- **Subject line tests:** you compare up to four subject lines on part of the list. Four hours later, unless you set another wait, the winner goes to everybody else.
+- **Different content for different readers:** one block can be shown only to customers on a certain plan. A single issue then works for trial users and paying teams.
+- **A welcome series on every plan:** a sign-up form can lead to a workflow with several emails. beehiiv and some others only allow this on paid plans.
+- **Reports that leave out false opens:** you see delivered, opened, clicked and unsubscribed, the clicks on each link, and the forms people filled in within seven days of clicking. A report can cover up to 12 months, and you can export it as a CSV.
+
+![A feature announcement rewritten as four posts with their own times for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-social-posts.webp)
+
+#### Who benefits most
+
+- **A marketer who runs the newsletter and the social accounts** gets both from one description.
+- **Product teams** can announce a feature to the customers who have access to it and leave the others out.
+- **Founders who start late on Thursday night** edit a draft, and don't face an empty page.
+- **Companies with a large contact list and a monthly issue** store everyone for free. An issue to 10,000 people fits exactly into Growth.
 
 #### Claritia pros and cons
 
-Choose Claritia if you're also responsible for the company's social media and the newsletter tends to lose out when you're busy. The more of that work you hand over, the better the price looks.
+Choose Claritia if the newsletter tends to lose out when you're busy, and the posts about it never get written. The more of that work you hand over, the better the price looks.
 
-If you only want to send a newsletter, it's the most expensive of the six business tools here, and MailerLite or EmailOctopus will do that job for less. It also can't charge readers, so writers should skip to Substack, beehiiv or Ghost.
+If you only want to send a newsletter, it's the most expensive of the six business tools here. MailerLite and EmailOctopus do that job for less.
 
 **Where Claritia shines:**
-- **Less rewriting**: One short description gives you a draft for each channel, already adapted to where it'll appear.
-- **Everyone can take part**: Paid plans don't limit logins, so a founder can edit what a colleague wrote.
+- **Less rewriting**: The issue, the posts and the form say the same thing, each at the right length.
+- **Everyone can take part**: A founder, a product manager and a marketer can all work on the issue, with no limit on logins on paid plans.
+- **The list doesn't set the price**: 5,000 contacts who hear from you twice a month fit Growth.
 
 **What could be improved:**
 - **The price for a plain newsletter**: A weekly issue to 2,500 readers costs $59 a month, almost three times EmailOctopus Pro.
-- **No paid subscriptions**: There's no way to put issues behind a payment.
-- **The Free plan won't fit most lists**: 500 emails a month is one issue to 500 people.
+- **No website builder**: Claritia makes landing pages for forms and nothing larger. If you want a site with past issues, MailerLite and Ghost are better.
+- **No automatic issues from a blog**: It can't read an RSS feed and turn new articles into an email.
+- **No shared inbox for replies**: If readers often write back, a team can't sort and answer those messages in Claritia.
 
 #### Claritia pricing
 
 Count your readers, multiply by the issues you send in a month, and pick the [plan](/pricing) that covers it:
 
-- **Free**: $0 for 500 emails, one login and one social account.
-- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails. Each extra 10,000 costs $15, up to three times.
-- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails. Packs of 10,000 more are $10 each, up to five.
+- **Free**: $0 for one login, one social account and 500 emails, which is one issue to 500 people.
+- **Growth**: $59/month, or $47 billed yearly, for 10,000 emails. A busy month can be covered with packs of 10,000 at $15, three at most.
+- **Pro**: $199/month, or $159 billed yearly, for 50,000 emails. Extra packs are $10 each, up to five.
 - **Scale**: $499/month, or $399 billed yearly, for 200,000 emails.
+
+Emails past the limit aren't lost. They wait and go out when the next month begins.
 
 ### 2. MailerLite
 

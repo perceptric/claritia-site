@@ -50,46 +50,74 @@ The two price columns are for four people, billed monthly, with approvals includ
 | [Metricool](#6-metricool) | Ads and posts in one report | Yes | $77 with X | $77 with X |
 | [Buffer](#7-buffer) | A free plan for one person | Comments | $60 | $120 |
 
-The Planable and Metricool figures assume that all your accounts belong to one brand, with no more than one Metricool profile on each network. Prices were read between December 22 and December 29, 2026.
+The Planable and Metricool figures assume that all your accounts belong to one brand, with no more than one Metricool profile on each network. Prices were read between December 22 and December 29, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams who promote the same things by email and on social media
-- **Pricing:** Growth $59/month for 5 accounts; Pro $199/month for 15; a Free plan with 1
-- **What stands out:** it writes the posts, the emails and the sign-up page together
+- **Best for:** teams of three or more with up to five accounts and a mailing list
+- **Pricing:** $59/month for 5 accounts and everyone on the team; $199 for 15 accounts
+- **What stands out:** adding a helper never changes the bill on a paid plan
 
-[Claritia](/) is an AI marketing platform, so it covers more kinds of marketing than Publer and fewer social networks. You describe what you're promoting and what you'd like to happen, and it drafts [a campaign](/platform/campaigns) with social posts, emails and a form on its own landing page. Everything appears on one calendar for you to edit.
+[Claritia](/) is an AI marketing platform that plans [campaigns](/platform/campaigns) made of social posts, emails and forms. It posts to four networks, LinkedIn, Instagram, X and Facebook, where Publer has 13. It also can't upload a spreadsheet of posts or recycle old ones. In exchange, you get an AI agent that writes the drafts, a comment inbox, an email tool and a fixed price for the team.
 
-Suppose you sell a password manager for teams and you're planning a live demo of its new admin settings. With Publer, you'd schedule the posts and then open an email tool to write to the people on your trial list, and a form tool to take sign-ups. In Claritia those three pieces are drafted from the same description.
+#### How filling a calendar works in Claritia
 
-The differences on the social side are large, though. Claritia posts to LinkedIn, Instagram, X and Facebook, compared with Publer's 13 networks. There's no option to recycle old posts, and its inbox collects comments but not private messages.
+Publer fills a calendar from a file. Claritia fills it from a description or from your empty slots.
+
+1. **Start from news or from gaps.** Write with Tia turns a sentence into a post. Fill with Tia looks at next week's free slots and writes drafts for them.
+2. **Sort out each network.** One text goes to all the accounts you choose, and you edit the version for each. Pictures come from the library or an upload of up to 5 MB.
+3. **Fix problems early.** The editor counts characters against the strictest limit and points out what's missing, such as a picture for Instagram.
+4. **Approve in a batch.** Open the drafts one at a time, or select several and approve them together. Drafts nobody wants can be deleted the same way.
+5. **Check the calendar.** Month, week and list views show what's planned, and you can drag a post to another day.
+
+![A March calendar in Claritia holding 16 posts spread across LinkedIn, Instagram, X and Facebook](/assets/blog/ui/ui-social-calendar.webp)
+
+#### Key features
+
+- **Time slots and best times:** a post can take the next available slot, a suggested best time or an exact hour. Publer puts best times on its Business plan. Here they're on every plan.
+- **Failed posts with a reason:** posts are grouped into Drafts, Scheduled, Posted and Failed. Opening a failed post tells you why, and Try again sends it once the problem is fixed.
+- **Comments in one inbox:** Publer's plan page doesn't list an inbox. Claritia's has a Needs reply list, replies under the account's name, likes, and suggested wording from Tia.
+- **Campaigns around an event:** describe a live demo of your password manager's new admin settings, and she plans the announcement, the invitation, the reminder and the sign-up form with dates.
+- **Follow-up emails that run on their own:** a [workflow](/workflow-templates) starts when someone fills in a form. It can wait for days, split on an answer, and send different emails to each group. There are 28 ready-made ones.
+- **An editor for newsletters:** 112 email templates, previews for five inboxes, and an A/B test of up to four versions. Growth sends 10,000 emails a month to a list of any size.
+
+![A welcome workflow that starts with a new Stripe customer, sends an email, waits two days and sends two more](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Who benefits most
+
+- **A founder who has just hired help** can give a marketer, a freelancer and a designer access on the same $59 plan.
+- **A marketer who runs monthly demos** gets the posts, emails and form from one description and can reuse the campaign with a new date.
+- **Whoever answers comments** no longer has to check four apps to see what came in overnight.
 
 #### Claritia pros and cons
 
-Claritia is a sensible choice if you already pay for an email tool and a form builder next to Publer, since one plan can replace all three. Growth includes unlimited teammates, so four people cost the same as one.
+Claritia is a sensible replacement when Publer sits next to an email tool and a form builder, and the same few people use all three.
 
-If you only need a scheduler, it's hard to justify, especially at ten accounts. SocialPilot gives you twice that many for $80.
+If you need a scheduler and nothing else, Social Champ is $14 cheaper for our team at five accounts and covers far more networks. At ten accounts the difference is much bigger: $59 for Social Champ or Planable, and $199 for Claritia.
 
 **Where Claritia shines:**
-- **Less copying between tools**: Dates, offers and links are shared across the posts, the emails and the form. You don't have to update three apps when the start time changes.
-- **Helpers are free on paid plans**: You can bring in a freelancer for a month without changing your bill, which is the opposite of how Publer works.
-- **Follow-up emails are included**: When someone signs up, an automated workflow can send a confirmation and a reminder.
+- **Four people cost the same as one**: Publer adds a charge for each member beyond the first. Claritia's three paid plans don't count people.
+- **Empty weeks get drafts**: The tool writes for the free slots, so planning starts with editing.
+- **The newsletter is covered**: Email, forms and follow-ups are in the plan, along with 2,000 AI credits a month on Growth.
 
 **What could be improved:**
-- **Only four networks**: TikTok, YouTube, Pinterest and Threads are missing, along with Publer's smaller ones like Telegram.
-- **A big jump after five accounts**: The sixth account moves you from $59 to $199. Much of what you're paying for at that point is a larger email allowance.
-- **No post recycling**: If your best old posts still bring people in, you'd have to schedule them again yourself.
+- **Only four networks**: TikTok, YouTube, Pinterest and Threads are missing, and so are Telegram and Mastodon.
+- **No bulk upload and no recycling**: If a spreadsheet or a loop of old posts keeps your accounts alive, you'd lose that.
+- **No video in the post editor**: First comments, tagging and alt text aren't available either.
+- **The sixth account means Pro**: Your bill goes from $59 to $199 at once, where Publer adds one more account to the slider.
 
 #### Claritia pricing
 
-All of [its plans](/pricing) combine social accounts with a monthly number of emails:
+The price depends on a bundle, with no slider to set. These are the four [plans](/pricing):
 
-- **Free**: $0 for one person, 1 social account and 500 emails.
-- **Growth**: $59/month, or $47 billed yearly, with 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 billed yearly, with 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly, with 50 social accounts and 200,000 emails.
+- **Free**: $0 for a single user with 1 social account and 500 emails.
+- **Growth**: $59/month, or $47 billed yearly, for 5 social accounts and 10,000 emails.
+- **Pro**: $199/month, or $159 billed yearly, for 15 social accounts and 50,000 emails.
+- **Scale**: $499/month, or $399 billed yearly, for 50 social accounts and 200,000 emails.
+
+Anyone with ten accounts and no mailing list should leave this one out.
 
 ### 2. Social Champ
 
@@ -210,7 +238,7 @@ Prices are [for each workspace](https://planable.io/pricing/), and two months ar
 - **Pro**: $59/month, or $49 billed yearly. 10 pages and 150 posts a month.
 - **Enterprise**: priced on request. There's no post limit, and you don't pay extra for analytics or the inbox.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your next event drafted as posts, an email and a sign-up page.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** if you'd like your next event drafted as posts, an email and a sign-up form.
 
 ### 5. SocialPilot
 

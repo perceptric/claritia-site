@@ -48,7 +48,7 @@ We priced every tool for the same small company: 2,000 contacts, about 4,000 ema
 | [Customer.io](#8-customer-io) | Companies with an app | Yes | No | Pay as you go |
 | [Loops](#9-loops) | Software startups | Yes | No | $49 |
 
-We read these prices on the companies' own pages on December 22, 2026, and Claritia's on December 29.
+We read these prices on the companies' own pages on December 22, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
@@ -56,40 +56,74 @@ We read these prices on the companies' own pages on December 22, 2026, and Clari
 
 - **Best for:** small teams that need email, social posts and forms, and can't justify HubSpot Professional
 - **Pricing:** $59/month for 10,000 emails on Growth; there's a small free plan and a 14-day trial of Pro
-- **What stands out:** it covers the social posting HubSpot saves for Professional, on every plan
+- **What stands out:** long workflows, A/B tests and social posting are on every plan
 
-[Claritia](/) is an AI marketing platform that plans and drafts campaigns. You describe what you want to happen, for example "fill our March webinar on the new reporting features," and it prepares a sign-up form, an email to your trial users, a few social posts and a reminder. Everything appears on one calendar as a draft you can edit.
+[Claritia](/) is an AI marketing platform that can replace the Marketing Hub side of HubSpot: email, automation, forms, simple landing pages and social media. An AI agent, Tia, plans the campaigns and writes the drafts. It has no deals, pipeline, ad management or service tools. Most teams would keep HubSpot's CRM for sales and run the marketing here.
 
-Before it writes anything, its AI agent Tia reads your website and picks up your colors, fonts and the way you write. The first drafts therefore look like your company, which saves some of the time you'd otherwise spend setting up templates.
+![A follow-up workflow in Claritia that starts from a form, waits two days and splits on whether someone clicked in the first email](/assets/blog/ui/ui-app-email.webp)
 
-Automated follow-ups can have several branches and waiting periods, so the ten-step limit on HubSpot Starter isn't a problem here. Forms and landing pages are included too, with 1,000 templates to start from.
+#### What it replaces in HubSpot
 
-Claritia isn't a CRM. Your deals and pipeline stay in HubSpot, and on a paid plan the two connect, so your [HubSpot contacts](/integrations/hubspot) come in and new leads go back.
+| HubSpot job | In Claritia |
+|---|---|
+| Automations, 10 actions on Starter | Up to 50 steps and 100 workflows on every plan |
+| A/B tests, from Professional | Up to 4 versions of a subject or a whole email, with the winner sent automatically |
+| Social media, from Professional | LinkedIn, Instagram, X and Facebook, with a comment inbox |
+| Forms | 77 field types, logic, calculations and over 1,000 templates |
+| Lists | Segments from a plain sentence or from rules you set |
+| Campaign reports | Sign-ups by source and piece, with no link to deals or revenue |
+
+#### How it works next to HubSpot's CRM
+
+1. **Move the contacts.** Export them from HubSpot and import the CSV. Claritia cleans the addresses, removes repeats and records a consent basis for each person.
+2. **Import your brand.** It reads your website for the logo, colors, fonts and tone, so new emails and forms start in your style.
+3. **Rebuild the forms you use.** Describe one to Tia or show her a screenshot. Publish it with a link, a popup or code on your site.
+4. **Connect [HubSpot](/integrations/hubspot).** From Growth, each form answer is sent to your CRM, and your team can get a Slack message too.
+5. **Set up the follow-up.** Start from one of 28 [ready workflows](/workflow-templates) or the one that comes with each form.
+
+The connection runs one way. New leads reach HubSpot, but a change a salesperson makes there doesn't come back to Claritia.
+
+#### Key features
+
+- **Branches and waits:** a workflow can check up to 10 conditions, split people by what they did, wait for a click for up to 90 days or stop until Tuesday at 9:00. It can also post to Slack or call a webhook.
+- **More ways to start:** besides forms, a workflow can begin with a Stripe payment, a Shopify order, a new app sign-up, a clicked link or an event from your own product.
+- **Campaign planning:** one sentence gives you a goal, dates, tasks and drafts for a webinar or release. Your team edits the drafts, so nobody starts from an empty template.
+- **[Social posting](/platform/social):** write once, adjust for each network, and pick a set time or a suggested one. Sign-ups from each post are counted.
+- **Sending controls:** people get at most 3 marketing emails in 7 days by default, and none at night. Domain setup, warm-up and automatic pauses for high bounce rates are included.
+
+![Claritia's integrations, with HubSpot switched on and a new form answer added to it](/assets/blog/ui/ui-forms-integrations.webp)
+
+#### Who benefits most
+
+- **A marketing team of two** gets longer automations and social scheduling for $59 a month in total.
+- **Salespeople** keep working in HubSpot and still receive new leads with their form answers.
+- **Founders** can stop comparing seat and contact tiers, since paid plans limit neither.
 
 #### Claritia pros and cons
 
-This is a good swap if the upgrade you were considering was mostly about social media and longer follow-ups. Your salespeople can keep working in HubSpot while the marketing moves out.
+This is a good swap if the upgrade you were considering was mostly about social media and longer follow-ups.
 
-If you want to build and adjust every branch of a complicated automation by hand, ActiveCampaign gives you more to work with. And if you need reports that connect campaigns to closed deals, that's something HubSpot Professional does well.
+If follow-ups are your main work, ActiveCampaign offers more, including a sales pipeline as an add-on. If you need reports that connect campaigns to closed deals, that's something HubSpot Professional does well.
 
 **Where Claritia shines:**
-- **Social media is included**: [Scheduling posts](/platform/social) and answering comments work on every plan, so you don't need a separate tool.
+- **Professional's features at a small price**: Social posting, A/B tests and long workflows cost $59 a month here, against $890 plus $3,000 for onboarding.
 - **The team doesn't raise the price**: Paid plans have unlimited teammates and contacts, where HubSpot charges for both.
-- **It works next to HubSpot's CRM**: You can change your marketing tool without asking the sales team to change theirs.
+- **Sales can stay where they are**: You can change your marketing tool without asking the sales team to change theirs.
 
 **What could be improved:**
-- **It has no CRM**: You'll need HubSpot's free CRM or another one for deals.
-- **Only four social networks**: It posts to LinkedIn, Instagram, X and Facebook, and leaves out TikTok, YouTube and Pinterest.
-- **There's no ad management**: HubSpot connects to ad accounts, and Claritia doesn't.
+- **No CRM, and no HubSpot sync back**: Deal stages and owner changes can't be used in a segment or workflow. Only Salesforce syncs both ways, on Scale.
+- **Workflows can't update records**: There's no step to change a field, add someone to a list or create a deal.
+- **Sign-ups are the last thing measured**: There's no revenue or attribution to deals in the reports.
+- **Only four social networks, and no ads**: TikTok, YouTube and Pinterest are left out, and ad accounts can't be connected.
 
 #### Claritia pricing
 
-All [plans](/pricing) include email, social posts and forms:
+All [plans](/pricing) include email, workflows, social posts and forms:
 
 - **Free**: $0 for one person, with 500 emails a month and 1 social account.
-- **Growth**: $59/month, or $47 when you pay for a year. 10,000 emails and 5 social accounts.
+- **Growth**: $59/month, or $47 when you pay for a year. 10,000 emails and 5 social accounts, and answers can go to your CRM.
 - **Pro**: $199/month, or $159 when you pay for a year. 50,000 emails and 15 social accounts.
-- **Scale**: $499/month, or $399 when you pay for a year. 200,000 emails and 50 social accounts.
+- **Scale**: $499/month, or $399 when you pay for a year. 200,000 emails, 50 social accounts and the Salesforce sync.
 
 ### 2. ActiveCampaign
 

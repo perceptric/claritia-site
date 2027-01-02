@@ -50,47 +50,74 @@ To make the prices easier to compare, we worked out each one for the same team: 
 | [Social Champ](#7-social-champ) | Customers who write on WhatsApp | Not mentioned, apart from WhatsApp | $45, or $59 with WhatsApp |
 | [HeyOrca](#8-heyorca) | Lots of people who each help a little | Yes | $98, without X |
 
-Prices are billed monthly unless we say otherwise. We read them on each company's pricing page on December 22, 2026, and Claritia's on December 29.
+Prices are billed monthly unless we say otherwise. We read them on each company's pricing page on December 22, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** teams that spend more time promoting things than answering messages
-- **Pricing:** Free plan for one person; team plans at $59, $199 and $499/month; 14-day free trial
-- **What stands out:** the whole team can log in on any paid plan at no extra cost
+- **Best for:** teams whose inbox is mostly comments under launches, webinars and product news
+- **Pricing:** $59/month for the whole team with 5 social accounts; Free plan for one person; 14-day trial of Pro
+- **What stands out:** a reply can carry a link to your own form, and the sign-ups that follow are counted
 
-Claritia is an AI marketing platform, and its [social media tools](/platform/social) include a shared inbox for comments. The inbox is only one part of it. You describe what you want to promote, and it drafts the social posts, the emails and a sign-up form on one calendar.
+Claritia is an AI marketing platform with [social media tools](/platform/social), email, forms and campaigns in one workspace. For someone leaving Agorapulse, the part to judge first is the inbox. It collects comments from LinkedIn, Instagram, X and Facebook, and it leaves out private messages, reviews and ad comments. If those make up most of your day, skip to SocialPilot. If your team mainly answers questions under its own posts, Claritia covers the job for a flat price.
 
-Comments from LinkedIn, Instagram, X and Facebook arrive in one place. Suppose you're filling seats for an online user conference, and people start asking under the post whether the talks will be recorded. Anyone on the team can open the inbox and answer, and because the form and the reminder emails are in the same tool, you can also see how sign-ups are going.
+![Claritia's inbox with four comments to answer from Instagram, LinkedIn, Facebook and X, and a reply to a question about the phone app](/assets/blog/ui/ui-social-inbox.webp)
 
-The big difference from Agorapulse is that Claritia doesn't collect private messages, reviews or ad comments. If your customers send a direct message when something goes wrong, someone would still have to sit in the Facebook and Instagram apps. For that kind of team, SocialPilot is the better choice.
+#### How answering comments works in Claritia
+
+1. **Connect the accounts.** Growth holds five across the four networks. Comments on all of them arrive in one list, each marked with its network.
+2. **Work through Needs reply.** This view holds the comments nobody has dealt with yet. Opening one shows the post it belongs to, so the person answering can see what the question is about.
+3. **Write the answer, or ask for one.** You can type a reply, like the comment, or ask Tia, the AI agent, to suggest wording. You edit her suggestion, and a person always sends it.
+4. **Add a form link where it helps.** When someone asks about a demo, a trial or a team plan, you can put a link to one of your forms in the reply.
+5. **Move it to Done.** The list gets shorter for everyone, and a colleague who opens the inbox later sees what's left.
+
+Replies go out under the company's account, so customers see one voice no matter who wrote the answer.
+
+#### Key features
+
+- **One queue with two states:** a comment is either waiting or finished. That suits a team of two to four who share the work. A larger group would need to agree on who covers which hours, because comments can't be given to a person.
+- **Suggested replies in your brand's tone:** Claritia reads your website at the start and saves a voice summary. You can add words to use, words to avoid and rules to the brand book. Facts about your offer and audience reach Tia once a person has confirmed them, which lowers the risk of a reply that promises something you don't sell.
+- **Notes the whole team shares:** up to 60 short notes hold goals, audience details, lessons and facts. "The phone app is out on Friday" can be saved once, and every colleague's chat with Tia will use it.
+- **Forms behind the replies:** there are more than 1,000 form templates, and each new form comes with a confirmation email to the person and an email to your team. Someone who asked a question under a post can become a contact with a consent record.
+- **Sign-ups from social:** the analytics page covers 7, 30 or 90 days against the period before. It shows reach, engagements, engagement rate, top posts and the number of sign-ups that came from social.
+- **Publishing next to the inbox:** you can write one text for several accounts, adjust it for each, and choose a set time, the next available slot or one of the best times. A missing picture on an Instagram post is flagged before you schedule it.
+
+![Claritia's social analytics with reach, engagements, posts and sign-ups from social over the last 30 days, and the top posts below](/assets/blog/ui/ui-social-analytics.webp)
+
+#### Who benefits most
+
+- **A marketer who owns launches** can answer questions, post the follow-up and email the people who signed up without opening a second tool.
+- **Product and support colleagues** can log in for launch week to answer technical questions. Growth, Pro and Scale don't count people.
+- **Founders** who answer comments themselves get draft wording to correct, which is quicker than starting each reply from an empty box.
 
 #### Claritia pros and cons
 
-Claritia makes sense if your inbox is mostly comments about things you're promoting, and you also pay for an email tool or a form builder that it could replace. Five social accounts and an unlimited number of people cost $59 a month, which is less than one Agorapulse seat.
+The comparison with Agorapulse comes down to two numbers and one gap. Four people cost $396 on Agorapulse Standard and $59 on Claritia Growth. The gap is everything that arrives outside public comments.
 
-It isn't a customer service inbox. Choose SocialPilot if you need private messages, or Vista Social if you need reviews too.
+Support teams should choose SocialPilot, which puts private messages in the same inbox for $80. If reviews matter, Vista Social is the one to look at. ContentStudio is better when colleagues discuss a reply before it's sent.
 
 **Where Claritia shines:**
-- **Teammates are free on paid plans**: You can add a contractor for launch week or a colleague who only helps on Mondays without thinking about the bill. With Agorapulse, each of them would cost at least $99 a month.
-- **It covers what happens before the comments**: Posts, emails and forms are written together from one goal, so there's less copying between tools when you launch something.
+- **The price stays flat as helpers join**: A fifth or sixth person who answers comments on Mondays adds nothing on a paid plan. On Agorapulse, each would be another $99 a month.
+- **Comments lead somewhere**: With the form, the confirmation email and the contact list in the same tool, an interested question can be followed up after the thread goes quiet.
+- **Email is in the same bill**: Growth includes 10,000 campaign and workflow emails a month, and there's no limit on contacts.
 
 **What could be improved:**
-- **No private messages or reviews**: This is the main reason a support-heavy team should look elsewhere on this list.
-- **Four networks only**: TikTok, YouTube, Pinterest and Threads aren't covered, for posting or for comments.
-- **The Free plan won't suit a team**: It's for one person with one social account, so use the trial to see how it works with colleagues.
+- **No private messages, reviews or ad comments**: You'd still open the Facebook and Instagram apps for those, which is a daily chore for a support team.
+- **No assigning**: You can't hand a comment to a named colleague. Agorapulse does this from Professional.
+- **Four networks**: TikTok, YouTube, Pinterest and Threads are missing, both for posts and for comments.
+- **No phone app**: Evening and weekend replies need a browser.
 
 #### Claritia pricing
 
-Each [plan](/pricing) has a set number of social accounts and emails, and people aren't counted on the paid ones:
+The [plans](/pricing) differ by social accounts, emails and AI credits:
 
-- **Free**: $0 for one person and 1 social account.
-- **Growth**: $59/month, or $47 billed yearly. 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 billed yearly. 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. 50 social accounts and 200,000 emails.
+- **Free**: $0 for one person, with 1 social account and 100 AI credits a month.
+- **Growth**: $59/month, or $47 billed yearly. 5 social accounts, 2,500 form submissions and 2,000 AI credits.
+- **Pro**: $199/month, or $159 billed yearly. 15 social accounts and 7,500 AI credits.
+- **Scale**: $499/month, or $399 billed yearly. 50 social accounts and 20,000 AI credits.
 
-Our example team fits on Growth, at $59 a month.
+Our example team of four with five accounts fits on Growth, at $59 a month. The trial allows three accounts and any number of people, so you can try the inbox with everyone who'd use it.
 
 ### 2. SocialPilot
 
@@ -437,7 +464,7 @@ Agorapulse is still the right choice for some teams:
 
 If you're nearly happy with it, check when each person last answered something. Removing one unused seat on Standard saves $1,188 a year without changing tools at all.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and invite as many colleagues as you like once you're on a paid plan.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days without a card, and invite everyone who answers comments.
 
 ## Agorapulse alternatives FAQs
 

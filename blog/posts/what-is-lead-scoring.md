@@ -4,7 +4,7 @@ description: What is lead scoring? Learn how fit and interest scores work, copy 
 category: Forms
 kind: logic
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Lead scoring ranks your leads by giving each one points for who they are and what they do. The total tells you who to call now, who to keep in touch with, and who to leave alone.
@@ -335,23 +335,36 @@ Many CRMs include lead scoring, often on their higher plans, so check the one yo
 
 ### 1. Claritia
 
-[Claritia](/) is an AI marketing platform for forms, email, social posts and campaigns. It has no built-in lead scoring, so it doesn't replace the tools below. It collects the answers a score needs and passes them to your CRM.
+[Claritia](/) doesn't score leads. It's an AI marketing platform for forms, email, social posts and campaigns, and it doesn't replace the tools below. It does the work on both sides of a score: it collects the answers the rules need, and it sends the emails for each group of leads.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-What it adds before the score:
+**Before the score:**
 
-- **Questions with set choices:** ask about company size, role and budget in a form.
-- **Hidden fields:** save the page, the referrer and UTM tags, the small labels in a link that name a campaign.
-- **Calculations, on every plan:** a form can add up points as someone answers and save the total as one more field.
-- **CRM connections, on every paid plan:** send leads to HubSpot, with a two-way sync, and to other CRMs. Salesforce is on Scale.
+- **Questions with set choices:** you describe what you need to know, and Tia, the AI agent, writes questions about company size, role and timing with options a rule can read.
+- **Form logic:** a question can depend on an earlier answer. "I'd like a demo" can open a question about timing, while "Just looking" ends the form early.
+- **Hidden fields:** these save the page, the referrer and UTM tags, the small labels in a link that name a campaign.
+- **Calculations:** a form can add up points as someone answers and save the total as one more field. The total never changes after that.
 
-The connections live on one screen, where you switch on each tool that should receive new leads:
+**Sending answers on:** each question can fill a field in your CRM. HubSpot, Pipedrive, Zoho CRM, Freshsales and others are on every paid plan, and only receive answers. Salesforce is on Scale and syncs both ways. The connections live on one screen, where you switch on each tool that should receive new leads:
 
 ![Claritia's Integrations screen with HubSpot, Slack and Google Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-- **Strong fit:** teams whose CRM already scores leads but whose forms collect too little to score.
-- **Look elsewhere if:** you want points that change with emails and page visits. A calculation in a form only sees what someone enters in that form.
+**Sorting people without a score:** a small team can get some of the benefit from two other features.
+
+- **Engagement levels:** each contact is rated from **Not active** to **Very active** automatically. It's close to an interest score, except that you can't set the points and it can't see page visits.
+- **Segments:** a segment groups people by answers, tags, source, engagement level or recent campaign activity. "Operations directors at companies over 200 people who are very active" is a fair list of who to call first. People join as soon as they match.
+
+![A Claritia segment built from one sentence, with two rules, three sample people and a count of 312](/assets/blog/ui/ui-email-segment.webp)
+
+**After the score:** workflows send a different series to each group. A branch checks up to 10 conditions, and a step can post hot requests in Slack. The branch reads form answers and clicks, so it can't react to a score that changes in your CRM.
+
+**Who benefits most:** marketers whose CRM already scores leads but whose forms collect too little, and founders with a short list who aren't ready to pay for scoring.
+
+**Price:** forms, calculations, segments and workflows are on the Free plan, with 100 submissions and 500 emails a month. Growth, with the CRM connections, costs $59 a month or $47 billed yearly.
+
+- **Strong fit:** teams that need better answers and a prompt reply next to a CRM that scores.
+- **Look elsewhere if:** you want points that change with emails and page visits. HubSpot does that from Professional, and Salesforce Sales Cloud can predict the score for you.
 
 ### 2. HubSpot
 

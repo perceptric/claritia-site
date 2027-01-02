@@ -79,48 +79,71 @@ Wufoo lists its prices by the year, so all of these are yearly costs. The Wufoo 
 
 Wufoo holds up well, since only one paid plan here is cheaper than Starter. The one thing its page doesn't make clear is whether the 1,000 and 5,000 entries are per month, so check your own account.
 
-Prices are from each company's pricing page, read on December 22, 2026, and on December 29 for Claritia.
+Prices are from each company's pricing page, read on December 22, 2026, and on January 2, 2027 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** getting a form to match your website without design work
+- **Best for:** replacing a dated form with one that matches your website
 - **Pricing:** Free plan with a badge; Growth $564 a year
-- **What stands out:** it copies the look of your site when you give it the web address
+- **What stands out:** it reads the design from your web address, and the form can be edited by asking for changes
 
-[Claritia](/platform/forms) is an AI marketing platform that covers forms, landing pages, email and social posts. When you add your website, it picks up the colors, font and tone, along with details like the shape of your buttons, and uses them in the form it builds.
+[Claritia](/platform/forms) is an AI marketing platform that covers forms, email, workflows and social posts. Its answer to an old-looking form is to take the style from your own website. It then drafts the questions from a description, so cutting a form from 14 boxes to six doesn't start with a blank page.
 
-If you'd like a different look, there are 108 styles to choose from, and one of the layouts shows one question at a time. You can also move and edit every question by hand.
+![Brand details read from a website: four colors, Inter at 15px, rounded filled buttons and fields with 8px corners](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-It handles more of the conversation than Wufoo does. When someone asks for a demo, they can get a welcome email immediately, a short guide to the product two days later, and a customer story after that. You read and edit those emails once, and then each new person gets them automatically.
+#### How to rebuild a Wufoo form in Claritia
 
-There's no import from Wufoo. You describe what the old form asks and Claritia drafts a new one, which is a good moment to leave some questions out.
+1. **Import the brand.** Type in your web address. Claritia reads the home page plus one other page and saves the logo, colors, fonts, buttons, form fields and three photos. Importing again after a redesign keeps the edits you made by hand.
+2. **Show it the old form.** Upload a screenshot or PDF of the Wufoo form, and Tia, the AI agent, rebuilds it as an editable form. You can also describe a shorter version, such as "ask for name, email, and how many servers they monitor".
+3. **Ask for changes.** Type "make the phone number optional" or click a question and edit it yourself.
+4. **Pick how it's shown.** The form can show everything at once or one question at a time, in your brand or in one of 108 styles. Anyone who knows CSS can add their own.
+5. **Swap the code.** Replace the Wufoo embed with the new one, or link to the hosted form.
+
+![A workshop sign-up form built in Claritia from a one-sentence request, with a phone field added by asking for it](/assets/blog/ui/ui-forms-build.webp)
+
+#### Key features
+
+- **Buttons and fields that match:** the import saves corner sizes, borders and button shape as well as colors. Those details are usually what makes an embedded form look borrowed.
+- **Conditional questions:** "With which tool?" can stay hidden until someone says they already monitor their servers. People with a simple request see a shorter form.
+- **A better last screen:** the thank-you page can show a message with a button, a calendar from Calendly, Cal.com or Google Calendar, or send people to a page on your site.
+- **More than one confirmation:** each form has its own workflow. A demo request could get a reply at once, a setup guide after two days and a customer story a week later.
+- **Spam settings:** you can switch on a Cloudflare bot check, block disposable addresses, and ask for a work email by refusing free ones.
+- **Payments:** forms on Growth take one-time charges through Stripe, PayPal or Square.
+
+#### Who benefits most
+
+- **Marketers after a website redesign** can bring every form into the new style without writing CSS.
+- **Web developers** hand over the editing, since a colleague can change a question without touching the page's code.
+- **Customer support leads** can stop sharing one password, because paid plans have no user limit.
+- **Founders** get a form and the emails after it without choosing two tools.
 
 #### Claritia pros and cons
 
-Claritia is a strong choice if your form looks out of place and you're also slow to answer people. Both problems are solved in one account, and the whole team can use it on a paid plan.
+Claritia suits a team whose form looks out of place and whose replies are slow. It replaces Wufoo and a separate email tool, and the whole team can work in it.
 
-For a single contact form, though, $564 a year is too much. Tally would do that for free, and Fillout's paid plan costs less than a third as much.
+For a single contact form, $564 a year is hard to justify. Tally does that for free, and Fillout Starter costs less than a third as much. If your customers pay through Authorize.Net or another processor outside the big three, stay with Wufoo.
 
 **Where Claritia shines:**
-- **A matching form in a few minutes**: You don't need to find color codes or ask whoever built the website.
-- **Emails that carry on after the first reply**: Wufoo's confirmation is a single message, and here you can plan everything up to the end of a trial.
-- **Payments from Growth**: Customers can pay through Stripe, PayPal or Square.
+- **The styling starts from your site**: You don't need to look up color codes or ask whoever built the website.
+- **Old forms can be rebuilt from a picture**: A screenshot or PDF is enough to get the questions into an editor.
+- **No cap on forms**: Wufoo Starter stops at ten, and the next plan costs about twice as much.
 
 **What could be improved:**
-- **No way to import Wufoo forms**: If you have dozens of long ones, rebuilding them will take a while.
-- **The first paid plan costs more than most**: It's nearly three times the price of Wufoo Starter.
-- **Little room on the Free plan**: You get 100 submissions a month for one person, with a badge on the form.
+- **No Wufoo import**: Past entries don't come over either, so export them before you cancel. Check every rebuilt question against the original.
+- **The first paid plan is expensive**: Growth is nearly three times the cost of Wufoo Starter, and only Paperform Pro costs more in the table above.
+- **Three payment providers**: Stripe, PayPal and Square are the full list, and none of them can be used for recurring charges here.
+- **Free is small**: 100 submissions a month for one person, with Claritia's badge showing.
 
 #### Claritia pricing
 
-The [yearly cost of each plan](/pricing) looks like this:
+Here's the [yearly cost of each plan](/pricing), to set beside Wufoo's:
 
-- **Free**: $0, with a badge on the form, 100 submissions and 500 emails a month.
-- **Growth**: $564 a year ($47/month), or $59 paid monthly. 2,500 submissions a month.
-- **Pro**: $1,908 a year ($159/month), or $199 paid monthly. 10,000 submissions a month.
-- **Scale**: $4,788 a year ($399/month), or $499 paid monthly. Unlimited submissions.
+- **Free**: $0, with a badge, 100 submissions and 500 emails a month.
+- **Growth**: $564 a year ($47/month), or $59 paid monthly. 2,500 submissions and 10,000 emails a month, with no badge.
+- **Pro**: $1,908 a year ($159/month), or $199 paid monthly. 10,000 submissions and 50,000 emails a month.
+- **Scale**: $4,788 a year ($399/month), or $499 paid monthly. Unlimited submissions, and forms on your own domain.
 
 ### 2. Typeform
 
@@ -403,7 +426,7 @@ Tally, if one person manages the forms, because there's no set limit on forms or
 
 ### Can I import my Wufoo forms?
 
-None of the pages we read mention an import, so plan on rebuilding them. Claritia can draft a new form if you describe the old one.
+None of the pages we read mention an import, so plan on rebuilding them. Claritia can rebuild one from a screenshot or PDF, or draft a new form if you describe the old one.
 
 ### Do shorter forms get more answers?
 

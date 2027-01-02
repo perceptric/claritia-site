@@ -45,21 +45,45 @@ To keep the comparison fair, every price is for the same business: a software co
 
 Six of the ten cost the same for two people as for five. If you're likely to grow, those are the safer choices.
 
-Prices are from each company's website, read on December 22, 2026. We read Social Champ's again on December 26 and Claritia's on December 29.
+Prices are from each company's website, read on December 22, 2026. We read Social Champ's again on December 26 and checked Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that write social posts and emails about the same news
+- **Best for:** teams of two to five that share the posting and also send marketing emails
 - **Pricing:** Free plan for one person; Growth $59/month; Pro $199/month; Scale $499/month
-- **What stands out:** teammates are free on paid plans, and emails share the calendar with your posts
+- **What stands out:** a shared calendar with filters for author and status, and no charge for extra people on paid plans
 
-[Claritia](/platform/social) is an AI marketing platform with a social calendar, email campaigns and forms. For a team, the useful part is that everything about one piece of news lives together. If you make an AI notetaker and a calendar integration comes out in February, for example, you need a post for each account and an email to current customers. If two people write those in separate tools, it's easy for one of them to have the wrong date.
+[Claritia](/platform/social) is an AI marketing platform with a social calendar, email campaigns and forms. As a scheduler, it covers LinkedIn, Instagram, X and Facebook, which is fewer networks than any other tool here. It doesn't post video or Stories either. In return, a team gets drafting, review, scheduling and comment replies in one place, and the emails about the same news sit in the same workspace.
 
-Here, someone describes the news once, and Claritia drafts the posts and the email onto the same calendar. Anyone on the team can edit them. You can also set regular posting times, so a new post takes the next free slot.
+![A shared calendar in Claritia with a button to approve three posts, a button to fill free slots with AI, and a chat with the AI agent beside it](/assets/blog/ui/ui-app-social.webp)
 
-It covers LinkedIn, Instagram, X and Facebook. That's fewer networks than any other tool here, so a team that relies on TikTok or Pinterest should look at Buffer or Later. There's also just one approval step, where Planable and Social Champ offer more on their higher plans.
+#### How a team schedules posts in Claritia
+
+1. **Anyone starts a draft.** A colleague opens New post, chooses the accounts and writes one text, then changes it where a network needs something different. A long update for X can be written as a thread.
+2. **Free slots get filled.** "Next available slot" puts the post into the first open time, so nobody has to ask whether Thursday is taken. "Fill with Tia" asks the AI agent to draft posts for all of next week's open slots.
+3. **Somebody checks it.** The "Approve posts" button shows how many drafts are waiting and takes the reviewer through them one after another.
+4. **The plan stays visible.** Everyone sees the same month, week or list. Dragging a post reschedules it, and Undo is there for accidents.
+5. **Someone confirms it went out.** The Posts page has tabs for Drafts, Scheduled, Posted and Failed. A failed post shows the reason and can be tried again.
+
+#### Key features
+
+- **Filters by author, account, status and campaign:** before a colleague goes on vacation, you can pull up everything they've written that isn't scheduled yet.
+- **Two levels of approval:** for everyday posts, any member can approve. For posts inside a campaign, you can name one person, and the post can't be scheduled until they agree. An edit asks them again.
+- **Bulk actions:** you can approve or delete several posts together, which helps when a launch is canceled.
+- **Shared notes for the AI:** up to 60 notes about your goals, your audience and what you've learned. Each teammate's drafts use them, so posts by three people sound like one company.
+- **Campaign tasks:** you can assign "take the screenshots" to a designer with a due date, and show which other tasks it's holding up. Most schedulers here leave that to another tool.
+- **A shared inbox for comments:** whoever is working that day can answer, and mark each one as done so nobody replies twice.
+
+![Tasks for a product release in Claritia, some done by the AI and others assigned to colleagues](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Who benefits most
+
+- **The person who runs the calendar** can see who wrote what, what's waiting and which days are empty.
+- **Occasional contributors**, such as an engineer with a good story, can have their own login. On tools that charge per person, they'd send a message instead.
+- **Managers** spend a few minutes on one review screen and don't need to open each post.
+- **Teams that write a newsletter** plan it beside the posts. If a calendar integration for an AI notetaker comes out in February, both use the same date.
 
 #### Claritia pros and cons
 
@@ -68,17 +92,19 @@ A team of three that looks after social media and a newsletter gets the most out
 If you never send marketing emails, that extra value disappears. Social Champ or Sendible would cost you less, and they cover more networks.
 
 **Where Claritia shines:**
-- **You can invite everyone**: Paid plans have unlimited teammates, so occasional helpers can have their own login.
-- **Fewer mix-ups between channels**: The post and the email start from the same details, including the date and the price.
+- **The fifth person is free**: So is the tenth. SocialPilot doubles in price at the third, and Loomly goes from $65 to $332 at the fourth.
+- **Fewer clashes**: Free slots, filters and a shared calendar answer most of the questions a team would otherwise send each other.
+- **Posts and emails agree**: Both can start from one campaign brief, including the date and the price.
 
 **What could be improved:**
-- **The sixth account is expensive**: Growth stops at five, and the next plan is $199 a month.
-- **One round of approval**: If a post has to pass a manager and then a legal team, it isn't set up for that.
-- **No phone app**: Team members who work away from a desk will have to use the browser.
+- **The sixth account is expensive**: Growth stops at five, and the next plan is $199 a month. HeyOrca includes ten for $59.
+- **One round of approval**: If a post has to pass a manager and then a legal team, Social Champ's Professional plan has several steps.
+- **Few roles**: People are either owners or members. Buffer lets you decide per account who can publish.
+- **No phone app or bulk upload**: Work happens in the browser, and you can't load a spreadsheet of posts as you can with SocialPilot or Sendible.
 
 #### Claritia pricing
 
-You can [compare the plans](/pricing) by emails, social accounts and AI credits:
+You can [compare the plans](/pricing) by emails, social accounts and AI credits. Everything described above is on each of them:
 
 - **Free**: $0 for one person and one social account, so it's for trying things out alone.
 - **Growth**: $59/month, or $47 with yearly billing. Unlimited people, 5 social accounts and 10,000 emails.

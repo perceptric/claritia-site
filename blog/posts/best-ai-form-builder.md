@@ -4,7 +4,7 @@ description: Compare the best AI form builders of 2027. See what each tool's AI 
 category: Forms
 kind: form
 date: 2026-10-25
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 If you've ever built a form by hand, you know how the time goes. You add a name field, then an email field, then you spend ten minutes deciding whether "budget" should be a box or a dropdown. An AI form builder takes care of that part. You describe the form, and a few seconds later you have a draft with questions and field types already chosen.
@@ -58,7 +58,7 @@ This table puts each tool's AI next to its free plan and the price of its first 
 | [Zoho Forms](#7-zoho-forms) | Turning paper forms into online ones | Builds from a prompt, a PDF or a photo | 3 forms, 500 submissions a month | $10 a month |
 | [Google Forms](#8-google-forms) | Quick drafts in Google Workspace | Drafts a form or quiz from a prompt | Free for personal use | $7 a user a month with Workspace |
 
-Prices were read on each company's own pages on December 22, 2026, and on December 29 for Claritia. Zoho Forms is the exception, with prices from December 29 and submission limits from December 26.
+Prices were read on each company's own pages on December 22, 2026, and on January 2, 2027 for Claritia. Zoho Forms is the exception, with prices from December 29 and submission limits from December 26.
 
 Here are the six form tools whose prices were read in December, from cheapest to most expensive:
 
@@ -83,13 +83,28 @@ Keep in mind that these plans cover different things. Typeform Basic includes 10
 - **Pricing:** Free plan with 100 AI credits; paid plans from $59/month, or $47 billed yearly
 - **What stands out:** the AI drafts the follow-up emails as well as the form
 
-[Claritia](/) is a marketing platform with an AI form builder in it, alongside email, social posts and campaigns. You can start a form by describing it in a sentence, by letting Claritia read your website and suggest one that matches, or by picking one of 1,000 templates.
+[Claritia](/) is a marketing platform with an AI form builder in it, alongside email, social posts and campaigns. Its AI agent, Tia, writes the questions, styles the form to match your website and edits it when you ask. Each new form also gets its own email workflow, so the first reply exists before the form is live.
 
-Once there's a draft, you keep asking for changes in the same plain language. Here's a sign-up form with a phone number being added on request:
+### How AI form building works in Claritia
+
+1. **Import your brand.** You enter your website address. Claritia reads the home page and one more page, then saves the logo, colors, fonts, button style and field style. This uses no credits, and you can edit anything it got wrong.
+2. **Say what the form is for.** In **Create with Tia**, you type a sentence about who fills it in and what you need to know. You can also give her a screenshot or a PDF of an old form to rebuild, or paste a Google Forms, Typeform or Tally link.
+3. **Correct the draft.** You ask for a change in plain words, or click a question and edit it yourself.
+4. **Check the logic and the email.** **Test logic** shows which path a set of answers takes. The workflow already holds a confirmation to the person and a notice to your team, and both can be rewritten.
+
+Step 3 looks like this. The first request produced the form, and the second added the phone field:
 
 ![A sign-up form built by Claritia from one sentence, with a phone field added by chat](/assets/blog/ui/ui-forms-build.webp)
 
-The bigger difference from the other tools here is what happens after someone presses submit. Claritia can draft an email that goes out right away, wait a few days, and then send something different depending on the answers. A company that scans websites for security holes, for instance, could have this ready for every quote request:
+### Key features
+
+- **Logic from a description:** the menus take one condition per rule. Tia can write rules with "and" and "or", such as showing a security question only to companies over 200 people that also handle payments.
+- **77 field types:** the AI can use ranking, matrix, NPS, file upload, map pin and repeating groups, so it isn't limited to text boxes and dropdowns.
+- **Translations:** Tia translates a finished form, which saves you from keeping a copy for each language.
+- **Building from Claude or ChatGPT:** with Claritia connected, you can make and publish a form, then read the answers, from either of those apps. Cursor, Claude Code and Codex work too.
+- **Emails from the same brief:** the follow-up can wait, branch on an answer and send something different to each group.
+
+A company that scans websites for security holes, for instance, could have this ready for every quote request:
 
 :::email
 from: Your security scanning company
@@ -100,7 +115,13 @@ button: Ask us a question
 pop: cal | A clear deadline | Nora knows when to expect a price
 :::
 
-AI use is counted in credits. A whole new form takes 10 and a small change takes 1, so the 100 credits in the trial go further than you'd think. Three forms and a dozen changes would use 42 of them:
+You can also ask for a form in Tia's chat. Here she has made a download form for a report and explains where the leads will go:
+
+![Tia's chat beside a report download form with fields for name, work email, company and role](/assets/blog/ui/ui-app-forms.webp)
+
+### What the AI credits cover
+
+AI use is counted in credits. A whole new form takes about 10 and a small change takes 1 on the default model. Larger models in the chat use 2 or 4 a step. On the default one, three forms and a dozen changes would use 42 of the trial's 100 credits:
 
 :::board
 title: What 100 trial credits cover
@@ -111,33 +132,40 @@ Total | 15 | #42
 pop: spark | 58 credits left | A new form uses 10, a change uses 1
 :::
 
+### Who benefits most
+
+- **A marketer without a designer** gets a form in the company's own colors and fonts, and can pick from 108 styles when the draft looks too plain.
+- **A founder who answers every lead** gets a first reply that goes out at once, with the person's own answers in it.
+- **A team with old forms** can bring in a PDF or a Typeform link and fix the questions, which is faster than typing them again.
+
 ### Claritia pros and cons
 
 Claritia makes the most sense when a form is the start of a conversation, like a quote request or an event sign-up, and nobody on your team has time to write back to each person. The AI covers both halves, and the lead can go to your CRM as well.
 
-If you only need a form and you're happy to answer people yourself, you'd be paying for a lot you won't use. Tally or Fillout will do that job for less, or for nothing.
+If you only need a form and you're happy to answer people yourself, you'd be paying for a lot you won't use. Tally or Fillout will do that job for less, or for nothing. Choose Typeform if you want the AI to make sense of long written answers.
 
 **Where Claritia shines:**
-- **AI is on every plan**: The Free plan and the trial both build forms from a prompt, so you can see how good the drafts are before you spend anything.
-- **Logic isn't held back**: Conditional rules, page skips and calculations are included on all plans, along with 108 form styles.
+- **AI is on every plan**: The Free plan and the trial both build forms from a prompt, so you can judge the drafts before you spend anything.
+- **Logic isn't held back**: Conditional rules, page skips and calculations are included on all plans, so a draft you make for free is a form you can use.
 - **Colleagues don't cost extra**: Paid plans have unlimited teammates, whereas Jotform gives you one login on everything below Enterprise.
 
 **What could be improved:**
-- **It's newer than most of this list**: There are fewer connected apps and a smaller community than you'd find around Typeform or Jotform.
-- **You can't book a meeting from the form**: You'd need to link to a separate scheduling tool.
-- **There's no mobile app**: It runs in your browser, which is fine at a desk and less handy on the road.
+- **No chart for each question**: You get a searchable table, CSV and PDF exports, and a count of how many people reach each page.
+- **Imports lose some parts**: Logic, scores and payments from Typeform or Tally don't come over, so you'd add those again.
+- **Credits run out**: The Free plan's 100 a month cover up to 10 new forms, with nothing left for edits or emails.
+- **You can't book a meeting from a Claritia calendar**: The thank-you page shows Calendly, Cal.com or another calendar you already use.
 
 ### Claritia pricing
 
-The [plans](/pricing) mostly differ by how much email you send. These limits are monthly:
+The [plans](/pricing) differ by volume, and the AI form builder is in all of them. These limits are monthly:
 
-- **Free**: $0 for one person, with 100 submissions, 100 AI credits and 500 emails. Forms carry a Claritia badge.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 2,000 AI credits, 10,000 emails, your own wording and timing for follow-ups, CRM connections, e-signatures and Stripe payments.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions, 7,500 AI credits, 50,000 emails, and follow-ups from your own domain.
-- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 20,000 AI credits, 200,000 emails, Salesforce and forms on your own domain.
+- **Free**: $0 for one person, with 100 AI credits, 100 submissions and 500 emails. Forms carry a Claritia badge.
+- **Growth**: $59/month, or $47 billed yearly. 2,000 AI credits, 2,500 submissions, 10,000 emails, no badge, CRM connections, signatures and payments.
+- **Pro**: $199/month, or $159 billed yearly. 7,500 AI credits, 10,000 submissions, 50,000 emails, and follow-ups from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. 20,000 AI credits, unlimited submissions, 200,000 emails, Salesforce and forms on your own domain.
 - **Enterprise**: custom limits and pricing.
 
-The trial runs for 14 days without a card and includes 250 submissions and 1,000 emails. If you need more email later, another 10,000 costs $15 a month on Growth, $10 on Pro and $7 on Scale.
+The trial gives you Pro for 14 days without a card, with 250 submissions and 1,000 emails in total. Another 1,000 AI credits cost $25 a month on Growth, $22 on Pro and $18 on Scale.
 
 ## 2. Typeform
 

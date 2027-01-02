@@ -50,7 +50,7 @@ These are the monthly prices, billed monthly, for a plan that includes automatio
 | [Systeme.io](https://systeme.io/pricing) | $0 | $17 | $47 |
 | [beehiiv Lite](https://www.beehiiv.com/pricing) | $59 | $109 | $139 |
 
-The prices were read on December 22 and 28, 2026, and Claritia's on December 29. A few of them need explaining:
+The prices were read on December 22 and 28, 2026, and Claritia's on January 2, 2027. A few of them need explaining:
 
 - **Kit's $39 comes from Kit.** The figures for 5,000 and 10,000 come from [reviews that list its prices by size](https://www.emailvendorselection.com/kit-pricing/), because Kit's page only shows them when you move a slider. Check your own number there before you decide.
 - **Claritia charges for emails sent.** Its row assumes one email a week to everybody. Twice a week to 5,000 people would be $104.
@@ -64,42 +64,72 @@ The prices were read on December 22 and 28, 2026, and Claritia's on December 29.
 
 - **Best for:** creators whose launches involve much more than an email
 - **Pricing:** Growth $59/month, or start on the Free plan; the 14-day trial needs no card
-- **What stands out:** one sentence about your launch becomes a set of emails, posts and a sign-up page
+- **What stands out:** one sentence about your launch becomes a set of emails, posts and a sign-up form
 
-[Claritia](/) is an AI marketing platform for email, social posts and forms. In Kit, launching a workshop means writing some emails. In practice you also need a page where people can sign up and two weeks of posts to tell them about it, and those are usually made somewhere else, late in the evening.
+[Claritia](/) is an AI marketing platform for email, social posts and forms. Kit handles the newsletter and the sale. Claritia handles the weeks around a launch: what to send, what to post, where people sign up and who needs a reminder. It has no storefront, paid subscriptions, tips or creator recommendations, so creators who earn through those should keep Kit for them.
 
-With Claritia you'd type something like "Fill 20 places on my spring SQL course by April 10." It plans the emails, posts and page, puts them on a calendar and writes a first version of each in a tone it picked up from your website. You rewrite the parts that don't sound like you. On the Growth plan, the form can take the course fee through Stripe as well.
+#### How a launch works in Claritia
 
-It can run a [welcome series](/blog/welcome-email) too, with waits and different paths depending on what a reader does. That's the feature people usually leave Kit's free plan for.
+1. **Give it your voice.** Claritia reads your website and writes a summary of how you sound, which you can correct. You can add a tagline, words you like and words you never use.
+2. **Describe the launch.** For example, "Fill 20 places on my spring SQL course by April 10."
+3. **Get a dated plan.** Tia, the AI agent, sets out the emails, form and posts between now and the deadline, then drafts each one. Posts need at least one connected social account.
+4. **Rewrite what isn't you.** You can edit by hand or ask for a change, such as "less excited, and mention the free lesson."
+5. **Take sign-ups and payment.** From Growth up, the form can charge the course fee once through your Stripe, PayPal or Square account. It can also close itself after 20 submissions.
 
-You don't have to choose between the two. There's a [Kit connection](/integrations/kit) that adds everyone who fills in a Claritia form to your Kit list, so you could keep the weekly letter where it is and use Claritia for launches.
+![Claritia's campaign screen with a launch plan, four drafted pieces and the chat with Tia beside it](/assets/blog/ui/ui-app-campaign.webp)
+
+#### Key features
+
+- **A full [welcome series](/blog/welcome-email):** this is what Kit's free plan leaves out. A workflow starts when someone joins a list or sends a form, then waits, branches and sends up to 50 steps. It's available on every plan.
+- **Different paths for clickers:** people who open the course link can get the syllabus, and everyone else can get a free lesson first.
+- **Posts for four networks:** one idea becomes a version for LinkedIn, Instagram, X and Facebook. X posts can be threads, and each post can take the next free slot in your week.
+- **Notes that stick:** tell Tia once that you never use countdown pressure, and the note shapes later drafts. There's room for 60.
+- **Segments in plain words:** "people who signed up for last year's course but haven't clicked in 90 days" becomes a rule you can check before sending.
+- **Subject line tests:** two to four versions go to 20% of the list by default, and the winner goes to the others after a wait you choose.
+
+![A Claritia segment made from one sentence, with its two rules and a few matching people](/assets/blog/ui/ui-email-segment.webp)
+
+#### Bringing your list from Kit
+
+Kit is one of three tools with a direct migration, under Apps > Migrate. It brings subscribers, their status and their tags. People who unsubscribed in Kit stay blocked, so they can't be emailed by mistake.
+
+Sequences, visual automations, email templates, products and sales history don't come over. You copy the text of each sequence into a workflow. Large lists need patience too, since a new domain sends up to 500 campaign emails a day at first.
+
+You can also keep both. The [Kit connection](/integrations/kit) adds everyone who fills in a Claritia form to your Kit list. It works in that direction only, so later changes in Kit don't come back.
+
+#### Who benefits most
+
+- **Course makers and educators** get a complete launch plan two or three times a year without hiring help.
+- **Developers with a side project** can announce a release by email and on X from one brief.
+- **Creators with an assistant** can share the account, because paid plans have unlimited logins.
 
 #### Claritia pros and cons
 
-Claritia is a good match if you launch something a few times a year and promote it mostly by email, Instagram, LinkedIn, Facebook or X. The more pieces a launch has, the more time you save.
+Claritia is a good match if you launch several times a year and promote mostly by email, Instagram, LinkedIn, Facebook or X. The more pieces a launch has, the more time the drafts save.
 
-If you send one letter a week and little else, it's more than you need, and EmailOctopus or Kit's free plan would do the job. It's also not built for selling downloads or paid newsletters, so keep those in Kit or look at Substack.
+If you send one letter a week and little else, EmailOctopus or Kit's free plan would do the job. For selling downloads, stay with Kit or look at MailerLite. For charging readers, Substack is simpler.
 
 **Where Claritia shines:**
-- **It gets you past the blank page**: You start by editing a draft of every email and post, which is much quicker than writing them all from nothing.
-- **Quiet subscribers don't add to the bill**: You pay for emails sent, and there's no contact limit, so old readers you rarely write to cost nothing to keep.
-- **Your list comes over intact**: Tags and unsubscribes can be brought across from Kit.
+- **It gets you past the blank page**: Every email and post begins as a draft in a voice taken from your own site.
+- **Quiet subscribers don't add to the bill**: At 10,000 people and one email a week you'd pay $104, against about $139 for Kit Creator.
+- **Your opt-outs are respected after the move**: Status and tags travel with each person.
 
 **What could be improved:**
-- **No creator storefront**: There's no storefront for files, no paid subscriptions and no network of creators recommending each other.
-- **YouTube and TikTok aren't supported**: If your audience is mostly there, the social side won't help you much.
-- **Much less for free than Kit**: The Free plan has 500 emails a month, where Kit's has no limit under 10,000 subscribers.
+- **Nothing for creator income**: You can't sell files from a shop page, charge monthly or trade recommendations.
+- **YouTube and TikTok aren't supported**: The post editor doesn't accept video on any network.
+- **Much less for free than Kit**: You get 500 emails a month, where Kit has no sending limit under 10,000 subscribers.
+- **Your own domain on automated emails needs Pro**: A welcome series on Growth doesn't send from your domain, though your newsletter does.
 
 #### Claritia pricing
 
-There are three paid [plans](/pricing), and most creators would fit in the first:
+Most creators would fit in the first paid [plan](/pricing), and a launch month may need an extra pack of emails:
 
-- **Free**: $0 for one person and 500 emails a month.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, with 10,000 more for $15, up to three times.
+- **Free**: $0 for one person, 500 emails and 1 social account.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 5 social accounts and payments on forms, with 10,000 more emails for $15, up to three times.
 - **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 7,500 AI credits.
 - **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 20,000 AI credits.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type in your next launch to see the emails, posts and page it would need.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and type in your next launch to see the emails, posts and form it would need.
 
 ## If You're Missing Automations
 

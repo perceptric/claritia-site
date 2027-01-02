@@ -4,7 +4,7 @@ description: Google Forms is free and suits people who know you. Typeform costs 
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Google Forms is the better choice for people who already know you, such as your team, beta testers and customers. It's free, and they won't judge you by the design. Typeform is the better choice for strangers on your website, because its one-question layout looks more polished and its logic goes further.
@@ -297,11 +297,18 @@ If your form brings in customers, plan the reply before you pay for a better for
 
 ## Claritia as an alternative to Google Forms and Typeform
 
-[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. It fits when someone is waiting to hear from you after the form, because an answer can start a follow-up email workflow by itself.
+[Claritia](/) is an agentic marketing platform with forms, email, social posts and campaigns in one place. It fits when someone is waiting to hear from you after the form. Its forms have the branded look and the logic people choose Typeform for, and the first reply and the later emails are part of the same setup.
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-Claritia drafts the emails. For the software company, the first one could reach Amara while she's still at her desk:
+### How it works after someone submits
+
+1. **The person is saved as a contact.** Their answers, the source and their consent are kept on one record.
+2. **Two emails go out.** One confirms the request, and one tells your team. Both exist as soon as you create the form, and you can change every word.
+3. **The workflow continues.** A delay can wait for the next Tuesday at 9:00, and an if/else branch can treat "afternoons" and "mornings" differently. It can also hold until the person clicks a link.
+4. **Your tools get a copy.** Slack, Google Sheets and Notion work on every plan, and CRMs from Growth.
+
+For the software company, the first email could reach Amara while she's still at her desk:
 
 :::email
 from: Your reporting software
@@ -312,24 +319,39 @@ button: See how a demo works
 pop: check | Answered right away | Every new request gets a reply
 :::
 
-You can see the rest on the [Claritia Forms](/products/forms) page. What helps you most depends on your current tool:
+In the editor, each step is a card under the one before it. This workflow sends a report, waits two days and then splits by who clicked in the first email:
 
-- **From Google Forms:** You can [import a Google Form](/integrations/google-forms) on every plan from its edit link. Questions, options and required fields come across, and the original isn't changed.
-- **From Typeform:** On every plan, Claritia takes in answers from [Typeform](/integrations/typeform), so your old forms keep working while you move.
-- **During the 14-day free trial:** You get unlimited forms, 250 submissions, conditional logic, calculations and hidden fields for UTM tags, the labels in a link that name the campaign.
-- **For your CRM:** On a paid plan, each answer can go there too.
+![Claritia's workflow editor with a form submission, an email, a two-day delay and a split on who clicked in the email](/assets/blog/ui/ui-app-email.webp)
 
-Custom branding starts on Growth. On Pro, Claritia can read your website and dress an imported form in the same colors, font and buttons:
+### What changes for your forms
+
+- **From Google Forms:** you can [import a Google Form](/integrations/google-forms) on every plan from its edit link. Questions, options and required fields come across, and the original isn't changed.
+- **From Typeform:** pasting a form's link brings over the questions. Logic, scores and payments have to be set up again. You can also leave the form live and connect it through the [Typeform](/integrations/typeform) integration, which saves each person as a contact. Only a form made in Claritia starts a workflow by itself.
+- **Layout:** a form can show one question at a time, as Typeform does, or everything on one page, as Google Forms does. You switch between them on the same form.
+- **Logic and math:** show-if rules, page skips, calculations and hidden fields for UTM tags are on every plan.
+
+Claritia also takes care of the look. It reads your website and gives each new form the same colors, font, buttons and fields, on every plan. Custom CSS covers what the import misses:
 
 ![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
 
-The Free plan covers 100 submissions and 500 emails a month, for one person. Growth costs $59 a month ($47 billed yearly) and Pro costs $199 ($159 billed yearly). The [pricing](/pricing) page lists every plan.
+You can see the rest on the [Claritia Forms](/products/forms) page.
+
+### Who it suits
+
+- **Software companies with a demo form**, because the reply can offer times and ask one useful question before the call.
+- **Teams of more than one**, since teammates are unlimited on every paid plan.
+- **Marketers who also send a newsletter**, as everyone who fills in a form is already on the contact list.
+
+### Claritia's price and limits
+
+The Free plan covers 100 submissions and 500 emails a month, for one person, with a Claritia badge on the form. Growth costs $59 a month ($47 billed yearly) for 2,500 submissions and 10,000 emails, without the badge. Pro costs $199 ($159 billed yearly) for 10,000 submissions and 50,000 emails. The 14-day trial includes 250 submissions. The [pricing](/pricing) page lists every plan.
 
 Consider these gaps before you decide:
 
-- Claritia is newer, with a smaller app marketplace and community, and no Zapier or Make apps listed yet.
-- It doesn't grade quizzes the way Google Forms does.
-- It has no built-in meeting booking, so you would add a scheduling tool.
+- Results are a table with exports. There's no chart for each question, and Typeform is better at summing up what people wrote.
+- You see how many people leave on each page, but on a multi-question page you can't tell which question stopped them.
+- It isn't made for grading a class, so quizzes belong in Google Forms.
+- Zapier and Make apps aren't available yet.
 - Its Free plan is small next to Google Forms, which has no monthly plan to run out of.
 
 :::banner drawing
@@ -360,7 +382,7 @@ Only with a workaround, because there is no layout setting for it. Put each ques
 
 ### Can I move from Google Forms to a branded form builder?
 
-Yes. Claritia, for example, imports a Google Form on every plan from the form's edit link. You can then add logic and follow-up emails, and custom branding starts on Growth.
+Yes. Claritia, for example, imports a Google Form on every plan from the form's edit link. You can then add your brand, logic and follow-up emails, and the Claritia badge comes off from Growth.
 
 ## Get started with Claritia
 

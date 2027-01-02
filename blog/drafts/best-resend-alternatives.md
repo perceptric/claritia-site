@@ -49,7 +49,7 @@ Resend has a strong API, and it offers newsletters and automations as well. Its 
 | [Mailjet](#6-mailjet) | A marketer and a developer sharing one tool | Newsletters and forms | $9 |
 | [Postmark](#7-postmark) | Developers who want a longer email history | Very little | $15 |
 
-We read these prices on each company's site on December 22, 2026, and Claritia's on December 29. All of them are for monthly billing.
+We read these prices on each company's site on December 22, 2026, and Claritia's on January 2, 2027. All of them are for monthly billing.
 
 ### 1. Claritia
 
@@ -59,40 +59,63 @@ We read these prices on each company's site on December 22, 2026, and Claritia's
 - **Pricing:** Free for one person; Growth is $59 a month, Pro $199 and Scale $499
 - **What stands out:** you can edit every email yourself, including the ones your app sends
 
-[Claritia](/) is an AI marketing platform that covers email, social media, forms and landing pages, and it has an API your app can send through. It's aimed at the marketer first, which makes it close to the opposite of Resend.
+[Claritia](/) is an AI marketing platform with a visual email editor, and an API your developer can send through. Resend starts from the code and adds tools for marketers. Claritia starts from the marketer: receipts, welcome emails and newsletters are all designed in one library, and the code only holds a template's ID. It also has social scheduling and sign-up forms, which Resend's pricing page doesn't mention.
 
-Suppose you're launching a new feature. You type what it is and who should hear about it, and Claritia plans the emails, a few social posts and a form for people who want early access. Everything appears as a draft on a calendar. You make your changes right there.
+#### How the work is split between you and your developer
 
-For the app's own messages, you design the welcome email or receipt in Claritia and your developer adds [one API call](/platform/email) that uses it. When the wording needs to change later, you change the design and the code stays as it is.
+1. **You design the app's emails.** "Connect your app" drafts a starting set for a software product, seven emails in your brand, and you edit them in the same editor as a newsletter.
+2. **Your developer connects each one.** They add [an API call](/platform/email) that names the template, the recipient and the details that change. Claritia shows the code to copy, along with a prompt for an AI coding tool.
+3. **You change the wording whenever you like.** A new support address or a corrected typo is published from Claritia. The app keeps calling the same template.
+4. **You run the marketing emails alone.** Newsletters, tests, segments and automated series don't need anything from the code.
+5. **Your developer can send events too.** When the app reports that someone started a trial, a workflow you built can begin.
 
-It's less suited to emails that depend on small actions inside your product. Claritia's workflows start from things like a form, a list or an order, so if you want to write to people who created a project but didn't invite anyone, Loops and Customer.io are the better tools.
+![The code that sends a receipt through Claritia, the finished receipt, and a log with three delivered emails](/assets/blog/ui/ui-email-transactional.webp)
+
+#### Key features
+
+- **Editing by click or by request:** you select a heading and type, or ask Tia, the AI agent, to shorten a section. Teammates can pin comments to a part of the email, and older versions can be restored.
+- **Blocks that depend on the person:** a paragraph can show only for a certain plan, tag or company. Your developer doesn't need a second template for yearly customers.
+- **Previews before a send:** you can see the email as Gmail, Apple Mail, Outlook and Yahoo show it, on a phone and in dark mode.
+- **Workflows you can build yourself:** a series can start from a form, a list, a link click, a new sign-up in Clerk, Auth0 or Supabase, or an event from your app. Test shows which path a real contact would take, without sending anything.
+- **Sign-up forms with a follow-up:** a form can be embedded, opened as a popup or shared as a link. New contacts are saved and receive a confirmation email.
+- **Refused when data is missing:** if the app forgets to pass an order total, the API returns an error, and the customer doesn't get a receipt with a gap in it.
+
+![Claritia's email editor with a product announcement, where the headline is being changed without code](/assets/blog/ui/ui-email-write.webp)
+
+#### Who benefits most
+
+- **The marketer at a software company** owns the welcome email and the trial reminders from the first draft to the last correction.
+- **Developers** stop getting requests to change one word, and keep a small API call to maintain.
+- **Product marketers** plan a launch in one place, with the email, posts and early access form on a calendar.
+- **Support** can open the log, see what a user received and resend it within 30 days.
 
 #### Claritia pros and cons
 
-Claritia makes sense if newsletters are only part of what you do. You'd otherwise need a social scheduler and a form builder next to your email tool, and you'd be copying the same announcement between them.
+Claritia makes sense if newsletters are only part of what you do, and you'd otherwise add a social scheduler and a form builder to your email tool.
 
 If your developers build emails as React components and want to keep it that way, stay with Resend. If all you need is email for a software product, Loops costs less.
 
 **Where Claritia shines:**
-- **You don't have to ask for small changes**: Receipts, welcome emails and newsletters share one library, so fixing a typo takes a minute and doesn't involve a release.
-- **It drafts the first version**: You start from a complete email in your brand's colors and tone, which is quicker than starting from an empty template.
-- **Contacts aren't charged for**: Moving from 5,000 to 10,000 subscribers costs nothing unless you send more email.
+- **Small changes don't wait for a release**: The words live outside the code for every kind of email.
+- **The first version is drafted**: You begin with a complete email in your brand's colors and tone.
+- **Contacts aren't charged for**: Going from 5,000 to 10,000 subscribers costs nothing unless you send more.
 
 **What could be improved:**
-- **It costs more than Resend**: For 5,000 subscribers and 40,000 emails a month, Claritia is $104 and Resend is $60.
-- **Few triggers from inside an app**: Product emails based on detailed user activity aren't its strong side.
-- **No TikTok**: The social side covers LinkedIn, Instagram, X and Facebook, which may leave out a network you rely on.
+- **It costs much more than Resend at volume**: An app that sends 20,000 emails a month needs Pro, at $199, because Growth stops at 10,000 app emails. Resend covers the same company for $60.
+- **Workflows can't wait for an app event**: An event can start a series. Inside it, Claritia only waits for an email click or a form submission. For "created a project but didn't invite anyone," Loops and Customer.io are better.
+- **No open tracking on app emails**: The log shows delivery and bounces. Opens and clicks are counted for newsletters and workflows only.
+- **Slower sending through the API**: Growth allows 2 app emails a second and Pro 10.
 
 #### Claritia pricing
 
-The [monthly price](/pricing) depends on email volume, and paying for a year takes 20% off:
+App emails and marketing emails have separate limits on each [plan](/pricing):
 
-- **Free**: $0 for 500 emails a month, with one social account.
-- **Growth**: $59/month. 10,000 emails, 5 social accounts and unlimited teammates.
-- **Pro**: $199/month. 50,000 emails and 15 social accounts, plus follow-ups from your own domain.
-- **Scale**: $499/month. 200,000 emails and 50 social accounts.
+- **Free**: $0 for 100 app emails and 500 marketing emails a month.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 app and 10,000 marketing emails, 5 social accounts and unlimited teammates.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 of each, 15 social accounts, and form follow-ups from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. 250,000 app and 200,000 marketing emails, and 50 social accounts.
 
-Extra emails come in packs of 10,000. A pack is $15 on Growth (up to three a month) and $10 on Pro (up to five).
+Packs of 10,000 more cost $15 on Growth and $10 on Pro. They add marketing emails, so they don't raise the app email limit.
 
 ### 2. Loops
 
@@ -342,7 +365,7 @@ To compare them fairly, take one company with 5,000 subscribers. It sends a week
 | Tool | Monthly bill | What you pay for | Can a marketer edit the app's emails? |
 |---|---|---|---|
 | Resend | $60 | Emails and contacts | Not when they're written in code |
-| [Claritia](/) | $104 | Emails | Yes |
+| [Claritia](/) | $199 | Emails | Yes |
 | Loops | $49 | Contacts | Yes |
 | Brevo | See their slider | Emails | Yes |
 | Customer.io | About $147 | People and emails | Yes |
@@ -350,7 +373,7 @@ To compare them fairly, take one company with 5,000 subscribers. It sends a week
 | Mailjet | More than $29 | Emails | Yes, in its editor |
 | Postmark | $54 | Emails | Only through templates |
 
-Claritia's figure is Growth with three extra packs. Postmark's is the Platform plan with 30,000 extra emails. Customer.io's assumes that all 5,000 people are active in the month.
+Claritia's figure is Pro, because Growth stops at 10,000 app emails. Postmark's is the Platform plan with 30,000 extra emails. Customer.io's assumes that all 5,000 people are active in the month.
 
 It's worth working this out again for twice your current size. Resend, Loops and Customer.io get more expensive as your list grows, while Claritia, Brevo, Mailjet and Postmark get more expensive as you send more.
 

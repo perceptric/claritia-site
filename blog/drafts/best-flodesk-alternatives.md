@@ -58,7 +58,7 @@ The sums change again if two people need to log in, because then you should comp
 | [Squarespace](#7-squarespace-email-campaigns) | Matching a Squarespace website | Not mentioned | $8 |
 | [Mailchimp](#8-mailchimp) | Connecting your CRM and payments | 3 | $13, or a free plan |
 
-We read these prices on each company's website on December 22, 2026, and Claritia's on December 29. They're for the smallest list or sending volume on each paid plan, billed monthly and before any sale.
+We read these prices on each company's website on December 22, 2026, and Claritia's on January 2, 2027. They're for the smallest list or sending volume on each paid plan, billed monthly and before any sale.
 
 ### 1. Claritia
 
@@ -68,38 +68,66 @@ We read these prices on each company's website on December 22, 2026, and Clariti
 - **Pricing:** Free plan; Growth from $59/month with unlimited teammates; free two-week trial
 - **What stands out:** it takes your fonts and colors from your website, then drafts emails, posts and forms in that style
 
-[Claritia](/) is an AI marketing platform that covers email, social media and forms. You give it your website address, and its AI agent, Tia, picks up your colors, fonts and tone of voice. When you ask for an email, the first draft already looks like your brand, and you edit it from there.
+[Claritia](/) is an AI marketing platform that covers email, social media and forms. Flodesk starts with a designer's template that you adapt to your brand. Claritia works in the other direction: it reads your website first, and every email begins in your own colors and type. That suits a software company whose site already looks the way it should. If you choose email software mainly for its finished templates, Flodesk is still the stronger option.
 
-It goes further than Flodesk once there's an occasion to promote. Suppose you make presentation software and the beta of a new template editor opens in September. Claritia can turn that into an announcement email, an Instagram post, a sign-up page for testers and a reminder two days before the date. They all appear on one calendar, and two people can work on them at the same time.
+#### How email design works in Claritia
+
+1. **Enter your website address.** Claritia reads the home page and one more page. It saves the logo, colors, fonts, button and field styles, three photos, and a short guide to your design and images. This doesn't use any AI credits.
+2. **Correct the brand.** Everything it found can be edited, and a later import keeps your edits.
+3. **Ask for the email.** You describe it to Tia, the AI agent, or open one of 112 [email templates](/email-templates).
+4. **Work on the canvas.** Click a heading, picture or button to edit it, move whole sections, or type a request such as "make the screenshot bigger."
+5. **Preview it.** Check desktop, phone and dark versions, and see how Gmail, Apple Mail, Outlook and Yahoo will show it.
 
 ![Claritia drafting a feature email with a screenshot, a heading and a button in a software company's style](/assets/blog/ui/ui-email-write.webp)
 
-What you pay depends on how many people use it and how much you send. For a team of two, Growth at $59 a month is less than Flodesk's $99 plan. For one person who only sends a newsletter, it's $13 more than Flodesk from the first day, and the gap widens as the list grows. A weekly email to 10,000 people costs $104.
+#### Key features
+
+- **Blocks and sections:** there are 16 kinds of block and 29 ready sections, so a new layout doesn't start from an empty page. A countdown, columns and an embedded social post are among them.
+- **Snippets:** save a footer or an author note once and place it in any email.
+- **One look outside email:** forms pick up the same brand and come in 108 styles, with custom CSS for anyone who wants it.
+- **Shared editing:** teammates leave comments on a specific part of the design, and version history can bring back last week's layout.
+- **Design tests:** two to four complete versions can go to a share of the list, and the one with more clicks is sent to the rest. This answers whether the picture-heavy version is the better one.
+- **Blocks for certain readers:** a customer on your team plan and a free user can get the same email with a different section in the middle.
+
+![Colors, font, button and field styles that Claritia read from a company website](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
+
+#### What you'd keep and what you'd rebuild
+
+Your subscribers come over as a CSV file, with repeats and disposable addresses removed on the way in. Import the people who unsubscribed as a separate file marked Unsubscribed, and Claritia blocks those addresses from email.
+
+Flodesk designs, workflows, forms and checkout pages don't transfer to Claritia. Save your pictures at full size and take screenshots of your best emails, then rebuild the one you send most. Selling needs a different answer: a Claritia form can take a one-time payment from Growth up, but it has no upsells, course pages or subscriptions.
+
+#### Who benefits most
+
+- **Founders with a good website** get emails that match it without collecting color codes.
+- **Designers** set the brand once, and colleagues write inside it.
+- **Two-person marketing teams** can both write and design, and pay nothing for the second login.
 
 #### Claritia pros and cons
 
-If you and a colleague split the newsletter, the Instagram account and the website forms, Claritia covers all of it for one price, with no charge for extra logins.
+Claritia makes the most sense when you and a colleague split the newsletter, the Instagram account and the website forms. For a pair, $59 is less than Flodesk's $99 plan.
 
-If you work alone and only want attractive emails, stay with Flodesk or try MailerLite. Claritia isn't a replacement for Flodesk's Everything plan either, because it has no upsells or course pages.
+If you work alone and only want attractive emails, stay with Flodesk or try MailerLite. A single user pays $13 a month more here from the first day, and a weekly email to 10,000 people costs $104.
 
 **Where Claritia shines:**
-- **It learns your look once**: The colors and fonts from your site carry over to emails, forms and posts, so they match without extra work.
-- **[Social posts](/platform/social) are included**: You can schedule to LinkedIn, Instagram, X and Facebook next to the email about the same offer.
-- **Teammates are free**: Every paid plan has unlimited users, so a third or fourth helper doesn't change the bill.
+- **The style carries over to everything**: Emails and forms use the same saved brand, so a sign-up form looks like the email that led to it.
+- **[Social posts](/platform/social) are included**: LinkedIn, Instagram, X and Facebook can be scheduled next to the email about the same feature.
+- **Helpers are free**: A freelance writer or a third marketer can join for a month without changing your plan.
 
 **What could be improved:**
-- **Large lists cost more**: You pay per email sent, and Flodesk's flat rate wins easily for a big list you write to every week.
-- **Free means one login**: The Free plan includes 500 emails a month, enough to try it on a small list and not much else.
-- **No Pinterest or TikTok**: That's a real gap if your customers find you through photos and short videos.
+- **Large lists cost more**: Flodesk's flat rate wins easily when you write to many people each week.
+- **It won't draw pictures for you**: Tia works with the images in your library and doesn't create new ones.
+- **No Pinterest or TikTok**: That's a real gap if customers find you through photos and short videos.
+- **Claritia's badge is on Free**: Removing it takes Growth, and Free also has a single login.
 
 #### Claritia pricing
 
-Every [plan](/pricing) allows unlimited contacts, and the number of emails decides which one you need:
+Subscribers are unlimited on every [plan](/pricing). Emails and social accounts are what separate them:
 
-- **Free**: $0, with 500 emails and 1 social account.
-- **Growth**: $59/month, or $47 billed yearly, with 10,000 emails and 5 social accounts.
-- **Pro**: $199/month, or $159 billed yearly, with 50,000 emails and 15 social accounts.
-- **Scale**: $499/month, or $399 billed yearly, with 200,000 emails and 50 social accounts.
+- **Free**: $0, with 500 emails, 1 social account and 100 AI credits.
+- **Growth**: $59/month, or $47 billed yearly, with 10,000 emails, 5 social accounts and 2,000 credits.
+- **Pro**: $199/month, or $159 billed yearly, with 50,000 emails, 15 social accounts and 7,500 credits.
+- **Scale**: $499/month, or $399 billed yearly, with 200,000 emails, 50 social accounts and 20,000 credits.
 
 ### 2. MailerLite
 

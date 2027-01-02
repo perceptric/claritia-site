@@ -47,7 +47,7 @@ These tools cost more than sending alone. For most small teams that's still chea
 
 | Tool | Best for | What you'd still build | Price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | A marketer who writes and a developer who connects | Little, unless you need app events | $59, or a free plan |
+| [Claritia](#1-claritia) | A marketer who writes and a developer who connects | The events that start a series | $59, or a free plan |
 | [Resend](#2-resend) | Teams of developers | Sign-up forms | $20 for app email, $40 for marketing |
 | [Loops](#3-loops) | Small software companies | Landing pages and texts | $49, or a free plan |
 | [Customer.io](#4-customer-io) | Apps that also need push and texts | The events it reacts to | Pay as you go |
@@ -55,50 +55,73 @@ These tools cost more than sending alone. For most small teams that's still chea
 | [Mailjet](#6-mailjet) | One email in several languages | Little on Premium | $9, or a free plan |
 | [Amazon SES](#7-amazon-ses) | Engineers with time and a tight budget | Almost everything except sending | $0.16 per 1,000 emails |
 
-Prices and limits are from the companies' own pages, read on December 22, 2026, and on December 29 for Claritia.
+Prices and limits are from the companies' own pages, read on December 22, 2026, and on January 2, 2027 for Claritia.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 - **Best for:** teams where one person writes the emails and another writes the code
-- **Pricing:** Free for 500 emails; Growth $59/month for 10,000; Pro $199/month for 50,000
-- **What stands out:** the API sends a design by name, so wording changes never touch your code
+- **Pricing:** Free for testing; Growth $59/month with 10,000 app and 10,000 marketing emails; Pro $199/month with 50,000 of each
+- **What stands out:** your code sends data and events, and a marketer controls every word and delay
 
-[Claritia](/platform/email) is an AI marketing platform with an API for transactional email. The API is deliberately small. A marketer designs an email and gives it a name, such as "order-receipt." You call `POST /api/v1/emails/send` with that name, an address and the details to fill in, and Claritia sends it.
+[Claritia](/platform/email) is an AI marketing platform with a REST API. The API does two things for your app: it sends a transactional email, and it reports an event that can start an automated series. Lists, unsubscribes, templates, timing and reports are handled in Claritia by whoever writes the emails. Newsletters are written and scheduled in the app, so this isn't an API for running whole campaigns from code.
 
-After that, the two of you can work separately. If the wording or the logo changes next month, the marketer edits the design and your code stays the same.
+#### How the API works
 
-Marketing email is handled inside the app. Your colleague describes a campaign, and Claritia drafts the newsletter, the social posts and a sign-up form. Series can start when someone fills in a form or joins a list, or from a [Shopify](/integrations/shopify) order or a [Stripe](/integrations/stripe) payment. Webhooks and an MCP server are available on every plan.
+1. **Send one email.** Your code posts to `/api/v1/emails/send` with a template's ID and a data object, or with HTML of your own. For several at a time, `/send-batch` takes up to 100.
+2. **Claritia checks the data.** If the template expects a value that isn't there, the request is refused before anything is sent. That answers the second test at the end of this guide.
+3. **Report what happened in your app.** You send an event, such as "trial started," with the person's address and a few properties.
+4. **A workflow begins.** Any live workflow with that event as its trigger starts for the person. Up to ten "only if" conditions decide who gets in, and a block in an email can be shown or hidden by a detail from the event.
+5. **Get the results back.** Signed webhooks tell your app that a message was sent, delivered, bounced, complained about, suppressed, failed or answered.
 
-The API doesn't cover everything. Campaigns are planned in Claritia, so you can't run a whole one from code. It also isn't built around custom events from your product, such as "project created."
+![An onboarding workflow in Claritia that waits two days between emails, started by a new customer in Stripe](/assets/blog/ui/ui-email-workflow.webp)
 
-**What you'd still build:** very little for receipts, newsletters and sign-up emails. If your series need to react to events in your app, ask about it before you plan the work, or choose Loops or Customer.io.
+#### Key features
+
+- **Triggers you don't have to code:** a series can also begin with a submitted form, a [Shopify](/integrations/shopify) order, a [Stripe](/integrations/stripe) payment, or a new account in Clerk, Auth0 or Supabase Auth. For those, you connect the app and write no event.
+- **Series with real logic:** up to 50 steps, with delays of up to 365 days, if/else branches with ten conditions, webhooks to your own systems, and messages to Slack. A person already inside stays on the version they started, so an edit doesn't disturb them.
+- **Safe retries:** a repeated request with the same idempotency key isn't sent twice, which matters when a payment webhook fires again.
+- **Two limits that don't mix:** transactional email has its own monthly count. A newsletter to the full list leaves the sign-in codes alone.
+- **Consent per person:** each contact has a recorded basis for being emailed, marketing emails carry one-click unsubscribe, and someone can be subscribed to one topic and not another. Frequency is capped at three marketing emails in seven days unless you change it.
+- **Help with the integration:** "Connect your app" drafts the emails a software product needs and gives you the code, or a prompt for Cursor, Claude Code or Codex. Those tools can also connect to Claritia directly to write and test emails.
+
+![A POST request with a customer's name and invoice number, and the receipt that Claritia built from it](/assets/blog/ui/ui-email-transactional.webp)
+
+**What you'd still build:** very little for receipts, newsletters and sign-up emails. For product onboarding, you add the events that start each series. Steps that depend on later activity in your app would have to live in your own code.
+
+#### Who benefits most
+
+- **Developers on a small team** write one integration and don't get asked to change headlines after that.
+- **Marketers** build and edit the onboarding series themselves, and can test the path for a real contact before publishing.
+- **Founders using Stripe and Supabase or Clerk** can have a welcome series and a payment follow-up running with almost no code.
+- **Product teams with a shared brand** get app emails and newsletters from the same templates.
 
 #### Claritia pros and cons
 
-Claritia suits a company where marketing keeps asking the developers for small changes. The developer does the connection once, and marketing gets a complete tool for campaigns, social posts and forms.
+Claritia suits a company where marketing keeps asking the developers for small changes, and where forms and social posts are on the same people's list.
 
 If the same person writes the code and the emails, there's less to gain. Resend or Loops would be a better fit at a lower price.
 
 **Where Claritia shines:**
-- **New wording without a release**: Designs are edited in Claritia, and your API call doesn't need to change.
-- **App emails match your marketing**: Receipts use the same colors, fonts and logo as the newsletter, because they're made in the same editor.
-- **More than email**: Forms, landing pages and social posts are included, so you'd have fewer tools to connect.
+- **New wording without a release**: Templates, delays and conditions are changed in Claritia, and your requests stay as they are.
+- **Events and emails in one API**: The app can send a receipt and start a series without a second service.
+- **More than email**: Forms, social posts and campaign planning are included, so there are fewer tools to connect.
 
 **What could be improved:**
-- **You can't run campaigns from code**: Teams that want to automate everything through an API will find this limiting.
-- **No focus on app events**: Product-led email with lots of behavior-based steps is better handled elsewhere.
-- **It has the highest bill in our example**: At 50,000 emails a month, it's $199. Several tools here cost less than half of that.
+- **You can't run campaigns from code**: Newsletters, posts and segments are made in the app.
+- **A series can't wait for a second event**: The wait step listens for an email click or a form, and nothing else. Your code can only stop a person's series. Loops can check whether someone finished setting up.
+- **Low sending speed**: Transactional requests are limited to 2 a second on Growth, 10 on Pro and 30 on Scale. Loops allows 1,000. A new workspace also starts at 1,000 transactional emails a day, and the limit doubles weekly until it ends after six weeks.
+- **The highest bill in our example**: At 50,000 emails a month it's $199, and there's no click tracking on the transactional part.
 
 #### Claritia pricing
 
-[Each plan](/pricing) includes API access, and contacts are unlimited:
+API access, webhooks and workflows are part of [each plan](/pricing), and contacts are unlimited:
 
-- **Free**: $0/month. 500 emails and one user.
-- **Growth**: $59/month. 10,000 emails and unlimited teammates.
-- **Pro**: $199/month. 50,000 emails. With five extra packs, you get 100,000 for $249.
-- **Scale**: $499/month. 200,000 emails, plus two-way Salesforce sync.
+- **Free**: $0/month. 100 transactional and 500 marketing emails, one user, 1 transactional email a second.
+- **Growth**: $59/month. 10,000 of each and unlimited teammates.
+- **Pro**: $199/month. 50,000 of each, with up to five packs of 10,000 more marketing emails at $10.
+- **Scale**: $499/month. 250,000 transactional and 200,000 marketing emails, plus two-way Salesforce sync.
 
 ### 2. Resend
 
@@ -153,7 +176,7 @@ You choose one plan for each type of email, billed monthly. The [prices](https:/
 
 It works with events. Your code sends something like "trial started," and Loops begins a series. It can wait three days, check whether the person has created anything yet, and choose the next email based on that. When your app reports "plan upgraded," the series ends, so a new customer isn't asked to upgrade the next morning.
 
-You connect the events once, and a colleague can write and rearrange the emails from there. That split is similar to Claritia's, with much better support for what happens inside the product and nothing for social media or forms.
+You connect the events once, and a colleague can write and rearrange the emails from there. That split is similar to Claritia's. Loops can check later activity inside a series, which Claritia can't, and it has nothing for social media or forms.
 
 The price depends on subscribed contacts. For 4,000 paying customers, $49 a month with unlimited emails is cheap. For 40,000 free users it's a different matter, because each of them counts, and Loops doesn't publish prices for lists that size.
 
@@ -366,7 +389,7 @@ Here's the same app priced on all seven. It helps engineering teams plan who's o
 | Resend | $20 app, $40 marketing | $60 | Developers, or anyone if it's in the editor |
 | SendGrid | $19.95 app, $60 marketing | $79.95 | Anyone, in two products |
 | Customer.io | $27.50 emails, $75 active people, $30 storage | $132.50 | Anyone, with some practice |
-| [Claritia](/pricing) | Pro, with 50,000 emails | $199 | Anyone |
+| [Claritia](/pricing) | Pro, with 50,000 app and 50,000 marketing emails | $199 | Anyone |
 | Mailjet | Premium, at a bigger size | See their slider | Anyone |
 
 Loops is the best match for this app. It does everything on the list for $49, which is $150 a month less than Claritia. Claritia would only make sense if the same team also needed social posts and forms, and even then $150 buys quite a lot of other software.

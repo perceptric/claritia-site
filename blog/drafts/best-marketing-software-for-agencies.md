@@ -42,7 +42,7 @@ The totals are for an agency of four people with five clients. Each client has f
 | [Ziflow](#8-ziflow) | Approving designs and videos | $199, billed yearly | $0 |
 | [DashThis](#9-dashthis) | Monthly reports | See its page | $0, up to 10 dashboards |
 
-We read the prices on December 22, 2026, on each company's own page, and Claritia's on December 29.
+We read the prices on December 22, 2026, on each company's own page, and Claritia's on January 2, 2027.
 
 The last column is the one to use in your proposals. If a tool costs more for each client, add that amount to the client's fee, because it goes away when they leave. If it's zero, it's part of your general costs, and it gets cheaper per client as you grow.
 
@@ -52,15 +52,38 @@ The last column is the one to use in your proposals. If a tool costs more for ea
 
 - **Best for:** small agencies that send the same news by email and social media for each client
 - **Pricing:** $59 a month per client on Growth, $199 on Pro; less if you pay yearly
-- **What stands out:** a client's emails, posts and sign-up form are drafted together
+- **What stands out:** each client has a separate workspace with its own brand, contacts and AI notes
 
-[Claritia](/solutions/agencies) is an AI marketing platform that plans a client's campaign and drafts the emails, posts and form in it. Imagine a client that sells HR software is running a webinar on its new time-off tracker. You'd normally write an email, shorten it for X, make it more formal for LinkedIn, and then build a sign-up page. Claritia drafts all of that from one request, using the tone it learned from the client's website.
+[Claritia](/solutions/agencies) is an AI marketing platform that covers three services an agency often sells together: email campaigns, social posts and lead forms. Each client gets a workspace of its own. The AI agent, Tia, learns that client's brand from their website and drafts their campaigns. Your team edits, the client can log in to approve, and Claritia sends and publishes.
 
-You edit the drafts, and the client can log in and look at them. There's no charge for client logins. After that, workflows can take care of follow-up emails when a person fills in the form.
+![A client launch in Claritia with a goal of 250 sign-ups, a list of drafts and the chat with Tia](/assets/blog/ui/ui-app-campaign.webp)
 
-Every client needs a separate workspace with its own plan. That's simple to invoice, but ten clients cost ten times as much, and the pricing page doesn't list an agency discount. If you're bringing several clients, write to hello@tryclaritia.com and ask.
+#### How a client account works in Claritia
 
-Clients who log in will see Claritia's name, because there's no white-label version. For some agencies that doesn't matter, and for others it settles the question.
+1. **Open a workspace and import the brand.** Enter the client's address. Claritia saves their logo, colors, fonts, button style, photos and a voice summary, without using AI credits.
+2. **Confirm the facts with the client.** The import suggests their offer, audience, proof and competitors with a quote for each. Going through that page is a useful part of the first call.
+3. **Bring in the list.** Upload a CSV, or move contacts, tags and status from Mailchimp, Kit or beehiiv. People who unsubscribed there stay blocked.
+4. **Plan the month.** For an HR software client, "webinar on the new time-off tracker, March 18" becomes an invitation, a reminder, posts and a sign-up form with dates and tasks.
+5. **Get it approved.** Name the client's contact as the approver of a piece. It can't be scheduled before they've accepted it, and a later change asks them again.
+6. **Report the result.** The campaign shows sign-ups by source and piece. Email results export as a CSV file.
+
+#### Key features
+
+- **Separate brand books:** tone, words to avoid, rules and up to 60 notes are kept per workspace. One client's phrases don't end up in another client's email.
+- **Comments on the work:** notes can be pinned to a part of an email, next to its version history. Feedback stays on the current draft.
+- **Tasks inside the campaign:** assign a writer, a due date and a status such as In review or Blocked. Freelancers can have a login on a paid plan at no extra cost.
+- **Sending set up per domain:** a wizard finds the client's DNS host and lists the records to add. New domains are warmed up automatically, and sending pauses at 4% hard bounces or 0.2% complaints.
+- **Forms that feed the client's CRM:** answers can go to HubSpot, Pipedrive, GoHighLevel, Zoho CRM, Slack or Google Sheets. CRM connections start on Growth.
+- **Social approvals and reports:** Approve posts shows drafts one by one. Analytics compare 7, 30 or 90 days with the period before, and include sign-ups from social.
+
+![Claritia's social analytics with reach, engagements, sign-ups from social and the top three posts of the last 30 days](/assets/blog/ui/ui-social-analytics.webp)
+
+#### Who benefits most
+
+- **Account managers** can see what's drafted, what's with the client and what's scheduled for one client at a time.
+- **Copywriters** begin with drafts in the client's tone and spend their hours on the message.
+- **Agency owners** can add $59 to a proposal for each client and know that extra people won't change it.
+- **The client's marketing lead** comments and approves where the work is, without a chain of attachments.
 
 #### Claritia pros and cons
 
@@ -69,13 +92,14 @@ It makes the most sense when clients pay you for both email and social media. On
 If you only sell social media, SocialPilot costs $80 for all five clients. If you sell websites, sales pipelines and text messages, HighLevel is much closer to what you need.
 
 **Where Claritia shines:**
-- **Less rewriting**: The email and the posts come from the same idea, so your team spends its time editing instead of starting over for each channel.
+- **Less rewriting**: The email and the posts come from the same brief, so your team spends its time editing.
 - **Clients stay separate**: Each has its own brand notes, contact list and calendar, which makes it hard to mix them up.
 - **No charge per person**: Freelancers and clients can log in without adding to the bill on a paid plan.
 
 **What could be improved:**
-- **The cost rises with every client**: Sendible and HighLevel both have plans where the next client is free.
-- **No white label**: Your clients will know which tool you use.
+- **The cost rises with every client**: Ten clients cost ten times as much, and the pricing page doesn't list an agency discount. Sendible and HighLevel both have plans where the next client is free.
+- **Only two roles**: People are owners or members. There's no view-only or client role, so a client who logs in is a full member of their workspace.
+- **No white label or scheduled client reports**: Clients will see which tool you use, and social reports can't be exported. SocialPilot puts your logo on its reports, and DashThis sends them on a schedule.
 - **Social media is limited to four networks**: It posts to LinkedIn, Instagram, X and Facebook, so a TikTok client needs something else.
 
 #### Claritia pricing
@@ -83,7 +107,10 @@ If you only sell social media, SocialPilot costs $80 for all five clients. If yo
 These are the [prices](/pricing) for one client:
 
 - **Growth**: $59/month, or $47 billed yearly. 10,000 emails, 5 social accounts and 2,500 form submissions.
-- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, 15 social accounts and 10,000 form submissions.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 emails, 15 social accounts and 10,000 form submissions. Adds the client's own tracking domain and a deliverability report.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 emails, 50 social accounts, unlimited submissions and the two-way Salesforce sync.
+
+The Free plan is for one person, so it's only useful for a first look.
 
 ### 2. ClickUp
 

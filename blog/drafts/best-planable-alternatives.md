@@ -44,44 +44,71 @@ These totals are for an agency of three people whose clients have four social ac
 | [Social Champ](#6-social-champ) | From a link in an email | $36 | $59 | $149 |
 | [ContentStudio](#7-contentstudio) | On the top plan only | $139 | $139 | $139 |
 
-Compare the columns from left to right as well as from top to bottom. If you plan to grow, a price that stays the same from three clients to five is worth more than a low starting price. We checked everything between December 22 and December 29, 2026.
+Compare the columns from left to right as well as from top to bottom. If you plan to grow, a price that stays the same from three clients to five is worth more than a low starting price. We checked everything between December 22 and December 29, 2026, and Claritia on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** agencies whose clients also want a newsletter
-- **Pricing:** Growth $59/month for each client; Pro $199/month for clients with more email
-- **What stands out:** clients approve posts, emails and forms in the same place
+- **Best for:** agencies that run social media and email for the same client
+- **Pricing:** one plan per client, from $59/month; people are unlimited on paid plans
+- **What stands out:** a client approves the newsletter and the form in the same list as the posts
 
-[Claritia](/solutions/agencies) is an AI marketing platform for social posts, email and forms. Each client has a workspace with their own colors and tone of voice. You enter a goal, such as filling an HR platform's webinar on onboarding new hires, and it drafts the posts, a couple of emails and a sign-up form for you to edit.
+[Claritia](/solutions/agencies) is an AI marketing platform for social posts, email and forms. Each client gets a workspace with their own brand, contacts and campaigns. The approval is simpler than Planable's: a yes, or a change and another look. It can't show suggested edits in a caption, and clients have to sign in. What it adds is everything around the posts, so a client who pays you for a webinar campaign can check all of it in one place.
 
-Approval works by signing in. You and the client look over the drafts together. It's a simple yes or no for each piece. Clients who like to go through several rounds of comments will be better served by Planable.
+![A nine-piece campaign in Claritia laid out by day, with a form, emails and posts for LinkedIn, Instagram, Facebook and X](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-One advantage is what you can report at the end of the month. Because the form is part of the campaign, you can tell the client how many people signed up and which of them came from the email. That's easier for most business owners to understand than reach or impressions.
+#### How client approval works in Claritia
+
+1. **Set up the client's workspace.** Enter their website and Claritia saves the logo, colors, fonts, three photos and a summary of their voice. You can correct all of it, and add words they never use.
+2. **Write the brief.** One sentence is enough to start, such as "Fill an HR platform's webinar on onboarding new hires." Tia, the AI agent, turns it into a goal, dates, pieces and drafts.
+3. **Edit before the client looks.** Your team works through the drafts first. Tasks show who's doing what, and comments keep the discussion with the work.
+4. **Make the client the approver.** They join the workspace with a login of their own. You name them on each piece that needs their yes, and it can't be scheduled before they give it.
+5. **Deal with late changes.** An edit after approval sends the question back to the client, so they don't find new wording in a published post.
+
+#### Key features
+
+- **A named approver for every kind of piece:** it works for posts, emails and forms. The client decides on the landing date, the offer and the reminder email together.
+- **Comments pinned to an email:** a client can click the headline or the button in a newsletter and leave a note there. Earlier versions are kept and can be restored.
+- **Previews that match real inboxes:** an email can be viewed as Gmail, Apple Mail, Yahoo and two kinds of Outlook would show it, on desktop, on a phone and in dark mode. That answers a lot of client questions before they're asked.
+- **Saved views:** the client can have a calendar, while your team keeps a board or a table of the same campaign.
+- **Campaign templates:** once a monthly webinar plan works, save it and start the next one with a new date.
+- **Results a client understands:** the Results tab counts sign-ups by source and piece. "The second email brought 41 registrations" is easier to discuss than impressions.
+
+![An email draft in Claritia with the client's brand on it and the heading selected, next to the request it was written from](/assets/blog/ui/ui-email-write.webp)
+
+#### Who benefits most
+
+- **Account managers** stop collecting approval for the posts in one tool and for the newsletter in an email thread.
+- **Copywriters** start from a full set of drafts in the client's tone, and spend their time on the parts that need judgment.
+- **Clients with several decision makers** can add the founder and the product marketer without a fee for each seat.
 
 #### Claritia pros and cons
 
-Claritia makes sense when a client pays you for both social media and email, because it can take the place of Planable and the email tool.
+Use Claritia for the clients who buy email as well as social posts. For them it can replace Planable and the email tool, and the approval covers both.
 
-If you only do social posts, it's too expensive. SocialPilot looks after five clients for $80, and Claritia would cost $295.
+For social-only clients it costs too much. SocialPilot looks after five clients for $80 a month, while five Claritia plans come to $295. If the feedback on wording is what your clients value, Planable is still the best tool for it, and Later, Pallyy and Social Champ are better for clients who won't create a login.
 
 **Where Claritia shines:**
-- **Emails get approved too**: Clients can check the newsletter where they check the posts, so you don't need a second approval process for it.
-- **Unlimited people for each client**: You can invite the founder, the product marketer and anyone else who needs to have a say.
-- **It speeds up the first draft**: You start with a full set of posts to edit, which leaves more time for the client's feedback.
+- **The whole campaign is approved together**: A client sees the post, the invitation and the form side by side, so a wrong date is found once and fixed everywhere.
+- **Approval is tied to the final version**: Changing a piece resets it, which protects both sides if there's a question later.
+- **The inbox and reports aren't add-ons**: Planable charges $9 and $14 a month for those in each workspace.
 
 **What could be improved:**
-- **You pay for every client**: This is the same problem you have with Planable, at nearly the same price as Basic with both extras.
-- **No suggested edits**: It doesn't match Planable for detailed feedback on wording.
-- **Four networks, and no private messages**: It covers LinkedIn, Instagram, X and Facebook, and the inbox only collects comments.
+- **You still pay per client**: Growth costs $3 less than Planable Basic with both extras, so switching for the price alone isn't worth it.
+- **No guest access**: There are two roles, owner and member. A client who joins sees the whole workspace, drafts included.
+- **No suggested edits on posts**: A client has to describe the change or make it themselves.
+- **Four networks and comments only**: TikTok, YouTube and Pinterest aren't covered, and private messages don't reach the inbox.
 
 #### Claritia pricing
 
-You need [one plan for each client](/pricing). These two would suit most:
+You'd pick [a plan for each client](/pricing):
 
-- **Growth**: $59/month, or $47 with yearly billing. Includes 5 social accounts and 10,000 emails a month.
-- **Pro**: $199/month, or $159 with yearly billing. Includes 15 social accounts and 50,000 emails a month.
+- **Growth**: $59/month, or $47 with yearly billing. 5 social accounts and 10,000 emails a month, enough for most small clients.
+- **Pro**: $199/month, or $159 with yearly billing. 15 social accounts and 50,000 emails, for a client with a long list.
+- **Scale**: $499/month, or $399 with yearly billing. 50 social accounts and 200,000 emails.
+
+The Free plan is for one person, so it can't be used to test approvals. The 14-day trial can, since it has no limit on people.
 
 ### 2. SocialPilot
 

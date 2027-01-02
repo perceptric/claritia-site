@@ -48,49 +48,73 @@ The last column shows a full year for three people with eight social accounts be
 | [SocialPilot](#8-socialpilot) | A growing number of accounts | Yes | $960 |
 | [Planable](#9-planable) | Approving posts as a team | $7.50 a month extra | $588 |
 
-All prices come from the companies' own pricing pages, checked on December 22, 2026 (December 29 for Claritia).
+All prices come from the companies' own pricing pages, checked on December 22, 2026 (January 2, 2027 for Claritia).
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that do the emails and sign-up forms as well as the social posts
-- **Pricing:** Free plan; paid plans at $59, $199 and $499/month, with 20% off if you pay yearly
-- **What stands out:** one goal turns into posts, emails and a form on the same calendar
+- **Best for:** teams of two to five who used Hootsuite's calendar and approvals, and who send emails as well
+- **Pricing:** Free plan; $59, $199 and $499/month for the whole team, with 20% off for a year
+- **What stands out:** approvals and unlimited logins on the $59 plan
 
-[Claritia](/) is an AI marketing platform that plans and drafts campaigns across several channels. Hootsuite goes much deeper into social media. Claritia does less there, and covers more of the work around it.
+[Claritia](/) is an AI marketing platform that plans and drafts campaigns across social media, email and forms. It replaces the part of Hootsuite where a team plans, checks and publishes posts. It doesn't replace the monitoring, competitor tracking, message routing or private messages. It publishes to LinkedIn, Instagram, X and Facebook. What you get in return is the work that usually happens outside a social tool: the invitation email, the registration form and the follow-up.
 
-Say you're planning an online demo day. In Hootsuite, you'd schedule the posts, then someone would write an invitation in your email tool, and someone else would build a registration form in a third place. In Claritia, you describe the demo day once, and the AI agent drafts the posts, the emails and the form together. You edit what doesn't sound right.
+![A campaign for a report launch in Claritia, with an email, a LinkedIn post and an X post waiting to be approved and Tia's plan beside them](/assets/blog/ui/ui-app-campaign.webp)
 
-You don't pay for people on the paid plans, so the colleague who helps on Sundays can simply have a login. The number of social accounts is what counts here. Growth includes five and Pro includes 15, so a team with eight accounts needs Pro.
+#### How planning with a team works in Claritia
 
-If you use Hootsuite mostly to monitor your brand or answer private messages, you'd miss both. Claritia's inbox collects comments only, and it has no brand monitoring. Zoho Social and Vista Social are better choices for that.
+1. **Describe the campaign.** You write one sentence, such as "Fill 60 places for our API demo day on May 14." Tia, the AI agent, writes the goal, dates, brief, tasks and list of pieces.
+2. **Get the drafts.** Write all produces the emails and the form, plus the posts once a social account is connected. Each piece has a status: Idea, Draft, Ready, Scheduled, Live, Done or Failed.
+3. **Share out the work.** Tasks have an assignee, dates, priority, subtasks and comments. A task can be marked Blocked and show what it's blocked by.
+4. **Name an approver where you need one.** Each piece can have one. Scheduling is locked for that piece until the approver agrees, and a later change asks them again.
+5. **Schedule in bulk.** The calendar shows every dated piece. If you drag a scheduled social post to another day, its publishing time changes too.
+
+#### Key features
+
+- **Approvals without the top plan:** Hootsuite keeps them on Advanced, at $399 per person. In Claritia, any member can go through social drafts one by one, and campaigns add the named approver.
+- **A composer for several accounts:** you write one text, then a version for each network. The counter uses the strictest limit, and problems such as a missing Instagram picture appear before you can schedule.
+- **Views each person can save:** the team can look at the same campaign as a table, a board, a timeline or a calendar. Social posts can also be filtered by account, status, campaign and author.
+- **Reusable campaigns:** save a finished one as a template, give it a new start date, and the quarterly demo day doesn't have to be planned from nothing.
+- **An inbox for comments:** it has a Needs reply list and a Done list, and Tia can suggest wording. Assigning a comment to a colleague isn't possible.
+- **Social reports:** reach, engagements, engagement rate, top posts and a table of accounts, for 7, 30 or 90 days against the period before. Follower growth and report exports aren't included.
+
+![Tasks for a spring release shared between Tia and three colleagues, with due dates and a status for each](/assets/blog/ui/ui-campaigns-team.webp)
+
+#### Who benefits most
+
+- **Former Essentials users** get room for colleagues. Hootsuite's entry plan has five accounts for one person, and Growth has five for everyone.
+- **Former Standard users** who mostly used the calendar keep a shared one and stop paying $99 for each login. Those who lived in the inbox should read the limits below.
+- **Former Advanced users** keep a required approval. They lose approval chains, because a piece has one approver.
+- **The colleague who sends the newsletter** works from the same dates and wording as the person who writes the posts.
 
 #### Claritia pros and cons
 
-Claritia is a good fit if social media is only part of your job and you're also paying for an email tool and a form builder. Replacing all three makes the price much easier to justify than comparing it with a scheduler alone.
+Claritia makes sense when Hootsuite was only one of three bills. Growth or Pro can also take over the email tool and the form builder, and that's where the price becomes reasonable.
 
-If you only need social media, it's one of the more expensive options here for eight accounts. Zoho Social costs about a quarter as much and includes private messages.
+For social media alone with eight accounts, it's among the dearest options here. Zoho Social costs about a quarter as much and includes private messages. Vista Social is the one to choose if you'd miss the monitoring.
 
 **Where Claritia shines:**
-- **Campaigns stay consistent**: The email, the form and the posts come from the same plan, so a changed date doesn't have to be hunted down in three tools.
-- **Unlimited teammates on paid plans**: On Hootsuite Standard, a fourth person adds $1,188 a year. Here they add nothing.
+- **Logins are free on paid plans**: On Hootsuite Standard, a fourth person adds $1,188 a year. In Claritia the bill only changes with the number of accounts or emails.
+- **One plan behind every channel**: The posts, the emails and the form come from the same brief, so the date and the offer match.
+- **Sign-ups per piece**: The Results tab shows how many form submissions came from each post and email, as long as they carry the campaign's link tag.
 
 **What could be improved:**
-- **No private messages or monitoring**: Teams that use social media for customer support will need something else.
-- **Limited networks**: It posts to LinkedIn, Instagram, X and Facebook, and not to TikTok, YouTube, Pinterest or Threads.
-- **A big step from five accounts to six**: Growth is $59 a month and stops at five accounts. The next plan is $199.
+- **No monitoring or private messages**: Mentions, direct messages and reviews all need another tool.
+- **No bulk upload from a file**: If you load a month of posts from a spreadsheet today, SocialPilot is a closer match.
+- **Four networks**: There's no TikTok, YouTube, Pinterest or Threads, and the post editor doesn't take video.
+- **A big step from five accounts to six**: Growth stops at five for $59, and the next plan is $199.
 
 #### Claritia pricing
 
-Every plan includes email, social posts and forms. The limits are what change:
+All four plans include campaigns, email, social posts and forms:
 
-- **Free**: $0 for one person, with 1 social account and 500 emails a month.
-- **Growth**: $59/month, or $47 with yearly billing, for 5 social accounts and 10,000 emails.
-- **Pro**: $199/month, or $159 with yearly billing, for 15 social accounts and 50,000 emails.
-- **Scale**: $499/month, or $399 with yearly billing, for 50 social accounts and 200,000 emails.
+- **Free**: $0 for one person. 1 social account and 500 emails a month.
+- **Growth**: $59/month, or $47 on yearly billing. 5 social accounts and 10,000 emails.
+- **Pro**: $199/month, or $159 on yearly billing. 15 social accounts and 50,000 emails.
+- **Scale**: $499/month, or $399 on yearly billing. 50 social accounts and 200,000 emails.
 
-Eight accounts on Pro come to $1,908 a year. With five accounts, the same team would pay $564 on Growth.
+Eight accounts need Pro, which comes to $1,908 for a year. If the same three people could manage with five accounts, they'd pay $564 on Growth.
 
 ### 2. Buffer
 

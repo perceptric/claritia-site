@@ -40,7 +40,7 @@ The table shows the cheapest plan of each tool with at least 10 automations, so 
 | [Flodesk](#7-flodesk) | Design, and lists that are growing fast | Unlimited | $46 | $46 | $46 |
 | [Brevo](#8-brevo) | Long lists that you rarely email | You pay by these | From $18 | From $18 | Not shown |
 
-GetResponse Marketer costs $59, $69 and $114 at those sizes. Claritia's column assumes four emails a month to each person. Moosend's and Omnisend's middle prices are for 3,000 contacts, and ActiveCampaign's are billed yearly. All of these come from the companies' websites on December 22, 2026, except Claritia's, which are from December 29.
+GetResponse Marketer costs $59, $69 and $114 at those sizes. Claritia's column assumes four emails a month to each person. Moosend's and Omnisend's middle prices are for 3,000 contacts, and ActiveCampaign's are billed yearly. All of these come from the companies' websites on December 22, 2026, except Claritia's, which are from January 2, 2027.
 
 Every tool is cheaper than Marketer at 2,500 contacts. At 10,000 that's no longer true, because Marketer's price rises slowly, and Omnisend and ActiveCampaign both cost more.
 
@@ -49,40 +49,68 @@ Every tool is cheaper than Marketer at 2,500 contacts. At 10,000 that's no longe
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 - **Best for:** small teams whose next automation is one part of a larger campaign
-- **Pricing:** Free plan; Growth from $59/month with no set number of workflows; 14-day free trial of Pro
-- **What stands out:** you describe the follow-up and get the workflow back with its emails written
+- **Pricing:** Free plan; Growth from $59/month with up to 100 workflows; 14-day free trial of Pro
+- **What stands out:** the second automation is often already written, in a library of 28 complete series
 
-[Claritia](/platform/email) is an AI marketing platform for email, social posts, and forms with landing pages. Say you sell help desk software and have 80 places left in a June webinar about your new chat feature. A follow-up email alone probably won't fill them. You'd also want an announcement, a few posts and a sign-up form that isn't from last year. In Claritia you can ask for all of that in one sentence, and it drafts the pieces and puts dates on them.
+[Claritia](/platform/email) is an AI marketing platform for email, workflows, social posts and forms. GetResponse Starter allows one automation of your own, and Claritia allows 100 workflows, on the Free plan as well. Its limit is on emails: Growth includes 10,000 a month, and automated ones count. It has no webinars, courses or web push, so it can't stand in for GetResponse's Creator plan.
 
-Workflows can begin when someone fills in a form, joins a list, clicks a link or pays through Stripe, and there are extra ones for Shopify stores. They can wait, branch and send different emails to different people. No plan limits how many you build.
+#### How to build a second automation in Claritia
 
-The limit is on emails. GetResponse lets you send as many as you like on every plan, while Claritia's Growth plan includes 10,000 a month, and automated emails count toward it. For 2,500 contacts that's four each.
+1. **Start from a series that exists.** The [workflow library](/workflow-templates) has 28. For help desk software, the useful ones include "Trial to paid" (four emails, 11 days), "Webinar sign-up to meeting" (five, 12 days) and "Failed payment recovery" (three, 7 days).
+2. **Connect the trigger.** Form submissions, list additions and link clicks work straight away. Stripe, Shopify and signup tools such as Clerk need their app connected. A few ready workflows wait for an event that a developer sends from your product.
+3. **Change the emails.** Each opens in the same editor as your newsletters. Tia, the AI agent, can rewrite one in your company's voice.
+4. **Set the waits.** A delay can last up to 365 days, or hold an email for chosen weekdays at a set time, so a reminder doesn't arrive on a Sunday night.
+5. **Test, then publish.** The test walks a real contact through the steps without emailing them. Publishing checks for blank subjects, broken placeholders and unsafe links.
 
-It also has no webinars or courses, so it can't stand in for GetResponse's Creator plan.
+![A four-step onboarding series in Claritia that begins when Stripe reports a new customer](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Key features
+
+- **Series that know when to stop:** "Trial to paid" ends as soon as Stripe records a payment, so a new customer isn't asked to buy twice.
+- **Branches on behavior:** a step can wait up to 90 days for a click or a form, then send one email to people who acted and another to those who didn't.
+- **Entry filters:** up to 10 "Only if" conditions sit in front of each workflow. You can keep existing customers out of a trial series, for instance.
+- **An automation with every form:** a new form comes with a confirmation email and a team alert already connected. For many GetResponse users, that is the second automation they were missing.
+- **Alerts outside email:** a workflow can post to Slack, Teams or Discord when someone from a large company fills in the demo form.
+- **A full campaign around it:** the announcement, posts and sign-up form for a June webinar can be planned together, with the follow-up workflow listed as one of the pieces.
+- **A record of every run:** run history lists what happened in the workflow, and a failed run can be tried again.
+
+#### What comes with you from GetResponse
+
+The contact list does, as a CSV file. Claritia cleans it during the import, and you can group people with tags, lists and segments after that.
+
+Your automation, welcome series, landing pages, funnels and webinar recordings don't. With one or two series to rebuild, the copying takes an afternoon. The sending volume takes longer: a new domain may send 500 campaign emails a day in the first week, and the limit doubles each week until week eight.
+
+#### Who benefits most
+
+- **Small software companies** get trial and payment emails that react to Stripe, without writing each one.
+- **Demand generation leads** can promote a webinar and run the follow-up from one account, while the webinar itself stays in Zoom.
+- **Support and sales colleagues** can read or correct the automated emails, because Growth has unlimited logins.
 
 #### Claritia pros and cons
 
-Claritia is a good match if the writing holds you back more than the automation builder does. It helps most when each launch, webinar or beta needs emails, posts and a form.
+Claritia is a good match if the writing holds you back more than the automation builder does, and if each launch or beta also needs posts and a form.
 
-If you just want to add one more automated email, MailerLite will do it for $26 a month less at 2,500 contacts.
+If you just want to add one more automated email, MailerLite will do it for $26 a month less at 2,500 contacts. If you'd like an email to go out after someone views your pricing page, choose Moosend, which has that trigger.
 
 **Where Claritia shines:**
-- **You get finished drafts**: GetResponse has AI writing as well, but here the sequence, the timing and the emails come back together.
-- **Social posts are included**: You can plan the announcement on LinkedIn next to the email that goes to your list.
-- **Nobody pays for a login**: Paid plans have unlimited teammates, and GetResponse's page doesn't say how many users you get.
+- **A hundred workflows, with no upgrade**: GetResponse asks $40 a month more at 2,500 contacts before you can build a second one.
+- **The sequences come written**: The library's 100 emails give you wording and timing to adapt.
+- **Social posts sit beside the emails**: The LinkedIn announcement and the list email can share a date and a brief.
 
 **What could be improved:**
-- **Emails are limited**: If you write to your list several times a week, a tool with unlimited sending will be cheaper.
-- **No webinars, courses or web push**: You'd have to use other services for all three.
-- **Your own domain on follow-ups costs more**: Growth sends campaigns from your domain, but automated follow-ups only do that from the Pro plan.
+- **Emails are counted**: At 2,500 contacts, Growth covers four emails to each person. Moosend and Flodesk send without a limit.
+- **No page-view triggers or goals**: A visit to your site can't start a workflow, and there's no goal step like the ones in larger automation tools.
+- **You judge the A/B split**: The step divides people between two paths and doesn't choose a winner for you.
+- **Follow-ups from your own domain need Pro**: Growth gives you that for campaigns only.
 
 #### Claritia pricing
 
-There's no charge for contacts on any of the [plans](/pricing), only for sending:
+All the [plans](/pricing) store unlimited contacts and include the same workflow steps:
 
-- **Free**: $0, with 500 emails a month and one user.
-- **Growth**: $59, or $47 with yearly billing, with 10,000 emails. Each 10,000 more costs $15, and you can add three.
-- **Pro**: $199, or $159 with yearly billing, with 50,000 emails. Each 10,000 more costs $10.
+- **Free**: $0, for one user. The 500 emails a month are enough to run a small welcome series.
+- **Growth**: $59, or $47 with yearly billing. Newsletters and automated emails share 10,000 sends. You can add 10,000 more for $15, three times at most.
+- **Pro**: $199, or $159 with yearly billing. The allowance is 50,000, and each extra 10,000 costs $10.
+- **Scale**: $499, or $399 with yearly billing, for 200,000 emails.
 
 ### 2. MailerLite
 
@@ -229,7 +257,7 @@ Its [pricing page](https://www.activecampaign.com/pricing) shows yearly billing 
 - **Plus**: $95, which adds landing pages, AI writing, texts and WhatsApp.
 - **Pro**: $149, which adds two more users and conditional content.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe your second automation in the chat. You'll get the emails back as drafts.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and open a ready-made trial or webinar workflow. Its emails are already written.
 
 ### 6. Systeme.io
 

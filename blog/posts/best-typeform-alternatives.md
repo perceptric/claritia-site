@@ -4,7 +4,7 @@ description: Compare 8 Typeform alternatives for small teams in 2027 by price, r
 category: Forms
 kind: form
 date: 2026-10-30
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Typeform makes some of the nicest forms around. It asks one question at a time, the design looks good with very little work, and people seem to enjoy filling them in. Most small teams who go looking for an alternative have no problem with the forms themselves. They've run into the limits.
@@ -60,7 +60,7 @@ Every tool here takes at least ten times as many responses as Typeform Basic on 
 | [Cognito Forms](https://www.cognitoforms.com/) | Forms that add up a total | 100 entries a month | $19 a month | 2,000 a month |
 | [SurveyMonkey](https://www.surveymonkey.com/) | Research surveys | 10 questions per survey | $39 a month | 15,000 a year |
 
-We took the prices from each company's own page on December 22, 2026. SurveyMonkey's individual plans and Zoho Forms' limits are from December 26, and Zoho Forms' prices are from December 29.
+We took the prices from each company's own page on December 22, 2026, and checked Claritia's on January 2, 2027. SurveyMonkey's individual plans and Zoho Forms' limits are from December 26, and Zoho Forms' prices are from December 29.
 
 Here are the same limits side by side. SurveyMonkey counts by the year, so we divided 15,000 by 12. Tally and Paperform don't publish a fixed number, so they aren't shown:
 
@@ -98,13 +98,23 @@ Jotform isn't on the board because it doesn't allow a second user below Enterpri
 
 [![Claritia homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** teams that lose customers because replies go out too late
+- **Best for:** teams that like one question at a time but need more responses and an email reply
 - **Pricing:** Free plan; Growth from $47/month on yearly billing, or $59 month to month; free 14-day trial of Pro
-- **What stands out:** forms can look like Typeform's and then answer the person by email
+- **What stands out:** it imports a Typeform from its link, keeps the one-question layout and follows up by email
 
-[Claritia](/) is an AI marketing platform for email, social posts, forms and campaigns. Its forms can show one question at a time, so you can keep the part of Typeform that people like.
+[Claritia](/) is an AI marketing platform for email, workflows, forms and social posts. It keeps the part of Typeform people like, a form that shows one question at a time, and changes the two parts they leave over: the response limit and the seats. Growth takes 2,500 submissions a month with unlimited teammates.
 
-What it adds comes afterwards. With Typeform, a person sees a thank-you screen and then waits. In Claritia, their answer can start a series of emails, with pauses in between and different messages for different answers. The AI writes the drafts. A founder who writes to a payments API company at 11 at night could get this a minute later:
+![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
+
+### How to move a Typeform to Claritia
+
+1. **Paste the link.** Under New form, import the address people use to fill in your Typeform. The questions come over as an editable form.
+2. **Rebuild what doesn't come over.** Logic jumps, scores and payments are left out of the import. Set them again in the Logic tab, or type the rule for Tia, the AI agent, such as "skip the budget question if they have fewer than ten people".
+3. **Choose the layout.** Switch between one question at a time and all at once. The style can come from your website, as in the picture, or from 108 presets.
+4. **Publish and swap the embed.** The [Typeform page](/integrations/typeform) has the steps, including how to run both tools during the change.
+5. **Edit the reply.** The form already has a confirmation email and a team alert, and you can change both on any plan.
+
+A reply to someone who asked a payments API company about pricing could look like this:
 
 :::email
 from: Your payments API team
@@ -114,40 +124,51 @@ One of our three integration engineers will write to you by noon tomorrow. This 
 button: See the plans
 :::
 
-Writing the follow-up in your own words and choosing when it goes out starts on the Growth plan.
+### Key features
 
-To rebuild a form, you describe it in a sentence or choose from 1,000 templates. Claritia can also read your website and style the form to match it, which gets you to a finished look about as quickly as Typeform does:
+- **Rules between questions:** an answer can show a question, skip forward to a page or end the form early. The menus hold one condition each, skips only go forward, and Tia can write rules that use "and" or "or".
+- **A calendar on the last screen:** the thank-you page can show Calendly, Cal.com, HubSpot Meetings, SavvyCal, Google Calendar or Microsoft Bookings. People who qualify can pick a time there.
+- **First question inside an email:** you can send a form by email with the opening question in the message, which suits an NPS or feedback form.
+- **Popups:** the form can open as a popup, slider, floating button, side tab or sticky bar, on a click, after 10 or 30 seconds, or on exit intent.
+- **Emails that depend on the answer:** a workflow can wait two days, check the plan someone chose and send one of several messages. It can have up to 50 steps.
+- **Source of each answer:** the Submissions table shows the campaign and source next to the person. If a form belongs to a campaign, sign-ups are counted for each email and post that led to it:
 
-![Claritia reading a website's colors, font, buttons and fields to style a form](/assets/blog/ui/ui-forms-read-from-acme-com.webp)
+![Campaign results in Claritia, with sign-ups counted for a LinkedIn post, an email, Google and an X post](/assets/blog/ui/ui-app-results.webp)
 
-You don't have to switch in one go, either. The [Typeform connection](/integrations/typeform) brings in new answers from your live forms, so you could keep them running and only move the follow-up at first.
+### Who benefits most
+
+- **Marketers paying for Typeform Plus** get more responses and every teammate for a lower monthly price, and can drop a separate email tool.
+- **Growth teams** can compare how many sign-ups each post or email in a campaign brought.
+- **Product teams** can collect beta requests and send different onboarding to developers and managers.
+- **Sales teams** get a Slack or Teams message about large accounts only.
 
 ### Claritia pros and cons
 
-If someone fills in your form and also fills in two others that evening, the business that answers first has a real advantage. Claritia is for teams in that position, and it replaces both the form tool and the email tool.
+Claritia fits when a form is the start of a sale and you'd like one tool for the form and the emails. Billed yearly, Growth costs $47 a month against $56 for Typeform Plus, which stops at 1,000 responses and three seats.
 
-If you write to every person yourself and like it that way, you only need a form. Fillout and Tally do that part well and cost less.
+If you only need a form, Fillout and Tally cost less. If how people answer matters more than what follows, as in research, SurveyMonkey has the analysis tools, and Typeform itself is still strong on design.
 
 **Where Claritia shines:**
-- **Replies don't depend on office hours**: The first email can go out at any time, and your team takes over in the morning with the answers already there.
-- **Growth takes 25 times as many responses as Typeform Basic**: You get 2,500 a month, and there's no limit on Scale.
-- **A colleague costs nothing extra**: Paid plans include unlimited teammates, while Typeform gives you three seats at $56.
+- **25 times the responses of Typeform Basic**: Growth includes 2,500 a month, and Scale has no limit.
+- **Going over doesn't close a Free form**: Answers past 100 are saved, then shown next month or when you upgrade. Typeform makes forms private at the limit.
+- **Everyone can edit**: Unlimited teammates come with Growth, while Typeform gives you three seats at $56.
 
 **What could be improved:**
-- **Free only covers one login**: It takes 100 submissions a month and puts a Claritia badge on the form.
-- **You can't book a meeting in the form**: You'd add a link to your scheduling tool on the last screen, whereas Fillout has booking built in.
-- **It isn't on Zapier or Make yet**: If your process depends on either, wait until it is.
+- **Results are plainer**: There's no chart for each question, and no A/B test of forms. Drop-off is counted by page.
+- **Logic has to be rebuilt**: A Typeform with many jumps will take some time to set up again and test.
+- **Booking needs another account**: The calendar on the thank-you page belongs to your scheduling tool. Fillout has booking built in.
+- **It isn't on Zapier or Make yet**: Webhooks, an API and the built-in connections are there instead.
 
 ### Claritia pricing
 
 Every plan has forms, email and social posts, and the [price](/pricing) goes up with the number of emails:
 
-- **Free**: $0 for 100 submissions, 500 emails and 100 AI credits a month.
-- **Growth**: $59/month ($47 on yearly billing) for 2,500 submissions and 10,000 emails. Stripe payments, e-signatures and CRM sync start here.
+- **Free**: $0 for 100 submissions, 500 emails and 100 AI credits a month, with one login and a badge.
+- **Growth**: $59/month ($47 on yearly billing) for 2,500 submissions and 10,000 emails. Payments, signatures and CRM connections start here.
 - **Pro**: $199/month ($159 on yearly billing) for 10,000 submissions and 50,000 emails.
 - **Scale**: $499/month ($399 on yearly billing) for unlimited submissions and 200,000 emails, with Salesforce.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild a Typeform from one plain sentence.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and rebuild a Typeform from its link or from one plain sentence.
 
 ## 2. Fillout
 
@@ -509,7 +530,7 @@ It charges for responses and for seats, so the bill grows along with your traffi
 
 ### Can I keep Typeform while I move to Claritia?
 
-Yes. You can connect your live Typeform forms so new answers reach Claritia as people send them, and then rebuild the forms one at a time.
+Yes. You can connect your live Typeform forms so each new person is saved as a contact in Claritia, and then import the forms one at a time from their links. You'd then set up any logic, scores and payments in Claritia. Automatic follow-up emails start once the form itself is in Claritia.
 
 ### Which Typeform alternative is the cheapest?
 

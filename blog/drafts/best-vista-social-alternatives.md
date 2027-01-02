@@ -49,7 +49,7 @@ The totals below are for an agency of three people with four clients. Each clien
 | [Social Champ](#6-social-champ) | Few accounts and many freelancers | $108 | None listed | $108 |
 | [Sendible](#7-sendible) | Agencies that are hiring | $199 | None listed | $199 |
 
-"None listed" means we didn't see a fee for X on the pricing page, so confirm it with the company before you move. Prices were read between December 22 and 29, 2026.
+"None listed" means we didn't see a fee for X on the pricing page, so confirm it with the company before you move. Prices were read between December 22 and 29, 2026, and Claritia's on January 2, 2027.
 
 Notice that Vista Social costs $199 even before X. Compared with SocialPilot, the X fee is a little less than half of the difference.
 
@@ -57,40 +57,65 @@ Notice that Vista Social costs $199 even before X. Compared with SocialPilot, th
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** agencies whose clients want newsletters as well as posts
-- **Pricing:** one plan per client, from $59/month or $47/month billed yearly
-- **What stands out:** X is included, along with email and forms
+- **Best for:** agencies with a handful of clients who use X and want a newsletter too
+- **Pricing:** $59/month for each client, or $47 billed yearly, with X included
+- **What stands out:** an X profile is one of the five accounts in the plan, with no fee on top
 
-[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts [whole campaigns](/platform/campaigns). For an agency, that means one client's posts, emails and forms are all made in the same workspace. A project management app that wants more demos booked in September could get posts for each network, an email to people whose trial ended and a demo request form from a single brief.
+[Claritia](/solutions/agencies) is an AI marketing platform that plans and drafts [whole campaigns](/platform/campaigns) of social posts, emails and forms. X is one of its four networks, next to LinkedIn, Instagram and Facebook, and it costs the same as any other account. That removes the $29 fee. It also removes two things Vista Social is known for, because Claritia has no review management and no listening. Keep clients who pay you for either of those where they are.
 
-Drafts follow the client's own colors and tone, which Claritia learns from their website. Clients can log in to look at the calendar. X is one of its four networks, with no extra fee.
+#### How posting to X works in Claritia
 
-Each client needs a separate plan, so four clients come to $236 a month. If you currently pay for a scheduler, an email tool and a form tool for every client, that may still save you money. If you only publish posts, it's one of the more expensive choices in the table.
+1. **Connect the client's profile.** It takes one of the five places on Growth. The example client in this guide uses three, which leaves two free.
+2. **Write for X and the others together.** You choose the accounts and write one text. The counter follows the strictest limit, so a draft that's too long for X is visible straight away.
+3. **Cut the X version, or make a thread.** The LinkedIn version keeps its full length. If the news needs more room on X, continue it as a thread.
+4. **Get it approved.** Any member of the workspace can approve a post. In a campaign, you can name the client as the approver of a piece, and a later edit asks them again.
+5. **Publish and answer.** Comments on X join the same inbox as the other three networks. You reply as the client's account, and Tia, the AI agent, can suggest the wording.
+
+![A product launch in Claritia written as a short X post, a longer LinkedIn post, an Instagram caption and a Facebook question](/assets/blog/ui/ui-social-posts.webp)
+
+#### Key features
+
+- **A workspace for each client:** it holds their logo, colors, fonts, voice summary, contacts and campaigns. Importing them from the client's website uses no AI credits.
+- **Drafts from a brief:** "More demos for a project management app in September" becomes a plan with dates, emails, a demo request form and posts for the connected accounts.
+- **Email with no contact limit:** Growth sends 10,000 emails a month for each client. Sending pauses by itself if 4% of emails hard bounce or 0.2% are reported as spam, which protects the client's domain.
+- **Segments in plain words:** describe the people you want, such as contacts in Germany who joined this year and are tagged as trial users. Tia builds the rule and you can edit it.
+- **Results to show the client:** sign-ups are listed by source and piece. That answers whether X is worth keeping more directly than likes do, as long as the sign-ups come through a Claritia form.
+- **A calendar you can share with the client:** they log in and see the month, the week or a list, and can filter by account or status.
+
+![Sign-ups from one campaign in Claritia, counted separately for two emails, an Instagram teaser and a LinkedIn post](/assets/blog/ui/ui-campaigns-results.webp)
+
+#### Who benefits most
+
+- **Agencies with clients in tech and B2B**, where X still matters and the fee is paid for every one of them.
+- **A strategist who has to defend a channel** gets sign-ups for each post, which helps when a client asks if X is worth the effort.
+- **Growing teams** can add a fourth and fifth person. Vista Social's Advanced plan stops at three.
 
 #### Claritia pros and cons
 
-Claritia is worth considering if clients regularly ask you to take over their email as well. You could start with the one or two who've asked, and keep the rest on a cheaper scheduler.
+Claritia works for the one or two clients who keep asking about email. Their plan replaces a scheduler, an email tool and a form tool, and the rest of your clients can stay on something cheaper.
 
-It's not a replacement for Vista Social's reputation features, because it doesn't collect reviews or track mentions. A client who depends on either is better off staying where they are.
+For posting alone, SocialPilot runs all four clients for $80, and we found no X fee on its pricing page. Pallyy is the better choice for a long list of small clients.
 
 **Where Claritia shines:**
-- **You don't pay extra for X**: It counts as one of the five social accounts on Growth.
-- **Each client's work is kept separate**: Brand notes, contacts and campaigns belong to a workspace, so one client's details can't end up in another's email.
-- **There's no seat limit**: Paid plans let your whole team in, and the client too. Vista Social's Advanced plan stops at three users.
+- **The X cost is known in advance**: One client or four, there's no add-on to put on an invoice.
+- **Less to retype for each network**: The client's news is written once and shortened for X in the same window.
+- **Each client's data stays in its own workspace**: Contacts and brand notes can't end up in somebody else's email.
 
 **What could be improved:**
-- **It isn't priced for agencies**: Four clients cost $236, while SocialPilot would handle their posting for $80.
-- **No reviews, listening or private messages**: The inbox is limited to comments.
-- **A short list of networks**: LinkedIn, Instagram, X and Facebook are supported. Vista Social lists twelve.
+- **The price follows your client count**: Four clients cost $236, which is $79 less than Vista Social with X and $156 more than SocialPilot.
+- **No reviews, listening or private messages**: The inbox holds comments and nothing else.
+- **No video uploads**: The post editor takes pictures only, which is a real gap for clients who rely on short clips.
+- **Four networks against twelve**: TikTok, YouTube, Pinterest, Reddit and Snapchat all need another tool.
 
 #### Claritia pricing
 
-You'd choose [a plan for each client](/pricing), depending on how much email they send:
+You'd choose [a plan for each client](/pricing), based on accounts and how much email they send:
 
-- **Growth**: $59/month, with 5 social accounts and up to 10,000 emails. Yearly billing makes it $47.
-- **Pro**: $199/month, with 15 social accounts and up to 50,000 emails. Yearly billing makes it $159.
+- **Growth**: $59/month. Room for 5 profiles, 10,000 emails and 2,000 AI credits. Yearly billing makes it $47.
+- **Pro**: $199/month. Room for 15 profiles, 50,000 emails and 7,500 AI credits. Yearly billing makes it $159.
+- **Scale**: $499/month. Room for 50 profiles, 200,000 emails and 20,000 AI credits. Yearly billing makes it $399.
 
-There's a Free plan for one person and one social account, if you want to look around first.
+The Free plan connects a single account for one person. To try a client with X, LinkedIn and Instagram, use the 14-day trial, which allows three.
 
 ### 2. SocialPilot
 

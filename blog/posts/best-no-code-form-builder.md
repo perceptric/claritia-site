@@ -4,7 +4,7 @@ description: Compare 8 no-code form builders on logic, calculations, payments, i
 category: Forms
 kind: form
 date: 2026-11-19
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Putting a form online without code is the easy bit. Every tool in this guide can do it, and you could have one live by this afternoon.
@@ -64,7 +64,7 @@ The last column is the one to read first, because it shows how much each tool ca
 | [Zoho Forms](#7-zoho-forms) | Teams on Zoho apps | 3 forms and 500 submissions a month | $10 a month | Approvals, from Standard at $25 |
 | [Formstack](#8-formstack) | Forms that become documents | No, free trial | $83 a month | Documents and signatures, on Suite at $250 |
 
-These prices are from December 22, 2026 (Claritia's and Zoho Forms' are from December 29). Formstack's monthly-billing rates were read in November.
+These prices are from December 22, 2026 (Zoho Forms' are from December 29, and Claritia's were checked on January 2, 2027). Formstack's monthly-billing rates were read in November.
 
 ## 1. Claritia
 
@@ -74,11 +74,21 @@ These prices are from December 22, 2026 (Claritia's and Zoho Forms' are from Dec
 - **Pricing:** Free plan; Growth $59, Pro $199 and Scale $499 a month, or $47, $159 and $399 billed yearly
 - **What stands out:** the form, the deposit and the follow-up emails are set up in one place
 
-[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns under one roof. You can start a form from a sentence, from your own website or from one of 1,000 templates. Then you add the parts you need. The form in this picture works out a price per person, only shows an extra when someone asks for it, and takes a 20% deposit through Stripe:
+[Claritia](/) is an AI marketing platform with forms, email, social posts and campaigns under one roof. As a no-code form builder, it handles the questions, the price, the payment, the signature and the emails afterwards, all from menus or by asking its AI agent, Tia. It doesn't build internal apps, portals or databases.
+
+The form in this picture works out a price per person, only shows an extra when someone asks for it, and takes a 20% deposit through Stripe:
 
 ![A Claritia quote form that prices a team plan and onboarding for 40 people and takes a 20% deposit with Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
-After the form is sent, a workflow takes over. It can confirm the order, wait until a few days before the workshop, and send a reminder. You can also have it branch, so a live workshop gets different emails from a recorded course. Claritia writes the drafts in your brand's voice:
+### How a form workflow is built in Claritia
+
+1. **Build the form.** Start from a sentence, a template, pasted questions, or an existing Google Forms, Typeform or Tally link.
+2. **Add the math.** A formula multiplies people by the price, adds the extras and works out the deposit. Formulas use if, min, max and round, so a minimum order or a volume price needs no code.
+3. **Connect the payment.** From Growth, you connect your own Stripe, PayPal or Square account. The amount can be fixed or come from the formula, in one of five currencies.
+4. **Open the form's workflow.** A confirmation email and a team notice are already in it. You add steps for reminders, branches and messages.
+5. **Test and publish.** **Test** shows the path a real contact would take without sending anything. Publishing also checks for missing subject lines, unsafe links and leftover placeholders.
+
+For a training order, the first email could be this:
 
 :::email
 from: Your training team
@@ -88,7 +98,25 @@ Which features does your team use most? Tell us by December 5, and the trainer w
 button: Tell us about your team
 :::
 
-For the other steps, there are direct links to [Google Sheets](/integrations/google-sheets), Slack and webhooks on every plan, and to HubSpot, Pipedrive and other CRMs on the paid ones.
+### Key features after the form is sent
+
+- **Timed emails:** a delay can run for up to 365 days or count back from a date, such as three days before the workshop.
+- **Branches:** each if/else step takes up to 10 conditions, so a live workshop gets different emails from a recorded course.
+- **Wait for event:** the workflow can pause until the customer clicks or sends a second form, for up to 90 days, and chase them if they don't.
+- **Messages to your team:** Slack, Teams and Discord steps are built in. Text messages and WhatsApp work through your own Twilio account.
+- **Webhooks:** a step can pass the data to any system that accepts one, which covers tools without a direct connection.
+- **Direct connections:** there are links to [Google Sheets](/integrations/google-sheets), Airtable, Notion, Slack, Trello, DocuSign and PandaDoc on every plan, and to HubSpot, Pipedrive and other CRMs on the paid ones.
+- **Run history:** you can see which step each person reached and use **Try again** on one that failed.
+
+This is the workflow editor, with a form at the top, an email, a two-day wait and a branch:
+
+![A Claritia workflow that starts from a report download form, sends an email, waits two days and splits on who clicked in it](/assets/blog/ui/ui-app-email.webp)
+
+### Who benefits most
+
+- **Training and events teams** can take the order, confirm it, remind people and ask for feedback without a second tool.
+- **Operations people** get each answer as a new row in a sheet and a message in the right channel, with no copying.
+- **Service companies that quote** can show a price and take a deposit at the moment the customer is ready.
 
 ### Claritia pros and cons
 
@@ -102,9 +130,10 @@ It isn't the tool for internal approvals. If a trainer has to say yes before you
 - **You can see where orders come from**: Hidden fields record the campaign, the page and the site that sent each person.
 
 **What could be improved:**
-- **Payments start on Growth**: Stripe and e-signatures work during the trial, but you lose both if you stay on the Free plan afterwards.
-- **It connects to fewer apps**: Without a Zapier or Make app, anything it doesn't support has to go through a webhook.
-- **You can't book a call in the form**: Demos and planning calls need a separate scheduling tool.
+- **Payments are one-time and start on Growth**: A form can't set up a subscription or an installment plan. Paperform is better for selling.
+- **Signatures are simple**: They're drawn and saved with the answer, without a signing certificate. Use DocuSign or PandaDoc if a contract needs one.
+- **Workflows can't change a record**: No step updates a field, adds someone to a list or writes to a CRM later on. The form sends its data once.
+- **No Zapier or Make app**: Anything Claritia doesn't connect to has to go through a webhook or the API.
 
 ### Claritia pricing
 
@@ -116,7 +145,7 @@ You choose a [plan](/pricing) by the number of emails you send, and forms are un
 - **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails, Salesforce and a custom domain for forms.
 - **Enterprise**: custom volume and pricing.
 
-New accounts get 14 days of Pro without a card. For a busy season, 10,000 more emails cost $15 on Growth, $10 on Pro and $7 on Scale.
+New accounts get 14 days of Pro without a card, which includes payments and signatures. For a busy season, 10,000 more emails cost $15 on Growth, $10 on Pro and $7 on Scale.
 
 ## 2. Fillout
 
@@ -501,7 +530,7 @@ For most small businesses it's Fillout, because so much of the workflow is free.
 
 ### Can I take payments in a form without code?
 
-Yes. Fillout, Tally, Cognito Forms and Paperform allow it on their free plans, and so do Jotform and Zoho Forms, up to 10 payments a month. Claritia has Stripe payments from Growth.
+Yes. Fillout, Tally, Cognito Forms and Paperform allow it on their free plans, and so do Jotform and Zoho Forms, up to 10 payments a month. Claritia has one-time payments through Stripe, PayPal or Square from Growth.
 
 ### Which no-code form builders can do calculations?
 

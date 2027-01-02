@@ -43,7 +43,7 @@ These totals are for a team with six social accounts, on monthly billing unless 
 
 CoSchedule's $93 is made up of the $59 plan, $29 for the third person and $5 for the sixth profile. Claritia is $199 only because of the sixth account. With five accounts or fewer, it's $59 for the whole team.
 
-For three people, moving to one of the social calendars saves around $30 a month, which may not be worth the disruption. For five, the difference is much clearer. We read the prices between December 22 and December 29, 2026.
+For three people, moving to one of the social calendars saves around $30 a month, which may not be worth the disruption. For five, the difference is much clearer. We read the prices between December 22 and December 29, 2026, and checked Claritia's on January 2, 2027.
 
 ## Which kind of calendar do you need?
 
@@ -65,38 +65,65 @@ If you recognize two of these, you may want two tools. A free project calendar n
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 - **Best for:** teams that run launches and events through the year
-- **Pricing:** Growth $59/month for up to 5 accounts; Pro $199/month for up to 15; Free plan
-- **What stands out:** the emails, posts and form are on the calendar as finished drafts
+- **Pricing:** Growth $59/month for up to 5 social accounts; Pro $199/month for up to 15; Free plan for one person
+- **What stands out:** the calendar holds the actual emails, posts and forms, already drafted
 
-[Claritia](/platform/campaigns) is an AI marketing platform that plans a campaign and drafts everything in it. The team behind a video editor could type "version 4 out June 11, get people to join the beta" and get a set of emails, social posts and a beta sign-up form, already placed on suitable dates.
+[Claritia](/platform/campaigns) is an AI marketing platform with a calendar for each campaign and another for social posts. CoSchedule Professional plans and publishes social posts. Claritia does that on four networks and also writes and sends the emails, builds the sign-up form and keeps the team's tasks. It covers LinkedIn, Instagram, X and Facebook, so a team that depends on any of CoSchedule's other seven networks should skip to the next section.
 
-Those entries are the real thing, which is the main difference from a planning calendar. If the release moves by a week, you drag the email to its new date and it will be sent then. With CoSchedule you'd change the calendar and then change the date in your email tool too.
+![A spring release in Claritia's campaign calendar: nine pieces over five days, with emails, a sign-up form and posts for four networks](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-You can also add tasks for people between the emails and posts, such as recording the demo video. They're basic, though. For work with many steps, or a plan that covers a whole year of releases, you'd want a proper project tool like Asana.
+#### How a campaign calendar works in Claritia
+
+1. **Describe the campaign.** The team behind a video editor could type "version 4 is out on June 11, get people to join the beta". You can also start blank or from a campaign your team saved as a template.
+2. **Get the plan.** Tia, the AI agent, writes the goal, the dates, a brief, the list of pieces and the tasks. She then drafts the emails and the form, and the posts once a social account is connected.
+3. **Assign the work.** Each piece moves through Idea, Draft, Ready, Scheduled and Live to Done. Each one can have an approver, who has to say yes before it can be scheduled.
+4. **Schedule it.** "Schedule in bulk" on the Overview tab sets up the approved pieces together.
+5. **Move dates when the release moves.** Dragging a scheduled social post moves the real post. Dragging an email or a form changes its planned date only, so you also have to change the email's own send time.
+
+#### Key features
+
+- **Four saved views:** the team can keep the same campaign as a table, a board, a timeline or a calendar. A manager can check the timeline while the writer works from the board.
+- **Tasks:** these have assignees, dates, a priority, labels, subtasks, comments and "blocked by". CoSchedule keeps project steps for Suite, where the price is by quote.
+- **Tasks for the AI:** you can assign a task to Tia, such as the first version of a launch checklist. It moves to In review with a note on what to check.
+- **Docs beside the calendar:** the brief, a messaging guide or a list of questions and answers lives in the campaign, where the people writing the posts can find it.
+- **Campaign templates:** save a finished launch and reuse it with a new start date. This helps with quarterly releases or a monthly webinar. There are no ready-made ones, so the first has to be your own.
+- **Fill with Tia:** in the social calendar, this writes drafts for next week's free slots. It's the nearest thing to keeping the calendar full, though it writes new posts and doesn't bring back old ones.
+- **Results by piece:** every campaign has a link tag. When someone who followed a tagged link submits a form, the sign-up is counted for the email or post they came from.
+
+![Sign-ups from a campaign in Claritia, counted for each email and social post that brought them](/assets/blog/ui/ui-campaigns-results.webp)
+
+#### Who benefits most
+
+- **Product marketers** plan the announcement, the follow-up email and the beta form once, in one place.
+- **Marketing managers** see what's blocked or still in review without asking in a meeting.
+- **Teams of four or more** can all log in. On CoSchedule, the fourth person is a conversation with sales.
+- **Social media managers** get a month, week and list calendar, with filters for the account, status, campaign and author.
 
 #### Claritia pros and cons
 
-Claritia fits a team whose work comes in bursts, such as product launches, events or seasonal sales, where email and social media have to go out together.
+Claritia fits a team whose work comes in bursts, such as product launches, webinars or pricing changes, where email and social media have to go out together.
 
-If your calendar is mostly regular social posts, or you use networks like TikTok and Pinterest, one of the social calendars below would be better and usually cheaper.
+If your calendar is mostly regular social posts, choose HeyOrca or Planable. If you need to repeat old posts, choose SocialBee. For long projects with many dependent steps across departments, Asana has the better timeline.
 
 **Where Claritia shines:**
-- **It fills the calendar for you**: You start by editing a plan. With most calendars you start with an empty month.
+- **You start from drafts**: A new campaign has its first emails, posts and form written, in the style of your website.
 - **Email is part of the schedule**: CoSchedule Professional doesn't create or send emails, so this is the biggest thing you'd gain.
-- **No limit on people**: The fourth and fifth person cost nothing on any paid plan, and you don't have to talk to sales.
+- **No limit on people**: The fourth and fifth person cost nothing on any paid plan.
 
 **What could be improved:**
 - **A sixth social account is expensive**: It moves you from Growth to Pro, from $59 to $199. Check whether you really use all of yours.
-- **Fewer networks than CoSchedule**: You get LinkedIn, Instagram, X and Facebook, compared with 11.
-- **No blog articles or detailed projects**: Content teams that plan articles months ahead will need something else for those.
+- **No version of ReQueue**: Posts can't be recycled, and there's no bulk upload from a spreadsheet or video upload in the post editor.
+- **Emails don't follow the calendar**: After you drag an email to another day, somebody has to remember its send time as well.
+- **Blog articles stay outside campaigns**: There's a blog editor that publishes to WordPress and others, but articles aren't planned with the rest of a campaign yet.
 
 #### Claritia pricing
 
-The number of emails and social accounts [decides the plan](/pricing):
+The number of emails and social accounts [decides the plan](/pricing). Campaigns, tasks and calendars are on all of them:
 
-- **Free**: $0. One person gets 1 social account and 500 emails to try things out.
+- **Free**: $0. One person gets 1 social account and 500 emails a month.
 - **Growth**: $59/month, or $47 on a yearly plan. Up to 5 social accounts and 10,000 emails.
 - **Pro**: $199/month, or $159 on a yearly plan. Up to 15 social accounts and 50,000 emails.
+- **Scale**: $499/month, or $399 on a yearly plan. Up to 50 social accounts and 200,000 emails.
 
 ## Calendars for social posts
 

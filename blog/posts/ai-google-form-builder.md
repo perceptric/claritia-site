@@ -4,7 +4,7 @@ description: Use an AI Google Form builder three ways: Gemini in Google Forms, a
 category: Forms
 kind: form
 date: 2026-11-19
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 An AI Google Form builder turns a written description into a draft form, with the questions, field types and answer choices already filled in. There are three ways to get one: Gemini inside Google Forms, a Google Forms add-on, or a separate AI form builder that sends its answers to a Google Sheet.
@@ -153,11 +153,11 @@ Add-ons are made by other companies, so check three things on the listing before
 
 An AI form builder drafts the whole form in its own editor and sends each answer to a sheet you connect. In [Claritia](/), it works like this:
 
-1. Start the free trial and go to **Forms**.
-2. Describe the form in one sentence.
-3. Ask for changes, or edit the questions yourself.
-4. Add logic and a thank-you screen.
-5. On Growth, open the form's **Sync** tab, add Google Sheets and pick a sheet.
+1. Start the free trial, go to **Forms** and choose **New form**, then **Create with Tia**. Tia is the AI agent.
+2. Describe the form in one sentence, with the audience and what you need to know.
+3. Ask for changes, or click a question and edit it yourself.
+4. Add rules in the **Logic** tab and write the thank-you message.
+5. Open the form's **Settings**, then **Integrations**, add Google Sheets and pick a sheet. This works on every plan.
 
 Here is the path for the workshop form, from the sentence to the first sign-up:
 
@@ -264,7 +264,7 @@ The second problem is the costly one, because the old version is gone. To try Ge
 
 Google Forms with Gemini makes a true Google Form. The other four make their own forms and send the answers to Google Sheets.
 
-We read the prices for Fillout, Tally and Jotform on December 22, 2026, and Claritia's on December 29:
+We read the prices for Fillout, Tally and Jotform on December 22, 2026, and Claritia's on January 2, 2027:
 
 | Tool | Free plan | Paid plans start at, billed yearly | Google Sheets |
 |---|---|---|---|
@@ -286,21 +286,28 @@ Beyond the AI draft, you can show questions based on earlier answers, share the 
 
 ### 2. Claritia
 
-[Claritia](/) is an agentic marketing platform that covers email, social posts, forms and campaigns. It builds a form from a sentence or from one of 1,000 templates, and each answer can start a follow-up email workflow. Emails are drafted in your brand's voice.
+[Claritia](/) is an agentic marketing platform that covers email, social posts, forms and campaigns. It doesn't create a file in Google Forms. It builds the form in its own editor, in your brand's look, and keeps Google Sheets filled with the answers.
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-This is the builder at work, with a form made from one sentence and then changed with a second one:
+**How the AI works:** Claritia first reads your website and saves its colors, fonts and button style. You then give Tia a sentence, a screenshot, a PDF or the link to a Google Form. She writes the questions, splits them into pages and answers follow-up requests in the same chat. Here, one sentence made the form and a second one added a phone number:
 
 ![Claritia building a workshop sign-up form from a one-sentence request, with a follow-up request to add a phone number](/assets/blog/ui/ui-forms-build.webp)
 
-What each part costs:
+**What it adds to a Google Form:**
 
-- **Building with AI:** the 14-day trial includes 100 AI credits, and the Free plan has 100 a month. A whole new form uses 10 and a small change uses 1, so the workshop form with three fixes would use 13.
-- **Google Forms import:** included on every plan, and in the trial.
-- **Google Sheets:** on every plan and in the free trial. The Free plan covers 100 submissions a month, and paid plans start at $59 a month, or $47 billed yearly.
+- **Question-level logic:** a question can appear because of one earlier answer, so a dietary question only shows to people who are staying for lunch. In Google Forms, an answer can move someone to a different section and nothing finer.
+- **A reply by email:** every new form has a workflow with a confirmation to the person and a notice to your team. You can add a reminder that goes out a few days before the workshop.
+- **More ways to share it:** the form can be a link, a QR code, a popup or part of your page. It can also close itself on a date or after a set number of sign-ups.
+- **More question types:** there are 77, including ranking, signatures, repeating groups and calculations.
 
-**Strong fit:** sign-up and lead forms where people should hear back from you. **Look elsewhere if** you need more than 100 free submissions a month, or only want a form and a sheet.
+**Who gets the most from it:** marketers and event teams whose form goes to customers, and who would otherwise copy addresses from a sheet into an email tool.
+
+**What each part costs:** the 14-day trial includes 100 AI credits in total, and the Free plan has 100 a month. A whole new form uses about 10 and a small change uses 1, so the workshop form with three fixes would use 13. The Google Forms import and the Sheets connection are on every plan. Free covers 100 submissions and 500 emails a month for one person, with a Claritia badge. Growth costs $59 a month, or $47 billed yearly, for 2,500 submissions and 10,000 emails.
+
+**Limits to know first:** past answers stay in Google when you import a form. Results are a table and a count for each page, with no chart for each question like the ones Google Forms draws. Edits you make in the sheet don't change anything in Claritia.
+
+**Strong fit:** sign-up and lead forms where people should hear back from you. **Look elsewhere if** you need more than 100 free submissions a month, or only want a form and a sheet. Fillout and Tally are better for that.
 
 ### 3. Fillout
 
@@ -388,7 +395,7 @@ button: See the agenda
 pop: form | Written from her answers | Midday session, no nuts
 :::
 
-You write it once, and each person gets the details that match their answers. Follow-up emails are part of the trial, and your own wording and timing start on Growth.
+You write it once, and each person gets the details that match their answers. Follow-up emails, with your own wording and timing, are on every plan and in the trial.
 
 > **[Try Claritia free](https://app.tryclaritia.com/signup)** for 14 days to build your sign-up form and see a follow-up email go out, with no card needed.
 

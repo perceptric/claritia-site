@@ -58,7 +58,7 @@ Prices are for one month without a yearly contract:
 | [Mailgun](#6-mailgun) | Developers who only need the API | Not listed | $15, for 10,000 emails |
 | [Loops](#7-loops) | Software companies | Free plan | $49, for up to 5,000 contacts |
 
-These prices were read on December 22, 2026, on each company's own site, and Claritia's on December 29.
+These prices were read on December 22, 2026, on each company's own site, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
@@ -66,42 +66,65 @@ These prices were read on December 22, 2026, on each company's own site, and Cla
 
 - **Best for:** small teams whose newsletter is one of several things to get out each week
 - **Pricing:** Free for 500 emails a month; paid plans at $59, $199 and $499
-- **What stands out:** the newsletter, the social posts and the sign-up form are made together
+- **What stands out:** automation on every plan, and app emails that don't use up your newsletter allowance
 
-[Claritia](/platform/email) is an AI marketing platform for email, social posts and forms. You describe what you're announcing in a sentence, and it drafts the emails, the posts and a sign-up form, then puts them on a shared calendar. You edit whatever doesn't sound like you.
+[Claritia](/platform/email) is an AI marketing platform that covers both halves of Mailjet. Marketers write newsletters and build automated series in the app, and developers send receipts and confirmations through an API. It also schedules social posts and makes forms, which is the reason it costs more than Mailjet. A new sending domain warms up over eight weeks, and after that newsletters have no daily cap. Contacts are unlimited on all plans.
 
-It can also take over the second half of what Mailjet does. Your website sends confirmations and receipts through Claritia's API, using a design from the same library as your newsletter, and you can see who received and opened each one.
+#### How Claritia replaces Mailjet's two jobs
 
-The main difference from Mailjet is how much is included at the start. Automated emails and landing pages come with every plan, where Mailjet keeps both for Premium. Contacts aren't counted at all, so a list of 20,000 people costs the same to store as a list of 200.
+1. **Set up the brand once.** Claritia reads two pages of your website and saves the logo, colors, fonts, buttons and writing style. New emails of both kinds start from them.
+2. **Verify your domain.** The setup shows which DKIM, SPF and DMARC records to add at your DNS provider. Campaigns then warm up automatically, from 500 emails a day in the first week and doubling weekly until week eight.
+3. **Write the newsletter.** You describe the news to Tia, the AI agent, or open one of 112 templates. You can edit by clicking on a block, without MJML or HTML.
+4. **Build the welcome series.** Choose a trigger, such as a submitted form or someone joining a list, and add emails, delays and conditions below it.
+5. **Move the app's emails.** A receipt or password reset is designed in the same editor. Your developer calls the API with the template's ID and the data that changes, such as a name and an amount.
 
-You do pay for that. Claritia's first paid plan is $59, which is twice the price of Mailjet Premium and comes with 10,000 emails instead of 15,000. If email is the only thing you need, that's hard to justify.
+![A welcome workflow in Claritia that starts with a new Stripe customer and sends three emails with delays between them](/assets/blog/ui/ui-email-workflow.webp)
+
+#### Key features
+
+- **Workflows on the Free plan:** you get branches, A/B splits and waits of up to 365 days without upgrading. Mailjet keeps all automation for Premium. There are 28 ready workflows, including a failed payment series with three emails over seven days.
+- **Two separate allowances:** Growth has 10,000 campaign and workflow emails, plus 10,000 transactional ones. A newsletter that uses the whole first number doesn't stop a receipt from going out.
+- **A record for each app email:** the log shows whether it was delivered, a timeline, and the message as the customer received it. Support can send it again within 30 days.
+- **Batches and attachments:** up to 100 transactional emails fit in one request, and each email can carry five files. You can also pass your own HTML if you have templates you'd like to keep.
+- **Sending at each person's hour:** Intelligent Send picks the hour from the past 180 days of opens and clicks. If someone has no history yet, 10:00 local time is used.
+- **Groups without filters:** you write who you mean in plain words and edit the rule that comes back. Segments are on every plan, where Mailjet starts them at Essential.
+
+![A payment receipt in Claritia next to the code that sent it and a list of delivered app emails](/assets/blog/ui/ui-email-transactional.webp)
+
+#### Who benefits most
+
+- **A marketer who shares an account with a developer** can change the wording of a confirmation without opening a ticket.
+- **Small teams on Mailjet Free** can send a monthly newsletter to 400 people in one go and have 100 emails left for a welcome series.
+- **Companies with a large, quiet list** store everyone at no charge and pay only when they write.
+- **Support staff** can check what a customer was sent, without asking engineering to search the logs.
 
 #### Claritia pros and cons
 
-Claritia is worth a look if you currently pay for Mailjet, a social media scheduler and a form tool, or if nobody on the team has time to write all of it. You'd have one account and one calendar for the lot.
+Claritia is worth a look if you pay for Mailjet, a social media scheduler and a form tool, or if nobody has time to write for all three.
 
-If you only send a newsletter and some receipts, choose Brevo or Sender instead. Both cover those two jobs for far less money.
+If you only send a newsletter and some receipts, choose Brevo or Sender. Both cover those two jobs for far less money.
 
 **Where Claritia shines:**
-- **Automation on every plan**: You can set up a welcome series on the Free plan and keep it when you grow. There's no upgrade waiting behind the first automated email.
-- **Social posts and forms are included**: You can write the newsletter about a webinar, the posts that promote it and the form people sign up with, all in the same place.
-- **No limit on contacts**: You pay for emails you send. Paid plans also include unlimited teammates, so adding a colleague doesn't change the price.
+- **No upgrade for the first automated email**: The welcome series you build on Free keeps working on any plan.
+- **A busy newsletter can't block receipts**: The two counts are separate, unlike at Mailjet and Brevo.
+- **Posts and forms are included**: The webinar email, the posts about it and its sign-up form share one calendar.
 
 **What could be improved:**
-- **High starting price for email alone**: Mailjet, Brevo and Sender all have a paid plan at $9 a month.
-- **A small free plan**: Free includes 500 emails a month for one person. Mailjet's free plan sends 6,000.
-- **No dedicated IP listed**: Large senders who want their own IP address won't find one on the plan list. Mailgun includes one at $90.
+- **High starting price for email alone**: Mailjet Premium sends 15,000 emails with automation for $29. Claritia's first paid plan is $59.
+- **A small free plan**: It has 500 campaign emails and 100 transactional ones a month. Mailjet's has 6,000 in total.
+- **App emails aren't tracked for opens or clicks**: You see delivery and bounces. Campaigns and workflows do show opens and clicks.
+- **No dedicated IP**: Large senders who want their own address should look at Mailgun, which includes one at $90.
 
 #### Claritia pricing
 
-[Plans](/pricing) differ mainly in how much you can send and how many social accounts you can connect:
+[Plans](/pricing) set three limits that matter here, and each yearly price is per month:
 
-- **Free**: $0, with 500 emails and one social account.
-- **Growth**: $59/month, or $47 billed yearly. 10,000 emails and 5 social accounts.
-- **Pro**: $199/month, or $159 billed yearly. 50,000 emails and 15 social accounts.
-- **Scale**: $499/month, or $399 billed yearly. 200,000 emails and 50 social accounts.
+- **Free**: $0, with 500 marketing emails, 100 app emails and one person.
+- **Growth**: $59/month, or $47 billed yearly. 10,000 of each kind and 5 social accounts.
+- **Pro**: $199/month, or $159 billed yearly. 50,000 of each kind and 15 social accounts.
+- **Scale**: $499/month, or $399 billed yearly. 200,000 marketing and 250,000 app emails, with 50 social accounts.
 
-If you run out on Growth, another 10,000 emails cost $15, and you can add that up to three times a month.
+If a newsletter runs over on Growth, another 10,000 marketing emails cost $15, up to three times a month. Packs don't raise the transactional limit.
 
 ### 2. Brevo
 
@@ -354,7 +377,7 @@ Prices on this list are based on different things, so it helps to work out one e
 | Tool and plan | Monthly bill | Welcome email? | What the free plan covers |
 |---|---|---|---|
 | Mailjet Premium | $29 | Yes | 6,000 emails, 200 a day |
-| Claritia Growth | $74 | Yes | 500 emails |
+| Claritia Growth | $74 | Yes | 500 emails, and 100 app emails |
 | Brevo Standard | More than $18 | Yes | 300 emails a day |
 | Sender Standard | $39 | Yes | 15,000 emails, 2,500 people |
 | MailerSend Hobby | $20.50 | No | 500 emails |
@@ -362,7 +385,7 @@ Prices on this list are based on different things, so it helps to work out one e
 | Mailgun Basic | $22.20 | No | 3,000 emails, 100 a day |
 | Loops Growth | $49 | Yes | 4,000 emails, 1,000 people |
 
-The MailerSend and Mailgun totals are the smallest paid plan plus the extra emails. The Claritia total is Growth plus one pack of 10,000.
+The MailerSend and Mailgun totals are the smallest paid plan plus the extra emails. The Claritia total is Growth plus one pack of 10,000 for the newsletters, and the receipts fit in its separate app email limit.
 
 Mailjet comes out well. Only two of the totals are lower for certain, and neither tool can send the welcome email. If email is all this company needs, paying Mailjet $29 is a perfectly good answer. With 2,400 people on the list, everything would fit in Sender's free plan.
 

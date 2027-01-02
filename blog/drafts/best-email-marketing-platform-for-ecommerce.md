@@ -47,48 +47,69 @@ The two price columns are for one weekly email to the whole list, which means 20
 | [Wix Email Marketing](#7-wix-email-marketing) | New Wix stores | Wix | Not public | Not public |
 | [Squarespace Email Campaigns](#8-squarespace-email-campaigns) | Squarespace stores that write now and then | Squarespace | Check its slider | Check its slider |
 
-These are monthly prices before tax and without sales, read on December 22, 2026, and on December 29 for Claritia. The middle plans are used where there's a choice: Comfort for MailerLite, and Standard for Omnisend and Mailchimp. Omnisend's second figure is for 23,500 people, because that's the nearest size we could read.
+These are monthly prices before tax and without sales, read on December 22, 2026, and on January 2, 2027 for Claritia. The middle plans are used where there's a choice: Comfort for MailerLite, and Standard for Omnisend and Mailchimp. Omnisend's second figure is for 23,500 people, because that's the nearest size we could read.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** stores that sell mainly through launches, seasonal products and sales
-- **Pricing:** plans from $59/month for 10,000 emails, plus a small free plan and a 14-day trial of Pro
-- **What stands out:** emails, social posts and a sign-up page for the same launch, drafted together
+- **Best for:** online stores whose sales come from launches, seasonal products and limited offers
+- **Pricing:** from $59/month for 10,000 emails, with no contact limit; small free plan and a 14-day trial of Pro
+- **What stands out:** the emails, social posts and sign-up form for a launch are planned together and measured by source
 
-[Claritia](/) is an AI marketing platform that turns a short description of a launch into a campaign. If you type "our new filament colors come out on Thursday, free shipping until Sunday," you get the emails, a sign-up page, and posts for Instagram, Facebook, LinkedIn and X, each with its own date. You edit whatever you don't like.
+[Claritia](/) is an AI marketing platform for email, social media and forms. For a [store](/solutions/ecommerce), it's a launch planner first and an automation tool second. It knows when a Shopify customer, order or unfinished checkout happens, but it doesn't keep a record of what each person bought. It also can't drop products into an email or show the revenue from one. Automatic store emails are for Shopify only.
 
-That helps most in [stores with a small team](/solutions/ecommerce), because launch week is also when everyone is busy packing orders. The marketing often gets written late, or the emails go out and the social posts never do.
+![A week of emails, posts and a form for one launch on Claritia's campaign calendar](/assets/blog/ui/ui-campaigns-calendar.webp)
 
-Shopify stores can use it for some everyday automations as well. A new customer, an order, or a checkout that's been unfinished for an hour can each start an email or a longer series.
+#### How a product launch works in Claritia
 
-It doesn't react to browsing, so nobody will get an email because they looked at a product. Cart reminders for WooCommerce, Wix and other builders aren't available either. For both of those, you'd want Klaviyo or Omnisend.
+1. **Set up the brand once.** You enter the store's address, and Claritia saves its logo, colors, fonts, photos and tone. Words to use, words to avoid and product claims can be added to the brand book.
+2. **Enter the offer.** For "our new filament colors come out on Thursday, free shipping until Sunday," Tia, the AI agent, returns a dated plan: a teaser, the launch email, a last-day reminder, posts and an early-access form.
+3. **Edit and schedule.** You change any line, add your product photos, and move pieces on the calendar. Dragging a scheduled social post moves the real post, while an email's send time is changed in the email itself.
+4. **Read what worked.** The campaign's Results tab counts sign-ups by source and by piece, so an Instagram teaser can be compared with the first email.
+
+#### Key features for online stores
+
+- **Launch emails with a deadline:** a countdown block shows the time left in the offer. Gradual Send spreads a large campaign over 2 to 72 hours, which helps if you don't want everyone in the store at once.
+- **Send times by person:** Intelligent Send picks each customer's hour from 180 days of opens and clicks. People without a history get the email at 10:00 in their own time zone.
+- **Shopify workflows:** a new customer can start a welcome series, an order can start care tips, and a checkout left for an hour can start a reminder. Each workflow allows delays, branches and up to 50 steps.
+- **Campaign templates you make yourself:** save this year's Black Friday campaign and reuse it next year with a new start date. The pieces and tasks come along, so you edit a plan that already exists.
+- **Groups by behavior with email:** segments can use engagement, country, tags, joining date and clicks from any campaign in the past 1 to 365 days. You could send early access to active readers and a shorter reminder to quiet ones.
+- **Waitlist forms:** ask for a color or size, close the form on a date or after a set number of sign-ups, and place it in the store, in a popup or behind a QR code on the packaging.
+
+![Sign-ups from one campaign in Claritia, counted for each email and social post](/assets/blog/ui/ui-campaigns-results.webp)
+
+#### Who benefits most
+
+- **Founders who pack orders in launch week** can have every email and post written and dated before the stock arrives.
+- **The person running social media** gets posts that match the offer in the email, with a separate version for each network.
+- **Seasonal stores** pay for a busy November and can send less in February, without deleting old customers.
 
 #### Claritia pros and cons
 
-Claritia fits a store whose sales come in waves, where the difficult part is getting the announcement written and posted on time. You also get a social media scheduler and a form builder in the same subscription.
+If you announce something new every few weeks and currently use one tool for email, another for posts and another for forms, Claritia brings that work into one place.
 
-A store that sells steadily all month, with customers who come back when they run out, will get more from automatic emails tied to orders and browsing. Klaviyo is stronger there, and Omnisend is a cheaper way to get most of it.
+For replenishable products, where the next email should depend on the last order, take Klaviyo. Omnisend does most of the same for less, and it also works with WooCommerce, BigCommerce and Wix. A small Shopify store with simple needs pays far less with Shopify Messaging.
 
 **Where Claritia shines:**
-- **One brief covers every channel**: You explain the offer once, and the emails, posts and page are written from the same information.
-- **Old customers are free to keep**: There's no contact limit on any plan, so you can keep seasonal buyers on file all year.
-- **Seasonal volume is easy to add**: On Growth you can buy 10,000 more emails for $15 in a busy month, up to three times.
+- **The whole launch is visible**: Emails, posts, forms and tasks are on one calendar, so a missing reminder is easy to spot before the day.
+- **Past customers cost nothing to keep**: The price depends on emails sent, which suits a store with 20,000 buyers and two big sales a year.
+- **Extra volume for peak months**: Growth can add 10,000 emails for $15, up to three times.
 
 **What could be improved:**
-- **Cart emails only work with Shopify**: That rules it out as the main tool for many WooCommerce and Wix stores.
-- **It can't see browsing**: If your customers look at a product four times before buying, you won't be able to act on that.
-- **Texts need another account**: You can send them, but only by connecting your own Twilio account, which bills you separately.
+- **No order history**: You can't build a group of people who bought a printer but never bought filament. A refill reminder has to be timed from the order that started it.
+- **No store products in emails, and no revenue reports**: Photos, prices and links go in by hand, and sales have to be read in your store's own analytics.
+- **Shopify only for store events**: On WooCommerce, Wix or Squarespace you can send newsletters and use forms, but there's no cart email.
+- **Browsing isn't tracked**: A customer who views the same printer four times won't get an email about it.
 
 #### Claritia pricing
 
-The main difference between the [plans](/pricing) is how many emails you can send:
+The [plans](/pricing) differ mainly in monthly volume, and a weekly email to 5,000 people needs 20,000 emails:
 
 - **Free**: $0. 500 emails a month, one person and one social account.
-- **Growth**: $59/month, or $47 with yearly billing. 10,000 emails.
-- **Pro**: $199/month, or $159 with yearly billing. 50,000 emails, and extra packs cost $10 for 10,000.
-- **Scale**: $499/month, or $399 with yearly billing. 200,000 emails.
+- **Growth**: $59/month, or $47 with yearly billing. 10,000 emails, so 20,000 come to $74 with one extra pack.
+- **Pro**: $199/month, or $159 with yearly billing. 50,000 emails. Three packs at $10 each bring it to 80,000 for $229.
+- **Scale**: $499/month, or $399 with yearly billing. 200,000 emails and 50 social accounts.
 
 ### 2. Shopify Messaging
 

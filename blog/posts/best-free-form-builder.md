@@ -4,7 +4,7 @@ description: Find the best free form builder for 2027. Compare free plan limits,
 category: Forms
 kind: form
 date: 2026-11-02
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 Most form builders will let you make a form for nothing. The differences show up later, when the form is live and you find out that it stops at 30 answers, that your colleague can't log in, or that taking a payment needs a plan you didn't know about.
@@ -94,7 +94,7 @@ This table shows what each free plan includes, who can log in, and the price of 
 | [Cognito Forms](https://www.cognitoforms.com/) | Order forms with totals | 100 entries a month | 1 | $19 a month |
 | [Paperform](https://paperform.co/) | Trying a page-style builder | 30 submissions a month | Unlimited | $49 a month |
 
-We read prices and limits on each company's own pages on December 22, 2026, and Claritia's on December 29. Zoho Forms is the exception: its limits are from December 26 and its price is from December 29.
+We read prices and limits on each company's own pages on December 22, 2026, and Claritia's on January 2, 2027. Zoho Forms is the exception: its limits are from December 26 and its price is from December 29.
 
 ## 1. Claritia
 
@@ -102,15 +102,21 @@ We read prices and limits on each company's own pages on December 22, 2026, and 
 
 - **Best for:** small businesses that want to email everyone who fills in a form
 - **Pricing:** Free plan; paid plans at $59, $199 and $499/month; 14-day trial without a card
-- **What stands out:** the form and the email that follows it are made in the same place
+- **What stands out:** the free plan includes the emails after the form, with timing and branches
 
-[Claritia](/) is an AI marketing platform with a form builder inside it, alongside email, social posts and campaigns. That makes it different from most of this list, where the form is the main product and marketing emails happen somewhere else.
-
-You can describe the form you want in a sentence, start from one of 1,000 templates, or drag and drop the fields yourself. The sign-up form in this picture came from one short request, and the phone field was added by asking for it:
+[Claritia](/) is an AI marketing platform with forms, email, workflows and social posts. Its Free plan has most of the form features and a small monthly allowance: 100 submissions and 500 emails, for one person. That's far below the 1,000 answers at Fillout, and Tally has no set limit. Choose it for the follow-up, and choose one of those two for volume.
 
 ![Claritia building a workshop sign-up form from one sentence, with a phone field added on request](/assets/blog/ui/ui-forms-build.webp)
 
-Multi-page forms, conditional logic, calculations and file uploads are on every plan, the free one included, and there's no cap on how many forms you make. When the form is done, Claritia drafts an email to go with it. After that, each new sign-up gets something like this without you having to remember:
+### How the free plan works, step by step
+
+1. **Make the form.** Describe it to Tia, the AI agent, pick one of over 1,000 templates, or import a Google Forms, Typeform or Tally link. A whole form from Tia uses about 10 of your 100 monthly credits. Building by hand doesn't need any.
+2. **Set the rules.** Show a question by an earlier answer, add a calculation, or split the form into pages with a save-and-continue link.
+3. **Share it.** Use a link, a QR code, an embed or a popup. Free forms carry a Claritia badge.
+4. **Edit the emails.** Every form comes with a confirmation to the person and a notice to you. You can change the wording and timing, and add more, at $0.
+5. **Read the answers.** Submissions are in a table with search, CSV and PDF, and results show how many people reached each page.
+
+For a dashboard workshop, the confirmation could say this:
 
 :::email
 from: Your analytics app team
@@ -121,30 +127,47 @@ button: See how to join
 pop: bolt | Sent after each sign-up | In your own wording
 :::
 
-As a purely free form builder, it's one of the smaller offers here. After the trial you get 100 submissions a month, compared with 1,000 at Fillout and no set limit at Tally.
+### Key features you get for $0
+
+- **Conditional logic and formulas:** questions can appear when they apply, choices can skip a page, and a calculation can total a price or a quiz score.
+- **File uploads up to 20 MB:** people can attach a screenshot, a CV or a log file without an upgrade.
+- **Workflows:** delays of up to 365 days, if/else branches, Slack messages and webhooks are included. They share the 500 emails a month, so keep a series short if many people sign up.
+- **A contact list:** everyone who submits is saved, and no plan charges by the number of contacts. You can send the next newsletter to them from the same allowance.
+- **Google Sheets, Airtable and Notion:** these connections are on Free. CRMs such as HubSpot start on Growth.
+- **Sign-up controls:** a closing date, a submission limit, a bot check and double opt-in are all in Settings.
+
+![The Share options for a form, with a link, embed code and five ways to show it on a page](/assets/blog/ui/ui-forms-share.webp)
+
+### Who benefits most
+
+- **Solo founders** can take demo requests, send a first reply and a later check-in, and pay nothing until volume grows.
+- **Developer advocates and community leads** can run a monthly workshop with reminders on fewer than 100 sign-ups.
+- **Early-stage product teams** can open a waitlist, close it at a set number and email the list when the beta starts.
+- **Freelance developers** can offer a quote form that estimates a price.
 
 ### Claritia pros and cons
 
 Claritia is worth a look if a form is the start of a conversation, such as a workshop booking, a quote request or a newsletter sign-up. You'd otherwise need a form tool, an email tool and something to connect the two.
 
-If you only need to collect answers and read them, you'd be paying for things you won't use. Tally or Fillout will take far more submissions for free, and both accept payments at $0.
+If you only collect answers and read them, Tally or Fillout will take far more for free, and both accept payments at $0. For a staff survey, Google Forms is simpler.
 
 **Where Claritia shines:**
-- **Follow-up emails are free too**: An email can go out after each submission even on the Free plan, which also covers 500 emails a month. Fillout and Paperform keep emails to respondents for paid plans.
-- **All the form features are there from the start**: Logic, calculations and uploads don't depend on your plan, so you won't build half a form and then hit an upgrade message.
+- **Follow-up emails are free too**: The confirmation and the later messages work on the Free plan. Fillout and Paperform keep emails to respondents for paid plans.
+- **Going over the limit doesn't lose answers**: The 101st submission is saved and stays hidden until the next month or an upgrade.
 - **Paid plans don't charge per person**: Teammates are unlimited from Growth up, while Jotform sticks to one user on everything below Enterprise.
 
 **What could be improved:**
-- **The Free plan is small**: It's for one person, with 100 submissions a month and the Claritia badge on your forms.
-- **You can't take payments for free**: Stripe payments work in the 14-day trial, and after that they start on Growth. If money has to change hands on the form, start with Tally or Cognito Forms.
-- **There's no built-in meeting booking**: You'd link to a separate scheduling tool, whereas Fillout has booking built in.
+- **The allowance is small**: It covers all your forms together, so one popular form can use the month's 100 in a few days.
+- **You can't take payments for free**: They work in the 14-day trial, and after that they start on Growth. If money has to change hands on the form, start with Tally or Cognito Forms.
+- **The first upgrade is a big one**: Growth is $47 a month billed yearly. Fillout's is $15.
+- **Booking comes from another tool**: You can put a Calendly or Google Calendar page on the thank-you screen, whereas Fillout has booking built in.
 
 ### Claritia pricing
 
 The trial lasts 14 days and doesn't ask for a card. It includes 1,000 emails, 250 submissions and 100 AI credits. After that you're on the Free plan unless you choose one of the [paid plans](/pricing):
 
 - **Free**: $0. 100 submissions, 500 emails and 100 AI credits a month for one person.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, plus payments, e-signatures and CRM connections such as HubSpot.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions and 10,000 emails, plus payments, signatures, CRM connections and no badge.
 - **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
 - **Scale**: $499/month, or $399 billed yearly. Unlimited submissions, 200,000 emails, Salesforce and your own form domain.
 
@@ -539,7 +562,7 @@ Usually, yes. Tally, Fillout, Jotform, Cognito Forms, Paperform and Claritia all
 
 ### Can people book a meeting through a free form?
 
-They can with Fillout, which has scheduling forms on its free plan, and with Paperform, which includes bookings. With Claritia you'd add a link to your own scheduling tool.
+They can with Fillout, which has scheduling forms on its free plan, and with Paperform, which includes bookings. With Claritia, the thank-you page can show the calendar from your own scheduling tool.
 
 ### When is it worth paying for a form builder?
 

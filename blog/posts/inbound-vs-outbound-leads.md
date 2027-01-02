@@ -4,7 +4,7 @@ description: Inbound vs outbound leads explained: who reaches out first, how war
 category: Forms
 kind: form
 date: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 An inbound lead contacts you first. An outbound lead is someone you contacted first. That single difference decides how warm the person is, how fast you need to act and where your team's hours go.
@@ -260,23 +260,31 @@ Cold email also has legal limits that differ by country. Check the rules where y
 
 ## Tools for inbound and outbound leads
 
-A shared spreadsheet and your normal inbox are enough until leads arrive faster than one person can track. The first tool here is for inbound, the second is for outbound, and the last two track both. Plan details for lemlist and Close were read in November 2026, and HubSpot's on December 26.
+A shared spreadsheet and your normal inbox are enough until leads arrive faster than one person can track. The first tool here is for inbound, the second is for outbound, and the last two track both. Plan details for lemlist and Close were read in November 2026, HubSpot's on December 26, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-[Claritia](/) is an agentic marketing platform that keeps your forms, email, social posts and campaigns together. It only covers the inbound side. It suits teams that want every inquiry to get an answer, even when nobody is at a desk:
+[Claritia](/) is an agentic marketing platform that keeps your forms, email, social posts and campaigns together. It only covers the inbound side. There's no prospect database, no cold email sequence and no calling, so outbound needs another tool from this list.
 
-- **Forms:** build one from a sentence, from your website, or from one of 1,000 templates.
-- **Follow-up:** it drafts each email in your brand's voice.
-- **CRM:** on every paid plan, from $59 a month or $47 billed yearly, leads go to HubSpot, Pipedrive, Attio and others.
+**How an inbound lead moves through it:** someone fills in your form, and Claritia saves them as a contact with their answers, the page, the referrer and the campaign tags. The form's workflow then sends a confirmation to them and a notice to your team. After that, it follows the steps you've added. The workflow in this picture sends a report, waits two days until 9:00, and sends a different email depending on whether the person clicked in the first one:
 
-With HubSpot connected, the same person has matching details in both tools:
+![A Claritia workflow for a report download, with an email, a two-day delay and two different follow-ups](/assets/blog/ui/ui-app-email.webp)
 
-![A contact in HubSpot and in Claritia with the same details, kept in sync both ways](/assets/blog/ui/ui-email-crm-sync.webp)
+**What you get for the inbound side:**
 
-**Look elsewhere if** you need cold outreach or built-in meeting booking. For bookings, you'd link to your scheduling tool from the thank-you screen or the first email.
+- **Forms:** you can build one from a sentence, from a screenshot or from one of more than 1,000 templates. Logic hides questions that don't apply.
+- **Follow-up:** Tia, the AI agent, drafts each email in your brand's voice. Steps include delays, if/else branches, a wait for a click and Slack messages.
+- **Your sending reputation:** it's kept for people who asked to hear from you. Every contact has a consent basis, and the default cap is 3 marketing emails per person in 7 days.
+- **CRM:** on every paid plan, form answers go to HubSpot, Pipedrive, Attio, Close and others. This runs one way. Only Salesforce, on Scale, also sends changes back.
+- **Source reporting:** sign-ups are counted by source and by the email or post that brought them, which keeps inbound numbers apart from outbound ones.
+
+**Who benefits most:** small B2B teams where the same person sells and answers the website. Inquiries get a reply during calls, and that person can spend the free hour on the outbound list.
+
+**What it costs:** Free covers 100 submissions and 500 emails a month. Growth is $59 a month, or $47 billed yearly, with 2,500 submissions, 10,000 emails and unlimited teammates.
+
+**Look elsewhere if** you need cold outreach, lead scores or automatic owners for new leads. lemlist covers the outreach, and HubSpot Sales Hub or Close can track who owns each lead. Claritia can show an outside calendar, such as Calendly, on the thank-you page, but it has no scheduler itself.
 
 ### 2. lemlist
 

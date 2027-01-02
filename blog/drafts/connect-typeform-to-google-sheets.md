@@ -159,13 +159,13 @@ You want it live when more than one person uses the sheet, because a downloaded 
 
 In all of this, somebody still has to open the sheet and write to each new person. On a busy week, that's what doesn't get done.
 
-[Claritia](/) takes over that part. You can keep your Typeform. Each answer comes into Claritia, goes on to [Google Sheets](/integrations/google-sheets) as a row, and starts a welcome email. The person who signs up on Wednesday night gets the video call link and a short list of what to prepare, and nobody on the team has to be online to send it.
+[Claritia](/) takes over that part when the form is built there. Paste your Typeform's link under New form and its questions come over, but not its logic, scores or payments. Each answer then goes to [Google Sheets](/integrations/google-sheets) as a row and starts a welcome email. The person who signs up on Wednesday night gets the video call link and a short list of what to prepare, and nobody on the team has to be online to send it.
 
 ![Claritia's list of connected tools, with HubSpot, Slack and Sheets switched on](/assets/blog/ui/ui-forms-integrations.webp)
 
-If you build the form in Claritia too, we can answer the editing question properly: add a question, and the sheet gets a new column for it with the next answer.
+It also handles edits to the form. Add a question, and the sheet gets a new column for it with the next answer.
 
-Both connections are on every plan and in the trial. Growth is $59 a month, or $47 billed yearly, with 2,500 form answers and 10,000 emails a month. If rows in a spreadsheet are all you're after, you don't need it. Typeform's own connection does that already. Our [Typeform page](/integrations/typeform) shows how the two work together.
+You can also keep your Typeform and connect it. Claritia then saves each person as a contact you can write to, but the answer doesn't start an email or reach your sheet through Claritia. Both connections are on every plan and in the trial. Growth is $59 a month, or $47 billed yearly, with 2,500 form answers and 10,000 emails a month. If rows in a spreadsheet are all you're after, you don't need it. Typeform's own connection does that already. Our [Typeform page](/integrations/typeform) shows how the two work together.
 
 ## Conclusion
 

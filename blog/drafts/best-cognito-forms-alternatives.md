@@ -18,13 +18,13 @@ This guide compares seven alternatives on how well they handle prices, whether t
 
 Cognito Forms is an online form builder with payments, approvals and a client portal. The free Individual plan has 100 entries a month and already takes payments. Pro raises that to 2,000 entries and adds e-signatures, along with a way for people to save a form and finish it later. Team adds approvals, the client portal and five users.
 
-Its repeating section is the feature that's hardest to replace. Someone booking a training course for their team fills in one colleague's details, presses a button, and the same questions appear again for the next one. We only found something similar on the pages of two tools in this list, and both are for WordPress.
+Its repeating section is the feature that's hardest to replace. Someone booking a training course for their team fills in one colleague's details, presses a button, and the same questions appear again for the next one. In this list, Claritia has a repeating group, and we found something similar on the pages of two more tools, both for WordPress.
 
 ## What to look for in a Cognito Forms alternative
 
 Before you compare prices, look at what your current form does and check these points:
 
-- **Does it need to repeat questions?** If it does, start with the WordPress plugins below. The workaround elsewhere is to ask "How many people are coming?" and then show that many blocks of questions. You have to build each block by hand, but it's manageable if nobody ever signs up more than four.
+- **Does it need to repeat questions?** If it does, start with Claritia or the WordPress plugins below. The workaround elsewhere is to ask "How many people are coming?" and then show that many blocks of questions. You have to build each block by hand, but it's manageable if nobody ever signs up more than four.
 - **What does the price depend on?** Multiplying days by people is easy for most calculators. A discount that only applies sometimes, or a deposit worked out from the total, is where you need to test.
 - **How many people need to log in?** Some tools here charge nothing for extra users, and one of them only allows a single user until you reach a custom plan.
 - **Do people stop halfway?** Long sign-ups often need a save-and-finish-later option, and it's sometimes kept for the paid plans.
@@ -36,7 +36,7 @@ The last column is the cheapest paid plan that suits three people, billed yearly
 | Tool | Best for | Adds up prices | Takes payments | Repeats a section | Finish later | Three people, a year |
 |---|---|---|---|---|---|---|
 | Cognito Forms | Comparison | Yes | Free plan | Yes | Pro | $588 |
-| [Claritia](#1-claritia) | Emails after the sign-up | Every plan | Growth | Not listed | Every plan | $564 |
+| [Claritia](#1-claritia) | Emails after the sign-up | Every plan | Growth | Yes | Every plan | $564 |
 | [Fillout](#2-fillout) | Extra logins at no cost | Free plan | Free plan | Not listed | Free plan | $180 |
 | [Gravity Forms](#3-gravity-forms) | Repeating questions | Not listed | Pro | Yes | Not listed | $159 |
 | [WPForms](#4-wpforms) | Paid forms on WordPress | Pro | Pro | In its updates | Pro | $399 |
@@ -44,48 +44,69 @@ The last column is the cheapest paid plan that suits three people, billed yearly
 | [Paperform](#6-paperform) | Selling with pictures | Pro | Free plan | Not listed | Free plan | $588 |
 | [Jotform](#7-jotform) | Ready-made templates | Not listed | Free, 10 a month | Not listed | Not listed | Ask |
 
-We read Claritia's prices on December 29, 2026, and all the others on December 22.
+We checked Claritia's prices and features on January 2, 2027, and read all the others on December 22, 2026.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** sign-ups that need several emails afterwards
-- **Pricing:** free for one person; form payments start on Growth at $59/month
-- **What stands out:** the form and the emails that follow it are set up in the same place
+- **Best for:** priced sign-up forms that need several emails afterwards
+- **Pricing:** Free plan with calculations; form payments start on Growth at $59/month, or $47 billed yearly
+- **What stands out:** the sum, the payment, the confirmation and the later emails all belong to one form
 
-[Claritia](/platform/forms) is an AI marketing platform that combines forms and landing pages with email, social posts and campaigns. You can describe a form in a sentence or two and have it built for you, or start from a template and drag the questions into place.
+[Claritia](/platform/forms) is an AI marketing platform with a form builder, email, workflows and social posts. For someone leaving Cognito Forms, three parts matter: formulas that work out a price, a repeating group for sign-ups with several people, and a workflow that writes to each person after they submit. It has no client portal and no approval steps for entries.
 
-For a paid sign-up, the useful part is what comes next. A completed form can start an email workflow that confirms the booking, sends the course materials a few days later, and follows a different path depending on the answers. Because everyone who signs up is saved as a contact, you can also invite last year's attendees to the next course.
+![A team plan quote worked out from 40 people, with onboarding added only when it's chosen and a 20% deposit due through Stripe](/assets/blog/ui/ui-forms-plan-quote.webp)
 
-The form builder includes calculations, conditional questions and save-and-finish-later on every plan. You can charge the full amount or a deposit through [Stripe](/integrations/stripe), PayPal or Square, but payments only start on Growth. On the Free plan you can check that the price is right, although you can't collect it.
+#### How a priced form works in Claritia
 
-Compared with Cognito Forms, Claritia does more after the form and less inside it. There's no repeating section, client portal or approval process for entries.
+1. **Start the form.** Describe it to Tia, the AI agent, or give her a screenshot or PDF of the Cognito form and she rebuilds the questions. You can also pick one of more than 1,000 templates, or paste the questions in as text.
+2. **Write the formula.** A calculation takes numbers from the answers and combines them. In the quote above, 40 people at $52 come to $2,080. Onboarding adds $480 because that question was answered Yes, and 20% of the $2,560 total is $512.
+3. **Connect a payment account.** The form charges through your own [Stripe](/integrations/stripe), PayPal or Square. The amount can be fixed, or it can be the result of the calculation, which is how a deposit works.
+4. **Check the paths.** Test logic shows which pages a given set of answers leads to, so you can run your sample sign-up before publishing.
+5. **Edit what follows.** Each new form already has a workflow with a confirmation email for the customer and an alert for your team. You add delays, conditions and more emails after those two.
+
+#### Key features
+
+- **Calculations:** formulas support if, min, max and rounding. An "if" gives a discount only to groups of ten or more, and "max" keeps a minimum charge in place for small orders.
+- **Repeating group:** the same set of questions can be filled in again for each person. A company booking API training for six engineers enters six names and emails in one submission.
+- **Conditional questions and pages:** a question can appear because of an earlier answer, and a choice can skip ahead or end the form early. The Logic menus take one condition each. Tia can write rules that combine several with "and" or "or".
+- **Save and continue later:** on a form with several pages, people can leave and return through a link that works for 30 days. Cognito Forms keeps this for Pro, and here it's on Free.
+- **A limit on sign-ups:** a form can close on a date or after a set number of submissions. It counts submissions and not seats, so a 20-seat course needs one sign-up per person for this to work.
+- **Emails timed to the event:** a delay can count back from a date, so joining details go out three days before the course begins. An if/else branch, with up to 10 conditions, can send different material to beginners and experienced users.
+
+#### Who benefits most
+
+- **Training and customer education leads** at software companies can sell seats, collect attendee names and send joining details from one setup.
+- **Founders who quote by the seat** let buyers see a total before any sales call.
+- **Operations managers** get answers in a searchable table with CSV and PDF export, and can send a copy to Google Sheets or Airtable.
+- **Marketers** keep every attendee as a contact with consent recorded, ready to hear about the next course.
 
 #### Claritia pros and cons
 
-Claritia fits a small team that writes the same set of emails after every sign-up. At $47 a month billed yearly, it costs a little less than Cognito Forms' Team plan and includes the email tool.
+A small team that sends the same set of messages after every sign-up gets the most from Claritia. Billed yearly, Growth costs $564, a little under the $588 of Cognito Forms' Team plan, and it covers the email tool too.
 
-If your form depends on repeating sections, look at Gravity Forms instead. If outside clients log in to see their entries, you're better off staying on Cognito Forms.
+Stay on Cognito Forms if outside clients log in to see their entries, or if a manager has to sign off each one. If your site runs on WordPress and the form is the whole job, Gravity Forms costs far less.
 
 **Where Claritia shines:**
-- **Follow-up runs by itself**: Confirmations, reminders and thank-you emails can all start from the form, so nobody has to export a list and write to people by hand.
-- **Teammates are included**: Paid plans have unlimited users, while Cognito Forms' Team plan stops at five.
-- **Pricing logic isn't held back**: Calculations work on the Free plan, so you can rebuild your form and check the sums before you pay.
+- **You can prove the math for free**: Formulas, the repeating group and conditional questions are all on the Free plan. Rebuild the form, enter a known order and compare totals before paying anything.
+- **Every teammate gets a login**: Paid plans have no user limit, while the Team plan at Cognito Forms ends at five.
+- **The follow-up reads the form**: The plan, the seat count or the course someone chose can decide which email they get next.
 
 **What could be improved:**
-- **No repeating section**: You'd need to build a block of questions for each attendee and show the right number.
-- **Free forms can't take money**: Payments start at $59 a month, which is a big step if you only have a few paid sign-ups a year.
-- **It's more than a form builder**: If you never plan to send marketing emails, you'd be paying for a lot you don't use.
+- **No payments on Free**: The 14-day trial lets you test a charge. After that it takes Growth, which is a big step for a few paid sign-ups a year.
+- **One-time charges only**: It can take a deposit or a full price in five currencies, but it can't bill a subscription or collect installments by itself.
+- **No portal and no entry approvals**: People can't sign in to see past submissions, and an entry can't be routed from one colleague to another for a decision.
+- **You pay for a wider product**: Campaigns and social posts come with every plan, including for teams that will only open the forms.
 
 #### Claritia pricing
 
-[Plans](/pricing) go by the size of your marketing, and the form limits rise with them:
+Submissions and email volume set the price, and [no plan](/pricing) charges for contacts:
 
-- **Free**: $0 for one person, with 100 submissions and 500 emails a month.
-- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails and form payments.
-- **Pro**: $199/month, or $159 billed yearly. 10,000 submissions and 50,000 emails.
-- **Scale**: $499/month, or $399 billed yearly. Unlimited submissions and 200,000 emails.
+- **Free**: $0 for one person. 100 submissions and 500 emails a month, with a Claritia badge on the form.
+- **Growth**: $59/month, or $47 billed yearly. 2,500 submissions, 10,000 emails, payments, signatures and no badge.
+- **Pro**: $199/month, or $159 billed yearly. Room for 10,000 submissions and 50,000 emails, and confirmations can come from your own domain.
+- **Scale**: $499/month, or $399 billed yearly. No cap on submissions, with 200,000 emails and your own domain for forms.
 
 ### 2. Fillout
 
@@ -384,7 +405,7 @@ Yes. Tally and Fillout both calculate prices and take payments on their free pla
 
 ### Which alternative is best at calculations?
 
-Fillout, Tally and Claritia all include them for free, so you can enter the sample sign-up above in each one and compare the answers. If you also need repeated questions, Gravity Forms is the first to try.
+Fillout, Tally and Claritia all include them for free, so you can enter the sample sign-up above in each one and compare the answers. If you also need repeated questions, try Claritia's repeating group, or Gravity Forms on a WordPress site.
 
 ### Does any of these tools have a client portal?
 

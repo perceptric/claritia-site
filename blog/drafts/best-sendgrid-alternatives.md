@@ -45,7 +45,7 @@ Some alternatives handle newsletters as well, and that splits this list in two:
 
 | Tool | Best for | Email history | Entry price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Receipts and newsletters in one design | Not listed | $59, or a free plan |
+| [Claritia](#1-claritia) | Receipts and newsletters in one design | 30 days | $59, or a free plan |
 | [Resend](#2-resend) | A free plan that doesn't expire | 30 days | $20, or a free plan |
 | [Postmark](#3-postmark) | Looking up older emails | 45 days | $15, or a free plan |
 | [Brevo](#4-brevo) | One low bill for both kinds of email | Not listed | $9, or a free plan |
@@ -54,48 +54,71 @@ Some alternatives handle newsletters as well, and that splits this list in two:
 | [Mailtrap](#7-mailtrap) | Testing emails safely | 3 to 30 days | $15, or a free plan |
 | [MailerSend](#8-mailersend) | Editing app emails without code | 1 to 30 days | $7, or a free plan |
 
-The prices come from each company's pricing page and were read on December 22, 2026 (December 29 for Claritia).
+The prices come from each company's pricing page and were read on December 22, 2026 (January 2, 2027 for Claritia).
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
 - **Best for:** small teams that want their receipts and newsletters to look alike
-- **Pricing:** Free up to 500 emails a month; then $59 for 10,000, $199 for 50,000 or $499 for 200,000
+- **Pricing:** Free with 100 app emails and 500 marketing emails a month; paid plans at $59, $199 and $499
 - **What stands out:** app email, newsletters and automation are one product with one bill
 
-[Claritia](/) is an AI marketing platform that also sends transactional email. If two SendGrid bills are what's bothering you, this is the most complete way to get rid of one, because newsletters, automated emails and receipts all come out of the same monthly allowance.
+[Claritia](/) is an AI marketing platform that also sends transactional email. It replaces both SendGrid products with one subscription: an API for receipts and sign-in codes, and an editor with automation for newsletters. They're still counted separately inside the plan, so a large newsletter can't use up the emails your app needs. It isn't a cheap way to send app email alone. SendGrid's first plan has 50,000 app emails for $19.95, and in Claritia that volume takes the $199 plan.
 
-They share a design as well. In a lot of small companies, a developer wrote the order confirmation years ago and someone else designed the newsletter last spring, and the two look unrelated. In Claritia you design the receipt with the same colors and fonts as everything else, and your website sends it with [one API call](/platform/email). Anyone on the team can change the wording later.
+#### How Claritia replaces both SendGrid products
 
-For newsletters, you describe what you want to say and get a finished draft to edit. Social posts, forms and landing pages are part of the plan too.
+1. **Prove you own the domain.** A wizard recognizes your DNS host and gives you the DKIM, SPF and DMARC records to paste in.
+2. **Recreate the app emails.** You can send the HTML you have now through the API, or rebuild each message in the visual editor and call it by its ID.
+3. **Switch the calls.** Single messages go to [one endpoint](/platform/email) and batches of up to 100 to another. An idempotency key on a request prevents a duplicate if your server tries again.
+4. **Listen for the results.** Signed webhooks report when a message is delivered, bounces, is marked as spam or gets a reply, much like SendGrid's event webhook.
+5. **Move the newsletter.** The contact list comes in as a CSV, and Tia, the AI agent, can draft the next issue from a short description in the same brand as your receipts.
 
-Claritia isn't trying to be a cheap sending service. SendGrid gives you 50,000 app emails for $19.95, while the Claritia plan with the same volume is $199. You'd be paying for the marketing side, so it only makes sense if you'll use it.
+![A receipt with an order total, the API request behind it, and a log of app emails marked as delivered in Claritia](/assets/blog/ui/ui-email-transactional.webp)
+
+#### Key features
+
+- **A longer search window:** the log has tabs for delivered, scheduled and problem emails. You can open one, see what happened at each step, read the data it was sent with, and resend it. The data and the resend last 30 days, compared with three days of search on SendGrid Essentials.
+- **Automation without a second product:** workflows with delays, branches and A/B splits are on every plan. On SendGrid they need Marketing Campaigns Advanced, from $60.
+- **Sending that protects your domain:** campaigns warm up by themselves over eight weeks, and sending pauses at 4% hard bounces or 0.2% complaints. From Pro, a report splits bounces and complaints by mailbox provider, so you can see if only Outlook is refusing you.
+- **Newsletter tests:** up to four versions of a subject line or a whole email go to a share of the list, 20% by default. Claritia then sends the better one to the others.
+- **Scheduling and attachments:** an app email can be set up to seven days ahead and carry five files, up to 10 MB together.
+- **Honest open rates for campaigns:** automatic opens from Apple's privacy feature and clicks from bots are left out of the report.
+
+![Two subject lines for an April newsletter compared in Claritia, with click rates of 3.1% and 4.6%](/assets/blog/ui/ui-email-ab-test.webp)
+
+#### Who benefits most
+
+- **Founders who pay two SendGrid bills** get one plan, one login and one place to look when something goes wrong.
+- **Whoever writes the newsletter** can also correct a receipt or a refund notice, since both are edited the same way.
+- **Support staff** can answer "I never got it" for anything sent in the past month.
+- **Growing teams** can add everyone on a paid plan. SendGrid Essentials allows one extra person.
 
 #### Claritia pros and cons
 
-Consider Claritia if a small team writes the newsletter, keeps the receipts up to date and runs the social accounts. It takes the place of SendGrid's two products and a couple of other tools.
+Consider Claritia if a small team writes the newsletter, keeps the receipts up to date and runs the social accounts. Forms and posts for LinkedIn, Instagram, X and Facebook are in the same plan, so it can replace those tools too.
 
-If only your app sends email, start with Resend instead. And if you send enough to need your own IP address, SendGrid Pro or Mailgun will suit you better, as Claritia doesn't list one.
+If only your app sends email, start with Resend. If you need your own IP address, SendGrid Pro or Mailgun will suit you better.
 
 **Where Claritia shines:**
-- **One bill for all your email**: Receipts, campaigns and welcome series share an allowance, and automation doesn't cost extra as it does on SendGrid.
-- **Everyone can have a login**: Teammates are unlimited on paid plans, compared with one extra person on SendGrid Essentials.
-- **Contacts are free to store**: SendGrid's newsletter plans go up with your list size. Here, only the emails you send count.
+- **Two products become one**: Receipts, campaigns and automated series share templates, contacts and a bill.
+- **Ten times SendGrid's history**: 30 days of message data comes with each plan, Free included.
+- **Contacts are free to store**: SendGrid's newsletter plans go up with your list. Claritia's price follows the emails.
 
 **What could be improved:**
-- **Expensive for app email only**: Every other service in this guide costs less if receipts are all you need.
-- **History isn't documented**: There's a log of who received and opened each email, but the pricing page doesn't say how far back it goes.
-- **A modest free plan**: 500 emails a month is enough to try it with a small project, and less than Mailtrap, Resend or Mailgun offer.
+- **Expensive for app email**: Growth includes 10,000 a month, and extra packs only add marketing emails. Above 10,000 receipts, you need Pro.
+- **A hard stop at the limit**: When the month's app emails run out, the API answers with a 429 error. Warnings go to the owners at 80% and 100%. MailerSend keeps sending and bills the difference.
+- **New accounts start slowly**: App email is limited to 1,000 a day at first. The limit doubles each week and is removed after six weeks, so move a busy app in stages.
+- **No opens or clicks for app emails**: Resend tracks both on every plan.
 
 #### Claritia pricing
 
 Paid [plans](/pricing) start with a 14-day trial of Pro, and no card is needed:
 
-- **Free**: $0. 500 emails a month and one person.
-- **Growth**: $59/month. 10,000 emails, with packs of 10,000 more at $15 each, up to three.
-- **Pro**: $199/month. 50,000 emails, with up to five extra packs at $10 each.
-- **Scale**: $499/month. 200,000 emails, with extra packs at $7.
+- **Free**: $0. 100 app emails and 500 marketing emails, for one person.
+- **Growth**: $59/month. 10,000 app and 10,000 marketing emails, sent at up to 2 app emails a second. Marketing packs of 10,000 are $15 each, up to three.
+- **Pro**: $199/month. 50,000 of each, at up to 10 a second. Up to five marketing packs at $10.
+- **Scale**: $499/month. 250,000 app and 200,000 marketing emails, at up to 30 a second. Marketing packs are $7.
 
 ### 2. Resend
 
@@ -391,7 +414,7 @@ To see how the bills compare, take a small company with an invoicing app as an e
 | Tool | Monthly bill | Newsletter included? | How far back can you look? |
 |---|---|---|---|
 | SendGrid | $34.95 | Yes, as a second product | 3 days on Essentials |
-| [Claritia](/pricing) | $89 | Yes | Not listed |
+| [Claritia](/pricing) | $199 | Yes | 30 days |
 | Resend | $60 | Yes, as a second plan | 30 days |
 | Postmark | $36 | Only through the API | 45 days |
 | Brevo | More than $9 | Yes | Not listed |
@@ -400,7 +423,7 @@ To see how the bills compare, take a small company with an invoicing app as an e
 | Mailtrap | $25 for receipts | A separate product | 5 days on Basic |
 | MailerSend | $35 for receipts | No | 7 days on Starter |
 
-The Claritia bill is Growth with two extra packs, and the Mailtrap one is Basic with 10,000 extra emails. MailerSend would be about $29.50 on Hobby with extra emails, but you'd only have one day of history.
+The Claritia bill is Pro, because 20,000 receipts are more than Growth's 10,000 app emails. The Mailtrap one is Basic with 10,000 extra emails. MailerSend would be about $29.50 on Hobby with extra emails, but you'd only have one day of history.
 
 SendGrid does well on price. Apart from Amazon SES, nothing here is so much cheaper that the saving alone would pay for the time it takes to move. The last two columns are better reasons to switch, along with the free plans if your project is still small.
 

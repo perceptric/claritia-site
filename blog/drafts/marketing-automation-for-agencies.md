@@ -219,9 +219,9 @@ Go with HighLevel if your clients need a pipeline and appointments, or if sellin
 
 Each client gets a [Claritia](/) workspace, with its own brand, voice and lists. It reads their website first, for the colors and the tone, so the first drafts already sound a bit like them. Then you paste in a workflow from your master copy with the brackets filled in, and it builds the steps and writes the emails. Invite the client (teammates are free on paid plans) and agree on who owns the workspace.
 
-This one waits two days, then goes one of two ways depending on whether the first email was opened.
+This one waits two days, then goes one of two ways depending on whether the person clicked in the first email.
 
-![A follow-up workflow in Claritia with a 2-day wait and a branch based on whether the first email was opened](/assets/blog/ui/ui-app-email.webp)
+![A follow-up workflow in Claritia with a 2-day wait and a split based on who clicked in the first email](/assets/blog/ui/ui-app-email.webp)
 
 A few things to know before you promise it to anyone. Claritia doesn't list a way to copy a workflow from one workspace to the next, which is another reason to keep that master document. There's no agency discount on the pricing page, though you can ask at hello@tryclaritia.com. And the automatic reply after a form only comes from the client's own domain on Pro, at $199 a month. Campaigns do on every plan.
 

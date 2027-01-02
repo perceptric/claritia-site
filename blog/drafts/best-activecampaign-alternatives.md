@@ -39,7 +39,7 @@ Here's what each tool costs a month for 5,000 contacts, four emails each and thr
 
 | Tool | Best for | Who can log in | Price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Teams that want campaigns drafted for them | Unlimited | $74 |
+| [Claritia](#1-claritia) | Teams that want ready-made workflows and drafted emails | Unlimited | $74 |
 | [MailerLite](#2-mailerlite) | Building automations by hand | 3 people | $49 |
 | [GetResponse](#3-getresponse) | Running webinars and courses | Not on the page | $95 |
 | [Moosend](#4-moosend) | Getting every main feature on one plan | 5 people | $48 |
@@ -48,48 +48,74 @@ Here's what each tool costs a month for 5,000 contacts, four emails each and thr
 | [Omnisend](#7-omnisend) | Online stores | Not on the page | $81 |
 | [Brevo](#8-brevo) | Big lists you email now and then | Up to 3 people | More than $42 |
 
-For comparison, ActiveCampaign costs $79 a month on Starter with one user, or $205 on Pro with three, and those are its yearly prices because the page doesn't show monthly ones. We read all of these on each company's own pages on December 22, 2026.
+For comparison, ActiveCampaign costs $79 a month on Starter with one user, or $205 on Pro with three, and those are its yearly prices because the page doesn't show monthly ones. We read all of these on each company's own pages on December 22, 2026, and Claritia's on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small teams that share the marketing and want the first draft done for them
+- **Best for:** small teams that share the marketing and run welcome, trial and reminder series more than long scoring trees
 - **Pricing:** Free plan; Growth from $59/month; Pro $199/month; Scale $499/month; 14-day free trial of Pro
-- **What stands out:** you describe an automation in a sentence and get it back with the emails written
+- **What stands out:** 28 complete workflows with the emails already written, in an account everyone can log in to
 
-[Claritia](/) is an AI marketing platform that covers email, social posts and forms. Where ActiveCampaign gives you a powerful builder to work in, Claritia starts from a request. You might type "Welcome everyone who fills in the demo form, and offer them a trial a week later," and its AI agent, Tia, drafts the workflow along with each email in it.
+[Claritia](/) is an AI marketing platform with email, workflows, [social posts](/platform/social) and forms. For someone leaving ActiveCampaign, it covers the middle of what an automation tool does: a trigger, waits, branches and emails that change by reader. It has no CRM, sales pipeline or lead scoring, so a team that works from those should look at HubSpot Starter or Zoho Campaigns first.
 
-Everything arrives as a draft that you can edit. That makes it easier to involve people who'd never open an automation builder. Someone in customer support can read the welcome email, notice that it describes an old version of the setup screen and fix it, because teammates are unlimited on every paid plan.
+![A Claritia workflow that starts with a new Stripe customer, sends a welcome, waits two days and sends two more emails](/assets/blog/ui/ui-email-workflow.webp)
 
-Workflows can have branches and delays, and they start when somebody does something, such as filling in a form, joining a list or placing a Shopify order. The same account also handles [social posts](/platform/social) and landing pages, which you'd need separate tools for with MailerLite or Moosend if you want the social side too.
+#### How automations work in Claritia
 
-The trade-off is depth. Claritia has no lead scoring, no predictive sending and no CRM, so a team that relies on those would be taking a step down from ActiveCampaign. Texts only work through a Twilio account of your own.
+1. **Pick a starting point.** The library holds 28 [ready workflows](/workflow-templates) with 100 emails between them. "Trial to paid" is four emails over 11 days and ends when Stripe records a payment. A blank canvas is the other option.
+2. **Choose the trigger.** It can be a form, a list, a clicked link, a Stripe payment, a Shopify order, a new signup in Clerk, Auth0 or Supabase, or an event your own app sends. An "Only if" rule with up to 10 conditions decides who gets in.
+3. **Lay out the steps.** One workflow holds up to 50 steps, and a workspace up to 100 workflows.
+4. **Run a test.** You pick a real contact and Claritia shows the path that person would take. No email is sent.
+5. **Publish.** Claritia first looks for missing subjects, unsafe links, leftover brackets and personal details with no fallback, such as a first name you don't have for everyone.
+
+#### Key features
+
+- **Waiting for a person to act:** besides fixed delays of up to 365 days, a step can hold someone for up to 90 days until they click an email or send a form. That replaces many of the "wait until" steps in an ActiveCampaign account.
+- **Branches and splits:** an if/else branch takes up to 10 conditions. An A/B split sends part of the audience down each path, and you read the results and choose the better one yourself.
+- **Re-entry rules:** people go through once, or again after a gap of 1 to 365 days. This stops a renewal reminder from starting twice in a week.
+- **Emails that change by reader:** a block can appear only for a certain plan, tag, company or custom field. ActiveCampaign keeps conditional content for its Pro plan.
+- **Send times for each person:** Intelligent Send picks an hour from 180 days of opens and clicks, or 10:00 in the contact's time zone when there's no history. It works on one-time campaigns. Emails inside a workflow follow its delays.
+- **Messages to your own team:** a step can post to Slack, Teams or Discord, call a webhook, or send a text through your own Twilio account.
+- **Safe edits:** when you change a live workflow, people already inside finish the version they started. Run history shows what failed, with a Try again button.
+
+#### What comes over from ActiveCampaign
+
+Contacts come over as a CSV file of up to 1,000,000 rows. The import cleans addresses and drops repeats and disposable ones. Lists and tags can then be set up in Claritia, along with segments that fill themselves as people match.
+
+Automations, email designs, deals and scores stay behind. Plan to rebuild each workflow from your screenshots, and to recreate the emails in the editor. If you have an email's HTML, you can paste it into the classic editor, which turns it into blocks. A new sending domain also warms up by itself, from 500 campaign emails a day in the first week, so keep ActiveCampaign open until the full list is being reached.
+
+#### Who benefits most
+
+- **Founders and solo marketers** start from written sequences and edit the words, which is quicker than an empty builder.
+- **Customer success** can log in and correct an onboarding email when a screen changes. Paid plans have no limit on people.
+- **Product teams** can send an event from the app, such as "project created," and let marketing decide what happens next.
 
 #### Claritia pros and cons
 
-Claritia suits a team where the person who knows the customers isn't the person who builds the automations. If writing and producing the emails takes more of your week than planning the logic, it'll save you the most time of the tools here.
+Claritia suits a company whose busiest automations are a welcome, a trial series, a payment recovery and a reminder. Those four exist as templates or are short to build, and the whole team can look after them.
 
-If you like building detailed automations yourself and adjusting every path, choose MailerLite, or stay where you are. MailerLite is also $25 a month cheaper at this size.
+If your automations move deals, change fields and add up scores, stay with ActiveCampaign. For building by hand at a lower price, MailerLite is $25 a month cheaper at 5,000 contacts.
 
 **Where Claritia shines:**
-- **The whole team can work in it**: Paid plans don't limit users, so adding a fourth or fifth person doesn't change the bill. On ActiveCampaign Pro, the limit is three.
-- **You start with a draft**: Tia learns your colors, fonts and tone from your website, so the first version of an email already looks like it came from you. You still need to check the facts in it.
-- **Storing contacts is free**: You pay for emails sent, which helps if you have thousands of old contacts you seldom write to.
+- **Logins are never the limit**: A fourth or tenth person adds nothing to the bill, where ActiveCampaign Pro includes three.
+- **Advanced steps aren't held back**: Branches, event waits and conditional content are on every plan, Free included.
+- **Old contacts are free to keep**: The price follows emails sent, so a large file of former trial users doesn't raise it.
 
 **What could be improved:**
-- **No scoring, pipeline or predictive sending**: These are the main reasons to pay for ActiveCampaign's higher plans, and there's no equivalent here.
-- **It costs more for a small list**: With 1,000 contacts, ActiveCampaign Starter is $15 a month and Claritia's first paid plan is $59.
-- **Automated emails from your own domain need Pro**: Growth sends your newsletters from your domain, but workflow emails only do that on the $199 plan. Check this before you compare the $74 price with the others.
+- **Workflows can't update records**: No step adds someone to a list, changes a field or writes to a CRM. There are no goals, and a page visit can't start a workflow.
+- **Workflow emails from your own domain need Pro**: Growth covers campaigns from your domain. Automated emails only get that on the $199 plan, so check this before comparing the $74 price.
+- **Poor value for a short list**: ActiveCampaign Starter is $15 a month at 1,000 contacts, and the first paid plan here is $59.
 
 #### Claritia pricing
 
-The [plans](/pricing) differ mainly in how many emails you can send. These are the monthly prices:
+Campaign and workflow emails share one monthly count on every [plan](/pricing), and contacts are never charged:
 
-- **Free**: $0 for 500 emails a month, one social account and one person.
-- **Growth**: $59, or $47 billed yearly, for 10,000 emails. Each extra 10,000 costs $15, up to three times, so 20,000 emails come to $74.
-- **Pro**: $199, or $159 billed yearly, for 50,000 emails.
-- **Scale**: $499, or $399 billed yearly, for 200,000 emails.
+- **Free**: $0 for 500 emails and one person.
+- **Growth**: $59, or $47 billed yearly, for 10,000 emails. Each extra 10,000 is $15, up to three times, so this guide's 20,000 emails cost $74.
+- **Pro**: $199, or $159 billed yearly, for 50,000 emails, with follow-ups from your own domain.
+- **Scale**: $499, or $399 billed yearly, for 200,000 emails and a two-way Salesforce sync.
 
 ### 2. MailerLite
 
@@ -256,7 +282,7 @@ Zoho's [plans](https://www.zoho.com/campaigns/pricing.html) are 25% cheaper when
 
 The free plan covers 500 contacts and 2,000 emails a month.
 
-> **[Try Claritia free](https://app.tryclaritia.com/signup)** and describe one of your current automations to see how the draft compares.
+> **[Try Claritia free](https://app.tryclaritia.com/signup)** and compare one of its ready-made workflows with the automation you run now.
 
 ### 6. HubSpot Starter
 
