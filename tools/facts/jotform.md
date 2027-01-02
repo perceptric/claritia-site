@@ -29,3 +29,5 @@ Raw: jotform.txt, jotform.home.txt, h-jotform-cancel.txt, h-jotform-cancel2.txt,
 **Not on the page:** monthly prices, what happens at a limit, payment processors and fees, which plan the Salesforce and HubSpot connections need, which plans remove branding (the marks didn't save). The page's search description says paid plans start at $19, which matches no plan shown.
 
 **Checked January 2, 2027** (for /compare/jotform): Billed monthly: Bronze $39, Silver $49, Gold $129 (https://www.jotform.com/pricing/). Branding goes away from Bronze. Over 20,000 templates. E-signatures a month: 10, 100, 250, 1,000. At a monthly limit, forms are disabled until it resets.
+
+**More, checked January 2, 2027:** [compare/jotform.md](compare/jotform.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

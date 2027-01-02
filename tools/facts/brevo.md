@@ -19,3 +19,5 @@ Raw: brevo.txt, brevo.home.txt, faq-brevo.txt
 **Not on the page:** the free plan's daily or monthly limits, prices for larger volumes, seats on Starter and Standard, what happens past your email limit.
 
 **Checked January 2, 2027** (for /compare/brevo): Free and Starter **do** include automations, for up to 2,000 contacts (https://www.brevo.com/pricing/see-all-features/): the line above is wrong. Free: 300 emails a day, up to 100,000 contacts. Monthly price by emails, Starter / Standard, from its public price feed: 5,000 = 9 / 18 · 10,000 = 17 / 35 · 20,000 = 32 / 69 · 40,000 = 46 / 89 · 50,000 = 56 / 97 · 100,000 = 82 / 139 · 200,000 = none / 249. Contact limits: 500 at 5,000 emails, 1,500 at 10,000, 500,000 from 20,000 (https://www.brevo.com/pricing.md).
+
+**More, checked January 2, 2027:** [compare/brevo.md](compare/brevo.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

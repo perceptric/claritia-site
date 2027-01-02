@@ -33,3 +33,5 @@ Billed monthly: Basic $39, Plus $79, Business $129, Growth Flow $379 (worked out
 **Not on the page:** payment fees, the price of extra responses, which plans include HubSpot (it's listed, but the plan marks didn't save).
 
 **Checked January 2, 2027** (for /compare/typeform): Prices unchanged. Multi-step follow-up emails need the Contacts & Automations add-on, from Plus ($25 a month for 2,400 actions), included in Growth Flow. Over 3,000 templates. Question by question drop-off from Business.
+
+**More, checked January 2, 2027:** [compare/typeform.md](compare/typeform.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

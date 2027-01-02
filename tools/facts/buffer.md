@@ -26,3 +26,5 @@ Prices: Per channel a month, billed monthly (billed yearly): Essentials $6 ($5),
 **Not on the page:** direct messages in the inbox. The FAQ says yearly saves 20%, but the prices work out to 2 months free.
 
 **Checked January 2, 2027** (for /compare/buffer): Start Page, its link-in-bio page, is being retired: taken down from February 2, 2027 (https://buffer.com/resources/retiring-start-page/). No social listening. Reels and Stories post on their own for business and creator accounts. Apps for iPhone, Android and Mac.
+
+**More, checked January 2, 2027:** [compare/buffer.md](compare/buffer.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

@@ -36,3 +36,5 @@ Price a month, billed monthly (from the page's calculator):
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Composer (its AI agent) plans campaigns from store data, and you approve each step.
 
 **Checked January 2, 2027** (for /compare/klaviyo): Past the profile limit you keep sending and move up a tier at the next cycle. No yearly billing on self-serve plans. 160+ templates. Flows on every plan. Transactional email goes through flows, and Klaviyo approves each one.
+
+**More, checked January 2, 2027:** [compare/klaviyo.md](compare/klaviyo.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

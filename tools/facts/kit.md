@@ -15,3 +15,5 @@ Read December 28, 2026, through search results of its own pages · Sources: http
 **Not found:** team seats, removing Kit's branding, Pro above 1,000.
 
 **Checked January 2, 2027** (for /compare/kit): Seats: 1 on Free, 2 on Creator, unlimited on Pro. Branding comes off from Creator. A/B subject tests: 2 versions, 5 on Pro. MCP from Creator. 40+ email templates. No social posting of its own (https://kit.com/pricing).
+
+**More, checked January 2, 2027:** [compare/kit.md](compare/kit.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

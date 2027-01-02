@@ -37,3 +37,5 @@ Price a month, billed yearly (from the page's calculator):
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The site says "Nothing changes until you approve it" about its weekly account check.
 
 **Checked January 2, 2027** (for /compare/activecampaign): Prices couldn't be read again, so December 22 stands. Starter's automations have 5 actions each, no limit from Plus. Pipelines, texts and transactional email are paid add-ons. Claude and ChatGPT on every plan. Up to 5 A/B versions.
+
+**More, checked January 2, 2027:** [compare/activecampaign.md](compare/activecampaign.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

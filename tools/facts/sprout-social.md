@@ -28,3 +28,5 @@ Networks: The integrations page lists LinkedIn, Instagram, Facebook, TikTok, You
 **Not on the page:** monthly prices for Standard, Professional and Advanced; add-on prices; YouTube, Bluesky or Google Business support; what a profile counts as. The search description says "$79 per month", but no plan shows that, so don't quote it.
 
 **Checked January 2, 2027** (for /compare/sprout-social): Essentials is now **$79 a seat billed yearly, $99 billed monthly** (https://sproutsocial.com/pricing/): use it instead of $49 and $69 above. Standard $199, Professional $299 and Advanced $399 are unchanged. Approvals start on Professional, the inbox on Standard. iPhone and Android apps.
+
+**More, checked January 2, 2027:** [compare/sprout-social.md](compare/sprout-social.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.

@@ -38,3 +38,5 @@ Price a month, billed monthly, before any sale (from the page's calculator):
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The nonprofit discount isn't applied to past payments.
 
 **Checked January 2, 2027** (for /compare/mailchimp): Transactional email is an add-on from Standard, from $20 per 25,000 emails. Social posts go to Facebook and Instagram, with scheduling from Standard. Landing pages are on every plan. A/B tests have up to 3 versions.
+
+**More, checked January 2, 2027:** [compare/mailchimp.md](compare/mailchimp.md) has plans, billing rules, AI connections, support and limits, each with its source. Where it differs from this page, use it.
