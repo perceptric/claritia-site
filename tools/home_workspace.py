@@ -41,9 +41,9 @@ email_tx = f'''<div class="rw-c rw-code"><p class="rw-code__h"><i></i><i></i><i>
 }}</pre>{at(.8, icon("sp-check") + "Sent", "rw-code__ok")}</div>
 {at(1.1, f'<p class="rw-mail__b">Northwind</p><h4>Thanks, <mark>Jamie</mark></h4><p>We got your payment for invoice <mark>NW-2041</mark>. You’re all set.</p><p class="rw-sum"><span>Team plan, 4 people</span><b>$32.00</b></p><p class="rw-sum"><span>Guest seats, 2</span><b>$6.00</b></p><p class="rw-sum rw-sum--t"><span>Total</span><b><mark>$38.00</mark></b></p><span class="rw-mail__go">See my invoice</span>', "rw-mail rw-rcpt")}
 <div class="rw-c rw-log">{bar("Logs", tag("Live"))}<div class="rw-rows">
-{at(1.7, "<span>jamie@example.com</span><span>Payment receipt</span>" + tag("Opened"), "rw-row")}
+{at(1.7, "<span>jamie@example.com</span><span>Payment receipt</span>" + tag("Delivered"), "rw-row")}
 {at(2, "<span>priya@example.com</span><span>Sign-in code</span>" + tag("Delivered"), "rw-row")}
-{at(2.3, "<span>sam@example.com</span><span>Trial reminder</span>" + tag("Clicked", "b"), "rw-row")}</div></div>'''
+{at(2.3, "<span>sam@example.com</span><span>Trial reminder</span>" + tag("Scheduled", "b"), "rw-row")}</div></div>'''
 
 
 def record(head, rows, cls):
@@ -51,13 +51,13 @@ def record(head, rows, cls):
 
 
 new = lambda old, now, d: f'<span class="rw-chg" style="--d:{d}"><s>{old}</s><b>{now}</b></span>'
-email_sync = f'''<div class="rw-pair">{record(f'<p class="rw-rec__h">{lg("hubspot.svg")}<b>HubSpot</b></p>', [("Job title", new("Marketing lead", "Head of Growth", .8)), ("Company", "Fieldnote"), ("Phone", "555 0142")], "")}
+email_sync = f'''<div class="rw-pair">{record(f'<p class="rw-rec__h">{lg("salesforce.svg")}<b>Salesforce</b></p>', [("Job title", new("Marketing lead", "Head of Growth", .8)), ("Company", "Fieldnote"), ("Phone", "555 0142")], "")}
 <div class="rw-link" aria-hidden="true"><svg viewBox="0 0 90 60" preserveAspectRatio="none"><path d="M0 20H90M90 40H0"/><path class="go" d="M0 20H90"/><path class="go go--b" d="M90 40H0"/></svg><span>{icon("sp-repost")}</span></div>
 {record(f'<p class="rw-rec__h">{MARK}<b>Claritia</b></p>', [("Job title", new("Marketing lead", "Head of Growth", 2)), ("Company", "Fieldnote"), ("Lists", tag("Newsletter") + tag("Webinar", "b"))], "")}</div>
 <div class="rw-c rw-conn">
-{at(1.2, lg("hubspot.svg") + "<b>HubSpot</b><small>Both ways</small>" + tag("In sync"), "rw-row")}
-{at(1.5, lg("salesforce.svg") + "<b>Salesforce</b><small>Both ways</small>" + tag("In sync"), "rw-row")}
-{at(1.8, lg("stripe.svg") + "<b>Stripe</b><small>Customers into your lists</small>" + tag("In sync"), "rw-row")}</div>'''
+{at(1.2, lg("salesforce.svg") + "<b>Salesforce</b><small>Both ways</small>" + tag("In sync"), "rw-row")}
+{at(1.5, lg("hubspot.svg") + "<b>HubSpot</b><small>New leads go out</small>" + tag("On"), "rw-row")}
+{at(1.8, lg("stripe.svg") + "<b>Stripe</b><small>New customers come in</small>" + tag("On"), "rw-row")}</div>'''
 
 # ---------- Forms ----------
 field = lambda label, text: f'<div class="rw-f"><small>{label}</small><span>{text}</span></div>'
@@ -83,7 +83,7 @@ form_flow = f'''<div class="rw-dots"></div><div class="rw-flow">
 <svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>
 {at(.6, node(icon("sp-flow"), "If/else branch", "Team is over 50 people", "rw-n--o"))}
 <svg class="rw-w rw-w--y" viewBox="0 0 400 44" preserveAspectRatio="none" aria-hidden="true"><path d="M200 0V10Q200 22 188 22H112Q100 22 100 34V44M200 0V10Q200 22 212 22H288Q300 22 300 34V44"/><path class="go" d="M200 0V10Q200 22 188 22H112Q100 22 100 34V44"/><path class="go" d="M200 0V10Q200 22 212 22H288Q300 22 300 34V44"/></svg>
-<div class="rw-legs"><div>{at(1, tag("Yes"), "rw-leg")}{at(1.1, node(icon("sp-users"), "Add to list", "Large teams"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(1.6, node(lg("slack.svg"), "Slack message", "#big-leads"))}</div>
+<div class="rw-legs"><div>{at(1, tag("Yes"), "rw-leg")}{at(1.1, node(icon("sp-mail"), "Send email", "Book a call with our team"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(1.6, node(lg("slack.svg"), "Slack message", "#big-leads"))}</div>
 <div>{at(1, tag("No", "x"), "rw-leg")}{at(1.3, node(icon("sp-mail"), "Send email", "Your quote is on its way"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(1.8, node(icon("sp-cal"), "Delay", "2 days"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.1, node(icon("sp-mail"), "Send email", "Any questions?"))}</div></div></div>'''
 
 # ---------- Social ----------
@@ -97,7 +97,7 @@ social_post = f'''<div class="rw-c rw-ask">{icon("sp-spark")}<span><span class="
 {at(3, icon("sp-check") + "<b>4 posts planned</b>", "rw-c rw-pill")}'''
 
 talk = lambda who, f, name, text, t, on="", d=0: at(d, f'<span class="rw-who">{av(who)}{lg(f)}</span><span><b>{name}</b><small>{text}</small></span><small>{t}</small>', f"rw-talk {on}")
-social_inbox = f'''<div class="rw-c rw-app">{bar("Inbox")}<div class="rw-split rw-split--in"><div class="rw-side rw-list"><p class="rw-tabs"><b>To answer <i>4</i></b><span>Done</span></p>
+social_inbox = f'''<div class="rw-c rw-app">{bar("Inbox")}<div class="rw-split rw-split--in"><div class="rw-side rw-list"><p class="rw-tabs"><b>Needs reply <i>4</i></b><span>Done</span></p>
 {talk("women-26", "instagram.svg", "Sara Ortiz", "Does it work on my phone?", "2m", "is-on", .2)}{talk("men-46", "linkedin.svg", "Dev Patel", "Is there a team plan?", "14m", "", .35)}{talk("women-65", "facebook.svg", "Nina Ross", "Can I import a spreadsheet?", "1h", "", .5)}{talk("men-75", "x.svg", "Omar Haddad", "Best one yet", "3h", "", .65)}</div>
 <div class="rw-thread"><p class="rw-thread__p">{pic("nw-phone")}<span><small>Comment on your post</small><b>Every date. One page. Friday.</b></span></p>
 {at(.6, av("women-26") + "<span>Does it work on my phone? Asking for my commute.</span>", "rw-said")}
@@ -108,10 +108,10 @@ kpi = lambda k, v, c, d: at(d, f"<small>{k}</small><b>{v}</b><em>{c}</em>", "rw-
 social_stats = f'''<div class="rw-kpis">{kpi("Reach", "48.2K", "+18%", .1)}{kpi("Engagements", "3,914", "+24%", .2)}{kpi("Posts", "26", "+4", .3)}{kpi("Sign-ups from social", "212", "+31%", .4)}</div>
 <div class="rw-c rw-chart"><p class="rw-chart__h"><b>Sign-ups from social</b><small>Last 30 days</small></p>
 <svg viewBox="0 0 600 170" preserveAspectRatio="none" aria-hidden="true"><path class="gr" d="M0 42H600M0 85H600M0 128H600"/><path class="ar" d="M0 146C50 140 70 120 120 124S190 96 240 100 320 70 360 78 440 40 480 48 560 20 600 14V170H0Z"/><path class="ln" d="M0 146C50 140 70 120 120 124S190 96 240 100 320 70 360 78 440 40 480 48 560 20 600 14"/></svg></div>
-<div class="rw-c rw-top"><p class="rw-chart__h"><b>Top posts</b><small>Sign-ups</small></p>
-{at(1, lg("linkedin.svg") + "<b>The sticky note story</b><span class='rw-m'><i style='--w:92%'></i></span><small>84</small>", "rw-row")}
-{at(1.2, lg("instagram.svg") + "<b>Every date. One page.</b><span class='rw-m'><i style='--w:66%'></i></span><small>61</small>", "rw-row")}
-{at(1.4, lg("facebook.svg") + "<b>Who’s been asking?</b><span class='rw-m'><i style='--w:38%'></i></span><small>35</small>", "rw-row")}</div>'''
+<div class="rw-c rw-top"><p class="rw-chart__h"><b>Top posts</b><small>Engagements</small></p>
+{at(1, lg("linkedin.svg") + "<b>The sticky note story</b><span class='rw-m'><i style='--w:92%'></i></span><small>612</small>", "rw-row")}
+{at(1.2, lg("instagram.svg") + "<b>Every date. One page.</b><span class='rw-m'><i style='--w:67%'></i></span><small>445</small>", "rw-row")}
+{at(1.4, lg("facebook.svg") + "<b>Who’s been asking?</b><span class='rw-m'><i style='--w:38%'></i></span><small>255</small>", "rw-row")}</div>'''
 
 # ---------- Visitors ----------
 co = lambda c, letter: f'<i class="rw-co" style="--c:{c}">{letter}</i>'
@@ -138,7 +138,7 @@ visit_name = f'''<div class="rw-c rw-visitc"><div class="rw-swap"><div class="rw
 
 acct = lambda f, n, s, t, tc, d, on="": at(d, f'{brand(f)}<span><b>{n}</b><small>{s}</small></span>{tag(t, tc)}', f"rw-row rw-acct {on}")
 visit_act = f'''<div class="rw-c rw-app rw-app--s">{bar("Visitors", "")}{views("Companies")}
-{acct("tesla.svg", "Tesla", "3 people, 11 visits", "Ready to buy", "g", .2, "is-on")}{acct("openai.svg", "OpenAI", "2 people, 5 visits", "Engaged", "b", .3)}{acct("claude.svg", "Claude", "4 visits", "Engaged", "b", .4)}{acct("amazon.svg", "Amazon", "1 visit", "Aware", "x", .5)}</div>
+{acct("tesla.svg", "Tesla", "3 people, 11 visits", "High intent", "g", .2, "is-on")}{acct("openai.svg", "OpenAI", "2 people, 5 visits", "Engaged", "b", .3)}{acct("claude.svg", "Claude", "4 visits", "Engaged", "b", .4)}{acct("amazon.svg", "Amazon", "1 visit", "Aware", "x", .5)}</div>
 {at(1, f'<p class="rw-menu__h">Elon Musk at Tesla</p><p class="is-on">{icon("sp-flow")}Add to workflow</p><p>{icon("sp-users")}Open in Audiences</p>', "rw-c rw-menu")}
 <svg class="rw-w rw-w--x" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1H100"/><path class="go" d="M0 1H100"/></svg><div class="rw-flow rw-flow--s">{at(1.8, node(icon("sp-users"), "Elon Musk added", "From Visitors", "rw-n--s"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.2, node(icon("sp-mail"), "Send email", "Questions about pricing?"))}<svg class="rw-w" viewBox="0 0 2 30" aria-hidden="true"><path d="M1 0V30"/><path class="go" d="M1 0V30"/></svg>{at(2.6, node(lg("slack.svg"), "Slack message", "Tell Maya in #sales"))}</div>'''
 
@@ -147,7 +147,7 @@ PRODUCTS = [
     ("email", "Email", "sp-mail", "/platform/email/", "See Email", [
         ("sp-spark", "Agentic Email", "Say what you want to send. Claritia writes it and designs it in your brand, and you change anything right on the canvas.", email_ai, "ai"),
         ("sp-bolt", "Transactional Email", "Receipts, sign-in codes and trial reminders. Design them here, then your app sends each one with a single call.", email_tx, "tx"),
-        ("sp-repost", "Sync", "Change a contact in HubSpot or Salesforce and it changes here too. It works the other way as well.", email_sync, "sync"),
+        ("sp-repost", "Sync", "Change a contact in Salesforce and it changes here too. It works the other way as well. HubSpot and 10 more CRMs get every new lead.", email_sync, "sync"),
     ]),
     ("forms", "Forms", "sp-form", "/platform/forms/", "See Forms", [
         ("sp-spark", "Agentic form building", "Describe the form and it's ready to share. Would you rather do it by hand? Drag the pieces into place.", form_ai, "fai"),

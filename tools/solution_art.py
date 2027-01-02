@@ -75,9 +75,10 @@ _Y = ('<svg class="su-w su-w--y" viewBox="0 0 200 26" preserveAspectRatio="none"
 def logic(trigger, first, question, yes, no):
     """What starts it, the first email, the question it asks, and the two ways it can go. Each is (words, when)."""
     ic, a, b = trigger
+    step = "Wait for event" if question.startswith("Clicked") else "If/else branch"  # only a wait can ask about a click
     n = lambda d, i, t, s, c="": at(d, f"<i>{i}</i>{two(t, s)}", f"rw-c su-n {c}")
     leg = lambda d, k, x: f'<div>{at(d, tag(k, "g" if k == "Yes" else "x"), "su-leg")}{at(d + .15, two(*x), "rw-c su-n su-n--e")}</div>'
-    return (f'<div class="su-flow">{n(.4, IC.get(ic) or lg(ic), a, b)}{_W}{n(.8, IC["mail"], *first)}{_W}{n(1.2, IC["flow"], question, "If/else branch", "su-n--q")}{_Y}'
+    return (f'<div class="su-flow">{n(.4, IC.get(ic) or lg(ic), a, b)}{_W}{n(.8, IC["mail"], *first)}{_W}{n(1.2, IC["flow"], question, step, "su-n--q")}{_Y}'
             f'<div class="su-legs">{leg(1.6, "Yes", yes)}{leg(1.8, "No", no)}</div></div>')
 
 

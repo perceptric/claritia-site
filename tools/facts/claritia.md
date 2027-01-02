@@ -27,6 +27,7 @@ Free $0 · Growth $59 ($47 billed yearly) · Pro $199 ($159) · Scale $499 ($399
 - Tia works in Chat and in a panel beside campaigns, emails and forms. She plans campaigns, writes emails, posts and forms, finds and tags people, makes segments and reads results. She can publish, pause or resume a workflow.
 - Sending, scheduling and publishing from chat stop at a Confirm card, and only an owner can confirm.
 - 15 ready skills, such as Plan a campaign, Launch an event, Write an email, Pre-send check, Improve open rates, Find an audience, Verify claims, Proofread and Review results.
+- One workspace holds one brand. Several brands or clients each need their own workspace and plan.
 - Limits: in the chat she takes typed or dictated text and one CSV or text file, no images or PDFs (the form studio does take those). She can't search the web, build a workflow's steps from the chat, or make landing pages, videos or pictures for posts.
 
 ## Campaigns
@@ -103,9 +104,16 @@ Free $0 · Growth $59 ($47 billed yearly) · Pro $199 ($159) · Scale $499 ($399
 - A form answer can go to HubSpot, Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap, monday CRM (Growth), Slack, Teams, Discord, Google Sheets, Excel, Airtable, Notion, PostgreSQL, MySQL, Linear, Trello, ClickUp, Zendesk, Intercom, Google Docs, DocuSign, PandaDoc, Drive, Dropbox and more. One way: later changes there don't come back.
 - **Only Salesforce syncs both ways** (Scale, not in the trial): leads and contacts, a rule for each field, opt-outs, email and form activity as tasks, changes read every 5 minutes. No opportunities. Never say HubSpot is two-way.
 - A live Typeform, Tally or Webflow form can be connected: each person who answers is saved as a contact, with the answers that match a contact field. That doesn't start a workflow, and nothing goes on to a CRM or a sheet. For follow-up, import the form (Typeform, Tally) or embed a Claritia one.
+- HubSpot: a form answer makes or updates a contact, matched by email, with mapped properties, an optional HubSpot list and owner. Nothing comes back: HubSpot contacts, changes and unsubscribes don't come into Claritia, and email or form activity isn't written to HubSpot's timeline.
+- Nobody can connect their own HubSpot, Webflow, Marketo, Framer or HTML form through Claritia's script today: old forms of that kind still work, but the app has no way to make one. Never offer it.
+- Mailchimp, Klaviyo, ActiveCampaign, Brevo, Kit and MailerLite: form sign-ups can join a chosen list there. One way.
+- Salesforce details: Accounts come in as companies, owner and lead status follow Salesforce, a form can add people to a Salesforce campaign, email and form activity is written as completed tasks.
 - Shopify: existing customers come in once, then new ones. The Product block is filled in by hand and can't pull products from the store. No order history or revenue. Stripe: new customers and payments start workflows; existing customers, renewals and cancellations don't come in.
 - Claude, ChatGPT, Cursor, Claude Code and Codex: make and publish forms, read answers, write, test and schedule emails, read results. Not campaigns, posts or segments. A send to over 500 people is confirmed in the app.
 - REST API and signed webhooks. No Zapier or Make app yet.
 
 ## Never say
 Identity or website visitor tracking, ads, SEO, lead scoring, lead routing, meeting booking of our own, HIPAA, SOC 2, SSO, custom roles (there are two: owner and member), SMTP, Zapier, Make, customers, ratings or test results. No line about nothing going out until someone approves.
+
+What each CRM gets from a form: HubSpot, Salesforce and Omniscient can take any answer (link a question to a field there).
+The other ten get name, email, phone and job title only, never the company or other answers.

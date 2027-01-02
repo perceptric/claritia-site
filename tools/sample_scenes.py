@@ -133,17 +133,17 @@ def email() -> str:
 <div class="k-node k-node--start" data-at="{v + 200}"><p>{ic("bolt")}Trigger</p><b>Form submitted</b><small>Report download</small></div>{add(v + 400)}
 {node(v + 500, "sage", "mail", "Send email", "&ldquo;Here is your report&rdquo;", letter)}{add(v + 750)}
 {node(v + 850, "orange", "clock", "Delay", "2 days, then at 9:00 AM")}{add(v + 1050)}
-{node(v + 1150, "lilac", "branch", "If/else branch", "If they opened the first email")}
+{node(v + 1150, "lilac", "branch", "Wait for event", "A click in the first email, up to 3 days")}
 <div class="k-split" data-at="{v + 1400}"><i class="k-split__w"></i>
 <div><p>Yes</p>{node(v + 1500, "sage", "mail", "Send email", "&ldquo;3 findings you may have missed&rdquo;", letter)}{add(v + 1800)}</div>
 <div><p>No</p>{node(v + 1700, "sage", "mail", "Send email", "&ldquo;Your report is waiting&rdquo;", letter)}{add(v + 1900)}</div></div>
 <span class="k-zoom">{ic("minus")}97%{ic("plus")}</span>
 </div>"""
     return stage(1, "mail", "emails", "Write to the right people", page,
-                 tia("Workflows", "Report follow-up", "Plan a follow-up for people who download the report.", "Building the workflow",
-                     "Create a workflow",
-                     "I built it as a draft: 3 emails over 2 days. It splits on who opened the first one. Publish it when it looks right.",
-                     made("Created", "Workflow", "Report follow-up")))
+                 tia("Workflows", "Report follow-up", "Write the follow-up emails for people who download the report.", "Writing 3 emails",
+                     "Write an email",
+                     "All 3 are drafts in your workflow. People who click the first one get the 3 findings, and everyone else gets a reminder.",
+                     made("Created", "Email", "Here is your report")))
 
 
 # ---------- 3. Social: the calendar ----------
@@ -211,10 +211,10 @@ def results() -> str:
 
 TABS = [
     ("Campaign", "Give Tia a campaign goal. Tia plans it and writes the blog post, the email and the social posts.", campaign),
-    ("Email", f'Tia plans an email workflow: which email goes out, when, and what to send next. Emails land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
+    ("Email", f'Tia writes your follow-up emails, and a workflow sends each one at the right time. They land in <u>Gmail</u> {logo("gmail", cls="k-inl")} and <u>Outlook</u> {logo("outlook", "jpg", "k-inl")}.', email),
     ("Social", f'Tia writes posts for <u>LinkedIn</u> {logo("linkedin", cls="k-inl")}, <u>Instagram</u> {IG.replace("k-ig", "k-inl")} and <u>X</u> {XL.replace("k-x", "k-inl")} and schedules each one.', social),
     ("Forms", f'Ask Tia for a form. It sends each new lead to <u>HubSpot</u> {logo("hubspot", cls="k-inl")} and <u>Slack</u> {logo("slack", cls="k-inl")}.', forms),
-    ("Results", f'Tia reads <u>Google Analytics</u> {logo("googleanalytics", cls="k-inl")} and shows the visits and leads from each piece.', results),
+    ("Results", 'Ask Tia how it went. She reads the results and shows the sign-ups from each piece.', results),
 ]
 
 

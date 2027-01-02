@@ -54,7 +54,7 @@ TIA = f"""<div class="chat" style="margin-top:0">
       <div class="tia"><span class="tia-av">{I("spark", "i s12")}</span>Claritia built your form</div>
       <div class="steps">
         <div>{I("check", "i s14")}Added 8 questions over 2 pages</div>
-        <div>{I("check", "i s14")}Sends each answer to HubSpot</div>
+        <div>{I("check", "i s14")}Shows a budget question to big teams</div>
         <div>{I("check", "i s14")}Drafted a follow-up email</div>
         <div>{I("check", "i s14")}Matched your site's fonts and colors</div>
       </div>
@@ -240,10 +240,10 @@ def forms_page():
                f'<b>Demo request</b>{tabs(["Build", "Submissions", "Share", "Settings"], "Build")}<span class="pd-main__end"><span class="tag tag--green">Live</span><span class="pd-pill">Publish</span></span>',
                card("Claritia", TIA) + card("Preview", FORM, "Midnight style"))
     hogan = rows([
-        f'<span class="grow"><b>Priya Raman</b><small>2 to 10, Germany</small></span>{person("LK")}<span class="tag tag--green">Replied</span>',
-        f'<span class="grow"><b>Jonas Weber</b><small>51 or more, United States</small></span>{person("MO")}<span class="tag tag--green">In sales</span>',
+        f'<span class="grow"><b>Priya Raman</b><small>2 to 10, Germany</small></span>{logo("hubspot.svg", "")}<span class="tag tag--green">From LinkedIn</span>',
+        f'<span class="grow"><b>Jonas Weber</b><small>51 or more, United States</small></span>{logo("slack.svg", "")}<span class="tag tag--green">Spring launch</span>',
         f'<span class="grow"><b>Ana Souza</b><small>Team plan quote, $2,480</small></span>{logo("stripe.svg", "")}<span class="tag tag--orange">Deposit paid</span>',
-        f'<span class="grow"><b>Tom Hall</b><small>Under $1,000</small></span>{logo("hubspot.svg", "")}<span class="tag tag--gray">Guide sent</span>',
+        f'<span class="grow"><b>Tom Hall</b><small>Under $1,000</small></span>{logo("hubspot.svg", "")}<span class="tag tag--gray">From Google</span>',
     ])
     price = rows([
         '<span class="grow">People</span><span class="pd-num">40</span>',
@@ -272,7 +272,7 @@ def forms_page():
             ("Every answer, ready to use", "Each fill is saved with the page and campaign it came from, then sent to HubSpot, Salesforce, Google Sheets, Slack or your email list.", None, card("Submissions", hogan, "Example data")),
         ]))
         + frame(how("From one sentence to live in minutes", [
-            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of 1,000 templates."),
+            ("Describe the form", "Tell Claritia who it's for and what it needs to ask. Or pick one of over 1,000 templates."),
             ("Make it yours", "Your style, your logic, your thank-you screen and your follow-up emails."),
             ("Share it or put it on your site", "A link, a QR code, or one line of code for any website."),
             ("Watch the leads come in", "Answers land in Submissions and in the tools you connect."),
@@ -392,7 +392,7 @@ def index_page():
 <div class="sp">
 {head}
 {WORKSPACE}
-{kit.scenes("One thing", "leads to the next", [("plan", "Plan it", "Say what you're launching and get a calendar with every piece on it."), ("collect", "Collect the leads", "A form in your brand, on your site or behind a link."), ("nurture", "Follow up", "Every answer gets an email, and big ones go straight to sales.")])}
+{kit.scenes("One thing", "leads to the next", [("plan", "Plan it", "Say what you're launching and get a calendar with every piece on it."), ("collect", "Collect the leads", "A form in your brand, on your site or behind a link."), ("nurture", "Follow up", "Every answer gets an email, and your team hears about it right away.")])}
 {kit.band("What are you working on?", "Tell Claritia in one sentence. You'll have something to react to in a minute or two.", ["Fill 40 seats for our webinar", "A demo request form for our site", "Tell customers about our new plan"], "three-laptops-sofa")}
 </div>
 {kit.end()}"""

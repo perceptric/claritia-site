@@ -63,7 +63,7 @@
      {
       "label": "Calendar",
       "h": "Every launch on one calendar",
-      "text": "Emails, posts and forms for the whole launch sit on one calendar. Move a piece to a new day and everything stays in sync.",
+      "text": "Emails, posts and forms for the whole launch sit on one calendar. When plans change, drag a piece to a new day.",
       "crumb": "Calendar",
       "ask": "What goes out next week?",
       "tools": 2,
@@ -212,8 +212,8 @@
      ],
      [
       "chart",
-      "Know what brought in sales",
-      "See which email or post brought in each sign-up and sale.",
+      "Know what brought in sign-ups",
+      "See which email or post brought in each sign-up.",
       "results"
      ],
      [
@@ -354,14 +354,14 @@
     "short": "Workflows and sends in your brand",
     "icon": "mail",
     "title": "AI Email Marketing and Automation Software",
-    "desc": "Describe the email you want and Claritia makes it in your brand. Send campaigns, run automations that sell for you and see what makes money.",
+    "desc": "Describe the email you want and Claritia makes it in your brand. Send campaigns, run automations that follow up for you and see what people click.",
     "h1": "On-brand emails",
     "tone": "from one prompt",
-    "lead": "Tia designs every email in the exact style of your brand, then sets up which one goes out, to whom and at what time, with the conditional logic built in.",
+    "lead": "Tia designs every email in the exact style of your brand, and your workflows send each one to the right person at the right time, with the if/else branches you add.",
     "crumb": "Report follow-up",
-    "ask": "Plan a follow-up for people who download the report.",
+    "ask": "Write the follow-up emails for people who download the report.",
     "tools": 4,
-    "say": "Here is a workflow with 4 emails over 5 days. It starts when someone fills the report form.",
+    "say": "All 3 emails are in the workflow. It starts when someone fills the report form.",
     "head": [
      "Step",
      "When",
@@ -379,8 +379,8 @@
       "tag:Ready"
      ],
      [
-      "icon:flow|Opened it?",
-      "Wait 2 days",
+      "icon:flow|Clicked a link?",
+      "Wait up to 3 days",
       "tag:Ready"
      ],
      [
@@ -435,7 +435,7 @@
      {
       "label": "Audience",
       "h": "The right email for the right people",
-      "text": "Pick who gets each email in plain words, like customers who bought twice. Bring your list over from Mailchimp, Kit or beehiiv in minutes.",
+      "text": "Pick who gets each email in plain words, like customers who stopped clicking. Bring your list over from Mailchimp, Kit or beehiiv in minutes.",
       "crumb": "Audiences",
       "ask": "Make a segment of people who filled a form but never opened an email.",
       "tools": 2,
@@ -475,9 +475,9 @@
      {
       "label": "Automations",
       "h": "Emails that sell while you sleep",
-      "text": "Welcome new subscribers and win back quiet customers on autopilot. Set it up once with one prompt.",
+      "text": "Welcome new subscribers and win back quiet customers on autopilot. Describe the follow-up once, and Tia drafts the workflow and its emails.",
       "crumb": "Welcome series",
-      "ask": "Set up a welcome series for new subscribers.",
+      "ask": "Write a welcome series for new subscribers.",
       "tools": 2,
       "say": "Done. 3 emails over 7 days, written in your voice. It starts with the next sign-up.",
       "head": [
@@ -545,7 +545,7 @@
      ],
      [
       "link",
-      "Know what makes money",
+      "Know which links work",
       "See which links people click in every email.",
       "clicks"
      ],
@@ -557,14 +557,14 @@
      ],
      [
       "users",
-      "Every brand in one workspace",
-      "Run all your brands or clients in one place, each with its own look and voice.",
+      "A workspace for every brand",
+      "Switch between your brands or clients. Each has its own workspace, look and voice.",
       "workspace"
      ],
      [
       "chat",
       "See who loves your emails",
-      "See who opened, who clicked and who bought, all in one view.",
+      "See who opened and who clicked, name by name, and save them as a list.",
       "engaged"
      ]
     ],
@@ -646,7 +646,7 @@
      ],
      [
       "Agencies",
-      "Every client's brand in one workspace, with emails that match each one.",
+      "A workspace for each client, with emails that match their brand.",
       [
        "nina",
        "omar",
@@ -710,7 +710,7 @@
       "crumb": "Calendar",
       "ask": "Fill the gaps in next week.",
       "tools": 3,
-      "say": "Done. I wrote 3 posts for the empty days and scheduled them at your best times.",
+      "say": "Done. I wrote 3 posts for the empty days and gave each one a time.",
       "head": [
        "Day",
        "Post",
@@ -840,8 +840,8 @@
      ],
      [
       "bolt",
-      "Post at the best time",
-      "Posts go out when your followers are online, so more people see them.",
+      "Know your best times",
+      "Claritia shows your best times to post. Pick one with a click.",
       "besttime"
      ],
      [
@@ -859,7 +859,7 @@
      [
       "chart",
       "Growth you can see",
-      "Followers, reach and engagement for every account in one view.",
+      "Reach, engagement and sign-ups from social in one view.",
       "social_stats"
      ],
      [
@@ -871,7 +871,7 @@
      [
       "users",
       "Every brand, every teammate",
-      "Run many brands in one place, with unlimited teammates on every paid plan.",
+      "Give each brand its own workspace, with unlimited teammates on every paid plan.",
       "workspace"
      ]
     ],
@@ -908,7 +908,7 @@
      ],
      [
       "When do my posts go out?",
-      "At the time you pick, or at your best time to post, based on when your followers are online."
+      "At the time you pick, in the next free slot, or at one of your best times to post."
      ],
      [
       "Can my whole team use it?",
@@ -916,7 +916,7 @@
      ]
     ],
     "anim": "social",
-    "anim_alt": "One idea becomes posts for LinkedIn, Instagram, X and Facebook, scheduled at the best times across the week.",
+    "anim_alt": "One idea becomes posts for LinkedIn, Instagram, X and Facebook, scheduled across the week.",
     "also_h": [
      "One workspace,",
      "every network"
@@ -942,7 +942,7 @@
      ],
      [
       "Agencies",
-      "Run every client's accounts from one workspace, each with its own brand voice.",
+      "Give each client a workspace, with its own accounts and brand voice.",
       [
        "dev",
        "ruth",
@@ -1009,7 +1009,7 @@
      {
       "label": "Landing pages",
       "h": "A page that converts, from one line",
-      "text": "Describe the page and Claritia writes it with your form built in. Publish it on your own site in one click.",
+      "text": "Describe the page and Claritia writes it with your form built in. Share its link, or publish it on WordPress or Shopify.",
       "crumb": "Spring report",
       "ask": "Make a page for the spring report with the download form.",
       "tools": 2,
@@ -1083,7 +1083,7 @@
      },
      {
       "label": "Templates",
-      "h": "1,000 forms ready to go",
+      "h": "Over 1,000 forms ready to go",
       "text": "Start from a form made for your industry. It opens in your brand, ready to share.",
       "crumb": "Templates",
       "ask": "Show me forms for a consulting firm.",
@@ -1118,7 +1118,7 @@
       ],
       "acts": [
        "Use this template",
-       "See all 840"
+       "See all templates"
       ],
       "link": [
        "See all templates",
@@ -1227,7 +1227,7 @@
      ],
      [
       "Can I start from a template?",
-      "Yes. Pick from 1,000 forms across 38 industries. Each one opens in your brand."
+      "Yes. Pick from over 1,000 forms across 38 industries. Each one opens in your brand."
      ]
     ],
     "anim": "forms",
@@ -1252,7 +1252,7 @@
      ],
      [
       "Agencies",
-      "Branded forms for every client, all in one place.",
+      "Branded forms for every client, in a workspace of their own.",
       [
        "nina",
        "omar",
@@ -1449,7 +1449,7 @@
      [
       "spark",
       "Pick the model",
-      "Use Opus 5.5, Sonnet 5.5 or Haiku 5.5. Sonnet 5.5 is the default."
+      "Use Opus 5.5, Sonnet 5.5 or Haiku 5.5. Haiku 5.5 is the default."
      ],
      [
       "flag",
@@ -1491,7 +1491,7 @@
     "faq": [
      [
       "Which AI models does Claritia AI use?",
-      "You can pick Opus 5.5, Sonnet 5.5 or Haiku 5.5. Sonnet 5.5 is the default."
+      "You can pick Opus 5.5, Sonnet 5.5 or Haiku 5.5. Haiku 5.5 is the default and uses the fewest credits."
      ],
      [
       "Does it remember things?",
@@ -1507,7 +1507,7 @@
      ],
      [
       "Does the AI cost extra?",
-      "No. Each plan comes with AI credits: 100 in the free trial, then 1,000, 5,000 or 15,000 a month."
+      "No. Each plan comes with AI credits: 100 in the free trial, then 2,000, 7,500 or 20,000 a month."
      ]
     ]
    }

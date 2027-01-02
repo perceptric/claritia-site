@@ -1,13 +1,13 @@
 # Claritia
 
-> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes email workflows, social posts, forms and landing pages in your brand voice, and puts them on one calendar.
+> Claritia is an agentic marketing platform: one place for email, social, forms and campaigns. Claritia plans campaigns, writes emails, social posts, forms and landing pages in your brand voice, and puts them on one calendar.
 
 ## What it does
 
 - Campaigns: plan a campaign from one line. Tasks, pieces, a calendar, docs and results sit on one page, with owners, approvals and comments.
 - Email: email workflows that start from a form, a link click, a list, an app event, a Stripe payment or a Shopify order, with waits, branches and A/B tests. Link tracking with UTM tags, list cleaning and your own sending domain.
 - Social: posts for LinkedIn, Instagram, X and Facebook, a social calendar, one inbox for comments, and social analytics.
-- Forms and pages: forms that show one question at a time, landing pages, 1,000 form templates, and answers sent to HubSpot, Salesforce and 10 other CRMs. Forms send view, start and lead events to Google Analytics 4.
+- Forms and pages: forms that show one question at a time, landing pages, over 1,000 form templates, and answers sent to HubSpot, Salesforce and 10 other CRMs. Only Salesforce syncs both ways. Forms send view, start and lead events to Google Analytics 4.
 - Moving in: move lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, or import a file of up to 1,000,000 rows.
 - MCP server: use Claritia from Claude, ChatGPT or Cursor to build forms, read answers, write emails and check email results. URL: https://app.tryclaritia.com/api/mcp (no account needed to make a form), or https://app.tryclaritia.com/api/mcp/workspace to sign in to your workspace. Step-by-step guide: https://tryclaritia.com/platform/mcp
 
@@ -30,7 +30,7 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 ### Product
 
 - [Campaigns](https://tryclaritia.com/platform/campaigns): Tell Claritia the goal and it plans the whole launch on one calendar, from emails to posts and forms. See what each piece brought in.
-- [Email](https://tryclaritia.com/platform/email): Describe the email you want and Claritia makes it in your brand. Send campaigns, run automations that sell for you and see what makes money.
+- [Email](https://tryclaritia.com/platform/email): Describe the email you want and Claritia makes it in your brand. Send campaigns, run automations that follow up for you and see what people click.
 - [Social](https://tryclaritia.com/platform/social): Plan, write and schedule posts for LinkedIn, Instagram, X and Facebook from one calendar. Claritia writes the posts and every comment lands in one inbox.
 - [Forms and pages](https://tryclaritia.com/platform/forms): Describe the form you need and Claritia builds it in your brand. Put it on your site and every lead lands in your CRM.
 - [Claritia AI](https://tryclaritia.com/platform/ai): Claritia AI plans campaigns, writes emails and posts, builds forms and reads your results, in your brand.
@@ -61,9 +61,9 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 - [Healthcare](https://tryclaritia.com/solutions/healthcare): Collect new patient inquiries with clear forms, send helpful emails, and plan health talks and posts in one place.
 - [Real estate](https://tryclaritia.com/solutions/real-estate): Collect buyer and seller leads with forms, follow up each one by email, and post new listings on social.
 - [Education](https://tryclaritia.com/solutions/education): Take applications and event sign-ups with forms, keep families and students up to date by email, and plan posts.
-- [Legal](https://tryclaritia.com/solutions/legal): Take case inquiries with clear forms, route each one to the right person, and send helpful emails and posts.
+- [Legal](https://tryclaritia.com/solutions/legal): Take case inquiries with clear forms, tell the right person about each one, and send helpful emails and posts.
 - [Fitness](https://tryclaritia.com/solutions/fitness): Fill classes with sign-up forms, welcome new members by email, and post the week's classes on social.
-- [B2B services](https://tryclaritia.com/solutions/b2b-services): Collect leads with forms and landing pages, follow up each one by email, and send them to your CRM with the right owner.
+- [B2B services](https://tryclaritia.com/solutions/b2b-services): Collect leads with forms and landing pages, follow up each one by email, and send them to your CRM with the owner you choose.
 - [Nonprofits](https://tryclaritia.com/solutions/nonprofits): Sign up volunteers and members with forms, keep supporters up to date by email, and plan events and posts.
 - [Restaurants](https://tryclaritia.com/solutions/restaurants): Post the week's specials, email your regulars about events, and take catering and private event inquiries with forms.
 
@@ -75,7 +75,7 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 - [Grow your email list](https://tryclaritia.com/solutions/grow-your-list): Add signup forms and landing pages to your site, welcome each new person by email, and keep your list clean.
 - [Run a webinar](https://tryclaritia.com/solutions/webinar): A landing page for sign-ups, reminder emails before the day, posts to fill seats and a follow-up after. Claritia plans it all.
 - [Win back old leads](https://tryclaritia.com/solutions/win-back): Find people who have not opened in a while, send them a win-back email, and clean out the ones who stay quiet.
-- [Show what marketing brings in](https://tryclaritia.com/solutions/marketing-results): See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.
+- [Show what marketing brings in](https://tryclaritia.com/solutions/marketing-results): See the leads each campaign brought in by source, opens and clicks for each email, and form events in Google Analytics.
 - [Move from Mailchimp or HubSpot](https://tryclaritia.com/solutions/switch): Move your lists from Mailchimp, Kit or beehiiv with tags and unsubscribes, and send new leads to HubSpot.
 
 ### Company size

@@ -11,7 +11,7 @@ USES["education"] = dict(
        "Spring coding for teens starts March 6, 24 places", "Spring coding course", [("2/8", "blog", "What a 13-year-old can build in eight Saturdays"), ("2/9", "mail", "Sign-ups are open for spring"), ("2/15", "ig", "Last term’s games, made by last term’s students"), ("2/22", "mail", "Nine places left for spring"), ("3/3", "flow", "What to bring on Saturday")]),
     F=("Describe the sign-up form.", "Claritia builds it in your school’s colors, hosts it and can take the course fee in the same step.",
        "Spring coding sign-up. Ask the student’s age and take $240.", "Spring coding for teens", [("Student’s name", "Leila Haddad"), ("Age", "13"), ("Parent’s email", "sam@example.com"), ("Course fee", "$240")], "Pay and save the place", "northgate.example/spring"),
-    E=("Tia designs emails that look like they came from your school,", "then decides what each family needs next, from a payment reminder to the classroom map.",
+    E=("Tia designs emails that look like they came from your school,", "and your workflow decides what each family needs next, from a payment reminder to the classroom map.",
        "palm-and-books", "See you on Saturday, Leila", "Bring a laptop and a charger. Room 4 is on the first floor, next to the library.", "Open the map",
        ("form", "Signed up", "Spring coding"), ("Your place is saved", "Right away"), "First course with us?", ("What to bring on day one", "3 days before"), ("Your class and your teacher", "3 days before")),
     S=("Tia writes and posts for your school,", "with student work, open days and the places that are left.",
@@ -30,7 +30,7 @@ USES["education"] = dict(
          scene(hub((IC["users"], "24 families from spring", "First to know about summer"), [(IC["pen"], "Ages 11 to 12", "Build your second game"), (IC["pen"], "Ages 13 to 15", "Websites from scratch"), (IC["pen"], "Ages 16 and up", "A first job in code"), (IC["form"], "Opens to everyone", "One week later")]))),
     ],
     week=("Enrollment week,", "without the late nights", [("Monday", "Open sign-ups", "One form, one link and one email to parents, all with the same dates and price.", "collect"), ("Wednesday", "Show what students made", "Tia turns last term’s projects into posts, with a link to the course.", "attract"), ("Friday", "Everyone knows what to bring", "New families get their welcome email the moment they pay.", "nurture")]),
-    mcp=("How many places are left in spring coding?", "Claritia is reading your form answers", "Four. Twenty families have paid, and seven of the children are under 12. I can draft an email about the last places.", [("Paid", "20"), ("Places left", "4"), ("Under 12", "7"), ("New to Northgate", "13")]))
+    mcp=("Spring coding has 24 places. How many are left?", "Claritia is reading your form answers", "Four. Twenty families have paid, and seven of the children are under 12. I can draft an email about the last places.", [("Paid", "20"), ("Places left", "4"), ("Under 12", "7"), ("New to Northgate", "13")]))
 
 USES["legal"] = dict(
     brand="Marlow & Pike", color="#5b2333", hue=10, order="FERCS", serif=True,
@@ -38,7 +38,7 @@ USES["legal"] = dict(
     lead="Someone with a legal problem writes to three firms and often goes with the first one that answers. Tia sets up a private intake form, sends a considerate reply and keeps your articles and posts going while you’re in court.",
     F=("Describe your intake form, or bring one your team drafted in ChatGPT.", "Claritia builds and hosts it, and it asks only what you need to decide if you can help.",
        "Case review: name, phone, area of law and any deadline", "Ask for a case review", [("Name", "Adam Kerr"), ("What’s it about?", "Rental dispute"), ("Is there a deadline?", "Yes, February 12"), ("When can we call?", "After 5 PM")], "Send it privately", "marlowpike.example/review"),
-    E=("Tia designs each email on your firm’s letterhead style,", "then decides what comes next from the area of law and whether there’s a deadline.",
+    E=("Tia designs each email on your firm’s letterhead style,", "and your workflow decides what comes next from the area of law and whether there’s a deadline.",
        "meeting-table", "What happens next", "We read every request the same day. If we can help, a lawyer will call you. If we can’t, we’ll tell you who can.", "What to have ready",
        ("form", "Case review asked", "marlowpike.example"), ("We have your request", "Right away"), "Is there a deadline?", ("We’ll call you today", "Within the hour"), ("What to have ready", "Next morning")),
     R=("Ask Tia for a monthly report for the partners", "on how many people asked for help, in which area of law and which page they came from.",
@@ -63,23 +63,23 @@ USES["legal"] = dict(
 
 USES["fitness"] = dict(
     brand="Iron & Oak", color="#b4231f", hue=25, order="SFCER",
-    h=("Fill the 6 AM class,", "and notice when someone stops coming"),
-    lead="You’re on the floor from six in the morning, so the posts get written late and the member who stopped coming in March goes unnoticed. Tia looks after both, along with the free-week form and the emails that turn a trial into a membership.",
+    h=("Fill the 6 AM class,", "and write to the people who stopped coming"),
+    lead="You’re on the floor from six in the morning, so the posts get written late and the member who stopped coming in March never gets a note. Tia writes both, along with the free-week form and the emails that turn a trial into a membership.",
     S=("Tia writes and posts for your gym every day,", "with the week’s classes, your coaches and the members who say yes to a photo.",
        "gym", [("ig", "Nobody likes the rower. Everybody likes having done the rower.", "Mon 6:00"), ("fb", "Two spots left in Saturday’s beginner class. Come as you are.", "Thu 17:00"), ("x", "Coach Dee says rest days count. We checked. They do.", "Fri 7:30")]),
     F=("Describe your free-week form, or bring one you designed in ChatGPT.", "Claritia builds and hosts it, and asks about goals and old injuries before the first session.",
        "Free week: name, goal and when they’d like to train", "Try a week on us", [("Name", "Jess Tran"), ("Your goal", "Get stronger"), ("When?", "Before work"), ("Trained before?", "A little")], "Start my free week", "ironandoak.example/free-week"),
     C=("Describe the challenge.", "Claritia gives you a full timeline, with the training article, the member emails and the social posts.",
        "A 6-week strength challenge from February 15", "Six weeks stronger", [("2/1", "blog", "How to train for your first pull-up"), ("2/2", "mail", "Members first: 40 spots in the challenge"), ("2/5", "ig", "Meet your coaches for the next six weeks"), ("2/10", "fb", "Bring a friend, train together"), ("2/15", "flow", "One email a week until the last day")]),
-    E=("Tia designs emails that look like your gym wall,", "then decides who gets a high five, who gets a nudge and who gets an offer to join.",
+    E=("Tia designs emails that look like your gym wall,", "and your workflow decides who gets a high five, who gets a nudge and who gets an offer to join.",
        "barbell", "How was your first session?", "You did the hard part. Coach Dee has saved you a spot on Thursday at 6:30.", "Save my spot",
        ("form", "Free week started", "Jess Tran"), ("Your week, day by day", "Right away"), "Clicked on a class?", ("Join before Sunday, save 20%", "Day 6"), ("Want a coach to show you around?", "Day 4")),
-    R=("Tia writes a report on the week,", "so you can see which posts bring in people who join and which ones only get likes.",
-       "The rower joke got the most likes. The beginner class post brought in the most free weeks. Do more of the second.", [("Free weeks", "38"), ("Joined", "15")], [("fb", "Beginner class", 17), ("ig", "Rower video", 12), ("mail", "Friend pass", 9)]),
+    R=("Tia writes a report on the week,", "so you can see which posts bring in free weeks and which ones only get likes.",
+       "The rower joke got the most likes. The beginner class post brought in the most free weeks. Do more of the second.", [("Free weeks", "38"), ("From posts", "29")], [("fb", "Beginner class", 17), ("ig", "Rower joke", 12), ("mail", "Friend pass", 9)]),
     uses=[
         ("Free weeks", "Turn a free week into a membership",
          "Most people who try a gym decide by the third visit, and nobody talks to them in between. Claritia writes to them on day one, day three and day six, with the class that fits their goal and a coach’s name. The offer to join comes at the end, when they already know the place.",
-         scene(win(None, "Jess Tran, free week", rows([(IC["mail"], "Your week, day by day", "Opened at 7:12 AM", "Day 1"), (IC["heart"], "Coach Dee teaches strength at 6:30", "She clicked “Save my spot”", "Day 3"), (IC["star"], "Join before Sunday, save 20%", "She joined", "Day 6")]), right=tag("Member")), said(1.4, lg("stripe.svg", 26), "First payment, $59", "The emails stopped on their own"))),
+         scene(win(None, "Jess Tran, free week", rows([(IC["mail"], "Your week, day by day", "Opened at 7:12 AM", "Day 1"), (IC["heart"], "Coach Dee teaches strength at 6:30", "She clicked “Save my spot”", "Day 3"), (IC["star"], "Join before Sunday, save 20%", "She joined", "Day 6")]), right=tag("Joined")), said(1.4, lg("stripe.svg", 26), "First payment, $59", "The emails stopped on their own"))),
         ("Quiet members", "Write to a member before they cancel",
          "People rarely tell you they’ve stopped coming. Bring in a list from your check-in system of who hasn’t been for three weeks, and Claritia sends a short note in a coach’s name. It doesn’t sell anything. It says you noticed, and that there’s a spot on Saturday.",
          scene(phone("Iron & Oak", "Email from Coach Dee", [(.3, "out", "Hi Sam, haven’t seen you since the 4th. Everything OK?"), (.9, "out", "No pressure. There’s an easy class on Saturday at 10 and I’m teaching it."), (1.7, "in", "Work got crazy. Put me down for Saturday!")]), said(2.3, IC["users"], "The note went to 34 quiet members", "Sam’s reply is in the coach’s inbox"))),
@@ -100,7 +100,7 @@ USES["b2b-services"] = dict(
        "Benchmark download. Ask how many sites they run.", "Get the 2027 benchmark", [("Work email", "d.osei@portline.example"), ("Company", "Portline"), ("Sites you run", "4 to 10")], "Send me the numbers", "corvane.example/benchmark"),
     R=("Ask Tia for a report before your Monday sales meeting,", "with the companies that came in, where from and which ones are worth a call.",
        "Eleven companies with more than four sites downloaded the benchmark. Three of them came back for the pricing email.", [("Downloads", "264"), ("Over 4 sites", "41")], [("li", "LinkedIn", 118), ("mail", "Launch email", 97), ("blog", "Article", 49)]),
-    E=("Tia designs emails your sales team would be happy to sign,", "then decides who gets the case study, who gets a price and who’s left alone until autumn.",
+    E=("Tia designs emails your sales team would be happy to sign,", "and your workflow decides who gets the case study, who gets a price and who’s left alone until autumn.",
        "conference-tables", "How your costs compare", "A warehouse with four to ten sites spends $6.10 a pallet. The best ones are under $4.", "See the full table",
        ("form", "Benchmark downloaded", "Portline"), ("Your copy of the benchmark", "Right away"), "Runs more than 4 sites?", ("What it costs to work with us", "Day 3"), ("The four cheapest fixes", "Day 5")),
     S=("Tia writes and posts for the company and for your founders,", "one finding at a time, so a 40-page report lasts longer than a day.",
@@ -123,17 +123,17 @@ USES["nonprofits"] = dict(
     brand="Riverbend Food Bank", color="#a16207", hue=80, order="EFCSR",
     h=("Show donors what their gift did,", "and they’ll give again"),
     lead="Small teams thank donors when they find the time, which is usually after the campaign is over. Tia thanks each person the day they give, tells them what it paid for and helps you find the volunteers you need by Saturday.",
-    E=("Tia designs every thank-you in the exact style of your charity,", "then decides who’d like a story, who’d like to volunteer and who has given enough for now.",
+    E=("Tia designs every thank-you in the exact style of your charity,", "and your workflow decides who’d like a story, who’d like to volunteer and who gets a note about the years they’ve given.",
        "food-boxes", "Your $40 filled two boxes", "One went to a family of four on Mill Street. Here’s what was in it.", "See inside the box",
-       ("stripe.svg", "Donation received", "$40, by card"), ("Thank you, Grace", "Right away"), "First gift?", ("Where your $40 went", "Day 7"), ("You’ve helped for 3 years", "Day 7")),
+       ("form", "Gave on your form", "$40, by card"), ("Thank you, Grace", "Right away"), "First gift?", ("Where your $40 went", "Day 7"), ("You’ve helped for 3 years", "Day 7")),
     F=("Describe your donation or volunteer form.", "Claritia builds it, hosts it and can take a gift by card on the same page.",
        "Volunteers for Saturday’s food drive, 20 places", "Help us pack on Saturday", [("Name", "Grace Lin"), ("Which shift?", "9 to 12"), ("Can you lift boxes?", "Yes"), ("Bringing anyone?", "My two sons")], "Count me in", "riverbend.example/saturday"),
     C=("Describe the appeal.", "Claritia gives you a full timeline, with the story, the donor emails and the social posts.",
        "Raise $30,000 for a new van by March 31", "A van for the north side", [("3/1", "blog", "Why forty families can’t get to us"), ("3/2", "mail", "Forty families, one old van"), ("3/9", "fb", "Meet Ray, who has driven it for 11 years"), ("3/17", "ig", "We’re halfway to a new van"), ("3/29", "flow", "Last two days, for people who haven’t given")]),
     S=("Tia writes and posts the stories you never get round to telling,", "with the right names left out and the thank-yous left in.",
        "volunteer", [("fb", "61 people packed 900 boxes on Saturday. Somebody brought cake.", "Mon 9:00"), ("ig", "This is what two hours looks like.", "Tue 12:00"), ("li", "Our van has done 212,000 miles. We’d like to let it rest.", "Thu 8:30")]),
-    R=("Tia writes a report your board can read on one page,", "with what was raised, who gave for the first time and which story moved them.",
-       "Ray’s story brought in more first-time donors than any email this year. Ask if he’d tell another one.", [("Raised", "$18,420"), ("First gifts", "143")], [("fb", "Ray’s story", 96), ("mail", "Donor email", 82), ("ig", "Instagram", 31)]),
+    R=("Tia writes a report your board can read on one page,", "with how many gifts came in, where from and which story moved people.",
+       "Ray’s story brought in more gifts than the email did. Ask if he’d tell another one.", [("Gifts", "209"), ("From Ray’s story", "96")], [("fb", "Ray’s story", 96), ("mail", "Donor email", 82), ("ig", "Instagram", 31)]),
     uses=[
         ("Thank-you emails", "Thank every donor the same day",
          "A donor who hears nothing for a month wonders if the gift arrived. Claritia sends a thank-you as soon as Stripe records the donation, with the amount and what it pays for. A week later they get a short story, and no one is asked for more until they’ve been thanked twice.",
@@ -146,7 +146,7 @@ USES["nonprofits"] = dict(
          scene(win(None, "A van for the north side", rows([(IC["heart"], "Gave every year since 2016", "“You bought the first van, too”", "112"), (IC["star"], "First gift last winter", "“Here’s what happened after December”", "486"), (IC["users"], "Volunteers", "“You’ve sat in that passenger seat”", "340")]), right=tag("3 letters")), said(1.3, IC["check"], "Nobody is asked twice", "Anyone who gives leaves the appeal"))),
     ],
     week=("The week before", "a food drive", [("Monday", "Ask for help", "The form is live by ten. Past volunteers get an email and everyone else sees the post.", "collect"), ("Wednesday", "Thank the donors", "Each gift from the weekend has been answered, with the amount and what it bought.", "nurture"), ("Saturday", "Tell people how it went", "Tell Tia the number and add three photos. Donors hear about it on Sunday.", "attract")]),
-    mcp=("How many volunteers do we have for Saturday, and who’s new?", "Claritia is reading your form answers", "Twenty, so you’re full. Six have never helped before. I can write them a note about where to park and who to ask for.", [("9 to 12", "12 people"), ("12 to 3", "8 people"), ("First time", "6 people"), ("Can lift boxes", "14 people")]))
+    mcp=("How many volunteers do we have for Saturday, and who’s new?", "Claritia is reading your form answers", "Twenty people. Six have never helped before. I can write them a note about where to park and who to ask for.", [("9 to 12", "12 people"), ("12 to 3", "8 people"), ("First time", "6 people"), ("Can lift boxes", "14 people")]))
 
 USES["restaurants"] = dict(
     brand="Osteria Lume", color="#9f3a1d", hue=40, order="SCEFR", serif=True,
@@ -156,7 +156,7 @@ USES["restaurants"] = dict(
        "plates", [("ig", "Artichokes came in this morning. They won’t be here on Thursday.", "Tue 16:00"), ("fb", "It’s pasta night. Kids eat free until 7.", "Tue 11:30"), ("x", "Two seats at the bar, one very good lasagna.", "Wed 17:15")]),
     C=("Describe the evening.", "Claritia gives you a full timeline, with the chef’s story, the email to regulars and the social posts.",
        "Chef’s tasting on February 26, five courses, 30 seats", "Chef’s tasting", [("2/8", "form", "Ask for a seat at the tasting"), ("2/9", "mail", "Regulars first: 30 seats, five courses"), ("2/12", "blog", "Where the menu comes from"), ("2/15", "ig", "Course three, tested four times"), ("2/22", "fb", "Six seats left for Friday")]),
-    E=("Tia designs emails that feel like your menu,", "then decides which guests get a thank-you, a reason to come back or a table for the tasting.",
+    E=("Tia designs emails that feel like your menu,", "and your workflow decides which guests get a thank-you, a reason to come back or a table for the tasting.",
        "evening-restaurants", "We’ve missed you, Sam", "The wood oven is back on and the first glass is on us, any Tuesday this month.", "See this week’s menu",
        ("users", "Quiet for 60 days", "Added to your regulars"), ("We’ve missed you", "Tuesday, 11:00"), "Clicked on the menu?", ("Tuesday’s special, in one photo", "Next Tuesday"), ("The spring menu is coming", "In 30 days")),
     F=("Describe the form for your event or your catering.", "Claritia builds it in your colors, hosts it and can take a deposit so people turn up.",
@@ -165,8 +165,8 @@ USES["restaurants"] = dict(
        "The artichoke photo got more menu clicks than the discount did. Show the food first and the price later.", [("Seats filled", "30"), ("From email", "19")], [("mail", "Regulars", 19), ("ig", "Instagram", 7), ("fb", "Facebook", 4)]),
     uses=[
         ("Quiet nights", "Give regulars a reason to come midweek",
-         "Your regulars would come on a Tuesday if somebody reminded them. Tia keeps a list of guests who gave you their email, and writes to them on the morning of a slow night with one dish and one photo. It takes less time than writing the board.",
-         scene(mail(.2, "Osteria Lume", "Tonight: artichokes, and a quiet room", "Come in out of the rain", "Artichokes from this morning’s market, fried in olive oil. We have tables from six.", "See tonight’s menu", "evening-restaurants"), said(1.2, IC["users"], "Sent to 412 regulars at 11:00", "Everyone who’s been here twice"))),
+         "Your regulars would come on a Tuesday if somebody reminded them. Keep a list of guests who gave you their email, and Tia writes the email for the morning of a slow night, with one dish and one photo. It takes less time than writing the board.",
+         scene(mail(.2, "Osteria Lume", "Tonight: artichokes, and a quiet room", "Come in out of the rain", "Artichokes from this morning’s market, fried in olive oil. We have tables from six.", "See tonight’s menu", "evening-restaurants"), said(1.2, IC["users"], "Sent to 412 regulars at 11:00", "Everyone on your regulars list"))),
         ("Events", "Sell out the tasting without the phone calls",
          "Thirty seats means thirty calls about allergies, deposits and high chairs. A form asks all of it once and takes the deposit. The kitchen gets the list of allergies in a Google Sheet, and guests get a reminder the day before with the menu.",
          scene(sheet("googlesheets.svg", "Tasting, February 26", ["Name", "Seats", "Allergies", "Deposit"], [["Ortiz", "4", "None", "$80"], ["Hale", "2", "Shellfish", "$40"], ["Okoro", "2", "Nuts", "$40"]]), said(1.6, IC["mail"], "See you on Friday, Sam", "With the menu, and no nuts in course two"))),
@@ -175,4 +175,4 @@ USES["restaurants"] = dict(
          scene(form(.2, "Ask us to cater", [("What’s the occasion?", "Team lunch"), ("Date", "March 12"), ("Guests", "45")], "Send it to the kitchen"), wire(1), mail(1.2, "Osteria Lume", "Lunch for 45 on March 12", "From $18 a person", "Here are three menus that travel well. Chef Lina will call you this afternoon.", "Choose a menu"))),
     ],
     week=("A week of service", "with the marketing done", [("Monday", "You’re closed. Tia isn’t.", "Tell Tia next week’s specials and add three photos. The posts are ready before you open.", "learn"), ("Tuesday", "The regulars hear first", "One email goes out at eleven, when people start thinking about dinner.", "nurture"), ("Friday", "The room is full", "The allergy list is in the kitchen and every deposit is paid.", "collect")]),
-    mcp=("Make a form for the tasting night. Ask about allergies.", "Claritia is building your form", "It’s live, with 30 seats and a question about allergies. The answers go to your Google Sheet as they arrive.", [("Form", "Chef’s tasting"), ("Seats", "30"), ("Asks about", "Allergies, guests"), ("Answers go to", "Google Sheets")]))
+    mcp=("Make a form for the tasting night. Ask about allergies.", "Claritia is building your form", "It’s live, and it asks about allergies and how many are coming. Each answer is emailed to you as it arrives.", [("Form", "Chef’s tasting"), ("Asks about", "Allergies, guests"), ("Answers go to", "Your email"), ("Status", "Live")]))

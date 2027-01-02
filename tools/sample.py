@@ -240,7 +240,7 @@ MAIL_BODY = f"""<div class="sp-flow">
 {node("bolt", "Form submitted", "Report download", "sage", "sp-fn--g")}{FL}
 {node("mail", "Send email", "&ldquo;Here is your report&rdquo;", "sage")}{FL}
 {node("clock", "Delay", "2 days, then at 9:00 AM", "orange")}{FL}
-{node("branch", "If/else branch", "If they opened the first email", "lilac")}{FL}
+{node("branch", "Wait for event", "A click in the first email, up to 3 days", "lilac")}{FL}
 <div class="sp-fb">
 <div><em class="sp-fb__l">Yes</em>{node("mail", "Send email", "&ldquo;3 findings you may have missed&rdquo;", "sage")}</div>
 <div><em class="sp-fb__l">No</em>{node("mail", "Send email", "&ldquo;Your report is waiting&rdquo;", "sage")}</div>
@@ -287,26 +287,26 @@ FORM_BODY = f"""<div class="sp-collect">
 </div>
 <p class="sp-acts"><span class="sp-act sp-act--on">Send the report to all 4</span></p>"""
 
-RESULT_BODY = f"""<div class="sp-kpis"><p><span>Clicks</span><b>3,900</b></p><p><span>Leads</span><b>186</b></p><p><span>Sales</span><b>$12,400</b></p></div>""" + table(["Piece", "Clicks", "Leads", ""], [
-    [f'{lg("linkedin")}LinkedIn post', "1,420", "71", bar(92)],
-    [f'{i("mail")}Report follow-up email', "1,180", "58", bar(76)],
-    [f'{i("search")}Blog post', "890", "35", bar(48)],
-    [f'{XL}X post', "410", "22", bar(28)],
+RESULT_BODY = f"""<div class="sp-kpis"><p><span>Sign-ups</span><b>186</b></p><p><span>Goal</span><b>250</b></p><p><span>Of your goal</span><b>74%</b></p></div>""" + table(["Piece", "Sign-ups", ""], [
+    [f'{lg("linkedin")}LinkedIn post', "71", bar(92)],
+    [f'{i("mail")}Report follow-up email', "58", bar(76)],
+    [f'{i("search")}Blog post', "35", bar(48)],
+    [f'{XL}X post', "22", bar(28)],
 ]) + '<p class="sp-acts"><span class="sp-act sp-act--on">Add 2 more LinkedIn posts</span><span class="sp-act">See every piece</span></p>'
 
 # word, id, line above the window, crumb, ask, tools, say, body
 FEATS = [
     ("Learn", "brand", "Tia reads your website and saves your voice, your colors and your readers.",
-     "brand.md", "Learn our brand from acme.com", 4, "I read 38 pages. Here is your voice, your colors and your readers.", BRAND_BODY),
+     "Our brand", "What do you know about our brand?", 2, "I read your website. Here is your voice, your colors and your readers.", BRAND_BODY),
     ("Plan", "campaigns", "Type a goal. Tia lists every piece, gives it a date and writes it in your voice.",
      "State of Email 2027", "Plan the launch of our State of Email report.", 6, "Here is the plan: 5 pieces over 3 days. 3 are ready, 2 need a look.", CAMP_BODY),
-    ("Attract", "social", "One idea becomes a post for each network, set for the hour your followers are most active.",
-     "Calendar", "Turn the report into posts for this week.", 3, "I wrote 5 posts and set them at your best hours. Friday is close, not best.", SOCIAL_BODY),
+    ("Attract", "social", "One idea becomes a post for each network, each with its own day and time.",
+     "Calendar", "Turn the report into posts for this week.", 3, "I wrote 5 posts, one for each day this week. Take a look before they go out.", SOCIAL_BODY),
     ("Collect", "forms", "Describe a form in one sentence. Each new lead goes to your CRM and your team.",
      "Report download", "Who downloaded the report today?", 2, "4 new leads today. All 4 are in HubSpot and the team saw them in Slack.", FORM_BODY),
-    ("Nurture", "workflows", "Each lead gets the right follow-up email, on its own, based on what they open.",
-     "Report follow-up", "Plan a follow-up for people who download the report.", 4, "Here is a workflow: 3 emails over 2 days. It splits on who opened the first one.", MAIL_BODY),
-    ("Measure", "results", "See which piece brought in each lead and sale, then plan next week from it.",
+    ("Nurture", "workflows", "Each lead gets the right follow-up email, on its own, based on what they click.",
+     "Report follow-up", "Write the follow-up emails for people who download the report.", 3, "All 3 emails are in the workflow. People who click the first one get the 3 findings, and everyone else gets a reminder.", MAIL_BODY),
+    ("Measure", "results", "See which piece brought in each sign-up, then plan next week from it.",
      "Results", "How did the launch do?", 5, "LinkedIn brought the most leads. I suggest 2 more posts there next week.", RESULT_BODY),
 ]
 
@@ -314,7 +314,7 @@ FEATS = [
 # The icon beside each word in the tour, by step id
 STEP_ICONS = {"brand": "globe", "campaigns": "flag", "social": "social", "forms": "form", "workflows": "flow", "results": "chart"}
 
-STEP_AREAS = {"brand": "identity", "campaigns": "campaigns", "social": "social", "forms": "forms", "workflows": "emails", "results": "campaigns"}
+STEP_AREAS = {"brand": "chat", "campaigns": "campaigns", "social": "social", "forms": "forms", "workflows": "emails", "results": "campaigns"}
 
 
 def feats() -> str:
@@ -334,12 +334,12 @@ def feats() -> str:
 # ---------- One workspace: a drawing of the app in each card (tools/ui_art.py) ----------
 WORKSPACE = [
     ("cal", "wide", "Every channel", "on one calendar", "See each email, post and form by the day it goes out. Drag a piece to a new day to move it."),
-    ("team", "", "Your whole team", "in one place", "Comment on any piece, hand out tasks and see who is on what. Every plan has unlimited teammates."),
+    ("team", "", "Your whole team", "in one place", "Comment on any piece, hand out tasks and see who is on what. Every paid plan has unlimited teammates."),
     ("flow", "", "Emails that", "follow up for you", "Welcome and follow-up emails go out on their own after a signup, a form or an order."),
     ("siteform", "", "Forms on", "any site", "Add forms and landing pages to WordPress, Webflow, Framer or Shopify with one line."),
     ("leads", "", "Leads go straight", "to your tools", "Each new lead lands in HubSpot, Salesforce and Slack a few seconds after the form is sent."),
     ("brand", "", "Everything", "in your brand", "Claritia reads your website and writes every piece in your voice, colors and fonts."),
-    ("results", "wide", "See what brought in", "each sale", "Visits, leads and sales for every email and post, side by side, so you know what to do more of."),
+    ("results", "wide", "See what brought in", "each sign-up", "Sign-ups for every email and post, side by side, so you know what to do more of."),
 ]
 
 
@@ -368,8 +368,8 @@ PLANS = [
 
 # What each plan adds on top of the one before it (tools/pricing.py has every feature).
 PLAN_PLUS = [
-    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "1,000 form templates", "Connect Slack, Google Sheets and more", "Use it from Claude or ChatGPT"]),
-    ("Everything in Free, plus", ["Leads synced to your CRM", "Your brand on every form", "No Claritia badge on forms", "Take payments and e-signatures"]),
+    ("What you get", ["Forms, social posts, email and landing pages", "Claritia AI writes in your brand", "Over 1,000 form templates", "Connect Slack, Google Sheets and more", "Use it from Claude or ChatGPT"]),
+    ("Everything in Free, plus", ["Leads synced to your CRM", "Extra emails when you need them", "No Claritia badge on forms", "Take payments and e-signatures"]),
     ("Everything in Growth, plus", ["Follow-ups from your own domain", "Your own link tracking domain", "Inbox health report", "Priority email help"]),
     ("Everything in Pro, plus", ["Your own domain for forms", "Salesforce two-way sync", "Chat help"]),
 ]

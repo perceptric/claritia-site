@@ -66,7 +66,7 @@
      ],
      [
       "Forms",
-      "Forms and landing pages, 1,000 templates, and answers sent to 12 CRMs",
+      "Forms and landing pages, over 1,000 templates, and answers sent to 12 CRMs",
       "Signup forms and landing pages"
      ],
      [
@@ -129,7 +129,7 @@
      ],
      [
       "Do I pay more for a bigger list?",
-      "Claritia prices plans by the emails you send each month. Growth has 10,000, Pro 50,000 and Scale 200,000, and extra packs start at $10 a month."
+      "Claritia prices plans by the emails you send each month. Growth has 10,000, Pro 50,000 and Scale 200,000, and 10,000 more start at $7 a month."
      ],
      [
       "Can I keep my old campaigns?",
@@ -154,9 +154,9 @@
     "tone": "how they differ",
     "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns, and sends new leads to HubSpot, so it can stay your CRM.",
     "crumb": "HubSpot",
-    "ask": "Is the HubSpot sync up to date?",
+    "ask": "Did today's new leads reach HubSpot?",
     "tools": 2,
-    "say": "Yes. 320 people came in from HubSpot today and 48 new leads went out to it with their owners.",
+    "say": "Yes. All 48 form answers from today are in HubSpot, matched by email and with an owner.",
     "head": [
      "Check",
      "Result",
@@ -164,12 +164,12 @@
     ],
     "rows": [
      [
-      "icon:in|People in from HubSpot",
-      "320 today",
+      "icon:users|Matched by email",
+      "48 of 48",
       "tag:Ready"
      ],
      [
-      "icon:out|New leads out to HubSpot",
+      "icon:out|New leads sent to HubSpot",
       "48 today",
       "tag:Ready"
      ],
@@ -223,7 +223,7 @@
      [
       "spark",
       "Campaigns with Claritia",
-      "Claritia plans the emails, posts and pages for a campaign and drafts each one in your voice."
+      "Claritia plans the emails, posts and forms for a campaign and drafts each one in your voice."
      ],
      [
       "users",
@@ -260,7 +260,7 @@
     "faq": [
      [
       "Can I keep HubSpot as my CRM?",
-      "Yes. You can connect it on every paid plan and in the free trial. People come in and new leads go out, both ways."
+      "Yes. You can connect it on every paid plan and in the free trial. Each new form answer makes or updates the contact there."
      ],
      [
       "Which plan includes HubSpot?",
@@ -268,7 +268,7 @@
      ],
      [
       "Can I send HubSpot contacts emails from Claritia?",
-      "Yes. People from HubSpot join your audiences, and unsubscribes are kept."
+      "Yes. Export them from HubSpot as a CSV file and import it. Import your unsubscribed people too, and they stay blocked."
      ],
      [
       "Can my whole team use it?",
@@ -413,7 +413,7 @@
      ],
      [
       "Can I see how posts did?",
-      "Yes. Social analytics shows reach and engagement for each post and network."
+      "Yes. Social analytics shows reach and engagement for each network, and your top posts."
      ],
      [
       "Do I pay per social account?",
@@ -436,7 +436,7 @@
     "crumb": "Demo request",
     "ask": "Make a demo request form and a follow-up.",
     "tools": 3,
-    "say": "Done. The form asks 4 questions, one at a time. The reply goes out right away and Slack tells sales.",
+    "say": "Done. The form asks 4 questions, one at a time. The reply goes out right away, and your team gets an email.",
     "head": [
      "Step",
      "When",
@@ -454,7 +454,7 @@
       "tag:Draft"
      ],
      [
-      "icon:chat|Message #sales in Slack",
+      "icon:mail|Email the team about the new lead",
       "Right away",
       "tag:Draft"
      ],
@@ -481,7 +481,7 @@
      ],
      [
       "Building a form",
-      "Describe the form in a sentence, or start from 1,000 templates",
+      "Describe the form in a sentence, or start from over 1,000 templates",
       "A form builder with templates"
      ],
      [
@@ -491,7 +491,7 @@
      ],
      [
       "Already use Typeform?",
-      "Keep it. Answers can come into Claritia and add people to your audience",
+      "Paste your form's link and its questions come over. Logic, scores and payments are set up again",
       "Typeform stays where you build and edit those forms"
      ]
     ],
@@ -544,8 +544,8 @@
     ],
     "faq": [
      [
-      "Can I keep my Typeform forms?",
-      "Yes. Connect Typeform, and its answers come into Claritia and add people to your audience."
+      "Can I bring my Typeform forms?",
+      "Yes. Paste a form's link and its questions come over. You can also keep it in Typeform and connect it, so each person who answers is saved as a contact."
      ],
      [
       "How many forms can I make?",
@@ -553,7 +553,7 @@
      ],
      [
       "How many submissions do I get?",
-      "250 in the 14-day free trial, then 2,000 a month on Growth, 10,000 on Pro and no limit on Scale."
+      "250 in the 14-day free trial, then 2,500 a month on Growth, 10,000 on Pro and no limit on Scale."
      ],
      [
       "Can I see where people stop?",

@@ -5,25 +5,25 @@ USES = {}
 
 USES["slack"] = dict(
     color="#611f69",
-    sub="Your team notices a Slack message long before it opens another dashboard. Claritia posts new leads, buying signals and customer feedback in the channels people already watch.",
+    sub="Your team notices a Slack message long before it opens another dashboard. Claritia posts new leads and customer feedback in a channel people already watch, and messages you when a quiet lead clicks.",
     uses=[
         ("New leads", "Someone on your team sees each lead within seconds",
          "A lead that sits in an inbox until the afternoon has often found another supplier. Claritia posts it in Slack as it arrives, with the answers that matter. Someone replies “mine”, and the lead has an owner before the page is closed.",
-         scene(chat("slack.svg", "Northwind", ["leads", "general", "customers", "launch"], 0, [
+         scene(chat("slack.svg", "Northwind", ["customers", "general", "sales", "launch"], 0, [
              (.3, CL, "Claritia", "2:14 PM", line("New demo request from <b>Priya Shah</b>, Alder &amp; Co") + quote(("Team size", "50 to 200"), ("Needs", "Three spreadsheets replaced by March"), ("Budget", "$20,000"))),
              (1.5, face("man-denim"), "Leo Park", "2:14 PM", line("Mine. Calling her now.")), (2.3, face("woman-ponytail"), "Maya Lin", "2:31 PM", line("How did it go?")), (2.9, face("man-denim"), "Leo Park", "2:32 PM", line("Demo tomorrow at 10."))]))),
         ("Buying signals", "Hear about it when a quiet lead comes back",
-         "Interest often returns weeks after the first conversation, and nobody notices. When someone clicks the pricing link in one of your emails, Claritia can post it in Slack. Your team can pick up the phone while the page is still open.",
+         "Interest often returns weeks after the first conversation, and nobody notices. When someone clicks the pricing link in one of your emails, Claritia can send you or a teammate a direct message in Slack. You can pick up the phone while the page is still open.",
          scene(mail(.2, "Northwind", "Sent to Rob in March, opened today", "Pricing for teams of 40", "Everything your team asked about, on one page.", "See pricing"), wire(1),
-               chat("slack.svg", "Northwind", ["sales", "general", "wins"], 0, [(1.3, CL, "Claritia", "11:08 AM", line("<b>Rob Tilley</b> clicked “See pricing”. He first wrote to us in March.")), (2.1, face("woman-braids"), "Tara Singh", "11:09 AM", line("I know Rob. I’ll call him."))]))),
+               chat("slack.svg", "Northwind", ["Claritia", "Tara Singh", "Leo Park"], 0, [(1.3, CL, "Claritia", "11:08 AM", line("Clicked “See pricing”: <b>Rob Tilley</b> at Tilley Group")), (2.1, CL, "Claritia", "11:31 AM", line("Clicked “See pricing”: <b>Gwen Adler</b> at Adler Works"))], hash=""))),
         ("Customer feedback", "Share what customers say while it’s fresh",
          "Survey results usually reach the team as a chart at the end of the quarter. Posting each answer in Slack puts real words in front of everyone on the day they’re written. Problems get fixed sooner, and good news travels too.",
-         scene(chat("slack.svg", "Northwind", ["feedback", "product", "support"], 0, [
+         scene(chat("slack.svg", "Northwind", ["customers", "product", "support"], 0, [
              (.3, CL, "Claritia", "9:20 AM", line("New answer to <b>How are we doing?</b>") + quote(("Score", "9 out of 10"), ("In their words", "“Setup took ten minutes. I expected a week.”"))),
              (1.3, CL, "Claritia", "9:47 AM", line("New answer to <b>How are we doing?</b>") + quote(("Score", "4 out of 10"), ("In their words", "“I can’t find where to change my invoice address.”"))),
              (2.2, face("woman-studio"), "Gwen Adler", "9:49 AM", line("I’ll write to them. And let’s move that setting."))]))),
     ],
-    band=("Put your customers in the channel, not in a report", "Tell Claritia what your team should hear about. It sets up the form, the emails and the Slack message.", ["Post demo requests in #leads", "Tell #sales when someone clicks our pricing", "A two-question survey that posts to #feedback"]))
+    band=("Put your customers in the channel, not in a report", "Tell Claritia what your team should hear about. It sets up the form, the emails and the Slack message.", ["Post demo requests in #leads", "Message me when someone clicks our pricing", "A two-question survey that posts to Slack"]))
 
 USES["microsoft-teams"] = dict(
     color="#5059c9",
@@ -85,12 +85,12 @@ USES["mailchimp"] = dict(
 
 USES["klaviyo"] = dict(
     color="#1f1f1f",
-    sub="Klaviyo sends better emails when it knows what shoppers want. Claritia asks them, with quizzes and sign-up forms they enjoy, and passes the answers to your list.",
+    sub="Klaviyo sends your emails. Claritia brings it more shoppers to write to, with quizzes and sign-up forms they enjoy, and adds each one to the list you choose.",
     uses=[
         ("Product quizzes", "Learn what shoppers want, then email them exactly that",
-         "Most stores know what people bought, but not what they were looking for. A short quiz asks about skin type, taste or size, and gives shoppers a recommendation in return. Klaviyo gets the answers with the email address, so your next campaign can be about them.",
+         "Most stores know what people bought, but not what they were looking for. A short quiz asks about skin type, taste or size, and gives shoppers a recommendation in return. Their email joins your Klaviyo list, and you see every answer in Claritia, so your next campaign can be about what people really asked for.",
          scene(form(.2, "Find your routine", [("Your skin feels", "Dry by noon"), ("You’d like", "Fewer steps"), ("Send my match to", "ella@example.com")], "Show my routine"), wire(.8),
-               rec("klaviyo.png", "woman-laughing", "Ella Brandt", "Joined from the routine quiz", [("Skin type", "Dry"), ("Prefers", "Fewer steps")], d=1, crumb="Profile"), said(2.4, IC["mail"], "Her first email: a three-step routine for dry skin", "From your Klaviyo flow"))),
+               rec("klaviyo.png", "woman-laughing", "Ella Brandt", "Joined from the routine quiz", [("Email", "ella@example.com"), ("List", "Routine quiz")], d=1, crumb="Profile"), said(2.4, IC["chart"], "61% of shoppers say their skin feels dry", "From the quiz answers in Claritia"))),
         ("Welcome offers", "Turn first visits into a list worth emailing",
          "Few people buy on their first visit to a store. A well-timed offer gives them a reason to leave an email before they go. They join your Klaviyo list, your welcome flow begins, and you have a second chance to win the order.",
          scene(site("dewandoak.example", "Dew &amp; Oak", "four-seedlings", "10% off your first order", "And a routine that takes three minutes.", mini([("Email", "ella@example.com")], "Get my code")), wire(1.3), win("klaviyo.png", "Flow: Welcome series", rows([(IC["bolt"], "Ella joined the list", "Popup on the home page", tag("Now")), (IC["mail"], "“Your code is inside”", "Email 1", tag("Sending", "b"))], d=1.6)))),
@@ -99,7 +99,7 @@ USES["klaviyo"] = dict(
          scene(win("", "Waiting for the restock", rank([(IC["bag"], "Oat cleanser", "384", 96), (IC["bag"], "Night balm", "217", 55), (IC["bag"], "Travel set", "92", 24)], d=.3), right="693 people"), wire(1.2),
                mail(1.5, "Dew &amp; Oak", "To 384 people on your Klaviyo list", "The oat cleanser is back", "You asked us to tell you first. We made 600 this time.", "Get mine"))),
     ],
-    band=("Ask your shoppers one good question", "Describe your products and Claritia makes the quiz, the offer and the page. Klaviyo gets the answers.", ["A skin quiz with three questions", "A 10% welcome offer for new visitors", "A back-in-stock form for our cleanser"]))
+    band=("Ask your shoppers one good question", "Describe your products and Claritia makes the quiz, the offer and the page. Klaviyo gets the subscribers.", ["A skin quiz with three questions", "A 10% welcome offer for new visitors", "A back-in-stock form for our cleanser"]))
 
 USES["activecampaign"] = dict(
     color="#004cff",
@@ -111,7 +111,7 @@ USES["activecampaign"] = dict(
                win("activecampaign.png", "Automation: New contact", rows([(IC["users"], "Dev Patel", "Tag: Beginner course", tag("Added")), (IC["flow"], "Has the tag “Beginner course”?", "Yes", ""), (IC["mail"], "“Your first ad in one evening”", "Lesson 1 of 5", tag("Sent"))], d=1.2, gap=.35)))),
         ("Webinars", "Fill your webinar and keep the people who missed it",
          "Many people who register for a webinar don’t attend it. A separate list for each session makes it easy to remind them before and send the recording after. The registration page and form take a few minutes to make in Claritia.",
-         scene(win("", "Webinar: Ads on a small budget", funnel([("Registered", "420", 100), ("Reminded", "420", 100), ("Watched live", "203", 48), ("Got the recording", "217", 52)], d=.4), right="Thursday, 5 PM"), said(2, lg("activecampaign.png"), "All 420 are on the webinar list", "Tagged with the session they chose"))),
+         scene(win("", "Webinar: Ads on a small budget", funnel([("Registered", "420", 100), ("Reminded", "420", 100), ("Watched live", "203", 48), ("Got the recording", "217", 52)], d=.4), right="Thursday, 5 PM"), said(2, lg("activecampaign.png"), "All 420 are on the webinar list", "Tagged “Small budget webinar”"))),
         ("Lead magnets", "Get more from the guides you’ve already written",
          "A good guide can bring in contacts for years, as long as people can find it and get it quickly. Claritia gives it a page of its own and sends the download at once. The contact goes to ActiveCampaign, where your automation carries on.",
          scene(site("clearpathads.example/guide", "Clearpath", "typing-above", "The $500 ad plan", "A 12-page guide for your first month of paid ads.", mini([("Email", "dev@example.com")], "Send me the guide")), wire(1.3), said(1.6, IC["mail"], "The guide is in Dev’s inbox", "And Dev is on your ActiveCampaign list"))),
@@ -143,7 +143,7 @@ USES["kit"] = dict(
          "An algorithm decides who sees your posts, but an email goes to everyone who asked for it. Claritia makes a page that shows what you write about and why it’s worth reading. Share the link in your bio and new readers go to Kit.",
          scene(site("rosalind.example", "Rosa Lind", "full-notebook", "One essay, every Sunday", "On making things slowly. Read by 8,400 people.", mini([("Email", "noah@example.com")], "Send me Sunday’s")), wire(1.3), said(1.6, lg("kit.svg"), "Noah is a Kit subscriber", "Tagged “Link in bio”"))),
         ("Reader interests", "Find out what your readers want next",
-         "It’s hard to know whether people came for the essays or the course. Ask one question when they join, and Kit gets a tag for the form they used. You can offer the workshop to the people who want it without emailing everyone else about it.",
+         "It’s hard to know whether people came for the essays or the course. Make a form for each, and Kit gets a tag for the one they used. You can offer the workshop to the people who want it without emailing everyone else about it.",
          scene(win("kit.svg", "Subscribers by tag", rank([(IC["pen"], "Sunday essays", "5,210", 96), (IC["star"], "Writing course", "1,940", 38), (IC["heart"], "Ceramics", "1,250", 25)], d=.3), right="8,400 readers"), wire(1.2),
                mail(1.4, "Rosa Lind", "To 1,940 people who asked about the course", "The writing course opens Monday", "Six weeks, 20 people, one finished essay each.", "Save my seat"))),
         ("Products", "Launch your next course to a list that’s waiting",

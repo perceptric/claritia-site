@@ -57,7 +57,7 @@ results = stack(card(at(.1, "<small>Sign-ups from Spring release</small><b>214</
 _on = {2: ["linkedin"], 4: ["instagram", "x"], 7: ["facebook"], 9: ["linkedin", "x"], 11: ["instagram"], 15: ["linkedin"], 16: ["instagram", "facebook"], 18: ["x"], 22: ["linkedin"], 24: ["instagram"], 25: ["facebook"], 29: ["linkedin", "instagram"]}
 month = stack(card(bar("March", tag("16 posts")), '<div class="rw-month">' + "".join(f"<small>{d}</small>" for d in ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"))
                    + "".join(f'<span><small>{n}</small>' + (at(.3 + n * .05, "".join(lg(f"{x}.svg") for x in _on[n]), "rw-dayl") if n in _on else "") + "</span>" for n in range(1, 32)) + "</div>"),
-              toast(2.2, ICON["cal"] + "<span><b>March is full</b><small>Each post goes out when your followers are online</small></span>"))
+              toast(2.2, ICON["cal"] + "<span><b>March is full</b><small>Each post has a time and a network</small></span>"))
 
 # ---------- Forms ----------
 landing = stack(at(.1, ICON["spark"] + '<span class="ty" style="--n:44">A page for our planning workshop on March 12</span>', "rw-c rw-line"),
@@ -90,10 +90,10 @@ WIN = {
     "agentic": ("Agentic Email", "Ask for the email, get the design", "Say what you want to send. Claritia writes it and designs it in your brand, and you change anything right on the canvas.", ws.email_ai, "ai"),
     "ab": ("Campaigns", "Every send gets better results", "Claritia writes a few versions, tests them on part of your list and sends the winner to everyone else.", ab, "new"),
     "audience": ("Audience", "The right email for the right people", "Pick who gets each email in plain words, like customers who stopped clicking. Bring your list over from Mailchimp, Kit or beehiiv in minutes.", audience, "new"),
-    "welcome": ("Automations", "Emails that sell while you sleep", "Welcome new customers and win back quiet ones on autopilot. Set it up once with one prompt.", welcome, "new"),
-    "tx": ("Transactional Email", "Receipts and sign-in codes, in the same look", "Design them here, then your app sends each one with a single call. You can see who got it and who opened it.", ws.email_tx, "tx"),
-    "sync": ("Sync", "Your CRM and your list always agree", "Change a contact in HubSpot or Salesforce and it changes here too. It works the other way as well.", ws.email_sync, "sync"),
-    "calendar": ("Calendar", "Every launch on one calendar", "Emails, posts and forms for the whole launch sit on one calendar. Move a piece to a new day and everything stays in sync.", calendar, "new"),
+    "welcome": ("Automations", "Emails that sell while you sleep", "Welcome new customers and win back quiet ones on autopilot. Describe the follow-up once, and Tia drafts the workflow and its emails.", welcome, "new"),
+    "tx": ("Transactional Email", "Receipts and sign-in codes, in the same look", "Design them here, then your app sends each one with a single call. The log shows what was delivered, what bounced and what goes out next.", ws.email_tx, "tx"),
+    "sync": ("Sync", "Salesforce and your list always agree", "Change a contact in Salesforce and it changes here too. It works the other way as well. HubSpot and 10 more CRMs get every new lead.", ws.email_sync, "sync"),
+    "calendar": ("Calendar", "Every launch on one calendar", "Emails, posts and forms for the whole launch sit on one calendar. When plans change, drag a piece to a new day.", calendar, "new"),
     "tasks": ("Team", "Your team and Claritia on one plan", "Claritia drafts the work and your team picks up the rest. Everyone sees who is on what and what ships next.", tasks, "new"),
     "results": ("Results", "See what every campaign earned", "See the sign-ups each campaign brought in, down to the email or post that won them. Then do more of what works.", results, "new"),
     "month": ("Calendar", "A month of posts, planned in minutes", "Ask for a week of posts and Claritia fills your calendar. Move a post to a new day, or let it go out at the next open slot.", month, "new"),
@@ -101,7 +101,7 @@ WIN = {
     "inbox": ("Inbox", "Never miss a comment", "Comments from every account land in one inbox. Reply in your brand's voice in a few seconds.", ws.social_inbox, "inbox"),
     "stats": ("Analytics", "Know what's working", "Watch your reach and engagement grow, and see how many people signed up because of your posts.", ws.social_stats, "stats"),
     "form": ("Form builder", "Say what it's for, or drag it together", "Describe the form and it's ready to share. Would you rather do it by hand? Drag the pieces into place.", ws.form_ai, "fai"),
-    "landing": ("Landing pages", "A page that converts, from one line", "Describe the page and Claritia writes it with your form built in. Publish it on your own site in one click.", landing, "new"),
+    "landing": ("Landing pages", "A page that converts, from one line", "Describe the page and Claritia writes it with your form built in. Share its link, or publish it on WordPress or Shopify.", landing, "new"),
     "tools": ("Integrations", "Every lead goes straight to your team", "New leads land in HubSpot, Salesforce, Slack or Google Sheets the moment someone hits send. You can call while they're still warm.", ws.form_tools, "tools"),
     "flow": ("Workflows", "The follow-up takes care of itself", "Send big leads to sales and write back to everyone else. You draw the path once and it runs on every answer.", ws.form_flow, "flow"),
     "notes": ("Memory", "It remembers your brand and your goals", "Claritia AI saves your goals, your audience and what it learns as notes. You can read and change every note on the Notes page.", notes, "new"),

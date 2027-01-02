@@ -139,7 +139,7 @@
     "crumb": "Launch",
     "ask": "We launch the new plan on Monday. What should we send?",
     "tools": 5,
-    "say": "I planned an email to your list, 3 posts and a page with a signup form. All 5 are drafts for you to check.",
+    "say": "I planned an email to your list, 3 posts and a signup form. All 5 are drafts for you to check.",
     "head": [
      "Piece",
      "Kind",
@@ -166,8 +166,8 @@
       "tag:Draft"
      ],
      [
-      "icon:page|New plan page",
-      "Landing page",
+      "icon:form|Try the new plan",
+      "Form",
       "Mon",
       "tag:Draft"
      ],
@@ -244,7 +244,7 @@
      ],
      [
       "Can Claritia keep my marketing going every week?",
-      "Yes. Ask once for a week of posts or a welcome series, and Claritia keeps them going."
+      "Yes. Claritia drafts posts for next week's free slots when you ask, and a welcome workflow runs for each new signup."
      ],
      [
       "Can I start an email when someone pays?",
@@ -358,7 +358,7 @@
      ],
      [
       "Can I keep each client's brand separate?",
-      "Yes. Each workspace has its own brand book, voice and colors."
+      "Yes. Each client has a workspace with its own plan, brand book, voice and colors."
      ],
      [
       "Can clients approve their own posts?",
@@ -381,9 +381,9 @@
     "tone": "every piece you need",
     "lead": "Start from a report, a post or a launch. Claritia writes the emails, posts and pages in your voice, and puts them on a calendar.",
     "crumb": "Spring report",
-    "ask": "Turn the spring report into an email, posts and a page.",
+    "ask": "Turn the spring report into an email, posts and a form.",
     "tools": 4,
-    "say": "I wrote 1 email, 3 posts and a landing page. Each one keeps your brand rules.",
+    "say": "I wrote 1 email, 3 posts and a download form. Each one keeps your brand rules.",
     "head": [
      "Piece",
      "Channel",
@@ -410,8 +410,8 @@
       "tag:Draft"
      ],
      [
-      "icon:page|Get the report",
-      "Landing page",
+      "icon:form|Get the report",
+      "Form",
       "Mar 3",
       "tag:Ready"
      ]
@@ -594,7 +594,7 @@
     "faq": [
      [
       "Can I plan a whole month at once?",
-      "Yes. Ask for a month of posts and Claritia fills your calendar in your voice."
+      "Yes. Ask for posts a week at a time, in your voice, and see the whole month on one calendar."
      ],
      [
       "Does the inbox include direct messages?",
@@ -850,7 +850,7 @@
     "h1": "Do more client work",
     "tone": "in less time",
     "lead": "Plan campaigns and write emails and posts in each client's voice. Send the work for approval and track what it brought in.",
-    "crumb": "Brightline",
+    "crumb": "New workflow",
     "ask": "Write a welcome email workflow for Brightline's new signups.",
     "tools": 4,
     "say": "Here are 3 emails over 7 days, in Brightline's voice. It starts when someone fills their signup form.",
@@ -947,7 +947,7 @@
      ],
      [
       "Can I run many clients?",
-      "Yes. Each client gets their own workspace and brand."
+      "Yes. Each client gets their own workspace, brand and plan."
      ],
      [
       "Does Claritia write in each client's voice?",
@@ -970,10 +970,10 @@
     "h1": "Marketing for",
     "tone": "SaaS companies",
     "lead": "Plan launches, send emails when someone signs up or pays, and turn demo requests into leads in your CRM.",
-    "crumb": "New trials",
+    "crumb": "New workflow",
     "ask": "Write a welcome series for new trials.",
     "tools": 4,
-    "say": "I drafted 3 emails. The workflow starts when someone signs up in your app and skips the last email if they pay.",
+    "say": "I drafted 3 emails over 12 days. The workflow starts when someone signs up in your app.",
     "head": [
      "Step",
      "When",
@@ -1059,11 +1059,11 @@
     "faq": [
      [
       "Can an email start from my app?",
-      "Yes. Send an event from your app or through Segment, and a workflow can start from it."
+      "Yes. Send an event from your app to Claritia's API, and a workflow can start from it."
      ],
      [
       "Can the trial emails stop when someone pays?",
-      "Yes. Set a Stripe payment as the goal of the workflow, and it ends for that person as soon as they pay."
+      "Yes. Start from the ready-made Trial to paid workflow. It ends for that person as soon as they pay in Stripe."
      ],
      [
       "Are there form templates for SaaS?",
@@ -1208,11 +1208,11 @@
     "crumb": "Inquiries",
     "ask": "Who asked for a quote this week?",
     "tools": 2,
-    "say": "5 people filled the website quote form. 2 asked for over $10k. Each got your follow-up email, and Leo has the two big ones.",
+    "say": "5 people filled the website quote form. 2 asked for over $10k. Each got your follow-up email, and Leo got a Slack message about the two big ones.",
     "head": [
      "Inquiry",
      "Budget",
-     "Owner",
+     "Told",
      ""
     ],
     "rows": [
@@ -1253,7 +1253,7 @@
      [
       "form",
       "Quote and audit forms",
-      "Website quote, SEO audit and project brief forms. Answers set the budget and the owner."
+      "Website quote, SEO audit and project brief forms. The next question can depend on the last answer."
      ],
      [
       "mail",
@@ -1328,7 +1328,7 @@
     "crumb": "AI readiness",
     "ask": "Plan a campaign for our AI readiness checklist.",
     "tools": 5,
-    "say": "I planned a landing page with the checklist form, a 3-email follow-up and 3 LinkedIn posts over two weeks.",
+    "say": "I planned the checklist form, a 3-email follow-up and 3 LinkedIn posts over two weeks.",
     "head": [
      "Piece",
      "Kind",
@@ -1337,8 +1337,8 @@
     ],
     "rows": [
      [
-      "icon:page|Is your team ready for AI?",
-      "Landing page",
+      "icon:form|Is your team ready for AI?",
+      "Form",
       "Mon",
       "tag:Draft"
      ],
@@ -1378,7 +1378,7 @@
      [
       "flow",
       "Follow-ups that keep going",
-      "A workflow sends the report, then a few useful emails. Stop it when someone replies or books a call in your CRM."
+      "A workflow sends the report, then a few useful emails. The next email can depend on whether they clicked."
      ],
      [
       "pen",
@@ -1498,8 +1498,8 @@
      ],
      [
       "lock",
-      "Only owners send",
-      "Only workspace owners can confirm a send, a schedule or a publish."
+      "Owners confirm in chat",
+      "When Claritia is asked to send, schedule or publish, only a workspace owner can confirm it."
      ]
     ],
     "works": [
@@ -1605,7 +1605,7 @@
      [
       "form",
       "Buyer and seller forms",
-      "Buyer inquiry, home value and lease forms. Answers set the owner and the area."
+      "Buyer inquiry, home value and lease forms. Each answer is saved, like the area they want."
      ],
      [
       "mail",
@@ -1647,7 +1647,7 @@
     "faq": [
      [
       "Can I email buyers who asked about an area?",
-      "Yes. Save an audience from the form answers, like everyone who asked about one area."
+      "Yes. Save the area from your form as a contact field, then make a segment of everyone who asked about it."
      ],
      [
       "Can leads go to my CRM?",
@@ -1785,18 +1785,18 @@
     "short": "Case inquiries and follow-up",
     "icon": "lock",
     "title": "Law Firm Marketing and Client Intake Software",
-    "desc": "Take case inquiries with clear forms, route each one to the right person, and send helpful emails and posts.",
+    "desc": "Take case inquiries with clear forms, tell the right person about each one, and send helpful emails and posts.",
     "h1": "Marketing for",
     "tone": "law firms",
-    "lead": "Take case inquiries with clear forms, send each one to the right person and share helpful emails and posts.",
+    "lead": "Take case inquiries with clear forms, tell the right person about each one and share helpful emails and posts.",
     "crumb": "Inquiries",
     "ask": "Which case inquiries came in this week?",
     "tools": 2,
-    "say": "7 inquiries came in. 4 are family law and 3 are business. Each got your reply email, and the right partner has them.",
+    "say": "7 inquiries came in. 4 are family law and 3 are business. Each got your reply email, and the right partner got a message.",
     "head": [
      "Inquiry",
      "Area",
-     "Owner",
+     "Told",
      ""
     ],
     "rows": [
@@ -1837,12 +1837,12 @@
      [
       "form",
       "Case inquiry forms",
-      "Case review, conflict check and consultation request forms. Answers set the practice area."
+      "Case review, conflict check and consultation request forms. The questions fit the practice area."
      ],
      [
       "users",
       "To the right person",
-      "Each inquiry goes to the right partner, with a Slack or Teams message."
+      "A workflow checks the practice area and tells the right partner in Slack or Teams."
      ],
      [
       "mail",
@@ -1908,7 +1908,7 @@
     "crumb": "Free trial week",
     "ask": "Plan a free trial week for January.",
     "tools": 5,
-    "say": "I planned a trial form, a 3-email welcome and 4 posts. People who come twice get an offer on day 6.",
+    "say": "I planned a trial form, a 3-email welcome and 4 posts. The last email makes an offer on day 6.",
     "head": [
      "Piece",
      "Kind",
@@ -1999,7 +1999,7 @@
      ],
      [
       "Can I post the week's classes?",
-      "Yes. Claritia writes the posts and schedules them for when your members are online."
+      "Yes. Claritia writes the posts and can schedule them for your best times to post."
      ],
      [
       "Are there form templates for fitness?",
@@ -2017,37 +2017,37 @@
     "short": "Leads that turn into deals",
     "icon": "flag",
     "title": "Marketing Software for B2B Services",
-    "desc": "Collect leads with forms and landing pages, follow up each one by email, and send them to your CRM with the right owner.",
+    "desc": "Collect leads with forms and landing pages, follow up each one by email, and send them to your CRM with the owner you choose.",
     "h1": "Marketing for",
     "tone": "B2B service firms",
-    "lead": "Collect leads with forms and landing pages, follow up each one by email and send them to your CRM with the right owner.",
+    "lead": "Collect leads with forms and landing pages, follow up each one by email and send them to your CRM with the owner you choose.",
     "crumb": "Q2 leads",
     "ask": "How many leads did the Q2 campaign bring in?",
     "tools": 3,
-    "say": "The Q2 campaign brought in 64 leads. 41 came from the guide page and 23 from LinkedIn posts. 18 are in HubSpot as deals.",
+    "say": "The Q2 campaign brought in 64 leads. 41 came from the guide page and 23 from LinkedIn posts. All 64 are in HubSpot as contacts.",
     "head": [
      "Source",
      "Leads",
-     "Deals",
+     "In HubSpot",
      ""
     ],
     "rows": [
      [
       "icon:page|Guide landing page",
       "41",
-      "12",
+      "41",
       "tag:Top"
      ],
      [
       "logo:linkedin|LinkedIn posts",
       "23",
-      "6",
+      "23",
       ""
      ],
      [
-      "icon:mail|Follow-up emails",
-      "-",
-      "18",
+      "icon:users|All leads",
+      "64",
+      "64",
       ""
      ]
     ],
@@ -2068,7 +2068,7 @@
      [
       "send",
       "To your CRM",
-      "Send each lead to HubSpot, Salesforce or 10 other CRMs, with the right owner."
+      "Send each lead to HubSpot, Salesforce or 10 other CRMs, with the owner you choose."
      ],
      [
       "chart",
@@ -2113,7 +2113,7 @@
      ],
      [
       "Do you have Salesforce?",
-      "Yes, on Scale. Leads, contacts and accounts sync both ways every 5 minutes."
+      "Yes, on Scale. Leads and contacts sync both ways every 5 minutes, and accounts come in as companies."
      ],
      [
       "Can sales hear about a serious lead right away?",
@@ -2341,7 +2341,7 @@
      ],
      [
       "Can I post on Instagram and Facebook?",
-      "Yes. Connect your accounts and Claritia posts your specials at the best time."
+      "Yes. Connect your accounts and schedule your specials for your best times to post."
      ],
      [
       "Can people sign up for my emails in the restaurant?",
@@ -2371,7 +2371,7 @@
     "crumb": "Report launch",
     "ask": "We publish our 2027 report on March 3. Plan the launch.",
     "tools": 6,
-    "say": "I planned 7 pieces over two weeks: a landing page with a download form, 2 emails and 4 posts. All are drafts.",
+    "say": "I planned 7 pieces over two weeks: a download form, 2 emails and 4 posts. All are drafts.",
     "head": [
      "Piece",
      "Kind",
@@ -2380,8 +2380,8 @@
     ],
     "rows": [
      [
-      "icon:page|Get the 2027 report",
-      "Landing page",
+      "icon:form|Get the 2027 report",
+      "Form",
       "Mar 3",
       "tag:Draft"
      ],
@@ -2427,12 +2427,12 @@
      [
       "check",
       "Your team works on it together",
-      "Give each piece an owner and a date, and leave comments right next to the work."
+      "Give each task an owner and a date, and leave comments right next to the work."
      ],
      [
       "chart",
       "Results in the campaign",
-      "Opens, clicks, posts and new leads show on the campaign page next to the goal."
+      "New sign-ups show on the campaign page next to the goal, by source and by piece."
      ]
     ],
     "works": [
@@ -2480,7 +2480,7 @@
      ],
      [
       "Does the plan include the blog post?",
-      "Yes. Add it to the plan with its date, next to the emails and posts. Tia writes it for you when your blog is connected through Arrowsterr."
+      "Yes. Add it to the plan with its date, next to the emails and posts. Tia can write it from your notes in Blog, and publish it to WordPress, Webflow, Shopify, HubSpot or Ghost."
      ]
     ]
    },
@@ -2494,10 +2494,10 @@
     "h1": "Follow up",
     "tone": "every new lead",
     "lead": "Each form answer starts a workflow. Reply in minutes, tell your team in Slack and send the lead to your CRM.",
-    "crumb": "Demo request",
+    "crumb": "New workflow",
     "ask": "Make a follow-up for the demo request form.",
     "tools": 3,
-    "say": "Done. The reply goes out right away, Slack tells sales, and if they don't click in 3 days a second email goes out.",
+    "say": "Done. The reply goes out right away, a case study on day 3 and a last note on day 7. You can add a Slack message for sales.",
     "head": [
      "Step",
      "When",
@@ -2515,13 +2515,13 @@
       "tag:Draft"
      ],
      [
-      "icon:chat|Message #sales in Slack",
-      "Right away",
+      "icon:mail|A short case study",
+      "Day 3",
       "tag:Draft"
      ],
      [
-      "icon:mail|A short case study",
-      "Day 3, if no click",
+      "icon:mail|Any questions so far?",
+      "Day 7",
       "tag:Draft"
      ]
     ],
@@ -2579,19 +2579,19 @@
     "faq": [
      [
       "Can Claritia write the workflow for me?",
-      "Yes. Say what should happen in a sentence, and Claritia drafts the trigger, steps and emails."
+      "Yes. Say what should happen in a sentence, and Claritia drafts the trigger, the emails and the days between them. You add branches and messages."
      ],
      [
       "Can a step depend on what someone did?",
-      "Yes. A branch can check a click, a form answer or a field before the next step."
+      "Yes. A workflow can wait for a click or a form, and a branch can check a form answer or a contact's details."
      ],
      [
       "How many workflow emails can I send?",
-      "1,000 in the 14-day free trial, then 10,000 a month on Growth, 50,000 on Pro and 200,000 on Scale. Extra packs start at $10 a month for 10,000 more."
+      "1,000 in the 14-day free trial, then 10,000 a month on Growth, 50,000 on Pro and 200,000 on Scale. Extra packs start at $7 a month for 10,000 more."
      ],
      [
       "Can I use the form I already have?",
-      "Yes. Point Claritia at the form on your site, or bring one you designed in ChatGPT, and the follow-up starts when someone sends it."
+      "Yes. Import it from Google Forms, Typeform or Tally, or paste its questions. Put the new form on your site, and the follow-up starts when someone sends it."
      ]
     ]
    },
@@ -2705,11 +2705,11 @@
      ],
      [
       "When do the posts go out?",
-      "At your best time to post, based on when your followers are online."
+      "At the time you pick, the next free slot, or one of your best times to post."
      ],
      [
       "Can I see how posts did?",
-      "Yes. Social analytics shows reach and engagement for each post and network."
+      "Yes. Social analytics shows reach and engagement for each network, and your top posts."
      ],
      [
       "Can I change a post before it goes out?",
@@ -2730,7 +2730,7 @@
     "crumb": "Signups",
     "ask": "How did the list grow this month?",
     "tools": 2,
-    "say": "You added 312 people this month, up from 204. The guide page brought in the most. I removed 9 bad addresses.",
+    "say": "You added 312 people this month, up from 204. The guide page brought in the most. 9 bad addresses were left out.",
     "head": [
      "Source",
      "New people",
@@ -2753,7 +2753,7 @@
       ""
      ],
      [
-      "icon:shield|Bad addresses removed",
+      "icon:shield|Bad addresses left out",
       "9",
       "tag:Done"
      ]
@@ -2820,7 +2820,7 @@
      ],
      [
       "How many submissions can I get?",
-      "250 in the 14-day free trial, then 2,000 a month on Growth, 10,000 on Pro and no limit on Scale."
+      "250 in the 14-day free trial, then 2,500 a month on Growth, 10,000 on Pro and no limit on Scale."
      ],
      [
       "Can I bring a form I designed in ChatGPT?",
@@ -2841,7 +2841,7 @@
     "crumb": "May webinar",
     "ask": "Plan the May 20 webinar. We want 300 sign-ups.",
     "tools": 6,
-    "say": "I planned a sign-up page, 3 posts, a confirmation, a reminder the day before and a follow-up with the recording.",
+    "say": "I planned a sign-up form, 3 posts, a confirmation, a reminder the day before and a follow-up with the recording.",
     "head": [
      "Piece",
      "Kind",
@@ -2850,8 +2850,8 @@
     ],
     "rows": [
      [
-      "icon:page|Save your seat",
-      "Landing page",
+      "icon:form|Save your seat",
+      "Form",
       "Now",
       "tag:Draft"
      ],
@@ -2980,7 +2980,7 @@
       ""
      ],
      [
-      "icon:users|Filled a form, no email since",
+      "icon:users|Not engaged in 12 months",
       "412",
       ""
      ],
@@ -2990,9 +2990,9 @@
       "tag:Draft"
      ],
      [
-      "icon:shield|Remove if still quiet after 30 days",
-      "-",
-      "tag:Draft"
+      "icon:shield|Addresses checked",
+      "2,242",
+      "tag:Done"
      ]
     ],
     "acts": [
@@ -3007,7 +3007,7 @@
      [
       "users",
       "Ready-made audiences",
-      "Opened in 30 days, Never opened, Filled a form and Stale are ready to use."
+      "Opened in 30 days, Never opened, Submitted a form and Not engaged in 12 months are ready to use."
      ],
      [
       "mail",
@@ -3045,7 +3045,7 @@
     "faq": [
      [
       "How do I find people who went quiet?",
-      "Use the Never opened or Stale audience, or build your own from opens and clicks."
+      "Use the Never opened or Not engaged in 12 months view, or build your own from opens and clicks."
      ],
      [
       "Can I test two versions?",
@@ -3066,11 +3066,11 @@
     "name": "Show what marketing brings in",
     "short": "Leads and results per campaign",
     "icon": "chart",
-    "title": "Track Sign-Ups and Sales From Your Marketing",
-    "desc": "See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.",
+    "title": "Track Sign-Ups and Leads From Your Marketing",
+    "desc": "See the leads each campaign brought in by source, opens and clicks for each email, and form events in Google Analytics.",
     "h1": "Show what",
     "tone": "marketing brings in",
-    "lead": "See opens, clicks, posts and leads for each campaign, with UTM tags on every link and form events in Google Analytics.",
+    "lead": "See the leads each campaign brought in by source, opens and clicks for each email, and form events in Google Analytics.",
     "crumb": "This quarter",
     "ask": "Which campaign brought in the most leads this quarter?",
     "tools": 3,
@@ -3078,26 +3078,26 @@
     "head": [
      "Campaign",
      "Leads",
-     "Clicks",
+     "Goal",
      ""
     ],
     "rows": [
      [
       "icon:flag|Spring launch",
       "214",
-      "3,120",
+      "200",
       "tag:Top"
      ],
      [
       "icon:flag|May webinar",
       "168",
-      "1,940",
+      "150",
       ""
      ],
      [
       "icon:flag|Customer stories",
       "72",
-      "880",
+      "100",
       ""
      ]
     ],
@@ -3113,12 +3113,12 @@
      [
       "chart",
       "Results per campaign",
-      "Each campaign shows its goal, opens, clicks, posts and new leads in one place."
+      "Each campaign shows its goal and its new leads, by source and by piece."
      ],
      [
       "link",
-      "UTM tags on every link",
-      "Claritia adds UTM tags to the links in emails and posts, so you see each click by campaign."
+      "UTM tags on your links",
+      "Claritia adds UTM tags to the links in a campaign's emails and posts, so each lead shows where it came from."
      ],
      [
       "globe",
@@ -3223,8 +3223,8 @@
      ],
      [
       "repost",
-      "HubSpot stays in sync",
-      "Keep HubSpot. People come in from it and new leads go out to it."
+      "HubSpot stays your CRM",
+      "Keep HubSpot. Each new form answer makes or updates the contact there."
      ],
      [
       "shield",
@@ -3277,7 +3277,7 @@
      ],
      [
       "Can Tia rebuild the emails I have now?",
-      "Yes. Paste in the ones you still use, and she makes them again in your brand, with text and images you can edit."
+      "Yes. Paste in the HTML of the ones you still use, and each becomes blocks you can edit. Then ask her to put them in your brand."
      ]
     ]
    }
@@ -3299,7 +3299,7 @@
     "crumb": "This week",
     "ask": "What should we send this week?",
     "tools": 4,
-    "say": "I suggest one email to your list and 2 posts. Your new form also needs a thank-you email.",
+    "say": "I suggest one email to your list and 2 posts. I also wrote a thank-you email for your new form.",
     "head": [
      "Piece",
      "Kind",
@@ -3322,8 +3322,8 @@
       "tag:Draft"
      ],
      [
-      "icon:flow|Thanks for signing up",
-      "Workflow",
+      "icon:mail|Thanks for signing up",
+      "Email",
       "tag:Draft"
      ]
     ],
@@ -3339,7 +3339,7 @@
      [
       "form",
       "Unlimited forms on every plan",
-      "The free trial has unlimited forms, 250 submissions and 1,000 emails. Start from 1,000 templates."
+      "The free trial has unlimited forms, 250 submissions and 1,000 emails. Start from over 1,000 templates."
      ],
      [
       "spark",
@@ -3349,7 +3349,7 @@
      [
       "bolt",
       "Shopify and Stripe built in",
-      "Start a welcome email when someone orders or pays, or bring in your customers as a list."
+      "Start a welcome email when someone orders or pays, and bring in your Shopify customers as a list."
      ]
     ],
     "works": [
@@ -3520,7 +3520,7 @@
     "crumb": "Salesforce",
     "ask": "Is the Salesforce sync healthy?",
     "tools": 2,
-    "say": "The sync ran 12 minutes ago. 1,240 people came in today and 86 leads went out. You are at 31% of the API limit.",
+    "say": "The sync ran 3 minutes ago. 1,240 people came in today and 86 leads went out. You are at 31% of the API limit.",
     "head": [
      "Check",
      "Result",
@@ -3565,7 +3565,7 @@
      [
       "lock",
       "Clear roles",
-      "Sending and publishing are for workspace owners. Everyone else can write, edit and comment."
+      "When Claritia is asked to send or publish, only an owner can confirm it. Each piece can have its own approver."
      ],
      [
       "in",

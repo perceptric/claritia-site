@@ -23,18 +23,18 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 | Landing pages | Yes | Yes | Yes | Yes | Yes |
 | Use it from Claude, ChatGPT or Cursor | Yes | Yes | Yes | Yes | Yes |
 | **Forms** | | | | | |
-| Unlimited forms, 36 field types | Yes | Yes | Yes | Yes | Yes |
-| 1,000 templates and 108 styles | Yes | Yes | Yes | Yes | Yes |
+| Unlimited forms, 77 field types | Yes | Yes | Yes | Yes | Yes |
+| Over 1,000 templates and 108 styles | Yes | Yes | Yes | Yes | Yes |
 | Conditional logic and page skips | Yes | Yes | Yes | Yes | Yes |
 | No Claritia badge | – | Yes | Yes | Yes | Yes |
-| Custom brand | – | Yes | Yes | Yes | Yes |
+| Your own brand on every form | Yes | Yes | Yes | Yes | Yes |
 | e-Signatures | – | Yes | Yes | Yes | Yes |
 | Payments | – | Yes | Yes | Yes | Yes |
 | Your own domain for forms | – | – | – | Yes | Yes |
 | **Email** | | | | | |
 | Follow-up emails after each submission | Yes | Yes | Yes | Yes | Yes |
 | Emails from your own Gmail or Outlook | Yes | Yes | Yes | Yes | Yes |
-| Your own wording and times | – | Yes | Yes | Yes | Yes |
+| Your own wording and times | Yes | Yes | Yes | Yes | Yes |
 | Follow-up emails from your own domain | – | – | Yes | Yes | Yes |
 | Custom tracking domain | – | – | Yes | Yes | Yes |
 | Inbox health | – | – | Yes | Yes | Yes |
@@ -59,11 +59,10 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 | Save and finish later | Yes | Yes | Yes | Yes | Yes |
 | Where people leave, page by page | Yes | Yes | Yes | Yes | Yes |
 | Works on phones and by keyboard | Yes | Yes | Yes | Yes | Yes |
-| Redirect on completion | – | Yes | Yes | Yes | Yes |
-| Form translation (soon) | – | – | Yes | Yes | Yes |
+| Redirect on completion | Yes | Yes | Yes | Yes | Yes |
+| Form translation | Yes | Yes | Yes | Yes | Yes |
 | Block duplicate answers (soon) | – | – | Yes | Yes | Yes |
 | A/B testing (soon) | – | – | – | Yes | Yes |
-| Ad pixels (soon) | – | – | – | Yes | Yes |
 | **Sharing** | | | | | |
 | Share form by link | Yes | Yes | Yes | Yes | Yes |
 | Embed form with one script tag | Yes | Yes | Yes | Yes | Yes |
@@ -78,8 +77,8 @@ There is a Free plan, and three paid plans by how much you send. Forms and socia
 | API, MCP server and webhooks | Yes | Yes | Yes | Yes | Yes |
 | CSV export | Yes | Yes | Yes | Yes | Yes |
 | Google Analytics, Google Tag Manager, Meta Pixel and Google Ads tags | Yes | Yes | Yes | Yes | Yes |
-| Google Forms import | Yes | Yes | Yes | Yes | Yes |
-| Answers from Typeform, Tally and Webflow | Yes | Yes | Yes | Yes | Yes |
+| Google Forms, Typeform and Tally import | Yes | Yes | Yes | Yes | Yes |
+| Contacts from Typeform, Tally and Webflow forms | Yes | Yes | Yes | Yes | Yes |
 | HubSpot, Pipedrive, Attio, Close, Zoho CRM, Dynamics 365, GoHighLevel, Freshsales, Copper, Keap and monday CRM | – | Yes | Yes | Yes | Yes |
 | Omniscient | – | Yes | Yes | Yes | Yes |
 | Excel Online, PostgreSQL and MySQL | Yes | Yes | Yes | Yes | Yes |

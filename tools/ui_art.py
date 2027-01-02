@@ -78,7 +78,7 @@ def tasks() -> str:
 
 def views() -> str:
     cols = [("To do", "gr", [("Teaser", "leo", "linkedin"), ("Tips", "ivy", "mail")]),
-            ("In progress", "o", [("Launch", "maya", "mail"), ("Reel", "sara", "instagram")]),
+            ("In progress", "o", [("Launch", "maya", "mail"), ("Photo", "sara", "instagram")]),
             ("Done", "g", [("Page", "omar", "form")])]
     def card(t, w, k):
         mark = i(k) if k in ("mail", "form") else lg(k)
@@ -90,11 +90,11 @@ def views() -> str:
 
 def template() -> str:
     pieces = "".join(f'<span class="ua-pc">{i(k) if k in ("mail", "form", "page") else lg(k)}{t}</span>' for k, t in [
-        ("mail", "3 emails"), ("linkedin", "2 posts"), ("instagram", "1 reel"), ("form", "Early access form")])
+        ("mail", "3 emails"), ("linkedin", "2 posts"), ("instagram", "1 photo post"), ("form", "Early access form")])
     return frame(f"""<div class="ua-stack"><div class="ua-c ua-c--ghost"></div><div class="ua-c ua-c--ghost2"></div>
 <div class="ua-c ua-pad ua-tpl"><p class="ua-tpl__h">{tile("layers")}<span><b>Product launch</b><small>From Timelines launch</small></span></p>
 <div class="ua-pcs">{pieces}</div>
-<p class="ua-tpl__f">{avs("maya", "leo", "dev")}<small>Used 12 times</small><span class="ua-btn">Use template</span></p></div></div>""")
+<p class="ua-tpl__f">{avs("maya", "leo", "dev")}<small>6 pieces, 9 tasks</small><span class="ua-btn">Use template</span></p></div></div>""")
 
 
 def comments() -> str:
@@ -117,7 +117,7 @@ def ga() -> str:
 def brand() -> str:
     sw = "".join(f'<span class="ua-sw" style="--c:{c}"><i></i><small>{h}</small></span>' for c, h in [("#241b52", "#241B52"), ("#6a4df4", "#6A4DF4"), ("#ece8ff", "#ECE8FF")])
     return frame(f"""<div class="ua-c ua-pad ua-brand">
-<p class="ua-url">{i("globe")}northwind.example<span class="ua-spin2"></span>{tag("38 pages read", "g")}</p>
+<p class="ua-url">{i("globe")}northwind.example<span class="ua-spin2"></span>{tag("Website read", "g")}</p>
 <div class="ua-brand__g"><div><small>Colors</small><div class="ua-sws">{sw}</div></div><div><small>Fonts</small><p class="ua-font"><b>Aa</b><span>Hanken Grotesk<br><small>Inter</small></span></p></div></div>
 <p class="ua-voice"><small>Voice</small><span>Warm</span><span>Short sentences</span><span>No hype</span></p>
 </div>""")
@@ -129,7 +129,7 @@ def flow() -> str:
 <span class="ua-node ua-node--start">{i("bolt")}Signs up on the site</span><i class="ua-wire"></i>
 <span class="ua-node">{tile("mail")}<span><b>Welcome, here's 15% off</b><small>Right away</small></span>{tag("62% open", "g")}</span><i class="ua-wire"></i>
 <span class="ua-node ua-node--wait">{i("cal")}Wait 2 days</span><i class="ua-wire"></i>
-<span class="ua-node">{tile("mail")}<span><b>Bring your team along</b><small>If still alone</small></span>{tag("9% click", "g")}</span>
+<span class="ua-node">{tile("mail")}<span><b>Bring your team along</b><small>Day 2</small></span>{tag("9% click", "g")}</span>
 </div>""", "ua--tall")
 
 
@@ -138,7 +138,7 @@ def clicks() -> str:
     body = "".join(f'<p class="ua-link">{i("link")}<b>{t}</b><span class="ua-meter"><i style="width:{w}%"></i></span><em>{c}</em></p>' for t, c, w in rows)
     return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Clicks by link</b></p>{body}
 </div>
-<span class="ua-float ua-float--br">{i("up")}<b>$4,820</b> in sales from this email</span>""")
+<span class="ua-float ua-float--br">{i("link")}<b>696</b> clicks on this email</span>""")
 
 
 def checks() -> str:
@@ -210,7 +210,7 @@ def retry() -> str:
 
 
 def camp_link() -> str:
-    days = [("Tue 8", [("mail", "Early access", True), ("instagram", "Reel", True)]),
+    days = [("Tue 8", [("mail", "Early access", True), ("instagram", "Photo", True)]),
             ("Wed 9", [("x", "3 days to go", True), ("linkedin", "Hiring", False)]), ("Thu 10", [("facebook", "Launch", True)])]
     def chip(k, t, on):
         mark = i(k) if k == "mail" else lg(k)
@@ -251,13 +251,13 @@ def besttime() -> str:
     heat = [[1, 2, 4, 2, 1], [2, 4, 3, 2, 1], [1, 3, 2, 4, 2], [2, 4, 3, 2, 1], [1, 2, 2, 3, 1]]
     rows = "".join(f'<div class="ua-hm__r"><small>{d}</small>' + "".join(f'<i class="ua-h{v}">{lg("linkedin") if (r, c) in ((1, 1), (3, 1)) else ""}</i>' for c, v in enumerate(heat[r])) + "</div>"
                    for r, d in enumerate(["Mon", "Tue", "Wed", "Thu", "Fri"]))
-    return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat"><b>When your followers are online</b></p>
+    return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat"><b>Your best times to post</b></p>
 <div class="ua-hm"><div class="ua-hm__r ua-hm__h"><small></small><small>8 AM</small><small>9 AM</small><small>12 PM</small><small>3 PM</small><small>6 PM</small></div>{rows}</div></div>
-<span class="ua-float ua-float--br">{i("spark")}Posts go out at the best hour</span>""")
+<span class="ua-float ua-float--br">{i("spark")}Pick a time in one click</span>""")
 
 
 def social_stats() -> str:
-    kpis = "".join(f'<p class="ua-kpi"><small>{a}</small><b>{b}</b><em>{i("up")}{c}</em></p>' for a, b, c in [("Followers", "+312", "14%"), ("Reach", "24.8k", "22%"), ("Engagement", "4.6%", "0.8")])
+    kpis = "".join(f'<p class="ua-kpi"><small>{a}</small><b>{b}</b><em>{i("up")}{c}</em></p>' for a, b, c in [("Engagements", "3,914", "24%"), ("Reach", "24.8k", "22%"), ("Sign-ups", "212", "31%")])
     line = '<svg class="ua-line2" viewBox="0 0 300 70" preserveAspectRatio="none"><path class="a" d="M0 60 L30 56 L60 52 L90 44 L120 47 L150 36 L180 30 L210 33 L240 20 L270 16 L300 8 L300 70 L0 70Z"/><path d="M0 60 L30 56 L60 52 L90 44 L120 47 L150 36 L180 30 L210 33 L240 20 L270 16 L300 8"/></svg>'
     return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat">{av("leo")}<b>@northwind</b><span class="ua-nets3">{lg("linkedin")}{lg("instagram")}{lg("x")}{lg("facebook")}</span></p>
 <div class="ua-kpis ua-kpis--row">{kpis}</div>{line}</div>""")
@@ -266,7 +266,7 @@ def social_stats() -> str:
 def ai_week() -> str:
     posts = "".join(f'<p class="ua-prow">{lg(k)}<b>{t}</b><small>{d}</small></p>' for k, t, d in [("linkedin", "Why plans slip", "Mon 9:00"), ("instagram", "A closer look", "Tue 12:30"), ("x", "Three days to go", "Wed 4:00"), ("facebook", "Meet the team", "Thu 11:00")])
     return frame(f"""<div class="ua-c"><p class="ua-ask">{av("maya")}<span>Plan next week's posts for the spring launch.</span></p>
-<p class="ua-said"><span class="ua-mk">{i("spark")}</span>Done. 4 posts, one for each network, at your best hours.</p>{posts}</div>""")
+<p class="ua-said"><span class="ua-mk">{i("spark")}</span>Done. 4 posts, one for each network, each on its own day.</p>{posts}</div>""")
 
 
 def workspace() -> str:
@@ -293,10 +293,10 @@ def gallery() -> str:
 
 
 def engaged() -> str:
-    rows = [("maya", "Maya Chen", "Replied", "g"), ("leo", "Leo Park", "Upgraded", "o"), ("sara", "Sara Ortiz", "Clicked", "b")]
+    rows = [("maya", "Maya Chen", "Clicked", "g"), ("leo", "Leo Park", "Opened", "o"), ("sara", "Sara Ortiz", "Clicked", "b")]
     body = "".join(f'<p class="ua-person">{av(w)}<span>{n}</span>{tag(t, c)}</p>' for w, n, t, c in rows)
     return frame(f"""<div class="ua-c"><p class="ua-bar"><b>Spring sale</b><small>Sent to 4,812</small></p>{body}</div>
-<span class="ua-float ua-float--br">{i("heart")}<b>38 replies</b> today</span>""")
+<span class="ua-float ua-float--br">{i("heart")}<b>433</b> people clicked</span>""")
 
 
 def inbox_land() -> str:
@@ -319,14 +319,14 @@ def prompt_form() -> str:
 <div class="ua-c ua-pad ua-pf"><p class="ua-pf__h"><span class="ua-wsl" style="background:#6a4df4">NW</span><b>Join the planning workshop</b></p>
 <p class="ua-field"><small>Date</small><span>{i("cal")}Sat, Dec 14</span></p>
 <span class="ua-btn ua-btn--full ua-btn--brand">Save my seat</span></div>
-<span class="ua-float ua-float--br">{i("spark")}Live in 20 seconds</span>""")
+<span class="ua-float ua-float--br">{i("spark")}Ready in your brand</span>""")
 
 
 def form_stats() -> str:
-    steps = [("Visits", "4,120", 100), ("Started", "1,486", 36), ("Leads", "612", 15)]
+    steps = [("Visits", "4,120", 100), ("Page 2", "1,486", 36), ("Leads", "612", 15)]
     bars = "".join(f'<p class="ua-fun"><small>{a}</small><span class="ua-meter"><i style="width:{w}%"></i></span><b>{b}</b></p>' for a, b, w in steps)
     return frame(f"""<div class="ua-c ua-pad"><p class="ua-bar ua-bar--flat">{i("form")}<b>Book a demo</b><small>Last 30 days</small></p>{bars}
-<p class="ua-kpi ua-kpi--big"><small>Visitors who became leads</small><b>14.9%</b><em>{i("up")}3.2</em></p></div>""")
+<p class="ua-kpi ua-kpi--big"><small>Visitors who became leads</small><b>14.9%</b></p></div>""")
 
 
 def leads() -> str:
@@ -358,7 +358,7 @@ def spam() -> str:
 <p class="ua-field is-bad"><small>Email</small><span>free4you@mailinator.com</span></p>
 <p class="ua-warn">{i("shield")}Fake email. Kept off your list.</p>
 <p class="ua-field is-good"><small>Email</small><span>sara@brightline.com{i("check")}</span></p></div>
-<span class="ua-float ua-float--br">{i("shield")}<b>212</b> spam sign-ups stopped</span>""")
+<span class="ua-float ua-float--br">{i("shield")}Bots stay out</span>""")
 
 
 def tracking() -> str:
@@ -387,10 +387,10 @@ def followup() -> str:
 
 
 def results() -> str:
-    kpis = "".join(f'<p class="ua-kpi"><small>{a}</small><b>{b}</b><em>{i("up")}{c}</em></p>' for a, b, c in [("Site visits", "3,412", "38%"), ("New leads", "286", "22%"), ("Sales", "$14.2k", "31%")])
+    kpis = "".join(f'<p class="ua-kpi"><small>{a}</small><b>{b}</b><em>{i("up")}{c}</em></p>' for a, b, c in [("Sign-ups", "286", "22%"), ("From email", "112", "31%"), ("From social", "125", "18%")])
     rows = [("mail", "It's here email", 112, 100), ("linkedin", "LinkedIn teaser", 74, 66), ("instagram", "How we built it", 51, 46), ("form", "Early access page", 49, 44)]
     body = "".join(f'<p class="ua-net">{i(k) if k in ("mail", "form") else lg(k)}<span>{t}</span><span class="ua-meter"><i style="width:{w}%"></i></span><b>{c}</b></p>' for k, t, c, w in rows)
-    return frame(f'<div class="ua-c ua-res"><div class="ua-kpis">{kpis}</div><div><p class="ua-bar ua-bar--flat"><b>Upgrades by piece</b></p>{body}</div></div>', "ua--tall")
+    return frame(f'<div class="ua-c ua-res"><div class="ua-kpis">{kpis}</div><div><p class="ua-bar ua-bar--flat"><b>Sign-ups by piece</b></p>{body}</div></div>', "ua--tall")
 
 
 ART = {
