@@ -21,18 +21,18 @@ Resend, Postmark or Amazon SES when you only need an API; MailerLite, Brevo or K
 
 ## Facts
 
-- Claritia's facts are in `pricing.md`, `tools/blog-facts.md` and the live pages under `/platform/`. Never add a feature.
+- Claritia's facts are in `tools/facts/claritia.md`, read from the app's code. It wins over `pricing.md`, `tools/blog-facts.md` and the pages under `/platform/`. Never add a feature.
 - Rivals' prices are in `tools/blog-facts.md`, with the day they were read and the page they came from. Say that day in the
   article, link the page, and read the page again before publishing if the date is more than 30 days old.
 - **Never claim:** TikTok, YouTube, Pinterest or Threads posting; meeting booking; a CRM of our own; lead scoring; lead routing or picking an owner (removed from the app); HIPAA;
-  blog writing; visitor tracking; anything marked "soon" in pricing.md. Texts and WhatsApp
+  visitor tracking; two-way sync with any CRM but Salesforce; opens or clicks on transactional emails; blog writing, except with the limits in `tools/facts/claritia.md`; anything marked "soon" in pricing.md. Texts and WhatsApp
   only work through the reader's own Twilio. From Claude or ChatGPT you can build forms, read answers, write emails and
   check email results; campaigns and posts stay in Claritia.
 - A plan is one flat price for one workspace, and each client brand needs its own workspace. Price agencies at one plan for each
   client, and never put several client brands on one plan.
 - Connections to other tools (Shopify, HubSpot, Mailchimp, Slack, Google Sheets and so on) are on every plan and in the free trial, except CRMs, which
   start on Growth. When the trial ends the workspace moves to Free. Salesforce is on Scale only, so never promise it in the trial. Payments and e-signatures in
-  forms start on Growth and aren't in the trial.
+  forms start on Growth and are in the trial.
 - Cart reminders work for Shopify stores only: a workflow can start when someone begins a checkout and doesn't finish within
   an hour. There's no trigger for people who only viewed a product, and none for other store builders.
 - No made-up customers, quotes, studies, test results or numbers. A Review needs a real trial account and our own

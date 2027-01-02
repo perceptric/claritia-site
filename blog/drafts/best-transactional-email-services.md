@@ -43,7 +43,7 @@ It stops working once your app sends them automatically. A code that arrives an 
 
 | Service | Best for | Remembers emails for | Price a month |
 |---|---|---|---|
-| [Claritia](#1-claritia) | Receipts and newsletters done by the same person | Not listed | $59, or a free plan |
+| [Claritia](#1-claritia) | Receipts and newsletters done by the same person | 30 days | $59, or a free plan |
 | [Postmark](#2-postmark) | Support teams that look up old emails | 45 days | $15, or a free plan |
 | [Resend](#3-resend) | New products on a small budget | 30 days | $20, or a free plan |
 | [Amazon SES](#4-amazon-ses) | Very high volumes | Not listed | $0.16 per 1,000 emails |
@@ -52,48 +52,68 @@ It stops working once your app sends them automatically. A code that arrives an 
 | [MailerSend](#7-mailersend) | Emails made by a designer | 1, 7 or 30 days | $7, or a free plan |
 | [SendGrid](#8-sendgrid) | Companies that already use Twilio | 3 or 7 days | $19.95 |
 
-Everything here was read on the companies' own pages on December 22, 2026, except Claritia's plans, which were read on December 29.
+Everything here was read on the companies' own pages on December 22, 2026, except Claritia's plans and features, which were checked on January 2, 2027.
 
 ### 1. Claritia
 
 [![Claritia's homepage](/assets/blog/tools/claritia-home.webp)](/)
 
-- **Best for:** small companies where one person looks after the newsletter and the receipts
-- **Pricing:** Starts free with 500 emails a month; paid from $59/month
-- **What stands out:** receipts are designed in the same place as your marketing emails
+- **Best for:** small software companies where one person looks after both app emails and marketing emails
+- **Pricing:** Free plan with 100 transactional emails a month; paid plans from $59/month with 10,000
+- **What stands out:** app emails and campaigns share one editor, one brand and one contact list
 
-[Claritia](/platform/email) is an AI marketing platform that includes transactional email. In many small companies, somebody works on the newsletter every month and nobody looks at the receipt after it's first set up. The logo changes, and paying customers keep getting the old one.
+[Claritia](/platform/email) is an AI marketing platform with a transactional email API. Your app calls it to send receipts, sign-in codes, password resets and trial notices, and the emails themselves are designed in the same editor as your newsletters. Transactional sends have their own monthly count, so a big campaign doesn't use up the emails your app needs.
 
-Here, both are kept in one library and use the same brand colors and fonts. You can describe the email you need and get a design to edit. A developer adds a single API call to your site, and from then on the person who writes for the company can update the receipt too.
+![A receipt designed in Claritia, the API call that sends it, and the log of recent sends](/assets/blog/ui/ui-email-transactional.webp)
 
-The rest of the platform is for marketing, with campaigns, social posts, forms and landing pages. That's what most of the price pays for, so it isn't the right choice if you only need to send receipts. All seven services below do that for less.
+#### How transactional email works in Claritia
 
-If a customer says an email never came, there's a log that shows who received each one and who opened it. The pricing page doesn't say how long the log is kept, so ask before you rely on it for support.
+1. **Import your brand.** Claritia reads your website and saves the logo, colors, fonts, button style and tone. Every template starts from them.
+2. **Get the first set of emails.** "Connect your app" drafts the emails a product usually needs: seven for software, six for a store, five for a booking business. You can also describe one to Tia, the AI agent, or start from a template.
+3. **Add the call to your code.** A developer sends the template's ID, the recipient and the data to `POST /api/v1/emails/send`. Claritia gives you the code, or a prompt to paste into an AI coding tool such as Cursor.
+4. **Edit without a deploy.** The template lives in Claritia, so a marketer or support lead can change the wording and publish it. The code keeps calling the same ID.
+
+#### Key features
+
+- **Sending options:** each call takes up to 5 attachments (10 MB in total), 5 cc and 5 bcc addresses, and a send time up to 7 days ahead. A batch call takes 100 emails.
+- **Protection against bad sends:** an idempotency key stops a retry from sending the same receipt twice. If a template needs an invoice number and your app didn't pass one, the call is refused and the customer never sees a blank.
+- **Conditional content:** a block can appear only for people on a certain plan or with a certain tag, so one receipt template can cover monthly and yearly customers.
+- **Logs for support:** every send is listed as delivered, scheduled or a problem. Opening one shows its timeline, the email as it looked and the data behind it, with a Resend button. The data and the button are available for 30 days.
+- **Webhooks:** your app can hear when an email is sent, delivered, bounced, marked as spam, blocked, failed or replied to.
+- **Follow-ups from the same events:** your app can also send an event such as "trial started" to begin a [workflow](/workflow-templates) with delays and if/else branches. The ready-made trial workflow sends four emails over 11 days and stops when Stripe records a payment.
+
+#### Who benefits most
+
+- **Founders and small product teams** get a full set of branded app emails without designing each one.
+- **Marketers** can fix a receipt or an onboarding email themselves, and a rebrand doesn't leave the app emails behind.
+- **Support** can look up what a customer was sent in the past month and send it again.
+- **Developers** keep one short API call in the code and hand the wording to someone else.
 
 #### Claritia pros and cons
 
-Claritia is a sensible option if you'd otherwise pay for a transactional service, a newsletter tool and a social scheduler, and the same person would be using all three.
+Claritia makes sense if you'd otherwise pay for a transactional service, a newsletter tool and a form builder, and the same few people would be using all of them.
 
-If a developer looks after your app's emails and there's no newsletter, go for Postmark or Resend.
+If a developer looks after your app's emails and there's no newsletter, go for Postmark or Resend. They cost less and are built around the API.
 
 **Where Claritia shines:**
-- **Receipts that match your brand**: When you update your colors or logo, your app emails don't get left behind.
-- **No developer needed for edits**: After the first setup, the wording can be changed by anyone on the team.
-- **You can bring the whole team**: Paid plans have unlimited teammates, so support and marketing can both look at what was sent.
+- **Anyone can edit the emails**: Wording and design are separate from your code, so a typo in a receipt doesn't need a developer.
+- **30 days of history on every plan**: That includes Free. Mailgun and MailerSend ask for their higher plans to go back that far.
+- **Two separate email counts**: Growth gives you 10,000 transactional emails on top of 10,000 campaign and workflow emails.
 
 **What could be improved:**
-- **It's the most expensive option at 50,000 emails**: You'd pay $199, and the next highest in our comparison is $66.
-- **No dedicated IP or incoming email listed**: If customers reply to your automatic emails and your app needs to read the replies, Mailgun is made for that.
-- **The free plan is limited**: 500 emails a month covers the receipts for a product with a few hundred customers, but not a growing app.
+- **No open or click tracking on transactional emails**: You can see that a receipt was delivered, but not whether it was read.
+- **It stops at the limit**: Once the month's transactional emails are used, the API refuses new ones. Owners get a warning at 80% and again at 100%.
+- **Slower than the specialists**: Growth sends 2 emails a second and Scale 30. New workspaces also start at 1,000 a day, and that limit is gone after six weeks.
+- **No dedicated IP**: If you need your own sending address, or full incoming email, Mailgun or Postmark is the better choice.
 
 #### Claritia pricing
 
-There's no charge for contacts on any of the [plans](/pricing):
+There's no charge for contacts on any of the [plans](/pricing), and each one covers campaigns, social posts and forms too:
 
-- **Free**: $0, for 500 emails a month.
-- **Growth**: $59/month, for 10,000 emails. Extra packs of 10,000 are $15.
-- **Pro**: $199/month, for 50,000 emails. Extra packs are $10.
-- **Scale**: $499/month, for 200,000 emails. Extra packs are $7.
+- **Free**: $0, for 100 transactional and 500 marketing emails a month.
+- **Growth**: $59/month, for 10,000 of each.
+- **Pro**: $199/month, for 50,000 of each.
+- **Scale**: $499/month, for 250,000 transactional and 200,000 marketing emails.
 
 ### 2. Postmark
 
@@ -393,11 +413,11 @@ Take a company that sells smart home sensors with an app, and sends about 50,000
 | MailerSend Starter | $35 | 7 days | No | Keeps sending, bills you |
 | Mailtrap Basic | $55 | 5 days | No | Keeps sending, bills you |
 | Postmark Platform | $66 | 45 days | Yes | Keeps sending, bills you |
-| [Claritia](/pricing) Pro | $199 | Not listed | Not clear from its page | You add a pack, $10 for 10,000 |
+| [Claritia](/pricing) Pro | $199 | 30 days | Yes | Refuses new emails until next month or an upgrade |
 
 For Mailtrap and Postmark, we added extra emails to a plan with 10,000.
 
-Only Resend and Postmark can clearly answer the customer. If you get a question like that once a month, Resend is enough. If it happens most days, the extra $46 for Postmark will probably save your support team more than it costs.
+Resend, Postmark and Claritia can answer the customer. If you get a question like that once a month, Resend is enough. If it happens most days, the extra $46 for Postmark will probably save your support team more than it costs.
 
 ### Should a service stop at the limit?
 
@@ -473,7 +493,7 @@ Amazon SES, at about $16 for 100,000 emails. Resend and SendGrid both cost aroun
 
 ### Are there free transactional email services?
 
-Yes. Each month you get 4,000 emails with Mailtrap, 3,000 with Resend or Mailgun, 500 with MailerSend or Claritia, and 100 with Postmark. [Mailjet](https://www.mailjet.com/pricing/) gives you 6,000, although it's more of a newsletter tool. Several of them have a daily limit between 100 and 200 emails.
+Yes. Each month you get 4,000 emails with Mailtrap, 3,000 with Resend or Mailgun, 500 with MailerSend, and 100 with Postmark or Claritia. [Mailjet](https://www.mailjet.com/pricing/) gives you 6,000, although it's more of a newsletter tool. Several of them have a daily limit between 100 and 200 emails.
 
 ### Can I send transactional emails from Gmail?
 

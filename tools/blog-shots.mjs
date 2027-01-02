@@ -78,11 +78,13 @@ if (mode === "tools") {
       await clean(page);
       const pics = page.locator(".pr-secs .pr-pic");
       for (let i = 0; i < names.length; i++) {
-        if (!names[i]) continue;
+        if (!names[i] || (only.length && !only.includes(names[i]))) continue;
         const png = path.join(TMP, names[i] + ".png");
         await pics.nth(i).scrollIntoViewIfNeeded();
         await page.waitForTimeout(350);
         await clean(page);
+        // Claritia doesn't track opens or clicks on transactional emails, so their log never shows them.
+        if (names[i] === "email-transactional") await pics.nth(i).evaluate((e) => e.querySelectorAll(".rw-tag").forEach((s) => { if (/^(Opened|Clicked)$/.test(s.textContent)) { s.textContent = "Delivered"; s.className = s.className.replace("rw-tag--b", "rw-tag--g"); } }));
         await pics.nth(i).screenshot({ path: png, timeout: 8000 });
         webp(png, path.join(ROOT, "assets/blog/ui", `ui-${names[i]}.webp`), 1326);
         console.log(names[i]);
