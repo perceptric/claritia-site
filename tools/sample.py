@@ -82,7 +82,7 @@ def hero() -> str:
     return f"""<section class="sp-hero" aria-labelledby="hero-h">
 <div class="sp-frame">
 <a class="sp-pill" href="#mcp"><span class="sp-pill__tag">MCP</span><span class="sp-pill__long">Use Claritia from Claude, ChatGPT and Cursor</span><span class="sp-pill__short">Works in Claude and ChatGPT</span>{i("arrow")}</a>
-<h1 class="sp-h1" id="hero-h">The Agentic Marketing Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
+<h1 class="sp-h1" id="hero-h">The Agentic Marketing <br>Automation Platform for <span class="sp-green sp-rot"><span class="sp-rot__w" data-words="{ADJ}">Modern</span> <span class="sp-rot__w" data-words="{WHO}">Brands</span></span></h1>
 <p class="sp-lead">One platform for all Email, Social, Forms and Campaigns.</p>
 <p class="sp-cta"><a class="btn btn--primary btn--lg" href="{SIGNUP}">Start free trial{i("arrow")}</a><a class="btn btn--outline btn--lg" href="#demo">Watch the demo</a>{kit.own_ai(label=kit.USE_OWN)}</p>
 {sample_scenes.hero()}
