@@ -28,3 +28,5 @@ Networks: The publishing page names LinkedIn, Instagram, Facebook, TikTok, YouTu
 **Not on the page:** monthly billing prices, the full network list, Enterprise price, add-on prices.
 
 **Added December 26, 2026:** Nonprofit discount: political groups are excluded, hospital foundations can apply.
+
+**Checked January 2, 2027** (for /compare/hootsuite): Prices unchanged. Networks: Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Pinterest, Bluesky. Listening covers 7 days on Standard, 30 on Professional.

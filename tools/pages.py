@@ -1,5 +1,5 @@
 """Builds the Platform pages at /platform/<slug>/ from tools/pages.json and the Solutions pages at /solutions/<slug>/ from
-tools/solutions.json, with the parts of the home page (tools/kit.py): a green hero with people and Claritia at work, app
+tools/solutions.json, and runs tools/compare.py for /compare/. They use the parts of the home page (tools/kit.py): a green hero with people and Claritia at work, app
 windows beside their words (tools/windows.py), the green band, the industries, questions and the envelope. Who is on which
 page and which windows it shows is in tools/people.py. Names and numbers in the pictures are samples
 (BRAND.md). Run after tools/nav.py and tools/sample.py: python3 tools/pages.py, then python3 tools/nav.py again so the
@@ -10,6 +10,7 @@ from collections import Counter
 import re
 
 import app_ui
+import compare
 import connect
 import integrations
 import kit
@@ -88,31 +89,14 @@ def anim(p: dict) -> str:
 
 
 def hero(p: dict, group: str, top: str, me: dict, folder: str) -> str:
-    crumb = f'<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(p["name"] if folder == "compare" else group)}</p>'
-    show = "" if folder == "compare" else anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'
+    crumb = f'<p class="pg-crumb"><a href="/">{top}</a><span aria-hidden="true">/</span>{esc(group)}</p>'
+    show = anim(p) if p.get("anim") else f'<div class="pg-shot">{shot(p)}</div>'
     if p["slug"] == "mcp":  # the guide opens with its two chats and the way to the steps
         cta = f'<p class="sp-cta">{kit.own_chat("claude")}{kit.own_chat("chatgpt")}<a class="btn btn--outline btn--lg" href="#steps">See the steps</a></p>'
     else:
         own = kit.own_ai() if p["slug"] in ("forms", "email") and folder == "platform" else kit.own_ai(label=kit.USE_OWN)
         cta = kit.buttons(("Start free trial", sample.SIGNUP), ("Book a demo", sample.DEMO), more=own)
     return kit.hero(p["h1"], p["tone"], p["lead"], me["who"], crumb, cta, show)
-
-
-def before_after(p: dict, me: dict) -> str:
-    """Compare pages: what you juggle today beside one place for all of it."""
-    b, other = me["before"], esc(p["other"])
-    def tool(f, text):
-        name = {"buffer.svg": "Buffer", "mailchimp.svg": "Mailchimp", "typeform.svg": "Typeform", "hubspot.svg": "HubSpot"}[f]
-        m = mark("logo:" + f[:-4])
-        return f'<li>{m}<span><b>{name}</b><small>{esc(text)}</small></span></li>'
-    old = "".join(tool(b[n], b[n + 1]) for n in range(0, 6, 2))
-    new = "".join(f"<li>{i(ic)}<span><b>{t}</b><small>{d}</small></span></li>" for ic, t, d in [("mail", "Email", "Campaigns and automations"), ("social", "Social", "Four networks and one inbox"), ("form", "Forms", "With the follow-up built in")])
-    return f"""<section class="sp-sec rc-ba" aria-labelledby="ba-h"><div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="ba-h">Three tools <span class="sp-tone">or just one</span></h2></div>
-<div class="sp-diff">
-<div class="sp-diffbox sp-diffbox--old"><p class="rc-ba__l">Before</p><h3>{other}, plus a tool for everything else</h3><ul class="pg-ba">{old}</ul></div>
-<div class="sp-diffbox"><p class="rc-ba__l rc-ba__l--on">After</p><h3>All of it in Claritia</h3><ul class="pg-ba pg-ba--new">{new}</ul></div>
-</div></div></section>"""
 
 
 def blocks(p: dict) -> str:
@@ -223,21 +207,6 @@ new IntersectionObserver(e=>{{if(e[0].isIntersecting&&!on){{on=1;run();setInterv
 <p class="sp-cta sp-cta--left"><a class="btn btn--outline btn--lg" href="/platform/mcp/">Connect your agent{i("arrow")}</a></p>
 </div>
 {demo}
-</div>
-</section>"""
-
-
-def compare(p: dict) -> str:
-    """Compare pages only: a row per topic, with how Claritia does it and how the other tool does it."""
-    if not p.get("cmp"):
-        return ""
-    other = esc(p["other"])
-    rows = "".join(f'<tr><th scope="row">{esc(t)}</th><td>{esc(a)}</td><td data-other="{other}">{esc(b)}</td></tr>' for t, a, b in p["cmp"])
-    return f"""<section class="sp-sec" aria-labelledby="cmp-h">
-<div class="sp-frame">
-<div class="sp-head"><h2 class="sp-h2" id="cmp-h">Claritia and {other} <span class="sp-tone">side by side</span></h2></div>
-<div class="pg-cmp-wrap"><table class="pg-cmp"><thead><tr><th scope="col"><span class="sr-only">Topic</span></th><th scope="col">Claritia</th><th scope="col">{other}</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p class="pg-cmp-note">{esc(p["note"])}</p>
 </div>
 </section>"""
 
@@ -390,32 +359,21 @@ def page(p: dict, group: dict, folder: str, top: str) -> str:
         return product(p, folder, top)
     if folder == "solutions" and p["slug"] in plus.PAGES:
         return solution(p, group, folder, top)
-    me = people.COMPARE[p["slug"]]
-    main = f"""{sample.ICONS}{app_ui.SYMBOLS}
-<div class="sp">
-{hero(p, group["name"], top, me, folder)}
-{before_after(p, me)}
-{compare(p)}
-{windows.rows(me["rows"], "Claritia at work", more(me["rows"]))}
-{kit.band(*me["band"])}
-{blocks(p)}
-{works(p)}
-{industries()}
-{faq(p)}
-{kit.end("Try both", "and keep the one you like", who=(me["who"][0][0], me["who"][1][0]))}
-</div>"""
-    head = shell.head(p["title"], p["desc"], f'/{folder}/{p["slug"]}', CSS + faq_ld(p))
-    return head + shell.body(main, JS, cls="home sp-page")
+    if folder == "compare":
+        return compare.page(p, group, CSS, JS, more)
+    raise SystemExit(f"no layout for /{folder}/{p['slug']}")
 
 
-LASTMOD = "2026-12-19"
+LASTMOD = {"compare": "2027-01-02"}  # the rest: 2026-12-19
 
 
 def sitemap(folder: str) -> None:
     """Each section's pages go in their own block of sitemap.xml, right after the home page."""
     sm = ROOT / "sitemap.xml"
     text = re.sub(rf"\s*<!-- {folder}:start -->.*?<!-- {folder}:end -->", "", sm.read_text(), flags=re.S)
-    lines = "\n".join(f"  <url><loc>{shell.SITE}/{folder}/{p['slug']}</loc><lastmod>{LASTMOD}</lastmod></url>" for g in DATA[folder] for p in g["pages"])
+    lines = "\n".join(f"  <url><loc>{shell.SITE}/{folder}/{p['slug']}</loc><lastmod>{LASTMOD.get(folder, "2026-12-19")}</lastmod></url>" for g in DATA[folder] for p in g["pages"])
+    if folder == "compare":
+        lines = f"  <url><loc>{shell.SITE}/compare</loc><lastmod>{LASTMOD[folder]}</lastmod></url>\n" + lines
     anchor = f"<url><loc>{shell.SITE}/</loc>"
     at = text.index("\n", text.index(anchor))
     sm.write_text(text[:at] + f"\n  <!-- {folder}:start -->\n{lines}\n  <!-- {folder}:end -->" + text[at:])
@@ -438,6 +396,8 @@ def main() -> None:
             out = ROOT / folder / p["slug"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(page(p, group, folder, top))
+        if folder == "compare":
+            (ROOT / folder / "index.html").write_text(compare.hub(CSS, JS))
         sitemap(folder)
         print(f"wrote {folder}/ with {len(pages)} pages and its sitemap block")
 

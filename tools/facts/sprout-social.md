@@ -26,3 +26,5 @@ Networks: The integrations page lists LinkedIn, Instagram, Facebook, TikTok, You
 **Good at:** inbox with tags and sentiment; review management; unlimited profiles from Professional; reports for customer care teams.
 **Limits to know:** Essentials doesn't list an inbox and has no brand keywords. Premium Analytics, Listening and Employee Advocacy are paid add-ons for Standard and up.
 **Not on the page:** monthly prices for Standard, Professional and Advanced; add-on prices; YouTube, Bluesky or Google Business support; what a profile counts as. The search description says "$79 per month", but no plan shows that, so don't quote it.
+
+**Checked January 2, 2027** (for /compare/sprout-social): Essentials is now **$79 a seat billed yearly, $99 billed monthly** (https://sproutsocial.com/pricing/): use it instead of $49 and $69 above. Standard $199, Professional $299 and Advanced $399 are unchanged. Approvals start on Professional, the inbox on Standard. iPhone and Android apps.

@@ -1,566 +1,2799 @@
 [
  {
-  "name": "Compare",
+  "name": "Email marketing tools",
+  "id": "email",
+  "h": [
+   "Email tools,",
+   "and what comes with them"
+  ],
+  "lead": "Most charge for the size of your list. Claritia charges for the emails you send.",
   "pages": [
    {
     "slug": "mailchimp",
     "other": "Mailchimp",
     "name": "Claritia vs Mailchimp",
-    "short": "Email plus campaigns, social and forms",
-    "icon": "mail",
-    "title": "Claritia vs Mailchimp: Features and Pricing",
-    "desc": "Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.",
-    "h1": "Claritia vs Mailchimp:",
-    "tone": "how they differ",
-    "lead": "Mailchimp is an email marketing tool. Claritia plans whole campaigns: email workflows, social posts, forms and landing pages, with Claritia doing the first draft.",
-    "crumb": "Move",
-    "ask": "Which lists came over from Mailchimp?",
-    "tools": 2,
-    "say": "3 audiences with 8,420 people. Tags and unsubscribes came too, and people who were already here were merged.",
-    "head": [
-     "Audience",
-     "People",
-     ""
+    "short": "Email plus social and forms, without counting contacts",
+    "desc": "A Mailchimp alternative for whole campaigns. See what Claritia and Mailchimp cost at your list size, every feature side by side, and how to move your audience.",
+    "h1": "A Mailchimp alternative",
+    "tone": "for whole campaigns",
+    "lead": "Mailchimp sends email and charges for every contact you keep. Claritia plans the email, the posts and the form together, and charges for the emails you send.",
+    "glance": [
+     "Email marketing",
+     "Contacts, unsubscribed ones too",
+     "$13 a month",
+     "3 to 5 on most plans"
     ],
-    "rows": [
-     [
-      "logo:mailchimp|Customers",
-      "5,210",
-      "tag:Done"
+    "short_answer": "Mailchimp is the cheaper pick for a small list and has far more integrations. Claritia makes more sense when the newsletter is one part of a campaign, or when your list is growing faster than your sending.",
+    "pick_us": [
+     "Your campaigns have posts and forms in them, and today those live in other tools",
+     "You keep a big list and write to it a few times a month",
+     "More than five people need to get in",
+     "You want a first draft of the whole campaign, and not only the email text"
+    ],
+    "pick_them": [
+     "You have fewer than 2,500 contacts and mostly send newsletters",
+     "You run an online store and want reports on what each customer spends",
+     "You need one of its 300+ integrations, or phone support on Premium",
+     "You send a lot to the same people: every paid plan allows at least 10 emails per contact a month"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "at your list size"
      ],
-     [
-      "logo:mailchimp|Webinar sign-ups",
-      "2,140",
-      "tag:Done"
+     "lead": "From 2,500 to 25,000 contacts, Claritia costs less than Mailchimp Standard. Below that, and again at 50,000, Mailchimp costs less.",
+     "ask": "People on your list",
+     "unit": "List size",
+     "billing": "monthly",
+     "cols": [
+      "Essentials",
+      "Standard"
      ],
-     [
-      "logo:mailchimp|Old trial users",
-      "1,070",
-      "tag:Done"
+     "start": 3,
+     "rows": [
+      {
+       "label": "500 contacts",
+       "need": {
+        "emails": 2000
+       },
+       "them": [
+        13,
+        20
+       ]
+      },
+      {
+       "label": "1,500 contacts",
+       "need": {
+        "emails": 6000
+       },
+       "them": [
+        26.5,
+        45
+       ]
+      },
+      {
+       "label": "2,500 contacts",
+       "need": {
+        "emails": 10000
+       },
+       "them": [
+        45,
+        60
+       ]
+      },
+      {
+       "label": "5,000 contacts",
+       "need": {
+        "emails": 20000
+       },
+       "them": [
+        75,
+        100
+       ]
+      },
+      {
+       "label": "10,000 contacts",
+       "need": {
+        "emails": 40000
+       },
+       "them": [
+        110,
+        135
+       ]
+      },
+      {
+       "label": "15,000 contacts",
+       "need": {
+        "emails": 60000
+       },
+       "them": [
+        180,
+        230
+       ]
+      },
+      {
+       "label": "25,000 contacts",
+       "need": {
+        "emails": 100000
+       },
+       "them": [
+        270,
+        310
+       ]
+      },
+      {
+       "label": "50,000 contacts",
+       "need": {
+        "emails": 200000
+       },
+       "them": [
+        385,
+        450
+       ]
+      }
+     ],
+     "note": "Claritia's price is for writing to everyone about 4 times a month. Write more often and it goes up; Mailchimp's stays the same up to 10 or 12 emails per contact."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Contacts stored, including people who unsubscribed"
+     ],
+     "free": [
+      "y",
+      "250 contacts and 500 emails a month, for one person"
+     ],
+     "trial": [
+      "y",
+      "14 days of Essentials or Standard. Asks for payment details"
+     ],
+     "seats": [
+      "p",
+      "3 on Essentials, 5 on Standard, unlimited on Premium ($350)"
+     ],
+     "calendar": [
+      "y",
+      "A marketing calendar, from Standard"
+     ],
+     "auto": [
+      "y",
+      "Up to 4 steps on Essentials. Branches and 200 flows from Standard"
+     ],
+     "ab": [
+      "y",
+      "Up to 3 versions from Essentials, and multivariate tests from Standard"
+     ],
+     "tx": [
+      "p",
+      "A paid add-on from Standard, from $20 for 25,000 emails"
+     ],
+     "etemplates": [
+      "y",
+      "Ready-made templates"
+     ],
+     "sms": [
+      "p",
+      "A paid add-on, from Essentials"
+     ],
+     "revenue": [
+      "y",
+      "Purchases on every plan. Lifetime value from Standard"
+     ],
+     "post": [
+      "y",
+      "Facebook and Instagram. Scheduling starts on Standard"
+     ],
+     "forms": [
+      "y",
+      "Signup forms and popups, with a link to share"
+     ],
+     "landing": [
+      "y",
+      "On every plan, Free included"
+     ],
+     "agent": [
+      "p",
+      "Writes and rewrites emails, and explains results, from Standard"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT connectors, from Standard"
      ]
-    ],
-    "acts": [
-     "Open Audiences",
-     "Plan a campaign"
-    ],
-    "cmp": [
-     [
-      "Made for",
-      "Planning and running campaigns across email, social and forms",
-      "Email marketing to your audience"
+    },
+    "move": {
+     "h": [
+      "Move from Mailchimp",
+      "in four steps"
      ],
-     [
-      "How it is priced",
-      "By emails sent each month. There is a Free plan, and paid plans start at $59 with unlimited teammates",
-      "By the number of contacts, on paid plans"
+     "steps": [
+      [
+       "Connect Mailchimp",
+       "Open Apps, then Migrate, and sign in to Mailchimp."
+      ],
+      [
+       "Pick your audiences",
+       "People come over with their tags and status. Anyone who unsubscribed stays blocked."
+      ],
+      [
+       "Import your brand",
+       "Type your website. Claritia reads your logo, colors, fonts and the way you write."
+      ],
+      [
+       "Send one email",
+       "Ask Tia for your next newsletter and compare it with the last one you sent."
+      ]
      ],
-     [
-      "AI agent",
-      "Claritia plans a campaign from one line and drafts each piece in your brand",
-      "AI help for writing and design inside the email tools"
-     ],
-     [
-      "Social posts",
-      "Write, schedule and approve posts for LinkedIn, Instagram, X and Facebook, with one inbox for comments",
-      "Check Mailchimp's site for its social features"
-     ],
-     [
-      "Forms",
-      "Forms and landing pages, over 1,000 templates, and answers sent to 12 CRMs",
-      "Signup forms and landing pages"
-     ],
-     [
-      "Moving over",
-      "Connect Mailchimp and pick the audiences to move, with tags and unsubscribes",
-      "You can export your audience from Mailchimp as a file"
-     ]
-    ],
-    "how": [
-     "Why teams",
-     "move to Claritia"
-    ],
-    "blocks": [
-     [
-      "flag",
-      "One plan, every channel",
-      "A campaign holds its emails, posts, forms and tasks, with dates, owners and results."
-     ],
-     [
-      "in",
-      "An easy move",
-      "Pick your Mailchimp audiences. People, tags, signup dates and unsubscribes come across."
-     ],
-     [
-      "users",
-      "Priced by emails sent",
-      "Each plan has a set number of emails a month, and contacts are never counted. Teammates are free on every paid plan."
-     ]
-    ],
-    "works": [
-     [
-      "logo:mailchimp",
-      "Mailchimp"
-     ],
-     [
-      "icon:mail",
-      "Email"
-     ],
-     [
-      "logo:linkedin",
-      "LinkedIn"
-     ],
-     [
-      "logo:instagram",
-      "Instagram"
-     ],
-     [
-      "logo:hubspot",
-      "HubSpot"
-     ]
-    ],
-    "faq_h": [
-     "Questions about",
-     "moving from Mailchimp"
-    ],
+     "stays": "Email templates, automations and past reports don't come over. You can paste an email's HTML to rebuild it, and Tia can draft your welcome series again from a sentence or two."
+    },
     "faq": [
      [
+      "Is Claritia cheaper than Mailchimp?",
+      "It depends on your list. If you email everyone about four times a month, 5,000 contacts cost $74 in Claritia and $100 on Mailchimp Standard. With 500 contacts, Mailchimp Standard is $20 and Claritia is $59."
+     ],
+     [
+      "Does Claritia charge for contacts?",
+      "No. There's no contact limit on any plan. You pay for the emails you send: 10,000 a month on Growth, 50,000 on Pro and 200,000 on Scale."
+     ],
+     [
       "What comes across from Mailchimp?",
-      "People, their names, tags, signup dates and whether they unsubscribed."
+      "Your contacts, their status and their tags. People who unsubscribed stay blocked. Templates and automations don't come over."
      ],
      [
-      "Do I pay more for a bigger list?",
-      "Claritia prices plans by the emails you send each month. Growth has 10,000, Pro 50,000 and Scale 200,000, and 10,000 more start at $7 a month."
+      "Can I use both for a while?",
+      "Yes. Form sign-ups in Claritia can join a list you choose in Mailchimp, so you can keep your newsletter there while you try the rest."
      ],
      [
-      "Can I keep my old campaigns?",
-      "Your Mailchimp campaigns stay in Mailchimp. Start new ones in Claritia, or save a campaign that worked as a template."
+      "Does Claritia have a free plan?",
+      "Yes: 500 emails, 100 form answers and one social account a month, for one person. Mailchimp's free plan has 250 contacts and 500 emails."
      ],
      [
       "Can my whole team use it?",
-      "Yes. Teammates are free on every paid plan, and the Free plan is for one person."
+      "Yes. Every paid plan has unlimited teammates."
      ]
     ],
-    "note": "About Mailchimp: taken from Mailchimp's public website in December 2026. Plans and features change, so check Mailchimp's site for current details. Mailchimp is a trademark of its owner."
+    "source": "https://mailchimp.com/pricing/marketing/",
+    "read": [
+     [
+      "Move from Mailchimp to Claritia",
+      "move-from-mailchimp-to-claritia"
+     ],
+     [
+      "Mailchimp pricing",
+      "mailchimp-pricing"
+     ],
+     [
+      "Best Mailchimp alternatives",
+      "best-mailchimp-alternatives"
+     ]
+    ]
    },
    {
     "slug": "hubspot",
     "other": "HubSpot",
     "name": "Claritia vs HubSpot",
-    "short": "Keep HubSpot as your CRM",
-    "icon": "repost",
-    "title": "Claritia vs HubSpot: Features and Pricing",
-    "desc": "HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and sends new leads to HubSpot, so you can keep it as your CRM.",
-    "h1": "Claritia vs HubSpot:",
-    "tone": "how they differ",
-    "lead": "HubSpot is a CRM with a marketing suite. Claritia plans and runs campaigns, and sends new leads to HubSpot, so it can stay your CRM.",
-    "crumb": "HubSpot",
-    "ask": "Did today's new leads reach HubSpot?",
-    "tools": 2,
-    "say": "Yes. All 48 form answers from today are in HubSpot, matched by email and with an owner.",
-    "head": [
-     "Check",
-     "Result",
-     ""
+    "short": "The marketing part, without the big contract",
+    "desc": "A HubSpot alternative for marketing teams. Compare Claritia with HubSpot Marketing Hub on price, seats, social and A/B tests, or keep HubSpot as your CRM.",
+    "h1": "A HubSpot alternative",
+    "tone": "for the marketing part",
+    "lead": "HubSpot is a CRM with a marketing suite on top. Claritia does campaigns, email, social and forms from $59 a month, and sends new leads to HubSpot if you want to keep it.",
+    "glance": [
+     "A CRM with marketing, sales and service",
+     "Seats, plus marketing contacts",
+     "$20 a seat each month",
+     "Paid seats. 3 come with Professional"
     ],
-    "rows": [
-     [
-      "icon:users|Matched by email",
-      "48 of 48",
-      "tag:Ready"
+    "short_answer": "You don't have to choose. Plenty of what people buy Marketing Hub Professional for, such as social posts and A/B tests, is on every Claritia plan, and HubSpot can stay your CRM.",
+    "pick_us": [
+     "You want social posts, A/B tests and longer workflows, and those start at $890 a month in HubSpot",
+     "You'd like to begin without a yearly contract or an onboarding fee",
+     "Everyone on the team needs a login",
+     "You already have a CRM, HubSpot included"
+    ],
+    "pick_them": [
+     "You want marketing, sales and support in one system",
+     "You need revenue attribution or email approvals, on Enterprise",
+     "You run ads and want them next to your contacts",
+     "You have a big team that needs detailed permissions"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "for social and A/B tests"
      ],
-     [
-      "icon:out|New leads sent to HubSpot",
-      "48 today",
-      "tag:Ready"
+     "lead": "HubSpot Starter is $20 a seat and covers email, forms and short automations. Social posting and A/B tests start on Professional, so that's the plan to compare.",
+     "ask": "People you market to",
+     "unit": "Marketing contacts",
+     "billing": "monthly",
+     "cols": [
+      "Professional",
+      "Enterprise"
      ],
-     [
-      "icon:users|Owners set",
-      "48 of 48",
-      "tag:Ready"
+     "start": 1,
+     "rows": [
+      {
+       "label": "1,000 contacts",
+       "need": {
+        "emails": 4000
+       },
+       "them": [
+        890,
+        3600
+       ],
+       "notes": [
+        "3 seats, plus $3,000 once",
+        "5 seats, plus $7,000 once"
+       ]
+      },
+      {
+       "label": "2,000 contacts",
+       "need": {
+        "emails": 8000
+       },
+       "them": [
+        890,
+        3600
+       ],
+       "notes": [
+        "3 seats, plus $3,000 once",
+        "5 seats, plus $7,000 once"
+       ]
+      },
+      {
+       "label": "7,000 contacts",
+       "need": {
+        "emails": 28000
+       },
+       "them": [
+        1140,
+        3600
+       ],
+       "notes": [
+        "With 5,000 more contacts, plus $3,000 once",
+        "5 seats, plus $7,000 once"
+       ]
+      }
+     ],
+     "note": "Claritia's price is for writing to everyone about 4 times a month. The one-time amounts are HubSpot's required onboarding. Professional is a yearly commitment, also when you pay monthly."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Seats, plus the contacts you market to"
+     ],
+     "free": [
+      "y",
+      "Free tools for 2 users, with 2,000 emails a month and HubSpot branding"
+     ],
+     "trial": [
+      "y",
+      "14 days"
+     ],
+     "seats": [
+      "p",
+      "3 on Professional, 5 on Enterprise. More cost extra"
+     ],
+     "calendar": [
+      "y",
+      "Calendar, tasks and comments, from Professional"
+     ],
+     "approve": [
+      "p",
+      "Email approvals on Enterprise"
+     ],
+     "auto": [
+      "y",
+      "10 actions on Starter, 300 workflows on Professional"
+     ],
+     "ab": [
+      "y",
+      "2 versions, from Professional"
+     ],
+     "tx": [
+      "p",
+      "A $600 a month add-on, from Professional"
+     ],
+     "etemplates": [
+      "y",
+      "A template library"
+     ],
+     "sms": [
+      "p",
+      "A $75 a month add-on from Professional, for US customers"
+     ],
+     "post": [
+      "y",
+      "Facebook, Instagram, LinkedIn, X, YouTube and TikTok, from Professional"
+     ],
+     "video": [
+      "y",
+      "YouTube and TikTok, from Professional"
+     ],
+     "inbox": [
+      "y",
+      "From Professional"
+     ],
+     "forms": [
+      "y",
+      "Free. Several steps from Starter"
+     ],
+     "logic": [
+      "y",
+      "From Professional"
+     ],
+     "pay": [
+      "p",
+      "Sends people on to a payment link, from Starter"
+     ],
+     "files": [
+      "y",
+      "A file field"
+     ],
+     "follow": [
+      "y",
+      "One email on Free, more on paid plans"
+     ],
+     "landing": [
+      "y",
+      "30 pages free, with HubSpot branding"
+     ],
+     "agent": [
+      "y",
+      "Breeze writes content and pages. Some agents are in beta and use credits"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT, at no extra cost"
+     ],
+     "crm": [
+      "y",
+      "Free, and the heart of the product"
      ]
-    ],
-    "acts": [
-     "Open the sync",
-     "See field rules"
-    ],
-    "cmp": [
-     [
-      "Made for",
-      "Planning and running campaigns with an AI agent",
-      "A CRM with sales, service and marketing tools"
+    },
+    "move": {
+     "h": [
+      "Use it with HubSpot,",
+      "or move over"
      ],
-     [
-      "How it is priced",
-      "By emails sent. There is a Free plan, then Growth is $59, Pro is $199 and Scale is $499 a month, with unlimited teammates",
-      "By seats, and on Marketing Hub also by marketing contacts"
+     "steps": [
+      [
+       "Connect HubSpot",
+       "It works on every paid plan and in the trial. Choose which answer goes to which property."
+      ],
+      [
+       "Publish one form",
+       "Each answer makes or updates the contact in HubSpot, matched by email, with an owner if you like."
+      ],
+      [
+       "Bring your list",
+       "To email people from Claritia, export them from HubSpot as a CSV. Import people who opted out first."
+      ],
+      [
+       "Plan a campaign",
+       "Ask Tia for the next one and see how far the draft gets you before your renewal date."
+      ]
      ],
-     [
-      "AI agent",
-      "Claritia plans campaigns, and writes the emails, posts and forms",
-      "AI features across its hubs"
-     ],
-     [
-      "CRM",
-      "Use HubSpot, Salesforce or 10 other CRMs. Claritia sends them every new lead",
-      "HubSpot is the CRM"
-     ],
-     [
-      "Getting started",
-      "Start a free trial, add your website, and Claritia learns your brand voice",
-      "Check HubSpot's site for setup and onboarding"
-     ]
-    ],
-    "how": [
-     "Use both,",
-     "or start with Claritia"
-    ],
-    "blocks": [
-     [
-      "repost",
-      "Leads go to HubSpot",
-      "Each new form answer creates or updates the contact in HubSpot, so it can stay your CRM."
-     ],
-     [
-      "spark",
-      "Campaigns with Claritia",
-      "Claritia plans the emails, posts and forms for a campaign and drafts each one in your voice."
-     ],
-     [
-      "users",
-      "Teammates are free",
-      "Plans are priced by emails sent each month, and every paid plan has unlimited teammates."
-     ]
-    ],
-    "works": [
-     [
-      "logo:hubspot",
-      "HubSpot"
-     ],
-     [
-      "logo:salesforce",
-      "Salesforce"
-     ],
-     [
-      "icon:mail",
-      "Email"
-     ],
-     [
-      "logo:linkedin",
-      "LinkedIn"
-     ],
-     [
-      "logo:slack",
-      "Slack"
-     ]
-    ],
-    "faq_h": [
-     "Questions about",
-     "Claritia and HubSpot"
-    ],
+     "stays": "The link to HubSpot goes one way. Changes and unsubscribes in HubSpot don't come into Claritia, and your emails from Claritia don't show on HubSpot's timeline."
+    },
     "faq": [
      [
       "Can I keep HubSpot as my CRM?",
-      "Yes. You can connect it on every paid plan and in the free trial. Each new form answer makes or updates the contact there."
+      "Yes. Each new form answer makes or updates the contact there, matched by email. You can map answers to properties, add people to a list and set the owner."
+     ],
+     [
+      "Is the HubSpot sync two-way?",
+      "No, it goes from Claritia to HubSpot. Only Salesforce syncs both ways, on the Scale plan."
+     ],
+     [
+      "How much does HubSpot cost for the same things?",
+      "Social posting and A/B tests start on Marketing Hub Professional: $890 a month, plus $3,000 once for onboarding. Claritia has both on every plan, and paid plans start at $59."
+     ],
+     [
+      "Is there anything HubSpot Starter does for less?",
+      "Yes. For one person who needs email, simple forms and a CRM, Starter is $20 a month. That's less than Claritia's Growth plan."
+     ],
+     [
+      "Do I sign a yearly contract?",
+      "No. Claritia's monthly plans renew each month. Paying yearly saves 20%."
      ],
      [
       "Which plan includes HubSpot?",
-      "Every paid plan, and the free trial. Salesforce is on Scale."
+      "Every paid plan, and the free trial."
+     ]
+    ],
+    "source": "https://www.hubspot.com/pricing/marketing",
+    "read": [
+     [
+      "Best HubSpot alternatives",
+      "best-hubspot-alternatives"
      ],
      [
-      "Can I send HubSpot contacts emails from Claritia?",
-      "Yes. Export them from HubSpot as a CSV file and import it. Import your unsubscribed people too, and they stay blocked."
+      "HubSpot vs Mailchimp",
+      "hubspot-vs-mailchimp"
+     ],
+     [
+      "Cancel HubSpot Marketing Hub",
+      "cancel-hubspot-marketing-hub"
+     ]
+    ]
+   },
+   {
+    "slug": "klaviyo",
+    "other": "Klaviyo",
+    "name": "Claritia vs Klaviyo",
+    "short": "For teams that sell with more than a store",
+    "desc": "A Klaviyo alternative for teams that aren't only a store. Compare Claritia and Klaviyo prices from 500 to 100,000 profiles, every feature, and how to move.",
+    "h1": "A Klaviyo alternative",
+    "tone": "beyond the store",
+    "lead": "Klaviyo turns store data into email and texts. Claritia plans campaigns across email, social and forms, for teams whose customers don't all come from a checkout.",
+    "glance": [
+     "Email and texts for online stores",
+     "Active profiles",
+     "$20 a month",
+     "Not part of the price"
+    ],
+    "short_answer": "If your business is an online store and you live in revenue reports, stay with Klaviyo. If you sell software or services, you'd be paying for store data you don't have.",
+    "pick_us": [
+     "You sell software, services or events, and your leads come from forms",
+     "You post on social as often as you email",
+     "Your list is big but you only write to it a few times a month",
+     "You want the whole launch planned, with dates, tasks and drafts"
+    ],
+    "pick_them": [
+     "You run an online store and want to see revenue for each email",
+     "You need predictions, such as what a customer will spend next",
+     "You send texts and WhatsApp at volume",
+     "You want reviews and a help desk next to your email"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "as your list grows"
+     ],
+     "lead": "Klaviyo's price follows the size of your list. From 2,500 profiles up, Claritia costs less if you write to everyone about once a week.",
+     "ask": "People on your list",
+     "unit": "List size",
+     "billing": "monthly",
+     "cols": [
+      "Email",
+      "Marketing"
+     ],
+     "start": 4,
+     "rows": [
+      {
+       "label": "500 contacts",
+       "need": {
+        "emails": 2000
+       },
+       "them": [
+        20,
+        25
+       ]
+      },
+      {
+       "label": "1,500 contacts",
+       "need": {
+        "emails": 6000
+       },
+       "them": [
+        45,
+        60
+       ]
+      },
+      {
+       "label": "2,500 contacts",
+       "need": {
+        "emails": 10000
+       },
+       "them": [
+        60,
+        80
+       ]
+      },
+      {
+       "label": "5,000 contacts",
+       "need": {
+        "emails": 20000
+       },
+       "them": [
+        100,
+        130
+       ]
+      },
+      {
+       "label": "10,000 contacts",
+       "need": {
+        "emails": 40000
+       },
+       "them": [
+        150,
+        195
+       ]
+      },
+      {
+       "label": "25,000 contacts",
+       "need": {
+        "emails": 100000
+       },
+       "them": [
+        400,
+        505
+       ]
+      },
+      {
+       "label": "50,000 contacts",
+       "need": {
+        "emails": 200000
+       },
+       "them": [
+        720,
+        885
+       ]
+      },
+      {
+       "label": "100,000 contacts",
+       "need": {
+        "emails": 400000
+       },
+       "them": [
+        1380,
+        1610
+       ]
+      }
+     ],
+     "note": "Claritia's price is for writing to everyone about 4 times a month. Klaviyo's plans include 10 emails for each profile."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Active profiles: everyone in your account you can market to"
+     ],
+     "free": [
+      "y",
+      "250 active profiles and 500 emails a month"
+     ],
+     "calendar": [
+      "y",
+      "A campaign calendar"
+     ],
+     "approve": [
+      "p",
+      "Preview links for up to 10 reviewers"
+     ],
+     "auto": [
+      "y",
+      "Flows on every plan, with store events"
+     ],
+     "ab": [
+      "y",
+      "On paid plans"
+     ],
+     "tx": [
+      "p",
+      "Through flows on paid accounts. Klaviyo approves each email first"
+     ],
+     "etemplates": [
+      "y",
+      "160+"
+     ],
+     "sms": [
+      "y",
+      "Texts and WhatsApp, paid per message. $5 a month is included"
+     ],
+     "revenue": [
+      "y",
+      "Revenue for your emails, flows and Instagram activity"
+     ],
+     "forms": [
+      "p",
+      "Popups and sign-up forms with several steps"
+     ],
+     "landing": [
+      "y",
+      "Hosted pages for your forms"
+     ],
+     "agent": [
+      "y",
+      "Composer builds campaigns and flows from your store data. $10 of use a month is included"
+     ],
+     "mcp": [
+      "y",
+      "An MCP server that works with Claude"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from Klaviyo",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Export your profiles",
+       "Download your lists from Klaviyo as CSV files. Export suppressed people on their own."
+      ],
+      [
+       "Import the blocked list first",
+       "Upload it as an unsubscribed file, and those addresses can't get marketing email from you."
+      ],
+      [
+       "Import everyone else",
+       "One file can hold a million rows. Claritia cleans addresses and drops repeats."
+      ],
+      [
+       "Rebuild one flow",
+       "Start with your welcome series. Describe it, and Tia drafts the emails and the waits."
+      ]
+     ],
+     "stays": "Flows, templates, order history and predictions don't come over. Claritia's Shopify app starts workflows from new customers, orders and abandoned checkouts, but it has no revenue reports."
+    },
+    "faq": [
+     [
+      "Is Claritia cheaper than Klaviyo?",
+      "With 10,000 people and about four emails a month, Claritia is $104 and Klaviyo's Email plan is $150. With 500 people, Klaviyo is $20 and Claritia is $59."
+     ],
+     [
+      "Does Claritia work with Shopify?",
+      "Yes. New customers, orders and abandoned checkouts can start a workflow. It doesn't read order history or show revenue, so a store that depends on those should stay with Klaviyo."
+     ],
+     [
+      "Can I keep Klaviyo and use Claritia for forms?",
+      "Yes. People who fill in a Claritia form can join a list you choose in Klaviyo."
+     ],
+     [
+      "Does Claritia send texts?",
+      "Only as a step in a workflow, through your own Twilio account. Klaviyo has texts built in."
+     ],
+     [
+      "Can Claritia post to social?",
+      "Yes: LinkedIn, Instagram, X and Facebook, with a calendar and an inbox for comments."
+     ],
+     [
+      "Is there a free trial?",
+      "Yes, 14 days of the Pro plan without a card. After that you can stay on the Free plan."
+     ]
+    ],
+    "source": "https://www.klaviyo.com/pricing",
+    "read": [
+     [
+      "Klaviyo pricing",
+      "klaviyo-pricing"
+     ],
+     [
+      "Klaviyo vs Mailchimp",
+      "klaviyo-vs-mailchimp"
+     ],
+     [
+      "Best Klaviyo alternatives",
+      "best-klaviyo-alternatives"
+     ]
+    ]
+   },
+   {
+    "slug": "activecampaign",
+    "other": "ActiveCampaign",
+    "name": "Claritia vs ActiveCampaign",
+    "short": "Follow-ups you describe, with the team included",
+    "desc": "An ActiveCampaign alternative for small teams. Compare Claritia and ActiveCampaign prices by list size, automation, social, forms, and how to move your contacts.",
+    "h1": "An ActiveCampaign alternative",
+    "tone": "for the whole team",
+    "lead": "ActiveCampaign is built around automation. Claritia covers the follow-ups most teams need, and puts your social posts, forms and teammates in the same place.",
+    "glance": [
+     "Email automation, with a CRM",
+     "Contacts",
+     "$15 a month, billed yearly",
+     "1 on Starter and Plus, 3 on Pro"
+    ],
+    "short_answer": "ActiveCampaign goes deeper on automation than Claritia does, and that's a good reason to choose it. Claritia suits a team that wants solid follow-ups and would like everything around them too.",
+    "pick_us": [
+     "Several people work on your marketing and each needs a login",
+     "You'd like to describe a follow-up and edit the draft",
+     "You want posts and forms on the same calendar as your emails",
+     "You'd rather pay for emails sent than for contacts"
+    ],
+    "pick_them": [
+     "Automation is the main thing you're buying",
+     "You want a sales pipeline in the same product, as a paid add-on",
+     "You need predictive sending or revenue attribution",
+     "You want one of its 1,000+ integrations, or its team to move your contacts for free"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "at your list size"
+     ],
+     "lead": "At 1,000 and 2,500 contacts, ActiveCampaign Starter costs less. From 5,000 up, Claritia does, if you write to everyone about once a week.",
+     "ask": "People on your list",
+     "unit": "List size",
+     "billing": "yearly",
+     "cols": [
+      "Starter",
+      "Plus"
+     ],
+     "start": 2,
+     "rows": [
+      {
+       "label": "1,000 contacts",
+       "need": {
+        "emails": 4000
+       },
+       "them": [
+        15,
+        49
+       ]
+      },
+      {
+       "label": "2,500 contacts",
+       "need": {
+        "emails": 10000
+       },
+       "them": [
+        39,
+        95
+       ]
+      },
+      {
+       "label": "5,000 contacts",
+       "need": {
+        "emails": 20000
+       },
+       "them": [
+        79,
+        145
+       ]
+      },
+      {
+       "label": "10,000 contacts",
+       "need": {
+        "emails": 40000
+       },
+       "them": [
+        149,
+        189
+       ]
+      },
+      {
+       "label": "25,000 contacts",
+       "need": {
+        "emails": 100000
+       },
+       "them": [
+        391,
+        389
+       ]
+      },
+      {
+       "label": "50,000 contacts",
+       "need": {
+        "emails": 200000
+       },
+       "them": [
+        null,
+        609
+       ]
+      }
+     ],
+     "note": "Claritia's price is for writing to everyone about 4 times a month, and covers unlimited teammates. Starter and Plus each have one user. ActiveCampaign's prices were read on December 22, 2026."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Contacts"
+     ],
+     "free": [
+      "n",
+      "None shown"
+     ],
+     "trial": [
+      "y",
+      "14 days, no card"
+     ],
+     "seats": [
+      "p",
+      "1 on Starter and Plus, 3 on Pro, 5 on Enterprise"
+     ],
+     "calendar": [
+      "p",
+      "Suggests when to send, from Plus"
+     ],
+     "auto": [
+      "y",
+      "5 actions each on Starter, no limit from Plus. 950+ ready recipes"
+     ],
+     "ab": [
+      "y",
+      "Up to 5 versions. Tests inside automations from Pro"
+     ],
+     "tx": [
+      "p",
+      "A paid add-on, through Postmark"
+     ],
+     "etemplates": [
+      "y",
+      "250+"
+     ],
+     "sms": [
+      "p",
+      "Texts and WhatsApp are paid add-ons, from Plus"
+     ],
+     "revenue": [
+      "y",
+      "From Plus. Attribution from Pro"
+     ],
+     "post": [
+      "n",
+      "Not in its plans"
+     ],
+     "forms": [
+      "y",
+      "Standard and inline forms on Starter, more types from Plus"
+     ],
+     "landing": [
+      "y",
+      "From Plus"
+     ],
+     "agent": [
+      "y",
+      "Builds campaigns, automations and segments. Generated copy and images from Plus"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT, on every plan"
+     ],
+     "crm": [
+      "p",
+      "Contact records included. Pipelines are a paid add-on from Plus"
+     ],
+     "salesforce": [
+      "y",
+      "On Enterprise"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from ActiveCampaign",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Export your contacts",
+       "Download them as a CSV with their tags. Put people who unsubscribed in a file of their own."
+      ],
+      [
+       "Import the blocked list first",
+       "Upload it as an unsubscribed file, and those addresses can't get marketing email from you."
+      ],
+      [
+       "Import everyone else",
+       "Match the columns to your fields. Claritia cleans addresses and drops repeats."
+      ],
+      [
+       "Rebuild your best automation",
+       "Pick the one that earns the most. Describe it, read the draft and add your branches."
+      ]
+     ],
+     "stays": "Automations, templates and deals don't come over. Claritia has no deal pipeline, and a workflow can't change a contact's field or add people to a list."
+    },
+    "faq": [
+     [
+      "Is Claritia's automation as deep as ActiveCampaign's?",
+      "No. Claritia has up to 50 steps, waits, branches, A/B splits and alerts in Slack or Teams. It can't change contact fields or start from a page visit."
+     ],
+     [
+      "Which is cheaper?",
+      "With 5,000 contacts and about four emails a month, billed yearly, Claritia is $62. ActiveCampaign is $79 on Starter and $145 on Plus. With 1,000 contacts, Starter is $15 and Claritia is $47."
+     ],
+     [
+      "How many people can use it?",
+      "Everyone, on any paid Claritia plan. ActiveCampaign's Starter and Plus plans have one user, and Pro has three."
+     ],
+     [
+      "Does Claritia have a CRM?",
+      "No. It sends form answers to 12 CRMs, such as HubSpot, Pipedrive and Close, and syncs both ways with Salesforce on Scale."
+     ],
+     [
+      "Can I keep ActiveCampaign for email?",
+      "Yes. People who fill in a Claritia form can join a list you choose in ActiveCampaign."
+     ],
+     [
+      "Is there a free plan?",
+      "Yes. Claritia's Free plan has 500 emails a month for one person. ActiveCampaign doesn't show one."
+     ]
+    ],
+    "source": "https://www.activecampaign.com/pricing",
+    "read": [
+     [
+      "ActiveCampaign pricing",
+      "activecampaign-pricing"
+     ],
+     [
+      "ActiveCampaign vs Mailchimp",
+      "activecampaign-vs-mailchimp"
+     ],
+     [
+      "Best ActiveCampaign alternatives",
+      "best-activecampaign-alternatives"
+     ]
+    ]
+   },
+   {
+    "slug": "brevo",
+    "other": "Brevo",
+    "name": "Claritia vs Brevo",
+    "short": "When email is only one part of the plan",
+    "desc": "A Brevo alternative for teams that plan whole campaigns. Brevo costs less for email alone: see both prices by volume, social, forms, and every feature compared.",
+    "h1": "A Brevo alternative",
+    "tone": "for whole campaigns",
+    "lead": "Both charge for the emails you send, and Brevo charges less. Claritia earns the difference when you also need social posts, forms with a follow-up, and a plan that holds it together.",
+    "glance": [
+     "Email, texts and a simple CRM",
+     "Emails sent, up to a contact limit",
+     "$9 a month",
+     "Depends on the plan. 10 on Professional"
+    ],
+    "short_answer": "If you're after low-cost email, pick Brevo. We can't beat its price. Claritia is for teams who would otherwise add a social tool, a form tool and a planner on top.",
+    "pick_us": [
+     "You post on social and want it on the same calendar as your email",
+     "Your forms need logic, files or payments",
+     "You want a launch planned for you, and not only an email designed",
+     "The whole team needs to get in from the first paid plan"
+    ],
+    "pick_them": [
+     "Price per email is what matters most",
+     "You send texts or WhatsApp messages as campaigns",
+     "You want a sales pipeline in the same tool",
+     "You're happy to keep social posts somewhere else"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "for email alone"
+     ],
+     "lead": "Brevo costs less at every size here. What it doesn't include is the rest: social publishing, and forms that start from over 1,000 templates.",
+     "ask": "Emails you send each month",
+     "unit": "Emails a month",
+     "billing": "monthly",
+     "cols": [
+      "Starter",
+      "Standard"
+     ],
+     "start": 2,
+     "rows": [
+      {
+       "label": "5,000 emails",
+       "need": {
+        "emails": 5000
+       },
+       "them": [
+        9,
+        18
+       ]
+      },
+      {
+       "label": "10,000 emails",
+       "need": {
+        "emails": 10000
+       },
+       "them": [
+        17,
+        35
+       ]
+      },
+      {
+       "label": "20,000 emails",
+       "need": {
+        "emails": 20000
+       },
+       "them": [
+        32,
+        69
+       ]
+      },
+      {
+       "label": "50,000 emails",
+       "need": {
+        "emails": 50000
+       },
+       "them": [
+        56,
+        97
+       ]
+      },
+      {
+       "label": "100,000 emails",
+       "need": {
+        "emails": 100000
+       },
+       "them": [
+        82,
+        139
+       ]
+      },
+      {
+       "label": "200,000 emails",
+       "need": {
+        "emails": 200000
+       },
+       "them": [
+        null,
+        249
+       ]
+      }
+     ],
+     "note": "Brevo's 5,000-email tier covers up to 500 contacts, and the 10,000-email tier up to 1,500. From 20,000 emails the limit is 500,000 contacts. Claritia has no contact limit."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Emails sent, with a contact limit on the small tiers"
+     ],
+     "free": [
+      "y",
+      "300 emails a day, up to 100,000 contacts"
+     ],
+     "calendar": [
+      "p",
+      "Shows scheduled campaigns and tasks on the home page"
+     ],
+     "auto": [
+      "y",
+      "For up to 2,000 contacts on Free and Starter. No limit from Standard"
+     ],
+     "ab": [
+      "y",
+      "From Standard"
+     ],
+     "tx": [
+      "y",
+      "On every plan, from the same email allowance"
+     ],
+     "etemplates": [
+      "y",
+      "40+"
+     ],
+     "sms": [
+      "y",
+      "Texts on every plan, paid by volume. WhatsApp from Professional"
+     ],
+     "revenue": [
+      "y",
+      "Store integrations on every plan, with attribution from Starter"
+     ],
+     "post": [
+      "n",
+      "Not in its plans"
+     ],
+     "inbox": [
+      "n",
+      "Private messages from Instagram and Messenger, but not comments"
+     ],
+     "forms": [
+      "y",
+      "Sign-up forms on every plan"
+     ],
+     "landing": [
+      "y",
+      "1 on Standard, 10 on Professional"
+     ],
+     "agent": [
+      "y",
+      "Aura designs emails and outlines automations, on every plan"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT, on every plan"
+     ],
+     "crm": [
+      "y",
+      "1 pipeline and 50 open deals free. Unlimited from $31 a person"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from Brevo",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Export your contacts",
+       "Download them from Brevo as a CSV. Put people who unsubscribed in a file of their own."
+      ],
+      [
+       "Import the blocked list first",
+       "Upload it as an unsubscribed file, and those addresses can't get marketing email from you."
+      ],
+      [
+       "Import everyone else",
+       "Match the columns to your fields. Claritia cleans addresses and drops repeats."
+      ],
+      [
+       "Plan one campaign",
+       "Pick something you'd launch anyway. Tia drafts the emails, posts and form, and you compare."
+      ]
+     ],
+     "stays": "Templates, automations, deals and text credits don't come over."
+    },
+    "faq": [
+     [
+      "Is Claritia cheaper than Brevo?",
+      "No. For 50,000 emails a month, Brevo is $97 on Standard and Claritia is $199 on Pro. Claritia's price also covers social posts, forms and unlimited teammates."
+     ],
+     [
+      "What does Claritia do that Brevo doesn't?",
+      "It publishes to LinkedIn, Instagram, X and Facebook, keeps comments in one inbox, and plans campaigns with dates, tasks and drafts. Its forms have logic, file uploads and payments."
+     ],
+     [
+      "Can I keep Brevo for email?",
+      "Yes. People who fill in a Claritia form can join a list you choose in Brevo."
+     ],
+     [
+      "Does Claritia send transactional email?",
+      "Yes, through its API, and it's counted apart from campaigns. Growth includes 10,000 a month and Pro 50,000."
      ],
      [
       "Can my whole team use it?",
-      "Yes. Teammates are free on every paid plan, and the Free plan is for one person."
+      "Yes. Every paid plan has unlimited teammates, and the Free plan is for one person."
+     ],
+     [
+      "Is there a free trial?",
+      "Yes, 14 days of the Pro plan without a card. After that you can stay on the Free plan."
      ]
     ],
-    "note": "About HubSpot: taken from HubSpot's public website in December 2026. Plans and features change, so check HubSpot's site for current details. HubSpot is a trademark of its owner."
+    "source": "https://www.brevo.com/pricing/",
+    "read": [
+     [
+      "Brevo pricing",
+      "brevo-pricing"
+     ],
+     [
+      "Brevo vs Mailchimp",
+      "brevo-vs-mailchimp"
+     ],
+     [
+      "Best Brevo alternatives",
+      "best-brevo-alternatives"
+     ]
+    ]
    },
+   {
+    "slug": "mailerlite",
+    "other": "MailerLite",
+    "name": "Claritia vs MailerLite",
+    "short": "For when a newsletter isn't the whole plan",
+    "desc": "A MailerLite alternative for teams that run campaigns. Compare Claritia and MailerLite prices by list size, social posts, forms, automation, and how to move.",
+    "h1": "A MailerLite alternative",
+    "tone": "for bigger plans",
+    "lead": "MailerLite is a friendly, low-cost newsletter tool. Claritia is for the point where the newsletter needs posts, forms and a team around it.",
+    "glance": [
+     "Newsletters, websites and digital products",
+     "Active subscribers",
+     "$12 a month",
+     "3 on Comfort, unlimited on Power"
+    ],
+    "short_answer": "MailerLite is good value, and for newsletters alone it's hard to argue with. Look at Claritia when you're running launches and keep switching between tools to do it.",
+    "pick_us": [
+     "You plan launches with emails, posts and a form",
+     "You want your posts written from the same brief as the email",
+     "Your forms need logic, file uploads or payments",
+     "Your app sends receipts and sign-in emails, and you'd like them in the same place"
+    ],
+    "pick_them": [
+     "You send newsletters and want to keep the bill small",
+     "You need a website builder in the same tool",
+     "You sell digital products or paid newsletters",
+     "You email your list more than once a week: Power has no set limit"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "at your list size"
+     ],
+     "lead": "MailerLite costs less at most sizes. The two come closest around 10,000 subscribers, where Claritia sits between Comfort and Power.",
+     "ask": "People on your list",
+     "unit": "List size",
+     "billing": "monthly",
+     "cols": [
+      "Comfort",
+      "Power"
+     ],
+     "start": 3,
+     "rows": [
+      {
+       "label": "1,000 contacts",
+       "need": {
+        "emails": 4000
+       },
+       "them": [
+        19,
+        39
+       ]
+      },
+      {
+       "label": "2,500 contacts",
+       "need": {
+        "emails": 10000
+       },
+       "them": [
+        33,
+        49
+       ]
+      },
+      {
+       "label": "5,000 contacts",
+       "need": {
+        "emails": 20000
+       },
+       "them": [
+        49,
+        69
+       ]
+      },
+      {
+       "label": "10,000 contacts",
+       "need": {
+        "emails": 40000
+       },
+       "them": [
+        89,
+        129
+       ]
+      },
+      {
+       "label": "20,000 contacts",
+       "need": {
+        "emails": 80000
+       },
+       "them": [
+        159,
+        219
+       ]
+      },
+      {
+       "label": "25,000 contacts",
+       "need": {
+        "emails": 100000
+       },
+       "them": [
+        179,
+        239
+       ]
+      }
+     ],
+     "note": "Claritia's price is for writing to everyone about 4 times a month. Comfort includes about 10 emails for each subscriber, and Power has a fair use policy."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Active subscribers. Unsubscribed people don't count"
+     ],
+     "free": [
+      "y",
+      "250 subscribers, 2,500 emails a month and 2 seats"
+     ],
+     "trial": [
+      "y",
+      "14 days, no card"
+     ],
+     "seats": [
+      "p",
+      "2 on Free, 3 on Comfort, unlimited on Power"
+     ],
+     "auto": [
+      "y",
+      "3 on Free, 50 on Comfort, unlimited on Power"
+     ],
+     "ab": [
+      "y",
+      "Up to 5 versions on every plan, and multivariate tests from Comfort"
+     ],
+     "tx": [
+      "p",
+      "A separate product, MailerSend, from $7 a month"
+     ],
+     "etemplates": [
+      "y",
+      "A template gallery"
+     ],
+     "revenue": [
+      "y",
+      "Sales tracking on every plan"
+     ],
+     "forms": [
+      "y",
+      "3 on Free, 10 on Comfort, unlimited on Power"
+     ],
+     "landing": [
+      "y",
+      "2 on Free, 10 on Comfort, unlimited on Power, with a full editor"
+     ],
+     "agent": [
+      "p",
+      "Writes email text, subject lines and pages, mostly from Comfort"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT. Limited on Free"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from MailerLite",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Export your contacts",
+       "Download them from MailerLite as a CSV. Put people who unsubscribed in a file of their own."
+      ],
+      [
+       "Import the blocked list first",
+       "Upload it as an unsubscribed file, and those addresses can't get marketing email from you."
+      ],
+      [
+       "Import everyone else",
+       "Match the columns to your fields. Claritia cleans addresses and drops repeats."
+      ],
+      [
+       "Rebuild your welcome email",
+       "Type your website so Claritia knows your brand, then ask Tia for it."
+      ]
+     ],
+     "stays": "Websites, landing pages, products and automations don't come over. Keep your website where it is, and embed a Claritia form on it."
+    },
+    "faq": [
+     [
+      "Is Claritia cheaper than MailerLite?",
+      "Usually not. With 5,000 subscribers and about four emails a month, MailerLite is $49 or $69 and Claritia is $74. Claritia's price also covers social posts and transactional email."
+     ],
+     [
+      "Why would I switch?",
+      "Because of what's around the email. Claritia plans the campaign, writes the posts, hosts the form and follows up with the people who fill it in."
+     ],
+     [
+      "Does Claritia build websites?",
+      "No. It makes simple landing pages with a form in them, and forms you can embed on your own site."
+     ],
+     [
+      "Can I keep MailerLite for my newsletter?",
+      "Yes. People who fill in a Claritia form can join a group you choose in MailerLite."
+     ],
+     [
+      "Can my whole team use it?",
+      "Yes. Every paid plan has unlimited teammates, and the Free plan is for one person."
+     ],
+     [
+      "Is there a free trial?",
+      "Yes, 14 days of the Pro plan without a card. After that you can stay on the Free plan."
+     ]
+    ],
+    "source": "https://www.mailerlite.com/pricing",
+    "read": [
+     [
+      "MailerLite pricing",
+      "mailerlite-pricing"
+     ],
+     [
+      "MailerLite vs Mailchimp",
+      "mailerlite-vs-mailchimp"
+     ],
+     [
+      "Best MailerLite alternatives",
+      "best-mailerlite-alternatives"
+     ]
+    ]
+   },
+   {
+    "slug": "kit",
+    "other": "Kit",
+    "name": "Claritia vs Kit",
+    "short": "From a creator's newsletter to a company's campaigns",
+    "desc": "A Kit (ConvertKit) alternative for companies. Compare Claritia and Kit on price, free plans, social posts, forms and automation, and move your list with tags.",
+    "h1": "A Kit alternative",
+    "tone": "for companies",
+    "lead": "Kit, once called ConvertKit, is made for creators who earn from their newsletter. Claritia is made for companies whose marketing has a team, a launch date and more than one channel.",
+    "glance": [
+     "Newsletters for creators",
+     "Subscribers",
+     "$39 a month",
+     "2 on Creator, unlimited on Pro"
+    ],
+    "short_answer": "If you write a newsletter under your own name, Kit is a very good home for it, and free up to 10,000 subscribers. If you market a product or a service, Claritia fits better.",
+    "pick_us": [
+     "You market a company, and not yourself",
+     "You want posts and forms planned together with your emails",
+     "Your leads need to reach a CRM or a sales team",
+     "More than two people work on it"
+    ],
+    "pick_them": [
+     "You're a writer, teacher or podcaster with an audience",
+     "You want a free plan for up to 10,000 subscribers",
+     "You sell digital products or sponsorships",
+     "You want other creators to recommend you"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "for a small list"
+     ],
+     "lead": "Kit's free plan sends as many newsletters as you like. Automations and sequences start on Creator.",
+     "ask": "People on your list",
+     "unit": "List size",
+     "billing": "monthly",
+     "cols": [
+      "Free",
+      "Creator"
+     ],
+     "start": 1,
+     "rows": [
+      {
+       "label": "1,000 contacts",
+       "need": {
+        "emails": 4000
+       },
+       "them": [
+        0,
+        39
+       ]
+      },
+      {
+       "label": "3,000 contacts",
+       "need": {
+        "emails": 12000
+       },
+       "them": [
+        0,
+        59
+       ]
+      }
+     ],
+     "note": "Claritia's price is for writing to everyone about 4 times a month. We only show sizes whose monthly price we found on Kit's own pages. For a larger list, use the slider on Kit's pricing page."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Subscribers"
+     ],
+     "free": [
+      "y",
+      "Up to 10,000 subscribers, with unlimited newsletters"
+     ],
+     "trial": [
+      "y",
+      "14 days of a paid plan"
+     ],
+     "seats": [
+      "p",
+      "1 on Free, 2 on Creator, unlimited on Pro"
+     ],
+     "auto": [
+      "y",
+      "Unlimited, from Creator. None on Free"
+     ],
+     "ab": [
+      "y",
+      "2 subject lines, or 5 on Pro"
+     ],
+     "etemplates": [
+      "y",
+      "40+"
+     ],
+     "sms": [
+      "p",
+      "Through a partner's app"
+     ],
+     "revenue": [
+      "y",
+      "Sales for each email, with attribution on Pro"
+     ],
+     "post": [
+      "n",
+      "Through a partner's app"
+     ],
+     "forms": [
+      "y",
+      "Sign-up forms, pop-ups and slide-ins, unlimited on Free"
+     ],
+     "landing": [
+      "y",
+      "Unlimited on every plan, with 20+ templates"
+     ],
+     "agent": [
+      "p",
+      "Subject lines built in. Drafts through apps or your AI chat"
+     ],
+     "mcp": [
+      "y",
+      "From Creator"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from Kit",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Connect Kit",
+       "Open Apps, then Migrate, and sign in to Kit."
+      ],
+      [
+       "Bring your subscribers",
+       "They come over with their tags and status. Anyone who unsubscribed stays blocked."
+      ],
+      [
+       "Import your brand",
+       "Type your website. Claritia reads your logo, colors, fonts and the way you write."
+      ],
+      [
+       "Plan your next launch",
+       "Ask Tia for the emails, the posts and a sign-up form."
+      ]
+     ],
+     "stays": "Sequences, templates, products and recommendations don't come over. Claritia doesn't sell digital products or paid newsletters."
+    },
+    "faq": [
+     [
+      "Is Kit the same as ConvertKit?",
+      "Yes. ConvertKit changed its name to Kit."
+     ],
+     [
+      "Is Claritia cheaper than Kit?",
+      "Not for a small list. Kit is free for newsletters up to 10,000 subscribers, and Creator is $39 a month for 1,000. Claritia's paid plans start at $59."
+     ],
+     [
+      "What comes across from Kit?",
+      "Your subscribers, their status and their tags. People who unsubscribed stay blocked. Sequences and templates don't come over."
+     ],
+     [
+      "Can I keep Kit for my newsletter?",
+      "Yes. People who fill in a Claritia form can join a list you choose in Kit."
+     ],
+     [
+      "Can I sell a course with Claritia?",
+      "You can take a one-time payment in a form, through Stripe, PayPal or Square. There's no store, and no paid newsletters."
+     ],
+     [
+      "Can my whole team use it?",
+      "Yes. Every paid plan has unlimited teammates, and the Free plan is for one person."
+     ]
+    ],
+    "source": "https://kit.com/pricing",
+    "read": [
+     [
+      "Best Kit alternatives",
+      "best-kit-alternatives"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Social media tools",
+  "id": "social",
+  "h": [
+   "Social tools,",
+   "by channel or by person"
+  ],
+  "lead": "They cover more networks than we do. Claritia connects your posts to the email and the form.",
+  "pages": [
    {
     "slug": "buffer",
     "other": "Buffer",
     "name": "Claritia vs Buffer",
-    "short": "Social posts inside whole campaigns",
-    "icon": "social",
-    "title": "Claritia vs Buffer: Features and Pricing",
-    "desc": "Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and drafts them for you.",
-    "h1": "Claritia vs Buffer:",
-    "tone": "how they differ",
-    "lead": "Buffer schedules social posts. Claritia plans posts as part of whole campaigns, next to the emails, forms and pages they point to.",
-    "crumb": "Next week",
-    "ask": "Write next week's posts for LinkedIn and Instagram.",
-    "tools": 4,
-    "say": "I wrote 4 posts and linked each one to the spring guide page. All 4 are on the calendar.",
-    "head": [
-     "Post",
-     "Network",
-     "Day",
-     ""
+    "short": "Posts that lead to a form and an email",
+    "desc": "A Buffer alternative for teams whose posts need to bring in leads. Compare Claritia and Buffer on price per channel, networks, email, forms, and approvals.",
+    "h1": "A Buffer alternative",
+    "tone": "that brings in leads",
+    "lead": "Buffer schedules posts to 12 networks, at a fair price. Claritia posts to four, and gives each post a form to point to and an email that follows.",
+    "glance": [
+     "Scheduling social posts",
+     "Channels",
+     "$6 a channel each month",
+     "1 on Essentials, unlimited on Team"
     ],
-    "rows": [
-     [
-      "logo:linkedin|What we learned in Q1",
-      "LinkedIn",
-      "Mon",
-      "tag:Draft"
+    "short_answer": "For social alone, choose Buffer: it costs less and covers more networks. Choose Claritia when posts are supposed to lead somewhere, and you'd like to see which ones did.",
+    "pick_us": [
+     "You post to LinkedIn, Instagram, X or Facebook, and that's enough",
+     "Your posts send people to a form, a page or an email list",
+     "You want to see how many sign-ups each post brought in",
+     "You pay for an email tool and a form tool next to Buffer"
+    ],
+    "pick_them": [
+     "You post videos, Reels or Stories",
+     "You need TikTok, YouTube, Pinterest, Threads or Bluesky",
+     "You want a phone app",
+     "You only need scheduling, for a few channels"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "by number of accounts"
      ],
-     [
-      "logo:instagram|Meet the team",
-      "Instagram",
-      "Tue",
-      "tag:Draft"
+     "lead": "Buffer costs less if posts are all you need. With 5 accounts and a team, the two cost about the same, and Claritia's price includes 10,000 emails.",
+     "ask": "Social accounts you post to",
+     "unit": "Accounts",
+     "billing": "monthly",
+     "cols": [
+      "Essentials",
+      "Team"
      ],
-     [
-      "logo:linkedin|Get the spring guide",
-      "LinkedIn",
-      "Wed",
-      "tag:Draft"
+     "start": 1,
+     "rows": [
+      {
+       "label": "3 accounts",
+       "need": {
+        "emails": 10000,
+        "social": 3
+       },
+       "them": [
+        18,
+        36
+       ]
+      },
+      {
+       "label": "5 accounts",
+       "need": {
+        "emails": 10000,
+        "social": 5
+       },
+       "them": [
+        30,
+        60
+       ]
+      },
+      {
+       "label": "10 accounts",
+       "need": {
+        "emails": 10000,
+        "social": 10
+       },
+       "them": [
+        60,
+        120
+       ]
+      }
      ],
-     [
-      "logo:instagram|Behind the scenes",
-      "Instagram",
-      "Fri",
-      "tag:Draft"
+     "note": "Essentials has one user. Team adds unlimited users and approvals. Claritia's price covers unlimited teammates, 10,000 emails on Growth or 50,000 on Pro, and forms."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Channels. One channel is one social account"
+     ],
+     "free": [
+      "y",
+      "3 channels, with 10 scheduled posts each"
+     ],
+     "trial": [
+      "y",
+      "14 days"
+     ],
+     "seats": [
+      "y",
+      "1 on Free and Essentials, unlimited on Team"
+     ],
+     "approve": [
+      "y",
+      "On Team"
+     ],
+     "post": [
+      "y",
+      "12 networks, with TikTok, YouTube, Pinterest, Threads and Bluesky"
+     ],
+     "video": [
+      "y",
+      "Reels and Stories included"
+     ],
+     "inbox": [
+      "y",
+      "Comments from 10 networks, on every plan"
+     ],
+     "listen": [
+      "n",
+      "Not offered"
+     ],
+     "auto": [
+      "n",
+      "No email tools"
+     ],
+     "forms": [
+      "n",
+      "No forms"
+     ],
+     "agent": [
+      "p",
+      "Writes and rewrites posts, on every plan"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT, on every plan"
+     ],
+     "app": [
+      "y",
+      "iPhone, Android and Mac"
      ]
-    ],
-    "acts": [
-     "Schedule all 4",
-     "Change a post"
-    ],
-    "cmp": [
-     [
-      "Made for",
-      "Campaigns across social, email and forms",
-      "Planning and publishing social posts"
+    },
+    "move": {
+     "h": [
+      "Move from Buffer",
+      "in four steps"
      ],
-     [
-      "How it is priced",
-      "By emails sent each month. There is a Free plan, and paid plans start at $59 with 5 social accounts and unlimited teammates",
-      "By the number of social channels"
+     "steps": [
+      [
+       "Connect your accounts",
+       "LinkedIn, Instagram, X and Facebook. The trial has room for 3."
+      ],
+      [
+       "Let Buffer's queue run out",
+       "Posts that are already scheduled there will still go out, so nothing has to stop."
+      ],
+      [
+       "Fill next week",
+       "Ask Tia for drafts, and she puts them in your free slots. Or write your own."
+      ],
+      [
+       "Give one post a form",
+       "Link it, publish it, and check the campaign's results a few days later."
+      ]
      ],
-     [
-      "Writing posts",
-      "Claritia writes posts in your saved brand voice",
-      "AI help for writing posts"
-     ],
-     [
-      "Email",
-      "Email workflows, A/B tests and link tracking are built in",
-      "Not an email tool"
-     ],
-     [
-      "Leads",
-      "Posts link to forms and landing pages, and leads go to your CRM",
-      "Check Buffer's site for link pages and lead features"
-     ]
-    ],
-    "how": [
-     "Posts that",
-     "bring in leads"
-    ],
-    "blocks": [
-     [
-      "cal",
-      "Posts on one calendar",
-      "Every post sits on one calendar next to the campaign's emails, so the timing lines up."
-     ],
-     [
-      "form",
-      "Posts that lead somewhere",
-      "Point posts to a form or landing page, and each lead gets a follow-up email."
-     ],
-     [
-      "chat",
-      "One inbox for comments",
-      "Comments from each network land in one inbox, where you can reply."
-     ]
-    ],
-    "works": [
-     [
-      "logo:linkedin",
-      "LinkedIn"
-     ],
-     [
-      "logo:instagram",
-      "Instagram"
-     ],
-     [
-      "logo:x",
-      "X"
-     ],
-     [
-      "logo:meta",
-      "Facebook"
-     ],
-     [
-      "icon:mail",
-      "Email"
-     ]
-    ],
-    "faq_h": [
-     "Questions about",
-     "Claritia and Buffer"
-    ],
+     "stays": "Your queue and past reports stay in Buffer. So do other networks: if you need TikTok or YouTube, keep those channels there."
+    },
     "faq": [
      [
       "Which networks can I post to?",
-      "LinkedIn, Instagram, X and Facebook."
+      "LinkedIn, Instagram, X and Facebook. Buffer covers 12 networks, so keep it if you need the others."
      ],
      [
-      "Can I reply to comments?",
-      "Yes. Comments from your connected accounts land in one inbox, and you reply from there."
+      "Can I post videos?",
+      "Not from Claritia's post editor yet. It takes text and pictures."
+     ],
+     [
+      "Is Claritia cheaper than Buffer?",
+      "Not for social alone. Three accounts on Buffer Essentials cost $18 a month, and Claritia's Growth plan is $59. It starts to add up when you also pay for an email tool and a form tool."
+     ],
+     [
+      "Do I pay for each account?",
+      "No. Each plan includes a number of social accounts: 1 on Free, 3 in the trial, 5 on Growth, 15 on Pro and 50 on Scale."
+     ],
+     [
+      "Can someone approve posts first?",
+      "Yes, on every plan. In a campaign you can name one approver for each post."
      ],
      [
       "Can I see how posts did?",
-      "Yes. Social analytics shows reach and engagement for each network, and your top posts."
-     ],
-     [
-      "Do I pay per social account?",
-      "Each plan includes a set number of social accounts: 3 on the free trial, 5 on Growth, 15 on Pro and 50 on Scale."
+      "Yes. You get reach, engagement and your top posts, and a campaign's results show the sign-ups each post brought in."
      ]
     ],
-    "note": "About Buffer: taken from Buffer's public website in December 2026. Plans and features change, so check Buffer's site for current details. Buffer is a trademark of its owner."
+    "source": "https://buffer.com/pricing",
+    "read": [
+     [
+      "Buffer pricing",
+      "buffer-pricing"
+     ],
+     [
+      "Hootsuite vs Buffer",
+      "hootsuite-vs-buffer"
+     ],
+     [
+      "Best Buffer alternatives",
+      "best-buffer-alternatives"
+     ]
+    ]
    },
+   {
+    "slug": "hootsuite",
+    "other": "Hootsuite",
+    "name": "Claritia vs Hootsuite",
+    "short": "One price, however many people join",
+    "desc": "A Hootsuite alternative with unlimited teammates. Compare Claritia and Hootsuite prices by team size, approvals, networks, listening, email and forms.",
+    "h1": "A Hootsuite alternative",
+    "tone": "for the whole team",
+    "lead": "Hootsuite charges for each person. Claritia has one price for the team, with approvals on every plan, and email and forms next to your posts.",
+    "glance": [
+     "Social media for larger teams",
+     "Each person",
+     "$69 a month, billed yearly",
+     "1 on Essentials, then paid by seat"
+    ],
+    "short_answer": "Hootsuite knows more about social media than we do: listening, competitors, customer care. If you mainly plan, approve and publish posts, you may be paying for a lot you don't open.",
+    "pick_us": [
+     "Several people write, check or approve posts",
+     "You post to LinkedIn, Instagram, X or Facebook",
+     "You want posts, emails and forms in one campaign",
+     "You'd like to know which post brought in sign-ups"
+    ],
+    "pick_them": [
+     "You need to follow what people say about your brand",
+     "You answer customers on social all day, with messages assigned to people",
+     "You post videos, or use TikTok, YouTube, Threads or Pinterest",
+     "You want to measure yourself against competitors"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "as people join"
+     ],
+     "lead": "For one person, Hootsuite Standard costs less. From the second person on, Claritia does. Approvals in Hootsuite start on Advanced.",
+     "ask": "People on your team",
+     "unit": "Team size",
+     "billing": "yearly",
+     "cols": [
+      "Standard",
+      "Advanced"
+     ],
+     "start": 2,
+     "rows": [
+      {
+       "label": "1 person",
+       "need": {
+        "emails": 10000,
+        "social": 10,
+        "users": 0
+       },
+       "them": [
+        99,
+        399
+       ]
+      },
+      {
+       "label": "2 people",
+       "need": {
+        "emails": 10000,
+        "social": 10,
+        "users": 0
+       },
+       "them": [
+        198,
+        798
+       ]
+      },
+      {
+       "label": "3 people",
+       "need": {
+        "emails": 10000,
+        "social": 10,
+        "users": 0
+       },
+       "them": [
+        297,
+        1197
+       ]
+      },
+      {
+       "label": "5 people",
+       "need": {
+        "emails": 10000,
+        "social": 10,
+        "users": 0
+       },
+       "them": [
+        495,
+        1995
+       ]
+      },
+      {
+       "label": "10 people",
+       "need": {
+        "emails": 10000,
+        "social": 10,
+        "users": 0
+       },
+       "them": [
+        990,
+        3990
+       ]
+      }
+     ],
+     "note": "For 10 social accounts. Claritia's Pro plan has 15, with 50,000 emails a month and unlimited teammates."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Each person, every month"
+     ],
+     "free": [
+      "n",
+      "None shown"
+     ],
+     "trial": [
+      "y",
+      "14 days. It starts charging when it ends, unless you cancel"
+     ],
+     "seats": [
+      "p",
+      "1 on Essentials. Each one is paid for from Standard"
+     ],
+     "approve": [
+      "y",
+      "From Advanced, at $399 a person"
+     ],
+     "post": [
+      "y",
+      "9 networks, with TikTok, YouTube, Threads, Pinterest and Bluesky"
+     ],
+     "video": [
+      "y",
+      "Reels and Stories included"
+     ],
+     "inbox": [
+      "y",
+      "Comments and messages, from Standard"
+     ],
+     "listen": [
+      "y",
+      "The last 7 days on Standard, 30 days on Professional"
+     ],
+     "auto": [
+      "n",
+      "No email tools in its plans"
+     ],
+     "forms": [
+      "n",
+      "No forms in its plans"
+     ],
+     "agent": [
+      "p",
+      "Writes captions and makes images"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT, from Essentials"
+     ],
+     "app": [
+      "y",
+      "iPhone and Android"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from Hootsuite",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Connect your accounts",
+       "LinkedIn, Instagram, X and Facebook."
+      ],
+      [
+       "Invite everyone",
+       "Writers, approvers and whoever likes to look. It doesn't change the price."
+      ],
+      [
+       "Plan one week",
+       "Ask Tia for drafts, move them around, and approve them one by one."
+      ],
+      [
+       "Compare before you renew",
+       "Run both for the two weeks of the trial. Hootsuite bills by the year, so check your date."
+      ]
+     ],
+     "stays": "Scheduled posts, listening searches and past reports don't come over. Download the reports you want to keep before you leave."
+    },
+    "faq": [
+     [
+      "Is Claritia cheaper than Hootsuite?",
+      "For teams, yes. Three people with 10 accounts cost $297 a month on Hootsuite Standard, billed yearly. Claritia Pro is $159, for any number of people. For one person, Standard is $99."
+     ],
+     [
+      "Does Claritia have approvals?",
+      "Yes, on every plan. Each post or email in a campaign can have one approver, and it can't be scheduled until they say yes. There are no chains of approvers."
+     ],
+     [
+      "Does Claritia do social listening?",
+      "No. It shows comments on your own accounts. To follow mentions of your brand, keep Hootsuite or a listening tool."
+     ],
+     [
+      "Which networks can I post to?",
+      "LinkedIn, Instagram, X and Facebook, with text and pictures. There are no video posts yet."
+     ],
+     [
+      "Is there a phone app?",
+      "No. Claritia works in your phone's browser."
+     ],
+     [
+      "Is there a free trial?",
+      "Yes, 14 days of the Pro plan without a card. After that you can stay on the Free plan."
+     ]
+    ],
+    "source": "https://www.hootsuite.com/plans",
+    "read": [
+     [
+      "Hootsuite pricing",
+      "hootsuite-pricing"
+     ],
+     [
+      "Later vs Hootsuite",
+      "later-vs-hootsuite"
+     ],
+     [
+      "Best Hootsuite alternatives",
+      "best-hootsuite-alternatives"
+     ]
+    ]
+   },
+   {
+    "slug": "sprout-social",
+    "other": "Sprout Social",
+    "name": "Claritia vs Sprout Social",
+    "short": "For teams that publish more than they report",
+    "desc": "A Sprout Social alternative without per-seat pricing. Compare Claritia and Sprout Social by team size, inbox, reports, approvals, email and forms.",
+    "h1": "A Sprout Social alternative",
+    "tone": "without paid seats",
+    "lead": "Sprout Social is a deep social media suite, priced for each person. Claritia covers planning, posting and comments for the whole team, and adds the email and the form.",
+    "glance": [
+     "Social media, customer care and reports",
+     "Each person",
+     "$79 a month, billed yearly",
+     "Paid by seat"
+    ],
+    "short_answer": "Sprout Social earns its price when social is a department, with customer care and monthly reports to write. For a small marketing team that does a bit of everything, it's a lot to pay.",
+    "pick_us": [
+     "Social is one of several things your team does",
+     "You want approvals without paying $299 a person",
+     "Your posts should lead to sign-ups you can count",
+     "You'd like email and forms for less than one Sprout seat"
+    ],
+    "pick_them": [
+     "You write detailed social reports for a boss or for clients",
+     "You handle customer care and reviews through social",
+     "You need more networks, such as TikTok, YouTube or Reddit",
+     "You want listening, as a paid add-on"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "as people join"
+     ],
+     "lead": "Sprout Social's inbox starts on Standard, and approvals start on Professional. Claritia has both on every plan.",
+     "ask": "People on your team",
+     "unit": "Team size",
+     "billing": "yearly",
+     "cols": [
+      "Standard",
+      "Professional"
+     ],
+     "start": 2,
+     "rows": [
+      {
+       "label": "1 person",
+       "need": {
+        "emails": 10000,
+        "social": 5,
+        "users": 0
+       },
+       "them": [
+        199,
+        299
+       ]
+      },
+      {
+       "label": "2 people",
+       "need": {
+        "emails": 10000,
+        "social": 5,
+        "users": 0
+       },
+       "them": [
+        398,
+        598
+       ]
+      },
+      {
+       "label": "3 people",
+       "need": {
+        "emails": 10000,
+        "social": 5,
+        "users": 0
+       },
+       "them": [
+        597,
+        897
+       ]
+      },
+      {
+       "label": "5 people",
+       "need": {
+        "emails": 10000,
+        "social": 5,
+        "users": 0
+       },
+       "them": [
+        995,
+        1495
+       ]
+      },
+      {
+       "label": "10 people",
+       "need": {
+        "emails": 10000,
+        "social": 5,
+        "users": 0
+       },
+       "them": [
+        1990,
+        2990
+       ]
+      }
+     ],
+     "note": "For 5 social accounts, which is what Claritia Growth and Sprout Social Standard include."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Each person, every month"
+     ],
+     "free": [
+      "n",
+      "None shown"
+     ],
+     "trial": [
+      "y",
+      "30 days, no card"
+     ],
+     "seats": [
+      "p",
+      "Each one is paid for"
+     ],
+     "approve": [
+      "y",
+      "From Professional, at $299 a person"
+     ],
+     "post": [
+      "y",
+      "Facebook, Instagram, LinkedIn, X, TikTok, YouTube, Pinterest, Threads, Bluesky and more"
+     ],
+     "video": [
+      "y",
+      "Reels included"
+     ],
+     "inbox": [
+      "y",
+      "Comments, mentions and messages, from Standard"
+     ],
+     "listen": [
+      "p",
+      "A paid add-on, from Standard"
+     ],
+     "auto": [
+      "n",
+      "No email tools in its plans"
+     ],
+     "forms": [
+      "p",
+      "Satisfaction surveys only, on Advanced"
+     ],
+     "agent": [
+      "p",
+      "Trellis answers questions about your data. 100 credits a seat each month"
+     ],
+     "app": [
+      "y",
+      "iPhone and Android"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from Sprout Social",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Save your reports",
+       "Export the ones you'll want later. They don't come over."
+      ],
+      [
+       "Connect your accounts",
+       "LinkedIn, Instagram, X and Facebook."
+      ],
+      [
+       "Invite everyone",
+       "Nobody needs a paid seat, so the person who only approves can have their own login."
+      ],
+      [
+       "Plan one campaign",
+       "Posts, an email and a form for the same thing. Then see what each one brought in."
+      ]
+     ],
+     "stays": "Scheduled posts, message history, tags and reports don't come over. Claritia has no reviews, no listening and no way to assign a comment to someone."
+    },
+    "faq": [
+     [
+      "Is Claritia cheaper than Sprout Social?",
+      "Yes, at every team size. Three people on Sprout Social Standard cost $597 a month, billed yearly. Claritia Growth is $47, for any number of people."
+     ],
+     [
+      "What would I give up?",
+      "Detailed reports, listening, reviews, video posts and most networks. Claritia posts to LinkedIn, Instagram, X and Facebook."
+     ],
+     [
+      "Does Claritia have an inbox?",
+      "Yes, for comments on your own accounts. You can reply, like, and ask Tia for a suggested answer. It doesn't handle private messages."
+     ],
+     [
+      "Can I export social reports?",
+      "Not yet. Claritia shows reach, engagement, top posts and sign-ups on screen. Email results can be exported."
+     ],
+     [
+      "Can my whole team use it?",
+      "Yes. Every paid plan has unlimited teammates, and the Free plan is for one person."
+     ],
+     [
+      "Is there a free trial?",
+      "Yes, 14 days of the Pro plan without a card. After that you can stay on the Free plan."
+     ]
+    ],
+    "source": "https://sproutsocial.com/pricing/",
+    "read": [
+     [
+      "Sprout Social pricing",
+      "sprout-social-pricing"
+     ],
+     [
+      "Sprout Social vs Hootsuite",
+      "sprout-social-vs-hootsuite"
+     ],
+     [
+      "Best Sprout Social alternatives",
+      "best-sprout-social-alternatives"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Form builders",
+  "id": "forms",
+  "h": [
+   "Form builders,",
+   "and the part after the form"
+  ],
+  "lead": "Both make good forms. The difference is what happens once somebody answers.",
+  "pages": [
    {
     "slug": "typeform",
     "other": "Typeform",
     "name": "Claritia vs Typeform",
-    "short": "Forms that start the follow-up",
-    "icon": "form",
-    "title": "Claritia vs Typeform: Features and Pricing",
-    "desc": "Typeform builds forms and is priced by responses. Claritia forms start email workflows, send leads to your CRM, and sit inside whole campaigns.",
-    "h1": "Claritia vs Typeform:",
-    "tone": "how they differ",
-    "lead": "Typeform builds forms and surveys. Claritia forms start the follow-up: an email workflow, a Slack message and a lead in your CRM.",
-    "crumb": "Demo request",
-    "ask": "Make a demo request form and a follow-up.",
-    "tools": 3,
-    "say": "Done. The form asks 4 questions, one at a time. The reply goes out right away, and your team gets an email.",
-    "head": [
-     "Step",
-     "When",
-     ""
+    "short": "The form, and everything after it",
+    "desc": "A Typeform alternative with the follow-up built in. Compare Claritia and Typeform on price per response, logic, payments, emails, and import your forms by link.",
+    "h1": "A Typeform alternative",
+    "tone": "that follows up",
+    "lead": "Typeform makes forms people enjoy. Claritia makes the form too, then sends the emails, tells your team and passes the lead to your CRM.",
+    "glance": [
+     "Forms, quizzes and research",
+     "Responses, plus seats",
+     "$39 a month",
+     "1 to 5, by plan"
     ],
-    "rows": [
-     [
-      "icon:form|Demo request form",
-      "Start",
-      "tag:Draft"
+    "short_answer": "Typeform is still the one to beat for how a form feels. Claritia is the better deal once people answer, because the emails, the alerts and the campaign around the form are already there.",
+    "pick_us": [
+     "Someone who fills in your form should hear back in seconds",
+     "You get between 10 and 2,500 answers a month",
+     "You want payments and file uploads without worrying about a seat limit",
+     "The form is part of a campaign with emails and posts"
+    ],
+    "pick_them": [
+     "The form's look and feel is what you're paying for",
+     "You want video questions or research interviews run by AI",
+     "You need to see which question makes people leave",
+     "You need single sign-on or HIPAA, on Enterprise"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "by answers a month"
      ],
-     [
-      "icon:mail|Thanks, here is what happens next",
-      "Right away",
-      "tag:Draft"
+     "lead": "Claritia costs less up to 2,500 answers. At 10,000, Typeform Business costs less than Claritia Pro.",
+     "ask": "Answers you get each month",
+     "unit": "Answers a month",
+     "billing": "monthly",
+     "cols": [
+      "plan that fits"
      ],
-     [
-      "icon:mail|Email the team about the new lead",
-      "Right away",
-      "tag:Draft"
+     "start": 1,
+     "rows": [
+      {
+       "label": "100 answers",
+       "need": {
+        "forms": 100
+       },
+       "them": [
+        39
+       ],
+       "notes": [
+        "Basic"
+       ]
+      },
+      {
+       "label": "1,000 answers",
+       "need": {
+        "forms": 1000
+       },
+       "them": [
+        79
+       ],
+       "notes": [
+        "Plus"
+       ]
+      },
+      {
+       "label": "2,500 answers",
+       "need": {
+        "forms": 2500
+       },
+       "them": [
+        129
+       ],
+       "notes": [
+        "Business"
+       ]
+      },
+      {
+       "label": "10,000 answers",
+       "need": {
+        "forms": 10000
+       },
+       "them": [
+        129
+       ],
+       "notes": [
+        "Business"
+       ]
+      }
      ],
-     [
-      "icon:send|Send the lead to HubSpot",
-      "Right away",
-      "tag:Draft"
+     "note": "Typeform Plus can also reach 2,500 answers with a paid add-on, whose price isn't on its pricing page. Claritia's Free plan is for one person and shows a small badge on forms."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Responses each month, with a number of seats"
+     ],
+     "free": [
+      "y",
+      "10 responses a month, with unlimited forms"
+     ],
+     "seats": [
+      "p",
+      "1 on Basic, 3 on Plus, 5 on Business"
+     ],
+     "auto": [
+      "p",
+      "A $25 a month add-on from Plus, included in Growth Flow"
+     ],
+     "sms": [
+      "p",
+      "Part of the same add-on"
+     ],
+     "post": [
+      "n",
+      "Not in its plans"
+     ],
+     "forms": [
+      "y",
+      "One question at a time, and very polished"
+     ],
+     "logic": [
+      "y",
+      "On every plan"
+     ],
+     "pay": [
+      "y",
+      "Stripe, from Basic"
+     ],
+     "files": [
+      "y",
+      "From Basic"
+     ],
+     "ftemplates": [
+      "y",
+      "Over 3,000"
+     ],
+     "follow": [
+      "p",
+      "Emails in order, with the add-on"
+     ],
+     "landing": [
+      "y",
+      "An AI page builder"
+     ],
+     "agent": [
+      "p",
+      "Makes forms from a description, on every plan"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT"
+     ],
+     "salesforce": [
+      "y",
+      "From Business"
      ]
-    ],
-    "acts": [
-     "Publish the form",
-     "Change the questions"
-    ],
-    "cmp": [
-     [
-      "Made for",
-      "Forms that start the follow-up, inside whole campaigns",
-      "Forms, surveys and quizzes"
+    },
+    "move": {
+     "h": [
+      "Move from Typeform",
+      "in four steps"
      ],
-     [
-      "How it is priced",
-      "By emails sent each month. The Free plan has 100 submissions a month, and paid plans start at $59 with 2,500",
-      "By the number of responses each month"
+     "steps": [
+      [
+       "Paste your form's link",
+       "Choose New form, then import. The questions come over in order."
+      ],
+      [
+       "Check the logic",
+       "Skips, scores and payments have to be set up again. Test logic shows each path."
+      ],
+      [
+       "Read the follow-up",
+       "Every new form comes with a confirmation email and an email to your team. Add steps if you want."
+      ],
+      [
+       "Swap the embed",
+       "Replace the code on your site, or share the new link."
+      ]
      ],
-     [
-      "Building a form",
-      "Describe the form in a sentence, or start from over 1,000 templates",
-      "A form builder with templates"
-     ],
-     [
-      "After someone answers",
-      "Email workflows, Slack or Teams messages, and leads to 12 CRMs",
-      "Integrations send answers to other tools"
-     ],
-     [
-      "Already use Typeform?",
-      "Paste your form's link and its questions come over. Logic, scores and payments are set up again",
-      "Typeform stays where you build and edit those forms"
-     ]
-    ],
-    "how": [
-     "Forms that",
-     "do the next step"
-    ],
-    "blocks": [
-     [
-      "form",
-      "One question at a time",
-      "Forms show one question at a time on any phone, with logic, file uploads and payments."
-     ],
-     [
-      "flow",
-      "The follow-up is built in",
-      "Each answer can start an email workflow, a Slack message and a lead in your CRM."
-     ],
-     [
-      "chart",
-      "Events in Google Analytics",
-      "Forms send view, start and lead events to Google Analytics 4."
-     ]
-    ],
-    "works": [
-     [
-      "logo:typeform",
-      "Typeform"
-     ],
-     [
-      "logo:hubspot",
-      "HubSpot"
-     ],
-     [
-      "logo:salesforce",
-      "Salesforce"
-     ],
-     [
-      "logo:slack",
-      "Slack"
-     ],
-     [
-      "logo:googleanalytics",
-      "Google Analytics"
-     ]
-    ],
-    "faq_h": [
-     "Questions about",
-     "Claritia and Typeform"
-    ],
+     "stays": "Past answers, logic, scores and payments don't come over. Export your answers from Typeform first. You can also keep the form there and connect it, so each person is saved as a contact."
+    },
     "faq": [
      [
-      "Can I bring my Typeform forms?",
-      "Yes. Paste a form's link and its questions come over. You can also keep it in Typeform and connect it, so each person who answers is saved as a contact."
+      "Can I import my Typeform forms?",
+      "Yes. Paste a form's link and its questions come over. Logic, scores and payments have to be set up again."
      ],
      [
-      "How many forms can I make?",
-      "Unlimited on every plan, including Free."
+      "Is Claritia cheaper than Typeform?",
+      "Up to 2,500 answers a month, yes. For 1,000 answers, Typeform Plus is $79 and Claritia Growth is $59. At 10,000, Typeform Business is $129 and Claritia Pro is $199."
      ],
      [
-      "How many submissions do I get?",
-      "250 in the 14-day free trial, then 2,500 a month on Growth, 10,000 on Pro and no limit on Scale."
+      "Does Claritia show one question at a time?",
+      "Yes, or all at once. You can choose for each form."
+     ],
+     [
+      "What happens when I reach the limit?",
+      "On Claritia's Free plan, extra answers are saved and hidden until next month or an upgrade. Typeform makes your forms private at the limit."
      ],
      [
       "Can I see where people stop?",
-      "Yes. Every plan shows where people leave, page by page."
+      "Yes, page by page, on every plan. Typeform shows it question by question, from Business."
+     ],
+     [
+      "How many forms can I make?",
+      "As many as you like, on every plan."
      ]
     ],
-    "note": "About Typeform: taken from Typeform's public website in December 2026. Plans and features change, so check Typeform's site for current details. Typeform is a trademark of its owner."
+    "source": "https://www.typeform.com/pricing",
+    "read": [
+     [
+      "Typeform pricing",
+      "typeform-pricing"
+     ],
+     [
+      "Typeform vs Jotform",
+      "typeform-vs-jotform"
+     ],
+     [
+      "Best Typeform alternatives",
+      "best-typeform-alternatives"
+     ]
+    ]
+   },
+   {
+    "slug": "jotform",
+    "other": "Jotform",
+    "name": "Claritia vs Jotform",
+    "short": "Forms with the marketing attached",
+    "desc": "A Jotform alternative for marketing teams. Jotform costs less for forms alone: compare prices by submissions, seats, payments, follow-up emails and campaigns.",
+    "h1": "A Jotform alternative",
+    "tone": "for marketing teams",
+    "lead": "Jotform can build nearly any form, for any department. Claritia builds the ones that bring in customers, and runs the emails and posts around them.",
+    "glance": [
+     "Forms of every kind",
+     "Forms, submissions and storage",
+     "$39 a month",
+     "1 on every plan below Enterprise"
+    ],
+    "short_answer": "For forms alone, Jotform gives you more for less. Claritia is for marketing teams, where a form is the start of something and more than one person needs a login.",
+    "pick_us": [
+     "Two or more people work on your forms",
+     "New leads should get a series of emails, and not only a thank-you",
+     "You want the form, the emails and the posts in one campaign",
+     "You don't want to count forms"
+    ],
+    "pick_them": [
+     "You need forms for the whole office, such as orders, HR and inspections",
+     "You collect signed documents, or health information under HIPAA",
+     "You need a phone app that works offline",
+     "You want the lowest price for submissions"
+    ],
+    "price": {
+     "h": [
+      "What you'd pay",
+      "by submissions a month"
+     ],
+     "lead": "Jotform is free at 100 submissions, like Claritia, and costs less from there. It has one user on every plan shown, and a limit on forms. Claritia has neither on its paid plans.",
+     "ask": "Submissions you get each month",
+     "unit": "Submissions a month",
+     "billing": "monthly",
+     "cols": [
+      "plan that fits"
+     ],
+     "start": 2,
+     "rows": [
+      {
+       "label": "100 submissions",
+       "need": {
+        "forms": 100
+       },
+       "them": [
+        0
+       ],
+       "notes": [
+        "Starter, 5 forms"
+       ]
+      },
+      {
+       "label": "1,000 submissions",
+       "need": {
+        "forms": 1000
+       },
+       "them": [
+        39
+       ],
+       "notes": [
+        "Bronze, 25 forms"
+       ]
+      },
+      {
+       "label": "2,500 submissions",
+       "need": {
+        "forms": 2500
+       },
+       "them": [
+        49
+       ],
+       "notes": [
+        "Silver, 50 forms"
+       ]
+      },
+      {
+       "label": "10,000 submissions",
+       "need": {
+        "forms": 10000
+       },
+       "them": [
+        129
+       ],
+       "notes": [
+        "Gold, 100 forms"
+       ]
+      }
+     ],
+     "note": "Claritia's paid plans also include 10,000 emails a month or more, social posts and unlimited forms."
+    },
+    "them": {
+     "payfor": [
+      "",
+      "Limits on forms, submissions, storage and payments"
+     ],
+     "free": [
+      "y",
+      "5 forms and 100 submissions a month"
+     ],
+     "seats": [
+      "n",
+      "One user on every plan below Enterprise"
+     ],
+     "auto": [
+      "p",
+      "Workflows with emails, conditions and approvals, built around a form"
+     ],
+     "post": [
+      "n",
+      "None that we found"
+     ],
+     "forms": [
+      "y",
+      "5 on Starter, 100 on Gold, unlimited on Enterprise"
+     ],
+     "logic": [
+      "y",
+      "On every plan"
+     ],
+     "pay": [
+      "y",
+      "About 38 services. 10 payments a month on Starter, 1,000 on Gold"
+     ],
+     "files": [
+      "y",
+      "100 MB in all on Starter, 100 GB on Gold"
+     ],
+     "sign": [
+      "y",
+      "Signed documents: 10 a month on Starter, 1,000 on Gold"
+     ],
+     "ftemplates": [
+      "y",
+      "Over 20,000"
+     ],
+     "follow": [
+      "y",
+      "Automatic replies and workflows"
+     ],
+     "landing": [
+      "y",
+      "Made with AI"
+     ],
+     "agent": [
+      "p",
+      "Makes forms and pages from a description"
+     ],
+     "mcp": [
+      "y",
+      "Claude and ChatGPT"
+     ],
+     "app": [
+      "y",
+      "iPhone and Android, and it works offline"
+     ]
+    },
+    "move": {
+     "h": [
+      "Move from Jotform",
+      "in four steps"
+     ],
+     "steps": [
+      [
+       "Pick one form",
+       "Start with the one that brings in leads, such as your contact or quote form."
+      ],
+      [
+       "Show it to Tia",
+       "Give her a screenshot or a PDF of the form, or paste the questions, and she rebuilds it."
+      ],
+      [
+       "Write the follow-up",
+       "It starts with a confirmation and an email to your team. Add a few days of emails for new leads."
+      ],
+      [
+       "Swap the embed",
+       "Replace the code on your site, or share the new link."
+      ]
+     ],
+     "stays": "There's no direct import from Jotform. Past submissions, logic and payments stay there, so export what you need. Plenty of teams keep Jotform for office forms and move only the marketing ones."
+    },
+    "faq": [
+     [
+      "Is Claritia cheaper than Jotform?",
+      "Not for forms alone. For 2,500 submissions a month, Jotform Silver is $49 and Claritia Growth is $59. Growth also has 10,000 emails, 5 social accounts and unlimited teammates."
+     ],
+     [
+      "Can I import my Jotform forms?",
+      "Not by link. Tia can rebuild a form from a screenshot, a PDF or a list of questions."
+     ],
+     [
+      "Does Claritia take payments?",
+      "Yes, one-time payments through your own Stripe, PayPal or Square account, from Growth."
+     ],
+     [
+      "Is Claritia good for signed documents?",
+      "No. People can draw a signature in a form, but there's no signing certificate. Jotform has a signing product for that."
+     ],
+     [
+      "Can my whole team use it?",
+      "Yes. Every paid plan has unlimited teammates, and the Free plan is for one person."
+     ]
+    ],
+    "source": "https://www.jotform.com/pricing/",
+    "read": [
+     [
+      "Jotform pricing",
+      "jotform-pricing"
+     ],
+     [
+      "Typeform vs Jotform",
+      "typeform-vs-jotform"
+     ],
+     [
+      "Best Jotform alternatives",
+      "best-jotform-alternatives"
+     ]
+    ]
    }
   ]
  }

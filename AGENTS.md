@@ -23,6 +23,10 @@
   the moving drawings, the closing box), `tools/windows.py` (the app windows), `tools/people.py` (who and what each
   Platform, Solutions and Compare page shows) and `assets/recook/shared.css`. Bump `RC_V` in `tools/shell.py` after
   changing anything in `assets/recook/`.
+- The Compare pages and their hub are `tools/compare.py` (run by `tools/pages.py`), with each tool's words and prices in
+  `tools/compare.json` and looks in `assets/compare.css` (raise `CMP_V`). Claritia's side is `US` in compare.py, once for all
+  pages. The other side comes from `tools/facts/`: leave a row out when that company's own site doesn't confirm it, and say so
+  when the other tool is better or cheaper. The footer lists every page by itself. When you check prices again, change `CHECKED`.
 - Every Solutions page is about its own sample business: its cards, three uses, week and AI chat are in
   `tools/solution_uses/` (one entry per page, format in `__init__.py`), its headline and lead in `tools/solutions_plus.py`.
   `tools/solution_art.py` and `assets/solutions.css` (raise `SU_V`) draw the five cards, on the home page too. Nothing in

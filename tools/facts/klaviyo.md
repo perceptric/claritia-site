@@ -34,3 +34,5 @@ Price a month, billed monthly (from the page's calculator):
 **Not on the page:** what happens past the profile or send limit, whether suppressed profiles count, annual discounts (the questions are there, the answers weren't saved). blog-facts.md has rules from Klaviyo's help pages.
 
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): Composer (its AI agent) plans campaigns from store data, and you approve each step.
+
+**Checked January 2, 2027** (for /compare/klaviyo): Past the profile limit you keep sending and move up a tier at the next cycle. No yearly billing on self-serve plans. 160+ templates. Flows on every plan. Transactional email goes through flows, and Klaviyo approves each one.

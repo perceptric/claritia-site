@@ -18,3 +18,5 @@ Raw: hubspot.txt, hubspot.home.txt, x-hs-cat.txt, h-hubspot-cancel.txt, h-hubspo
 **Not on the page:** the price of extra contact tiers, when the Starter sale ends. An extra Professional seat is "from $45" on the pricing page and $50 in the catalog.
 
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The 40% nonprofit discount is for new customers in North America, Australia and New Zealand, with other regions in a pilot. Its nonprofit page names Donorbox, Fundraise Up and GoFundMe Pro.
+
+**Checked January 2, 2027** (for /compare/hubspot): More marketing contacts a month: Starter $50 per 1,000, Professional $250 per 5,000, Enterprise $100 per 10,000, falling with volume. Transactional email is a $600 a month add-on, from Professional. A/B tests have 2 versions. Claude and ChatGPT connectors cost nothing extra. Professional has 300 workflows.

@@ -86,12 +86,26 @@ A Free plan (500 emails a month, one person) and three flat paid plans with unli
 
 ## Compare
 
-### Compare
+### Email marketing tools
 
-- [Claritia vs Mailchimp](https://tryclaritia.com/compare/mailchimp): Mailchimp is an email marketing tool priced by contacts. Claritia plans whole campaigns with email, social posts and forms, priced by the emails you send.
-- [Claritia vs HubSpot](https://tryclaritia.com/compare/hubspot): HubSpot is a CRM with a marketing suite. Claritia plans campaigns with an AI agent and sends new leads to HubSpot, so you can keep it as your CRM.
-- [Claritia vs Buffer](https://tryclaritia.com/compare/buffer): Buffer schedules social posts and is priced per channel. Claritia plans posts inside whole campaigns with email and forms, and drafts them for you.
-- [Claritia vs Typeform](https://tryclaritia.com/compare/typeform): Typeform builds forms and is priced by responses. Claritia forms start email workflows, send leads to your CRM, and sit inside whole campaigns.
+- [Claritia vs Mailchimp](https://tryclaritia.com/compare/mailchimp): A Mailchimp alternative for whole campaigns. See what Claritia and Mailchimp cost at your list size, every feature side by side, and how to move your audience.
+- [Claritia vs HubSpot](https://tryclaritia.com/compare/hubspot): A HubSpot alternative for marketing teams. Compare Claritia with HubSpot Marketing Hub on price, seats, social and A/B tests, or keep HubSpot as your CRM.
+- [Claritia vs Klaviyo](https://tryclaritia.com/compare/klaviyo): A Klaviyo alternative for teams that aren't only a store. Compare Claritia and Klaviyo prices from 500 to 100,000 profiles, every feature, and how to move.
+- [Claritia vs ActiveCampaign](https://tryclaritia.com/compare/activecampaign): An ActiveCampaign alternative for small teams. Compare Claritia and ActiveCampaign prices by list size, automation, social, forms, and how to move your contacts.
+- [Claritia vs Brevo](https://tryclaritia.com/compare/brevo): A Brevo alternative for teams that plan whole campaigns. Brevo costs less for email alone: see both prices by volume, social, forms, and every feature compared.
+- [Claritia vs MailerLite](https://tryclaritia.com/compare/mailerlite): A MailerLite alternative for teams that run campaigns. Compare Claritia and MailerLite prices by list size, social posts, forms, automation, and how to move.
+- [Claritia vs Kit](https://tryclaritia.com/compare/kit): A Kit (ConvertKit) alternative for companies. Compare Claritia and Kit on price, free plans, social posts, forms and automation, and move your list with tags.
+
+### Social media tools
+
+- [Claritia vs Buffer](https://tryclaritia.com/compare/buffer): A Buffer alternative for teams whose posts need to bring in leads. Compare Claritia and Buffer on price per channel, networks, email, forms, and approvals.
+- [Claritia vs Hootsuite](https://tryclaritia.com/compare/hootsuite): A Hootsuite alternative with unlimited teammates. Compare Claritia and Hootsuite prices by team size, approvals, networks, listening, email and forms.
+- [Claritia vs Sprout Social](https://tryclaritia.com/compare/sprout-social): A Sprout Social alternative without per-seat pricing. Compare Claritia and Sprout Social by team size, inbox, reports, approvals, email and forms.
+
+### Form builders
+
+- [Claritia vs Typeform](https://tryclaritia.com/compare/typeform): A Typeform alternative with the follow-up built in. Compare Claritia and Typeform on price per response, logic, payments, emails, and import your forms by link.
+- [Claritia vs Jotform](https://tryclaritia.com/compare/jotform): A Jotform alternative for marketing teams. Jotform costs less for forms alone: compare prices by submissions, seats, payments, follow-up emails and campaigns.
 
 ## Contact
 

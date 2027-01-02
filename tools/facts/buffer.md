@@ -24,3 +24,5 @@ Prices: Per channel a month, billed monthly (billed yearly): Essentials $6 ($5),
 **Good at:** AI Assistant on every plan; works with Claude and ChatGPT; first comment scheduling (paid); replying to comments on 10 networks.
 **Limits to know:** Facebook groups and personal Instagram profiles get a reminder to post, not automatic posting. 
 **Not on the page:** direct messages in the inbox. The FAQ says yearly saves 20%, but the prices work out to 2 months free.
+
+**Checked January 2, 2027** (for /compare/buffer): Start Page, its link-in-bio page, is being retired: taken down from February 2, 2027 (https://buffer.com/resources/retiring-start-page/). No social listening. Reels and Stories post on their own for business and creator accounts. Apps for iPhone, Android and Mac.

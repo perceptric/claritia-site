@@ -35,3 +35,5 @@ Price a month, billed yearly (from the page's calculator):
 **Not on the page:** month-to-month prices, whether unsubscribed contacts count, the cost of extra users or credits, prices over 50,000 contacts.
 
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The site says "Nothing changes until you approve it" about its weekly account check.
+
+**Checked January 2, 2027** (for /compare/activecampaign): Prices couldn't be read again, so December 22 stands. Starter's automations have 5 actions each, no limit from Plus. Pipelines, texts and transactional email are paid add-ons. Claude and ChatGPT on every plan. Up to 5 A/B versions.

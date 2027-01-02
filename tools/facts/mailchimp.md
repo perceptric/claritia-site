@@ -36,3 +36,5 @@ Price a month, billed monthly, before any sale (from the page's calculator):
 **Not on the page:** when the sale ends, what Premium's $350 becomes later (the page says "for 12 months" and leaves the next price blank), pay-as-you-go prices, extra block prices, annual prices (ask sales).
 
 **Added December 26, 2026** (from search results quoting the company's own pages, so open the page before leaning on it): The nonprofit discount isn't applied to past payments.
+
+**Checked January 2, 2027** (for /compare/mailchimp): Transactional email is an add-on from Standard, from $20 per 25,000 emails. Social posts go to Facebook and Instagram, with scheduling from Standard. Landing pages are on every plan. A/B tests have up to 3 versions.

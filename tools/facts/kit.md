@@ -13,3 +13,5 @@ Read December 28, 2026, through search results of its own pages · Sources: http
 **Larger lists, from other sites only (not Kit's own page):** Creator $89 at 5,000 and $139 at 10,000, billed monthly. Several reviews from late 2026 agree. If an article uses them, say they come from reviews and to move the slider on Kit's pricing page.
 **Leaving:** Subscribers → choose all, then click "Select all" (otherwise only the page you see is exported) → bulk actions → export. The CSV has name, email, created date, status, tags, location and custom fields. The link comes by email, works for five days, and goes to the account owner too. It doesn't show which creator recommended somebody.
 **Not found:** team seats, removing Kit's branding, Pro above 1,000.
+
+**Checked January 2, 2027** (for /compare/kit): Seats: 1 on Free, 2 on Creator, unlimited on Pro. Branding comes off from Creator. A/B subject tests: 2 versions, 5 on Pro. MCP from Creator. 40+ email templates. No social posting of its own (https://kit.com/pricing).

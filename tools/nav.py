@@ -195,12 +195,15 @@ def solutions_panel() -> str:
 </div></div>"""
 
 
+# Every Compare page, in the order of tools/compare.json: the footer lists them all.
+COMPARE = [(p["other"], p["slug"]) for g in json.loads((ROOT / "tools/compare.json").read_text()) for p in g["pages"]]
+
+
 def resources_panel() -> str:
     rows = [("Blog", "n-book", "/blog", "Guides and news"), ("MCP server", "n-plug", go("/platform/mcp", "/#mcp"), "Use Claritia from Claude, ChatGPT or Cursor"),
             ("Templates", "n-grid", "/templates", "Forms, emails and workflows to start from"), ("llms.txt", "n-file", "/llms.txt", "Claritia in plain text for AI tools")]
-    for name, slug in [("Claritia vs Mailchimp", "mailchimp"), ("Claritia vs HubSpot", "hubspot"), ("Claritia vs Buffer", "buffer"), ("Claritia vs Typeform", "typeform")]:
-        if exists(f"/compare/{slug}"):
-            rows.append((name, "n-vs", f"/compare/{slug}", "How they differ"))
+    if exists("/compare"):
+        rows.append(("Compare", "n-vs", "/compare", f"Claritia next to {len(COMPARE)} other tools"))
     items = "".join(f'<a class="menu__item" href="{h}"><span class="itile">{i(ic)}</span><span><b>{n}</b><small>{s}</small></span></a>' for n, ic, h, s in rows)
     return f'<div class="nav__panel nav__panel--res"><div class="menu">{items}</div></div>'
 
@@ -256,6 +259,7 @@ def sheet() -> str:
     <a href="/integrations">Integrations</a>
     <a href="/pricing">Pricing</a>
     <a href="/blog">Blog</a>
+    <a href="/compare">Compare</a>
     <a href="{DEMO}">Book a demo</a>
   </div>
   <div class="sheet__foot">
@@ -278,6 +282,7 @@ def footer() -> str:
     res = [("Blog", "/blog"), ("Form templates", "/templates"), ("Email templates", "/email-templates"), ("Workflow templates", "/workflow-templates"), ("MCP server", go("/platform/mcp", "#mcp")),
            ("llms.txt", "/llms.txt"), ("Pricing.md", "/pricing.md"), ("Sign in", SIGNIN)]
     company = [("Pricing", "/pricing"), ("Questions", "#faq"), ("Book a demo", DEMO), ("Privacy", "/privacy"), ("Terms", "/terms")]
+    versus = [(f"{name} alternative", f"/compare/{slug}") for name, slug in COMPARE if exists(f"/compare/{slug}")]
     word = "".join(f'<span style="--i:{n}">{ch}</span>' for n, ch in enumerate("Claritia"))
     sales = "mailto:hello@tryclaritia.com?subject=Sales"
     support = "mailto:hello@tryclaritia.com?subject=Support"
@@ -293,6 +298,7 @@ def footer() -> str:
 {col("Platform", plat)}
 {col("Integrations", ix, ("See all 65", "/integrations"))}
 {col("Resources", res)}
+{col("Compare", versus, ("See all side by side", "/compare"))}
 {col("Company", company)}
     </div>
     <div class="site-footer__base">

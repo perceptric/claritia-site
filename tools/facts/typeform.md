@@ -31,3 +31,5 @@ Billed monthly: Basic $39, Plus $79, Business $129, Growth Flow $379 (worked out
 
 **Salesforce, from Typeform's help pages (our search notes, not the saved page):** "Create with Salesforce" needs Growth Custom; "Salesforce Classic" needs Business and isn't available in the EU data center. https://help.typeform.com/hc/en-us/articles/41820389393812-Create-with-Salesforce-FAQ
 **Not on the page:** payment fees, the price of extra responses, which plans include HubSpot (it's listed, but the plan marks didn't save).
+
+**Checked January 2, 2027** (for /compare/typeform): Prices unchanged. Multi-step follow-up emails need the Contacts & Automations add-on, from Plus ($25 a month for 2,400 actions), included in Growth Flow. Over 3,000 templates. Question by question drop-off from Business.

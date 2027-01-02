@@ -5,7 +5,7 @@ import html, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://tryclaritia.com"
-SITE_CSS_V = 30
+SITE_CSS_V = 31
 SITE_JS_V = 18
 RC_V = 18
 OWN_V = 5  # own-ai.css and own-ai.js
