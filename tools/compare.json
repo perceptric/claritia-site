@@ -12,28 +12,7 @@
     "slug": "mailchimp",
     "other": "Mailchimp",
     "name": "Claritia vs Mailchimp",
-    "short": {
-     "lead": "Claritia costs more when you're small. Mailchimp costs more as your list gets old.",
-     "us": [
-      "small",
-      "integrations",
-      "store"
-     ],
-     "them": [
-      [
-       "You pay for people who left",
-       "Unsubscribed contacts count toward your bill until you archive them. On an old list that can be a lot of people."
-      ],
-      [
-       "The bill can grow by itself",
-       "Go over your contacts on a monthly plan and extra blocks are added, based on the highest number that month."
-      ],
-      [
-       "AI and long automations start at Standard",
-       "Essentials stops at 4 steps in an automation and has no AI writing."
-      ]
-     ]
-    },
+    "short": "Email plus social and forms, without counting contacts",
     "desc": "A Mailchimp alternative for whole campaigns. See what Claritia and Mailchimp cost at your list size, every feature side by side, and how to move your audience.",
     "h1": "A Mailchimp alternative",
     "tone": "for whole campaigns",
@@ -457,35 +436,36 @@
     "final": [
      "For a small newsletter, no. Mailchimp is cheaper and has more integrations.",
      "For a company with a few thousand contacts that also posts and collects leads, yes. Claritia doesn't count contacts, so an old list costs nothing to keep, and everyone on the team can have a login.",
-     "To find out which side you're on, compare two numbers in Mailchimp: your contacts, and the emails you sent last month. With 10,000 contacts or more and fewer than four emails to each, Claritia is likely to cost less."
-    ]
+     "To find out which side you're on, compare two numbers in Mailchimp: your contacts, and the emails you sent last month. With 10,000 contacts, for example, Claritia costs less than Essentials as long as you send each person four emails a month or fewer."
+    ],
+    "weak": {
+     "lead": "Claritia costs more when you're small. Mailchimp costs more as your list gets old.",
+     "us": [
+      "small",
+      "integrations",
+      "store"
+     ],
+     "them": [
+      [
+       "You pay for people who left",
+       "Unsubscribed contacts count toward your bill until you archive them. On an old list that can be a lot of people."
+      ],
+      [
+       "The bill can grow by itself",
+       "Go over your contacts on a monthly plan and extra blocks are added, based on the highest number that month."
+      ],
+      [
+       "AI and long automations start at Standard",
+       "Essentials stops at 4 steps in an automation and has no AI writing."
+      ]
+     ]
+    }
    },
    {
     "slug": "hubspot",
     "other": "HubSpot",
     "name": "Claritia vs HubSpot",
-    "short": {
-     "lead": "Claritia has no CRM and fewer reports. HubSpot asks for a lot of money and a long promise.",
-     "us": [
-      "crm",
-      "store",
-      "depth"
-     ],
-     "them": [
-      [
-       "From $20 to $890",
-       "A/B tests, social posts and real workflows all start on Professional. There's no plan in between."
-      ],
-      [
-       "You can't leave early",
-       "Professional is a one-year commitment, without refunds. Changes have to be asked for 5 business days before it renews."
-      ],
-      [
-       "One contact can raise the price",
-       "Go one over your tier and you pay for the next one until renewal, even if you remove that contact the next day."
-      ]
-     ]
-    },
+    "short": "The marketing part, without the big contract",
     "desc": "A HubSpot alternative for marketing teams. Compare Claritia with HubSpot Marketing Hub on price, seats, social and A/B tests, or keep HubSpot as your CRM.",
     "h1": "A HubSpot alternative",
     "tone": "for the marketing part",
@@ -890,34 +870,35 @@
      "For the marketing part, yes. As a CRM, no: keep HubSpot, or another one.",
      "HubSpot is the better choice when sales, support and marketing have to work from the same record, or when your boss wants to see which campaign brought in which deal.",
      "If what you need is emails, posts, forms and follow-ups, you can have them in Claritia from $59 a month without a contract, and send your form answers to HubSpot's CRM."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia has no CRM and fewer reports. HubSpot asks for a lot of money and a long promise.",
+     "us": [
+      "crm",
+      "store",
+      "depth"
+     ],
+     "them": [
+      [
+       "From $20 to $890",
+       "A/B tests, social posts and real workflows all start on Professional. There's no plan in between."
+      ],
+      [
+       "You can't leave early",
+       "Professional is a one-year commitment, without refunds. Changes have to be asked for 5 business days before it renews."
+      ],
+      [
+       "One contact can raise the price",
+       "Go one over your tier and you pay for the next one until renewal, even if you remove that contact the next day."
+      ]
+     ]
+    }
    },
    {
     "slug": "klaviyo",
     "other": "Klaviyo",
     "name": "Claritia vs Klaviyo",
-    "short": {
-     "lead": "Claritia is the wrong tool for a store. Klaviyo is an expensive one for everybody else.",
-     "us": [
-      "store",
-      "depth",
-      "integrations"
-     ],
-     "them": [
-      [
-       "The price goes up by itself, and not down",
-       "A growing list moves to the next tier. After you clean the list, you have to lower the plan yourself."
-      ],
-      [
-       "Steep between 10,000 and 15,000",
-       "The Email plan goes from $150 to $350 a month when your list passes from 10,000 to 15,000 profiles."
-      ],
-      [
-       "Faster help costs a lot",
-       "Chat on weekends and quicker replies come with a support package, from $500 a month."
-      ]
-     ]
-    },
+    "short": "For teams that sell with more than a store",
     "desc": "A Klaviyo alternative for teams that aren't only a store. Compare Claritia and Klaviyo prices from 500 to 100,000 profiles, every feature, and how to move.",
     "h1": "A Klaviyo alternative",
     "tone": "beyond the store",
@@ -1333,34 +1314,35 @@
      "For an online store, no. Klaviyo knows what people bought, and that's worth paying for.",
      "For software, services and events, yes. You don't have orders to build on, so you'd pay for a data platform you can't fill.",
      "Claritia gives that kind of company what it does use: a plan for the launch, the emails, the posts, a form for leads and a follow-up, with a price that doesn't change when the list grows."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia is the wrong tool for a store. Klaviyo is an expensive one for everybody else.",
+     "us": [
+      "store",
+      "depth",
+      "integrations"
+     ],
+     "them": [
+      [
+       "The price goes up by itself, and not down",
+       "A growing list moves to the next tier. After you clean the list, you have to lower the plan yourself."
+      ],
+      [
+       "Steep between 10,000 and 15,000",
+       "The Email plan goes from $150 to $350 a month when your list passes from 10,000 to 15,000 profiles."
+      ],
+      [
+       "Faster help costs a lot",
+       "Chat on weekends and quicker replies come with a support package, from $500 a month."
+      ]
+     ]
+    }
    },
    {
     "slug": "activecampaign",
     "other": "ActiveCampaign",
     "name": "Claritia vs ActiveCampaign",
-    "short": {
-     "lead": "Claritia's workflows are simpler. ActiveCampaign takes more work, and more add-ons.",
-     "us": [
-      "depth",
-      "crm",
-      "integrations"
-     ],
-     "them": [
-      [
-       "Few people can get in",
-       "Starter and Plus are for one person each. A team of three needs Pro, which is more than twice the price of Starter at 5,000 contacts."
-      ],
-      [
-       "You may pay for people who left",
-       "On newer accounts, unsubscribed and bounced contacts count toward your limit. Clean your list before you choose a size."
-      ],
-      [
-       "Starter's automations are short",
-       "Each one stops at 5 actions. Conditional content and predictive sending wait until Pro."
-      ]
-     ]
-    },
+    "short": "Follow-ups you describe, with the team included",
     "desc": "An ActiveCampaign alternative for small teams. Compare Claritia and ActiveCampaign prices by list size, automation, social, forms, and how to move your contacts.",
     "h1": "An ActiveCampaign alternative",
     "tone": "for the whole team",
@@ -1773,34 +1755,35 @@
      "If automation is the reason you're shopping, choose ActiveCampaign. It goes further than Claritia, with more triggers, more conditions and steps that update your contacts.",
      "Claritia is a good alternative for a team that wants a few dependable follow-ups, and wants the posts, the form and the plan in the same place.",
      "A simple test: write down the three automations you really use. If they're a welcome series, a form follow-up and a reminder, Claritia covers them on every plan."
-    ]
-   },
-   {
-    "slug": "brevo",
-    "other": "Brevo",
-    "name": "Claritia vs Brevo",
-    "short": {
-     "lead": "Claritia costs more for each email. Brevo gets tight when a team or a full campaign arrives.",
+    ],
+    "weak": {
+     "lead": "Claritia's workflows are simpler. ActiveCampaign takes more work, and more add-ons.",
      "us": [
-      "small",
+      "depth",
       "crm",
       "integrations"
      ],
      "them": [
       [
-       "From $18 to $499",
-       "WhatsApp, popups, contact scoring and phone support are all on Professional. There's no plan between it and Standard."
+       "Few people can get in",
+       "Starter and Plus are for one person each. A team of three needs Pro, which is more than twice the price of Starter at 5,000 contacts."
       ],
       [
-       "Three people at most on Standard",
-       "Free and Starter are for one person. Standard takes up to three, and then you need Professional."
+       "You may pay for people who left",
+       "On newer accounts, unsubscribed and bounced contacts count toward your limit. Clean your list before you choose a size."
       ],
       [
-       "Small sizes limit contacts too",
-       "5,000 emails comes with 500 contacts, and 10,000 with 1,500. Grow past that and the plan moves up by itself."
+       "Starter's automations are short",
+       "Each one stops at 5 actions. Conditional content and predictive sending wait until Pro."
       ]
      ]
-    },
+    }
+   },
+   {
+    "slug": "brevo",
+    "other": "Brevo",
+    "name": "Claritia vs Brevo",
+    "short": "When email is only one part of the plan",
     "desc": "A Brevo alternative for teams that plan whole campaigns. Brevo costs less for email alone: see both prices by volume, social, forms, and every feature compared.",
     "h1": "A Brevo alternative",
     "tone": "for whole campaigns",
@@ -2220,34 +2203,35 @@
      "For cheap email, no: stay with Brevo. For campaigns with several parts, yes.",
      "Brevo gives you a lot for its price, including transactional email, a small CRM and live chat. If that's your list, we don't have a better offer.",
      "Claritia is worth more money when you'd otherwise pay for a social tool and a form tool too, and plan everything in a spreadsheet. It's also simpler for teams, because nobody pays for a seat."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia costs more for each email. Brevo gets tight when a team or a full campaign arrives.",
+     "us": [
+      "small",
+      "crm",
+      "integrations"
+     ],
+     "them": [
+      [
+       "From $18 to $499",
+       "WhatsApp, popups, contact scoring and phone support are all on Professional. There's no plan between it and Standard."
+      ],
+      [
+       "Three people at most on Standard",
+       "Free and Starter are for one person. Standard takes up to three, and then you need Professional."
+      ],
+      [
+       "Small sizes limit contacts too",
+       "5,000 emails comes with 500 contacts, and 10,000 with 1,500. Grow past that and the plan moves up by itself."
+      ]
+     ]
+    }
    },
    {
     "slug": "mailerlite",
     "other": "MailerLite",
     "name": "Claritia vs MailerLite",
-    "short": {
-     "lead": "Claritia costs more for a plain newsletter. MailerLite leaves the rest of the campaign to other tools.",
-     "us": [
-      "small",
-      "often",
-      "pages"
-     ],
-     "them": [
-      [
-       "No chat help on Comfort",
-       "Live chat is for Power, or for lists of 50,000 and up. Comfort gets email support, at any hour."
-      ],
-      [
-       "App emails are another product",
-       "Receipts and password resets go through MailerSend, which has its own account and its own price."
-      ],
-      [
-       "Cleaning your list doesn't help right away",
-       "The subscriber count adds up over the month. People you delete today still count until the next billing date."
-      ]
-     ]
-    },
+    "short": "For when a newsletter isn't the whole plan",
     "desc": "A MailerLite alternative for teams that run campaigns. Compare Claritia and MailerLite prices by list size, social posts, forms, automation, and how to move.",
     "h1": "A MailerLite alternative",
     "tone": "for bigger plans",
@@ -2639,34 +2623,35 @@
      "If you only send newsletters, MailerLite is the better buy, and we'd say so to a friend.",
      "It's cheap, it's clear, and it has a website builder and a small shop, which Claritia doesn't have.",
      "Claritia is the alternative for when the newsletter turns into launches: an email, a week of posts, a sign-up form and a follow-up that all have to match. Then one plan costs less than three tools."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia costs more for a plain newsletter. MailerLite leaves the rest of the campaign to other tools.",
+     "us": [
+      "small",
+      "often",
+      "pages"
+     ],
+     "them": [
+      [
+       "No chat help on Comfort",
+       "Live chat is for Power, or for lists of 50,000 and up. Comfort gets email support, at any hour."
+      ],
+      [
+       "App emails are another product",
+       "Receipts and password resets go through MailerSend, which has its own account and its own price."
+      ],
+      [
+       "Cleaning your list doesn't help right away",
+       "The subscriber count adds up over the month. People you delete today still count until the next billing date."
+      ]
+     ]
+    }
    },
    {
     "slug": "kit",
     "other": "Kit",
     "name": "Claritia vs Kit",
-    "short": {
-     "lead": "Claritia can't help you sell to an audience, and Kit wasn't made for a marketing team.",
-     "us": [
-      "often",
-      "sell",
-      "integrations"
-     ],
-     "them": [
-      [
-       "Email follow-ups aren't free",
-       "Free has unlimited broadcasts, but a welcome series or any other automation needs Creator."
-      ],
-      [
-       "Creator stops at two people",
-       "The third person on your team means paying for Pro, which is about twice the price at 1,000 subscribers."
-      ],
-      [
-       "No social posts",
-       "Kit doesn't publish to social networks. You'd plan and write those somewhere else."
-      ]
-     ]
-    },
+    "short": "From a creator's newsletter to a company's campaigns",
     "desc": "A Kit (ConvertKit) alternative for companies. Compare Claritia and Kit on price, free plans, social posts, forms and automation, and move your list with tags.",
     "h1": "A Kit alternative",
     "tone": "for companies",
@@ -3007,7 +2992,29 @@
      "For a company, yes. For a creator, probably not.",
      "Kit does one job better than we do: helping a person write to an audience and earn from it. It has a store, sponsorships, paid newsletters and a free plan for up to 10,000 people. Claritia has none of those.",
      "Claritia makes more sense when the email is one part of a launch. The posts, the form and the follow-up come from the same brief, the whole team can get in, and new leads can go on to your CRM."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia can't help you sell to an audience, and Kit wasn't made for a marketing team.",
+     "us": [
+      "often",
+      "sell",
+      "integrations"
+     ],
+     "them": [
+      [
+       "Email follow-ups aren't free",
+       "Free has unlimited broadcasts, but a welcome series or any other automation needs Creator."
+      ],
+      [
+       "Creator stops at two people",
+       "The third person on your team means paying for Pro, which is about twice the price at 1,000 subscribers."
+      ],
+      [
+       "No social posts",
+       "Kit doesn't publish to social networks. You'd plan and write those somewhere else."
+      ]
+     ]
+    }
    }
   ]
  },
@@ -3024,28 +3031,7 @@
     "slug": "buffer",
     "other": "Buffer",
     "name": "Claritia vs Buffer",
-    "short": {
-     "lead": "Claritia covers fewer networks. Buffer stops where the post ends.",
-     "us": [
-      "networks",
-      "reports",
-      "phone"
-     ],
-     "them": [
-      [
-       "It stops at social",
-       "Buffer has no email, no forms and no contact list. What people do after the click happens in other tools."
-      ],
-      [
-       "A second person doubles the rate",
-       "Approvals and teammates need Team, which costs twice as much as Essentials for the first 10 channels."
-      ],
-      [
-       "No direct messages or listening",
-       "Community holds comments and mentions. Buffer says itself that it doesn't bring in direct messages or offer social listening."
-      ]
-     ]
-    },
+    "short": "Posts that lead to a form and an email",
     "desc": "A Buffer alternative for teams whose posts need to bring in leads. Compare Claritia and Buffer on price per channel, networks, email, forms, and approvals.",
     "h1": "A Buffer alternative",
     "tone": "that brings in leads",
@@ -3405,34 +3391,35 @@
      "Only if you need more than social. For scheduling posts, Buffer is cheaper, covers more networks and handles video, and we'd tell a friend to use it.",
      "Claritia starts to pay off when your posts are meant to bring people in. A post, the form it links to and the email that follows belong to one campaign, and you can see which post the sign-ups came from.",
      "You can also keep both: Buffer for TikTok and YouTube, and Claritia for the emails and forms."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia covers fewer networks. Buffer stops where the post ends.",
+     "us": [
+      "networks",
+      "reports",
+      "phone"
+     ],
+     "them": [
+      [
+       "It stops at social",
+       "Buffer has no email, no forms and no contact list. What people do after the click happens in other tools."
+      ],
+      [
+       "A second person doubles the rate",
+       "Approvals and teammates need Team, which costs twice as much as Essentials for the first 10 channels."
+      ],
+      [
+       "No direct messages or listening",
+       "Community holds comments and mentions. Buffer says itself that it doesn't bring in direct messages or offer social listening."
+      ]
+     ]
+    }
    },
    {
     "slug": "hootsuite",
     "other": "Hootsuite",
     "name": "Claritia vs Hootsuite",
-    "short": {
-     "lead": "Claritia is lighter on social. Hootsuite gets expensive as soon as people need to work together.",
-     "us": [
-      "listen",
-      "networks",
-      "reports"
-     ],
-     "them": [
-      [
-       "Approvals start at $399 a person",
-       "Asking someone to check a post before it goes out needs Advanced. A team of three pays $1,197 a month, billed yearly."
-      ],
-      [
-       "The first plan is for one person",
-       "Essentials has one login and no inbox, and you can't add a second person. The next step is Standard."
-      ],
-      [
-       "Leaving early costs the full term",
-       "Hootsuite's terms say you keep paying until the term ends, with no refund. On a yearly plan that can be months."
-      ]
-     ]
-    },
+    "short": "One price, however many people join",
     "desc": "A Hootsuite alternative with unlimited teammates. Compare Claritia and Hootsuite prices by team size, approvals, networks, listening, email and forms.",
     "h1": "A Hootsuite alternative",
     "tone": "for the whole team",
@@ -3839,34 +3826,35 @@
      "Yes, if social is one of several things your team does. No, if it's a job of its own.",
      "Hootsuite does things Claritia can't: it follows keywords, watches competitors, handles direct messages and gives them to the right person. A support team on social needs that.",
      "If you mostly plan, approve and publish posts, you can do it in Claritia for one price however many people join in, next to the emails and forms those posts lead to."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia is lighter on social. Hootsuite gets expensive as soon as people need to work together.",
+     "us": [
+      "listen",
+      "networks",
+      "reports"
+     ],
+     "them": [
+      [
+       "Approvals start at $399 a person",
+       "Asking someone to check a post before it goes out needs Advanced. A team of three pays $1,197 a month, billed yearly."
+      ],
+      [
+       "The first plan is for one person",
+       "Essentials has one login and no inbox, and you can't add a second person. The next step is Standard."
+      ],
+      [
+       "Leaving early costs the full term",
+       "Hootsuite's terms say you keep paying until the term ends, with no refund. On a yearly plan that can be months."
+      ]
+     ]
+    }
    },
    {
     "slug": "sprout-social",
     "other": "Sprout Social",
     "name": "Claritia vs Sprout Social",
-    "short": {
-     "lead": "Claritia isn't a tool for social specialists. Sprout's price is hard to justify for anyone else.",
-     "us": [
-      "listen",
-      "reports",
-      "networks"
-     ],
-     "them": [
-      [
-       "Every login costs $79 to $399",
-       "There's no cheaper seat for someone who only checks a post now and then. They pay the same as the person who writes them all."
-      ],
-      [
-       "Five profiles until $299",
-       "Essentials and Standard both stop at five social profiles. A sixth means Professional, for everybody on the team."
-      ],
-      [
-       "The well-known parts cost extra",
-       "Listening and Premium Analytics are add-ons from Standard up, and you have to ask sales for the price."
-      ]
-     ]
-    },
+    "short": "For teams that publish more than they report",
     "desc": "A Sprout Social alternative without per-seat pricing. Compare Claritia and Sprout Social by team size, inbox, reports, approvals, email and forms.",
     "h1": "A Sprout Social alternative",
     "tone": "without paid seats",
@@ -4268,7 +4256,29 @@
      "Yes, for a small marketing team. No, for a social team that lives in its inbox and its reports.",
      "Sprout is better at reports, reviews, customer messages and listening. It also has people on the phone five days a week. If social is how your company serves customers, keep it.",
      "Claritia replaces the part most small teams use: plan, approve, post, and see what came of it. You also get the emails and forms, for less than one Sprout Essentials seat on yearly billing."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia isn't a tool for social specialists. Sprout's price is hard to justify for anyone else.",
+     "us": [
+      "listen",
+      "reports",
+      "networks"
+     ],
+     "them": [
+      [
+       "Every login costs $79 to $399",
+       "There's no cheaper seat for someone who only checks a post now and then. They pay the same as the person who writes them all."
+      ],
+      [
+       "Five profiles until $299",
+       "Essentials and Standard both stop at five social profiles. A sixth means Professional, for everybody on the team."
+      ],
+      [
+       "The well-known parts cost extra",
+       "Listening and Premium Analytics are add-ons from Standard up, and you have to ask sales for the price."
+      ]
+     ]
+    }
    }
   ]
  },
@@ -4285,28 +4295,7 @@
     "slug": "typeform",
     "other": "Typeform",
     "name": "Claritia vs Typeform",
-    "short": {
-     "lead": "Typeform gets expensive once you want to write back. Claritia tells you less about the form itself.",
-     "us": [
-      "dropoff",
-      "pages",
-      "integrations"
-     ],
-     "them": [
-      [
-       "Free stops at 10 answers",
-       "That's for all your forms together. It's enough to try Typeform, and not enough to run anything with it."
-      ],
-      [
-       "Follow-up is an add-on",
-       "A series of emails after the form costs $25 a month more, from Plus. It's included in Growth Flow, at $379."
-      ],
-      [
-       "Forms close at the limit",
-       "When you reach 100% of your answers, your forms go private. If a campaign does better than planned, people can't get in until you upgrade."
-      ]
-     ]
-    },
+    "short": "The form, and everything after it",
     "desc": "A Typeform alternative with the follow-up built in. Compare Claritia and Typeform on price per response, logic, payments, emails, and import your forms by link.",
     "h1": "A Typeform alternative",
     "tone": "that follows up",
@@ -4700,34 +4689,35 @@
      "Yes, if the form is the start of something. For a beautiful form on its own, Typeform is still better.",
      "Typeform has more polish, shows where people drop out question by question, and has research tools we don't have.",
      "In Claritia every form comes with its own follow-up, and the first paid plan holds 2,500 answers with your whole team in it. If you now pay for Typeform, an email tool and something to connect them, this is where you can save."
-    ]
+    ],
+    "weak": {
+     "lead": "Typeform gets expensive once you want to write back. Claritia tells you less about the form itself.",
+     "us": [
+      "dropoff",
+      "pages",
+      "integrations"
+     ],
+     "them": [
+      [
+       "Free stops at 10 answers",
+       "That's for all your forms together. It's enough to try Typeform, and not enough to run anything with it."
+      ],
+      [
+       "Follow-up is an add-on",
+       "A series of emails after the form costs $25 a month more, from Plus. It's included in Growth Flow, at $379."
+      ],
+      [
+       "Forms close at the limit",
+       "When you reach 100% of your answers, your forms go private. If a campaign does better than planned, people can't get in until you upgrade."
+      ]
+     ]
+    }
    },
    {
     "slug": "jotform",
     "other": "Jotform",
     "name": "Claritia vs Jotform",
-    "short": {
-     "lead": "Claritia isn't made for paperwork. Jotform isn't made for teams, below Enterprise.",
-     "us": [
-      "sign",
-      "phone",
-      "dropoff"
-     ],
-     "them": [
-      [
-       "One login",
-       "Starter, Bronze, Silver and Gold are each for one person. A second person means an Enterprise contract."
-      ],
-      [
-       "Forms turn off at a limit",
-       "Reach any monthly limit, even form views, and visitors see that the form is over its quota."
-      ],
-      [
-       "Old answers can be deleted",
-       "When you reach the number of stored submissions your plan allows, Jotform removes the oldest one for each new one."
-      ]
-     ]
-    },
+    "short": "Forms with the marketing attached",
     "desc": "A Jotform alternative for marketing teams. Jotform costs less for forms alone: compare prices by submissions, seats, payments, follow-up emails and campaigns.",
     "h1": "A Jotform alternative",
     "tone": "for marketing teams",
@@ -5126,7 +5116,29 @@
      "For marketing, yes. For everything else an office does with forms, stay with Jotform.",
      "Jotform has more templates, real document signing, offline forms, help at any hour and a lower price for each submission. We'd choose it for orders, HR, inspections and health forms.",
      "Claritia suits forms that bring in leads. Each one starts its own follow-up, sits in a campaign with your emails and posts, and everyone on the team can open it."
-    ]
+    ],
+    "weak": {
+     "lead": "Claritia isn't made for paperwork. Jotform isn't made for teams, below Enterprise.",
+     "us": [
+      "sign",
+      "phone",
+      "dropoff"
+     ],
+     "them": [
+      [
+       "One login",
+       "Starter, Bronze, Silver and Gold are each for one person. A second person means an Enterprise contract."
+      ],
+      [
+       "Forms turn off at a limit",
+       "Reach any monthly limit, even form views, and visitors see that the form is over its quota."
+      ],
+      [
+       "Old answers can be deleted",
+       "When you reach the number of stored submissions your plan allows, Jotform removes the oldest one for each new one."
+      ]
+     ]
+    }
    }
   ]
  }

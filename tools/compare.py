@@ -5,8 +5,8 @@ What each side of a page comes from:
 - The other tool's side is in compare.json, from that company's own pages (tools/facts/). A feature nobody could
   confirm there is left out of `them`, and its row then isn't on the page. Never write a guess, or "check their site".
 - Claritia's prices are worked out from tools/pricing.py, so they can't go stale. The other tool's are in `price`.
-When the other tool does something better, the page says so: that's what `pick_them` and `short` are for.
-The sections that compare in depth (basis, how, plans, billing, work, ai, short, final) take the other side from
+When the other tool does something better, the page says so: that's what `pick_them` and `weak` are for.
+The sections that compare in depth (basis, how, plans, billing, work, ai, weak, final) take the other side from
 compare.json and ours from the US_ lists below. The sums in `work` are added up here, never typed in."""
 import html
 import json
@@ -109,7 +109,7 @@ US_AI = [
     ("guard", "Before it sends", "A send to more than 500 people has to be confirmed in the app. In Claritia's own chat, only an owner can confirm"),
     ("code", "For developers", "A REST API, signed webhooks, and templates your app can send by ID"),
 ]
-# Where Claritia falls short. Each page names the three that matter most next to that tool, in short.us.
+# Where Claritia falls short. Each page names the three that matter most next to that tool, in weak.us.
 US_SHORT = {
     "small": ("A small list costs more here", f'The first paid plan is ${PLAN["Growth"]["m"]} a month, whether you have 200 contacts or 20,000. If you only send a newsletter to a few hundred people, you will pay more than you need to.'),
     "often": ("Writing often costs more", "You pay for emails sent, so a daily newsletter to a big list adds up fast. A tool that charges by contact suits that better."),
@@ -308,7 +308,7 @@ def ai(p: dict) -> str:
 def short(p: dict) -> str:
     """Three weak spots on each side."""
     col = lambda mark, name, items, cls: f'<div class="cv-weak {cls}"><h3>{mark}{esc(name)}</h3>' + "".join(f"<div><h4>{esc(h)}</h4><p>{esc(t)}</p></div>" for h, t in items) + "</div>"
-    return sec("short", "Where does", "each fall short?", f'<div class="cv-picks">{col(our_logo(), "Claritia", [US_SHORT[k] for k in p["short"]["us"]], "cv-pick--us")}{col(logo(p), p["other"], p["short"]["them"], "")}</div>', p["short"]["lead"])
+    return sec("short", "Where does", "each fall short?", f'<div class="cv-picks">{col(our_logo(), "Claritia", [US_SHORT[k] for k in p["weak"]["us"]], "cv-pick--us")}{col(logo(p), p["other"], p["weak"]["them"], "")}</div>', p["weak"]["lead"])
 
 
 def final(p: dict) -> str:
